@@ -148,9 +148,9 @@ function karten(box, s) {
     clear(flaeche).append(deVorne ? h('span', { class: 'gl-karte-de', lang: 'de' }, k.de) : ue(k.ue, 'gl-karte-ue'), h('span', { class: 'klein gl-karte-hinweis' }, umgedreht ? '' : 'Tippen zum Umdrehen'));
     flaeche.classList.toggle('umgedreht', umgedreht);
     info.textContent = `Karte ${i + 1} von ${stapel.length}`;
-    clear(knoepfe).append(tonKnopf(k.laut || k.de), umgedreht
+    clear(knoepfe).append(tonKnopf(k.laut || k.de), ...(umgedreht
       ? [btn('✔ Gewusst', () => { gewusst++; i++; umgedreht = false; zeichne(); }), btn('✘ Noch nicht', () => { stapel.push(k); i++; umgedreht = false; zeichne(); }, 'sek')]
-      : btn('Umdrehen', drehe, 'sek'));
+      : [btn('Umdrehen', drehe, 'sek')]));
     if (deVorne && !umgedreht) sag(k.laut || k.de);
   };
   const drehe = () => { umgedreht = !umgedreht; zeichne(); };
