@@ -2,6 +2,10 @@
 // {} = beliebiger Text, {n} = Zahl; in der Übersetzung {1}, {2} … = 1., 2. Platzhalter.
 // Neue Sprache: eine weitere Spalte ergänzen und in i18n.js eintragen.
 export const UI = [
+  ['Dieser Browser kann keinen Ton abspielen. Öffne die Seite in Chrome (Android) oder Safari (iPhone): Menü ⋮ oder ··· → „Im Browser öffnen“.', 'هذا المتصفح لا يستطيع تشغيل الصوت. افتح الموقع في Chrome (أندرويد) أو Safari (آيفون): القائمة ⋮ أو ··· ← «فتح في المتصفح».', 'This browser cannot play sound. Open the site in Chrome (Android) or Safari (iPhone): menu ⋮ or ··· → “Open in browser”.'],
+  ['Kein Ton? Schalte den Lautlos-Modus aus (Schalter an der Seite des iPhones), dreh die Lautstärke hoch und tippe noch einmal auf 🔊.', 'لا يوجد صوت؟ أوقف الوضع الصامت (الزر الجانبي في الآيفون)، ارفع الصوت واضغط 🔊 مرة أخرى.', 'No sound? Turn off silent mode (switch on the side of the iPhone), turn the volume up and tap 🔊 again.'],
+  ['Kein Ton? Dreh die Medien-Lautstärke hoch. Fehlt eine deutsche Stimme: Einstellungen → Sprachausgabe (Text-in-Sprache) → Google → Sprachdaten installieren → Deutsch.', 'لا يوجد صوت؟ ارفع صوت الوسائط. إذا لم يوجد صوت ألماني: الإعدادات ← تحويل النص إلى كلام ← Google ← تثبيت بيانات الصوت ← الألمانية.', 'No sound? Turn up the media volume. If there is no German voice: Settings → Text-to-speech → Google → Install voice data → German.'],
+  ['Kein Ton? Prüfe die Lautstärke und ob dein Browser eine deutsche Stimme hat (Profil → Deutsche Stimme).', 'لا يوجد صوت؟ تحقّق من مستوى الصوت ومن وجود صوت ألماني في متصفحك (الملف الشخصي ← الصوت الألماني).', 'No sound? Check the volume and whether your browser has a German voice (Profile → German voice).'],
   ['Wir schicken dir eine E-Mail mit einem Link, mit dem du ein neues Passwort festlegst.', 'سنرسل لك بريدًا إلكترونيًا فيه رابط لتعيين كلمة مرور جديدة.', 'We will send you an email with a link to set a new password.'],
   ['Link zum Zurücksetzen senden', 'أرسل رابط إعادة التعيين', 'Send reset link'],
   ['E-Mail gesendet. Schau auch im Spam-Ordner nach.', 'تم إرسال البريد. تحقّق أيضًا من مجلد الرسائل غير المرغوب فيها.', 'Email sent. Also check your spam folder.'],

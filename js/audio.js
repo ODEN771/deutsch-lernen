@@ -22,7 +22,33 @@ function ladeStimmen() {
 }
 export const deutscheStimmen = () => { ladeStimmen(); return stimmen; };
 export function setStimme(name) { store.s.profile.stimme = name || ''; store.save(); ladeStimmen(); }
-if (synth) { ladeStimmen(); synth.addEventListener?.('voiceschanged', ladeStimmen); }
+if (synth) { ladeStimmen(); if (synth.addEventListener) synth.addEventListener('voiceschanged', ladeStimmen); else synth.onvoiceschanged = ladeStimmen; }
+
+// ---- Handy-Probleme erkennen und erklären ----
+const UA = navigator.userAgent;
+export const istIOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+export const istAndroid = /Android/i.test(UA);
+// Eingebaute Browser von Apps (Instagram, Facebook, TikTok, Snapchat, Android-WebView) haben oft keine Sprachausgabe
+export const istAppBrowser = /FBAN|FBAV|FB_IAB|Instagram|Snapchat|TikTok|musical_ly|Line\/|; wv\)/i.test(UA);
+export function tonHilfe() {
+  if (!synth || istAppBrowser) return 'Dieser Browser kann keinen Ton abspielen. Öffne die Seite in Chrome (Android) oder Safari (iPhone): Menü ⋮ oder ··· → „Im Browser öffnen“.';
+  if (istIOS) return 'Kein Ton? Schalte den Lautlos-Modus aus (Schalter an der Seite des iPhones), dreh die Lautstärke hoch und tippe noch einmal auf 🔊.';
+  if (istAndroid) return 'Kein Ton? Dreh die Medien-Lautstärke hoch. Fehlt eine deutsche Stimme: Einstellungen → Sprachausgabe (Text-in-Sprache) → Google → Sprachdaten installieren → Deutsch.';
+  return 'Kein Ton? Prüfe die Lautstärke und ob dein Browser eine deutsche Stimme hat (Profil → Deutsche Stimme).';
+}
+let hinweisGezeigt = false;
+export function zeigeTonHinweis(text = tonHilfe()) {
+  if (hinweisGezeigt || document.querySelector('.ton-hinweis')) return; hinweisGezeigt = true;
+  const box = document.createElement('div'); box.className = 'ton-hinweis'; box.setAttribute('role', 'alert');
+  const p = document.createElement('p'); p.textContent = '🔇 ' + text;
+  const x = document.createElement('button'); x.type = 'button'; x.className = 'btn sek'; x.textContent = 'OK';
+  x.onclick = () => box.remove(); box.append(p, x); document.body.append(box);
+}
+// iPhone/iPad: die Sprachausgabe erst beim ersten Tippen „aufwecken“, sonst bleibt sie manchmal stumm
+if (synth && (istIOS || istAndroid)) {
+  const wecken = () => { try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.lang = 'de-DE'; synth.speak(u); } catch { /* egal */ } };
+  addEventListener('pointerdown', wecken, { once: true, capture: true });
+}
 export const ttsVerfuegbar = () => !!synth;
 const rollen = new Map();
 export function resetRollen() { rollen.clear(); }
@@ -51,7 +77,7 @@ export function weiterSpeak() { if (!pausiert) return; pausiert = false; const f
 export function speak(text, opts = {}) {
   if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); abbrechen(); }
   return new Promise((resolve) => {
-    if (!synth) return resolve(false);
+    if (!synth || istAppBrowser) { if (!opts.intern || !hinweisGezeigt) zeigeTonHinweis(); if (!synth) return resolve(false); }
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'de-DE';
     // Deutlicher: etwas langsamer als normal, einzelne Wörter noch etwas langsamer; immer volle Lautstärke
@@ -66,15 +92,19 @@ export function speak(text, opts = {}) {
       if (gute.length > 1) u.voice = gute[i % gute.length];
       else { if (stimmen[0]) u.voice = stimmen[0]; u.pitch = [1, 1.2, 0.85, 1.1][i % 4]; }
     } else if (stimmen[0]) u.voice = stimmen[0];
-    let fertig = false, netz = null;
-    const ende = (ok) => { if (!fertig) { fertig = true; clearTimeout(netz); if (aktuell === u) aktuell = null; melde(); resolve(ok); } };
-    u.onend = () => ende(true); u.onerror = () => ende(false); u.onstart = melde;
+    let fertig = false, netz = null, gestartet = false, waechter = null;
+    const ende = (ok) => { if (!fertig) { fertig = true; clearTimeout(netz); clearTimeout(waechter); if (aktuell === u) aktuell = null; melde(); resolve(ok); } };
+    u.onend = () => ende(true);
+    u.onerror = (e) => { if (e?.error && !['interrupted', 'canceled'].includes(e.error)) zeigeTonHinweis(); ende(false); };
+    u.onstart = () => { gestartet = true; melde(); };
     aktuell = u; // Referenz halten: Chrome verliert sonst manchmal die Ereignisse (Garbage Collection)
     const los = () => {
       if (fertig) return;
       if (synth.paused) synth.resume();
       synth.speak(u);
       netz = setTimeout(() => ende(true), 4000 + text.length * 160); // Sicherheitsnetz, falls onend ausbleibt
+      // Startet die Stimme nicht (Handy ohne deutsche Stimme, App-Browser …), Hinweis zeigen
+      waechter = setTimeout(() => { if (!gestartet && !fertig && !synth.speaking && !pausiert) zeigeTonHinweis(); }, 3000);
     };
     // Direkt nach einem Abbruch kurz warten (Chrome-Fehler); sonst sofort sprechen (wichtig für iPhone/iPad).
     const warte = 120 - (Date.now() - abgebrochenUm);

@@ -532,3 +532,5 @@ html[lang=ar] :is(p, li, h1, h2, h3, h4, h5, h6, td, th, summary, figcaption, bl
 html[lang=ar] :is(.laden, .box, .lernkarte, .ergebnis, .zertifikat, .aufgabe, .wabe, .artikel-karte, .stack-wort, .kachel.abzeichen, .lp-knopf, .lp-zahlen div, .auth-wechsel, .auth-hinweis, .sprach-karte, .tresor-karte, .gl-karte, .gl-karten-info, .gl-sperre) :is(p, li, h1, h2, h3, h4, h5, h6, label) { text-align: center; }
 @media (max-width:600px) { html[lang=ar] .gl-detail :is(p, h1, h2, h3) { text-align: center; } }
 html[lang=ar] [lang=de] { direction: ltr; }
+.ton-hinweis{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:9999;width:min(560px,calc(100% - 2rem));box-sizing:border-box;background:#fff8e1;color:#3d2c00;border:1px solid #f1d38f;border-radius:14px;padding:.8rem 1rem;box-shadow:0 10px 30px #0003;display:flex;gap:.8rem;align-items:center}
+.ton-hinweis p{margin:0;flex:1;font-size:.95rem}

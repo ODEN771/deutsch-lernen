@@ -7,7 +7,7 @@ import { themaWahl } from '../themes.js';
 import { store, ABZEICHEN } from '../storage.js';
 import { ladeIndex } from '../content.js';
 import { BEREICHE } from '../exercise.js';
-import { deutscheStimmen, setStimme, speak, stimmenWert } from '../audio.js';
+import { deutscheStimmen, setStimme, speak, stimmenWert, tonHilfe } from '../audio.js';
 import { SPIELE } from './home.js';
 
 const zeit = (sek) => (sek >= 3600 ? `${Math.floor(sek / 3600)} Std. ${Math.round((sek % 3600) / 60)} Min.` : `${Math.round(sek / 60)} Min.`);
@@ -81,12 +81,12 @@ function stimmenKarte() {
     const vs = deutscheStimmen(), gewaehlt = store.s.profile.stimme || '';
     clear(box).append(h('h2', {}, '🔊 Deutsche Stimme'),
       h('p', { class: 'klein' }, 'Die Stimme kommt von deinem Gerät. Die natürlichste Stimme wird automatisch gewählt. Tipp: Microsoft Edge hat sehr natürliche deutsche Stimmen (z. B. Katja, Conrad, Amala).'));
-    if (!vs.length) { box.append(h('p', { class: 'warnung' }, 'Auf diesem Gerät wurde keine deutsche Stimme gefunden. Installiere eine deutsche Sprachausgabe in den Systemeinstellungen oder nutze Chrome oder Edge.')); return; }
+    if (!vs.length) { box.append(h('p', { class: 'warnung' }, 'Auf diesem Gerät wurde keine deutsche Stimme gefunden. Installiere eine deutsche Sprachausgabe in den Systemeinstellungen oder nutze Chrome oder Edge.'), h('p', { class: 'klein' }, '💡 ', tonHilfe())); return; }
     const sel = h('select', { class: 'eingabe', 'aria-label': 'Stimme wählen', onchange: (e) => { setStimme(e.target.value); speak('Hallo! So klinge ich.'); } },
       h('option', { value: '', selected: !gewaehlt }, `Automatisch (${vs[0].name})`),
       vs.map((v) => h('option', { value: v.name, selected: v.name === gewaehlt }, `${v.name} · ${v.lang}${stimmenWert(v) >= 40 ? ' ★' : ''}`)));
     box.append(sel, h('div', { class: 'knopfreihe' }, btn('▶ Stimme testen', () => speak('Hallo! Ich bin deine Stimme zum Deutschlernen. Wie gefällt dir meine Aussprache?'), 'sek')),
-      h('p', { class: 'klein' }, `${vs.length} deutsche Stimmen gefunden. ★ = besonders natürlich.`));
+      h('p', { class: 'klein' }, `${vs.length} deutsche Stimmen gefunden. ★ = besonders natürlich.`), h('p', { class: 'klein' }, '💡 ', tonHilfe()));
   };
   zeichne();
   window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (box.isConnected) zeichne(); });
