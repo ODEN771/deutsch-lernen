@@ -19,7 +19,11 @@ export async function home(seite) {
     h('h1', {}, `${gruss}${s.profile.name ? ', ' + s.profile.name : ''}!`),
     h('p', {}, 'Deutsch Schritt für Schritt: Lerne Deutsch von A1 bis C1 – mit echten Übungen, sofortiger Antwortkontrolle, fünf Lernspielen und Arabisch als Hilfssprache.'),
     h('p', { class: 'klein' }, motiv),
-    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: '#/lernen' }, 'Jetzt Deutsch lernen'), !s.profile.eingestuft ? h('a', { class: 'btn sek gross', href: '#/einstufung' }, 'Einstufungstest machen') : null)));
+    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: Object.values(s.grundlagen || {}).filter((x) => x.best >= 0.8).length < 24 && !s.profile.eingestuft ? '#/grundlagen' : '#/lernen' }, 'Jetzt Deutsch lernen'), !s.profile.eingestuft ? h('a', { class: 'btn sek gross', href: '#/einstufung' }, 'Einstufungstest machen') : null)));
+
+  seite.append(h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos'), h('h2', {}, '🌱 Grundkurs: Deutsch von null (A1)'),
+    h('p', {}, 'Der erste Schritt für alle: Alphabet, Zahlen, Aussprache, erste Wörter, wichtige Sätze und Grundgrammatik – mit Ton, Karteikarten, Übungen und Mini-Tests.'),
+    h('span', { class: 'btn' }, Object.keys(s.grundlagen || {}).length ? 'Grundkurs fortsetzen →' : 'Hier beginnen →')));
 
   seite.append(h('section', { 'aria-label': 'Mein Tag' }, h('div', { class: 'gitter klein-gitter' },
     h('a', { class: 'kachel', href: '#/fortschritt' }, h('span', { class: 'icon', 'aria-hidden': 'true' }, '🔥'), h('h3', {}, `${store.streakAktuell()} ${store.streakAktuell() === 1 ? 'Tag' : 'Tage'} Lernserie`), h('p', { class: 'klein' }, `${s.xp} Punkte gesamt`)),

@@ -50,9 +50,9 @@ export function runPruefung(root, P, opts = {}) {
     if (t.anweisung) s.append(h('p', { class: 'anweisung', lang: 'de' }, t.anweisung));
     let nr = 0;
     t.abschnitte.forEach((a, ai) => {
-      const box = h('div', { class: 'karte-box pr-abschnitt' }, h('h3', { lang: 'de' }, a.titel), a.anweisung ? h('p', { class: 'anweisung', lang: 'de' }, a.anweisung) : null, material(a.material));
+      const box = h('div', { class: 'karte-box pr-abschnitt' }, h('h3', { lang: a.ui ? null : 'de' }, a.titel), a.anweisung ? h('p', { class: 'anweisung', lang: a.ui ? null : 'de' }, a.anweisung) : null, material(a.material));
       a.uebungen.forEach((ex, ei) => {
-        ex.deutsch = true; const ui = renderExercise(ex);
+        ex.deutsch ??= true; const ui = renderExercise(ex);
         ui.el.prepend(h('span', { class: 'pr-nr' }, `${++nr}`));
         alle.push({ ex, ui, teil: ti, abschnitt: ai, nr });
         box.append(ui.el);
@@ -131,10 +131,10 @@ export function runPruefung(root, P, opts = {}) {
       root.append(h('h3', { class: 'pr-korr-teil' }, t.titel));
       t.abschnitte.forEach((a, ai) => {
         const box = h('details', { class: 'karte-box pr-korrektur', open: erg.some((e) => e.teil === ti && e.abschnitt === ai && e.r.status !== 'richtig' && !offen(e.ex)) },
-          h('summary', {}, h('span', { lang: 'de' }, a.titel), ' ', h('span', { class: 'klein' }, `(${erg.filter((e) => e.teil === ti && e.abschnitt === ai && e.r.status === 'richtig').length} / ${erg.filter((e) => e.teil === ti && e.abschnitt === ai && !offen(e.ex)).length} richtig)`)));
+          h('summary', {}, h('span', { lang: a.ui ? null : 'de' }, a.titel), ' ', h('span', { class: 'klein' }, `(${erg.filter((e) => e.teil === ti && e.abschnitt === ai && e.r.status === 'richtig').length} / ${erg.filter((e) => e.teil === ti && e.abschnitt === ai && !offen(e.ex)).length} richtig)`)));
         if (a.material) box.append(material(a.material, false));
         erg.filter((e) => e.teil === ti && e.abschnitt === ai).forEach((e, i) => {
-          const zeile = h('div', { class: 'pr-korr-aufgabe' }, h('p', { class: 'frage' }, h('span', { class: 'pr-nr' }, `${e.nr ?? i + 1}`), h('span', { lang: 'de' }, e.ex.frage || e.ex.aufgabe || e.ex.anweisung || '')));
+          const zeile = h('div', { class: 'pr-korr-aufgabe' }, h('p', { class: 'frage' }, h('span', { class: 'pr-nr' }, `${e.nr ?? i + 1}`), h('span', { lang: e.ex.deutsch === false ? null : 'de' }, e.ex.frage || e.ex.aufgabe || e.ex.anweisung || '')));
           if (e.ex.typ === 'lueckentext') zeile.append(h('p', { lang: 'de', class: 'klein' }, e.ex.text));
           const geg = Array.isArray(e.gegeben) ? e.gegeben.filter(Boolean).join(' | ') : e.gegeben === true ? 'Richtig' : e.gegeben === false ? 'Falsch' : (e.gegeben ?? '');
           if (!offen(e.ex)) zeile.append(h('p', { class: 'klein' }, 'Deine Antwort: ', h('strong', {}, geg === '' ? '— (keine Antwort)' : String(geg))));

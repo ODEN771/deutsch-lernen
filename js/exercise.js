@@ -57,8 +57,8 @@ export function renderExercise(ex) {
   const kopf = h('div', { class: 'uebung-typ' }, TYPNAMEN[ex.typ] || ex.typ);
   el.append(kopf);
   if (ex.anweisung) el.append(h('p', { class: 'anweisung', lang: ex.deutsch ? 'de' : null }, ex.anweisung));
-  if (ex.vorlesen) el.append(btn('🔊 Anhören', () => speak(ex.vorlesen), 'sek'));
-  const frage = (t) => t && el.append(h('p', { class: 'frage', lang: ex.deutsch && (t === ex.frage || t === ex.aufgabe) ? 'de' : null }, t, ex.frageAr ? [' ', ar(ex.frageAr, 'gross')] : null));
+  if (ex.vorlesen) el.append(h('div', { class: 'knopfreihe' }, btn('🔊 Anhören', () => speak(ex.vorlesen), 'sek'), btn('🐢 Langsam', () => speak(ex.vorlesen, { rate: 0.65 }), 'sek')));
+  const frage = (t) => t && el.append(h('p', { class: 'frage', dir: ex.deutsch === false ? 'auto' : null, lang: ex.deutsch && (t === ex.frage || t === ex.aufgabe) ? 'de' : null }, t, ex.frageAr ? [' ', ar(ex.frageAr, 'gross')] : null));
   let antwort = () => null, sperren = () => {}, zeige = () => {};
   const optText = (o) => (ex.optionenAr ? ar(o) : o);
 
@@ -67,7 +67,7 @@ export function renderExercise(ex) {
     const opts = ex.typ === 'richtigFalsch' ? [true, false] : (ex.fest ? ex.optionen : shuffle(ex.optionen));
     let wahl = null;
     const gruppe = h('div', { class: 'optionen' + (ex.typ === 'richtigFalsch' ? ' zwei' : ''), role: 'radiogroup', 'aria-label': 'Antwortmöglichkeiten' });
-    const bs = opts.map((o) => h('button', { type: 'button', class: 'option', role: 'radio', 'aria-checked': 'false', lang: ex.typ === 'richtigFalsch' || ex.optionenAr ? null : 'de', onclick: () => { wahl = o; bs.forEach((b, i) => b.setAttribute('aria-checked', String(opts[i] === o))); } },
+    const bs = opts.map((o) => h('button', { type: 'button', class: 'option', role: 'radio', 'aria-checked': 'false', lang: ex.typ === 'richtigFalsch' || ex.optionenAr || ex.optionenUi ? null : 'de', onclick: () => { wahl = o; bs.forEach((b, i) => b.setAttribute('aria-checked', String(opts[i] === o))); } },
       ex.typ === 'richtigFalsch' ? (o ? '✔ Richtig' : '✘ Falsch') : optText(o)));
     gruppe.append(...bs); el.append(gruppe);
     antwort = () => wahl;
@@ -92,7 +92,7 @@ export function renderExercise(ex) {
   } else if (ex.typ === 'zuordnen') {
     frage(ex.frage || 'Was passt zusammen?');
     const rechts = shuffle(ex.paare.map((p) => p[1]));
-    const sels = ex.paare.map(([a]) => h('select', { class: 'eingabe', 'aria-label': `Passend zu: ${a}` }, h('option', { value: '' }, '– wählen –'), rechts.map((r) => h('option', { value: r, lang: 'de' }, r))));
+    const sels = ex.paare.map(([a]) => h('select', { class: 'eingabe', 'aria-label': `Passend zu: ${a}` }, h('option', { value: '' }, '– wählen –'), rechts.map((r) => h('option', { value: r, lang: ex.rechtsUi ? null : 'de' }, r))));
     el.append(h('div', { class: 'zuordnen' }, ex.paare.map(([a], i) => h('div', { class: 'zeile' }, h('span', { class: 'links', lang: 'de' }, a), h('span', { 'aria-hidden': 'true' }, '→'), sels[i]))));
     antwort = () => sels.map((s) => s.value); sperren = () => sels.forEach((s) => (s.disabled = true));
     zeige = (r) => sels.forEach((s, i) => s.classList.add('ist-' + r.teile[i]));

@@ -12,7 +12,7 @@ const leer = () => ({
   profile: { name: '', avatar: 'p1', tagesziel: 10, hilfssprache: true, dark: false, tempo: 1, ton: true, eingestuft: false },
   xp: 0, streak: { count: 0, last: null }, tage: {},
   lektionen: {}, niveaus: {}, spiele: {}, srs: {}, fehler: [], abzeichen: {}, regeln: {},
-  zaehler: { artikelRichtig: 0, artikelSerie: 0 }, pruefung: {},
+  zaehler: { artikelRichtig: 0, artikelSerie: 0 }, pruefung: {}, grundlagen: {},
 });
 
 let adapter = LocalAdapter;
