@@ -5,6 +5,7 @@ import { renderExercise, feedback } from './exercise.js';
 import { checkExercise, punkte } from './check.js';
 import { speakDialog, stopSpeak, resetRollen, speak } from './audio.js';
 import { store } from './storage.js';
+import { steuerung } from './steuerung.js';
 
 const offen = (ex) => ex.typ === 'freiesSchreiben' || ex.typ === 'sprechaufgabe';
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
@@ -16,11 +17,12 @@ export function pruefungsPlayer(m, tempo) {
   const play = btn('▶ Hörtext abspielen', async () => {
     if (laeuft || uebrig <= 0) return;
     laeuft = true; abbruch = false; uebrig--; play.disabled = true; info.textContent = 'Läuft …';
-    resetRollen(); await speakDialog(m.skript, { rate: tempo, abbruch: () => abbruch });
+    st.an(); resetRollen(); await speakDialog(m.skript, { rate: tempo, abbruch: () => abbruch }); st.aus();
     laeuft = false; play.disabled = uebrig <= 0;
     info.textContent = uebrig > 0 ? `Noch ${uebrig}× abspielbar` : 'Kein weiterer Durchgang.';
   });
-  return h('div', { class: 'player' }, play, info, h('span', { class: 'klein' }, '(Computerstimme)'));
+  const st = steuerung({ onStopp: () => { abbruch = true; } });
+  return h('div', { class: 'player' }, play, st.el, info, h('span', { class: 'klein' }, '(Computerstimme)'));
 }
 
 export function material(m, imTest = true) {

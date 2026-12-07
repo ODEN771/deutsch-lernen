@@ -2,6 +2,8 @@
 // {} = beliebiger Text, {n} = Zahl; in der Übersetzung {1}, {2} … = 1., 2. Platzhalter.
 // Neue Sprache: eine weitere Spalte ergänzen und in i18n.js eintragen.
 export const UI = [
+  ['Pause', 'إيقاف مؤقت', 'Pause'],
+  ['Fortsetzen', 'متابعة', 'Resume'],
   ['Erste Module kostenlos', 'الوحدات الأولى مجانية', 'First modules free'],
   ['Kostenlos starten', 'ابدأ مجانًا', 'Start for free'],
   ['Premium', 'بريميوم', 'Premium'],

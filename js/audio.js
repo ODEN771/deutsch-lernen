@@ -10,8 +10,25 @@ export const ttsVerfuegbar = () => !!synth;
 const rollen = new Map();
 export function resetRollen() { rollen.clear(); }
 
-// Liest Text vor. opts: { rolle, rate }
+// ---- Wiedergabe mit echtem Stopp und Pause ----
+// Jede neue Wiedergabe bekommt eine Laufnummer. Stopp erhöht die Nummer: laufende Dialoge brechen sofort ab.
+// Pause: der aktuelle Satz wird abgebrochen und beim Fortsetzen neu gesprochen
+// (speechSynthesis.pause() funktioniert mit vielen Stimmen nicht zuverlässig).
+let lauf = 0, pausiert = false, pauseWarten = null;
+const zuhoerer = new Set();
+const melde = () => zuhoerer.forEach((f) => f({ pausiert, aktiv: !!synth?.speaking || pausiert }));
+export const aufZustand = (f) => { zuhoerer.add(f); return () => zuhoerer.delete(f); };
+export const istPausiert = () => pausiert;
+export function stopSpeak() {
+  lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.();
+  synth?.cancel(); melde();
+}
+export function pauseSpeak() { if (!synth || pausiert) return; pausiert = true; synth.cancel(); melde(); }
+export function weiterSpeak() { if (!pausiert) return; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); melde(); }
+
+// Liest Text vor. opts: { rolle, rate }. Ohne opts.intern beendet ein neuer Aufruf jede laufende Wiedergabe.
 export function speak(text, opts = {}) {
+  if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); synth?.cancel(); }
   return new Promise((resolve) => {
     if (!synth) return resolve(false);
     const u = new SpeechSynthesisUtterance(text);
@@ -25,15 +42,30 @@ export function speak(text, opts = {}) {
       else { if (stimmen[0]) u.voice = stimmen[0]; u.pitch = [1, 1.35, 0.75, 1.2][i % 4]; }
     } else if (stimmen[0]) u.voice = stimmen[0];
     let fertig = false;
-    const ende = (ok) => { if (!fertig) { fertig = true; resolve(ok); } };
-    u.onend = () => ende(true); u.onerror = () => ende(false);
+    const ende = (ok) => { if (!fertig) { fertig = true; clearTimeout(netz); melde(); resolve(ok); } };
+    u.onend = () => ende(true); u.onerror = () => ende(false); u.onstart = melde;
     synth.speak(u);
-    setTimeout(() => ende(true), 4000 + text.length * 160); // Sicherheitsnetz, falls onend ausbleibt
+    const netz = setTimeout(() => ende(true), 4000 + text.length * 160); // Sicherheitsnetz, falls onend ausbleibt
   });
 }
-export function stopSpeak() { synth?.cancel(); }
+// Kurze Sätze statt langer Texte: Chrome bricht lange Äußerungen sonst ab, und Pause/Fortsetzen ist satzgenau.
+const saetze = (t) => (String(t).match(/[^.!?…]+[.!?…]*["“”»]?\s*|[.!?…]+/g) || [String(t)]).map((x) => x.trim()).filter(Boolean);
 export async function speakDialog(zeilen, opts = {}) {
-  for (const z of zeilen) { if (opts.abbruch?.()) break; await speak(z.text, { rolle: z.rolle ?? 0, rate: opts.rate }); }
+  stopSpeak(); const meinLauf = lauf;
+  for (const z of zeilen) {
+    for (const satz of saetze(z.text)) {
+      for (;;) {
+        if (lauf !== meinLauf || opts.abbruch?.()) return false;
+        if (pausiert) { await new Promise((r) => { pauseWarten = r; }); continue; }
+        await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true });
+        if (lauf !== meinLauf) return false;
+        if (pausiert) continue; // nach dem Fortsetzen denselben Satz noch einmal
+        break;
+      }
+    }
+  }
+  melde();
+  return true;
 }
 
 // ---- Aufnahme ----

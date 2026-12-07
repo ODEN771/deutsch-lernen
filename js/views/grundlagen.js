@@ -7,6 +7,7 @@ import { sprache } from '../i18n.js';
 import { speak, speakDialog, stopSpeak, resetRollen } from '../audio.js';
 import { runExercises } from '../exercise.js';
 import { runPruefung } from '../pruefung.js';
+import { steuerung } from '../steuerung.js';
 import { kruemel, fehlt } from './lernen.js';
 
 // Erklärungssprache: Arabisch in der arabischen Version, sonst Englisch
@@ -167,17 +168,17 @@ function karten(box, s) {
   knoepfe.append(tonKnopf(k.laut || k.de), btn('Umdrehen', drehe, 'sek'));
 }
 function dialog(box, s) {
-  let abbruch = false;
+  let abbruch = false; const st = steuerung({ onStopp: () => { abbruch = true; } });
   const zeilen = h('div', { class: 'gl-dialog' }, s.zeilen.map((z, j) => h('div', { class: 'gl-zeile' + (j % 2 ? ' rechts' : '') },
     h('span', { class: 'gl-rolle', lang: 'de' }, z.rolle),
     h('div', {}, h('p', { lang: 'de' }, tonKnopf(z.de), ' ', z.de), h('p', { class: 'gl-zeile-ue' }, ue(z.ue))))));
   const alle = btn('▶ Ganzen Dialog hören', async () => {
-    abbruch = false; resetRollen(); alle.disabled = true;
+    abbruch = false; resetRollen(); alle.disabled = true; st.an();
     await speakDialog(s.zeilen.map((z) => ({ rolle: z.rolle, text: z.de })), { rate: langsam ? 0.65 : undefined, abbruch: () => abbruch });
-    alle.disabled = false;
+    st.aus(); alle.disabled = false;
   }, 'sek');
   const ueKnopf = h('label', { class: 'gl-langsam' }, h('input', { type: 'checkbox', checked: true, onchange: (e) => zeilen.classList.toggle('ohne-ue', !e.target.checked) }), ' Übersetzung zeigen');
-  box.append(h('div', { class: 'knopfreihe' }, alle, ueKnopf), zeilen);
+  box.append(h('div', { class: 'knopfreihe' }, alle, st.el, ueKnopf), zeilen);
 }
 
 // ---------------- Lektionsseite ----------------

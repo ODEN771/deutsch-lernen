@@ -3,6 +3,7 @@ import { store } from '../storage.js';
 import { ladeIndex, ladeLektion, lektionInfo, niveauInfo } from '../content.js';
 import { runExercises, BEREICHE, recorderWidget, satzGrafik } from '../exercise.js';
 import { speak, speakDialog, stopSpeak, resetRollen } from '../audio.js';
+import { steuerung } from '../steuerung.js';
 import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich } from './kursbuch.js';
 
@@ -116,7 +117,7 @@ const BLOECKE = {
       const box = h('article', { class: 'karte-box' }, h('h2', {}, t.titel, erledigt(l, 'sprechen', t.id)), t.situation ? h('p', {}, t.situation) : null);
       if (t.typ === 'dialog') {
         resetRollen();
-        box.append(h('div', { class: 'knopfreihe' }, btn('▶ Ganzen Dialog hören', () => { stopSpeak(); speakDialog(t.zeilen); }), btn('⏹ Stopp', stopSpeak, 'sek')),
+        box.append(h('div', { class: 'knopfreihe' }, ...(() => { const st = steuerung(); return [btn('▶ Ganzen Dialog hören', async () => { st.an(); await speakDialog(t.zeilen); st.aus(); }), st.el]; })()),
           h('ol', { class: 'dialog' }, t.zeilen.map((z) => {
             const li = h('li', {}, h('strong', {}, z.rolle + ': '), h('span', { lang: 'de' }, z.text), ' ', ttsKnopf(z.text, z.rolle), z.ar && store.s.profile.hilfssprache ? h('div', {}, ar(z.ar)) : null);
             li.append(h('details', {}, h('summary', {}, 'Nachsprechen (Shadowing)'), recorderWidget(z.text)));
@@ -195,13 +196,13 @@ export function hoerPlayer(t) {
   const play = btn('▶ Anhören', async () => {
     if (laeuft || uebrig <= 0) return;
     laeuft = true; abbruch = false; uebrig--; play.disabled = true; info.textContent = 'Läuft …';
-    if (t.audioUrl) { await new Promise((res) => { const a = new Audio(t.audioUrl); a.playbackRate = rate; a.onended = res; a.onerror = res; stopp.onclick = () => { a.pause(); res(); }; a.play().catch(res); }); }
-    else { resetRollen(); await speakDialog(t.skript, { rate, abbruch: () => abbruch }); }
-    laeuft = false; play.disabled = uebrig <= 0; info.textContent = uebrig > 0 ? `Noch ${uebrig}× hören möglich` : 'Keine Wiederholung mehr. Jetzt die Aufgaben lösen!';
+    if (t.audioUrl) { await new Promise((res) => { const a = new Audio(t.audioUrl); a.playbackRate = rate; a.onended = res; a.onerror = res; st.an(a); a.play().catch(res); }); }
+    else { st.an(); resetRollen(); await speakDialog(t.skript, { rate, abbruch: () => abbruch }); }
+    st.aus(); laeuft = false; play.disabled = uebrig <= 0; info.textContent = uebrig > 0 ? `Noch ${uebrig}× hören möglich` : 'Keine Wiederholung mehr. Jetzt die Aufgaben lösen!';
   });
-  const stopp = btn('⏹', () => { abbruch = true; stopSpeak(); }, 'sek'); stopp.setAttribute('aria-label', 'Stopp');
+  const st = steuerung({ onStopp: () => { abbruch = true; } });
   const tempo = h('select', { class: 'eingabe schmal', 'aria-label': 'Geschwindigkeit', onchange: (e) => { rate = +e.target.value; } }, [0.75, 1, 1.25].map((r) => h('option', { value: r, selected: r === rate }, `${String(r).replace('.', ',')}×`)));
-  return h('div', { class: 'player' }, play, stopp, h('label', { class: 'klein' }, 'Tempo ', tempo), info, t.audioUrl ? null : h('span', { class: 'klein' }, '(Computerstimme)'));
+  return h('div', { class: 'player' }, play, st.el, h('label', { class: 'klein' }, 'Tempo ', tempo), info, t.audioUrl ? null : h('span', { class: 'klein' }, '(Computerstimme)'));
 }
 
 // Verzweigtes Rollenspiel
