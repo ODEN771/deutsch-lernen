@@ -39,7 +39,9 @@ const alleLektionen = () => kurs.module.flatMap((m) => m.lektionen.map((l) => ({
 const stand = (id) => (store.s.grundlagen ||= {})[id] || null;
 const bestanden = (id) => (stand(id)?.best || 0) >= 0.8;
 // Kostenlos: Module mit kostenlos=true. Premium: alles andere (Freischaltung über das Profil-Flag, bis es eine Bezahlung gibt)
-const premium = () => !!store.s.profile.besitzer || (!!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast);
+// VORÜBERGEHEND: Premium für alle offen, solange der Besitzer die Inhalte prüft. Zum Sperren auf false setzen.
+const ALLES_OFFEN = true;
+const premium = () => ALLES_OFFEN || !!store.s.profile.besitzer || (!!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast);
 const frei = (m) => !!m.kostenlos || premium();
 const badge = (m) => (m.kostenlos ? h('span', { class: 'gl-gratis' }, 'Kostenlos') : h('span', { class: 'gl-premium' }, '🔒 Premium'));
 // Premium kommt aus der Datenbank (Firebase, Sammlung „premium“) und wird beim Anmelden geladen
