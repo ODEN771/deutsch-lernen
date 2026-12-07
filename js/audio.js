@@ -54,7 +54,10 @@ export function speak(text, opts = {}) {
     if (!synth) return resolve(false);
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'de-DE';
-    u.rate = opts.rate || store.s.profile.tempo || 1;
+    // Deutlicher: etwas langsamer als normal, einzelne Wörter noch etwas langsamer; immer volle Lautstärke
+    const basis = (opts.rate || store.s.profile.tempo || 1) * 0.9;
+    u.rate = String(text).trim().length < 14 ? basis * 0.85 : basis;
+    u.volume = 1; u.pitch = 1;
     if (!stimmen.length) ladeStimmen();
     if (opts.rolle != null) {
       if (!rollen.has(opts.rolle)) rollen.set(opts.rolle, rollen.size);
@@ -90,9 +93,11 @@ export async function speakDialog(zeilen, opts = {}) {
         await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true });
         if (lauf !== meinLauf) return false;
         if (pausiert) continue; // nach dem Fortsetzen denselben Satz noch einmal
+        await new Promise((r) => setTimeout(r, 200)); // kurze Pause nach jedem Satz
         break;
       }
     }
+    await new Promise((r) => setTimeout(r, 400)); // längere Pause beim Sprecherwechsel
   }
   melde();
   return true;
