@@ -1,0 +1,117 @@
+import { istOffen, sperrBildschirm } from './tresor.js';
+// App-Start, Navigation, Router (Hash-Routing: läuft auf jedem statischen Hoster ohne Server-Regeln)
+import { wendeThemaAn, themaWahl } from './themes.js';
+import { avatarBild } from './avatars.js';
+import { icon } from './icons.js';
+import { h, clear, toast } from './ui.js';
+import { store, ABZEICHEN } from './storage.js';
+import { ladeIndex } from './content.js';
+import { stopSpeak } from './audio.js';
+import { home } from './views/home.js';
+import { lernen, lektion, lektionBereich, lektionTest } from './views/lernen.js';
+import { bereich } from './views/bereich.js';
+import { tests, niveautest, einstufung, zertifikat } from './views/tests.js';
+import { fortschritt, profil } from './views/ich.js';
+import { fehlerheft, wiederholen, mix, diktat, detektiv, stolpersteine } from './views/extras.js';
+import { spiele, spiel } from './games/index.js';
+import { admin } from './views/admin.js';
+import { auth } from './auth.js';
+import { landing, anmelden, registrieren } from './views/landing.js';
+import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN } from './i18n.js';
+
+const NAV = [
+  ['#/', '🏠', 'Startseite'], ['#/lernen', '🎓', 'Deutsch lernen'], ['#/bereich/grammatik', '🧩', 'Grammatik'], ['#/bereich/wortschatz', '📚', 'Wortschatz'],
+  ['#/bereich/lesen', '📖', 'Lesen'], ['#/bereich/hoeren', '🎧', 'Hören'], ['#/bereich/schreiben', '✍️', 'Schreiben'], ['#/bereich/sprechen', '🗣️', 'Sprechen'],
+  ['#/spiele', '🎮', 'Lernspiele'], ['#/tests', '📝', 'Prüfungen & Tests'], ['#/fortschritt', '📈', 'Mein Lernfortschritt'], ['#/profil', '👤', 'Mein Profil'],
+];
+const ROUTEN = [
+  ['', home], ['lernen', lernen], ['lernen/:niveau', lernen], ['lektion/:id', lektion], ['lektion/:id/test', lektionTest], ['lektion/:id/:bereich', lektionBereich],
+  ['bereich/:bereich', bereich], ['spiele', spiele], ['spiel/:name', spiel], ['tests', tests], ['niveautest/:niveau', niveautest], ['einstufung', einstufung],
+  ['zertifikat/:niveau', zertifikat], ['fortschritt', fortschritt], ['profil', profil], ['fehlerheft', fehlerheft], ['wiederholen', wiederholen], ['mix', mix],
+  ['admin', admin], ['diktat', diktat], ['detektiv', detektiv], ['stolpersteine', stolpersteine],
+];
+const main = document.getElementById('main'), nav = document.getElementById('nav'), menuKnopf = document.getElementById('menu-knopf');
+let aufraeumen = null, lauf = 0;
+
+function finde(pfad) {
+  const teile = pfad.split('/').filter(Boolean);
+  for (const [muster, view] of ROUTEN) {
+    const m = muster.split('/').filter(Boolean);
+    if (m.length !== teile.length) continue;
+    const p = {}; let ok = true;
+    m.forEach((x, i) => { if (x.startsWith(':')) p[x.slice(1)] = decodeURIComponent(teile[i]); else if (x !== teile[i]) ok = false; });
+    if (ok) return { view, p };
+  }
+  return null;
+}
+async function route() {
+  const meinLauf = ++lauf;
+  const [pfad, qs] = (location.hash.replace(/^#\/?/, '') || '').split('?');
+  const konto = auth.aktuell();
+  document.body.classList.toggle('aussen', !konto);
+  let treffer;
+  if (!konto) {
+    if (pfad === '') treffer = { view: landing, p: {} };
+    else if (pfad === 'anmelden') treffer = { view: anmelden, p: {} };
+    else if (pfad === 'registrieren') treffer = { view: registrieren, p: {} };
+    else { location.replace('#/anmelden?weiter=' + encodeURIComponent(pfad)); return; }
+  } else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad : '#/'); return; }
+  else if (pfad === 'konto-anmelden' || pfad === 'konto-registrieren') { auth.abmelden(); location.replace('#/' + pfad.slice(6)); return; }
+  else treffer = finde(pfad) || { view: home, p: {} };
+  try { aufraeumen?.(); } catch { /* egal */ }
+  aufraeumen = null; stopSpeak(); schliesseMenu();
+  const seite = h('div', { class: 'seite' });
+  try {
+    const r = await treffer.view(seite, treffer.p, Object.fromEntries(new URLSearchParams(qs || '')));
+    if (meinLauf !== lauf) { try { r?.(); } catch { /* egal */ } return; }
+    if (typeof r === 'function') aufraeumen = r;
+  } catch (e) {
+    console.error(e);
+    clear(seite).append(h('div', { class: 'karte-box' }, h('h1', {}, 'Ups, das hat nicht geklappt'), h('p', {}, 'Die Seite konnte nicht geladen werden. Prüfe deine Internetverbindung und versuche es noch einmal.'), h('a', { class: 'btn', href: '#/' }, 'Zur Startseite')));
+  }
+  if (meinLauf !== lauf) return;
+  clear(main).append(seite);
+  window.scrollTo(0, 0);
+  const basis = '#/' + pfad.split('/').slice(0, pfad.startsWith('bereich') ? 2 : 1).join('/');
+  nav.querySelectorAll('a').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === basis || (basis === '#/lektion' && a.getAttribute('href') === '#/lernen')));
+  main.focus({ preventScroll: true });
+}
+function schliesseMenu() { document.body.classList.remove('menu-offen'); menuKnopf.setAttribute('aria-expanded', 'false'); }
+let themaOffen = false;
+function zeichneKopf() {
+  const s = store.s, konto = auth.aktuell();
+  wendeThemaAn();
+  const menue = h('div', { class: 'thema-menue', hidden: !themaOffen }, h('strong', {}, 'Design'), themaWahl(() => zeichneKopf()));
+  const knopf = h('button', { type: 'button', class: 'thema-ausloeser', 'aria-label': 'Design wechseln', 'aria-expanded': 'false', title: 'Design wechseln',
+    onclick: (e) => { e.stopPropagation(); menue.hidden = !menue.hidden; themaOffen = !menue.hidden; knopf.setAttribute('aria-expanded', String(themaOffen)); } }, icon('palette'));
+  menue.addEventListener('click', (e) => e.stopPropagation());
+  clear(document.getElementById('kopf-status')).append(
+    h('a', { href: '#/fortschritt', title: 'Lernserie', 'aria-label': `Lernserie: ${store.streakAktuell()} Tage` }, `🔥 ${store.streakAktuell()}`),
+    h('a', { href: '#/fortschritt', title: 'Punkte', 'aria-label': `${s.xp} Punkte` }, `⭐ ${s.xp}`),
+    knopf, menue,
+    h('button', { type: 'button', class: 'thema-ausloeser sprach-ausloeser', 'aria-label': 'Sprache wählen', title: 'Sprache wählen', onclick: (e) => { e.stopPropagation(); sprachDialog(false); } }, h('span', { 'data-kein-i18n': '', 'aria-hidden': 'true' }, { de: 'DE', ar: 'ع', en: 'EN' }[sprache])),
+    h('a', { href: '#/profil', class: 'avatar', 'aria-label': 'Mein Profil', title: konto?.gast ? 'Gast' : konto?.name }, avatarBild(s.profile.avatar)),
+    konto?.gast ? h('a', { href: '#/registrieren', class: 'btn kopf-konto' }, 'Konto erstellen')
+      : h('button', { type: 'button', class: 'thema-ausloeser', 'aria-label': 'Abmelden', title: 'Abmelden', onclick: () => { auth.abmelden(); location.hash = '#/'; } }, icon('logout')));
+}
+document.addEventListener('click', () => document.querySelectorAll('.thema-menue:not([hidden])').forEach((m) => { m.hidden = true; themaOffen = false; }));
+
+async function start() {
+  startI18n();
+  if (!(await istOffen())) await sperrBildschirm();
+  if (!istGewaehlt()) sprachDialog(true);
+  nav.append(h('ul', {}, NAV.map(([href, icon, text]) => h('li', {}, h('a', { href }, h('span', { 'aria-hidden': 'true' }, icon), ' ', text)))));
+  menuKnopf.addEventListener('click', () => { const o = document.body.classList.toggle('menu-offen'); menuKnopf.setAttribute('aria-expanded', String(o)); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') schliesseMenu(); });
+  auth.start();
+  store.onChange(zeichneKopf); zeichneKopf();
+  window.addEventListener('konto', () => { zeichneKopf(); route(); });
+  window.addEventListener('abzeichen', (e) => e.detail.forEach((id) => toast(`${ABZEICHEN[id][0]} Neues Abzeichen: ${ABZEICHEN[id][1]}`)));
+  // Lernzeit zählen, solange die Seite sichtbar ist
+  setInterval(() => { if (document.visibilityState === 'visible' && auth.aktuell()) store.addZeit(15); }, 15000);
+  try { await ladeIndex(); } catch (e) { console.error(e); clear(main).append(h('p', { class: 'karte-box' }, 'Die Inhalte konnten nicht geladen werden.')); return; }
+  window.addEventListener('hashchange', route);
+  route();
+  if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').catch(() => {});
+}
+start();

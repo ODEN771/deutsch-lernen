@@ -1,0 +1,2 @@
+{"name":"Deutsch Schritt für Schritt","short_name":"Deutsch","description":"Deutsch lernen A1–C1 mit Übungen und Lernspielen","lang":"de","start_url":"./","scope":"./","display":"standalone","background_color":"#f6f4ef","theme_color":"#0f3d30",
+ "icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"},{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml"}]}

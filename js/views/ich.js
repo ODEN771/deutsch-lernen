@@ -1,0 +1,73 @@
+import { sperren } from '../tresor.js';
+import { SPRACHEN, sprache, setSprache } from '../i18n.js';
+import { h, clear, btn, bar, pct, dayKey, toast } from '../ui.js';
+import { auth } from '../auth.js';
+import { AVATARE, avatarId, avatarBild } from '../avatars.js';
+import { themaWahl } from '../themes.js';
+import { store, ABZEICHEN } from '../storage.js';
+import { ladeIndex } from '../content.js';
+import { BEREICHE } from '../exercise.js';
+import { SPIELE } from './home.js';
+
+const zeit = (sek) => (sek >= 3600 ? `${Math.floor(sek / 3600)} Std. ${Math.round((sek % 3600) / 60)} Min.` : `${Math.round(sek / 60)} Min.`);
+export async function fortschritt(seite) {
+  const idx = await ladeIndex(), s = store.s;
+  const tage = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - (6 - i)); return { d, t: s.tage[dayKey(d)] || { sek: 0, xp: 0 } }; });
+  const maxSek = Math.max(60, ...tage.map((x) => x.t.sek));
+  seite.append(h('h1', {}, '📈 Mein Lernfortschritt'), h('div', { class: 'gitter klein-gitter' },
+    h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '⭐'), h('h3', {}, `${s.xp} Punkte`)), h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '🔥'), h('h3', {}, `${store.streakAktuell()} Tage Serie`)),
+    h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '⏱️'), h('h3', {}, zeit(store.lernzeit())), h('p', { class: 'klein' }, 'Lernzeit gesamt')), h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '🗂️'), h('h3', {}, `${Object.keys(s.srs).length} Wörter`), h('p', { class: 'klein' }, 'im Karteikasten'))),
+  h('div', { class: 'karte-box' }, h('h2', {}, 'Die letzten 7 Tage'), h('div', { class: 'woche', role: 'img', 'aria-label': 'Lernzeit der letzten sieben Tage: ' + tage.map((x) => `${x.d.toLocaleDateString('de-DE', { weekday: 'long' })} ${Math.round(x.t.sek / 60)} Minuten`).join(', ') },
+    tage.map((x) => h('div', { class: 'tag' }, h('span', { class: 'klein' }, `${Math.round(x.t.sek / 60)}′`), h('div', { class: 'saeule', style: { height: Math.max(4, (x.t.sek / maxSek) * 80) + 'px' } }), h('span', { class: 'klein' }, x.d.toLocaleDateString('de-DE', { weekday: 'short' })))))));
+  idx.niveaus.filter((n) => n.lektionen.some((l) => l.datei)).forEach((n) => {
+    const nt = s.niveaus[n.id];
+    seite.append(h('div', { class: 'karte-box' }, h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`), h('p', { class: nt?.bestanden ? 'bestanden' : 'offen' }, nt ? (nt.bestanden ? `✔ Niveautest bestanden (${pct(nt.best)} %)` : `Niveautest: Bestwert ${pct(nt.best)} %`) : 'Niveautest noch offen'),
+      n.lektionen.filter((l) => l.datei).map((l) => { const st = s.lektionen[l.id];
+        return h('details', { class: 'lektion-fortschritt' }, h('summary', {}, h('span', {}, `Lektion ${l.nummer}: ${l.titel}`), bar(store.lektionQuote(l.id), 'Fortschritt'), h('span', { class: st?.test?.bestanden ? 'bestanden' : 'offen' }, st?.test?.bestanden ? '✔ bestanden' : 'offen')),
+          h('ul', { class: 'bereich-liste' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => { const q = st?.bereiche[b]?.best || 0; return h('li', {}, h('a', { href: `#/lektion/${l.id}/${b}` }, `${icon} ${name}`), bar(q, name), h('span', {}, `${pct(q)} %`)); })),
+          h('p', { class: 'klein' }, st?.test ? `Abschlusstest: Bestwert ${pct(st.test.best)} %, zuletzt ${pct(st.test.letzte)} %` : 'Abschlusstest noch nicht versucht')); })));
+  });
+  const best = Object.entries(s.spiele);
+  seite.append(h('div', { class: 'karte-box' }, h('h2', {}, '🎮 Spiele-Bestwerte'), best.length ? h('ul', {}, best.map(([k, v]) => { const [spiel, scope] = k.split(':'); const sp = SPIELE.find((x) => x[0] === spiel); return h('li', {}, `${sp?.[1] || ''} ${sp?.[2] || spiel} (${scope}): `, h('strong', {}, v.text || `${v.punkte ?? 0} Punkte`)); })) : h('p', {}, 'Noch keine Spiele gespielt.')),
+    h('div', { class: 'karte-box' }, h('h2', {}, '🏅 Abzeichen'), h('div', { class: 'gitter klein-gitter' }, Object.entries(ABZEICHEN).map(([id, [icon, name, text]]) => h('div', { class: 'kachel abzeichen' + (s.abzeichen[id] ? '' : ' gesperrt') }, h('span', { class: 'icon', 'aria-hidden': 'true' }, s.abzeichen[id] ? icon : '🔒'), h('h3', {}, name), h('p', { class: 'klein' }, text), h('p', { class: 'klein' }, s.abzeichen[id] ? `✔ erhalten am ${s.abzeichen[id]}` : 'noch nicht erreicht'))))));
+}
+
+function kontoKarte() {
+  const k = auth.aktuell();
+  if (!k || k.gast) return h('div', { class: 'karte-box' }, h('h2', {}, 'Mein Konto'), h('p', {}, 'Du lernst gerade als Gast. Mit einem Konto ist dein Lernstand durch ein Passwort geschützt; dein bisheriger Fortschritt wird übernommen.'), h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/registrieren' }, 'Konto erstellen'), h('a', { class: 'btn sek', href: '#/anmelden' }, 'Anmelden')));
+  const alt = h('input', { class: 'eingabe', type: 'password', autocomplete: 'current-password', 'aria-label': 'Aktuelles Passwort', placeholder: 'Aktuelles Passwort' });
+  const neu = h('input', { class: 'eingabe', type: 'password', autocomplete: 'new-password', 'aria-label': 'Neues Passwort', placeholder: 'Neues Passwort (mindestens 8 Zeichen)' });
+  const meldung = h('p', { class: 'auth-fehler', role: 'alert', hidden: true });
+  const zeige = (t) => { meldung.textContent = t; meldung.hidden = !t; };
+  return h('div', { class: 'karte-box' }, h('h2', {}, 'Mein Konto'), h('p', {}, h('strong', {}, k.name), h('br'), h('span', { class: 'klein' }, `${k.email} · Konto seit ${new Date(k.erstellt).toLocaleDateString('de-DE')}`)),
+    h('form', { class: 'konto-form', onsubmit: async (e) => { e.preventDefault(); zeige(''); try { await auth.passwortAendern(alt.value, neu.value); alt.value = neu.value = ''; toast('Passwort geändert.'); } catch (x) { zeige(x.message); } } },
+      h('p', {}, h('strong', {}, 'Passwort ändern')), alt, neu, meldung, h('div', { class: 'knopfreihe' }, h('button', { class: 'btn sek', type: 'submit' }, 'Passwort ändern'))),
+    h('div', { class: 'knopfreihe' }, btn('Abmelden', () => { auth.abmelden(); location.hash = '#/'; }, 'sek'),
+      btn('Konto löschen', async () => { const pw = prompt('Konto und ganzen Lernstand endgültig löschen? Gib zur Bestätigung dein Passwort ein.'); if (pw == null) return; try { await auth.kontoLoeschen(pw); toast('Konto gelöscht.'); location.hash = '#/'; } catch (x) { toast(x.message); } }, 'gefahr')));
+}
+export async function profil(seite) {
+  const idx = await ladeIndex();
+  const zeichne = () => {
+    const p = store.s.profile; clear(seite);
+    const setze = (k, v) => { p[k] = v; store.save(); zeichne(); };
+    const schalter = (k, text, hilfe) => h('label', { class: 'schalter' }, h('input', { type: 'checkbox', checked: p[k], onchange: (e) => setze(k, e.target.checked) }), h('span', {}, h('strong', {}, text), hilfe ? h('span', { class: 'klein' }, ' – ' + hilfe) : null));
+    const wahl = (k, optionen, label) => h('div', { class: 'tabs', role: 'group', 'aria-label': label }, optionen.map(([v, t]) => h('button', { type: 'button', class: 'tab', 'aria-pressed': String(p[k] === v), onclick: () => setze(k, v) }, t)));
+    const datei = h('input', { type: 'file', accept: 'application/json', hidden: true, onchange: async (e) => { try { store.importJSON(await e.target.files[0].text()); toast('Fortschritt importiert.'); zeichne(); } catch { toast('Diese Datei konnte nicht gelesen werden.'); } } });
+    seite.append(h('h1', {}, '👤 Mein Profil'),
+      h('div', { class: 'karte-box' }, h('label', { for: 'name' }, h('strong', {}, 'Name')), h('input', { id: 'name', class: 'eingabe', type: 'text', value: p.name, maxlength: 40, autocomplete: 'given-name', onchange: (e) => { p.name = e.target.value.trim(); store.save(); } }),
+        h('p', {}, h('strong', {}, 'Avatar')), h('div', { class: 'avatar-raster', role: 'group', 'aria-label': 'Avatar wählen' }, Object.entries(AVATARE).map(([a, [n]]) => h('button', { type: 'button', class: 'avatar-wahl', 'aria-pressed': String(avatarId(p.avatar) === a), 'aria-label': `Avatar ${n}`, title: n, onclick: () => setze('avatar', a) }, avatarBild(a)))),
+        h('p', {}, h('strong', {}, 'Mein Niveau')), wahl('niveau', idx.niveaus.map((n) => [n.id, `${n.symbol} ${n.id}`]), 'Niveau'),
+        h('p', {}, h('strong', {}, 'Tagesziel')), wahl('tagesziel', [[5, '5 Minuten'], [10, '10 Minuten'], [20, '20 Minuten']], 'Tagesziel'),
+        h('p', {}, h('strong', {}, 'Vorlese-Tempo')), wahl('tempo', [[0.75, '0,75×'], [1, '1×'], [1.25, '1,25×']], 'Vorlese-Tempo')),
+      h('div', { class: 'karte-box' }, h('h2', {}, 'Sprache der Oberfläche'), h('p', { class: 'klein' }, 'Menüs, Erklärungen und Übersetzungen erscheinen in dieser Sprache. Deutsch lernst du in jeder Version.'),
+        h('div', { class: 'tabs', role: 'group', 'aria-label': 'Sprache' }, SPRACHEN.map(([id, name]) => h('button', { type: 'button', class: 'tab', lang: id, 'aria-pressed': String(sprache === id), onclick: () => setSprache(id) }, name)))),
+      h('div', { class: 'karte-box' }, h('h2', {}, 'Design'), h('p', { class: 'klein' }, 'Wähle ein Design. Du kannst es jederzeit auch oben über das Paletten-Symbol wechseln.'), themaWahl(() => zeichne())),
+      h('div', { class: 'karte-box' }, schalter('hilfssprache', 'Hilfssprache Arabisch', 'arabische Bedeutungen anzeigen'), schalter('ton', 'Soundeffekte', 'Töne in Übungen und Spielen')),
+      kontoKarte(),
+      h('div', { class: 'karte-box' }, h('h2', {}, 'Meine Daten'), h('p', {}, 'Dein Fortschritt wird nur auf diesem Gerät gespeichert. Mit Export und Import kannst du ihn sichern oder auf ein anderes Gerät mitnehmen.'),
+        h('div', { class: 'knopfreihe' }, btn('🔒 Dieses Gerät sperren', () => sperren(), 'sek'), btn('⬇ Fortschritt exportieren', () => { const a = h('a', { href: URL.createObjectURL(new Blob([store.exportJSON()], { type: 'application/json' })), download: `deutsch-fortschritt-${dayKey()}.json` }); document.body.append(a); a.click(); a.remove(); }, 'sek'),
+          btn('⬆ Fortschritt importieren', () => datei.click(), 'sek'), datei, btn('Alles zurücksetzen', () => { if (confirm('Wirklich den ganzen Fortschritt löschen? Das kann man nicht rückgängig machen.')) { store.reset(); zeichne(); } }, 'gefahr'))));
+  };
+  if (!store.s.profile.niveau) store.s.profile.niveau = 'A1';
+  zeichne();
+}

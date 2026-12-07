@@ -1,0 +1,218 @@
+import { h, clear, btn, bar, ar, pct, nomenForm, wa, WORTARTEN, shuffle, toast } from '../ui.js';
+import { store } from '../storage.js';
+import { ladeIndex, ladeLektion, lektionInfo, niveauInfo } from '../content.js';
+import { runExercises, BEREICHE, recorderWidget, satzGrafik } from '../exercise.js';
+import { speak, speakDialog, stopSpeak, resetRollen } from '../audio.js';
+import { vokabelUebungen } from '../gen.js';
+
+export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
+export const niveauTabs = (aktiv, basis) => ladeIndex().then((idx) => h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Niveau wählen' }, idx.niveaus.map((n) =>
+  h('a', { class: 'tab niveau-' + n.id, role: 'tab', 'aria-selected': String(n.id === aktiv), href: basis(n.id), style: { '--nf': n.farbe } }, h('span', { 'aria-hidden': 'true' }, n.symbol + ' '), n.id))));
+export const fehlt = (text) => h('div', { class: 'karte-box todo' }, h('strong', {}, 'TODO: Material fehlt'), h('p', {}, text));
+
+export async function lernen(seite, p) {
+  const idx = await ladeIndex(); const nid = p.niveau || store.s.profile.niveau || 'A1'; const n = niveauInfo(nid) || idx.niveaus[0];
+  seite.append(h('h1', {}, 'Deutsch lernen'), h('p', {}, 'Wähle dein Niveau und dann eine Lektion. Jede Lektion hat sechs Blöcke und einen Abschlusstest.'), await niveauTabs(n.id, (x) => `#/lernen/${x}`),
+    h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`));
+  if (!n.lektionen.length) seite.append(fehlt(`Für ${n.id} gibt es noch keine Lektionen. Sobald Material geliefert wird, erscheinen sie hier automatisch (nur neue Datendateien, kein Code).`));
+  seite.append(h('div', { class: 'gitter' }, n.lektionen.map((l) => {
+    const q = store.lektionQuote(l.id), t = store.s.lektionen[l.id]?.test;
+    if (!l.datei) return h('div', { class: 'kachel gesperrt' }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, 'TODO: Material fehlt'));
+    return h('a', { class: 'kachel', href: `#/lektion/${l.id}`, style: { '--nf': n.farbe } }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, l.themen || ''), bar(q, 'Fortschritt'),
+      h('p', { class: 'klein' }, `${pct(q)} % geübt · `, t?.bestanden ? '✔ Test bestanden' : 'Test offen'));
+  })));
+}
+
+async function hole(seite, id) {
+  const l = await ladeLektion(id);
+  if (!l) { seite.append(h('h1', {}, lektionInfo(id)?.titel || 'Lektion'), fehlt('Diese Lektion hat noch kein Material.'), h('a', { class: 'btn', href: '#/lernen' }, 'Zurück')); return null; }
+  return l;
+}
+
+export async function lektion(seite, p) {
+  const l = await hole(seite, p.id); if (!l) return;
+  const n = niveauInfo(l.niveau), st = store.s.lektionen[l.id];
+  seite.append(kruemel(['Deutsch lernen', '#/lernen'], [l.niveau, `#/lernen/${l.niveau}`], [`Lektion ${l.nummer}`]),
+    h('h1', {}, h('span', { class: 'badge', style: { '--nf': n.farbe } }, `${n.symbol} ${l.niveau}`), ` Lektion ${l.nummer}: ${l.titel}`));
+  if (l.story) seite.append(h('aside', { class: 'karte-box story' }, h('h2', {}, `📖 ${l.story.kapitel}`), h('p', {}, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.')));
+  seite.append(h('h2', {}, 'Die sechs Blöcke'), h('div', { class: 'gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
+    const q = st?.bereiche[b]?.best || 0;
+    return h('a', { class: 'kachel', href: `#/lektion/${l.id}/${b}`, style: { '--nf': n.farbe } }, h('span', { class: 'icon', 'aria-hidden': 'true' }, icon), h('h3', {}, name), h('p', { class: 'klein' }, inhaltInfo(l, b)), bar(q, name), h('p', { class: 'klein' }, q >= 0.8 ? '✔ geschafft' : q > 0 ? `${pct(q)} %` : 'offen'));
+  })));
+  seite.append(h('div', { class: 'karte-box' }, h('h2', {}, '📝 Abschlusstest'), h('p', {}, `${l.abschlusstest.length} gemischte Aufgaben aus allen sechs Bereichen. Ab 80 % ist die Lektion bestanden.`),
+    st?.test ? h('p', { class: st.test.bestanden ? 'bestanden' : 'offen' }, st.test.bestanden ? `✔ Bestanden – Bestwert ${pct(st.test.best)} %` : `Noch offen – Bestwert ${pct(st.test.best)} %`) : null,
+    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/lektion/${l.id}/test` }, 'Test starten'), h('a', { class: 'btn sek', href: `#/lektion/${l.id}/test?boss=1` }, '🐲 Als Boss-Kampf spielen'))));
+  seite.append(h('div', { class: 'karte-box' }, h('h2', {}, '🎮 Spiele zu dieser Lektion'), h('div', { class: 'knopfreihe' }, [['hive', '🍯 Hive'], ['artikel', '🎯 Der, die, das'], ['falling', '🌧 Falling Words'], ['connect', '🔗 Word Connection'], ['stack', '🧱 Word Stack']].map(([k, t]) => h('a', { class: 'btn sek', href: `#/spiel/${k}?s=${l.id}` }, t)))));
+  if (l.landeskunde) seite.append(h('aside', { class: 'karte-box landeskunde' }, h('h2', {}, `🗺️ Landeskunde: ${l.landeskunde.titel}`), h('p', {}, l.landeskunde.text)));
+}
+function inhaltInfo(l, b) {
+  return { grammatik: `${l.grammatik.length} Themen`, wortschatz: `${l.wortschatz.length} Wörter`, sprechen: `${l.sprechen.length} Aufgaben`, schreiben: `${l.schreiben.length} Aufgaben`, lesen: `${l.lesen.length} Text(e)`, hoeren: `${l.hoeren.length} Hörtext(e)` }[b];
+}
+
+export async function lektionTest(seite, p, q) {
+  const l = await hole(seite, p.id); if (!l) return;
+  seite.append(kruemel(['Deutsch lernen', '#/lernen'], [`Lektion ${l.nummer}`, `#/lektion/${l.id}`], ['Abschlusstest']));
+  const lauf = h('div', {}); seite.append(lauf);
+  runExercises(lauf, { titel: q.boss ? `🐲 Boss-Kampf: Lektion ${l.nummer}` : `Abschlusstest Lektion ${l.nummer}`, uebungen: shuffle(l.abschlusstest), boss: !!q.boss, bestehen: true, zeigeBereiche: true, zurueck: `#/lektion/${l.id}`,
+    onFertig: (e) => { store.setTest(l.id, e.quote, e.proBereich); store.addXP(e.quote >= 0.8 ? 50 : 10); } });
+}
+
+export async function lektionBereich(seite, p) {
+  const l = await hole(seite, p.id); if (!l) return;
+  const b = p.bereich; if (!BEREICHE[b]) { seite.append(h('p', {}, 'Diesen Bereich gibt es nicht.')); return; }
+  seite.append(kruemel(['Deutsch lernen', '#/lernen'], [`Lektion ${l.nummer}`, `#/lektion/${l.id}`], [BEREICHE[b][0]]), h('h1', {}, `${BEREICHE[b][1]} ${BEREICHE[b][0]} – Lektion ${l.nummer}`));
+  const inhalt = h('div', {}); seite.append(inhalt);
+  const zurueck = `#/lektion/${l.id}/${b}`;
+  const neu = () => { clear(inhalt); BLOECKE[b](inhalt, l, zurueck, neu); };
+  neu();
+  return () => { stopSpeak(); };
+}
+const erledigt = (l, b, teil) => { const q = store.teil(l.id, b, teil); return q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null; };
+const ttsKnopf = (text, rolle) => h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${text}`, onclick: () => speak(text, { rolle }) }, '🔊');
+function starte(inhalt, opts) { const lauf = h('div', {}); clear(inhalt).append(lauf); runExercises(lauf, opts); }
+
+export function grammatikKarte(g) {
+  const box = h('article', { class: 'karte-box grammatik' }, h('h2', {}, g.thema), h('p', {}, g.erklaerung));
+  if (g.regeln?.length) box.append(h('h3', {}, 'Regeln'), h('ul', {}, g.regeln.map((r) => h('li', {}, r))));
+  (g.struktur || []).forEach((s) => box.append(h('figure', { class: 'struktur' }, h('figcaption', {}, s.titel), h('div', { class: 'satzgrafik' }, s.felder.map((f) => h('span', { class: 'sg-wort' + (f.verb ? ' sg-verb' : '') }, h('small', {}, f.label), f.text))))));
+  if (g.tabelle) box.append(h('div', { class: 'tabelle-rahmen' }, h('table', {}, h('thead', {}, h('tr', {}, g.tabelle.kopf.map((k) => h('th', { scope: 'col' }, k)))), h('tbody', {}, g.tabelle.zeilen.map((z) => h('tr', {}, z.map((c, i) => h(i ? 'td' : 'th', i ? {} : { scope: 'row' }, c))))))));
+  if (g.beispiele?.length) box.append(h('h3', {}, 'Beispiele'), h('ul', { class: 'beispiele' }, g.beispiele.map((x) => h('li', {}, ttsKnopf(x.de), ' ', h('span', { lang: 'de' }, x.de), x.ar && store.s.profile.hilfssprache ? [' ', ar(x.ar)] : null))));
+  if (g.typischeFehler?.length) box.append(h('h3', {}, '⚠ Typische Fehler (besonders für Arabischsprachige)'), h('ul', { class: 'fehler-typisch' }, g.typischeFehler.map((f) => h('li', {}, h('span', { class: 'falsch' }, '✘ ' + f.falsch), ' → ', h('span', { class: 'richtig' }, '✔ ' + f.richtig), f.hinweis ? h('div', { class: 'klein' }, f.hinweis) : null))));
+  if (g.merkkasten) box.append(h('div', { class: 'merkkasten' }, h('strong', {}, '💡 Merke: '), g.merkkasten));
+  return box;
+}
+
+const BLOECKE = {
+  grammatik(inhalt, l, zurueck, neu) {
+    l.grammatik.forEach((g) => {
+      const box = grammatikKarte(g);
+      box.append(h('div', { class: 'knopfreihe' }, btn(`Übungen starten (${g.uebungen.length})`, () => starte(inhalt, { titel: g.thema, uebungen: g.uebungen, zurueck, onFertig: (e) => store.setTeil(l.id, 'grammatik', g.id, e.quote, l.grammatik.length) })), erledigt(l, 'grammatik', g.id)));
+      inhalt.append(box);
+    });
+  },
+  wortschatz(inhalt, l, zurueck) {
+    let filter = 'alle';
+    const liste = h('div', { class: 'vokabelliste' });
+    const zeichne = () => {
+      clear(liste);
+      l.wortschatz.filter((w) => filter === 'alle' || w.wortart === filter).forEach((w) => liste.append(vokabelKarte(w)));
+    };
+    const arten = ['alle', ...new Set(l.wortschatz.map((w) => w.wortart))];
+    const filterLeiste = h('div', { class: 'tabs', role: 'group', 'aria-label': 'Nach Wortart filtern' }, arten.map((a) => h('button', { type: 'button', class: 'tab', 'aria-pressed': String(a === filter), onclick: (e) => { filter = a; filterLeiste.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', 'false')); e.currentTarget.setAttribute('aria-pressed', 'true'); zeichne(); } }, a === 'alle' ? `Alle (${l.wortschatz.length})` : `${WORTARTEN[a]?.symbol || ''} ${WORTARTEN[a]?.name || a}`)));
+    const ueben = (stufe) => starte(inhalt, { titel: `Wortschatz Lektion ${l.nummer}`, uebungen: vokabelUebungen(l.wortschatz, { stufe, anzahl: 12 }), zurueck, onFertig: (e) => store.setTeil(l.id, 'wortschatz', 'training', e.quote, 1) });
+    inhalt.append(h('div', { class: 'karte-box' }, h('p', {}, `Diese Lektion hat ${l.wortschatz.length} Wörter. Nomen stehen immer mit Artikel und Plural: `, h('code', {}, 'der Mann, ¨-er'), '.'),
+      h('div', { class: 'knopfreihe' }, btn('Üben: leicht', () => ueben(1)), btn('mittel', () => ueben(2), 'sek'), btn('schwer', () => ueben(3), 'sek'),
+        btn('＋ Alle in die Wiederholung', () => { const n = store.srsAdd(l.wortschatz.map((w) => w.id)); toast(n ? `${n} Wörter in die Wiederholung aufgenommen.` : 'Alle Wörter sind schon in der Wiederholung.'); }, 'sek'), erledigt(l, 'wortschatz', 'training'))),
+      filterLeiste, liste);
+    zeichne();
+  },
+  sprechen(inhalt, l, zurueck, neu) {
+    const fertig = (t) => { store.setTeil(l.id, 'sprechen', t.id, 1, l.sprechen.length); store.addXP(10); toast('Gut gemacht! Aufgabe als erledigt markiert.'); neu(); };
+    l.sprechen.forEach((t) => {
+      const box = h('article', { class: 'karte-box' }, h('h2', {}, t.titel, erledigt(l, 'sprechen', t.id)), t.situation ? h('p', {}, t.situation) : null);
+      if (t.typ === 'dialog') {
+        resetRollen();
+        box.append(h('div', { class: 'knopfreihe' }, btn('▶ Ganzen Dialog hören', () => { stopSpeak(); speakDialog(t.zeilen); }), btn('⏹ Stopp', stopSpeak, 'sek')),
+          h('ol', { class: 'dialog' }, t.zeilen.map((z) => {
+            const li = h('li', {}, h('strong', {}, z.rolle + ': '), h('span', { lang: 'de' }, z.text), ' ', ttsKnopf(z.text, z.rolle), z.ar && store.s.profile.hilfssprache ? h('div', {}, ar(z.ar)) : null);
+            li.append(h('details', {}, h('summary', {}, 'Nachsprechen (Shadowing)'), recorderWidget(z.text)));
+            return li;
+          })), btn('✔ Dialog geübt', () => fertig(t), 'sek'));
+      } else if (t.typ === 'rollenspiel') {
+        box.append(rollenspiel(t, () => fertig(t)));
+      } else {
+        box.append(btn(`Sprechen üben (${t.aufgaben.length})`, () => starte(inhalt, { titel: t.titel, uebungen: t.aufgaben.map((a, i) => ({ typ: 'sprechaufgabe', id: `${t.id}:${i}`, bereich: 'sprechen', lektion: l.id, ...a })), zurueck, onFertig: (e) => store.setTeil(l.id, 'sprechen', t.id, e.quote, l.sprechen.length) })));
+      }
+      inhalt.append(box);
+    });
+  },
+  schreiben(inhalt, l, zurueck) {
+    inhalt.append(h('div', { class: 'karte-box' }, h('p', {}, `${l.schreiben.length} Schreibaufgaben: Satzbau, Lückentexte, Dialoge und freie Texte. Offene Aufgaben haben eine Musterlösung und eine Checkliste zur Selbstkontrolle.`),
+      h('div', { class: 'knopfreihe' }, btn('Schreiben üben', () => starte(inhalt, { titel: `Schreiben Lektion ${l.nummer}`, uebungen: l.schreiben, zurueck, onFertig: (e) => store.setTeil(l.id, 'schreiben', 'alle', e.quote, 1) })), erledigt(l, 'schreiben', 'alle'))));
+  },
+  lesen(inhalt, l, zurueck) {
+    l.lesen.forEach((t) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)),
+      h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t),
+      h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
+        const lauf = h('div', {}); clear(inhalt).append(h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), lesetext(t)), lauf);
+        runExercises(lauf, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (e) => store.setTeil(l.id, 'lesen', t.id, e.quote, l.lesen.length) });
+      })))));
+  },
+  hoeren(inhalt, l, zurueck) {
+    l.hoeren.forEach((t) => {
+      let versucht = store.teil(l.id, 'hoeren', t.id) != null;
+      const skript = h('div', { class: 'skript', hidden: true }, h('ol', { class: 'dialog' }, t.skript.map((z) => h('li', {}, z.rolle ? h('strong', {}, z.rolle + ': ') : null, z.text))));
+      const tKnopf = btn('📄 Transkript anzeigen', () => {
+        if (!versucht && !confirm('Tipp: Versuche zuerst die Aufgaben ohne Transkript. Trotzdem jetzt anzeigen?')) return;
+        skript.hidden = !skript.hidden; tKnopf.textContent = skript.hidden ? '📄 Transkript anzeigen' : '📄 Transkript verbergen';
+      }, 'sek');
+      const player = hoerPlayer(t);
+      const aufgaben = h('div', {});
+      const box = h('article', { class: 'karte-box' }, h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), t.situation ? h('p', {}, t.situation) : null, player,
+        h('div', { class: 'knopfreihe' }, btn(`Aufgaben starten (${t.aufgaben.length})`, (e) => { e.currentTarget.remove(); runExercises(aufgaben, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (r) => { versucht = true; store.setTeil(l.id, 'hoeren', t.id, r.quote, l.hoeren.length); } }); }), tKnopf),
+        h('p', { class: 'klein' }, 'Das Transkript ist erst nach deinem Versuch gedacht.'), skript, aufgaben);
+      inhalt.append(box);
+    });
+  },
+};
+
+export function vokabelKarte(w) {
+  const a = wa(w), pers = { ich: 'ich', du: 'du', er: 'er/sie/es', wir: 'wir', ihr: 'ihr', sie: 'sie/Sie', perfekt: 'Perfekt' };
+  return h('div', { class: 'vokabel ' + a.farbe }, h('div', { class: 'v-kopf' }, h('span', { class: 'wortart', title: a.name }, h('span', { 'aria-hidden': 'true' }, a.symbol), ' ', a.name),
+    h('button', { type: 'button', class: 'chip', 'aria-label': `Aussprache: ${w.wort}`, onclick: () => speak(w.wortart === 'nomen' && w.artikel ? `${w.artikel} ${w.wort}` : w.wort) }, '🔊')),
+    h('div', { class: 'v-wort', lang: 'de' }, w.wortart === 'nomen' && w.artikel ? h('span', { class: 'art-' + w.artikel }, w.artikel + ' ') : null, h('strong', {}, w.wort), w.wortart === 'nomen' && w.plural != null ? h('span', { class: 'plural' }, w.plural === '' ? ' (kein Plural)' : `, ${w.plural}`) : null),
+    w.pluralVoll ? h('div', { class: 'klein' }, `Plural: ${w.pluralVoll}`) : null,
+    w.formen ? h('div', { class: 'klein' }, Object.entries(w.formen).map(([k, v]) => `${pers[k] || k} ${v}`).join(' · ')) : null,
+    w.ar && store.s.profile.hilfssprache ? h('div', {}, ar(w.ar, 'gross')) : null,
+    w.beispiel ? h('div', { class: 'v-beispiel', lang: 'de' }, h('button', { type: 'button', class: 'chip', 'aria-label': 'Beispielsatz vorlesen', onclick: () => speak(w.beispiel) }, '🔊'), ' ', w.beispiel) : null);
+}
+
+function lesetext(t) {
+  const keys = Object.keys(t.hilfen || {}).sort((a, b) => b.length - a.length);
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = keys.length ? new RegExp(`(${keys.map(esc).join('|')})`, 'g') : null;
+  const box = h('div', { class: 'lesetext', lang: 'de' });
+  t.text.split(/\n+/).forEach((abs) => {
+    const p = h('p', {});
+    (re ? abs.split(re) : [abs]).forEach((teil) => {
+      if (t.hilfen?.[teil]) {
+        const hilfe = t.hilfen[teil], tip = h('span', { class: 'glossar-tip', role: 'tooltip', hidden: true }, /[؀-ۿ]/.test(hilfe) ? ar(hilfe) : hilfe);
+        p.append(h('span', { class: 'glossar-rahmen' }, h('button', { type: 'button', class: 'glossar', 'aria-expanded': 'false', onclick: (e) => { tip.hidden = !tip.hidden; e.currentTarget.setAttribute('aria-expanded', String(!tip.hidden)); }, onblur: () => setTimeout(() => { tip.hidden = true; }, 150) }, teil), tip));
+      } else p.append(teil);
+    });
+    box.append(p);
+  });
+  return box;
+}
+
+export function hoerPlayer(t) {
+  const max = t.maxWiederholungen || 3; let uebrig = max, laeuft = false, abbruch = false, rate = store.s.profile.tempo || 1;
+  const info = h('span', { class: 'klein', 'aria-live': 'polite' }, `Noch ${uebrig}× hören möglich`);
+  const play = btn('▶ Anhören', async () => {
+    if (laeuft || uebrig <= 0) return;
+    laeuft = true; abbruch = false; uebrig--; play.disabled = true; info.textContent = 'Läuft …';
+    if (t.audioUrl) { await new Promise((res) => { const a = new Audio(t.audioUrl); a.playbackRate = rate; a.onended = res; a.onerror = res; stopp.onclick = () => { a.pause(); res(); }; a.play().catch(res); }); }
+    else { resetRollen(); await speakDialog(t.skript, { rate, abbruch: () => abbruch }); }
+    laeuft = false; play.disabled = uebrig <= 0; info.textContent = uebrig > 0 ? `Noch ${uebrig}× hören möglich` : 'Keine Wiederholung mehr. Jetzt die Aufgaben lösen!';
+  });
+  const stopp = btn('⏹', () => { abbruch = true; stopSpeak(); }, 'sek'); stopp.setAttribute('aria-label', 'Stopp');
+  const tempo = h('select', { class: 'eingabe schmal', 'aria-label': 'Geschwindigkeit', onchange: (e) => { rate = +e.target.value; } }, [0.75, 1, 1.25].map((r) => h('option', { value: r, selected: r === rate }, `${String(r).replace('.', ',')}×`)));
+  return h('div', { class: 'player' }, play, stopp, h('label', { class: 'klein' }, 'Tempo ', tempo), info, t.audioUrl ? null : h('span', { class: 'klein' }, '(Computerstimme)'));
+}
+
+// Verzweigtes Rollenspiel
+function rollenspiel(t, fertig) {
+  const box = h('div', { class: 'rollenspiel' }); let fehler = 0;
+  const zeige = (id) => {
+    const k = t.knoten[id]; clear(box);
+    box.append(h('div', { class: 'sprechblase' }, h('strong', {}, `${t.figurSymbol || '🧑'} ${t.figur}: `), k.text, ' ', ttsKnopf(k.text, t.figur)));
+    if (!k.optionen?.length) { box.append(h('p', { class: 'bestanden' }, `Geschafft! ${fehler ? `(${fehler} unpassende Antworten)` : 'Ohne Fehler!'}`), btn('✔ Rollenspiel abschließen', fertig)); return; }
+    const reaktion = h('div', { 'aria-live': 'polite' });
+    box.append(h('p', { class: 'klein' }, 'Was sagst du?'), h('div', { class: 'optionen' }, shuffle(k.optionen).map((o) => h('button', { type: 'button', class: 'option', lang: 'de', onclick: (e) => {
+      if (o.weiter) { speak(o.text, { rolle: 'ich' }); zeige(o.weiter); }
+      else { fehler++; e.currentTarget.classList.add('ist-falsch'); e.currentTarget.disabled = true; clear(reaktion).append(h('div', { class: 'sprechblase lustig' }, h('strong', {}, `${t.figurSymbol || '🧑'} ${t.figur}: `), o.reaktion), h('p', { class: 'warum' }, h('strong', {}, 'Warum passt das nicht? '), o.erklaerung)); }
+    } }, o.text))), reaktion);
+  };
+  zeige(t.start);
+  return box;
+}
