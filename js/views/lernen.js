@@ -15,7 +15,7 @@ export const fehlt = (text) => h('div', { class: 'karte-box todo' }, h('strong',
 export async function lernen(seite, p) {
   const idx = await ladeIndex(); const nid = p.niveau || store.s.profile.niveau || 'A1'; const n = niveauInfo(nid) || idx.niveaus[0];
   seite.append(h('h1', {}, 'Deutsch lernen'), h('p', {}, 'Wähle dein Niveau und dann eine Lektion. Jede Lektion ist wie im Kursbuch in die Teile A, B und C gegliedert und endet mit einem Lektionstest.'), await niveauTabs(n.id, (x) => `#/lernen/${x}`),
-    n.id === 'A1' ? h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos starten'), h('h3', {}, '🌱 Neu hier? Starte mit dem Grundkurs „Deutsch von null“'), h('p', { class: 'klein' }, 'Alphabet, Zahlen, Aussprache, erste Wörter und Grundgrammatik – bevor du mit Lektion 1 beginnst.')) : null,
+    ...(n.id !== 'A1' ? [] : [h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos starten'), h('h3', {}, '🌱 Neu hier? Starte mit dem Grundkurs „Deutsch von null“'), h('p', { class: 'klein' }, 'Alphabet, Zahlen, Aussprache, erste Wörter und Grundgrammatik – bevor du mit Lektion 1 beginnst.'))]),
     h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`));
   if (!n.lektionen.length) seite.append(fehlt(`Für ${n.id} gibt es noch keine Lektionen. Sobald Material geliefert wird, erscheinen sie hier automatisch (nur neue Datendateien, kein Code).`));
   seite.append(h('div', { class: 'gitter' }, n.lektionen.map((l) => {

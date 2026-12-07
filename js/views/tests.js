@@ -12,7 +12,10 @@ export async function tests(seite, p, q) {
   seite.append(h('h1', {}, '📝 Prüfungen & Tests'), await niveauTabs(niveau, (x) => `#/tests?n=${x}`),
     h('div', { class: 'karte-box' }, h('h2', {}, '🧭 Einstufungstest'), h('p', {}, 'Ein kurzer Test schlägt dir das passende Niveau vor. Freiwillig und jederzeit wiederholbar.'), h('a', { class: 'btn sek', href: '#/einstufung' }, 'Einstufungstest starten')));
   const sim = store.s.pruefung[`pruefung-${niveau}`];
-  seite.append(h('div', { class: 'karte-box kb-test' }, h('h2', {}, `⏱ Prüfungssimulation ${niveau}`),
+  // Prüfungssimulation nur anzeigen, wenn es sie für dieses Niveau gibt
+  let gibtSim = false;
+  try { gibtSim = (await (await fetch('content/dateien.json')).json()).includes(`content/pruefungen/${niveau.toLowerCase()}.json`); } catch { /* offline: aus dem Cache */ }
+  if (gibtSim) seite.append(h('div', { class: 'karte-box kb-test' }, h('h2', {}, `⏱ Prüfungssimulation ${niveau}`),
     h('p', {}, `Eine komplette Prüfung im Format der Sprachprüfungen auf Niveau ${niveau}: Hören, Lesen, Schreiben und Sprechen – mit Zeitlimit, Abgabe, Punktzahl und ausführlicher Korrektur. Alle Texte und Aufgaben sind neu geschrieben.`),
     sim ? h('p', { class: sim.bestanden ? 'bestanden' : 'offen' }, sim.bestanden ? `✔ Bestanden · Bestwert ${pct(sim.best)} %` : `Bestwert ${pct(sim.best)} %`) : null,
     h('a', { class: 'btn', href: `#/pruefung/${niveau}` }, 'Prüfungssimulation starten')));

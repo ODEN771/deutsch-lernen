@@ -1,5 +1,13 @@
 // Kleine DOM-Hilfen (kein Framework nötig)
 import { mitIcons } from './icons.js';
+// Sicherheitsnetz: append/prepend/replaceChildren ignorieren null/false und entpacken Listen
+// (verhindert „null“ oder „[object HTMLButtonElement]“ als Text auf der Seite).
+for (const P of [Element.prototype, DocumentFragment.prototype]) {
+  for (const m of ['append', 'prepend', 'replaceChildren']) {
+    const orig = P[m];
+    if (orig && !orig.__sicher) { const f = function (...k) { return orig.apply(this, k.flat(Infinity).filter((x) => x != null && x !== false)); }; f.__sicher = true; P[m] = f; }
+  }
+}
 export { icon } from './icons.js';
 const OHNE_ICONS = new Set(['OPTION', 'TEXTAREA', 'TITLE']);
 export function h(tag, attrs, ...kids) {

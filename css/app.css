@@ -526,3 +526,9 @@ html[dir=rtl] .gl-zeile.rechts{text-align:start}
 .gl-sperre{text-align:center;max-width:620px;margin:2rem auto}
 .gl-besitzer{margin-top:1rem;opacity:.85}
 .linkknopf{background:none;border:0;padding:0;color:var(--akzent,#14532d);text-decoration:underline;cursor:pointer;font:inherit}
+/* Arabisch: Layout links-nach-rechts wie in den anderen Sprachen.
+   Jeder Absatz bestimmt seine Leserichtung selbst (arabischer Satz → richtig geformt), die Ausrichtung folgt der Seite. */
+html[lang=ar] :is(p, li, h1, h2, h3, h4, h5, h6, td, th, summary, figcaption, blockquote, label, dd, dt, legend, .frage, .anweisung) { unicode-bidi: plaintext; text-align: left; }
+html[lang=ar] :is(.laden, .box, .lernkarte, .ergebnis, .zertifikat, .aufgabe, .wabe, .artikel-karte, .stack-wort, .kachel.abzeichen, .lp-knopf, .lp-zahlen div, .auth-wechsel, .auth-hinweis, .sprach-karte, .tresor-karte, .gl-karte, .gl-karten-info, .gl-sperre) :is(p, li, h1, h2, h3, h4, h5, h6, label) { text-align: center; }
+@media (max-width:600px) { html[lang=ar] .gl-detail :is(p, h1, h2, h3) { text-align: center; } }
+html[lang=ar] [lang=de] { direction: ltr; }

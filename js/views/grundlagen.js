@@ -27,7 +27,7 @@ const w = (o) => {
 const LATEIN = /([A-Za-zÄÖÜäöüß„"(][^\u0600-\u06FF،؛؟«»]*[A-Za-zÄÖÜäöüß0-9.!?“")…])/g;
 const mix = (text) => (KS !== 'ar' ? String(text) : String(text).split(LATEIN).map((t, i) => (i % 2 ? h('bdi', { lang: 'de', dir: 'ltr' }, t) : t)));
 const ue = (text, cls = '') => h('span', { class: 'gl-ue ' + cls, lang: KS, dir: KS === 'ar' ? 'rtl' : 'ltr' }, mix(text));
-const absaetze = (text) => String(text).split('\n').map((z) => h('p', { lang: KS, dir: KS === 'ar' ? 'rtl' : 'auto' }, mix(z)));
+const absaetze = (text) => String(text).split('\n').map((z) => h('p', { lang: KS }, mix(z)));
 
 let kurs = null;
 async function laden() {

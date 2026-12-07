@@ -75,8 +75,8 @@ function textKnoten(n) {
   if (!v || !v.trim() || fertig.get(n) === v) return;
   const p = n.parentElement; if (!p || geschuetzt(p)) return;
   const ue = tx(v);
-  if (ue !== v) { n.nodeValue = ue; fertig.set(n, ue); if (/[؀-ۿ]/.test(ue)) p.setAttribute('dir', 'auto'); }
-  else if (sprache === 'ar' && /[A-Za-zÄÖÜäöüß]/.test(v) && !p.hasAttribute('dir') && p.childNodes.length === 1) p.setAttribute('dir', 'auto');
+  // Die Seite bleibt in allen Sprachen links-nach-rechts; die Satzrichtung regelt CSS (unicode-bidi: plaintext)
+  if (ue !== v) { n.nodeValue = ue; fertig.set(n, ue); }
 }
 function element(el) {
   if (el.nodeType !== 1 || geschuetzt(el)) return;
@@ -101,7 +101,7 @@ function durchlaufe(wurzel) {
 
 export function startI18n() {
   const d = document.documentElement;
-  d.lang = sprache; d.dir = sprache === 'ar' ? 'rtl' : 'ltr';
+  d.lang = sprache; d.dir = 'ltr'; // auch Arabisch: Layout wie in den anderen Sprachen
   d.dataset.sprache = sprache;
   if (sprache === 'de') return;
   document.title = tx(document.title);
