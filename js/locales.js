@@ -2,6 +2,13 @@
 // {} = beliebiger Text, {n} = Zahl; in der Übersetzung {1}, {2} … = 1., 2. Platzhalter.
 // Neue Sprache: eine weitere Spalte ergänzen und in i18n.js eintragen.
 export const UI = [
+  ['Deutsche Stimme', 'الصوت الألماني', 'German voice'],
+  ['Die Stimme kommt von deinem Gerät. Die natürlichste Stimme wird automatisch gewählt. Tipp: Microsoft Edge hat sehr natürliche deutsche Stimmen (z. B. Katja, Conrad, Amala).', 'الصوت يأتي من جهازك. يُختار الصوت الأكثر طبيعية تلقائيًا. نصيحة: متصفح Microsoft Edge فيه أصوات ألمانية طبيعية جدًا (مثل Katja وConrad وAmala).', 'The voice comes from your device. The most natural voice is chosen automatically. Tip: Microsoft Edge has very natural German voices (e.g. Katja, Conrad, Amala).'],
+  ['Auf diesem Gerät wurde keine deutsche Stimme gefunden. Installiere eine deutsche Sprachausgabe in den Systemeinstellungen oder nutze Chrome oder Edge.', 'لم يُعثر على صوت ألماني في هذا الجهاز. ثبّت صوتًا ألمانيًا من إعدادات النظام أو استخدم Chrome أو Edge.', 'No German voice was found on this device. Install a German voice in your system settings or use Chrome or Edge.'],
+  ['Stimme wählen', 'اختر الصوت', 'Choose voice'],
+  ['Automatisch ({})', 'تلقائي ({1})', 'Automatic ({1})'],
+  ['Stimme testen', 'جرّب الصوت', 'Test voice'],
+  ['{n} deutsche Stimmen gefunden. ★ = besonders natürlich.', 'عُثر على {1} أصوات ألمانية. ★ = طبيعي جدًا.', '{1} German voices found. ★ = especially natural.'],
   ['Pause', 'إيقاف مؤقت', 'Pause'],
   ['Fortsetzen', 'متابعة', 'Resume'],
   ['Erste Module kostenlos', 'الوحدات الأولى مجانية', 'First modules free'],

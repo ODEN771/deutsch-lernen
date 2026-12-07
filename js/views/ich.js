@@ -7,6 +7,7 @@ import { themaWahl } from '../themes.js';
 import { store, ABZEICHEN } from '../storage.js';
 import { ladeIndex } from '../content.js';
 import { BEREICHE } from '../exercise.js';
+import { deutscheStimmen, setStimme, speak, stimmenWert } from '../audio.js';
 import { SPIELE } from './home.js';
 
 const zeit = (sek) => (sek >= 3600 ? `${Math.floor(sek / 3600)} Std. ${Math.round((sek % 3600) / 60)} Min.` : `${Math.round(sek / 60)} Min.`);
@@ -59,6 +60,7 @@ export async function profil(seite) {
         h('p', {}, h('strong', {}, 'Mein Niveau')), wahl('niveau', idx.niveaus.map((n) => [n.id, `${n.symbol} ${n.id}`]), 'Niveau'),
         h('p', {}, h('strong', {}, 'Tagesziel')), wahl('tagesziel', [[5, '5 Minuten'], [10, '10 Minuten'], [20, '20 Minuten']], 'Tagesziel'),
         h('p', {}, h('strong', {}, 'Vorlese-Tempo')), wahl('tempo', [[0.75, '0,75×'], [1, '1×'], [1.25, '1,25×']], 'Vorlese-Tempo')),
+      stimmenKarte(),
       h('div', { class: 'karte-box' }, h('h2', {}, 'Sprache der Oberfläche'), h('p', { class: 'klein' }, 'Menüs, Erklärungen und Übersetzungen erscheinen in dieser Sprache. Deutsch lernst du in jeder Version.'),
         h('div', { class: 'tabs', role: 'group', 'aria-label': 'Sprache' }, SPRACHEN.map(([id, name]) => h('button', { type: 'button', class: 'tab', lang: id, 'aria-pressed': String(sprache === id), onclick: () => setSprache(id) }, name)))),
       h('div', { class: 'karte-box' }, h('h2', {}, 'Design'), h('p', { class: 'klein' }, 'Wähle ein Design. Du kannst es jederzeit auch oben über das Paletten-Symbol wechseln.'), themaWahl(() => zeichne())),
@@ -70,4 +72,23 @@ export async function profil(seite) {
   };
   if (!store.s.profile.niveau) store.s.profile.niveau = 'A1';
   zeichne();
+}
+
+// Auswahl der deutschen Vorlesestimme (Stimmen des Geräts/Browsers; die beste wird automatisch gewählt)
+function stimmenKarte() {
+  const box = h('div', { class: 'karte-box' });
+  const zeichne = () => {
+    const vs = deutscheStimmen(), gewaehlt = store.s.profile.stimme || '';
+    clear(box).append(h('h2', {}, '🔊 Deutsche Stimme'),
+      h('p', { class: 'klein' }, 'Die Stimme kommt von deinem Gerät. Die natürlichste Stimme wird automatisch gewählt. Tipp: Microsoft Edge hat sehr natürliche deutsche Stimmen (z. B. Katja, Conrad, Amala).'));
+    if (!vs.length) { box.append(h('p', { class: 'warnung' }, 'Auf diesem Gerät wurde keine deutsche Stimme gefunden. Installiere eine deutsche Sprachausgabe in den Systemeinstellungen oder nutze Chrome oder Edge.')); return; }
+    const sel = h('select', { class: 'eingabe', 'aria-label': 'Stimme wählen', onchange: (e) => { setStimme(e.target.value); speak('Hallo! So klinge ich.'); } },
+      h('option', { value: '', selected: !gewaehlt }, `Automatisch (${vs[0].name})`),
+      vs.map((v) => h('option', { value: v.name, selected: v.name === gewaehlt }, `${v.name} · ${v.lang}${stimmenWert(v) >= 40 ? ' ★' : ''}`)));
+    box.append(sel, h('div', { class: 'knopfreihe' }, btn('▶ Stimme testen', () => speak('Hallo! Ich bin deine Stimme zum Deutschlernen. Wie gefällt dir meine Aussprache?'), 'sek')),
+      h('p', { class: 'klein' }, `${vs.length} deutsche Stimmen gefunden. ★ = besonders natürlich.`));
+  };
+  zeichne();
+  window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (box.isConnected) zeichne(); });
+  return box;
 }

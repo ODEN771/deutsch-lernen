@@ -4,7 +4,24 @@ import { lev, norm } from './check.js';
 
 const synth = window.speechSynthesis;
 let stimmen = [];
-function ladeStimmen() { stimmen = (synth?.getVoices() || []).filter((v) => /^de(-|_|$)/i.test(v.lang)); }
+// Qualität einer Stimme schätzen: neuronale/„natürliche“ Stimmen zuerst, de-DE vor de-AT/de-CH, keine Kompakt-Stimmen
+export function stimmenWert(v) {
+  const n = v.name.toLowerCase(); let w = 0;
+  if (/natural|neural|online/.test(n)) w += 50;
+  if (/premium|enhanced|verbessert|siri/.test(n)) w += 40;
+  if (/google/.test(n)) w += 30;
+  if (/^de[-_]de/i.test(v.lang)) w += 5;
+  if (/compact|espeak/.test(n)) w -= 40;
+  if (v.localService === false) w += 3;
+  return w;
+}
+function ladeStimmen() {
+  stimmen = (synth?.getVoices() || []).filter((v) => /^de(-|_|$)/i.test(v.lang)).sort((a, b) => stimmenWert(b) - stimmenWert(a));
+  const gewaehlt = store.s.profile.stimme && stimmen.find((v) => v.name === store.s.profile.stimme);
+  if (gewaehlt) stimmen = [gewaehlt, ...stimmen.filter((v) => v !== gewaehlt)];
+}
+export const deutscheStimmen = () => { ladeStimmen(); return stimmen; };
+export function setStimme(name) { store.s.profile.stimme = name || ''; store.save(); ladeStimmen(); }
 if (synth) { ladeStimmen(); synth.addEventListener?.('voiceschanged', ladeStimmen); }
 export const ttsVerfuegbar = () => !!synth;
 const rollen = new Map();
@@ -14,21 +31,25 @@ export function resetRollen() { rollen.clear(); }
 // Jede neue Wiedergabe bekommt eine Laufnummer. Stopp erhöht die Nummer: laufende Dialoge brechen sofort ab.
 // Pause: der aktuelle Satz wird abgebrochen und beim Fortsetzen neu gesprochen
 // (speechSynthesis.pause() funktioniert mit vielen Stimmen nicht zuverlässig).
-let lauf = 0, pausiert = false, pauseWarten = null;
+let lauf = 0, pausiert = false, pauseWarten = null, abgebrochenUm = 0, aktuell = null;
 const zuhoerer = new Set();
 const melde = () => zuhoerer.forEach((f) => f({ pausiert, aktiv: !!synth?.speaking || pausiert }));
 export const aufZustand = (f) => { zuhoerer.add(f); return () => zuhoerer.delete(f); };
 export const istPausiert = () => pausiert;
+// Nur abbrechen, wenn wirklich etwas läuft: Chrome verschluckt sonst oft die nächste Äußerung.
+function abbrechen() {
+  if (synth && (synth.speaking || synth.pending || synth.paused)) { synth.cancel(); abgebrochenUm = Date.now(); }
+}
 export function stopSpeak() {
   lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.();
-  synth?.cancel(); melde();
+  abbrechen(); melde();
 }
-export function pauseSpeak() { if (!synth || pausiert) return; pausiert = true; synth.cancel(); melde(); }
+export function pauseSpeak() { if (!synth || pausiert) return; pausiert = true; abbrechen(); melde(); }
 export function weiterSpeak() { if (!pausiert) return; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); melde(); }
 
 // Liest Text vor. opts: { rolle, rate }. Ohne opts.intern beendet ein neuer Aufruf jede laufende Wiedergabe.
 export function speak(text, opts = {}) {
-  if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); synth?.cancel(); }
+  if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); abbrechen(); }
   return new Promise((resolve) => {
     if (!synth) return resolve(false);
     const u = new SpeechSynthesisUtterance(text);
@@ -38,14 +59,23 @@ export function speak(text, opts = {}) {
     if (opts.rolle != null) {
       if (!rollen.has(opts.rolle)) rollen.set(opts.rolle, rollen.size);
       const i = rollen.get(opts.rolle);
-      if (stimmen.length > 1) u.voice = stimmen[i % stimmen.length];
-      else { if (stimmen[0]) u.voice = stimmen[0]; u.pitch = [1, 1.35, 0.75, 1.2][i % 4]; }
+      const gute = stimmen.filter((v) => stimmenWert(v) >= stimmenWert(stimmen[0]) - 10);
+      if (gute.length > 1) u.voice = gute[i % gute.length];
+      else { if (stimmen[0]) u.voice = stimmen[0]; u.pitch = [1, 1.2, 0.85, 1.1][i % 4]; }
     } else if (stimmen[0]) u.voice = stimmen[0];
-    let fertig = false;
-    const ende = (ok) => { if (!fertig) { fertig = true; clearTimeout(netz); melde(); resolve(ok); } };
+    let fertig = false, netz = null;
+    const ende = (ok) => { if (!fertig) { fertig = true; clearTimeout(netz); if (aktuell === u) aktuell = null; melde(); resolve(ok); } };
     u.onend = () => ende(true); u.onerror = () => ende(false); u.onstart = melde;
-    synth.speak(u);
-    const netz = setTimeout(() => ende(true), 4000 + text.length * 160); // Sicherheitsnetz, falls onend ausbleibt
+    aktuell = u; // Referenz halten: Chrome verliert sonst manchmal die Ereignisse (Garbage Collection)
+    const los = () => {
+      if (fertig) return;
+      if (synth.paused) synth.resume();
+      synth.speak(u);
+      netz = setTimeout(() => ende(true), 4000 + text.length * 160); // Sicherheitsnetz, falls onend ausbleibt
+    };
+    // Direkt nach einem Abbruch kurz warten (Chrome-Fehler); sonst sofort sprechen (wichtig für iPhone/iPad).
+    const warte = 120 - (Date.now() - abgebrochenUm);
+    if (warte > 0) setTimeout(los, warte); else los();
   });
 }
 // Kurze Sätze statt langer Texte: Chrome bricht lange Äußerungen sonst ab, und Pause/Fortsetzen ist satzgenau.
