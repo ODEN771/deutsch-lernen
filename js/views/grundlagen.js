@@ -39,12 +39,13 @@ const alleLektionen = () => kurs.module.flatMap((m) => m.lektionen.map((l) => ({
 const stand = (id) => (store.s.grundlagen ||= {})[id] || null;
 const bestanden = (id) => (stand(id)?.best || 0) >= 0.8;
 // Kostenlos: Module mit kostenlos=true. Premium: alles andere (Freischaltung über das Profil-Flag, bis es eine Bezahlung gibt)
-const premium = () => !!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast;
+const premium = () => !!store.s.profile.besitzer || (!!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast);
 const frei = (m) => !!m.kostenlos || premium();
 const badge = (m) => (m.kostenlos ? h('span', { class: 'gl-gratis' }, 'Kostenlos') : h('span', { class: 'gl-premium' }, '🔒 Premium'));
 // Premium kommt aus der Datenbank (Firebase, Sammlung „premium“) und wird beim Anmelden geladen
 const premiumSchalter = () => {
   const k = auth.aktuell();
+  if (store.s.profile.besitzer) return h('p', { class: 'klein gl-besitzer' }, '✔ Besitzer-Zugang: alles freigeschaltet. ', h('a', { href: '#/besitzer' }, 'Verwalten'));
   if (premium()) return h('p', { class: 'klein gl-besitzer' }, '✔ Premium ist für dein Konto freigeschaltet.');
   if (!k || k.gast) return h('p', { class: 'klein gl-besitzer' }, 'Premium gibt es nur mit einem Konto. ', h('a', { href: '#/registrieren' }, 'Konto erstellen'));
   return h('p', { class: 'klein gl-besitzer' }, 'Premium ist für dein Konto noch nicht freigeschaltet.');

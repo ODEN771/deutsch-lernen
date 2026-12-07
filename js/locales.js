@@ -2,6 +2,16 @@
 // {} = beliebiger Text, {n} = Zahl; in der Übersetzung {1}, {2} … = 1., 2. Platzhalter.
 // Neue Sprache: eine weitere Spalte ergänzen und in i18n.js eintragen.
 export const UI = [
+  ['Besitzer-Zugang', 'دخول المالك', 'Owner access'],
+  ['Besitzer-Passwort', 'كلمة مرور المالك', 'Owner password'],
+  ['Gib das Besitzer-Passwort ein, um auf diesem Gerät alle Premium-Inhalte freizuschalten.', 'أدخل كلمة مرور المالك لفتح كل محتوى بريميوم على هذا الجهاز.', 'Enter the owner password to unlock all premium content on this device.'],
+  ['Auf diesem Gerät hast du vollen Zugang zu allen Inhalten.', 'لديك وصول كامل لكل المحتوى على هذا الجهاز.', 'You have full access to all content on this device.'],
+  ['Freischalten', 'افتح', 'Unlock'],
+  ['Voller Zugang freigeschaltet.', 'تم فتح الوصول الكامل.', 'Full access unlocked.'],
+  ['Zum Grundkurs', 'إلى الدورة الأساسية', 'To the fundamentals course'],
+  ['Gesperrt.', 'تم القفل.', 'Locked.'],
+  ['Besitzer-Zugang: alles freigeschaltet.', 'دخول المالك: كل شيء مفتوح.', 'Owner access: everything unlocked.'],
+  ['Verwalten', 'إدارة', 'Manage'],
   ['Dieser Browser kann keinen Ton abspielen. Öffne die Seite in Chrome (Android) oder Safari (iPhone): Menü ⋮ oder ··· → „Im Browser öffnen“.', 'هذا المتصفح لا يستطيع تشغيل الصوت. افتح الموقع في Chrome (أندرويد) أو Safari (آيفون): القائمة ⋮ أو ··· ← «فتح في المتصفح».', 'This browser cannot play sound. Open the site in Chrome (Android) or Safari (iPhone): menu ⋮ or ··· → “Open in browser”.'],
   ['Kein Ton? Schalte den Lautlos-Modus aus (Schalter an der Seite des iPhones), dreh die Lautstärke hoch und tippe noch einmal auf 🔊.', 'لا يوجد صوت؟ أوقف الوضع الصامت (الزر الجانبي في الآيفون)، ارفع الصوت واضغط 🔊 مرة أخرى.', 'No sound? Turn off silent mode (switch on the side of the iPhone), turn the volume up and tap 🔊 again.'],
   ['Kein Ton? Dreh die Medien-Lautstärke hoch. Fehlt eine deutsche Stimme: Einstellungen → Sprachausgabe (Text-in-Sprache) → Google → Sprachdaten installieren → Deutsch.', 'لا يوجد صوت؟ ارفع صوت الوسائط. إذا لم يوجد صوت ألماني: الإعدادات ← تحويل النص إلى كلام ← Google ← تثبيت بيانات الصوت ← الألمانية.', 'No sound? Turn up the media volume. If there is no German voice: Settings → Text-to-speech → Google → Install voice data → German.'],

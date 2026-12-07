@@ -1,5 +1,6 @@
 import { kursbuchTeil, lektionPruefung, niveauPruefung } from './views/kursbuch.js';
 import { grundlagen, grundlagenLektion, grundlagenTest } from './views/grundlagen.js';
+import { besitzer } from './views/besitzer.js';
 import { istOffen, sperrBildschirm } from './tresor.js';
 // App-Start, Navigation, Router (Hash-Routing: läuft auf jedem statischen Hoster ohne Server-Regeln)
 import { wendeThemaAn, themaWahl } from './themes.js';
@@ -27,7 +28,7 @@ const NAV = [
   ['#/spiele', '🎮', 'Lernspiele'], ['#/tests', '📝', 'Prüfungen & Tests'], ['#/fortschritt', '📈', 'Mein Lernfortschritt'], ['#/profil', '👤', 'Mein Profil'],
 ];
 const ROUTEN = [
-  ['', home], ['grundlagen', grundlagen], ['grundlagen/test', grundlagenTest], ['grundlagen/:id', grundlagenLektion], ['lernen', lernen], ['lernen/:niveau', lernen], ['lektion/:id', lektion], ['lektion/:id/test', lektionTest], ['lektion/:id/pruefung', lektionPruefung], ['lektion/:id/teil/:teil', kursbuchTeil], ['pruefung/:niveau', niveauPruefung], ['lektion/:id/:bereich', lektionBereich],
+  ['', home], ['besitzer', besitzer], ['grundlagen', grundlagen], ['grundlagen/test', grundlagenTest], ['grundlagen/:id', grundlagenLektion], ['lernen', lernen], ['lernen/:niveau', lernen], ['lektion/:id', lektion], ['lektion/:id/test', lektionTest], ['lektion/:id/pruefung', lektionPruefung], ['lektion/:id/teil/:teil', kursbuchTeil], ['pruefung/:niveau', niveauPruefung], ['lektion/:id/:bereich', lektionBereich],
   ['bereich/:bereich', bereich], ['spiele', spiele], ['spiel/:name', spiel], ['tests', tests], ['niveautest/:niveau', niveautest], ['einstufung', einstufung],
   ['zertifikat/:niveau', zertifikat], ['fortschritt', fortschritt], ['profil', profil], ['fehlerheft', fehlerheft], ['wiederholen', wiederholen], ['mix', mix],
   ['admin', admin], ['diktat', diktat], ['detektiv', detektiv], ['stolpersteine', stolpersteine],
