@@ -33,6 +33,10 @@ export async function ladeLektion(id) {
   l.lesen.forEach((t, i) => { t.id ||= `${l.id}:lesen${i}`; tag(t.aufgaben, 'lesen', t.titel); });
   l.hoeren.forEach((t, i) => { t.id ||= `${l.id}:hoeren${i}`; tag(t.aufgaben, 'hoeren', t.titel); });
   l.sprechen.forEach((t, i) => { t.id ||= `${l.id}:sprechen${i}`; });
+  // Kursbuch-Teile A/B/C und Lektionstest
+  const ART = { lesen: 'lesen', hoeren: 'hoeren', grammatik: 'grammatik', wortschatz: 'wortschatz', sprechen: 'sprechen', schreiben: 'schreiben' };
+  (l.kursbuch?.teile || []).forEach((T) => T.aufgaben.forEach((a) => { tag(a.uebungen, ART[a.art] || 'grammatik', `Teil ${T.id}: ${a.titel}`); a.uebungen.forEach((ex) => { ex.deutsch = true; }); }));
+  (l.kursbuch?.test?.teile || []).forEach((t) => t.abschnitte.forEach((a, ai) => (a.uebungen || []).forEach((ex, i) => { ex.id ||= `${l.id}:kbtest:${t.id}:${ai}:${i}`; ex.bereich ||= ART[t.id] || 'grammatik'; ex.thema ||= t.titel; ex.lektion = l.id; })));
   (l.abschlusstest || []).forEach((ex, i) => { ex.id ||= `${l.id}:test:${i}`; ex.lektion = l.id; ex.thema ||= ex.bereich; });
   cache.set(id, l);
   return l;

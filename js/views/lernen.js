@@ -4,6 +4,7 @@ import { ladeIndex, ladeLektion, lektionInfo, niveauInfo } from '../content.js';
 import { runExercises, BEREICHE, recorderWidget, satzGrafik } from '../exercise.js';
 import { speak, speakDialog, stopSpeak, resetRollen } from '../audio.js';
 import { vokabelUebungen } from '../gen.js';
+import { kursbuchBereich } from './kursbuch.js';
 
 export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
 export const niveauTabs = (aktiv, basis) => ladeIndex().then((idx) => h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Niveau wählen' }, idx.niveaus.map((n) =>
@@ -12,7 +13,7 @@ export const fehlt = (text) => h('div', { class: 'karte-box todo' }, h('strong',
 
 export async function lernen(seite, p) {
   const idx = await ladeIndex(); const nid = p.niveau || store.s.profile.niveau || 'A1'; const n = niveauInfo(nid) || idx.niveaus[0];
-  seite.append(h('h1', {}, 'Deutsch lernen'), h('p', {}, 'Wähle dein Niveau und dann eine Lektion. Jede Lektion hat sechs Blöcke und einen Abschlusstest.'), await niveauTabs(n.id, (x) => `#/lernen/${x}`),
+  seite.append(h('h1', {}, 'Deutsch lernen'), h('p', {}, 'Wähle dein Niveau und dann eine Lektion. Jede Lektion ist wie im Kursbuch in die Teile A, B und C gegliedert und endet mit einem Lektionstest.'), await niveauTabs(n.id, (x) => `#/lernen/${x}`),
     h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`));
   if (!n.lektionen.length) seite.append(fehlt(`Für ${n.id} gibt es noch keine Lektionen. Sobald Material geliefert wird, erscheinen sie hier automatisch (nur neue Datendateien, kein Code).`));
   seite.append(h('div', { class: 'gitter' }, n.lektionen.map((l) => {
@@ -23,6 +24,7 @@ export async function lernen(seite, p) {
   })));
 }
 
+export const lektionLaden = (seite, id) => hole(seite, id);
 async function hole(seite, id) {
   const l = await ladeLektion(id);
   if (!l) { seite.append(h('h1', {}, lektionInfo(id)?.titel || 'Lektion'), fehlt('Diese Lektion hat noch kein Material.'), h('a', { class: 'btn', href: '#/lernen' }, 'Zurück')); return null; }
@@ -34,8 +36,9 @@ export async function lektion(seite, p) {
   const n = niveauInfo(l.niveau), st = store.s.lektionen[l.id];
   seite.append(kruemel(['Deutsch lernen', '#/lernen'], [l.niveau, `#/lernen/${l.niveau}`], [`Lektion ${l.nummer}`]),
     h('h1', {}, h('span', { class: 'badge', style: { '--nf': n.farbe } }, `${n.symbol} ${l.niveau}`), ` Lektion ${l.nummer}: ${l.titel}`));
-  if (l.story) seite.append(h('aside', { class: 'karte-box story' }, h('h2', {}, `📖 ${l.story.kapitel}`), h('p', {}, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.')));
-  seite.append(h('h2', {}, 'Die sechs Blöcke'), h('div', { class: 'gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
+  if (l.story) seite.append(h('aside', { class: 'karte-box story' }, h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.')));
+  const kbb = kursbuchBereich(l); if (kbb) seite.append(kbb);
+  seite.append(h('h2', {}, kbb ? 'Training nach Fertigkeiten' : 'Die sechs Blöcke'), h('div', { class: 'gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
     const q = st?.bereiche[b]?.best || 0;
     return h('a', { class: 'kachel', href: `#/lektion/${l.id}/${b}`, style: { '--nf': n.farbe } }, h('span', { class: 'icon', 'aria-hidden': 'true' }, icon), h('h3', {}, name), h('p', { class: 'klein' }, inhaltInfo(l, b)), bar(q, name), h('p', { class: 'klein' }, q >= 0.8 ? '✔ geschafft' : q > 0 ? `${pct(q)} %` : 'offen'));
   })));
@@ -167,7 +170,7 @@ export function vokabelKarte(w) {
     w.beispiel ? h('div', { class: 'v-beispiel', lang: 'de' }, h('button', { type: 'button', class: 'chip', 'aria-label': 'Beispielsatz vorlesen', onclick: () => speak(w.beispiel) }, '🔊'), ' ', w.beispiel) : null);
 }
 
-function lesetext(t) {
+export function lesetext(t) {
   const keys = Object.keys(t.hilfen || {}).sort((a, b) => b.length - a.length);
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const re = keys.length ? new RegExp(`(${keys.map(esc).join('|')})`, 'g') : null;

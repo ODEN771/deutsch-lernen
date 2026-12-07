@@ -56,9 +56,9 @@ export function renderExercise(ex) {
   const el = h('div', { class: 'uebung' });
   const kopf = h('div', { class: 'uebung-typ' }, TYPNAMEN[ex.typ] || ex.typ);
   el.append(kopf);
-  if (ex.anweisung) el.append(h('p', { class: 'anweisung' }, ex.anweisung));
+  if (ex.anweisung) el.append(h('p', { class: 'anweisung', lang: ex.deutsch ? 'de' : null }, ex.anweisung));
   if (ex.vorlesen) el.append(btn('🔊 Anhören', () => speak(ex.vorlesen), 'sek'));
-  const frage = (t) => t && el.append(h('p', { class: 'frage' }, t, ex.frageAr ? [' ', ar(ex.frageAr, 'gross')] : null));
+  const frage = (t) => t && el.append(h('p', { class: 'frage', lang: ex.deutsch && (t === ex.frage || t === ex.aufgabe) ? 'de' : null }, t, ex.frageAr ? [' ', ar(ex.frageAr, 'gross')] : null));
   let antwort = () => null, sperren = () => {}, zeige = () => {};
   const optText = (o) => (ex.optionenAr ? ar(o) : o);
 
@@ -150,7 +150,7 @@ export function satzGrafik(ex) {
   return h('div', { class: 'satzgrafik' }, ws.map((w, i) => h('span', { class: 'sg-wort' + (w === ex.verb || (ex.verb2 && w === ex.verb2) ? ' sg-verb' : '') }, h('small', {}, w === ex.verb ? `Verb · Pos. ${i + 1}` : (ex.verb2 && w === ex.verb2 ? 'Verb · Satzende' : `${i + 1}`)), w)));
 }
 
-function feedback(ex, r, gegeben) {
+export function feedback(ex, r, gegeben) {
   const kopf = { richtig: ['✔', 'Richtig!'], fast: ['≈', 'Fast richtig'], falsch: ['✘', 'Leider falsch'], selbst: ['ℹ', 'Musterlösung + Selbstkontrolle'] }[r.status];
   const box = h('div', { class: 'feedback fb-' + r.status, role: 'status', 'aria-live': 'polite' }, h('h3', {}, h('span', { 'aria-hidden': 'true' }, kopf[0] + ' '), kopf[1]));
   if (r.status === 'selbst') {
@@ -178,7 +178,7 @@ export function runExercises(root, opts) {
     const ex = liste[i]; const ui = renderExercise(ex);
     const fertigAnteil = i / liste.length;
     const kopf = h('div', { class: 'lauf-kopf' },
-      h('div', { class: 'lauf-titel' }, h('strong', {}, opts.titel), h('span', {}, `Aufgabe ${i + 1} von ${liste.length}`)),
+      h('div', { class: 'lauf-titel' }, h('strong', { lang: opts.titelDe ? 'de' : null }, opts.titel), h('span', {}, `Aufgabe ${i + 1} von ${liste.length}`)),
       opts.boss ? bossLeiste(erg, liste.length) : bar(fertigAnteil, 'Fortschritt der Übung'));
     const fb = h('div', {});
     const pruefen = btn(offen(ex) ? 'Musterlösung zeigen' : 'Antwort überprüfen', () => {
