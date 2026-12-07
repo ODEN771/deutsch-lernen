@@ -9,6 +9,7 @@ import { runExercises } from '../exercise.js';
 import { runPruefung } from '../pruefung.js';
 import { steuerung } from '../steuerung.js';
 import { kruemel, fehlt } from './lernen.js';
+import { auth } from '../auth.js';
 
 // Erklärungssprache: Arabisch in der arabischen Version, sonst Englisch
 const KS = sprache === 'ar' ? 'ar' : 'en';
@@ -38,11 +39,16 @@ const alleLektionen = () => kurs.module.flatMap((m) => m.lektionen.map((l) => ({
 const stand = (id) => (store.s.grundlagen ||= {})[id] || null;
 const bestanden = (id) => (stand(id)?.best || 0) >= 0.8;
 // Kostenlos: Module mit kostenlos=true. Premium: alles andere (Freischaltung über das Profil-Flag, bis es eine Bezahlung gibt)
-const premium = () => !!store.s.profile.premium;
+const premium = () => !!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast;
 const frei = (m) => !!m.kostenlos || premium();
 const badge = (m) => (m.kostenlos ? h('span', { class: 'gl-gratis' }, 'Kostenlos') : h('span', { class: 'gl-premium' }, '🔒 Premium'));
-const premiumSchalter = () => h('p', { class: 'klein gl-besitzer' }, premium() ? 'Premium ist auf diesem Gerät freigeschaltet. ' : 'Premium-Lektionen sind gesperrt. ',
-  h('button', { type: 'button', class: 'linkknopf', onclick: () => { if (premium() || confirm('Premium auf diesem Gerät freischalten? (Nur für den Besitzer – eine Bezahlung gibt es noch nicht.)')) { store.s.profile.premium = !premium(); store.save(); location.reload(); } } }, premium() ? 'Wieder sperren' : 'Als Besitzer freischalten'));
+// Premium kommt aus der Datenbank (Firebase, Sammlung „premium“) und wird beim Anmelden geladen
+const premiumSchalter = () => {
+  const k = auth.aktuell();
+  if (premium()) return h('p', { class: 'klein gl-besitzer' }, '✔ Premium ist für dein Konto freigeschaltet.');
+  if (!k || k.gast) return h('p', { class: 'klein gl-besitzer' }, 'Premium gibt es nur mit einem Konto. ', h('a', { href: '#/registrieren' }, 'Konto erstellen'));
+  return h('p', { class: 'klein gl-besitzer' }, 'Premium ist für dein Konto noch nicht freigeschaltet.');
+};
 
 // Langsam-Modus für alle Tonknöpfe
 let langsam = false;

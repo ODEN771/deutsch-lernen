@@ -1,37 +1,13 @@
-// Konten und Anmeldung. Diese Seite hat keinen Server: Konten liegen im Browser dieses Geräts.
-// Jedes Konto hat seinen eigenen Lernstand. Das Passwort wird nur als gesalzener PBKDF2-Hash gespeichert.
-// Später austauschbar: Wer einen Server hat, ersetzt die Funktionen unten durch API-Aufrufe.
+// Konten und Anmeldung über Firebase: Konto in Firebase Authentication, Lernstand in Firestore (Sammlung „nutzer“).
+// Der Lernstand liegt zusätzlich im Browser (schnell, funktioniert offline) und wird im Hintergrund abgeglichen.
+// Gäste lernen nur lokal auf diesem Gerät.
 import { store, LocalAdapter } from './storage.js';
+import { verbinden, holeStand, speichereStand, loescheStand, istPremium } from './cloud.js';
 
-const KONTEN = 'deutschlernen.konten', SITZUNG = 'deutschlernen.sitzung', ALT = 'deutschlernen.v1', PRE = 'deutschlernen.v1.u.';
-const lies = () => { try { return JSON.parse(localStorage.getItem(KONTEN)) || {}; } catch { return {}; } };
-const schreib = (k) => localStorage.setItem(KONTEN, JSON.stringify(k));
-const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
-const zufall = (n) => hex(crypto.getRandomValues(new Uint8Array(n)));
+const SITZUNG = 'deutschlernen.sitzung', PRE = 'deutschlernen.v1.u.', KONTEN_ALT = 'deutschlernen.konten', ALT = 'deutschlernen.v1';
 const norm = (mail) => String(mail || '').trim().toLowerCase();
+const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
 
-async function hash(passwort, salz) {
-  const enc = new TextEncoder();
-  if (crypto.subtle) {
-    const key = await crypto.subtle.importKey('raw', enc.encode(passwort), 'PBKDF2', false, ['deriveBits']);
-    return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: enc.encode(salz), iterations: 120000, hash: 'SHA-256' }, key, 256));
-  }
-  // Nur ohne HTTPS (sehr alte Umgebung): einfache Ersatzfunktion, damit die Anmeldung trotzdem läuft.
-  let a = 2166136261, b = 16777619;
-  for (let r = 0; r < 2000; r++) for (const c of salz + passwort + r) { a = Math.imul(a ^ c.charCodeAt(0), 16777619) >>> 0; b = Math.imul(b + a, 2246822519) >>> 0; }
-  return 'x' + a.toString(16) + b.toString(16);
-}
-const adapterFuer = (id) => ({
-  load() { try { return JSON.parse(localStorage.getItem(PRE + id)); } catch { return null; } },
-  save(s) { try { localStorage.setItem(PRE + id, JSON.stringify(s)); } catch (e) { console.warn('Speichern fehlgeschlagen', e); } },
-});
-function sitzungId() { return sessionStorage.getItem(SITZUNG) || localStorage.getItem(SITZUNG); }
-function setzeSitzung(id, merken) {
-  sessionStorage.removeItem(SITZUNG); localStorage.removeItem(SITZUNG);
-  if (id) (merken ? localStorage : sessionStorage).setItem(SITZUNG, id);
-  store.useAdapter(id && id !== 'gast' ? adapterFuer(id) : LocalAdapter);
-  window.dispatchEvent(new CustomEvent('konto'));
-}
 export class AuthFehler extends Error { constructor(feld, text) { super(text); this.feld = feld; } }
 export const mailOk = (m) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(norm(m));
 // 0–4: Länge, Groß/Klein, Ziffer, Sonderzeichen
@@ -41,52 +17,182 @@ export function staerke(pw) {
   return pw.length < 8 ? Math.min(n, 1) : n;
 }
 
+// ---- Sitzung (dieses Gerät) ----
+function sitzung() {
+  const v = sessionStorage.getItem(SITZUNG) || localStorage.getItem(SITZUNG);
+  if (!v) return null; if (v === 'gast') return 'gast';
+  try { const o = JSON.parse(v); return o && typeof o === 'object' && o.uid ? o : null; } catch { return null; }
+}
+function setzeSitzung(s, merken = true) {
+  sessionStorage.removeItem(SITZUNG); localStorage.removeItem(SITZUNG);
+  if (s) (merken ? localStorage : sessionStorage).setItem(SITZUNG, s === 'gast' ? 'gast' : JSON.stringify(s));
+  store.useAdapter(s && s !== 'gast' ? cloudAdapter(s) : LocalAdapter);
+  window.dispatchEvent(new CustomEvent('konto'));
+}
+
+// ---- Speicher: lokal sofort, Datenbank verzögert (spart Schreibzugriffe) ----
+const lokal = (uid) => ({
+  load() { try { return JSON.parse(localStorage.getItem(PRE + uid)); } catch { return null; } },
+  save(s) { try { localStorage.setItem(PRE + uid, JSON.stringify(s)); } catch (e) { console.warn('Speichern fehlgeschlagen', e); } },
+});
+let ausstehend = null, timer = null;
+async function hochladen() {
+  clearTimeout(timer); timer = null;
+  const a = ausstehend; ausstehend = null; if (!a) return;
+  try { await speichereStand(a.uid, a.name, a.stand); }
+  catch (e) { console.warn('Abgleich mit der Datenbank später', e?.code || e); ausstehend ||= a; timer = setTimeout(hochladen, 60000); }
+}
+function cloudAdapter(s) {
+  const l = lokal(s.uid);
+  return {
+    load: () => l.load(),
+    save(stand) {
+      stand._gespeichert = Date.now(); l.save(stand);
+      ausstehend = { uid: s.uid, name: s.name, stand };
+      if (!timer) timer = setTimeout(hochladen, 20000);
+    },
+  };
+}
+// Beim Verlassen der Seite sofort hochladen
+addEventListener('pagehide', () => { if (ausstehend) hochladen(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && ausstehend) hochladen(); });
+
+// Stand aus der Datenbank holen: der neuere Stand gewinnt; Premium aus der Datenbank übernehmen
+async function abgleich(s, { neuZeichnen = true } = {}) {
+  const l = lokal(s.uid), hier = l.load();
+  const [dort, premium] = await Promise.all([holeStand(s.uid), istPremium(s.uid)]);
+  let geaendert = false;
+  if (dort?.stand && (!hier || (dort.stand._gespeichert || 0) > (hier._gespeichert || 0))) { l.save(dort.stand); geaendert = true; }
+  else if (hier && (!dort || (hier._gespeichert || 0) > (dort.stand?._gespeichert || 0))) { ausstehend = { uid: s.uid, name: s.name, stand: hier }; hochladen(); }
+  store.useAdapter(cloudAdapter(s));
+  if (!!store.s.profile.premium !== premium) { store.s.profile.premium = premium; store.save(); geaendert = true; }
+  if (geaendert && neuZeichnen) window.dispatchEvent(new CustomEvent('konto'));
+}
+
+// Firebase-Fehler in verständliche Meldungen übersetzen
+function fehler(e) {
+  const c = e?.code || '';
+  if (c === 'auth/email-already-in-use') return new AuthFehler('email', 'Für diese E-Mail-Adresse gibt es schon ein Konto. Melde dich an.');
+  if (c === 'auth/invalid-email') return new AuthFehler('email', 'Bitte gib eine gültige E-Mail-Adresse ein.');
+  if (c === 'auth/weak-password') return new AuthFehler('passwort', 'Das Passwort ist zu schwach. Nimm mindestens 8 Zeichen.');
+  if (c === 'auth/too-many-requests') return new AuthFehler('passwort', 'Zu viele Versuche. Bitte warte ein paar Minuten.');
+  if (c === 'auth/network-request-failed') return new AuthFehler('passwort', 'Keine Internetverbindung. Bitte versuch es noch einmal.');
+  if (['auth/invalid-credential', 'auth/wrong-password', 'auth/user-not-found', 'auth/invalid-login-credentials'].includes(c)) return new AuthFehler('passwort', 'E-Mail-Adresse oder Passwort stimmt nicht.');
+  if (c === 'auth/requires-recent-login') return new AuthFehler('passwort', 'Bitte melde dich neu an und versuch es dann noch einmal.');
+  if (e instanceof AuthFehler) return e;
+  if (/Failed to fetch|import|NetworkError/i.test(String(e?.message || e))) return new AuthFehler('passwort', 'Keine Verbindung zum Server. Prüfe dein Internet und versuch es noch einmal.');
+  console.error(e); return new AuthFehler('passwort', 'Das hat nicht geklappt. Bitte versuch es noch einmal.');
+}
+async function fb(merken) {
+  const v = await verbinden();
+  if (merken != null) await v.A.setPersistence(v.auth, merken ? v.A.browserLocalPersistence : v.A.browserSessionPersistence);
+  return v;
+}
+const sitzungAus = (u, name) => ({ uid: u.uid, name: name || u.displayName || norm(u.email).split('@')[0], email: u.email, erstellt: u.metadata?.creationTime ? new Date(u.metadata.creationTime).toISOString() : new Date().toISOString() });
+
+// Alte, nur lokal gespeicherte Konten (vor Firebase): Lernstand beim ersten Anmelden übernehmen
+const kontenAlt = () => { try { return JSON.parse(localStorage.getItem(KONTEN_ALT)) || {}; } catch { return {}; } };
+async function hashAlt(passwort, salz) {
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey('raw', enc.encode(passwort), 'PBKDF2', false, ['deriveBits']);
+  return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: enc.encode(salz), iterations: 120000, hash: 'SHA-256' }, key, 256));
+}
+
 export const auth = {
-  start() { const id = sitzungId(); if (id && id !== 'gast' && !lies()[id]) { setzeSitzung(null); return; } store.useAdapter(id && id !== 'gast' ? adapterFuer(id) : LocalAdapter); },
-  aktuell() { const id = sitzungId(); if (!id) return null; if (id === 'gast') return { id, gast: true, name: 'Gast' }; const k = lies()[id]; return k ? { id, name: k.name, email: k.email, erstellt: k.erstellt } : null; },
-  anzahl() { return Object.keys(lies()).length; },
+  start() {
+    const s = sitzung();
+    store.useAdapter(s && s !== 'gast' ? cloudAdapter(s) : LocalAdapter);
+    if (s && s !== 'gast') {
+      // im Hintergrund: Anmeldung prüfen und Lernstand abgleichen
+      verbinden().then(async (v) => {
+        const u = await v.bereit;
+        if (!u || u.uid !== s.uid) { setzeSitzung(null); return; } // abgemeldet oder Konto gelöscht
+        await abgleich(s);
+      }).catch((e) => console.warn('Datenbank gerade nicht erreichbar – Lernstand bleibt auf diesem Gerät', e?.code || e?.message || e));
+    }
+  },
+  aktuell() {
+    const s = sitzung(); if (!s) return null;
+    if (s === 'gast') return { id: 'gast', gast: true, name: 'Gast' };
+    return { id: s.uid, name: s.name, email: s.email, erstellt: s.erstellt };
+  },
+  anzahl() { return 1; },
   async registrieren({ name, email, passwort, merken = true }) {
     name = String(name || '').trim(); email = norm(email);
     if (name.length < 2) throw new AuthFehler('name', 'Bitte gib deinen Namen ein (mindestens 2 Zeichen).');
     if (!mailOk(email)) throw new AuthFehler('email', 'Bitte gib eine gültige E-Mail-Adresse ein.');
     if (passwort.length < 8) throw new AuthFehler('passwort', 'Das Passwort braucht mindestens 8 Zeichen.');
-    const k = lies();
-    if (Object.values(k).some((x) => x.email === email)) throw new AuthFehler('email', 'Für diese E-Mail-Adresse gibt es auf diesem Gerät schon ein Konto.');
-    const id = zufall(8), salz = zufall(16);
-    k[id] = { name, email, salz, hash: await hash(passwort, salz), erstellt: new Date().toISOString() };
-    // Bisheriger Lernstand (Gast oder alte Version) geht an das erste Konto über.
-    let uebernommen = false;
+    let u;
+    try {
+      const v = await fb(merken);
+      u = (await v.A.createUserWithEmailAndPassword(v.auth, email, passwort)).user;
+      await v.A.updateProfile(u, { displayName: name });
+    } catch (e) { throw fehler(e); }
+    // Bisheriger Lernstand (Gast) geht an das neue Konto über
     const alt = LocalAdapter.load();
-    if (alt && (alt.xp > 0 || Object.keys(alt.lektionen || {}).length)) { adapterFuer(id).save(alt); localStorage.removeItem(ALT); uebernommen = true; }
-    schreib(k); setzeSitzung(id, merken);
+    const uebernommen = !!(alt && (alt.xp > 0 || Object.keys(alt.lektionen || {}).length || Object.keys(alt.grundlagen || {}).length));
+    const s = sitzungAus(u, name);
+    if (uebernommen) lokal(s.uid).save(alt);
+    setzeSitzung(s, merken);
     if (!store.s.profile.name) store.s.profile.name = name.split(/\s+/)[0];
-    store.save();
+    store.s.profile.premium = false;
+    store.save(); await hochladen();
     return { uebernommen };
   },
   async anmelden(email, passwort, merken = true) {
     email = norm(email);
-    const e = Object.entries(lies()).find(([, x]) => x.email === email);
-    // gleiche Meldung für beide Fälle: verrät nicht, welche Adressen ein Konto haben
-    if (!e || (await hash(passwort, e[1].salz)) !== e[1].hash) throw new AuthFehler('passwort', 'E-Mail-Adresse oder Passwort stimmt nicht.');
-    setzeSitzung(e[0], merken);
+    let u;
+    try {
+      const v = await fb(merken);
+      try { u = (await v.A.signInWithEmailAndPassword(v.auth, email, passwort)).user; }
+      catch (e) {
+        // Altes lokales Konto mit diesem Passwort? Dann jetzt in Firebase anlegen und den Lernstand mitnehmen.
+        const alt = Object.entries(kontenAlt()).find(([, x]) => x.email === email);
+        if (!alt || !crypto.subtle || (await hashAlt(passwort, alt[1].salz)) !== alt[1].hash) throw e;
+        u = (await v.A.createUserWithEmailAndPassword(v.auth, email, passwort)).user;
+        await v.A.updateProfile(u, { displayName: alt[1].name });
+        const stand = (() => { try { return JSON.parse(localStorage.getItem(PRE + alt[0])); } catch { return null; } })();
+        if (stand) lokal(u.uid).save(stand);
+      }
+    } catch (e) { throw fehler(e); }
+    const s = sitzungAus(u);
+    setzeSitzung(s, merken);
+    try { await abgleich(s, { neuZeichnen: false }); } catch (e) { console.warn('Abgleich später', e?.code || e); }
+    window.dispatchEvent(new CustomEvent('konto'));
   },
   alsGast() { setzeSitzung('gast', false); },
-  abmelden() { setzeSitzung(null); },
+  abmelden() {
+    if (ausstehend) hochladen();
+    verbinden().then((v) => v.A.signOut(v.auth)).catch(() => {});
+    setzeSitzung(null);
+  },
+  async passwortVergessen(email) {
+    email = norm(email);
+    if (!mailOk(email)) throw new AuthFehler('email', 'Bitte gib zuerst deine E-Mail-Adresse ein.');
+    try { const v = await fb(); v.auth.languageCode = 'de'; await v.A.sendPasswordResetEmail(v.auth, email); }
+    catch (e) { if (e?.code !== 'auth/user-not-found') throw fehler(e); }
+  },
   async passwortAendern(alt, neu) {
-    const id = sitzungId(), k = lies(), x = k[id]; if (!x) throw new AuthFehler('alt', 'Nicht angemeldet.');
-    if ((await hash(alt, x.salz)) !== x.hash) throw new AuthFehler('alt', 'Das aktuelle Passwort stimmt nicht.');
     if (neu.length < 8) throw new AuthFehler('neu', 'Das neue Passwort braucht mindestens 8 Zeichen.');
-    x.salz = zufall(16); x.hash = await hash(neu, x.salz); schreib(k);
+    try {
+      const v = await fb(); const u = await v.bereit && v.auth.currentUser;
+      if (!u) throw new AuthFehler('alt', 'Bitte melde dich neu an.');
+      await v.A.reauthenticateWithCredential(u, v.A.EmailAuthProvider.credential(u.email, alt));
+      await v.A.updatePassword(u, neu);
+    } catch (e) { const f = fehler(e); if (['auth/invalid-credential', 'auth/wrong-password'].includes(e?.code)) throw new AuthFehler('alt', 'Das aktuelle Passwort stimmt nicht.'); throw f; }
   },
   async kontoLoeschen(passwort) {
-    const id = sitzungId(), k = lies(), x = k[id]; if (!x) return;
-    if ((await hash(passwort, x.salz)) !== x.hash) throw new AuthFehler('passwort', 'Das Passwort stimmt nicht.');
-    delete k[id]; schreib(k); localStorage.removeItem(PRE + id); setzeSitzung(null);
-  },
-  // „Passwort vergessen“: ohne Server gibt es keine E-Mail zum Zurücksetzen. Das Konto kann nur vom Gerät entfernt werden.
-  entfernen(email) {
-    email = norm(email); const k = lies(), e = Object.entries(k).find(([, x]) => x.email === email);
-    if (!e) return false;
-    delete k[e[0]]; schreib(k); localStorage.removeItem(PRE + e[0]); return true;
+    const s = sitzung(); if (!s || s === 'gast') return;
+    try {
+      const v = await fb(); const u = await v.bereit && v.auth.currentUser;
+      if (!u) throw new AuthFehler('passwort', 'Bitte melde dich neu an.');
+      await v.A.reauthenticateWithCredential(u, v.A.EmailAuthProvider.credential(u.email, passwort));
+      ausstehend = null; clearTimeout(timer); timer = null;
+      await loescheStand(u.uid);
+      await v.A.deleteUser(u);
+    } catch (e) { if (['auth/invalid-credential', 'auth/wrong-password'].includes(e?.code)) throw new AuthFehler('passwort', 'Das Passwort stimmt nicht.'); throw fehler(e); }
+    localStorage.removeItem(PRE + s.uid); setzeSitzung(null);
   },
 };
+// alte Aufrufe ohne Server (nicht mehr nötig)
+export const ALTER_SPEICHER = ALT;

@@ -66,7 +66,7 @@ export async function landing(seite) {
       h('div', { class: 'lp-schritte' }, [['1', 'Konto erstellen', 'Name, E-Mail-Adresse, Passwort – in einer Minute erledigt.'], ['2', 'Niveau finden', 'Der Einstufungstest zeigt dir, bei welcher Lektion du am besten einsteigst.'], ['3', 'Täglich zehn Minuten', 'Setz dir ein Tagesziel. Die Startseite zeigt dir fällige Wörter und deine nächste Lektion.']].map(([n, t, x]) => h('div', { class: 'lp-schritt' }, h('span', { class: 'lp-nr', 'aria-hidden': 'true' }, n), h('h3', {}, t), h('p', {}, x))))),
     h('section', { class: 'lp-schluss' }, h('div', { class: 'lp-muster', 'aria-hidden': 'true', html: MUSTER }), h('h2', {}, 'Dein nächster Satz auf Deutsch beginnt heute.'), h('p', {}, ar('ابدأ اليوم – عشر دقائق تكفي.')),
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: '#/registrieren' }, 'Konto erstellen'), h('a', { class: 'btn sek gross', href: '#/anmelden' }, 'Anmelden'))),
-    h('footer', { class: 'lp-fuss' }, logo(), h('p', {}, 'Konto und Lernfortschritt werden im Browser dieses Geräts gespeichert.'), h('button', { type: 'button', class: 'lp-text', onclick: () => { auth.alsGast(); location.hash = '#/'; } }, 'Ohne Konto ausprobieren')));
+    h('footer', { class: 'lp-fuss' }, logo(), h('p', {}, 'Mit Konto wird dein Lernstand sicher online gespeichert. Ohne Konto bleibt er nur auf diesem Gerät.'), h('button', { type: 'button', class: 'lp-text', onclick: () => { auth.alsGast(); location.hash = '#/'; } }, 'Ohne Konto ausprobieren')));
 }
 
 // ---------- Anmelden / Registrieren ----------
@@ -88,7 +88,7 @@ function rahmen(seite, titel, unter, inhalt) {
       h('blockquote', {}, h('p', {}, '„Mit jeder neu gelernten Sprache erwirbst du eine neue Seele.“'), h('footer', {}, 'Sprichwort')),
       h('ul', {}, ['Eigener Lernstand für jedes Konto', 'Fortschritt, Lernserie und Fehlerheft bleiben erhalten', 'Von A1 bis C1 in einer durchgehenden Geschichte'].map((x) => h('li', {}, x)))),
     h('div', { class: 'auth-seite' }, h('div', { class: 'auth-mobil' }, logo()), h('div', { class: 'auth-karte' }, h('h1', {}, titel), h('p', { class: 'auth-unter' }, unter), inhalt),
-      h('p', { class: 'auth-hinweis' }, 'Diese Plattform hat keinen Server: Dein Konto wird nur im Browser dieses Geräts gespeichert und schützt deinen Lernstand vor anderen, die dasselbe Gerät nutzen.')));
+      h('p', { class: 'auth-hinweis' }, 'Dein Konto und dein Lernstand werden sicher gespeichert und sind auf allen deinen Geräten verfügbar.')));
 }
 const nachAnmeldung = (q) => { location.hash = '#/' + (q.weiter && !/^(anmelden|registrieren)/.test(q.weiter) ? q.weiter : ''); };
 
@@ -97,8 +97,8 @@ export async function anmelden(seite, p, q) {
   const pw = feld('passwort', 'Passwort', { type: 'password', autocomplete: 'current-password' });
   const merken = h('input', { type: 'checkbox', id: 'merken', checked: true });
   const senden = h('button', { class: 'btn gross auth-senden', type: 'submit' }, 'Anmelden');
-  const vergessen = h('div', { class: 'auth-vergessen', hidden: true }, h('p', {}, 'Ohne Server gibt es keine E-Mail zum Zurücksetzen. Du kannst das Konto von diesem Gerät entfernen und neu anlegen – der Lernstand dieses Kontos geht dabei verloren.'),
-    h('button', { type: 'button', class: 'btn gefahr', onclick: () => { const m = mail.eingabe.value; if (!m) return mail.zeige('Gib zuerst die E-Mail-Adresse des Kontos ein.'); if (confirm(`Konto „${m}“ mit seinem ganzen Lernstand von diesem Gerät entfernen? Das kann man nicht rückgängig machen.`)) toast(auth.entfernen(m) ? 'Konto entfernt. Du kannst es neu anlegen.' : 'Zu dieser Adresse gibt es hier kein Konto.'); } }, 'Konto von diesem Gerät entfernen'));
+  const vergessen = h('div', { class: 'auth-vergessen', hidden: true }, h('p', {}, 'Wir schicken dir eine E-Mail mit einem Link, mit dem du ein neues Passwort festlegst.'),
+    h('button', { type: 'button', class: 'btn sek', onclick: async (e) => { const b = e.currentTarget; mail.zeige(); b.disabled = true; try { await auth.passwortVergessen(mail.eingabe.value); toast('E-Mail gesendet. Schau auch im Spam-Ordner nach.'); } catch (x) { mail.zeige(x.message); } b.disabled = false; } }, 'Link zum Zurücksetzen senden'));
   const form = h('form', { class: 'auth-form', novalidate: true, onsubmit: async (e) => {
     e.preventDefault(); mail.zeige(); pw.zeige(); senden.disabled = true;
     try { await auth.anmelden(mail.eingabe.value, pw.eingabe.value, merken.checked); nachAnmeldung(q); }
@@ -109,7 +109,7 @@ export async function anmelden(seite, p, q) {
     vergessen, senden,
     h('p', { class: 'auth-wechsel' }, 'Noch kein Konto? ', h('a', { href: '#/registrieren' + (q.weiter ? '?weiter=' + encodeURIComponent(q.weiter) : '') }, 'Jetzt erstellen')),
     h('p', { class: 'auth-wechsel' }, h('a', { href: '#/' }, '← Zur Startseite')));
-  rahmen(seite, 'Willkommen zurück', auth.anzahl() ? 'Melde dich an und lerne dort weiter, wo du aufgehört hast.' : 'Auf diesem Gerät gibt es noch kein Konto – erstelle zuerst eins.', form);
+  rahmen(seite, 'Willkommen zurück', 'Melde dich an und lerne dort weiter, wo du aufgehört hast – auf jedem Gerät.', form);
   setTimeout(() => mail.eingabe.focus(), 0);
 }
 
