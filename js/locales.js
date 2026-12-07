@@ -2,6 +2,16 @@
 // {} = beliebiger Text, {n} = Zahl; in der Übersetzung {1}, {2} … = 1., 2. Platzhalter.
 // Neue Sprache: eine weitere Spalte ergänzen und in i18n.js eintragen.
 export const UI = [
+  ['Erste Module kostenlos', 'الوحدات الأولى مجانية', 'First modules free'],
+  ['Kostenlos starten', 'ابدأ مجانًا', 'Start for free'],
+  ['Premium', 'بريميوم', 'Premium'],
+  ['Premium ist auf diesem Gerät freigeschaltet.', 'بريميوم مفعّل على هذا الجهاز.', 'Premium is unlocked on this device.'],
+  ['Premium-Lektionen sind gesperrt.', 'دروس بريميوم مقفلة.', 'Premium lessons are locked.'],
+  ['Wieder sperren', 'اقفل مرة أخرى', 'Lock again'],
+  ['Als Besitzer freischalten', 'افتح كمالك للموقع', 'Unlock as owner'],
+  ['Premium auf diesem Gerät freischalten? (Nur für den Besitzer – eine Bezahlung gibt es noch nicht.)', 'فتح بريميوم على هذا الجهاز؟ (لمالك الموقع فقط – لا يوجد دفع بعد.)', 'Unlock Premium on this device? (Owner only – there is no payment yet.)'],
+  ['Diese Lektion gehört zum Premium-Bereich. Kostenlos sind die Module Alphabet, Zahlen, Aussprache und Erste Wörter.', 'هذا الدرس من قسم بريميوم. الوحدات المجانية هي: الأبجدية والأرقام والنطق والكلمات الأولى.', 'This lesson is part of Premium. The free modules are: alphabet, numbers, pronunciation and first words.'],
+  ['Abschlusstest (Premium)', 'الاختبار النهائي (بريميوم)', 'Final assessment (Premium)'],
   // ---- Grundkurs ----
   ['Grundkurs', 'الدورة الأساسية', 'Fundamentals course'],
   ['Grundkurs (kostenlos)', 'الدورة الأساسية (مجانية)', 'Fundamentals (free)'],

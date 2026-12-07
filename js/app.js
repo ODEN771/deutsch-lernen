@@ -22,7 +22,7 @@ import { landing, anmelden, registrieren } from './views/landing.js';
 import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN } from './i18n.js';
 
 const NAV = [
-  ['#/', '🏠', 'Startseite'], ['#/grundlagen', '🌱', 'Grundkurs (kostenlos)'], ['#/lernen', '🎓', 'Deutsch lernen'], ['#/bereich/grammatik', '🧩', 'Grammatik'], ['#/bereich/wortschatz', '📚', 'Wortschatz'],
+  ['#/', '🏠', 'Startseite'], ['#/grundlagen', '🌱', 'Grundkurs'], ['#/lernen', '🎓', 'Deutsch lernen'], ['#/bereich/grammatik', '🧩', 'Grammatik'], ['#/bereich/wortschatz', '📚', 'Wortschatz'],
   ['#/bereich/lesen', '📖', 'Lesen'], ['#/bereich/hoeren', '🎧', 'Hören'], ['#/bereich/schreiben', '✍️', 'Schreiben'], ['#/bereich/sprechen', '🗣️', 'Sprechen'],
   ['#/spiele', '🎮', 'Lernspiele'], ['#/tests', '📝', 'Prüfungen & Tests'], ['#/fortschritt', '📈', 'Mein Lernfortschritt'], ['#/profil', '👤', 'Mein Profil'],
 ];

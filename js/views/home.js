@@ -21,7 +21,7 @@ export async function home(seite) {
     h('p', { class: 'klein' }, motiv),
     h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: Object.values(s.grundlagen || {}).filter((x) => x.best >= 0.8).length < 24 && !s.profile.eingestuft ? '#/grundlagen' : '#/lernen' }, 'Jetzt Deutsch lernen'), !s.profile.eingestuft ? h('a', { class: 'btn sek gross', href: '#/einstufung' }, 'Einstufungstest machen') : null)));
 
-  seite.append(h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos'), h('h2', {}, '🌱 Grundkurs: Deutsch von null (A1)'),
+  seite.append(h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos starten'), h('h2', {}, '🌱 Grundkurs: Deutsch von null (A1)'),
     h('p', {}, 'Der erste Schritt für alle: Alphabet, Zahlen, Aussprache, erste Wörter, wichtige Sätze und Grundgrammatik – mit Ton, Karteikarten, Übungen und Mini-Tests.'),
     h('span', { class: 'btn' }, Object.keys(s.grundlagen || {}).length ? 'Grundkurs fortsetzen →' : 'Hier beginnen →')));
 

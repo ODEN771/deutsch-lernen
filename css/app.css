@@ -520,3 +520,9 @@ html[dir=rtl] .kb-buchstabe:not(.gross){left:auto;right:16px}
 .gl-lauf:empty{display:none}
 html[dir=rtl] .gl-zeile.rechts{text-align:start}
 @media (max-width:600px){.gl-detail{flex-direction:column;text-align:center}.gl-zeile{max-width:100%}.gl-rolle{display:none}.gl-karte-de{font-size:1.6rem}}
+.gl-premium{display:inline-block;background:#fff4dc;color:#8a5a00;border:1px solid #f1d38f;border-radius:999px;padding:.15rem .7rem;font-weight:700;font-size:.85rem;vertical-align:middle}
+.gl-modul h2 .gl-gratis,.gl-modul h2 .gl-premium{font-size:.75rem;font-family:inherit}
+.gl-kachel.gesperrt{opacity:.72}.gl-kachel.gesperrt .gl-nr{background:#b9a77a}
+.gl-sperre{text-align:center;max-width:620px;margin:2rem auto}
+.gl-besitzer{margin-top:1rem;opacity:.85}
+.linkknopf{background:none;border:0;padding:0;color:var(--akzent,#14532d);text-decoration:underline;cursor:pointer;font:inherit}

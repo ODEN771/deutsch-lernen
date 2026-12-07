@@ -36,6 +36,12 @@ async function laden() {
 const alleLektionen = () => kurs.module.flatMap((m) => m.lektionen.map((l) => ({ ...l, modul: m })));
 const stand = (id) => (store.s.grundlagen ||= {})[id] || null;
 const bestanden = (id) => (stand(id)?.best || 0) >= 0.8;
+// Kostenlos: Module mit kostenlos=true. Premium: alles andere (Freischaltung über das Profil-Flag, bis es eine Bezahlung gibt)
+const premium = () => !!store.s.profile.premium;
+const frei = (m) => !!m.kostenlos || premium();
+const badge = (m) => (m.kostenlos ? h('span', { class: 'gl-gratis' }, 'Kostenlos') : h('span', { class: 'gl-premium' }, '🔒 Premium'));
+const premiumSchalter = () => h('p', { class: 'klein gl-besitzer' }, premium() ? 'Premium ist auf diesem Gerät freigeschaltet. ' : 'Premium-Lektionen sind gesperrt. ',
+  h('button', { type: 'button', class: 'linkknopf', onclick: () => { if (premium() || confirm('Premium auf diesem Gerät freischalten? (Nur für den Besitzer – eine Bezahlung gibt es noch nicht.)')) { store.s.profile.premium = !premium(); store.save(); location.reload(); } } }, premium() ? 'Wieder sperren' : 'Als Besitzer freischalten'));
 
 // Langsam-Modus für alle Tonknöpfe
 let langsam = false;
@@ -52,7 +58,7 @@ export async function grundlagen(seite) {
   seite.append(
     kruemel(['Deutsch lernen', '#/lernen'], ['Grundkurs']),
     h('header', { class: 'gl-kopf' },
-      h('span', { class: 'gl-gratis' }, 'Kostenlos'),
+      h('span', { class: 'gl-gratis' }, 'Erste Module kostenlos'),
       h('h1', {}, kurs.titel), h('p', { lang: KS, dir: 'auto' }, kurs.untertitel),
       h('div', { class: 'gl-gesamt' }, bar(fertig / ls.length, 'Fortschritt im Grundkurs'), h('span', {}, `${fertig} von ${ls.length} Lektionen geschafft`)),
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: `#/grundlagen/${naechste.id}` }, fertig ? '▶ Weiterlernen' : '▶ Jetzt starten'))),
@@ -60,11 +66,11 @@ export async function grundlagen(seite) {
   let nr = 0;
   kurs.module.forEach((m, mi) => {
     seite.append(h('section', { class: 'gl-modul' },
-      h('h2', {}, h('span', { 'aria-hidden': 'true' }, m.icon + ' '), `Modul ${mi + 1}: `, h('span', { lang: KS }, m.titel)),
+      h('h2', {}, h('span', { 'aria-hidden': 'true' }, m.icon + ' '), `Modul ${mi + 1}: `, h('span', { lang: KS }, m.titel), ' ', badge(m)),
       h('div', { class: 'gitter gl-gitter' }, m.lektionen.map((l) => {
         nr++; const s = stand(l.id);
-        return h('a', { class: 'kachel gl-kachel' + (bestanden(l.id) ? ' fertig' : ''), href: `#/grundlagen/${l.id}` },
-          h('span', { class: 'gl-nr' }, bestanden(l.id) ? '✔' : nr),
+        return h('a', { class: 'kachel gl-kachel' + (bestanden(l.id) ? ' fertig' : '') + (frei(m) ? '' : ' gesperrt'), href: `#/grundlagen/${l.id}` },
+          h('span', { class: 'gl-nr' }, bestanden(l.id) ? '✔' : frei(m) ? nr : '🔒'),
           h('h3', { lang: KS }, l.titel), h('p', { class: 'klein', lang: KS, dir: 'auto' }, l.ziel),
           h('p', { class: 'klein gl-meta' }, `ca. ${l.dauer} Min.`, s ? ` · Mini-Test: ${pct(s.best)} %` : ''));
       }))));
@@ -73,7 +79,15 @@ export async function grundlagen(seite) {
     h('h2', {}, '🎓 ', h('span', { lang: KS }, kurs.abschluss.titel)),
     h('p', { lang: KS, dir: 'auto' }, kurs.abschluss.hinweis),
     t ? h('p', { class: t.bestanden ? 'bestanden' : 'offen' }, t.bestanden ? `✔ Bestanden – Bestwert ${pct(t.best)} %` : `Noch offen – Bestwert ${pct(t.best)} %`) : null,
-    h('a', { class: 'btn', href: '#/grundlagen/test' }, 'Abschlusstest starten')));
+    h('a', { class: 'btn', href: '#/grundlagen/test' }, premium() ? 'Abschlusstest starten' : '🔒 Abschlusstest (Premium)')), premiumSchalter());
+}
+
+function gesperrt(seite, zurueck) {
+  seite.append(h('section', { class: 'karte-box gl-sperre' },
+    h('h1', {}, '🔒 Premium'),
+    h('p', {}, 'Diese Lektion gehört zum Premium-Bereich. Kostenlos sind die Module Alphabet, Zahlen, Aussprache und Erste Wörter.'),
+    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/grundlagen' }, 'Zur Kursübersicht'), zurueck ? h('a', { class: 'btn sek', href: zurueck }, 'Vorherige Lektion') : null),
+    premiumSchalter()));
 }
 
 // ---------------- Lernschritte ----------------
@@ -96,13 +110,14 @@ function kacheln(box, s) {
     clear(detail).append(
       k.farbe ? h('span', { class: 'gl-farbe gross', style: { background: k.farbe } }) : h('span', { class: 'gl-buchstabe', lang: 'de' }, k.gross, k.klein !== k.gross && k.klein.length === 1 ? ' ' + k.klein : ''),
       h('div', {},
-        h('p', {}, h('strong', { lang: 'de' }, k.farbe ? k.wort : k.laut), ' – ', ue(k.aussprache)),
-        k.farbe ? null : h('p', {}, h('strong', { lang: 'de' }, k.wort), ' = ', ue(k.ue)),
+        k.bild ? h('p', {}, h('strong', { lang: 'de' }, k.wort), ' = ', ue(k.ue)) : h('p', {}, h('strong', { lang: 'de' }, k.farbe ? k.wort : k.laut), ' – ', ue(k.aussprache)),
+        k.bild && k.aussprache !== k.ue ? h('p', { class: 'klein' }, '🗨 ', ue(k.aussprache)) : null,
+        k.farbe || k.bild ? null : h('p', {}, h('strong', { lang: 'de' }, k.wort), ' = ', ue(k.ue)),
         k.hinweis ? h('p', { class: 'klein' }, '💡 ', ue(k.hinweis)) : null,
-        h('div', { class: 'knopfreihe' }, k.farbe ? btn('🔊 Wort', () => sag(k.wort), 'sek') : [btn('🔊 Buchstabe', () => sag(k.laut), 'sek'), btn('🔊 Wort', () => sag(k.wort), 'sek')])));
+        h('div', { class: 'knopfreihe' }, k.farbe || k.bild ? btn('🔊 Wort', () => sag(k.wort), 'sek') : [btn('🔊 Buchstabe', () => sag(k.laut), 'sek'), btn('🔊 Wort', () => sag(k.wort), 'sek')])));
   };
   const raster = h('div', { class: 'gl-raster', dir: 'ltr' }, s.items.map((k) => h('button', { type: 'button', class: 'gl-kachel-b' + (k.hinweis ? ' wichtig' : ''), lang: 'de',
-    onclick: async () => { zeige(k); await sag(k.laut); if (!k.farbe) sag(k.wort); } },
+    onclick: async () => { zeige(k); await sag(k.laut); if (!k.farbe && !k.bild) sag(k.wort); } },
     k.farbe ? h('span', { class: 'gl-farbe', style: { background: k.farbe } }) : h('span', { class: 'gl-gross' }, k.gross),
     h('span', { class: 'gl-klein' }, k.farbe ? k.wort : k.klein))));
   zeige(s.items[0]);
@@ -170,11 +185,12 @@ export async function grundlagenLektion(seite, p) {
   try { await laden(); } catch { seite.append(fehlt('Der Grundkurs konnte nicht geladen werden.')); return; }
   const ls = alleLektionen(), idx = ls.findIndex((l) => l.id === p.id), l = ls[idx];
   if (!l) { seite.append(fehlt('Diese Lektion gibt es nicht.')); return; }
+  if (!frei(l.modul)) { seite.append(kruemel(['Grundkurs', '#/grundlagen'], [`Lektion ${idx + 1}`])); gesperrt(seite, ls[idx - 1] ? `#/grundlagen/${ls[idx - 1].id}` : null); return; }
   const ex = (liste, art) => liste.map((e, i) => ({ ...e, id: `${l.id}:${art}:${i}`, bereich: e.vorlesen ? 'hoeren' : (l.modul.id === 'grammatik' ? 'grammatik' : 'wortschatz'), thema: l.titel }));
   seite.append(
     kruemel(['Grundkurs', '#/grundlagen'], [`Lektion ${idx + 1}`]),
     h('header', { class: 'gl-lkopf' },
-      h('p', { class: 'klein' }, h('span', { class: 'gl-gratis klein' }, 'Kostenlos'), ' ', l.modul.icon, ' ', h('span', { lang: KS }, l.modul.titel), ` · Lektion ${idx + 1} von ${ls.length} · ca. ${l.dauer} Min.`),
+      h('p', { class: 'klein' }, badge(l.modul), ' ', l.modul.icon, ' ', h('span', { lang: KS }, l.modul.titel), ` · Lektion ${idx + 1} von ${ls.length} · ca. ${l.dauer} Min.`),
       h('h1', { lang: KS }, l.titel), h('p', { lang: KS, dir: 'auto' }, l.ziel), langsamSchalter()),
     ...l.schritte.map((s, i) => schritt(s, i)));
   // Üben
@@ -204,6 +220,7 @@ export async function grundlagenLektion(seite, p) {
 // ---------------- Abschlusstest ----------------
 export async function grundlagenTest(seite) {
   try { await laden(); } catch { seite.append(fehlt('Der Grundkurs konnte nicht geladen werden.')); return; }
+  if (!premium()) { seite.append(kruemel(['Grundkurs', '#/grundlagen'], ['Abschlusstest'])); gesperrt(seite, null); return; }
   const P = structuredClone(kurs.abschluss);
   P.teile.forEach((t) => t.abschnitte.forEach((a, ai) => a.uebungen.forEach((e, i) => { e.id = `gl-abschluss:${t.id}:${ai}:${i}`; e.bereich = t.id; e.thema = t.titel; })));
   seite.append(kruemel(['Grundkurs', '#/grundlagen'], ['Abschlusstest']));
