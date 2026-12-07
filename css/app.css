@@ -534,3 +534,8 @@ html[lang=ar] :is(.laden, .box, .lernkarte, .ergebnis, .zertifikat, .aufgabe, .w
 html[lang=ar] [lang=de] { direction: ltr; }
 .ton-hinweis{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:9999;width:min(560px,calc(100% - 2rem));box-sizing:border-box;background:#fff8e1;color:#3d2c00;border:1px solid #f1d38f;border-radius:14px;padding:.8rem 1rem;box-shadow:0 10px 30px #0003;display:flex;gap:.8rem;align-items:center}
 .ton-hinweis p{margin:0;flex:1;font-size:.95rem}
+.bs-kopf h1{margin-bottom:.2rem}
+.bs-zahlen{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;margin:.6rem 0}
+.bs-zahl{background:var(--flaeche2,#f6f4ef);border-radius:14px;padding:.7rem .9rem;display:flex;flex-direction:column}
+.bs-zahl strong{font-size:1.6rem}.bs-zahl span{font-size:.85rem;opacity:.8}
+.bs-links{list-style:none;padding:0;display:grid;gap:.4rem}.bs-links .klein{opacity:.6;word-break:break-all}
