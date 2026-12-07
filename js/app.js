@@ -115,6 +115,12 @@ async function start() {
   try { await ladeIndex(); } catch (e) { console.error(e); clear(main).append(h('p', { class: 'karte-box' }, 'Die Inhalte konnten nicht geladen werden.')); return; }
   window.addEventListener('hashchange', route);
   route();
-  if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') {
+    // Neue Version veröffentlicht → sobald der neue Service Worker übernimmt, einmal neu laden
+    const hatteAlten = !!navigator.serviceWorker?.controller;
+    let neu = false;
+    navigator.serviceWorker?.addEventListener('controllerchange', () => { if (hatteAlten && !neu) { neu = true; location.reload(); } });
+    navigator.serviceWorker?.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
+  }
 }
 start();
