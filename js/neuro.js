@@ -10,8 +10,10 @@ const ALTE = ['de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx', 'de/de_DE/k
 // und danach auf Stabilität geprüft (gleiches Tempo bei jedem Satz, keine langen Pausen, Tonhöhe bleibt gleich).
 // Unruhige Stimmen (68, 143, 172, 117, 34, 208, 217) wurden entfernt.
 export const KANDIDATEN = { frau: [15, 84, 26, 120, 197], mann: [105, 67, 222, 159, 229] };
-// Tempo-Ausgleich je Stimme (gemessen), damit alle gleich ruhig sprechen
-const TEMPO = { 120: 1.15, 105: 1.2, 67: 1.12, 159: 1.12, 229: 0.95 };
+// Die Sprecher stammen aus Hörbüchern und lesen sehr langsam (das klang schleppend und unheimlich):
+// Grundtempo etwas schneller wie in einem normalen Gespräch, dazu Ausgleich je Stimme (gemessen)
+const GRUNDTEMPO = 0.75;
+const TEMPO = { 15: 0.96, 84: 0.99, 26: 1, 120: 1.15, 197: 0.99, 105: 1.25, 67: 1.15, 222: 0.98, 159: 1.17, 229: 0.92 };
 // Aktuelle Besetzung (kann im Profil geändert werden): Stimmen für Frauen, Männer und die Erzählstimme
 export function besetzung() {
   const w = store.s.profile.kiBesetzung || {};
@@ -131,7 +133,7 @@ const cache = new Map();
 export function erzeuge(text, sid, laenge = 1) {
   const t = String(text).trim(), k = `${sid}|${laenge}|${t}`;
   if (cache.has(k)) { const p = cache.get(k); cache.delete(k); cache.set(k, p); return p; }
-  const p = rufe('sprich', { text: t, pfad: MODELL, sid, laenge: Math.round(laenge * (TEMPO[sid] || 1) * 100) / 100 }).then((d) => URL.createObjectURL(d.wav));
+  const p = rufe('sprich', { text: t, pfad: MODELL, sid, laenge: Math.round(laenge * GRUNDTEMPO * (TEMPO[sid] || 1) * 100) / 100 }).then((d) => URL.createObjectURL(d.wav));
   p.catch(() => cache.delete(k));
   cache.set(k, p);
   if (cache.size > 150) {

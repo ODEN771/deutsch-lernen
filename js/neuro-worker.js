@@ -88,11 +88,12 @@ async function sprich({ text, pfad, sid = 0, laenge = 1 }) {
       input_lengths: new ort.Tensor('int64', BigInt64Array.from([BigInt(ids.length)]), [1]),
       // Werte des Modells selbst (für die Mehrsprecher-Stimmen 0,333): höhere Werte machen manche Stimmen
       // unruhig – lange Pausen, gedehnte Wörter, Nuscheln. laenge > 1 = langsamer, ohne die Tonhöhe zu verändern
-      scales: new ort.Tensor('float32', Float32Array.from([cfg.inference?.noise_scale ?? 0.333, (cfg.inference?.length_scale || 1) * laenge, cfg.inference?.noise_w ?? 0.333]), [3]),
+      // noise_w klein = gleichmäßiger Sprechrhythmus ohne plötzliche Dehnungen
+      scales: new ort.Tensor('float32', Float32Array.from([cfg.inference?.noise_scale ?? 0.333, (cfg.inference?.length_scale || 1) * laenge, Math.min(0.2, cfg.inference?.noise_w ?? 0.2)]), [3]),
     };
     if (Object.keys(cfg.speaker_id_map || {}).length) feeds.sid = new ort.Tensor('int64', BigInt64Array.from([BigInt(sid)]), [1]);
     stuecke.push(straffen((await sess.run(feeds)).output.data, sr));
-    if (i < teile.length - 1) stuecke.push(new Float32Array(Math.round(sr * (/[?!]["“”»)]?$/.test(teile[i]) ? 0.38 : 0.3) * Math.min(1.4, laenge))));
+    if (i < teile.length - 1) stuecke.push(new Float32Array(Math.round(sr * (/[?!]["“”»)]?$/.test(teile[i]) ? 0.38 : 0.3) * Math.min(1.4, Math.max(1, laenge)))));
   }
   return wav(stuecke, sr);
 }
