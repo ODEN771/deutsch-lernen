@@ -87,34 +87,48 @@ function kiTeil() {
     pruefen: ['klein', 'Wird geprüft …'],
     laedt: ['klein', `Lädt … ${Math.round((z.anteil || 0) * 100)} %`],
     aufwaermen: ['klein', 'Wird vorbereitet …'],
-    bereit: ['erfolg', '✅ Männerstimme ist aktiv.'],
+    bereit: ['erfolg', '✅ KI-Stimmen sind aktiv.'],
     fehler: ['warnung', '⚠ Die KI-Stimme konnte nicht gestartet werden – es wird die Gerätestimme genutzt.'],
   }[st] || ['klein', ''];
   box.append(h('h2', {}, '🎙 KI-Stimmen (beste Qualität)'),
-    h('p', { class: 'klein' }, 'Natürliche neuronale Stimmen – Männer sprechen mit einer Männerstimme, Frauen mit einer Frauenstimme. Sie laufen direkt in deinem Browser – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 140 MB. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.'),
+    h('p', { class: 'klein' }, 'Weiche, natürliche Stimmen echter Sprecherinnen und Sprecher – Frauen sprechen mit einer Frauenstimme, Männer mit einer Männerstimme. Sie laufen direkt in deinem Browser – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 80 MB. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.'),
     h('p', { class: status[0] }, status[1]));
   if (st === 'laedt') box.append(h('progress', { max: 100, value: Math.round((z.anteil || 0) * 100), class: 'ki-balken' }));
-  if (st === 'bereit') {
-    const fr = {
-      fehlt: ['klein', 'Frauenstimme: noch nicht geladen – Frauenrollen nutzen die Gerätestimme.'],
-      laedt: ['klein', `Frauenstimme: lädt … ${Math.round((z.frauAnteil || 0) * 100)} %`],
-      aufwaermen: ['klein', 'Frauenstimme: wird vorbereitet …'],
-      bereit: ['erfolg', '✅ Frauenstimme ist aktiv.'],
-      fehler: ['warnung', '⚠ Frauenstimme konnte nicht gestartet werden – Frauenrollen nutzen die Gerätestimme.'],
-    }[z.frau] || ['klein', ''];
-    box.append(h('p', { class: fr[0] }, fr[1]));
-    if (z.frau === 'laedt') box.append(h('progress', { max: 100, value: Math.round((z.frauAnteil || 0) * 100), class: 'ki-balken' }));
-  }
   if (st === 'fehler' && z.fehler) box.append(h('p', { class: 'klein', lang: 'en', dir: 'ltr' }, z.fehler));
+  if (st === 'bereit') box.append(stimmenWahl());
   const knoepfe = [];
-  if (st === 'fehlt' || st === 'aus') knoepfe.push(btn('⬇ KI-Stimmen laden (ca. 140 MB)', () => neuro.einschalten()));
-  if (st === 'fehler' || (st === 'bereit' && ['fehler', 'fehlt'].includes(z.frau))) knoepfe.push(btn('↻ Erneut versuchen', () => neuro.einschalten()));
-  if (st === 'bereit') knoepfe.push(btn('▶ Männerstimme testen', () => speak('Hallo! Ich bin Karim. Wie gefällt dir meine Aussprache?', { rolle: 'Karim' }), 'sek'));
-  if (st === 'bereit' && z.frau === 'bereit') knoepfe.push(btn('▶ Frauenstimme testen', () => speak('Hallo! Ich bin Lena. Wie gefällt dir meine Aussprache?', { rolle: 'Lena' }), 'sek'));
+  if (st === 'fehlt' || st === 'aus') knoepfe.push(btn('⬇ KI-Stimmen laden (ca. 80 MB)', () => neuro.einschalten()));
+  if (st === 'fehler') knoepfe.push(btn('↻ Erneut versuchen', () => neuro.einschalten()));
   if (st === 'bereit') knoepfe.push(btn('Ausschalten', () => neuro.ausschalten(), 'sek'));
-  if (['bereit', 'aus', 'fehler'].includes(st) && neuro.merk.get('mann')) knoepfe.push(btn('🗑 Download löschen', () => neuro.loeschen(), 'sek'));
+  if (['bereit', 'aus', 'fehler'].includes(st) && neuro.merk.get()) knoepfe.push(btn('🗑 Download löschen', () => neuro.loeschen(), 'sek'));
   if (knoepfe.length) box.append(h('div', { class: 'knopfreihe' }, ...knoepfe));
   return box;
+}
+
+// Alle ausgewählten Stimmen anhören; mit ✓ festlegen, welche benutzt werden, und die Erzählstimme wählen
+function stimmenWahl() {
+  const wrap = h('div', { class: 'ki-wahl' });
+  const zeichne = () => {
+    const b = neuro.besetzung();
+    const gruppe = (g, titel, satz) => h('div', { class: 'ki-gruppe' }, h('h3', {}, titel),
+      ...neuro.KANDIDATEN[g].map((sid, i) => {
+        const an = b[g].includes(sid);
+        const name = `${g === 'frau' ? 'Frau' : 'Mann'} ${i + 1}`;
+        return h('div', { class: 'ki-zeile' + (an ? ' an' : '') },
+          btn(`▶ ${name}`, () => speak(satz, { sid }), 'sek'),
+          h('label', {}, h('input', { type: 'checkbox', checked: an, onchange: (e) => {
+            const neu = e.target.checked ? [...b[g], sid] : b[g].filter((x) => x !== sid);
+            if (!neu.length) { e.target.checked = true; return; }
+            neuro.setzeBesetzung({ [g]: neu }); zeichne();
+          } }), ' benutzen'),
+          h('label', {}, h('input', { type: 'radio', name: 'ki-erzaehler', checked: b.erzaehler === sid, onchange: () => { neuro.setzeBesetzung({ erzaehler: sid }); zeichne(); } }), ' Erzählstimme'));
+      }));
+    clear(wrap).append(h('p', { class: 'klein' }, 'Hör dir die Stimmen an und wähle deine Lieblingsstimmen. Personen im Gespräch bekommen immer eine passende Stimme (Frau/Mann).'),
+      gruppe('frau', 'Frauenstimmen', 'Hallo! Schön, dass du da bist. Wie geht es dir heute?'),
+      gruppe('mann', 'Männerstimmen', 'Hallo! Schön, dich kennenzulernen. Wie geht es dir?'));
+  };
+  zeichne();
+  return wrap;
 }
 
 function stimmenKarte() {

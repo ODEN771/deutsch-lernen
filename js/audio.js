@@ -171,26 +171,31 @@ function spiele(url, opts, text) {
 function laengeFuer(text, opts) {
   const tempo = opts.rate || store.s.profile.tempo || 1;
   const kurz = String(text).trim().length < 14 ? 1.12 : 1;
-  const { rang } = rolleInfo(opts.rolle);
-  return Math.round(Math.min(1.8, Math.max(0.7, (1 / tempo) * kurz * (rang % 2 ? 1.06 : 1))) * 100) / 100;
+  return Math.round(Math.min(1.8, Math.max(0.7, (1 / tempo) * kurz * 1.04)) * 100) / 100; // etwas ruhiger = weicher
+}
+// KI-Stimme einer Person: feste Stimme je Geschlecht und Reihenfolge im Gespräch; ohne Rolle die Erzählstimme
+function sidFuer(rolle) {
+  const b = neuro.besetzung(), { g, rang } = rolleInfo(rolle);
+  if (!g) return b.erzaehler;
+  const liste = b[g]; return liste[rang % liste.length];
 }
 async function neuroSprich(text, opts, meinLauf) {
-  const teile = stuecke(text), wer = opts.wer || 'mann', laenge = laengeFuer(text, opts);
+  const teile = stuecke(text), wer = opts.sid ?? sidFuer(opts.rolle), laenge = laengeFuer(text, opts);
   for (let i = 0; i < teile.length; i++) {
     const p = neuro.erzeuge(teile[i], wer, laenge);
     if (teile[i + 1]) neuro.erzeuge(teile[i + 1], wer, laenge).catch(() => {});
     else if (i === 0 && opts.vorladen?.text) {
-      const v = opts.vorladen, w2 = rolleInfo(v.rolle).g || 'mann';
-      if (neuro.bereit(w2)) neuro.erzeuge(stuecke(v.text)[0], w2, laengeFuer(v.text, { rate: opts.rate, rolle: v.rolle })).catch(() => {});
+      const v = opts.vorladen;
+      neuro.erzeuge(stuecke(v.text)[0], sidFuer(v.rolle), laengeFuer(v.text, { rate: opts.rate, rolle: v.rolle })).catch(() => {});
     }
     let url;
-    try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e, wer); return { rest: teile.slice(i).join(' ') }; }
+    try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e); return { rest: teile.slice(i).join(' ') }; }
     if (lauf !== meinLauf) return false;
     while (pausiert) { await new Promise((r) => { pauseWarten = r; }); if (lauf !== meinLauf) return false; }
     const ok = await spiele(url, opts, teile[i]);
-    if (ok === 'ersatz') { neuro.fehlschlag(null, wer); return { rest: teile.slice(i).join(' ') }; }
+    if (ok === 'ersatz') { neuro.fehlschlag(); return { rest: teile.slice(i).join(' ') }; }
     if (!ok || lauf !== meinLauf) return false;
-    neuro.erfolg(wer);
+    neuro.erfolg();
   }
   return true;
 }
@@ -198,10 +203,9 @@ async function neuroSprich(text, opts, meinLauf) {
 // Liest Text vor. opts: { rolle, rate }. Ohne opts.intern beendet ein neuer Aufruf jede laufende Wiedergabe.
 export function speak(text, opts = {}) {
   if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); abbrechen(); neuStopp(); }
-  const wer = rolleInfo(opts.rolle).g || 'mann';
-  if (!opts.geraet && neuro.bereit(wer) && player && String(text).trim()) {
+  if (!opts.geraet && neuro.bereit() && player && String(text).trim()) {
     const meinLauf = lauf;
-    return neuroSprich(String(text), { ...opts, wer }, meinLauf).then((r) => (r && typeof r === 'object' ? (lauf === meinLauf ? geraetSprich(r.rest, opts) : false) : r));
+    return neuroSprich(String(text), opts, meinLauf).then((r) => (r && typeof r === 'object' ? (lauf === meinLauf ? geraetSprich(r.rest, opts) : false) : r));
   }
   neuro.bedarf();
   return geraetSprich(text, opts);
@@ -262,7 +266,7 @@ export async function speakDialog(zeilen, opts = {}) {
   for (let zi = 0; zi < zeilen.length; zi++) {
     const z = zeilen[zi];
     // KI-Stimme: ganze Zeile auf einmal (klingt natürlicher, Pause ist sowieso sekundengenau); nächste Zeile vorausberechnen
-    const ki = neuro.bereit(rolleInfo(z.rolle ?? 0).g || 'mann');
+    const ki = neuro.bereit();
     for (const satz of ki ? [z.text] : saetze(z.text)) {
       for (;;) {
         if (lauf !== meinLauf || opts.abbruch?.()) return false;

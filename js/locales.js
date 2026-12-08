@@ -2,6 +2,17 @@
 // {} = beliebiger Text, {n} = Zahl; in der Übersetzung {1}, {2} … = 1., 2. Platzhalter.
 // Neue Sprache: eine weitere Spalte ergänzen und in i18n.js eintragen.
 export const UI = [
+  ["KI-Stimmen sind aktiv.", "أصوات الذكاء الاصطناعي مفعّلة.", "The AI voices are active."],
+  ["Weiche, natürliche Stimmen echter Sprecherinnen und Sprecher – Frauen sprechen mit einer Frauenstimme, Männer mit einer Männerstimme. Sie laufen direkt in deinem Browser – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 80 MB. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.", "أصوات ناعمة وطبيعية لمتحدثين ومتحدثات حقيقيين – النساء يتكلمن بصوت امرأة والرجال بصوت رجل. تعمل مباشرة في متصفحك – مجانًا ودون إنترنت بعد التحميل الأول. تحميل لمرة واحدة: نحو 80 ميغابايت. إذا لم يعمل ذلك على جهاز ما، يُستخدم صوت الجهاز تلقائيًا.", "Soft, natural voices of real speakers – women speak with a female voice, men with a male voice. They run right in your browser – free, and offline after the first download. One-time download: approx. 80 MB. If it doesn't work on a device, the device voice is used automatically."],
+  ["KI-Stimmen laden (ca. 80 MB)", "حمّل أصوات الذكاء الاصطناعي (نحو 80 ميغابايت)", "Download AI voices (approx. 80 MB)"],
+  ["Hör dir die Stimmen an und wähle deine Lieblingsstimmen. Personen im Gespräch bekommen immer eine passende Stimme (Frau/Mann).", "استمع إلى الأصوات واختر أصواتك المفضلة. يحصل كل شخص في الحوار دائمًا على صوت مناسب (امرأة/رجل).", "Listen to the voices and pick your favourites. People in a dialogue always get a matching voice (female/male)."],
+  ["Frauenstimmen", "أصوات النساء", "Female voices"],
+  ["Männerstimmen", "أصوات الرجال", "Male voices"],
+  ["Frau {n}", "امرأة {1}", "Woman {1}"],
+  ["Mann {n}", "رجل {1}", "Man {1}"],
+  ["benutzen", "استخدام", "use"],
+  ["Erzählstimme", "صوت الراوي", "Narrator voice"],
+  ["Weiche, natürliche KI-Stimmen laden (Frauen und Männer)? Einmalig ca. 80 MB – am besten im WLAN. Danach klingt alles klarer.", "تحميل أصوات ذكاء اصطناعي ناعمة وطبيعية (نساء ورجال)؟ مرة واحدة نحو 80 ميغابايت – يُفضّل عبر الواي فاي. بعدها يصبح كل شيء أوضح.", "Download soft, natural AI voices (women and men)? One-time approx. 80 MB – best on Wi-Fi. Everything sounds clearer afterwards."],
   ["KI-Stimmen (beste Qualität)", "أصوات الذكاء الاصطناعي (أفضل جودة)", "AI voices (best quality)"],
   ["Natürliche neuronale Stimmen – Männer sprechen mit einer Männerstimme, Frauen mit einer Frauenstimme. Sie laufen direkt in deinem Browser – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 140 MB. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.", "أصوات عصبية طبيعية – الرجال يتكلمون بصوت رجل والنساء بصوت امرأة. تعمل مباشرة في متصفحك – مجانًا ودون إنترنت بعد التحميل الأول. تحميل لمرة واحدة: نحو 140 ميغابايت. إذا لم يعمل ذلك على جهاز ما، يُستخدم صوت الجهاز تلقائيًا.", "Natural neural voices – men speak with a male voice, women with a female voice. They run right in your browser – free, and offline after the first download. One-time download: approx. 140 MB. If it doesn't work on a device, the device voice is used automatically."],
   ["Männerstimme ist aktiv.", "صوت الرجل مفعّل.", "The male voice is active."],

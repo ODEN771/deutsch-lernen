@@ -95,12 +95,35 @@ async function sprich({ text, pfad, sid = 0, laenge = 1 }) {
   }
   return wav(stuecke, sr);
 }
-// Zusammenfügen, sanft ein-/ausblenden und auf gleiche, kräftige Lautstärke bringen
+// Biquad-Filter (Audio-EQ-Cookbook)
+function biquad(x, sr, typ, f0, q, dbGain = 0) {
+  const A = 10 ** (dbGain / 40), w = 2 * Math.PI * f0 / sr, c = Math.cos(w), al = Math.sin(w) / (2 * q);
+  let b0, b1, b2, a0, a1, a2;
+  if (typ === 'hp') { b0 = (1 + c) / 2; b1 = -(1 + c); b2 = (1 + c) / 2; a0 = 1 + al; a1 = -2 * c; a2 = 1 - al; }
+  else if (typ === 'lp') { b0 = (1 - c) / 2; b1 = 1 - c; b2 = (1 - c) / 2; a0 = 1 + al; a1 = -2 * c; a2 = 1 - al; }
+  else { // Glocke (peaking)
+    b0 = 1 + al * A; b1 = -2 * c; b2 = 1 - al * A; a0 = 1 + al / A; a1 = -2 * c; a2 = 1 - al / A;
+  }
+  let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+  for (let i = 0; i < x.length; i++) {
+    const y = (b0 * x[i] + b1 * x1 + b2 * x2 - a1 * y1 - a2 * y2) / a0;
+    x2 = x1; x1 = x[i]; y2 = y1; y1 = y; x[i] = y;
+  }
+}
+// Weicher Klang: tiefes Brummen weg (Hochpass), weniger „dicke“ Tiefmitten, etwas mehr Klarheit, keine scharfen Höhen
+function weich(x, sr) {
+  biquad(x, sr, 'hp', 140, 0.707);
+  biquad(x, sr, 'pk', 260, 1.0, -4);
+  biquad(x, sr, 'pk', 3000, 1.0, 2);
+  if (sr > 16000) biquad(x, sr, 'lp', 7500, 0.707);
+}
+// Zusammenfügen, sanft ein-/ausblenden und auf gleiche, angenehme Lautstärke bringen
 function wav(stuecke, sr) {
   const n = stuecke.reduce((a, s) => a + s.length, 0); const x = new Float32Array(n); let o = 0;
   for (const s of stuecke) { x.set(s, o); o += s.length; }
+  weich(x, sr);
   let spitze = 0; for (let i = 0; i < n; i++) { const a = Math.abs(x[i]); if (a > spitze) spitze = a; }
-  const g = spitze > 0 ? 0.92 / spitze : 1, f = Math.min(n >> 1, Math.round(sr * 0.008));
+  const g = spitze > 0 ? 0.88 / spitze : 1, f = Math.min(n >> 1, Math.round(sr * 0.008));
   const buf = new ArrayBuffer(44 + n * 2), d = new DataView(buf);
   const w = (p, s) => { for (let i = 0; i < s.length; i++) d.setUint8(p + i, s.charCodeAt(i)); };
   w(0, 'RIFF'); d.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true);
@@ -124,6 +147,11 @@ async function arbeite({ id, typ, ...a }) {
       postMessage({ id, ok: true });
     } else if (typ === 'sprich') {
       postMessage({ id, ok: true, wav: await sprich(a) });
+    } else if (typ === 'aufraeumen') {
+      const c = await caches.open(CACHE);
+      for (const p of a.pfade) { await c.delete(url(p)); await c.delete(url(p + '.json')); }
+      try { await (await navigator.storage.getDirectory()).removeEntry('piper', { recursive: true }); } catch { /* egal */ }
+      postMessage({ id, ok: true });
     } else if (typ === 'loeschen') {
       await caches.delete(CACHE); sitzungen.clear();
       try { await (await navigator.storage.getDirectory()).removeEntry('piper', { recursive: true }); } catch { /* egal */ }
