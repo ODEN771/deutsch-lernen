@@ -21,7 +21,7 @@ async function arbeite({ id, typ, text, stimme, quellen }) {
     const t = await bibliothek(quellen);
     if (typ === 'status') {
       const s = await t.stored();
-      postMessage({ id, ok: true, gespeichert: Array.isArray(s) && s.includes(stimme) });
+      postMessage({ id, ok: true, liste: Array.isArray(s) ? s : [] });
     } else if (typ === 'laden') {
       await t.download(stimme, (p) => {
         if (p && /\.onnx$/.test(p.url || '') && p.total) postMessage({ id, anteil: Math.min(1, p.loaded / p.total) });

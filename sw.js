@@ -1,5 +1,5 @@
 // Service Worker: App-Hülle vorab speichern, Inhalte laut content/index.json automatisch mitnehmen.
-const VERSION = 'dsfs-v30';
+const VERSION = 'dsfs-v31';
 const HUELLE = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'bilder/held.jpg', 'bilder/bibliothek.jpg', 'bilder/treppe.jpg', 'bilder/altstadt.jpg', 'bilder/schreibtisch.jpg',
   'js/app.js', 'js/tresor.js', 'js/i18n.js', 'js/locales.js', 'js/ui.js', 'js/icons.js', 'js/themes.js', 'js/avatars.js', 'js/storage.js', 'js/auth.js', 'js/views/landing.js', 'js/content.js', 'js/check.js', 'js/audio.js', 'js/neuro.js', 'js/neuro-worker.js', 'js/exercise.js', 'js/gen.js',
   'js/views/home.js', 'js/views/lernen.js', 'js/views/bereich.js', 'js/views/tests.js', 'js/views/kursbuch.js', 'js/pruefung.js', 'js/views/grundlagen.js', 'js/steuerung.js', 'js/cloud.js', 'js/views/besitzer.js', 'js/views/ich.js', 'js/views/extras.js', 'js/views/admin.js',

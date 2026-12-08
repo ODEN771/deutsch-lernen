@@ -2,6 +2,18 @@
 // {} = beliebiger Text, {n} = Zahl; in der Übersetzung {1}, {2} … = 1., 2. Platzhalter.
 // Neue Sprache: eine weitere Spalte ergänzen und in i18n.js eintragen.
 export const UI = [
+  ["KI-Stimmen (beste Qualität)", "أصوات الذكاء الاصطناعي (أفضل جودة)", "AI voices (best quality)"],
+  ["Natürliche neuronale Stimmen – Männer sprechen mit einer Männerstimme, Frauen mit einer Frauenstimme. Sie laufen direkt in deinem Browser – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 140 MB. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.", "أصوات عصبية طبيعية – الرجال يتكلمون بصوت رجل والنساء بصوت امرأة. تعمل مباشرة في متصفحك – مجانًا ودون إنترنت بعد التحميل الأول. تحميل لمرة واحدة: نحو 140 ميغابايت. إذا لم يعمل ذلك على جهاز ما، يُستخدم صوت الجهاز تلقائيًا.", "Natural neural voices – men speak with a male voice, women with a female voice. They run right in your browser – free, and offline after the first download. One-time download: approx. 140 MB. If it doesn't work on a device, the device voice is used automatically."],
+  ["Männerstimme ist aktiv.", "صوت الرجل مفعّل.", "The male voice is active."],
+  ["Frauenstimme ist aktiv.", "صوت المرأة مفعّل.", "The female voice is active."],
+  ["Frauenstimme: noch nicht geladen – Frauenrollen nutzen die Gerätestimme.", "صوت المرأة: لم يُحمَّل بعد – أدوار النساء تستخدم صوت الجهاز.", "Female voice: not downloaded yet – female roles use the device voice."],
+  ["Frauenstimme: lädt … {n} %", "صوت المرأة: جارٍ التحميل … {1} %", "Female voice: downloading … {1} %"],
+  ["Frauenstimme: wird vorbereitet …", "صوت المرأة: جارٍ التجهيز …", "Female voice: preparing …"],
+  ["Frauenstimme konnte nicht gestartet werden – Frauenrollen nutzen die Gerätestimme.", "تعذّر تشغيل صوت المرأة – أدوار النساء تستخدم صوت الجهاز.", "The female voice couldn't be started – female roles use the device voice."],
+  ["KI-Stimmen laden (ca. 140 MB)", "حمّل أصوات الذكاء الاصطناعي (نحو 140 ميغابايت)", "Download AI voices (approx. 140 MB)"],
+  ["Männerstimme testen", "جرّب صوت الرجل", "Test male voice"],
+  ["Frauenstimme testen", "جرّب صوت المرأة", "Test female voice"],
+  ["Natürlichere KI-Stimmen laden (Mann und Frau)? Einmalig ca. 140 MB – am besten im WLAN. Danach klingt alles klarer.", "تحميل أصوات ذكاء اصطناعي أكثر طبيعية (رجل وامرأة)؟ مرة واحدة نحو 140 ميغابايت – يُفضّل عبر الواي فاي. بعدها يصبح كل شيء أوضح.", "Download more natural AI voices (male and female)? One-time approx. 140 MB – best on Wi-Fi. Everything sounds clearer afterwards."],
   ["KI-Stimme (beste Qualität)", "صوت الذكاء الاصطناعي (أفضل جودة)", "AI voice (best quality)"],
   ["Eine natürliche neuronale Stimme, die direkt in deinem Browser läuft – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 75 MB. Klappt sie auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.", "صوت عصبي طبيعي يعمل مباشرة في متصفحك – مجانًا ويعمل دون إنترنت بعد التحميل الأول. تحميل لمرة واحدة: نحو 75 ميغابايت. إذا لم يعمل على جهاز ما، يُستخدم صوت الجهاز تلقائيًا.", "A natural neural voice that runs right in your browser – free, and offline after the first download. One-time download: approx. 75 MB. If it doesn't work on a device, the device voice is used automatically."],
   ["Dieser Browser unterstützt die KI-Stimme nicht – es wird die Gerätestimme genutzt.", "هذا المتصفح لا يدعم صوت الذكاء الاصطناعي – يُستخدم صوت الجهاز.", "This browser doesn't support the AI voice – the device voice is used."],

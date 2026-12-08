@@ -87,19 +87,32 @@ function kiTeil() {
     pruefen: ['klein', 'Wird geprüft …'],
     laedt: ['klein', `Lädt … ${Math.round((z.anteil || 0) * 100)} %`],
     aufwaermen: ['klein', 'Wird vorbereitet …'],
-    bereit: ['erfolg', '✅ KI-Stimme ist aktiv.'],
+    bereit: ['erfolg', '✅ Männerstimme ist aktiv.'],
     fehler: ['warnung', '⚠ Die KI-Stimme konnte nicht gestartet werden – es wird die Gerätestimme genutzt.'],
   }[st] || ['klein', ''];
-  box.append(h('h2', {}, '🎙 KI-Stimme (beste Qualität)'),
-    h('p', { class: 'klein' }, 'Eine natürliche neuronale Stimme, die direkt in deinem Browser läuft – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 75 MB. Klappt sie auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.'),
+  box.append(h('h2', {}, '🎙 KI-Stimmen (beste Qualität)'),
+    h('p', { class: 'klein' }, 'Natürliche neuronale Stimmen – Männer sprechen mit einer Männerstimme, Frauen mit einer Frauenstimme. Sie laufen direkt in deinem Browser – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 140 MB. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.'),
     h('p', { class: status[0] }, status[1]));
   if (st === 'laedt') box.append(h('progress', { max: 100, value: Math.round((z.anteil || 0) * 100), class: 'ki-balken' }));
+  if (st === 'bereit') {
+    const fr = {
+      fehlt: ['klein', 'Frauenstimme: noch nicht geladen – Frauenrollen nutzen die Gerätestimme.'],
+      laedt: ['klein', `Frauenstimme: lädt … ${Math.round((z.frauAnteil || 0) * 100)} %`],
+      aufwaermen: ['klein', 'Frauenstimme: wird vorbereitet …'],
+      bereit: ['erfolg', '✅ Frauenstimme ist aktiv.'],
+      fehler: ['warnung', '⚠ Frauenstimme konnte nicht gestartet werden – Frauenrollen nutzen die Gerätestimme.'],
+    }[z.frau] || ['klein', ''];
+    box.append(h('p', { class: fr[0] }, fr[1]));
+    if (z.frau === 'laedt') box.append(h('progress', { max: 100, value: Math.round((z.frauAnteil || 0) * 100), class: 'ki-balken' }));
+  }
   if (st === 'fehler' && z.fehler) box.append(h('p', { class: 'klein', lang: 'en', dir: 'ltr' }, z.fehler));
   const knoepfe = [];
-  if (st === 'fehlt' || st === 'aus') knoepfe.push(btn('⬇ KI-Stimme laden (ca. 75 MB)', () => neuro.einschalten()));
-  if (st === 'fehler') knoepfe.push(btn('↻ Erneut versuchen', () => neuro.einschalten()));
-  if (st === 'bereit') knoepfe.push(btn('▶ KI-Stimme testen', () => speak('Hallo! Ich bin deine KI-Stimme. Wie gefällt dir meine Aussprache?'), 'sek'), btn('Ausschalten', () => neuro.ausschalten(), 'sek'));
-  if (['bereit', 'aus', 'fehler'].includes(st) && localStorage.getItem('deutschlernen.kistimme')) knoepfe.push(btn('🗑 Download löschen', () => neuro.loeschen(), 'sek'));
+  if (st === 'fehlt' || st === 'aus') knoepfe.push(btn('⬇ KI-Stimmen laden (ca. 140 MB)', () => neuro.einschalten()));
+  if (st === 'fehler' || (st === 'bereit' && ['fehler', 'fehlt'].includes(z.frau))) knoepfe.push(btn('↻ Erneut versuchen', () => neuro.einschalten()));
+  if (st === 'bereit') knoepfe.push(btn('▶ Männerstimme testen', () => speak('Hallo! Ich bin Karim. Wie gefällt dir meine Aussprache?', { rolle: 'Karim' }), 'sek'));
+  if (st === 'bereit' && z.frau === 'bereit') knoepfe.push(btn('▶ Frauenstimme testen', () => speak('Hallo! Ich bin Lena. Wie gefällt dir meine Aussprache?', { rolle: 'Lena' }), 'sek'));
+  if (st === 'bereit') knoepfe.push(btn('Ausschalten', () => neuro.ausschalten(), 'sek'));
+  if (['bereit', 'aus', 'fehler'].includes(st) && neuro.merk.get('mann')) knoepfe.push(btn('🗑 Download löschen', () => neuro.loeschen(), 'sek'));
   if (knoepfe.length) box.append(h('div', { class: 'knopfreihe' }, ...knoepfe));
   return box;
 }

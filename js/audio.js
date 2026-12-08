@@ -61,9 +61,57 @@ if (player) {
   setTimeout(() => neuro.start(), 1500);
 }
 export const ttsVerfuegbar = () => !!synth || neuro.bereit();
+
+// ---- Männer- und Frauenrollen ----
+// Rollenname → Geschlecht (Frau …/Herr …, -in-Formen, bekannte Vornamen). Unbekannte Rollen wechseln sich ab.
+const FRAUEN = new Set(['frau', 'lena', 'mia', 'elif', 'clara', 'nadia', 'ola', 'hanna', 'paula', 'ewa', 'aiko', 'svenja', 'seraina', 'ioana', 'anna', 'rania',
+  'jule', 'sara', 'sarah', 'laura', 'julia', 'lisa', 'emma', 'sophie', 'maria', 'fatima', 'amina', 'leila', 'layla', 'yasmin', 'nora', 'eva', 'petra', 'sabine',
+  'praxis', 'durchsage', 'mutter', 'mama', 'oma', 'tochter', 'schwester', 'tante']);
+const MAENNER = new Set(['herr', 'mann', 'karim', 'jonas', 'omar', 'tobias', 'farid', 'tomás', 'tomas', 'paul', 'daniel', 'mateus', 'youssef', 'ali', 'paulo', 'max',
+  'martin', 'benjamin', 'kevin', 'erwin', 'justin', 'tom', 'peter', 'lukas', 'felix', 'ben', 'leon', 'david', 'ahmed', 'mohamed', 'hassan', 'yusuf', 'stefan', 'michael',
+  'kellner', 'moderator', 'angestellter', 'mitarbeiter', 'stadtführer', 'kunde', 'student', 'lehrer', 'verkäufer', 'werkstatt', 'arzt', 'chef', 'professor',
+  'vater', 'papa', 'opa', 'sohn', 'bruder', 'onkel', 'polizist', 'fahrer', 'trainer', 'nachbar']);
+const DR_FRAUEN = new Set(['kessler', 'marquardt', 'lorenz', 'jacobi']);
+export function geschlecht(rolle) {
+  if (typeof rolle !== 'string' || !rolle.trim()) return null;
+  const w = rolle.trim().toLowerCase().split(/\s+/), a = w[0];
+  if (FRAUEN.has(a)) return 'frau';
+  if (MAENNER.has(a)) return 'mann';
+  if (a === 'dr.' && DR_FRAUEN.has(w[w.length - 1])) return 'frau';
+  if (/in$/.test(a) && a.length > 5) return 'frau'; // Moderatorin, Kundin, Professorin …
+  return null;
+}
+// Geschlecht einer Gerätestimme am Namen erkennen (Apple, Microsoft, Google, Android)
+const W_STIMMEN = /\b(anna|petra|helena|hedda|katja|amala|seraphina|louisa|elke|gisela|klarissa|maja|tanja|vicki|marlene|ingrid|yvonne|sandy|shelley|grandma|google deutsch|female|frau|weiblich)\b/i;
+const M_STIMMEN = /\b(markus|stefan|hans|conrad|killian|florian|kasper|bernd|christoph|klaus|ralf|yannick|martin|viktor|eddy|reed|rocko|flo|grandpa|jonas|male|mann|männlich)\b/i;
+export function stimmeGeschlecht(v) { const n = v?.name || ''; return W_STIMMEN.test(n) ? 'frau' : M_STIMMEN.test(n) ? 'mann' : null; }
+
 const rollen = new Map();
 export function resetRollen() { rollen.clear(); }
-const rolleNr = (rolle) => { if (rolle == null) return 0; if (!rollen.has(rolle)) rollen.set(rolle, rollen.size); return rollen.get(rolle); };
+// { g: 'mann'|'frau'|null, rang: wievielte Rolle dieses Geschlechts (für leicht andere Tonhöhe) }
+function rolleInfo(rolle) {
+  if (rolle == null) return { g: null, rang: 0 };
+  if (!rollen.has(rolle)) {
+    let g = geschlecht(rolle);
+    if (!g) { const alle = [...rollen.values()]; g = alle.length && alle[alle.length - 1].g === 'mann' ? 'frau' : 'mann'; }
+    rollen.set(rolle, { g, rang: [...rollen.values()].filter((x) => x.g === g).length });
+  }
+  return rollen.get(rolle);
+}
+// Passende Gerätestimme wählen; gibt es keine Stimme des richtigen Geschlechts, die Tonhöhe verschieben
+function waehleStimme({ g, rang }) {
+  if (!stimmen.length) ladeStimmen();
+  if (!g) return { voice: stimmen[0], pitch: 1 };
+  const passend = stimmen.filter((v) => stimmeGeschlecht(v) === g);
+  const variante = (r) => (g === 'mann' ? [1, 0.9, 1.08, 0.85] : [1, 1.1, 0.93, 1.15])[r % 4];
+  if (passend.length) {
+    const gute = passend.filter((v) => stimmenWert(v) >= stimmenWert(passend[0]) - 10);
+    return { voice: gute[rang % gute.length], pitch: variante(Math.floor(rang / gute.length)) };
+  }
+  const v = stimmen[0], vg = v ? stimmeGeschlecht(v) : null;
+  const basis = g === 'mann' ? (vg === 'mann' ? 1 : 0.65) : (vg === 'frau' ? 1 : 1.4);
+  return { voice: v, pitch: Math.min(2, basis * variante(rang)) };
+}
 
 // ---- Wiedergabe mit echtem Stopp und Pause ----
 // Jede neue Wiedergabe bekommt eine Laufnummer. Stopp erhöht die Nummer: laufende Dialoge brechen sofort ab.
@@ -108,8 +156,9 @@ function spiele(url, opts, text) {
     neuAktiv = ctl;
     const basis = (opts.rate || store.s.profile.tempo || 1) * 0.95;
     const tempo = String(text).trim().length < 14 ? basis * 0.9 : basis;
-    // Andere Rollen im Dialog: etwas höhere oder tiefere Stimme
-    const faktor = [1, 1.12, 0.9, 1.06][rolleNr(opts.rolle) % 4];
+    // Zweite, dritte … Rolle desselben Geschlechts: etwas tiefere oder höhere Stimme
+    const { g, rang } = rolleInfo(opts.rolle);
+    const faktor = (g === 'frau' ? [1, 1.06, 0.95, 1.1] : [1, 0.93, 1.06, 0.9])[rang % 4];
     const halten = faktor === 1;
     player.preservesPitch = halten; player.mozPreservesPitch = halten; player.webkitPreservesPitch = halten;
     const r = Math.min(2, Math.max(0.5, tempo * faktor));
@@ -124,19 +173,22 @@ function spiele(url, opts, text) {
 }
 // Ergebnis: true (fertig), false (abgebrochen) oder { rest } (mit der Gerätestimme weitersprechen)
 async function neuroSprich(text, opts, meinLauf) {
-  const teile = stuecke(text);
+  const teile = stuecke(text), wer = opts.wer || 'mann';
   for (let i = 0; i < teile.length; i++) {
-    const p = neuro.erzeuge(teile[i]);
-    if (teile[i + 1]) neuro.erzeuge(teile[i + 1]).catch(() => {});
-    else if (i === 0 && opts.vorladen) neuro.erzeuge(stuecke(opts.vorladen)[0]).catch(() => {});
+    const p = neuro.erzeuge(teile[i], wer);
+    if (teile[i + 1]) neuro.erzeuge(teile[i + 1], wer).catch(() => {});
+    else if (i === 0 && opts.vorladen?.text) {
+      const w2 = rolleInfo(opts.vorladen.rolle).g || 'mann';
+      if (neuro.bereit(w2)) neuro.erzeuge(stuecke(opts.vorladen.text)[0], w2).catch(() => {});
+    }
     let url;
-    try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e); return { rest: teile.slice(i).join(' ') }; }
+    try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e, wer); return { rest: teile.slice(i).join(' ') }; }
     if (lauf !== meinLauf) return false;
     while (pausiert) { await new Promise((r) => { pauseWarten = r; }); if (lauf !== meinLauf) return false; }
     const ok = await spiele(url, opts, teile[i]);
-    if (ok === 'ersatz') { neuro.fehlschlag(); return { rest: teile.slice(i).join(' ') }; }
+    if (ok === 'ersatz') { neuro.fehlschlag(null, wer); return { rest: teile.slice(i).join(' ') }; }
     if (!ok || lauf !== meinLauf) return false;
-    neuro.erfolg();
+    neuro.erfolg(wer);
   }
   return true;
 }
@@ -144,9 +196,10 @@ async function neuroSprich(text, opts, meinLauf) {
 // Liest Text vor. opts: { rolle, rate }. Ohne opts.intern beendet ein neuer Aufruf jede laufende Wiedergabe.
 export function speak(text, opts = {}) {
   if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); abbrechen(); neuStopp(); }
-  if (!opts.geraet && neuro.bereit() && player && String(text).trim()) {
+  const wer = rolleInfo(opts.rolle).g || 'mann';
+  if (!opts.geraet && neuro.bereit(wer) && player && String(text).trim()) {
     const meinLauf = lauf;
-    return neuroSprich(String(text), opts, meinLauf).then((r) => (r && typeof r === 'object' ? (lauf === meinLauf ? geraetSprich(r.rest, opts) : false) : r));
+    return neuroSprich(String(text), { ...opts, wer }, meinLauf).then((r) => (r && typeof r === 'object' ? (lauf === meinLauf ? geraetSprich(r.rest, opts) : false) : r));
   }
   neuro.bedarf();
   return geraetSprich(text, opts);
@@ -162,12 +215,9 @@ function geraetSprich(text, opts = {}) {
     u.rate = String(text).trim().length < 14 ? basis * 0.85 : basis;
     u.volume = 1; u.pitch = 1;
     if (!stimmen.length) ladeStimmen();
-    if (opts.rolle != null) {
-      const i = rolleNr(opts.rolle);
-      const gute = stimmen.filter((v) => stimmenWert(v) >= stimmenWert(stimmen[0]) - 10);
-      if (gute.length > 1) u.voice = gute[i % gute.length];
-      else { if (stimmen[0]) u.voice = stimmen[0]; u.pitch = [1, 1.2, 0.85, 1.1][i % 4]; }
-    } else if (stimmen[0]) u.voice = stimmen[0];
+    const wahl = waehleStimme(rolleInfo(opts.rolle));
+    if (wahl.voice) u.voice = wahl.voice;
+    u.pitch = wahl.pitch;
     let fertig = false, netz = null, gestartet = false, waechter = null;
     const ende = (ok) => { if (!fertig) { fertig = true; clearTimeout(netz); clearTimeout(waechter); if (aktuell === u) aktuell = null; melde(); resolve(ok); } };
     u.onend = () => ende(true);
@@ -194,12 +244,12 @@ export async function speakDialog(zeilen, opts = {}) {
   for (let zi = 0; zi < zeilen.length; zi++) {
     const z = zeilen[zi];
     // KI-Stimme: ganze Zeile auf einmal (klingt natürlicher, Pause ist sowieso sekundengenau); nächste Zeile vorausberechnen
-    const ki = neuro.bereit();
+    const ki = neuro.bereit(rolleInfo(z.rolle ?? 0).g || 'mann');
     for (const satz of ki ? [z.text] : saetze(z.text)) {
       for (;;) {
         if (lauf !== meinLauf || opts.abbruch?.()) return false;
         if (pausiert) { await new Promise((r) => { pauseWarten = r; }); continue; }
-        const r = await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, vorladen: ki ? zeilen[zi + 1]?.text : undefined });
+        const r = await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, vorladen: ki ? zeilen[zi + 1] : undefined });
         if (lauf !== meinLauf) return false;
         if (pausiert && r !== true) continue; // Gerätestimme: nach dem Fortsetzen denselben Satz noch einmal
         await new Promise((r) => setTimeout(r, 200)); // kurze Pause nach jedem Satz
