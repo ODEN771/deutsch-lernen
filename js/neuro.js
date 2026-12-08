@@ -2,11 +2,8 @@
 // Männerstimme „thorsten“ und Frauenstimme „kerstin“. Klappt etwas nicht, nutzt audio.js automatisch die Gerätestimme.
 import { store } from './storage.js';
 
-export const STIMMEN = { mann: 'de_DE-thorsten-medium', frau: 'de_DE-kerstin-low' };
-const QUELLEN = globalThis.__NEURO_QUELLEN || [
-  'https://esm.sh/@diffusionstudio/vits-web@1.0.3?deps=onnxruntime-web@1.18.0',
-  'https://cdn.jsdelivr.net/npm/@diffusionstudio/vits-web@1.0.3/+esm',
-];
+// Piper-Stimmen von Hugging Face (rhasspy/piper-voices)
+export const STIMMEN = { mann: 'de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx', frau: 'de/de_DE/kerstin/low/de_DE-kerstin-low.onnx' };
 const UA = navigator.userAgent;
 const handy = /Android|iPad|iPhone|iPod/i.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 // Merker: Modell liegt auf diesem Gerät
@@ -16,7 +13,7 @@ export const merk = {
   set: (w, v) => { try { v ? localStorage.setItem(MERK[w], v) : localStorage.removeItem(MERK[w]); } catch { /* egal */ } },
 };
 
-export const moeglich = () => typeof Worker !== 'undefined' && typeof WebAssembly === 'object' && !!navigator.storage?.getDirectory
+export const moeglich = () => typeof Worker !== 'undefined' && typeof WebAssembly === 'object' && typeof caches !== 'undefined' && typeof BigInt64Array !== 'undefined'
   && typeof Audio !== 'undefined' && !/FBAN|FBAV|FB_IAB|Instagram|Snapchat|TikTok|musical_ly|; wv\)/i.test(UA);
 const modus = () => store.s.profile.kiStimme; // 'an' | 'aus' | undefined (automatisch)
 
@@ -47,10 +44,11 @@ function rufe(typ, daten = {}, beiFortschritt) {
       if (data.ok) o.ok(data); else o.nein(new Error(data.fehler || 'Fehler'));
     };
     worker.onerror = (e) => { e.preventDefault?.(); beendeWorker('Hintergrund-Thread: ' + (e.message || 'Fehler')); };
+    if (globalThis.__NEURO_TEST) worker.postMessage({ typ: 'test', quellen: globalThis.__NEURO_TEST });
   }
   return new Promise((ok, nein) => {
     const id = ++nr; offen.set(id, { ok, nein, beiFortschritt });
-    worker.postMessage({ id, typ, quellen: QUELLEN, stimme: STIMMEN.mann, ...daten });
+    worker.postMessage({ id, typ, ...daten });
   });
 }
 export const mitFrist = (p, ms) => new Promise((ok, nein) => {
@@ -69,7 +67,7 @@ export async function start() {
   if (!merk.get('mann') && !autoLaden()) return setze({ stand: 'fehlt' });
   setze({ stand: 'pruefen', fehler: '' });
   let liste;
-  try { ({ liste } = await mitFrist(rufe('status'), 45000)); } catch (e) { return fehler(e); }
+  try { ({ da: liste } = await mitFrist(rufe('status', { pfade: [STIMMEN.mann, STIMMEN.frau] }), 45000)); } catch (e) { return fehler(e); }
   const hatF = liste.includes(STIMMEN.frau);
   merk.set('frau', hatF ? '1' : null);
   if (!liste.includes(STIMMEN.mann)) { merk.set('mann', null); return autoLaden() ? laden() : setze({ stand: 'fehlt' }); }
@@ -83,7 +81,8 @@ export async function laden() {
   if (zustand.stand !== 'bereit') {
     setze({ stand: 'laedt', anteil: 0, fehler: '' });
     try {
-      await mitFrist(rufe('laden', { stimme: STIMMEN.mann }, (a) => setze({ anteil: a })), 20 * 60000);
+      try { navigator.storage?.persist?.(); } catch { /* egal */ }
+      await mitFrist(rufe('laden', { pfad: STIMMEN.mann }, (a) => setze({ anteil: a })), 20 * 60000);
       merk.set('mann', '1');
     } catch (e) { return fehler(e); }
     await aufwaermen();
@@ -100,7 +99,7 @@ async function aufwaermen() {
 async function frauLaden() {
   setze({ frau: 'laedt', frauAnteil: 0 });
   try {
-    await mitFrist(rufe('laden', { stimme: STIMMEN.frau }, (a) => setze({ frauAnteil: a })), 20 * 60000);
+    await mitFrist(rufe('laden', { pfad: STIMMEN.frau }, (a) => setze({ frauAnteil: a })), 20 * 60000);
     merk.set('frau', '1');
   } catch (e) { return setze({ frau: zustand.stand === 'bereit' ? 'fehler' : 'fehlt', fehler: String(e?.message || e).slice(0, 200) }); }
   await frauAufwaermen();
@@ -130,16 +129,18 @@ export function einschalten() { store.s.profile.kiStimme = 'an'; store.save(); i
 export function ausschalten() { store.s.profile.kiStimme = 'aus'; store.save(); setze({ stand: 'aus' }); }
 export async function loeschen() {
   store.s.profile.kiStimme = 'aus'; store.save();
-  for (const w of ['mann', 'frau']) { try { await mitFrist(rufe('loeschen', { stimme: STIMMEN[w] }), 30000); } catch { /* egal */ } merk.set(w, null); }
+  try { await mitFrist(rufe('loeschen'), 30000); } catch { /* egal */ }
+  for (const w of ['mann', 'frau']) merk.set(w, null);
   cache.clear(); beendeWorker('gelöscht'); setze({ stand: 'aus', anteil: 0, frau: 'fehlt', frauAnteil: 0 });
 }
 
 // ---- Erzeugen mit Zwischenspeicher (gleiche Texte sofort wieder abspielbar) ----
 const cache = new Map();
-export function erzeuge(text, wer = 'mann') {
-  const t = String(text).trim(), k = wer + '|' + t;
+// laenge: 1 = normales Tempo, > 1 langsamer (echt langsamer gesprochen, nicht gedehnt)
+export function erzeuge(text, wer = 'mann', laenge = 1) {
+  const t = String(text).trim(), k = `${wer}|${laenge}|${t}`;
   if (cache.has(k)) { const p = cache.get(k); cache.delete(k); cache.set(k, p); return p; }
-  const p = rufe('sprich', { text: t, stimme: STIMMEN[wer] || STIMMEN.mann }).then((d) => URL.createObjectURL(d.wav));
+  const p = rufe('sprich', { text: t, pfad: STIMMEN[wer] || STIMMEN.mann, laenge }).then((d) => URL.createObjectURL(d.wav));
   p.catch(() => cache.delete(k));
   cache.set(k, p);
   if (cache.size > 150) {

@@ -1,44 +1,140 @@
-// KI-Stimme im Hintergrund-Thread: Piper (neuronales Vorlesen, Open Source) über ONNX Runtime im Browser.
-// Bibliothek: @diffusionstudio/vits-web (MIT). Modell und Laufzeit werden einmal geladen und im Browser gespeichert (OPFS).
-// Aufträge werden nacheinander erledigt, damit nie zwei Berechnungen gleichzeitig laufen.
-let bib = null;
-async function bibliothek(quellen) {
-  if (bib) return bib;
+// KI-Stimmen im Hintergrund-Thread: Piper-Stimmen (Open Source) mit ONNX Runtime direkt im Browser.
+// Eigene Ausführung statt Fertig-Paket: Modell und Aussprache-Modul bleiben geladen (ca. 0,4 s statt 2–5 s pro Satz),
+// natürliche Pausen zwischen Sätzen, einheitliche Lautstärke, langsames Sprechen ohne Verzerrung.
+const T = (k, d) => (self.__TEST_QUELLEN || {})[k] || d; // nur für automatische Tests
+const ORT_QUELLEN = ['https://esm.sh/onnxruntime-web@1.18.0', 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.18.0/+esm'];
+const ORT_WASM = 'https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.18.0/';
+const PHON_QUELLEN = ['https://esm.sh/@diffusionstudio/vits-web@1.0.3/dist/piper-DeOu3H9E.js', 'https://cdn.jsdelivr.net/npm/@diffusionstudio/vits-web@1.0.3/dist/piper-DeOu3H9E.js'];
+const PHON_WASM = 'https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize';
+const HF = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/';
+const CACHE = 'ki-stimmen-v1';
+
+let ort = null, phon = null, phonOk = null;
+const sitzungen = new Map();
+const url = (pfad) => T('hf', HF) + pfad;
+
+async function erstesModul(quellen) {
   let letzter = null;
-  for (const q of quellen) {
-    try {
-      const m = await import(q);
-      const t = typeof m.predict === 'function' ? m : m.default;
-      if (t && typeof t.predict === 'function') { bib = t; return bib; }
-      letzter = new Error('Schnittstelle fehlt: ' + q);
-    } catch (e) { letzter = e; }
+  for (const q of quellen) { try { return await import(q); } catch (e) { letzter = e; } }
+  throw letzter || new Error('Modul nicht geladen');
+}
+async function laufzeit() {
+  if (ort) return ort;
+  const m = await erstesModul(T('ort', ORT_QUELLEN)); ort = m.InferenceSession ? m : m.default;
+  if (ort.env?.wasm) {
+    ort.env.wasm.wasmPaths = ORT_WASM;
+    ort.env.wasm.numThreads = self.crossOriginIsolated ? Math.min(4, navigator.hardwareConcurrency || 1) : 1;
   }
-  throw letzter || new Error('Bibliothek nicht geladen');
+  return ort;
+}
+async function aussprache() {
+  if (phon) return phon;
+  const m = await erstesModul(T('phon', PHON_QUELLEN));
+  phon = await m.createPiperPhonemize({
+    print: (l) => { try { phonOk?.(JSON.parse(l).phoneme_ids); } catch { /* egal */ } },
+    printErr: () => {},
+    locateFile: (l) => (l.endsWith('.wasm') ? PHON_WASM + '.wasm' : l.endsWith('.data') ? PHON_WASM + '.data' : l),
+  });
+  return phon;
+}
+const phoneme = (text, sprache) => new Promise((ok, nein) => {
+  phonOk = ok;
+  try { phon.callMain(['-l', sprache, '--input', JSON.stringify([{ text }]), '--espeak_data', '/espeak-ng-data']); } catch (e) { nein(e); }
+  setTimeout(() => nein(new Error('Aussprache: keine Antwort')), 5000);
+});
+
+// ---- Speicher: Cache-Speicher des Browsers (überall verfügbar); ältere Downloads (OPFS) werden übernommen ----
+async function ausOpfs(datei) {
+  try { const d = await (await navigator.storage.getDirectory()).getDirectoryHandle('piper'); return await (await d.getFileHandle(datei)).getFile(); } catch { return null; }
+}
+async function istDa(pfad) {
+  const c = await caches.open(CACHE);
+  return !!(await c.match(url(pfad))) || !!(await ausOpfs(pfad.split('/').pop()));
+}
+async function holen(pfad, beiFortschritt) {
+  const c = await caches.open(CACHE);
+  const da = await c.match(url(pfad)); if (da) return da.blob();
+  const alt = await ausOpfs(pfad.split('/').pop());
+  if (alt && alt.size > 1000) { try { await c.put(url(pfad), new Response(alt)); } catch { /* egal */ } return alt; }
+  const r = await fetch(url(pfad)); if (!r.ok) throw new Error(`Download ${r.status}`);
+  const gesamt = +r.headers.get('content-length') || 0; const teile = []; let geladen = 0;
+  const leser = r.body.getReader();
+  for (;;) { const { done, value } = await leser.read(); if (done) break; teile.push(value); geladen += value.length; if (gesamt) beiFortschritt?.(geladen / gesamt); }
+  const blob = new Blob(teile);
+  try { await c.put(url(pfad), new Response(blob)); } catch { /* Speicher voll: diesmal nur im Arbeitsspeicher */ }
+  return blob;
+}
+async function sitzung(pfad) {
+  if (sitzungen.has(pfad)) return sitzungen.get(pfad);
+  const [o, cfgBlob] = await Promise.all([laufzeit(), holen(pfad + '.json')]);
+  const cfg = JSON.parse(await cfgBlob.text());
+  const modell = await (await holen(pfad)).arrayBuffer();
+  const s = { sess: await o.InferenceSession.create(modell), cfg };
+  sitzungen.set(pfad, s);
+  return s;
 }
 
-async function arbeite({ id, typ, text, stimme, quellen }) {
+// ---- Sprechen ----
+// Text in Sätze teilen (nichts geht verloren), jeden Satz einzeln berechnen, dazwischen natürliche Pausen
+const saetze = (t) => (String(t).match(/[^.!?…]+[.!?…]*["“”»)]?\s*|[.!?…]+/g) || [String(t)]).map((x) => x.trim()).filter(Boolean);
+async function sprich({ text, pfad, sid = 0, laenge = 1 }) {
+  const [{ sess, cfg }] = await Promise.all([sitzung(pfad), aussprache()]);
+  const sr = cfg.audio.sample_rate, stuecke = [];
+  const teile = saetze(text);
+  for (let i = 0; i < teile.length; i++) {
+    const ids = await phoneme(teile[i], cfg.espeak.voice);
+    const feeds = {
+      input: new ort.Tensor('int64', BigInt64Array.from(ids.map(BigInt)), [1, ids.length]),
+      input_lengths: new ort.Tensor('int64', BigInt64Array.from([BigInt(ids.length)]), [1]),
+      // lebendige, natürliche Betonung (Piper-Standardwerte); laenge > 1 = langsamer, ohne die Tonhöhe zu verändern
+      scales: new ort.Tensor('float32', Float32Array.from([0.667, (cfg.inference?.length_scale || 1) * laenge, 0.8]), [3]),
+    };
+    if (Object.keys(cfg.speaker_id_map || {}).length) feeds.sid = new ort.Tensor('int64', BigInt64Array.from([BigInt(sid)]), [1]);
+    stuecke.push((await sess.run(feeds)).output.data);
+    if (i < teile.length - 1) stuecke.push(new Float32Array(Math.round(sr * (/[?!]["“”»)]?$/.test(teile[i]) ? 0.38 : 0.3) * Math.min(1.4, laenge))));
+  }
+  return wav(stuecke, sr);
+}
+// Zusammenfügen, sanft ein-/ausblenden und auf gleiche, kräftige Lautstärke bringen
+function wav(stuecke, sr) {
+  const n = stuecke.reduce((a, s) => a + s.length, 0); const x = new Float32Array(n); let o = 0;
+  for (const s of stuecke) { x.set(s, o); o += s.length; }
+  let spitze = 0; for (let i = 0; i < n; i++) { const a = Math.abs(x[i]); if (a > spitze) spitze = a; }
+  const g = spitze > 0 ? 0.92 / spitze : 1, f = Math.min(n >> 1, Math.round(sr * 0.008));
+  const buf = new ArrayBuffer(44 + n * 2), d = new DataView(buf);
+  const w = (p, s) => { for (let i = 0; i < s.length; i++) d.setUint8(p + i, s.charCodeAt(i)); };
+  w(0, 'RIFF'); d.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true);
+  d.setUint32(24, sr, true); d.setUint32(28, sr * 2, true); d.setUint16(32, 2, true); d.setUint16(34, 16, true); w(36, 'data'); d.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++) {
+    let v = x[i] * g; if (i < f) v *= i / f; else if (i > n - f) v *= (n - i) / f;
+    d.setInt16(44 + i * 2, Math.max(-32768, Math.min(32767, Math.round(v * 32767))), true);
+  }
+  return new Blob([buf], { type: 'audio/wav' });
+}
+
+async function arbeite({ id, typ, ...a }) {
   try {
-    const t = await bibliothek(quellen);
     if (typ === 'status') {
-      const s = await t.stored();
-      postMessage({ id, ok: true, liste: Array.isArray(s) ? s : [] });
+      const da = []; for (const p of a.pfade) if (await istDa(p)) da.push(p);
+      postMessage({ id, ok: true, da });
     } else if (typ === 'laden') {
-      await t.download(stimme, (p) => {
-        if (p && /\.onnx$/.test(p.url || '') && p.total) postMessage({ id, anteil: Math.min(1, p.loaded / p.total) });
-      });
+      await holen(a.pfad + '.json');
+      await holen(a.pfad, (x) => postMessage({ id, anteil: x }));
+      await Promise.all([laufzeit(), aussprache()]);
       postMessage({ id, ok: true });
     } else if (typ === 'sprich') {
-      const wav = await t.predict({ text, voiceId: stimme });
-      if (!wav || !wav.size) throw new Error('Leere Audiodaten');
-      postMessage({ id, ok: true, wav });
+      postMessage({ id, ok: true, wav: await sprich(a) });
     } else if (typ === 'loeschen') {
-      await t.remove(stimme);
+      await caches.delete(CACHE); sitzungen.clear();
+      try { await (await navigator.storage.getDirectory()).removeEntry('piper', { recursive: true }); } catch { /* egal */ }
       postMessage({ id, ok: true });
     } else throw new Error('Unbekannter Auftrag: ' + typ);
   } catch (e) {
     postMessage({ id, ok: false, fehler: String(e?.message || e).slice(0, 300) });
   }
 }
-
 let kette = Promise.resolve();
-self.onmessage = ({ data }) => { kette = kette.then(() => arbeite(data)); };
+self.onmessage = ({ data }) => {
+  if (data?.typ === 'test') { self.__TEST_QUELLEN = data.quellen; return; }
+  kette = kette.then(() => arbeite(data));
+};

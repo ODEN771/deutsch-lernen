@@ -103,13 +103,13 @@ function waehleStimme({ g, rang }) {
   if (!stimmen.length) ladeStimmen();
   if (!g) return { voice: stimmen[0], pitch: 1 };
   const passend = stimmen.filter((v) => stimmeGeschlecht(v) === g);
-  const variante = (r) => (g === 'mann' ? [1, 0.9, 1.08, 0.85] : [1, 1.1, 0.93, 1.15])[r % 4];
+  const variante = (r) => (g === 'mann' ? [1, 0.96, 1.04] : [1, 1.04, 0.96])[r % 3]; // nur ganz leicht – starke Verstellung klingt unheimlich
   if (passend.length) {
     const gute = passend.filter((v) => stimmenWert(v) >= stimmenWert(passend[0]) - 10);
     return { voice: gute[rang % gute.length], pitch: variante(Math.floor(rang / gute.length)) };
   }
   const v = stimmen[0], vg = v ? stimmeGeschlecht(v) : null;
-  const basis = g === 'mann' ? (vg === 'mann' ? 1 : 0.65) : (vg === 'frau' ? 1 : 1.4);
+  const basis = g === 'mann' ? (vg === 'mann' ? 1 : 0.85) : (vg === 'frau' ? 1 : 1.15);
   return { voice: v, pitch: Math.min(2, basis * variante(rang)) };
 }
 
@@ -154,15 +154,10 @@ function spiele(url, opts, text) {
       ende(x) { if (fertig) return; fertig = true; player.onended = player.onerror = null; if (neuAktiv === ctl) neuAktiv = null; melde(); resolve(x); },
     };
     neuAktiv = ctl;
-    const basis = (opts.rate || store.s.profile.tempo || 1) * 0.95;
-    const tempo = String(text).trim().length < 14 ? basis * 0.9 : basis;
-    // Zweite, dritte … Rolle desselben Geschlechts: etwas tiefere oder höhere Stimme
-    const { g, rang } = rolleInfo(opts.rolle);
-    const faktor = (g === 'frau' ? [1, 1.06, 0.95, 1.1] : [1, 0.93, 1.06, 0.9])[rang % 4];
-    const halten = faktor === 1;
-    player.preservesPitch = halten; player.mozPreservesPitch = halten; player.webkitPreservesPitch = halten;
-    const r = Math.min(2, Math.max(0.5, tempo * faktor));
-    player.defaultPlaybackRate = r; player.src = url; player.playbackRate = r; player.volume = 1;
+    // Immer Originalgeschwindigkeit: kein Dehnen, keine verstellte Tonhöhe (das klingt roboterhaft).
+    // Das Tempo steuert die KI selbst beim Sprechen (laenge).
+    player.preservesPitch = true; player.mozPreservesPitch = true; player.webkitPreservesPitch = true;
+    player.defaultPlaybackRate = 1; player.src = url; player.playbackRate = 1; player.volume = 1;
     player.onended = () => ctl.ende(true);
     player.onerror = () => ctl.ende('ersatz');
     player.play().then(() => melde()).catch((e) => {
@@ -172,14 +167,21 @@ function spiele(url, opts, text) {
   });
 }
 // Ergebnis: true (fertig), false (abgebrochen) oder { rest } (mit der Gerätestimme weitersprechen)
+// Sprechtempo der KI: 1 = natürlich; langsamer Modus (🐢) spricht wirklich langsamer, einzelne Wörter etwas deutlicher
+function laengeFuer(text, opts) {
+  const tempo = opts.rate || store.s.profile.tempo || 1;
+  const kurz = String(text).trim().length < 14 ? 1.12 : 1;
+  const { rang } = rolleInfo(opts.rolle);
+  return Math.round(Math.min(1.8, Math.max(0.7, (1 / tempo) * kurz * (rang % 2 ? 1.06 : 1))) * 100) / 100;
+}
 async function neuroSprich(text, opts, meinLauf) {
-  const teile = stuecke(text), wer = opts.wer || 'mann';
+  const teile = stuecke(text), wer = opts.wer || 'mann', laenge = laengeFuer(text, opts);
   for (let i = 0; i < teile.length; i++) {
-    const p = neuro.erzeuge(teile[i], wer);
-    if (teile[i + 1]) neuro.erzeuge(teile[i + 1], wer).catch(() => {});
+    const p = neuro.erzeuge(teile[i], wer, laenge);
+    if (teile[i + 1]) neuro.erzeuge(teile[i + 1], wer, laenge).catch(() => {});
     else if (i === 0 && opts.vorladen?.text) {
-      const w2 = rolleInfo(opts.vorladen.rolle).g || 'mann';
-      if (neuro.bereit(w2)) neuro.erzeuge(stuecke(opts.vorladen.text)[0], w2).catch(() => {});
+      const v = opts.vorladen, w2 = rolleInfo(v.rolle).g || 'mann';
+      if (neuro.bereit(w2)) neuro.erzeuge(stuecke(v.text)[0], w2, laengeFuer(v.text, { rate: opts.rate, rolle: v.rolle })).catch(() => {});
     }
     let url;
     try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e, wer); return { rest: teile.slice(i).join(' ') }; }
@@ -211,8 +213,9 @@ function geraetSprich(text, opts = {}) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'de-DE';
     // Deutlicher: etwas langsamer als normal, einzelne Wörter noch etwas langsamer; immer volle Lautstärke
-    const basis = (opts.rate || store.s.profile.tempo || 1) * 0.9;
-    u.rate = String(text).trim().length < 14 ? basis * 0.85 : basis;
+    // Natürliches Tempo; nur einzelne Wörter etwas langsamer
+    const basis = (opts.rate || store.s.profile.tempo || 1) * 0.97;
+    u.rate = String(text).trim().length < 14 ? basis * 0.9 : basis;
     u.volume = 1; u.pitch = 1;
     if (!stimmen.length) ladeStimmen();
     const wahl = waehleStimme(rolleInfo(opts.rolle));
@@ -239,8 +242,23 @@ function geraetSprich(text, opts = {}) {
 }
 // Kurze Sätze statt langer Texte: Chrome bricht lange Äußerungen sonst ab, und Pause/Fortsetzen ist satzgenau.
 const saetze = (t) => (String(t).match(/[^.!?…]+[.!?…]*["“”»]?\s*|[.!?…]+/g) || [String(t)]).map((x) => x.trim()).filter(Boolean);
+// Vor dem Abspielen das ganze Gespräch lesen: jede Person bekommt ihre feste Stimme (Mann/Frau),
+// Personen ohne erkennbares Geschlecht bekommen das Gegenteil ihres Gesprächspartners.
+function besetzen(zeilen) {
+  resetRollen();
+  const namen = [...new Set(zeilen.map((z) => z.rolle ?? 0))];
+  const bekannt = namen.filter((n) => geschlecht(n)), offen = namen.filter((n) => !geschlecht(n));
+  bekannt.forEach((n) => rolleInfo(n));
+  for (const n of offen) {
+    const gs = [...rollen.values()].map((x) => x.g);
+    const m = gs.filter((x) => x === 'mann').length, f = gs.length - m;
+    const g = m > f ? 'frau' : f > m ? 'mann' : (gs.length ? (gs[gs.length - 1] === 'mann' ? 'frau' : 'mann') : 'mann');
+    rollen.set(n, { g, rang: gs.filter((x) => x === g).length });
+  }
+}
 export async function speakDialog(zeilen, opts = {}) {
   stopSpeak(); const meinLauf = lauf;
+  besetzen(zeilen);
   for (let zi = 0; zi < zeilen.length; zi++) {
     const z = zeilen[zi];
     // KI-Stimme: ganze Zeile auf einmal (klingt natürlicher, Pause ist sowieso sekundengenau); nächste Zeile vorausberechnen
@@ -252,11 +270,13 @@ export async function speakDialog(zeilen, opts = {}) {
         const r = await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, vorladen: ki ? zeilen[zi + 1] : undefined });
         if (lauf !== meinLauf) return false;
         if (pausiert && r !== true) continue; // Gerätestimme: nach dem Fortsetzen denselben Satz noch einmal
-        await new Promise((r) => setTimeout(r, 200)); // kurze Pause nach jedem Satz
+        if (!ki) await new Promise((r) => setTimeout(r, 250)); // Pause nach jedem Satz (die KI macht sie selbst)
         break;
       }
     }
-    await new Promise((r) => setTimeout(r, 400)); // längere Pause beim Sprecherwechsel
+    // Natürliche Pause: länger, wenn eine andere Person weiterspricht
+    const wechsel = zeilen[zi + 1] && (zeilen[zi + 1].rolle ?? 0) !== (z.rolle ?? 0);
+    await new Promise((r) => setTimeout(r, wechsel ? 550 : 350));
   }
   melde();
   return true;
