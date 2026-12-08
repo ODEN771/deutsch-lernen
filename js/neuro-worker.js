@@ -86,14 +86,33 @@ async function sprich({ text, pfad, sid = 0, laenge = 1 }) {
     const feeds = {
       input: new ort.Tensor('int64', BigInt64Array.from(ids.map(BigInt)), [1, ids.length]),
       input_lengths: new ort.Tensor('int64', BigInt64Array.from([BigInt(ids.length)]), [1]),
-      // lebendige, natürliche Betonung (Piper-Standardwerte); laenge > 1 = langsamer, ohne die Tonhöhe zu verändern
-      scales: new ort.Tensor('float32', Float32Array.from([0.667, (cfg.inference?.length_scale || 1) * laenge, 0.8]), [3]),
+      // Werte des Modells selbst (für die Mehrsprecher-Stimmen 0,333): höhere Werte machen manche Stimmen
+      // unruhig – lange Pausen, gedehnte Wörter, Nuscheln. laenge > 1 = langsamer, ohne die Tonhöhe zu verändern
+      scales: new ort.Tensor('float32', Float32Array.from([cfg.inference?.noise_scale ?? 0.333, (cfg.inference?.length_scale || 1) * laenge, cfg.inference?.noise_w ?? 0.333]), [3]),
     };
     if (Object.keys(cfg.speaker_id_map || {}).length) feeds.sid = new ort.Tensor('int64', BigInt64Array.from([BigInt(sid)]), [1]);
-    stuecke.push((await sess.run(feeds)).output.data);
+    stuecke.push(straffen((await sess.run(feeds)).output.data, sr));
     if (i < teile.length - 1) stuecke.push(new Float32Array(Math.round(sr * (/[?!]["“”»)]?$/.test(teile[i]) ? 0.38 : 0.3) * Math.min(1.4, laenge))));
   }
   return wav(stuecke, sr);
+}
+// Stille am Anfang/Ende abschneiden und zu lange Pausen mitten im Satz kürzen (max. 0,3 s)
+function straffen(x, sr) {
+  let pk = 0; for (let i = 0; i < x.length; i++) pk = Math.max(pk, Math.abs(x[i]));
+  if (!pk) return x;
+  const F = Math.round(sr * 0.01), grenze = pk * 0.02, still = [];
+  for (let s = 0; s < x.length; s += F) { let m = 0; for (let i = s; i < Math.min(x.length, s + F); i++) m = Math.max(m, Math.abs(x[i])); still.push(m < grenze); }
+  let a = still.indexOf(false), e = still.lastIndexOf(false);
+  if (a < 0) return x;
+  a = Math.max(0, a - 4); e = Math.min(still.length - 1, e + 6);
+  const teile = []; let lauf = 0, maxPause = 30;
+  for (let f = a; f <= e; f++) {
+    if (still[f]) { lauf++; if (lauf > maxPause) continue; } else lauf = 0;
+    teile.push(x.subarray(f * F, Math.min(x.length, (f + 1) * F)));
+  }
+  const out = new Float32Array(teile.reduce((n, t) => n + t.length, 0)); let o = 0;
+  for (const t of teile) { out.set(t, o); o += t.length; }
+  return out;
 }
 // Biquad-Filter (Audio-EQ-Cookbook)
 function biquad(x, sr, typ, f0, q, dbGain = 0) {

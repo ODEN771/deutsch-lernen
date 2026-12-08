@@ -6,15 +6,19 @@ import { store } from './storage.js';
 // Aus allen 236 Stimmen wurden die weichsten, klarsten ausgewählt (Tonhöhe, Klarheit, Rauschen, Lebendigkeit gemessen).
 export const MODELL = 'de/de_DE/mls/medium/de_DE-mls-medium.onnx';
 const ALTE = ['de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx', 'de/de_DE/kerstin/low/de_DE-kerstin-low.onnx'];
-// Ausgewählt aus allen 236 Stimmen (gemessen: Tonhöhe, Klarheit, Rauschabstand, Lebendigkeit, kein dumpfer Klang).
-// Frauen 187–212 Hz, Männer 119–145 Hz (keine tiefen, „dicken“ Stimmen).
-export const KANDIDATEN = { frau: [68, 143, 26, 84, 120, 217], mann: [105, 172, 208, 67, 222, 34] };
+// Ausgewählt aus allen 236 Stimmen (gemessen: Tonhöhe, Klarheit, Rauschabstand, kein dumpfer Klang)
+// und danach auf Stabilität geprüft (gleiches Tempo bei jedem Satz, keine langen Pausen, Tonhöhe bleibt gleich).
+// Unruhige Stimmen (68, 143, 172, 117, 34, 208, 217) wurden entfernt.
+export const KANDIDATEN = { frau: [15, 84, 26, 120, 197], mann: [105, 67, 222, 159, 229] };
+// Tempo-Ausgleich je Stimme (gemessen), damit alle gleich ruhig sprechen
+const TEMPO = { 120: 1.15, 105: 1.2, 67: 1.12, 159: 1.12, 229: 0.95 };
 // Aktuelle Besetzung (kann im Profil geändert werden): Stimmen für Frauen, Männer und die Erzählstimme
 export function besetzung() {
   const w = store.s.profile.kiBesetzung || {};
-  const gueltig = (l, d) => (Array.isArray(l) && l.length ? l : d);
-  const frau = gueltig(w.frau, KANDIDATEN.frau.slice(0, 3)), mann = gueltig(w.mann, KANDIDATEN.mann.slice(0, 3));
-  return { frau, mann, erzaehler: w.erzaehler ?? frau[0] };
+  const gueltig = (l, g, d) => { const x = Array.isArray(l) ? l.filter((sid) => KANDIDATEN[g].includes(sid)) : []; return x.length ? x : d; };
+  const frau = gueltig(w.frau, 'frau', KANDIDATEN.frau.slice(0, 3)), mann = gueltig(w.mann, 'mann', KANDIDATEN.mann.slice(0, 3));
+  const alle = [...KANDIDATEN.frau, ...KANDIDATEN.mann];
+  return { frau, mann, erzaehler: alle.includes(w.erzaehler) ? w.erzaehler : frau[0] };
 }
 export function setzeBesetzung(b) { store.s.profile.kiBesetzung = { ...besetzung(), ...b }; store.save(); cache.clear(); }
 const UA = navigator.userAgent;
@@ -127,7 +131,7 @@ const cache = new Map();
 export function erzeuge(text, sid, laenge = 1) {
   const t = String(text).trim(), k = `${sid}|${laenge}|${t}`;
   if (cache.has(k)) { const p = cache.get(k); cache.delete(k); cache.set(k, p); return p; }
-  const p = rufe('sprich', { text: t, pfad: MODELL, sid, laenge }).then((d) => URL.createObjectURL(d.wav));
+  const p = rufe('sprich', { text: t, pfad: MODELL, sid, laenge: Math.round(laenge * (TEMPO[sid] || 1) * 100) / 100 }).then((d) => URL.createObjectURL(d.wav));
   p.catch(() => cache.delete(k));
   cache.set(k, p);
   if (cache.size > 150) {
