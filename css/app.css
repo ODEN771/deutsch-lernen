@@ -539,3 +539,7 @@ html[lang=ar] [lang=de] { direction: ltr; }
 .bs-zahl{background:var(--flaeche2,#f6f4ef);border-radius:14px;padding:.7rem .9rem;display:flex;flex-direction:column}
 .bs-zahl strong{font-size:1.6rem}.bs-zahl span{font-size:.85rem;opacity:.8}
 .bs-links{list-style:none;padding:0;display:grid;gap:.4rem}.bs-links .klein{opacity:.6;word-break:break-all}
+
+.ki-balken{width:100%;height:12px;accent-color:var(--akzent,#2f6f4f)}
+.ki-stimme .erfolg{color:#1d7a3a;font-weight:600}
+.ki-angebot{flex-direction:column;align-items:stretch}.ki-angebot .knopfreihe{margin:0}

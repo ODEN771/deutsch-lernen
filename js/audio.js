@@ -1,6 +1,7 @@
 // Audio: Sprachausgabe (Web Speech API), Aufnahme (MediaRecorder), Erkennung (SpeechRecognition), Soundeffekte
 import { store } from './storage.js';
 import { lev, norm } from './check.js';
+import * as neuro from './neuro.js';
 
 const synth = window.speechSynthesis;
 let stimmen = [];
@@ -49,33 +50,109 @@ if (synth && (istIOS || istAndroid)) {
   const wecken = () => { try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.lang = 'de-DE'; synth.speak(u); } catch { /* egal */ } };
   addEventListener('pointerdown', wecken, { once: true, capture: true });
 }
-export const ttsVerfuegbar = () => !!synth;
+// Abspieler für die KI-Stimme. Beim ersten Tippen kurz stumm abspielen: danach darf er auf iPhone/Android jederzeit spielen.
+const player = typeof Audio !== 'undefined' ? new Audio() : null;
+const STILLE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+if (player) {
+  player.preload = 'auto';
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { /* egal */ } // iPhone: auch im Lautlos-Modus hörbar
+  addEventListener('pointerdown', () => { if (!neuAktiv && player.paused) { player.src = STILLE; player.play().catch(() => {}); } }, { once: true, capture: true });
+  // KI-Stimme kurz nach dem Start vorbereiten (blockiert die Seite nicht)
+  setTimeout(() => neuro.start(), 1500);
+}
+export const ttsVerfuegbar = () => !!synth || neuro.bereit();
 const rollen = new Map();
 export function resetRollen() { rollen.clear(); }
+const rolleNr = (rolle) => { if (rolle == null) return 0; if (!rollen.has(rolle)) rollen.set(rolle, rollen.size); return rollen.get(rolle); };
 
 // ---- Wiedergabe mit echtem Stopp und Pause ----
 // Jede neue Wiedergabe bekommt eine Laufnummer. Stopp erhöht die Nummer: laufende Dialoge brechen sofort ab.
 // Pause: der aktuelle Satz wird abgebrochen und beim Fortsetzen neu gesprochen
 // (speechSynthesis.pause() funktioniert mit vielen Stimmen nicht zuverlässig).
-let lauf = 0, pausiert = false, pauseWarten = null, abgebrochenUm = 0, aktuell = null;
+let lauf = 0, pausiert = false, pauseWarten = null, abgebrochenUm = 0, aktuell = null, neuAktiv = null;
 const zuhoerer = new Set();
-const melde = () => zuhoerer.forEach((f) => f({ pausiert, aktiv: !!synth?.speaking || pausiert }));
+const melde = () => zuhoerer.forEach((f) => f({ pausiert, aktiv: !!synth?.speaking || pausiert || !!neuAktiv }));
 export const aufZustand = (f) => { zuhoerer.add(f); return () => zuhoerer.delete(f); };
 export const istPausiert = () => pausiert;
 // Nur abbrechen, wenn wirklich etwas läuft: Chrome verschluckt sonst oft die nächste Äußerung.
 function abbrechen() {
   if (synth && (synth.speaking || synth.pending || synth.paused)) { synth.cancel(); abgebrochenUm = Date.now(); }
 }
+function neuStopp() { if (neuAktiv) { try { player.pause(); } catch { /* egal */ } neuAktiv.ende(false); } }
 export function stopSpeak() {
   lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.();
-  abbrechen(); melde();
+  abbrechen(); neuStopp(); melde();
 }
-export function pauseSpeak() { if (!synth || pausiert) return; pausiert = true; abbrechen(); melde(); }
-export function weiterSpeak() { if (!pausiert) return; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); melde(); }
+// KI-Stimme: echtes Anhalten der Audiodatei. Gerätestimme: Satz abbrechen und beim Fortsetzen neu sprechen.
+export function pauseSpeak() { if (pausiert) return; pausiert = true; if (neuAktiv) player.pause(); else abbrechen(); melde(); }
+export function weiterSpeak() {
+  if (!pausiert) return; pausiert = false;
+  if (neuAktiv) player.play().catch(() => neuAktiv?.ende('ersatz'));
+  const f = pauseWarten; pauseWarten = null; f?.(); melde();
+}
+
+// ---- KI-Stimme abspielen ----
+// Lange Texte in Abschnitte (~220 Zeichen) teilen: der nächste wird berechnet, während der aktuelle läuft.
+function stuecke(t) {
+  const out = []; let cur = '';
+  for (const x of saetze(t)) { if (cur && (cur + ' ' + x).length > 220) { out.push(cur); cur = x; } else cur = cur ? cur + ' ' + x : x; }
+  if (cur) out.push(cur);
+  return out.length ? out : [String(t)];
+}
+function spiele(url, opts, text) {
+  return new Promise((resolve) => {
+    let fertig = false;
+    const ctl = {
+      ende(x) { if (fertig) return; fertig = true; player.onended = player.onerror = null; if (neuAktiv === ctl) neuAktiv = null; melde(); resolve(x); },
+    };
+    neuAktiv = ctl;
+    const basis = (opts.rate || store.s.profile.tempo || 1) * 0.95;
+    const tempo = String(text).trim().length < 14 ? basis * 0.9 : basis;
+    // Andere Rollen im Dialog: etwas höhere oder tiefere Stimme
+    const faktor = [1, 1.12, 0.9, 1.06][rolleNr(opts.rolle) % 4];
+    const halten = faktor === 1;
+    player.preservesPitch = halten; player.mozPreservesPitch = halten; player.webkitPreservesPitch = halten;
+    const r = Math.min(2, Math.max(0.5, tempo * faktor));
+    player.defaultPlaybackRate = r; player.src = url; player.playbackRate = r; player.volume = 1;
+    player.onended = () => ctl.ende(true);
+    player.onerror = () => ctl.ende('ersatz');
+    player.play().then(() => melde()).catch((e) => {
+      if (e?.name !== 'AbortError') return ctl.ende('ersatz');
+      setTimeout(() => { if (neuAktiv === ctl && player.paused && !pausiert) ctl.ende('ersatz'); }, 400);
+    });
+  });
+}
+// Ergebnis: true (fertig), false (abgebrochen) oder { rest } (mit der Gerätestimme weitersprechen)
+async function neuroSprich(text, opts, meinLauf) {
+  const teile = stuecke(text);
+  for (let i = 0; i < teile.length; i++) {
+    const p = neuro.erzeuge(teile[i]);
+    if (teile[i + 1]) neuro.erzeuge(teile[i + 1]).catch(() => {});
+    else if (i === 0 && opts.vorladen) neuro.erzeuge(stuecke(opts.vorladen)[0]).catch(() => {});
+    let url;
+    try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e); return { rest: teile.slice(i).join(' ') }; }
+    if (lauf !== meinLauf) return false;
+    while (pausiert) { await new Promise((r) => { pauseWarten = r; }); if (lauf !== meinLauf) return false; }
+    const ok = await spiele(url, opts, teile[i]);
+    if (ok === 'ersatz') { neuro.fehlschlag(); return { rest: teile.slice(i).join(' ') }; }
+    if (!ok || lauf !== meinLauf) return false;
+    neuro.erfolg();
+  }
+  return true;
+}
 
 // Liest Text vor. opts: { rolle, rate }. Ohne opts.intern beendet ein neuer Aufruf jede laufende Wiedergabe.
 export function speak(text, opts = {}) {
-  if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); abbrechen(); }
+  if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); abbrechen(); neuStopp(); }
+  if (!opts.geraet && neuro.bereit() && player && String(text).trim()) {
+    const meinLauf = lauf;
+    return neuroSprich(String(text), opts, meinLauf).then((r) => (r && typeof r === 'object' ? (lauf === meinLauf ? geraetSprich(r.rest, opts) : false) : r));
+  }
+  neuro.bedarf();
+  return geraetSprich(text, opts);
+}
+// Gerätestimme (Web Speech API) – Ersatz, wenn die KI-Stimme nicht verfügbar ist
+function geraetSprich(text, opts = {}) {
   return new Promise((resolve) => {
     if (!synth || istAppBrowser) { if (!opts.intern || !hinweisGezeigt) zeigeTonHinweis(); if (!synth) return resolve(false); }
     const u = new SpeechSynthesisUtterance(text);
@@ -86,8 +163,7 @@ export function speak(text, opts = {}) {
     u.volume = 1; u.pitch = 1;
     if (!stimmen.length) ladeStimmen();
     if (opts.rolle != null) {
-      if (!rollen.has(opts.rolle)) rollen.set(opts.rolle, rollen.size);
-      const i = rollen.get(opts.rolle);
+      const i = rolleNr(opts.rolle);
       const gute = stimmen.filter((v) => stimmenWert(v) >= stimmenWert(stimmen[0]) - 10);
       if (gute.length > 1) u.voice = gute[i % gute.length];
       else { if (stimmen[0]) u.voice = stimmen[0]; u.pitch = [1, 1.2, 0.85, 1.1][i % 4]; }
@@ -115,14 +191,17 @@ export function speak(text, opts = {}) {
 const saetze = (t) => (String(t).match(/[^.!?…]+[.!?…]*["“”»]?\s*|[.!?…]+/g) || [String(t)]).map((x) => x.trim()).filter(Boolean);
 export async function speakDialog(zeilen, opts = {}) {
   stopSpeak(); const meinLauf = lauf;
-  for (const z of zeilen) {
-    for (const satz of saetze(z.text)) {
+  for (let zi = 0; zi < zeilen.length; zi++) {
+    const z = zeilen[zi];
+    // KI-Stimme: ganze Zeile auf einmal (klingt natürlicher, Pause ist sowieso sekundengenau); nächste Zeile vorausberechnen
+    const ki = neuro.bereit();
+    for (const satz of ki ? [z.text] : saetze(z.text)) {
       for (;;) {
         if (lauf !== meinLauf || opts.abbruch?.()) return false;
         if (pausiert) { await new Promise((r) => { pauseWarten = r; }); continue; }
-        await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true });
+        const r = await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, vorladen: ki ? zeilen[zi + 1]?.text : undefined });
         if (lauf !== meinLauf) return false;
-        if (pausiert) continue; // nach dem Fortsetzen denselben Satz noch einmal
+        if (pausiert && r !== true) continue; // Gerätestimme: nach dem Fortsetzen denselben Satz noch einmal
         await new Promise((r) => setTimeout(r, 200)); // kurze Pause nach jedem Satz
         break;
       }

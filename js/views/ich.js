@@ -8,6 +8,7 @@ import { store, ABZEICHEN } from '../storage.js';
 import { ladeIndex } from '../content.js';
 import { BEREICHE } from '../exercise.js';
 import { deutscheStimmen, setStimme, speak, stimmenWert, tonHilfe } from '../audio.js';
+import * as neuro from '../neuro.js';
 import { SPIELE } from './home.js';
 
 const zeit = (sek) => (sek >= 3600 ? `${Math.floor(sek / 3600)} Std. ${Math.round((sek % 3600) / 60)} Min.` : `${Math.round(sek / 60)} Min.`);
@@ -75,17 +76,51 @@ export async function profil(seite) {
 }
 
 // Auswahl der deutschen Vorlesestimme (Stimmen des Geräts/Browsers; die beste wird automatisch gewählt)
+// KI-Stimme (läuft im Browser) mit Status, Fortschritt und Schaltern
+function kiTeil() {
+  const box = h('div', { class: 'ki-stimme' });
+  const z = neuro.neuroZustand(), st = z.stand;
+  const status = {
+    unmoeglich: ['warnung', 'Dieser Browser unterstützt die KI-Stimme nicht – es wird die Gerätestimme genutzt.'],
+    aus: ['klein', 'Ausgeschaltet – es wird die Gerätestimme genutzt.'],
+    fehlt: ['klein', 'Noch nicht geladen – bis dahin wird die Gerätestimme genutzt.'],
+    pruefen: ['klein', 'Wird geprüft …'],
+    laedt: ['klein', `Lädt … ${Math.round((z.anteil || 0) * 100)} %`],
+    aufwaermen: ['klein', 'Wird vorbereitet …'],
+    bereit: ['erfolg', '✅ KI-Stimme ist aktiv.'],
+    fehler: ['warnung', '⚠ Die KI-Stimme konnte nicht gestartet werden – es wird die Gerätestimme genutzt.'],
+  }[st] || ['klein', ''];
+  box.append(h('h2', {}, '🎙 KI-Stimme (beste Qualität)'),
+    h('p', { class: 'klein' }, 'Eine natürliche neuronale Stimme, die direkt in deinem Browser läuft – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 75 MB. Klappt sie auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.'),
+    h('p', { class: status[0] }, status[1]));
+  if (st === 'laedt') box.append(h('progress', { max: 100, value: Math.round((z.anteil || 0) * 100), class: 'ki-balken' }));
+  if (st === 'fehler' && z.fehler) box.append(h('p', { class: 'klein', lang: 'en', dir: 'ltr' }, z.fehler));
+  const knoepfe = [];
+  if (st === 'fehlt' || st === 'aus') knoepfe.push(btn('⬇ KI-Stimme laden (ca. 75 MB)', () => neuro.einschalten()));
+  if (st === 'fehler') knoepfe.push(btn('↻ Erneut versuchen', () => neuro.einschalten()));
+  if (st === 'bereit') knoepfe.push(btn('▶ KI-Stimme testen', () => speak('Hallo! Ich bin deine KI-Stimme. Wie gefällt dir meine Aussprache?'), 'sek'), btn('Ausschalten', () => neuro.ausschalten(), 'sek'));
+  if (['bereit', 'aus', 'fehler'].includes(st) && localStorage.getItem('deutschlernen.kistimme')) knoepfe.push(btn('🗑 Download löschen', () => neuro.loeschen(), 'sek'));
+  if (knoepfe.length) box.append(h('div', { class: 'knopfreihe' }, ...knoepfe));
+  return box;
+}
+
 function stimmenKarte() {
   const box = h('div', { class: 'karte-box' });
+  const ki = h('div');
+  const zeichneKi = () => clear(ki).append(kiTeil());
+  zeichneKi();
+  const weg = neuro.aufNeuro(() => { if (!box.isConnected) return weg(); zeichneKi(); });
+  const geraet = h('div');
+  box.append(ki, h('hr'), geraet);
   const zeichne = () => {
     const vs = deutscheStimmen(), gewaehlt = store.s.profile.stimme || '';
-    clear(box).append(h('h2', {}, '🔊 Deutsche Stimme'),
-      h('p', { class: 'klein' }, 'Die Stimme kommt von deinem Gerät. Die natürlichste Stimme wird automatisch gewählt. Tipp: Microsoft Edge hat sehr natürliche deutsche Stimmen (z. B. Katja, Conrad, Amala).'));
-    if (!vs.length) { box.append(h('p', { class: 'warnung' }, 'Auf diesem Gerät wurde keine deutsche Stimme gefunden. Installiere eine deutsche Sprachausgabe in den Systemeinstellungen oder nutze Chrome oder Edge.'), h('p', { class: 'klein' }, '💡 ', tonHilfe())); return; }
-    const sel = h('select', { class: 'eingabe', 'aria-label': 'Stimme wählen', onchange: (e) => { setStimme(e.target.value); speak('Hallo! So klinge ich.'); } },
+    clear(geraet).append(h('h2', {}, '🔊 Gerätestimme'),
+      h('p', { class: 'klein' }, 'Die Stimme kommt von deinem Gerät und wird genutzt, wenn die KI-Stimme nicht verfügbar ist. Die natürlichste Stimme wird automatisch gewählt. Tipp: Microsoft Edge hat sehr natürliche deutsche Stimmen (z. B. Katja, Conrad, Amala).'));
+    if (!vs.length) { geraet.append(h('p', { class: 'warnung' }, 'Auf diesem Gerät wurde keine deutsche Stimme gefunden. Installiere eine deutsche Sprachausgabe in den Systemeinstellungen oder nutze Chrome oder Edge.'), h('p', { class: 'klein' }, '💡 ', tonHilfe())); return; }
+    const sel = h('select', { class: 'eingabe', 'aria-label': 'Stimme wählen', onchange: (e) => { setStimme(e.target.value); speak('Hallo! So klinge ich.', { geraet: true }); } },
       h('option', { value: '', selected: !gewaehlt }, `Automatisch (${vs[0].name})`),
       vs.map((v) => h('option', { value: v.name, selected: v.name === gewaehlt }, `${v.name} · ${v.lang}${stimmenWert(v) >= 40 ? ' ★' : ''}`)));
-    box.append(sel, h('div', { class: 'knopfreihe' }, btn('▶ Stimme testen', () => speak('Hallo! Ich bin deine Stimme zum Deutschlernen. Wie gefällt dir meine Aussprache?'), 'sek')),
+    geraet.append(sel, h('div', { class: 'knopfreihe' }, btn('▶ Stimme testen', () => speak('Hallo! Ich bin deine Stimme zum Deutschlernen. Wie gefällt dir meine Aussprache?', { geraet: true }), 'sek')),
       h('p', { class: 'klein' }, `${vs.length} deutsche Stimmen gefunden. ★ = besonders natürlich.`), h('p', { class: 'klein' }, '💡 ', tonHilfe()));
   };
   zeichne();
