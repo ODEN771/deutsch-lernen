@@ -8,6 +8,9 @@ import { avatarBild } from './avatars.js';
 import { icon } from './icons.js';
 import { h, clear, toast } from './ui.js';
 import { store, ABZEICHEN } from './storage.js';
+import { starteFeiern } from './feier.js';
+import { stufe } from './storage.js';
+import { rahmenId } from './views/motiv.js';
 import { ladeIndex } from './content.js';
 import { stopSpeak } from './audio.js';
 import { home } from './views/home.js';
@@ -25,12 +28,16 @@ import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN } from './i18n.
 const NAV = [
   ['#/', '🏠', 'Startseite'], ['#/grundlagen', '🌱', 'Grundkurs'], ['#/lernen', '🎓', 'Deutsch lernen'], ['#/bereich/grammatik', '🧩', 'Grammatik'], ['#/bereich/wortschatz', '📚', 'Wortschatz'],
   ['#/bereich/lesen', '📖', 'Lesen'], ['#/bereich/hoeren', '🎧', 'Hören'], ['#/bereich/schreiben', '✍️', 'Schreiben'], ['#/bereich/sprechen', '🗣️', 'Sprechen'],
-  ['#/spiele', '🎮', 'Lernspiele'], ['#/tests', '📝', 'Prüfungen & Tests'], ['#/fortschritt', '📈', 'Mein Lernfortschritt'], ['#/profil', '👤', 'Mein Profil'],
+  ['#/spiele', '🎮', 'Lernspiele'], ['#/tests', '📝', 'Prüfungen & Tests'], ['#/pfad', '🗺️', 'Mein Lernpfad'], ['#/fortschritt', '📈', 'Mein Lernfortschritt'], ['#/profil', '👤', 'Mein Profil'],
 ];
 const ROUTEN = [
-  ['', home], ['besitzer', besitzer], ['grundlagen', grundlagen], ['grundlagen/test', grundlagenTest], ['grundlagen/:id', grundlagenLektion], ['lernen', lernen], ['lernen/:niveau', lernen], ['lektion/:id', lektion], ['lektion/:id/test', lektionTest], ['lektion/:id/pruefung', lektionPruefung], ['lektion/:id/teil/:teil', kursbuchTeil], ['pruefung/:niveau', niveauPruefung], ['lektion/:id/:bereich', lektionBereich],
+  ['', home], ['besitzer', besitzer], ['studio', async (...a) => (await import('./views/studio.js')).studio(...a)], ['grundlagen', grundlagen], ['grundlagen/test', grundlagenTest], ['grundlagen/:id', grundlagenLektion], ['lernen', lernen], ['lernen/:niveau', lernen], ['lektion/:id', lektion], ['lektion/:id/test', lektionTest], ['lektion/:id/pruefung', lektionPruefung], ['lektion/:id/teil/:teil', kursbuchTeil], ['pruefung/:niveau', niveauPruefung], ['lektion/:id/:bereich', lektionBereich],
   ['bereich/:bereich', bereich], ['spiele', spiele], ['spiel/:name', spiel], ['tests', tests], ['niveautest/:niveau', niveautest], ['einstufung', einstufung],
   ['zertifikat/:niveau', zertifikat], ['fortschritt', fortschritt], ['profil', profil], ['fehlerheft', fehlerheft], ['wiederholen', wiederholen], ['mix', mix],
+  ['pfad', async (...a) => (await import('./views/motiv.js')).pfad(...a)], ['tagesaufgabe', async (...a) => (await import('./views/motiv.js')).tagesaufgabe(...a)], ['aussprache', async (...a) => (await import('./views/motiv.js')).aussprache(...a)],
+  ['urkunde', async (...a) => (await import('./views/motiv.js')).urkunde(...a)], ['freunde', async (...a) => (await import('./views/motiv.js')).freunde(...a)],
+  ['premium', async (...a) => (await import('./views/premium.js')).premiumSeite(...a)],
+  ['simulation', async (...a) => (await import('./views/simulation.js')).simulationen(...a)], ['simulation/vergleich', async (...a) => (await import('./views/simulation.js')).simVergleich(...a)], ['simulation/:exam', async (...a) => (await import('./views/simulation.js')).simPruefung(...a)], ['simulation/:exam/:satz', async (...a) => (await import('./views/simulation.js')).simLauf(...a)],
   ['admin', admin], ['diktat', diktat], ['detektiv', detektiv], ['stolpersteine', stolpersteine],
 ];
 const main = document.getElementById('main'), nav = document.getElementById('nav'), menuKnopf = document.getElementById('menu-knopf');
@@ -90,10 +97,10 @@ function zeichneKopf() {
   menue.addEventListener('click', (e) => e.stopPropagation());
   clear(document.getElementById('kopf-status')).append(
     h('a', { href: '#/fortschritt', title: 'Lernserie', 'aria-label': `Lernserie: ${store.streakAktuell()} Tage` }, `🔥 ${store.streakAktuell()}`),
-    h('a', { href: '#/fortschritt', title: 'Punkte', 'aria-label': `${s.xp} Punkte` }, `⭐ ${s.xp}`),
+    h('a', { href: '#/pfad', title: 'Punkte', 'aria-label': `Stufe ${stufe(s.xp).nr}, ${s.xp} Punkte` }, `⭐ ${s.xp}`),
     knopf, menue,
     h('button', { type: 'button', class: 'thema-ausloeser sprach-ausloeser', 'aria-label': 'Sprache wählen', title: 'Sprache wählen', onclick: (e) => { e.stopPropagation(); sprachDialog(false); } }, h('span', { 'data-kein-i18n': '', 'aria-hidden': 'true' }, { de: 'DE', ar: 'ع', en: 'EN' }[sprache])),
-    h('a', { href: '#/profil', class: 'avatar', 'aria-label': 'Mein Profil', title: konto?.gast ? 'Gast' : konto?.name }, avatarBild(s.profile.avatar)),
+    h('a', { href: '#/profil', class: 'avatar rahmen-' + rahmenId(), 'aria-label': 'Mein Profil', title: konto?.gast ? 'Gast' : konto?.name }, avatarBild(s.profile.avatar)),
     konto?.gast ? h('a', { href: '#/registrieren', class: 'btn kopf-konto' }, 'Konto erstellen')
       : h('button', { type: 'button', class: 'thema-ausloeser', 'aria-label': 'Abmelden', title: 'Abmelden', onclick: () => { auth.abmelden(); location.hash = '#/'; } }, icon('logout')));
 }
@@ -109,7 +116,7 @@ async function start() {
   auth.start();
   store.onChange(zeichneKopf); zeichneKopf();
   window.addEventListener('konto', () => { zeichneKopf(); route(); });
-  window.addEventListener('abzeichen', (e) => e.detail.forEach((id) => toast(`${ABZEICHEN[id][0]} Neues Abzeichen: ${ABZEICHEN[id][1]}`)));
+  starteFeiern();
   // Lernzeit zählen, solange die Seite sichtbar ist
   setInterval(() => { if (document.visibilityState === 'visible' && auth.aktuell()) store.addZeit(15); }, 15000);
   try { await ladeIndex(); } catch (e) { console.error(e); clear(main).append(h('p', { class: 'karte-box' }, 'Die Inhalte konnten nicht geladen werden.')); return; }

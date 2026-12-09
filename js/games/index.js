@@ -8,11 +8,14 @@ import { artikel } from './artikel.js';
 import { falling } from './falling.js';
 import { connect } from './connect.js';
 import { stack } from './stack.js';
+import { memory } from './memory.js';
+import { wisch } from './wisch.js';
+import { rennen } from './rennen.js';
 
-const MODULE = { hive, artikel, falling, connect, stack };
+const MODULE = { hive, artikel, falling, connect, stack, memory, wisch, rennen };
 
 export async function spiele(seite) {
-  seite.append(h('h1', {}, '🎮 Lernspiele'), h('p', {}, 'Fünf Spiele mit dem Wortschatz deiner Lektionen. Wähle im Spiel eine Lektion oder das ganze Niveau.'),
+  seite.append(h('h1', {}, '🎮 Lernspiele'), h('p', {}, 'Acht Spiele mit dem Wortschatz deiner Lektionen. Wähle im Spiel eine Lektion oder das ganze Niveau.'),
     h('div', { class: 'gitter' }, SPIELE.map(([k, icon, name, text]) => h('a', { class: 'kachel spiel-' + k, href: `#/spiel/${k}` }, h('span', { class: 'icon', 'aria-hidden': 'true' }, icon), h('h3', {}, name), h('p', { class: 'klein' }, text)))));
 }
 

@@ -3,12 +3,14 @@ import { SPRACHEN, sprache, setSprache } from '../i18n.js';
 import { h, clear, btn, bar, pct, dayKey, toast } from '../ui.js';
 import { auth } from '../auth.js';
 import { AVATARE, avatarId, avatarBild } from '../avatars.js';
+import { rahmenWahl } from './motiv.js';
 import { themaWahl } from '../themes.js';
 import { store, ABZEICHEN } from '../storage.js';
 import { ladeIndex } from '../content.js';
 import { BEREICHE } from '../exercise.js';
 import { deutscheStimmen, setStimme, speak, stimmenWert, tonHilfe } from '../audio.js';
 import * as neuro from '../neuro.js';
+import * as konserve from '../konserve.js';
 import { SPIELE } from './home.js';
 
 const zeit = (sek) => (sek >= 3600 ? `${Math.floor(sek / 3600)} Std. ${Math.round((sek % 3600) / 60)} Min.` : `${Math.round(sek / 60)} Min.`);
@@ -16,7 +18,7 @@ export async function fortschritt(seite) {
   const idx = await ladeIndex(), s = store.s;
   const tage = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - (6 - i)); return { d, t: s.tage[dayKey(d)] || { sek: 0, xp: 0 } }; });
   const maxSek = Math.max(60, ...tage.map((x) => x.t.sek));
-  seite.append(h('h1', {}, '📈 Mein Lernfortschritt'), h('div', { class: 'gitter klein-gitter' },
+  seite.append(h('h1', {}, '📈 Mein Lernfortschritt'), h('div', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: '#/pfad' }, '🗺️ Mein Lernpfad'), h('a', { class: 'btn sek', href: '#/urkunde' }, '📜 Meine Lernurkunde')), h('div', { class: 'gitter klein-gitter' },
     h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '⭐'), h('h3', {}, `${s.xp} Punkte`)), h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '🔥'), h('h3', {}, `${store.streakAktuell()} Tage Serie`)),
     h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '⏱️'), h('h3', {}, zeit(store.lernzeit())), h('p', { class: 'klein' }, 'Lernzeit gesamt')), h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '🗂️'), h('h3', {}, `${Object.keys(s.srs).length} Wörter`), h('p', { class: 'klein' }, 'im Karteikasten'))),
   h('div', { class: 'karte-box' }, h('h2', {}, 'Die letzten 7 Tage'), h('div', { class: 'woche', role: 'img', 'aria-label': 'Lernzeit der letzten sieben Tage: ' + tage.map((x) => `${x.d.toLocaleDateString('de-DE', { weekday: 'long' })} ${Math.round(x.t.sek / 60)} Minuten`).join(', ') },
@@ -58,6 +60,7 @@ export async function profil(seite) {
     seite.append(h('h1', {}, '👤 Mein Profil'),
       h('div', { class: 'karte-box' }, h('label', { for: 'name' }, h('strong', {}, 'Name')), h('input', { id: 'name', class: 'eingabe', type: 'text', value: p.name, maxlength: 40, autocomplete: 'given-name', onchange: (e) => { p.name = e.target.value.trim(); store.save(); } }),
         h('p', {}, h('strong', {}, 'Avatar')), h('div', { class: 'avatar-raster', role: 'group', 'aria-label': 'Avatar wählen' }, Object.entries(AVATARE).map(([a, [n]]) => h('button', { type: 'button', class: 'avatar-wahl', 'aria-pressed': String(avatarId(p.avatar) === a), 'aria-label': `Avatar ${n}`, title: n, onclick: () => setze('avatar', a) }, avatarBild(a)))),
+        h('p', {}, h('strong', {}, 'Rahmen für den Avatar'), h('span', { class: 'klein' }, ' – Belohnungen für Stufen, Lernserie und Tagesaufgaben')), rahmenWahl(zeichne),
         h('p', {}, h('strong', {}, 'Mein Niveau')), wahl('niveau', idx.niveaus.map((n) => [n.id, `${n.symbol} ${n.id}`]), 'Niveau'),
         h('p', {}, h('strong', {}, 'Tagesziel')), wahl('tagesziel', [[5, '5 Minuten'], [10, '10 Minuten'], [20, '20 Minuten']], 'Tagesziel'),
         h('p', {}, h('strong', {}, 'Vorlese-Tempo')), wahl('tempo', [[0.75, '0,75×'], [1, '1×'], [1.25, '1,25×']], 'Vorlese-Tempo')),
@@ -65,7 +68,7 @@ export async function profil(seite) {
       h('div', { class: 'karte-box' }, h('h2', {}, 'Sprache der Oberfläche'), h('p', { class: 'klein' }, 'Menüs, Erklärungen und Übersetzungen erscheinen in dieser Sprache. Deutsch lernst du in jeder Version.'),
         h('div', { class: 'tabs', role: 'group', 'aria-label': 'Sprache' }, SPRACHEN.map(([id, name]) => h('button', { type: 'button', class: 'tab', lang: id, 'aria-pressed': String(sprache === id), onclick: () => setSprache(id) }, name)))),
       h('div', { class: 'karte-box' }, h('h2', {}, 'Design'), h('p', { class: 'klein' }, 'Wähle ein Design. Du kannst es jederzeit auch oben über das Paletten-Symbol wechseln.'), themaWahl(() => zeichne())),
-      h('div', { class: 'karte-box' }, schalter('hilfssprache', 'Hilfssprache Arabisch', 'arabische Bedeutungen anzeigen'), schalter('ton', 'Soundeffekte', 'Töne in Übungen und Spielen')),
+      h('div', { class: 'karte-box' }, schalter('hilfssprache', 'Hilfssprache Arabisch', 'arabische Bedeutungen anzeigen'), schalter('ton', 'Soundeffekte', 'Töne in Übungen und Spielen'), h('label', { class: 'schalter' }, h('input', { type: 'checkbox', checked: p.animation !== false, onchange: (e) => setze('animation', e.target.checked) }), h('span', {}, h('strong', {}, 'Animationen'), h('span', { class: 'klein' }, ' – Konfetti, Flamme und Bewegungen (aus, wenn dein Gerät „Bewegung reduzieren“ verlangt)')))),
       kontoKarte(),
       h('div', { class: 'karte-box' }, h('h2', {}, 'Meine Daten'), h('p', {}, 'Dein Fortschritt wird nur auf diesem Gerät gespeichert. Mit Export und Import kannst du ihn sichern oder auf ein anderes Gerät mitnehmen.'),
         h('div', { class: 'knopfreihe' }, btn('🔒 Dieses Gerät sperren', () => sperren(), 'sek'), btn('⬇ Fortschritt exportieren', () => { const a = h('a', { href: URL.createObjectURL(new Blob([store.exportJSON()], { type: 'application/json' })), download: `deutsch-fortschritt-${dayKey()}.json` }); document.body.append(a); a.click(); a.remove(); }, 'sek'),
@@ -90,32 +93,48 @@ function kiTeil() {
     bereit: ['erfolg', '✅ KI-Stimmen sind aktiv.'],
     fehler: ['warnung', '⚠ Die KI-Stimme konnte nicht gestartet werden – es wird die Gerätestimme genutzt.'],
   }[st] || ['klein', ''];
+  const speicher = h('p', { class: 'klein', 'aria-live': 'polite' });
+  // Größe und Status des Downloads; fertige Aufnahmen der Kurstexte brauchen keinen Download
+  Promise.all([neuro.speicherMB(), konserve.anzahl().catch(() => 0)]).then(([mb, n]) => {
+    if (!speicher.isConnected) return;
+    speicher.append(h('span', {}, `Download-Größe: ca. ${neuro.GROESSE_MB} MB`), ' · ', h('span', {}, mb ? `Auf diesem Gerät gespeichert: ${mb} MB` : 'Auf diesem Gerät gespeichert: nichts'),
+      n ? [' · ', h('span', {}, `Fertige Aufnahmen der Kurstexte: ${n}`)] : null);
+  });
   box.append(h('h2', {}, '🎙 KI-Stimmen (beste Qualität)'),
-    h('p', { class: 'klein' }, 'Weiche, natürliche Stimmen echter Sprecherinnen und Sprecher – Frauen sprechen mit einer Frauenstimme, Männer mit einer Männerstimme. Sie laufen direkt in deinem Browser – kostenlos und nach dem ersten Laden auch offline. Einmaliger Download: ca. 80 MB. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.'),
-    h('p', { class: status[0] }, status[1]));
+    h('p', { class: 'klein' }, 'Weiche, freundliche Stimmen – Frauen sprechen mit einer Frauenstimme, Männer mit einer Männerstimme. Die Kurstexte sind schon fertig aufgenommen und spielen sofort. Für eigene Texte läuft die KI direkt in deinem Browser – kostenlos und nach dem Laden auch offline. Klappt es auf einem Gerät nicht, wird automatisch die Gerätestimme genutzt.'),
+    h('p', { class: status[0] }, status[1]), speicher);
   if (st === 'laedt') box.append(h('progress', { max: 100, value: Math.round((z.anteil || 0) * 100), class: 'ki-balken' }));
   if (st === 'fehler' && z.fehler) box.append(h('p', { class: 'klein', lang: 'en', dir: 'ltr' }, z.fehler));
-  if (st === 'bereit') box.append(stimmenWahl());
+  box.append(stimmenWahl());
   const knoepfe = [];
-  if (st === 'fehlt' || st === 'aus') knoepfe.push(btn('⬇ KI-Stimmen laden (ca. 80 MB)', () => neuro.einschalten()));
+  if (st === 'fehlt' || st === 'aus') knoepfe.push(btn(`⬇ KI-Stimmen laden (ca. ${neuro.GROESSE_MB} MB)`, () => neuro.einschalten()));
   if (st === 'fehler') knoepfe.push(btn('↻ Erneut versuchen', () => neuro.einschalten()));
   if (st === 'bereit') knoepfe.push(btn('Ausschalten', () => neuro.ausschalten(), 'sek'));
   if (['bereit', 'aus', 'fehler'].includes(st) && neuro.merk.get()) knoepfe.push(btn('🗑 Download löschen', () => neuro.loeschen(), 'sek'));
   if (knoepfe.length) box.append(h('div', { class: 'knopfreihe' }, ...knoepfe));
+  box.append(h('p', { class: 'klein' }, 'Stimmen: Supertonic 3 (Supertone Inc., Lizenz OpenRAIL-M) – computererzeugte Stimmen, keine echten Personen.'));
   return box;
 }
 
-// Alle ausgewählten Stimmen anhören; mit ✓ festlegen, welche benutzt werden, und die Erzählstimme wählen
+// Alle Stimmen anhören; mit ✓ festlegen, welche benutzt werden, und die Erzählstimme wählen
+export const STIMMPROBE = { frau: 'Hallo! Schön, dass du da bist. Wie geht es dir heute?', mann: 'Hallo! Schön, dich kennenzulernen. Wie geht es dir?' };
 function stimmenWahl() {
   const wrap = h('div', { class: 'ki-wahl' });
+  const hinweis = h('p', { class: 'klein warnung', role: 'status', hidden: true }, 'Diese Stimme ist noch nicht geladen. Tippe unten auf „KI-Stimmen laden“.');
+  const probe = async (satz, sid) => {
+    // erst prüfen, ob es die Stimme gibt (fertige Aufnahme oder geladenes Modell) – sonst würde die Gerätestimme sprechen
+    const da = await neuro.clip(satz, sid, 1).catch(() => null);
+    hinweis.hidden = !!da;
+    if (da) speak(satz, { sid, rate: 1 });
+  };
   const zeichne = () => {
     const b = neuro.besetzung();
-    const gruppe = (g, titel, satz) => h('div', { class: 'ki-gruppe' }, h('h3', {}, titel),
-      ...neuro.KANDIDATEN[g].map((sid, i) => {
-        const an = b[g].includes(sid);
-        const name = `${g === 'frau' ? 'Frau' : 'Mann'} ${i + 1}`;
+    const gruppe = (g, titel) => h('div', { class: 'ki-gruppe' }, h('h3', {}, titel),
+      ...neuro.KANDIDATEN[g].map((sid) => {
+        const an = b[g].includes(sid), info = neuro.STIMMEN[sid];
         return h('div', { class: 'ki-zeile' + (an ? ' an' : '') },
-          btn(`▶ ${name}`, () => speak(satz, { sid }), 'sek'),
+          h('button', { type: 'button', class: 'btn sek', 'aria-label': `Stimme ${info.name} anhören`, onclick: () => probe(STIMMPROBE[g], sid) }, '▶ ', h('span', { 'data-kein-i18n': '' }, info.name)),
+          h('span', { class: 'klein ki-art' }, info.art),
           h('label', {}, h('input', { type: 'checkbox', checked: an, onchange: (e) => {
             const neu = e.target.checked ? [...b[g], sid] : b[g].filter((x) => x !== sid);
             if (!neu.length) { e.target.checked = true; return; }
@@ -124,8 +143,8 @@ function stimmenWahl() {
           h('label', {}, h('input', { type: 'radio', name: 'ki-erzaehler', checked: b.erzaehler === sid, onchange: () => { neuro.setzeBesetzung({ erzaehler: sid }); zeichne(); } }), ' Erzählstimme'));
       }));
     clear(wrap).append(h('p', { class: 'klein' }, 'Hör dir die Stimmen an und wähle deine Lieblingsstimmen. Personen im Gespräch bekommen immer eine passende Stimme (Frau/Mann).'),
-      gruppe('frau', 'Frauenstimmen', 'Hallo! Schön, dass du da bist. Wie geht es dir heute?'),
-      gruppe('mann', 'Männerstimmen', 'Hallo! Schön, dich kennenzulernen. Wie geht es dir?'));
+      gruppe('frau', 'Frauenstimmen'), gruppe('mann', 'Männerstimmen'), hinweis,
+      h('p', { class: 'klein' }, 'Die fertigen Aufnahmen der Kurstexte nutzen die vorausgewählten Stimmen. Wählst du andere Stimmen, spricht die KI die Texte neu (dafür müssen die KI-Stimmen geladen sein).'));
   };
   zeichne();
   return wrap;

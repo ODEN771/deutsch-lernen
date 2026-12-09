@@ -5,6 +5,7 @@ import { ladeNiveau, ladeScope, findeWort, lokalisiere } from '../content.js';
 import { runExercises } from '../exercise.js';
 import { vokabelUebungen, vokabelUebung, grammatikUebungen, diktatSaetze, ARTIKEL_REGELN, nomen, nachStufe } from '../gen.js';
 import { speak } from '../audio.js';
+import { bildIndex, bildPfad } from '../bildwelt.js';
 import { diffZeichen, norm } from '../check.js';
 
 // ---- Mein Fehlerheft ----
@@ -30,6 +31,7 @@ export async function wiederholen(seite) {
   if (!Object.keys(s).length) { seite.append(h('div', { class: 'karte-box' }, h('p', {}, 'Dein Karteikasten ist noch leer. Öffne den Wortschatz einer Lektion und tippe auf „Alle in die Wiederholung“ – oder mach Wortschatzübungen.'), h('a', { class: 'btn', href: '#/bereich/wortschatz' }, 'Zum Wortschatz'))); return; }
   if (!faellig.length) { seite.append(h('div', { class: 'karte-box' }, h('p', { class: 'bestanden' }, '✔ Heute ist nichts mehr fällig. Bis morgen!'), h('a', { class: 'btn', href: '#/' }, 'Zur Startseite'))); return; }
   const karten = (await Promise.all(shuffle(faellig).slice(0, 30).map(findeWort))).filter(Boolean);
+  const bild = bildIndex(await ladeNiveau(store.s.profile.niveau || 'A1').catch(() => []));
   const buehne = h('div', {}); seite.append(buehne); let i = 0, gewusst = 0;
   const zeige = () => {
     if (i >= karten.length) { clear(buehne).append(h('div', { class: 'karte-box ergebnis' }, h('h2', {}, 'Fertig für heute!'), h('p', { class: 'gross-zahl' }, `${gewusst} / ${karten.length}`), h('p', {}, 'gewusst'), h('a', { class: 'btn', href: '#/' }, 'Zur Startseite'))); return; }
@@ -38,7 +40,7 @@ export async function wiederholen(seite) {
     const antwort = (ok) => { store.srsAnswer(w.id, ok); if (ok) { gewusst++; store.addXP(5); } i++; zeige(); };
     const um = btn('Umdrehen', () => { hinten.hidden = false; um.remove(); hinten.querySelector('button').focus(); }, 'gross');
     clear(buehne).append(h('p', { class: 'klein' }, `Karte ${i + 1} von ${karten.length} · Fach ${store.s.srs[w.id]?.box || 1}`), bar(i / karten.length, 'Fortschritt'),
-      h('div', { class: 'karte-box lernkarte' }, h('p', { class: 'gross-wort', lang: 'de' }, nomenForm(w), ' ', h('button', { type: 'button', class: 'chip', 'aria-label': 'Vorlesen', onclick: () => speak(w.wort) }, '🔊')), h('p', { class: 'klein' }, 'Weißt du die Bedeutung?'), um, hinten));
+      h('div', { class: 'karte-box lernkarte' }, bild(w.wort) ? h('img', { class: 'lernkarte-bild', src: bildPfad(bild(w.wort)), alt: 'Bild zum Wort', width: 224, height: 224 }) : null, h('p', { class: 'gross-wort', lang: 'de' }, nomenForm(w), ' ', h('button', { type: 'button', class: 'chip', 'aria-label': 'Vorlesen', onclick: () => speak(w.wort) }, '🔊')), h('p', { class: 'klein' }, 'Weißt du die Bedeutung?'), um, hinten));
     um.focus();
   };
   zeige();

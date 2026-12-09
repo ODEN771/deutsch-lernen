@@ -2,6 +2,9 @@
 import { store } from './storage.js';
 import { lev, norm } from './check.js';
 import * as neuro from './neuro.js';
+import { saetze } from './sprechtext.js';
+import { geschlecht, besetze, stimmeFuer, stuecke } from './sprechplan.js';
+export { stuecke };
 
 const synth = window.speechSynthesis;
 let stimmen = [];
@@ -52,6 +55,7 @@ if (synth && (istIOS || istAndroid)) {
 }
 // Abspieler für die KI-Stimme. Beim ersten Tippen kurz stumm abspielen: danach darf er auf iPhone/Android jederzeit spielen.
 const player = typeof Audio !== 'undefined' ? new Audio() : null;
+export const __spieler = player; // nur für automatische Tests
 const STILLE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
 if (player) {
   player.preload = 'auto';
@@ -60,27 +64,11 @@ if (player) {
   // KI-Stimme kurz nach dem Start vorbereiten (blockiert die Seite nicht)
   setTimeout(() => neuro.start(), 1500);
 }
-export const ttsVerfuegbar = () => !!synth || neuro.bereit();
+export const ttsVerfuegbar = () => !!synth || neuro.vielleicht();
 
 // ---- Männer- und Frauenrollen ----
-// Rollenname → Geschlecht (Frau …/Herr …, -in-Formen, bekannte Vornamen). Unbekannte Rollen wechseln sich ab.
-const FRAUEN = new Set(['frau', 'lena', 'mia', 'elif', 'clara', 'nadia', 'ola', 'hanna', 'paula', 'ewa', 'aiko', 'svenja', 'seraina', 'ioana', 'anna', 'rania',
-  'jule', 'sara', 'sarah', 'laura', 'julia', 'lisa', 'emma', 'sophie', 'maria', 'fatima', 'amina', 'leila', 'layla', 'yasmin', 'nora', 'eva', 'petra', 'sabine',
-  'praxis', 'durchsage', 'mutter', 'mama', 'oma', 'tochter', 'schwester', 'tante']);
-const MAENNER = new Set(['herr', 'mann', 'karim', 'jonas', 'omar', 'tobias', 'farid', 'tomás', 'tomas', 'paul', 'daniel', 'mateus', 'youssef', 'ali', 'paulo', 'max',
-  'martin', 'benjamin', 'kevin', 'erwin', 'justin', 'tom', 'peter', 'lukas', 'felix', 'ben', 'leon', 'david', 'ahmed', 'mohamed', 'hassan', 'yusuf', 'stefan', 'michael',
-  'kellner', 'moderator', 'angestellter', 'mitarbeiter', 'stadtführer', 'kunde', 'student', 'lehrer', 'verkäufer', 'werkstatt', 'arzt', 'chef', 'professor',
-  'vater', 'papa', 'opa', 'sohn', 'bruder', 'onkel', 'polizist', 'fahrer', 'trainer', 'nachbar']);
-const DR_FRAUEN = new Set(['kessler', 'marquardt', 'lorenz', 'jacobi']);
-export function geschlecht(rolle) {
-  if (typeof rolle !== 'string' || !rolle.trim()) return null;
-  const w = rolle.trim().toLowerCase().split(/\s+/), a = w[0];
-  if (FRAUEN.has(a)) return 'frau';
-  if (MAENNER.has(a)) return 'mann';
-  if (a === 'dr.' && DR_FRAUEN.has(w[w.length - 1])) return 'frau';
-  if (/in$/.test(a) && a.length > 5) return 'frau'; // Moderatorin, Kundin, Professorin …
-  return null;
-}
+// geschlecht(rolle) und die Besetzung stehen in sprechplan.js (auch vom Audio-Studio genutzt)
+export { geschlecht };
 // Geschlecht einer Gerätestimme am Namen erkennen (Apple, Microsoft, Google, Android)
 const W_STIMMEN = /\b(anna|petra|helena|hedda|katja|amala|seraphina|louisa|elke|gisela|klarissa|maja|tanja|vicki|marlene|ingrid|yvonne|sandy|shelley|grandma|google deutsch|female|frau|weiblich)\b/i;
 const M_STIMMEN = /\b(markus|stefan|hans|conrad|killian|florian|kasper|bernd|christoph|klaus|ralf|yannick|martin|viktor|eddy|reed|rocko|flo|grandpa|jonas|male|mann|männlich)\b/i;
@@ -140,13 +128,6 @@ export function weiterSpeak() {
 }
 
 // ---- KI-Stimme abspielen ----
-// Lange Texte in Abschnitte (~220 Zeichen) teilen: der nächste wird berechnet, während der aktuelle läuft.
-function stuecke(t) {
-  const out = []; let cur = '';
-  for (const x of saetze(t)) { if (cur && (cur + ' ' + x).length > 220) { out.push(cur); cur = x; } else cur = cur ? cur + ' ' + x : x; }
-  if (cur) out.push(cur);
-  return out.length ? out : [String(t)];
-}
 function spiele(url, opts, text) {
   return new Promise((resolve) => {
     let fertig = false;
@@ -166,49 +147,54 @@ function spiele(url, opts, text) {
     });
   });
 }
-// Ergebnis: true (fertig), false (abgebrochen) oder { rest } (mit der Gerätestimme weitersprechen)
-// Sprechtempo der KI: 1 = natürlich; langsamer Modus (🐢) spricht wirklich langsamer, einzelne Wörter etwas deutlicher
-function laengeFuer(text, opts) {
-  const tempo = opts.rate || store.s.profile.tempo || 1;
-  const kurz = String(text).trim().length < 14 ? 1.12 : 1;
-  return Math.round(Math.min(1.8, Math.max(0.7, (1 / tempo) * kurz * 1.04)) * 100) / 100; // etwas ruhiger = weicher
-}
+// Sprechtempo: 1 = natürlich; der langsame Modus (🐢) übergibt z. B. 0,65. Das Tempo setzt die KI selbst um
+// (langsamer sprechen und längere Pausen) – es wird nichts gedehnt und keine Tonhöhe verstellt.
+const rateFuer = (opts) => opts.rate || store.s.profile.tempo || 1;
 // KI-Stimme einer Person: feste Stimme je Geschlecht und Reihenfolge im Gespräch; ohne Rolle die Erzählstimme
-function sidFuer(rolle) {
-  const b = neuro.besetzung(), { g, rang } = rolleInfo(rolle);
-  if (!g) return b.erzaehler;
-  const liste = b[g]; return liste[rang % liste.length];
+export function sidFuer(rolle) {
+  return rolle == null ? neuro.besetzung().erzaehler : stimmeFuer(rolleInfo(rolle), neuro.besetzung());
 }
+const warte = (ms, meinLauf) => new Promise((r) => { const t0 = Date.now(); const tick = () => (lauf !== meinLauf || (!pausiert && Date.now() - t0 >= ms) ? r() : setTimeout(tick, 40)); tick(); });
+// Ergebnis: true (fertig), false (abgebrochen) oder { rest, von } (ab Abschnitt „von“ mit der Gerätestimme weitersprechen)
 async function neuroSprich(text, opts, meinLauf) {
-  const teile = stuecke(text), wer = opts.sid ?? sidFuer(opts.rolle), laenge = laengeFuer(text, opts);
+  const teile = stuecke(text), wer = opts.sid ?? sidFuer(opts.rolle), rate = rateFuer(opts);
   for (let i = 0; i < teile.length; i++) {
-    const p = neuro.erzeuge(teile[i], wer, laenge);
-    if (teile[i + 1]) neuro.erzeuge(teile[i + 1], wer, laenge).catch(() => {});
-    else if (i === 0 && opts.vorladen?.text) {
+    const p = neuro.clip(teile[i], wer, rate);
+    if (teile[i + 1]) neuro.clip(teile[i + 1], wer, rate).catch(() => {});
+    else if (opts.vorladen?.text) {
       const v = opts.vorladen;
-      neuro.erzeuge(stuecke(v.text)[0], sidFuer(v.rolle), laengeFuer(v.text, { rate: opts.rate, rolle: v.rolle })).catch(() => {});
+      neuro.clip(stuecke(v.text)[0], sidFuer(v.rolle), rate).catch(() => {});
     }
     let url;
-    try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e); return { rest: teile.slice(i).join(' ') }; }
+    try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e); url = null; }
     if (lauf !== meinLauf) return false;
+    if (!url) return { rest: teile.slice(i).join(' '), von: i };
     while (pausiert) { await new Promise((r) => { pauseWarten = r; }); if (lauf !== meinLauf) return false; }
     const ok = await spiele(url, opts, teile[i]);
-    if (ok === 'ersatz') { neuro.fehlschlag(); return { rest: teile.slice(i).join(' ') }; }
+    if (ok === 'ersatz') { neuro.fehlschlag(); return { rest: teile.slice(i).join(' '), von: i }; }
     if (!ok || lauf !== meinLauf) return false;
     neuro.erfolg();
+    if (teile[i + 1]) { await warte(rate < 0.8 ? 450 : 300, meinLauf); if (lauf !== meinLauf) return false; }
   }
   return true;
 }
 
 // Liest Text vor. opts: { rolle, rate }. Ohne opts.intern beendet ein neuer Aufruf jede laufende Wiedergabe.
+// Zuerst eine fertige Aufnahme oder die KI-Stimme; gibt es beides nicht, spricht die Gerätestimme.
 export function speak(text, opts = {}) {
   if (!opts.intern) { lauf++; pausiert = false; const f = pauseWarten; pauseWarten = null; f?.(); abbrechen(); neuStopp(); }
-  if (!opts.geraet && neuro.bereit() && player && String(text).trim()) {
+  if (!opts.geraet && player && String(text).trim() && neuro.vielleicht()) {
     const meinLauf = lauf;
-    return neuroSprich(String(text), opts, meinLauf).then((r) => (r && typeof r === 'object' ? (lauf === meinLauf ? geraetSprich(r.rest, opts) : false) : r));
+    return neuroSprich(String(text), opts, meinLauf).then((r) => {
+      if (!r || typeof r !== 'object') return r;
+      if (lauf !== meinLauf) return false;
+      if (!r.von) neuro.bedarf();
+      if (opts.nurKi && !r.von) return 'keinKi';
+      return geraetSprich(r.rest, opts);
+    });
   }
   neuro.bedarf();
-  return geraetSprich(text, opts);
+  return opts.nurKi ? Promise.resolve('keinKi') : geraetSprich(text, opts);
 }
 // Gerätestimme (Web Speech API) – Ersatz, wenn die KI-Stimme nicht verfügbar ist
 function geraetSprich(text, opts = {}) {
@@ -244,37 +230,43 @@ function geraetSprich(text, opts = {}) {
     if (warte > 0) setTimeout(los, warte); else los();
   });
 }
-// Kurze Sätze statt langer Texte: Chrome bricht lange Äußerungen sonst ab, und Pause/Fortsetzen ist satzgenau.
-const saetze = (t) => (String(t).match(/[^.!?…]+[.!?…]*["“”»]?\s*|[.!?…]+/g) || [String(t)]).map((x) => x.trim()).filter(Boolean);
+// Gerätestimme: kurze Sätze statt langer Texte (Chrome bricht lange Äußerungen sonst ab, Pause/Fortsetzen ist satzgenau).
 // Vor dem Abspielen das ganze Gespräch lesen: jede Person bekommt ihre feste Stimme (Mann/Frau),
 // Personen ohne erkennbares Geschlecht bekommen das Gegenteil ihres Gesprächspartners.
-function besetzen(zeilen) {
+export function besetzen(zeilen) {
   resetRollen();
-  const namen = [...new Set(zeilen.map((z) => z.rolle ?? 0))];
-  const bekannt = namen.filter((n) => geschlecht(n)), offen = namen.filter((n) => !geschlecht(n));
-  bekannt.forEach((n) => rolleInfo(n));
-  for (const n of offen) {
-    const gs = [...rollen.values()].map((x) => x.g);
-    const m = gs.filter((x) => x === 'mann').length, f = gs.length - m;
-    const g = m > f ? 'frau' : f > m ? 'mann' : (gs.length ? (gs[gs.length - 1] === 'mann' ? 'frau' : 'mann') : 'mann');
-    rollen.set(n, { g, rang: gs.filter((x) => x === g).length });
-  }
+  besetze(zeilen).forEach((info, name) => rollen.set(name, info));
+}
+// Eine einzelne Zeile eines Gesprächs vorlesen – mit derselben Stimme wie im ganzen Gespräch
+export function speakZeile(zeilen, i, opts = {}) {
+  besetzen(zeilen);
+  return speak(zeilen[i].text, { ...opts, rolle: zeilen[i].rolle ?? 0 });
 }
 export async function speakDialog(zeilen, opts = {}) {
   stopSpeak(); const meinLauf = lauf;
   besetzen(zeilen);
   for (let zi = 0; zi < zeilen.length; zi++) {
-    const z = zeilen[zi];
-    // KI-Stimme: ganze Zeile auf einmal (klingt natürlicher, Pause ist sowieso sekundengenau); nächste Zeile vorausberechnen
-    const ki = neuro.bereit();
-    for (const satz of ki ? [z.text] : saetze(z.text)) {
+    const z = zeilen[zi]; let erledigt = false;
+    opts.beiZeile?.(zi);
+    // Fertige Aufnahme oder KI-Stimme: ganze Zeile auf einmal (klingt natürlicher, Pause ist sekundengenau); nächste Zeile vorausladen
+    while (neuro.vielleicht()) {
+      if (lauf !== meinLauf || opts.abbruch?.()) return false;
+      if (pausiert) { await new Promise((r) => { pauseWarten = r; }); continue; }
+      const r = await speak(z.text, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, nurKi: true, vorladen: zeilen[zi + 1] });
+      if (lauf !== meinLauf) return false;
+      if (r === 'keinKi') break;
+      if (pausiert && r !== true) continue;
+      erledigt = true; break;
+    }
+    // Gerätestimme: Satz für Satz
+    for (const satz of erledigt ? [] : saetze(z.text)) {
       for (;;) {
         if (lauf !== meinLauf || opts.abbruch?.()) return false;
         if (pausiert) { await new Promise((r) => { pauseWarten = r; }); continue; }
-        const r = await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, vorladen: ki ? zeilen[zi + 1] : undefined });
+        const r = await speak(satz, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, geraet: true });
         if (lauf !== meinLauf) return false;
-        if (pausiert && r !== true) continue; // Gerätestimme: nach dem Fortsetzen denselben Satz noch einmal
-        if (!ki) await new Promise((r) => setTimeout(r, 250)); // Pause nach jedem Satz (die KI macht sie selbst)
+        if (pausiert && r !== true) continue; // nach dem Fortsetzen denselben Satz noch einmal
+        await new Promise((r) => setTimeout(r, 250)); // Pause nach jedem Satz
         break;
       }
     }

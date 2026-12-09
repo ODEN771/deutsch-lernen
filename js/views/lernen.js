@@ -1,8 +1,10 @@
 import { h, clear, btn, bar, ar, pct, nomenForm, wa, WORTARTEN, shuffle, toast } from '../ui.js';
+import { bildUebungen } from '../bildwelt.js';
+import { BILDNAMEN } from '../bilduebung.js';
 import { store } from '../storage.js';
 import { ladeIndex, ladeLektion, lektionInfo, niveauInfo } from '../content.js';
 import { runExercises, BEREICHE, recorderWidget, satzGrafik } from '../exercise.js';
-import { speak, speakDialog, stopSpeak, resetRollen } from '../audio.js';
+import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio.js';
 import { steuerung } from '../steuerung.js';
 import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich } from './kursbuch.js';
@@ -74,6 +76,16 @@ export async function lektionBereich(seite, p) {
 }
 const erledigt = (l, b, teil) => { const q = store.teil(l.id, b, teil); return q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null; };
 const ttsKnopf = (text, rolle) => h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${text}`, onclick: () => speak(text, { rolle }) }, '🔊');
+// Übungen mit Bildern (aus l.bildwelt): eine Karte je Bereich mit allen Übungsarten
+function bildKarte(inhalt, l, b, zurueck) {
+  const alle = bildUebungen(l)?.[b]; if (!alle?.length) return null;
+  const arten = [...new Set(alle.map((x) => x.art || x.typ))], q = store.bild(l.id, b);
+  const los = (titel, uebungen, merken) => starte(inhalt, { titel, uebungen, zurueck, onFertig: (e) => { if (merken) store.setBild(l.id, b, e.quote); } });
+  return h('section', { class: 'karte-box bild-karte' }, h('h2', {}, '🖼 Übungen mit Bildern', q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null),
+    h('p', {}, { lesen: 'Wörter im Bild entdecken, Bilder und Sätze zuordnen, Alltagstexte lesen.', hoeren: 'Hören und das richtige Bild antippen, Bilder ordnen, dem Weg auf dem Stadtplan folgen.', schreiben: 'Ein Bild beschreiben, eine Postkarte schreiben, ein Formular ausfüllen, einen Comic ergänzen.' }[b]),
+    h('div', { class: 'knopfreihe' }, btn(`Alle Bild-Übungen (${alle.length})`, () => los(`Bild-Übungen Lektion ${l.nummer}`, alle, true)),
+      arten.map((a) => h('button', { type: 'button', class: 'btn sek', onclick: () => los(BILDNAMEN[a], alle.filter((x) => (x.art || x.typ) === a)) }, h('span', {}, BILDNAMEN[a]), ` (${alle.filter((x) => (x.art || x.typ) === a).length})`))));
+}
 function starte(inhalt, opts) { const lauf = h('div', {}); clear(inhalt).append(lauf); runExercises(lauf, opts); }
 
 export function grammatikKarte(g) {
@@ -119,7 +131,7 @@ const BLOECKE = {
         resetRollen();
         box.append(h('div', { class: 'knopfreihe' }, ...(() => { const st = steuerung(); return [btn('▶ Ganzen Dialog hören', async () => { st.an(); await speakDialog(t.zeilen); st.aus(); }), st.el]; })()),
           h('ol', { class: 'dialog' }, t.zeilen.map((z) => {
-            const li = h('li', {}, h('strong', {}, z.rolle + ': '), h('span', { lang: 'de' }, z.text), ' ', ttsKnopf(z.text, z.rolle), z.ar && store.s.profile.hilfssprache ? h('div', {}, ar(z.ar)) : null);
+            const li = h('li', {}, h('strong', {}, z.rolle + ': '), h('span', { lang: 'de' }, z.text), ' ', h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${z.text}`, onclick: () => speakZeile(t.zeilen, t.zeilen.indexOf(z)) }, '🔊'), z.ar && store.s.profile.hilfssprache ? h('div', {}, ar(z.ar)) : null);
             li.append(h('details', {}, h('summary', {}, 'Nachsprechen (Shadowing)'), recorderWidget(z.text)));
             return li;
           })), btn('✔ Dialog geübt', () => fertig(t), 'sek'));
@@ -132,10 +144,12 @@ const BLOECKE = {
     });
   },
   schreiben(inhalt, l, zurueck) {
+    inhalt.append(bildKarte(inhalt, l, 'schreiben', zurueck));
     inhalt.append(h('div', { class: 'karte-box' }, h('p', {}, `${l.schreiben.length} Schreibaufgaben: Satzbau, Lückentexte, Dialoge und freie Texte. Offene Aufgaben haben eine Musterlösung und eine Checkliste zur Selbstkontrolle.`),
       h('div', { class: 'knopfreihe' }, btn('Schreiben üben', () => starte(inhalt, { titel: `Schreiben Lektion ${l.nummer}`, uebungen: l.schreiben, zurueck, onFertig: (e) => store.setTeil(l.id, 'schreiben', 'alle', e.quote, 1) })), erledigt(l, 'schreiben', 'alle'))));
   },
   lesen(inhalt, l, zurueck) {
+    inhalt.append(bildKarte(inhalt, l, 'lesen', zurueck));
     l.lesen.forEach((t) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)),
       h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t),
       h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
@@ -144,6 +158,7 @@ const BLOECKE = {
       })))));
   },
   hoeren(inhalt, l, zurueck) {
+    inhalt.append(bildKarte(inhalt, l, 'hoeren', zurueck));
     l.hoeren.forEach((t) => {
       let versucht = store.teil(l.id, 'hoeren', t.id) != null;
       const skript = h('div', { class: 'skript', hidden: true }, h('ol', { class: 'dialog' }, t.skript.map((z) => h('li', {}, z.rolle ? h('strong', {}, z.rolle + ': ') : null, z.text))));

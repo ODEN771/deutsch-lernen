@@ -2,9 +2,10 @@
 import { h, clear, shuffle, btn, bar, ar, pct } from './ui.js';
 import { checkExercise, punkte, satzWoerter, loesungText } from './check.js';
 import { store } from './storage.js';
+import { BILDNAMEN, istBildTyp, renderBild, dokument, sagMuster } from './bilduebung.js';
 import { speak, Recorder, playUrl, aufnahmeVerfuegbar, erkennungVerfuegbar, erkenne, aehnlichkeit, ton } from './audio.js';
 
-export const TYPNAMEN = { multipleChoice: 'Multiple Choice', richtigFalsch: 'Richtig oder falsch?', lueckentext: 'Lückentext', kurzantwort: 'Kurzantwort', zuordnen: 'Zuordnen', reihenfolge: 'Reihenfolge', satzbau: 'Satzbau', freiesSchreiben: 'Freies Schreiben', sprechaufgabe: 'Sprechaufgabe' };
+export const TYPNAMEN = { multipleChoice: 'Multiple Choice', richtigFalsch: 'Richtig oder falsch?', lueckentext: 'Lückentext', kurzantwort: 'Kurzantwort', zuordnen: 'Zuordnen', reihenfolge: 'Reihenfolge', satzbau: 'Satzbau', freiesSchreiben: 'Freies Schreiben', sprechaufgabe: 'Sprechaufgabe', ...BILDNAMEN };
 export const BEREICHE = { grammatik: ['Grammatik', '🧩'], wortschatz: ['Wortschatz', '📚'], sprechen: ['Sprechen', '🗣️'], schreiben: ['Schreiben', '✍️'], lesen: ['Lesen', '📖'], hoeren: ['Hören', '🎧'] };
 const offen = (ex) => ex.typ === 'freiesSchreiben' || ex.typ === 'sprechaufgabe';
 
@@ -54,12 +55,18 @@ export function recorderWidget(vorbild) {
 // Rendert eine Übung. Rückgabe: { el, antwort(), sperren(), zeige(result) }
 export function renderExercise(ex) {
   const el = h('div', { class: 'uebung' });
-  const kopf = h('div', { class: 'uebung-typ' }, TYPNAMEN[ex.typ] || ex.typ);
+  const kopf = h('div', { class: 'uebung-typ' }, TYPNAMEN[ex.art] || TYPNAMEN[ex.typ] || ex.typ);
   el.append(kopf);
   if (ex.anweisung) el.append(h('p', { class: 'anweisung', lang: ex.deutsch ? 'de' : null }, ex.anweisung));
   if (ex.vorlesen) el.append(h('div', { class: 'knopfreihe' }, btn('🔊 Anhören', () => speak(ex.vorlesen), 'sek'), btn('🐢 Langsam', () => speak(ex.vorlesen, { rate: 0.65 }), 'sek')));
   const frage = (t) => t && el.append(h('p', { class: 'frage', dir: ex.deutsch === false ? 'auto' : null, lang: ex.deutsch && (t === ex.frage || t === ex.aufgabe) ? 'de' : null }, t, ex.frageAr ? [' ', ar(ex.frageAr, 'gross')] : null));
   let antwort = () => null, sperren = () => {}, zeige = () => {};
+  if (ex.dokument) el.append(dokument(ex.dokument));
+  if (istBildTyp(ex.typ)) {
+    const textfeld = (rows) => h('textarea', { class: 'eingabe', rows, lang: 'de', 'aria-label': 'Dein Text', onfocus: (e) => { letztesFeld = e.target; } });
+    const ui = renderBild(ex, el, { feld, umlautLeiste, textfeld });
+    return { el, antwort: () => ui.antwort(), sperren: ui.sperren, zeige: ui.zeige || (() => {}), pruefe: ui.pruefe };
+  }
   const optText = (o) => (ex.optionenAr ? ar(o) : o);
 
   if (ex.typ === 'multipleChoice' || ex.typ === 'richtigFalsch') {
@@ -131,15 +138,18 @@ export function renderExercise(ex) {
     antwort = () => satz.map((i) => woerter[i].w); sperren = () => { gesperrt = true; zeichne(); };
   } else if (ex.typ === 'freiesSchreiben') {
     frage(ex.aufgabe || ex.frage);
-    el.append(h('p', { class: 'hinweis-offen' }, 'ℹ Offene Aufgabe: Musterlösung + Selbstkontrolle (keine automatische Bewertung).'));
+    if (!ex.sim) el.append(h('p', { class: 'hinweis-offen' }, 'ℹ Offene Aufgabe: Musterlösung + Selbstkontrolle (keine automatische Bewertung).'));
     const t = h('textarea', { class: 'eingabe', rows: 5, lang: 'de', 'aria-label': 'Dein Text', onfocus: (e) => { letztesFeld = e.target; } });
     el.append(t, umlautLeiste());
     antwort = () => t.value; sperren = () => (t.disabled = true);
   } else if (ex.typ === 'sprechaufgabe') {
     frage(ex.aufgabe || ex.frage);
-    el.append(h('p', { class: 'hinweis-offen' }, 'ℹ Sprechaufgabe: Vorbild + Selbstkontrolle (keine automatische Bewertung).'));
-    if (ex.vorbild) el.append(h('blockquote', { class: 'vorbild', lang: 'de' }, ex.vorbild));
-    el.append(recorderWidget(ex.vorbild));
+    // In der Prüfungssimulation (ex.sim) kommen Aufnahme, Gesprächspartner und Beispiel von simulation.js
+    if (!ex.sim) {
+      el.append(h('p', { class: 'hinweis-offen' }, 'ℹ Sprechaufgabe: Vorbild + Selbstkontrolle (keine automatische Bewertung).'));
+      if (ex.vorbild) el.append(h('blockquote', { class: 'vorbild', lang: 'de' }, ex.vorbild));
+      el.append(recorderWidget(ex.vorbild));
+    }
   }
   return { el, antwort: () => antwort(), sperren, zeige };
 }
@@ -157,12 +167,14 @@ export function feedback(ex, r, gegeben) {
     if (r.korrekt) box.append(h('p', {}, h('strong', {}, 'Musterlösung: ')), h('blockquote', { lang: 'de' }, r.korrekt));
     if (ex.checkliste?.length) box.append(h('p', {}, h('strong', {}, 'Checkliste zur Selbstkontrolle:')), h('ul', { class: 'checkliste' }, ex.checkliste.map((c) => h('li', {}, h('label', {}, h('input', { type: 'checkbox' }), ' ' + c)))));
   } else {
-    if (r.status !== 'richtig') box.append(h('p', {}, h('strong', {}, 'Richtige Antwort: '), ex.optionenAr ? ar(r.korrekt) : r.korrekt));
+    if (r.kriterien) box.append(h('ul', { class: 'kriterien' }, r.kriterien.map((k) => h('li', { class: k.ok ? 'k-ok' : 'k-fehlt' }, h('span', { 'aria-hidden': 'true' }, k.ok ? '✔ ' : '✘ '), h('span', { class: 'sr-only' }, k.ok ? 'Erfüllt: ' : 'Fehlt noch: '), k.text))));
+    if (r.muster) box.append(h('p', {}, h('strong', {}, 'Musterlösung: '), h('button', { type: 'button', class: 'chip', 'aria-label': 'Musterlösung anhören', onclick: () => sagMuster(r.muster) }, '🔊')), h('blockquote', { lang: 'de', class: 'muster' }, r.muster));
+    if (r.status !== 'richtig' && r.korrekt) box.append(h('p', {}, h('strong', {}, 'Richtige Antwort: '), ex.optionenAr ? ar(r.korrekt) : h('span', { lang: ex.bild ? 'de' : null }, r.korrekt)));
     if (r.status !== 'richtig' && gegeben && typeof gegeben === 'string' && ex.typ !== 'multipleChoice') box.append(h('p', { class: 'klein' }, 'Deine Antwort: ', gegeben));
-    r.hinweise.forEach((x) => box.append(h('p', { class: 'warum' }, h('strong', {}, r.status === 'falsch' ? 'Warum falsch? ' : 'Hinweis: '), x)));
+    r.hinweise.forEach((x) => box.append(ex.hoertext && x === ex.hoertext ? h('p', { class: 'warum' }, h('strong', {}, 'Du hast gehört: '), h('span', { lang: 'de' }, x)) : h('p', { class: 'warum' }, h('strong', {}, r.status === 'falsch' ? 'Warum falsch? ' : 'Hinweis: '), x)));
     if (ex.typ === 'satzbau' && ex.verb) box.append(satzGrafik(ex));
   }
-  if (ex.erklaerung) box.append(h('p', {}, h('strong', {}, 'Erklärung: '), ex.erklaerung));
+  if (ex.erklaerung) box.append(h('p', {}, h('strong', {}, 'Erklärung: '), ex.sim || ex.deutschErkl ? h('span', { lang: 'de' }, ex.erklaerung) : ex.erklaerung));
   if (ex.regel) box.append(h('p', { class: 'regel' }, h('strong', {}, '📐 Regel: '), ex.regel));
   if (ex.wortInfo) box.append(h('p', { class: 'regel' }, h('strong', {}, '📚 Wortschatz: '), ex.wortInfo, ex.wortAr && store.s.profile.hilfssprache ? [' · ', ar(ex.wortAr)] : null));
   return box;
@@ -185,7 +197,7 @@ export function runExercises(root, opts) {
       const a = ui.antwort();
       if (!offen(ex) && (a == null || a === '' || (Array.isArray(a) && (a.length === 0 || a.every((x) => !x))))) { fb.replaceChildren(h('p', { class: 'warnung', role: 'alert' }, 'Bitte gib zuerst eine Antwort.')); return; }
       ui.sperren(); pruefen.remove();
-      const r = checkExercise(ex, a);
+      const r = ui.pruefe ? ui.pruefe(a) : checkExercise(ex, a);
       const weiter = btn(i + 1 < liste.length ? 'Weiter →' : 'Ergebnis ansehen', () => { i++; i < liste.length ? schritt() : ende(); }, 'gross');
       const abschluss = (res) => {
         erg.push({ ex, r: res, gegeben: a });
@@ -208,7 +220,7 @@ export function runExercises(root, opts) {
       }
     }, 'gross');
     clear(root).append(kopf, ui.el, h('div', { class: 'knopfreihe' }, pruefen), fb);
-    root.querySelector('.eingabe, .option, .karte')?.focus({ preventScroll: true });
+    if (!liste[i].bild) root.querySelector('.eingabe, .option, .karte')?.focus({ preventScroll: true });
     root.scrollIntoView({ block: 'start', behavior: 'instant' in window ? 'instant' : 'auto' });
   };
   root.onkeydown = (e) => { if (e.key === 'Enter' && e.target.matches('input.eingabe')) { e.preventDefault(); root.querySelector('.knopfreihe .btn')?.click(); } };

@@ -117,6 +117,13 @@ export const auth = {
     return { id: s.uid, name: s.name, email: s.email, erstellt: s.erstellt };
   },
   anzahl() { return 1; },
+  // Premium neu aus der Datenbank lesen (z. B. nach dem Bezahlen)
+  async premiumNeuLaden() {
+    const s = sitzung(); if (!s || s === 'gast') return false;
+    const p = await istPremium(s.uid);
+    if (!!store.s.profile.premium !== p) { store.s.profile.premium = p; store.save(); }
+    return p;
+  },
   async registrieren({ name, email, passwort, merken = true }) {
     name = String(name || '').trim(); email = norm(email);
     if (name.length < 2) throw new AuthFehler('name', 'Bitte gib deinen Namen ein (mindestens 2 Zeichen).');

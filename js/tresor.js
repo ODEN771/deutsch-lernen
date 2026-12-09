@@ -25,6 +25,15 @@ export async function ladeJson(url) {
   return entschluesseln(await r.json());
 }
 
+// Binärdateien (vorab erzeugte Audio-Aufnahmen): „DSA1“ + 12 Byte IV + AES-GCM-Daten. Andere Dateien bleiben unverändert.
+export async function ladeBinaer(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  const u = new Uint8Array(await r.arrayBuffer());
+  if (u.length < 17 || u[0] !== 68 || u[1] !== 83 || u[2] !== 65 || u[3] !== 49) return u.buffer;
+  return crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(4, 16) }, schluessel, u.subarray(16));
+}
+
 export async function istOffen() {
   if (schluessel) return true;
   const k = await rohLaden();

@@ -39,7 +39,28 @@ export async function loescheStand(uid) {
   await F.deleteDoc(F.doc(db, 'nutzer', uid));
 }
 // Premium wird vom Besitzer in der Firebase-Konsole gesetzt: Sammlung „premium“, Dokument = Konto-ID, Feld aktiv = true
+// Premium: Dokument premium/{uid} mit aktiv: true; optional bis: 'JJJJ-MM-TT' = letzter Tag des Zugangs (leer = ohne Ende)
 export async function istPremium(uid) {
   const { db, F } = await verbinden();
-  try { const s = await F.getDoc(F.doc(db, 'premium', uid)); return s.exists() && s.data().aktiv === true; } catch { return false; }
+  try { const s = await F.getDoc(F.doc(db, 'premium', uid)); if (!s.exists() || s.data().aktiv !== true) return false; const bis = s.data().bis; return !bis || String(bis) >= new Date().toISOString().slice(0, 10); } catch { return false; }
+}
+
+// ---- Freunde-Rangliste (freiwillig, standardmäßig aus) ----
+// Sammlung „rangliste“, Dokument = Konto-ID: { name, code, xp, woche, serie, stufe, aktualisiert }.
+// Gelesen wird nur über den Freundescode – es gibt keine öffentliche Liste aller Lernenden.
+export async function ranglisteSetzen(uid, eintrag) {
+  const { db, F } = await verbinden();
+  await F.setDoc(F.doc(db, 'rangliste', uid), { ...eintrag, aktualisiert: Date.now() });
+}
+export async function ranglisteLoeschen(uid) {
+  const { db, F } = await verbinden();
+  await F.deleteDoc(F.doc(db, 'rangliste', uid));
+}
+export async function ranglisteHolen(codes) {
+  const { db, F } = await verbinden(), out = [];
+  for (let i = 0; i < codes.length; i += 10) {
+    const snap = await F.getDocs(F.query(F.collection(db, 'rangliste'), F.where('code', 'in', codes.slice(i, i + 10))));
+    snap.forEach((d) => out.push(d.data()));
+  }
+  return out;
 }

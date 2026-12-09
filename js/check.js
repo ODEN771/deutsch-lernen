@@ -45,6 +45,7 @@ export function checkText(eingabe, loesung, varianten = []) {
 const schlechter = (a, b) => { const r = { richtig: 0, fast: 1, falsch: 2 }; return r[a] >= r[b] ? a : b; };
 
 export function loesungText(ex) {
+  if (ex.loesungAnzeige) return ex.loesungAnzeige;
   switch (ex.typ) {
     case 'richtigFalsch': return ex.loesung ? 'Richtig' : 'Falsch';
     case 'lueckentext': { let i = 0; return ex.text.replace(/___/g, () => `【${[ex.loesung].flat()[i++]}】`); }

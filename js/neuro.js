@@ -1,34 +1,36 @@
-// KI-Stimmen (Piper, Deutsch, laufen komplett im Browser – kostenlos, nach dem Laden auch offline).
-// Klappt etwas nicht, nutzt audio.js automatisch die Gerätestimme.
+// KI-Stimmen (Supertonic 3, Deutsch): laufen komplett im Browser – kostenlos, nach dem Laden auch offline.
+// Reihenfolge beim Sprechen: 1) vorab erzeugte Aufnahme (kleine Datei, sofort da, auf jedem Gerät)
+// 2) Zwischenspeicher  3) KI-Modell live im Hintergrund-Thread  4) sonst nutzt audio.js die Gerätestimme.
+// Nichts hiervon wird beim ersten Seitenaufruf geladen.
 import { store } from './storage.js';
+import * as konserve from './konserve.js';
+import { tempo, marke, sauber, KANDIDATEN_ALLE, VORAUSWAHL } from './sprechplan.js';
+export { tempo };
 
-// Ein Piper-Modell mit vielen echten Sprecherinnen und Sprechern (Multilingual LibriSpeech, CC-BY 4.0).
-// Aus allen 236 Stimmen wurden die weichsten, klarsten ausgewählt (Tonhöhe, Klarheit, Rauschen, Lebendigkeit gemessen).
-export const MODELL = 'de/de_DE/mls/medium/de_DE-mls-medium.onnx';
-const ALTE = ['de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx', 'de/de_DE/kerstin/low/de_DE-kerstin-low.onnx'];
-// Ausgewählt aus allen 236 Stimmen (gemessen: Tonhöhe, Klarheit, Rauschabstand, kein dumpfer Klang)
-// und danach auf Stabilität geprüft (gleiches Tempo bei jedem Satz, keine langen Pausen, Tonhöhe bleibt gleich).
-// Unruhige Stimmen (68, 143, 172, 117, 34, 208, 217) wurden entfernt.
-export const KANDIDATEN = { frau: [15, 84, 26, 120, 197], mann: [105, 67, 222, 159, 229] };
-// Die Sprecher stammen aus Hörbüchern und lesen sehr langsam (das klang schleppend und unheimlich):
-// Grundtempo etwas schneller wie in einem normalen Gespräch, dazu Ausgleich je Stimme (gemessen)
-const GRUNDTEMPO = 0.75;
-const TEMPO = { 15: 0.96, 84: 0.99, 26: 1, 120: 1.15, 197: 0.99, 105: 1.25, 67: 1.15, 222: 0.98, 159: 1.17, 229: 0.92 };
-// Aktuelle Besetzung (kann im Profil geändert werden): Stimmen für Frauen, Männer und die Erzählstimme
+// Zehn fertige Stimmen des Modells. Namen nur zur Anzeige im Profil.
+export const STIMMEN = {
+  F1: { name: 'Marie', g: 'frau', art: 'warm, ruhig' }, F2: { name: 'Johanna', g: 'frau', art: 'hell, freundlich' }, F4: { name: 'Greta', g: 'frau', art: 'klar, lebhaft' },
+  F3: { name: 'Ida', g: 'frau', art: 'sanft, langsam' }, F5: { name: 'Frieda', g: 'frau', art: 'ruhig, etwas tiefer' },
+  M1: { name: 'Emil', g: 'mann', art: 'warm, freundlich' }, M4: { name: 'Anton', g: 'mann', art: 'weich, ruhig' }, M3: { name: 'Theo', g: 'mann', art: 'hell, jung' },
+  M2: { name: 'Oskar', g: 'mann', art: 'ruhig, tiefer' }, M5: { name: 'Bruno', g: 'mann', art: 'tief' },
+};
+// Reihenfolge = Vorauswahl: die weichsten, hellsten Stimmen zuerst; die tiefen stehen am Ende und sind nicht vorausgewählt
+export const KANDIDATEN = KANDIDATEN_ALLE;
+export const GROESSE_MB = 145;
+// Aktuelle Besetzung (im Profil änderbar): Stimmen für Frauen, Männer und die Erzählstimme
 export function besetzung() {
   const w = store.s.profile.kiBesetzung || {};
   const gueltig = (l, g, d) => { const x = Array.isArray(l) ? l.filter((sid) => KANDIDATEN[g].includes(sid)) : []; return x.length ? x : d; };
-  const frau = gueltig(w.frau, 'frau', KANDIDATEN.frau.slice(0, 3)), mann = gueltig(w.mann, 'mann', KANDIDATEN.mann.slice(0, 3));
-  const alle = [...KANDIDATEN.frau, ...KANDIDATEN.mann];
-  return { frau, mann, erzaehler: alle.includes(w.erzaehler) ? w.erzaehler : frau[0] };
+  const frau = gueltig(w.frau, 'frau', VORAUSWAHL.frau), mann = gueltig(w.mann, 'mann', VORAUSWAHL.mann);
+  return { frau, mann, erzaehler: STIMMEN[w.erzaehler] ? w.erzaehler : frau[0] };
 }
-export function setzeBesetzung(b) { store.s.profile.kiBesetzung = { ...besetzung(), ...b }; store.save(); cache.clear(); }
+export function setzeBesetzung(b) { store.s.profile.kiBesetzung = { ...besetzung(), ...b }; store.save(); }
 const UA = navigator.userAgent;
 const handy = /Android|iPad|iPhone|iPod/i.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const MERK = 'deutschlernen.kistimme.mls';
+const MERK = 'deutschlernen.kistimme.st3';
 export const merk = {
-  get: () => { try { return localStorage.getItem(MERK) || localStorage.getItem('deutschlernen.kistimme'); } catch { return null; } },
-  set: (v) => { try { v ? localStorage.setItem(MERK, v) : localStorage.removeItem(MERK); localStorage.removeItem('deutschlernen.kistimme'); localStorage.removeItem('deutschlernen.kistimme.frau'); } catch { /* egal */ } },
+  get: () => { try { return localStorage.getItem(MERK); } catch { return null; } },
+  set: (v) => { try { v ? localStorage.setItem(MERK, v) : localStorage.removeItem(MERK); ['deutschlernen.kistimme', 'deutschlernen.kistimme.frau', 'deutschlernen.kistimme.mls'].forEach((k) => localStorage.removeItem(k)); } catch { /* egal */ } },
 };
 
 export const moeglich = () => typeof Worker !== 'undefined' && typeof WebAssembly === 'object' && typeof caches !== 'undefined' && typeof BigInt64Array !== 'undefined'
@@ -75,21 +77,24 @@ export const mitFrist = (p, ms) => new Promise((ok, nein) => {
 
 // ---- Ablauf: prüfen → (laden) → aufwärmen → bereit ----
 let gestartet = false;
-const autoLaden = () => modus() === 'an' || (!handy && !navigator.connection?.saveData && (navigator.deviceMemory ?? 4) >= 2);
+// Automatisch nur am Computer mit genug Arbeitsspeicher und ohne Datensparmodus; auf dem Handy erst nach Zustimmung
+const autoLaden = () => modus() === 'an' || (!handy && !navigator.connection?.saveData && (navigator.deviceMemory ?? 4) >= 4);
+const alleStimmen = () => { const b = besetzung(); return [...new Set([b.erzaehler, ...b.frau, ...b.mann])]; };
 export async function start() {
+  if (gestartet && ['pruefen', 'laedt', 'aufwaermen', 'bereit'].includes(zustand.stand)) return;
   gestartet = true;
   if (!moeglich()) return setze({ stand: 'unmoeglich' });
   if (modus() === 'aus') return setze({ stand: 'aus' });
   // Auf dem Handy ohne Zustimmung nichts aus dem Netz holen (Datenvolumen); wer früher schon geladen hat, hat zugestimmt
   if (!merk.get() && !autoLaden()) return setze({ stand: 'fehlt' });
   setze({ stand: 'pruefen', fehler: '' });
-  let da;
-  try { ({ da } = await mitFrist(rufe('status', { pfade: [MODELL, ...ALTE] }), 45000)); } catch (e) { return fehler(e); }
-  if (da.includes(MODELL)) { merk.set('1'); await aufwaermen(); }
+  let s;
+  try { s = await mitFrist(rufe('status'), 45000); } catch (e) { return fehler(e); }
+  if (s.da) { merk.set('1'); await aufwaermen(); }
   else if (autoLaden() || merk.get()) await laden();
   else return setze({ stand: 'fehlt' });
-  // alte Stimmen (dick klingend) entfernen, sobald die neuen laufen
-  if (zustand.stand === 'bereit' && da.some((p) => ALTE.includes(p))) rufe('aufraeumen', { pfade: ALTE }).catch(() => {});
+  // alte Stimmen (Piper) entfernen, sobald die neuen laufen
+  if (zustand.stand === 'bereit' && s.alt?.length) rufe('aufraeumen').catch(() => {});
 }
 export async function laden() {
   if (!moeglich()) return setze({ stand: 'unmoeglich' });
@@ -97,7 +102,7 @@ export async function laden() {
   setze({ stand: 'laedt', anteil: 0, fehler: '' });
   try {
     try { navigator.storage?.persist?.(); } catch { /* egal */ }
-    await mitFrist(rufe('laden', { pfad: MODELL }, (a) => setze({ anteil: a })), 20 * 60000);
+    await mitFrist(rufe('laden', { stimmen: alleStimmen() }, (a) => setze({ anteil: a })), 30 * 60000);
     merk.set('1');
   } catch (e) { return fehler(e); }
   await aufwaermen();
@@ -105,43 +110,86 @@ export async function laden() {
 async function aufwaermen() {
   setze({ stand: 'aufwaermen' });
   try {
-    await mitFrist(erzeuge('Hallo.', besetzung().erzaehler), 90000);
+    await mitFrist(live('Hallo.', besetzung().erzaehler, 1), 120000);
     fehlschlaege = 0; setze({ stand: 'bereit', fehler: '' });
   } catch (e) { fehler(e); }
 }
 function fehler(e) {
-  beendeWorker('abgebrochen'); cache.clear();
+  beendeWorker('abgebrochen');
   setze({ stand: 'fehler', fehler: String(e?.message || e).slice(0, 200) });
 }
 // Mehrmals hintereinander gescheitert → für diese Sitzung zur Gerätestimme wechseln
 let fehlschlaege = 0;
-export function fehlschlag(e) { if (++fehlschlaege >= 2) fehler(e || new Error('Wiedergabe gescheitert')); }
+export function fehlschlag(e) { if (bereit() && ++fehlschlaege >= 2) fehler(e || new Error('Wiedergabe gescheitert')); }
 export const erfolg = () => { fehlschlaege = 0; };
 
 // ---- Einstellungen ----
-export function einschalten() { store.s.profile.kiStimme = 'an'; store.save(); if (merk.get()) start(); else laden(); }
-export function ausschalten() { store.s.profile.kiStimme = 'aus'; store.save(); setze({ stand: 'aus' }); }
+export function einschalten() { store.s.profile.kiStimme = 'an'; store.save(); if (merk.get()) { gestartet = false; setze({ stand: 'fehlt' }); start(); } else laden(); }
+export function ausschalten() { store.s.profile.kiStimme = 'aus'; store.save(); beendeWorker('ausgeschaltet'); setze({ stand: 'aus' }); }
 export async function loeschen() {
   store.s.profile.kiStimme = 'aus'; store.save();
   try { await mitFrist(rufe('loeschen'), 30000); } catch { /* egal */ }
-  merk.set(null); cache.clear(); beendeWorker('gelöscht'); setze({ stand: 'aus', anteil: 0 });
+  try { await caches.delete(CLIPS); } catch { /* egal */ }
+  merk.set(null); leereSpeicher(); beendeWorker('gelöscht'); setze({ stand: 'aus', anteil: 0 });
+}
+// Belegter Speicher (Modell + gespeicherte Sätze) in MB, für die Anzeige im Profil
+export async function speicherMB() {
+  let n = 0;
+  try {
+    for (const name of ['ki-stimmen-v2', CLIPS]) {
+      if (!(await caches.has(name))) continue;
+      const c = await caches.open(name);
+      for (const req of await c.keys()) { const r = await c.match(req); n += +(r.headers.get('content-length') || 0) || (await r.clone().blob()).size; }
+    }
+  } catch { /* egal */ }
+  return Math.round(n / 1048576);
 }
 
+// ---- Tempo: siehe sprechplan.js (tempo, marke) ----
+// Gibt es vielleicht eine KI-Aufnahme? (Modell bereit oder vorab erzeugte Aufnahmen vorhanden bzw. noch nicht geprüft)
+export const vielleicht = () => bereit() || konserve.vorhanden() !== false;
+
 // ---- Erzeugen mit Zwischenspeicher (gleiche Texte sofort wieder abspielbar) ----
-// sid: Nummer der Stimme; laenge: 1 = natürliches Tempo, > 1 langsamer (echt langsamer gesprochen, nicht gedehnt)
-const cache = new Map();
-export function erzeuge(text, sid, laenge = 1) {
-  const t = String(text).trim(), k = `${sid}|${laenge}|${t}`;
-  if (cache.has(k)) { const p = cache.get(k); cache.delete(k); cache.set(k, p); return p; }
-  const p = rufe('sprich', { text: t, pfad: MODELL, sid, laenge: Math.round(laenge * GRUNDTEMPO * (TEMPO[sid] || 1) * 100) / 100 }).then((d) => URL.createObjectURL(d.wav));
-  p.catch(() => cache.delete(k));
-  cache.set(k, p);
-  if (cache.size > 150) {
-    const [alt, ap] = cache.entries().next().value;
-    cache.delete(alt); ap.then((u) => setTimeout(() => URL.revokeObjectURL(u), 60000), () => {});
-  }
+const speicher = new Map(); // im Arbeitsspeicher: Schlüssel → Promise<Adresse>
+const CLIPS = 'ki-saetze-v1', CLIPS_MAX = 120, CLIP_URL = 'https://ki-saetze.lokal/';
+function leereSpeicher() { speicher.forEach((p) => p.then((u) => u && URL.revokeObjectURL(u), () => {})); speicher.clear(); }
+function merke(k, p) {
+  speicher.set(k, p); p.catch(() => speicher.delete(k));
+  if (speicher.size > 150) { const [alt, ap] = speicher.entries().next().value; speicher.delete(alt); ap.then((u) => u && setTimeout(() => URL.revokeObjectURL(u), 60000), () => {}); }
   return p;
 }
+async function ausClips(k) { try { const r = await (await caches.open(CLIPS)).match(CLIP_URL + k); return r ? URL.createObjectURL(await r.blob()) : null; } catch { return null; } }
+async function inClips(k, blob) {
+  try {
+    const c = await caches.open(CLIPS); await c.put(CLIP_URL + k, new Response(blob, { headers: { 'content-type': blob.type, 'content-length': String(blob.size) } }));
+    const ks = await c.keys(); for (let i = 0; i < ks.length - CLIPS_MAX; i++) await c.delete(ks[i]);
+  } catch { /* Speicher voll: egal */ }
+}
+// Live mit dem Modell (nur wenn es geladen ist oder gerade aufgewärmt wird)
+async function live(text, sid, rate) {
+  const d = await rufe('sprich', { text, stimme: sid, ...tempo(rate) });
+  return URL.createObjectURL(d.wav);
+}
+// Liefert die Adresse einer fertigen Aufnahme oder null (dann spricht die Gerätestimme).
+// sid: 'F1' … 'M5'; rate: 1 = normal, kleiner = langsamer (0,65 = langsamer Modus).
+export function clip(text, sid, rate = 1) {
+  const t = sauber(text), tp = tempo(rate), m = marke(tp), k = `${sid}|${m}|${t}`;
+  if (speicher.has(k)) { const p = speicher.get(k); speicher.delete(k); speicher.set(k, p); return p; }
+  return merke(k, (async () => {
+    const fertig = await konserve.hole(t, sid, m).catch(() => null);
+    if (fertig) return fertig;
+    if (!bereit()) { speicher.delete(k); return null; }
+    const hk = await konserve.schluessel(t, sid, m);
+    const alt = await ausClips(hk); if (alt) return alt;
+    const d = await rufe('sprich', { text: t, stimme: sid, ...tp });
+    inClips(hk, d.wav);
+    return URL.createObjectURL(d.wav);
+  })());
+}
+export const erzeuge = clip;
+// Rohe Samples für das Audio-Studio (nur mit geladenem Modell)
+export async function rohTon(text, sid, rate = 1) { const d = await rufe('sprich', { text: sauber(text), stimme: sid, ...tempo(rate), roh: true }); return { pcm: d.pcm, sr: d.sr }; }
+export const konservenMarke = (rate) => marke(tempo(rate));
 
 // ---- Angebot auf dem Handy (einmal fragen, weil der Download groß ist) ----
 let gefragt = false;
@@ -151,7 +199,7 @@ export function bedarf() {
   try { if (sessionStorage.getItem('kistimme.gefragt')) return; sessionStorage.setItem('kistimme.gefragt', '1'); } catch { /* egal */ }
   if (document.querySelector('.ki-angebot')) return;
   const box = document.createElement('div'); box.className = 'ton-hinweis ki-angebot'; box.setAttribute('role', 'dialog');
-  const p = document.createElement('p'); p.textContent = '🎙 Weiche, natürliche KI-Stimmen laden (Frauen und Männer)? Einmalig ca. 80 MB – am besten im WLAN. Danach klingt alles klarer.';
+  const p = document.createElement('p'); p.textContent = '🎙 Weiche, natürliche KI-Stimmen laden (Frauen und Männer)? Einmalig ca. 145 MB – am besten im WLAN. Danach klingt alles klarer.';
   const ja = document.createElement('button'); ja.type = 'button'; ja.className = 'btn'; ja.textContent = 'Laden';
   const nein = document.createElement('button'); nein.type = 'button'; nein.className = 'btn sek'; nein.textContent = 'Nein danke';
   ja.onclick = () => { box.remove(); einschalten(); };

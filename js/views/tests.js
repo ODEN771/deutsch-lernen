@@ -5,6 +5,7 @@ import { ladeIndex, ladeNiveau, niveauInfo, lokalisiere } from '../content.js';
 import { runExercises } from '../exercise.js';
 import { vokabelUebungen } from '../gen.js';
 import { niveauTabs, fehlt } from './lernen.js';
+import { simKarten } from './simulation.js';
 
 export async function tests(seite, p, q) {
   await ladeIndex(); const niveau = q.n || store.s.profile.niveau || 'A1', n = niveauInfo(niveau), nt = store.s.niveaus[niveau];
@@ -19,6 +20,9 @@ export async function tests(seite, p, q) {
     h('p', {}, `Eine komplette Prüfung im Format der Sprachprüfungen auf Niveau ${niveau}: Hören, Lesen, Schreiben und Sprechen – mit Zeitlimit, Abgabe, Punktzahl und ausführlicher Korrektur. Alle Texte und Aufgaben sind neu geschrieben.`),
     sim ? h('p', { class: sim.bestanden ? 'bestanden' : 'offen' }, sim.bestanden ? `✔ Bestanden · Bestwert ${pct(sim.best)} %` : `Bestwert ${pct(sim.best)} %`) : null,
     h('a', { class: 'btn', href: `#/pruefung/${niveau}` }, 'Prüfungssimulation starten')));
+  const karten = simKarten(niveau);
+  if (karten) seite.append(h('h2', {}, `🎓 Prüfungssimulationen ${niveau}`), h('p', {}, 'Komplette Modellsätze im Format von Goethe, telc und ÖSD – mit Prüfungs- und Übungsmodus, Antwortbogen und Punkten wie in der Prüfung. Übungssimulationen, keine offiziellen Prüfungen.'), karten,
+    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: '#/simulation' }, 'Alle Prüfungssimulationen'), h('a', { class: 'btn sek', href: '#/simulation/vergleich' }, '⚖ Prüfungen vergleichen')));
   if (!da.length) { seite.append(fehlt(`Für ${niveau} gibt es noch keine Tests, weil das Material fehlt.`)); return; }
   seite.append(h('h2', {}, `Abschlusstests der Lektionen (${niveau})`), h('div', { class: 'gitter' }, da.map((l) => {
     const t = store.s.lektionen[l.id]?.test;

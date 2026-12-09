@@ -4,7 +4,7 @@ import { h, clear, btn, bar, pct } from '../ui.js';
 import { store } from '../storage.js';
 import { ladeJson } from '../tresor.js';
 import { sprache } from '../i18n.js';
-import { speak, speakDialog, stopSpeak, resetRollen } from '../audio.js';
+import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio.js';
 import { runExercises } from '../exercise.js';
 import { runPruefung } from '../pruefung.js';
 import { steuerung } from '../steuerung.js';
@@ -39,9 +39,9 @@ const alleLektionen = () => kurs.module.flatMap((m) => m.lektionen.map((l) => ({
 const stand = (id) => (store.s.grundlagen ||= {})[id] || null;
 const bestanden = (id) => (stand(id)?.best || 0) >= 0.8;
 // Kostenlos: Module mit kostenlos=true. Premium: alles andere (Freischaltung über das Profil-Flag, bis es eine Bezahlung gibt)
-// VORÜBERGEHEND: Premium für alle offen, solange der Besitzer die Inhalte prüft. Zum Sperren auf false setzen.
-const ALLES_OFFEN = true;
-const premium = () => ALLES_OFFEN || !!store.s.profile.besitzer || (!!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast);
+// Auf true setzen öffnet Premium vorübergehend für alle (z. B. zum Prüfen der Inhalte).
+const ALLES_OFFEN = false;
+export const premium = () => ALLES_OFFEN || !!store.s.profile.besitzer || (!!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast);
 const frei = (m) => !!m.kostenlos || premium();
 const badge = (m) => (m.kostenlos ? h('span', { class: 'gl-gratis' }, 'Kostenlos') : h('span', { class: 'gl-premium' }, '🔒 Premium'));
 // Premium kommt aus der Datenbank (Firebase, Sammlung „premium“) und wird beim Anmelden geladen
@@ -50,7 +50,7 @@ const premiumSchalter = () => {
   if (store.s.profile.besitzer) return h('p', { class: 'klein gl-besitzer' }, '✔ Besitzer-Zugang: alles freigeschaltet. ', h('a', { href: '#/besitzer' }, 'Verwalten'));
   if (premium()) return h('p', { class: 'klein gl-besitzer' }, '✔ Premium ist für dein Konto freigeschaltet.');
   if (!k || k.gast) return h('p', { class: 'klein gl-besitzer' }, 'Premium gibt es nur mit einem Konto. ', h('a', { href: '#/registrieren' }, 'Konto erstellen'));
-  return h('p', { class: 'klein gl-besitzer' }, 'Premium ist für dein Konto noch nicht freigeschaltet.');
+  return h('p', { class: 'klein gl-besitzer' }, 'Premium ist für dein Konto noch nicht freigeschaltet. ', h('a', { href: '#/premium' }, 'Premium ansehen'));
 };
 
 // Langsam-Modus für alle Tonknöpfe
@@ -96,7 +96,7 @@ function gesperrt(seite, zurueck) {
   seite.append(h('section', { class: 'karte-box gl-sperre' },
     h('h1', {}, '🔒 Premium'),
     h('p', {}, 'Diese Lektion gehört zum Premium-Bereich. Kostenlos sind die Module Alphabet, Zahlen, Aussprache und Erste Wörter.'),
-    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/grundlagen' }, 'Zur Kursübersicht'), zurueck ? h('a', { class: 'btn sek', href: zurueck }, 'Vorherige Lektion') : null),
+    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/premium' }, 'Premium ansehen'), h('a', { class: 'btn sek', href: '#/grundlagen' }, 'Zur Kursübersicht'), zurueck ? h('a', { class: 'btn sek', href: zurueck }, 'Vorherige Lektion') : null),
     premiumSchalter()));
 }
 
@@ -180,7 +180,7 @@ function dialog(box, s) {
   let abbruch = false; const st = steuerung({ onStopp: () => { abbruch = true; } });
   const zeilen = h('div', { class: 'gl-dialog' }, s.zeilen.map((z, j) => h('div', { class: 'gl-zeile' + (j % 2 ? ' rechts' : '') },
     h('span', { class: 'gl-rolle', lang: 'de' }, z.rolle),
-    h('div', {}, h('p', { lang: 'de' }, tonKnopf(z.de), ' ', z.de), h('p', { class: 'gl-zeile-ue' }, ue(z.ue))))));
+    h('div', {}, h('p', { lang: 'de' }, h('button', { type: 'button', class: 'gl-ton', 'aria-label': `Anhören: ${z.de}`, onclick: (e) => { e.stopPropagation(); stopSpeak(); speakZeile(s.zeilen.map((x) => ({ rolle: x.rolle, text: x.de })), j, langsam ? { rate: 0.65 } : {}); } }, '🔊'), ' ', z.de), h('p', { class: 'gl-zeile-ue' }, ue(z.ue))))));
   const alle = btn('▶ Ganzen Dialog hören', async () => {
     abbruch = false; resetRollen(); alle.disabled = true; st.an();
     await speakDialog(s.zeilen.map((z) => ({ rolle: z.rolle, text: z.de })), { rate: langsam ? 0.65 : undefined, abbruch: () => abbruch });

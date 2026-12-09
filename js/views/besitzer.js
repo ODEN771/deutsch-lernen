@@ -74,10 +74,15 @@ export async function besitzer(seite) {
   seite.append(h('section', { class: 'karte-box' }, h('h2', {}, '📱 Dieses Gerät'),
     h('div', { class: 'bs-zahlen' }, kachel(s.xp || 0, 'Punkte'), kachel(lekt, 'Lektionen begonnen'), kachel(gkf, 'Grundkurs-Lektionen geschafft'), kachel((s.fehler || []).length, 'Einträge im Fehlerheft')),
     h('div', { class: 'knopfreihe' },
-      btn('🔄 App aktualisieren', async () => { try { for (const r of await navigator.serviceWorker?.getRegistrations?.() || []) await r.unregister(); for (const c of await caches.keys()) await caches.delete(c); } catch { /* egal */ } location.reload(); }, 'sek'),
+      btn('🔄 App aktualisieren', async () => { try { for (const r of await navigator.serviceWorker?.getRegistrations?.() || []) await r.unregister(); for (const c of await caches.keys()) if (!c.startsWith('ki-')) await caches.delete(c); } catch { /* egal */ } location.reload(); }, 'sek'),
       btn('🔒 Seite auf diesem Gerät sperren', () => { sperren(); location.reload(); }, 'sek'),
       btn('🗑️ Lernstand dieses Geräts zurücksetzen', () => { if (confirm('Den ganzen Lernstand auf diesem Gerät löschen? Das kann man nicht rückgängig machen.')) { const b = s.profile.besitzer; store.reset(); store.s.profile.besitzer = b; store.save(); toast('Zurückgesetzt.'); location.reload(); } }, 'gefahr'),
       btn('Besitzer-Zugang auf diesem Gerät beenden', () => { store.s.profile.besitzer = false; store.save(); location.hash = '#/'; location.reload(); }, 'sek'))));
+
+  // Audio-Studio
+  seite.append(h('section', { class: 'karte-box' }, h('h2', {}, '🎚 Audio-Studio'),
+    h('p', {}, 'Fertige Aufnahmen aller Kurstexte mit den KI-Stimmen erzeugen: kleine Dateien, die auf jedem Gerät sofort abspielen.'),
+    h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/studio' }, 'Audio-Studio öffnen'))));
 
   // 4) Links
   seite.append(h('section', { class: 'karte-box' }, h('h2', {}, '🔗 Links'),
