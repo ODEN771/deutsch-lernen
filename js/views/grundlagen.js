@@ -10,6 +10,9 @@ import { runPruefung } from '../pruefung.js';
 import { steuerung } from '../steuerung.js';
 import { kruemel, fehlt } from './lernen.js';
 import { auth } from '../auth.js';
+import { bildKontext, mitBild, bannerBild, szeneBild, dingeIn, dingBild, rollenBild } from '../bilder.js';
+// Deutscher Text einer Lektion/eines Schritts (für die Bildauswahl)
+const deText = (x) => { const o = []; const lauf = (v, k) => { if (v == null) return; if (Array.isArray(v)) v.forEach((y) => lauf(y, k)); else if (typeof v === 'object') for (const [kk, vv] of Object.entries(v)) { if (['de', 'wort', 'zeilen', 'beispiele', 'items', 'karten', 'schritte', 'rolle'].includes(kk)) lauf(vv, kk); } else if (typeof v === 'string' && ['de', 'wort', 'rolle'].includes(k)) o.push(v); }; lauf(x); return o.join(' \n '); };
 
 // Erklärungssprache: Arabisch in der arabischen Version, sonst Englisch
 const KS = sprache === 'ar' ? 'ar' : 'en';
@@ -73,13 +76,14 @@ export async function grundlagen(seite) {
       h('div', { class: 'gl-gesamt' }, bar(fertig / ls.length, 'Fortschritt im Grundkurs'), h('span', {}, `${fertig} von ${ls.length} Lektionen geschafft`)),
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: `#/grundlagen/${naechste.id}` }, fertig ? '▶ Weiterlernen' : '▶ Jetzt starten'))),
   );
-  let nr = 0;
+  let nr = 0; const bx = bildKontext('grundkurs');
   kurs.module.forEach((m, mi) => {
     seite.append(h('section', { class: 'gl-modul' },
       h('h2', {}, h('span', { 'aria-hidden': 'true' }, m.icon + ' '), `Modul ${mi + 1}: `, h('span', { lang: KS }, m.titel), ' ', badge(m)),
       h('div', { class: 'gitter gl-gitter' }, m.lektionen.map((l) => {
         nr++; const s = stand(l.id);
-        return h('a', { class: 'kachel gl-kachel' + (bestanden(l.id) ? ' fertig' : '') + (frei(m) ? '' : ' gesperrt'), href: `#/grundlagen/${l.id}` },
+        const b = bx.hauptbild(deText(l), { bevorzugt: 'ding' }), bild = b.art === 'szene' ? szeneBild(b.id, 'kachel-bild') : (b.el.classList.add('kachel-bild'), b.el);
+        return h('a', { class: 'kachel gl-kachel mit-bild' + (bestanden(l.id) ? ' fertig' : '') + (frei(m) ? '' : ' gesperrt'), href: `#/grundlagen/${l.id}` }, bild,
           h('span', { class: 'gl-nr' }, bestanden(l.id) ? '✔' : frei(m) ? nr : '🔒'),
           h('h3', { lang: KS }, l.titel), h('p', { class: 'klein', lang: KS, dir: 'auto' }, l.ziel),
           h('p', { class: 'klein gl-meta' }, `ca. ${l.dauer} Min.`, s ? ` · Mini-Test: ${pct(s.best)} %` : ''));
@@ -101,14 +105,24 @@ function gesperrt(seite, zurueck) {
 }
 
 // ---------------- Lernschritte ----------------
-function schritt(s, i) {
+function schritt(s, i, bx) {
   const box = h('section', { class: 'karte-box gl-schritt gl-' + s.typ });
-  box.append(h('h2', {}, h('span', { class: 'gl-schritt-nr' }, i + 1), h('span', { lang: KS }, s.titel)));
-  if (s.text && s.typ !== 'tipp') box.append(...absaetze(s.text));
+  const kopf = h('h2', {}, h('span', { class: 'gl-schritt-nr' }, i + 1), h('span', { lang: KS }, s.titel));
   const art = { erklaerung, kacheln, tabelle, karten, dialog, tipp }[s.typ];
+  // Erklärungen, Tipps, Tabellen und Dialoge: Text und Bild nebeneinander (Kacheln und Karten haben ihre Bilder in sich)
+  if (['erklaerung', 'tipp', 'tabelle', 'dialog'].includes(s.typ)) {
+    const innen = h('div', {});
+    if (s.text && s.typ !== 'tipp') innen.append(...absaetze(s.text));
+    if (art) art(innen, s);
+    box.append(kopf, mitBild(bx.hauptbild(deText(s)), innen, i % 2 ? 'links' : 'rechts'));
+    return box;
+  }
+  box.append(kopf);
+  if (s.text) box.append(...absaetze(s.text));
   if (art) art(box, s);
   return box;
 }
+const dingZu = (wort) => (wort ? dingeIn(String(wort).replace(/^(der|die|das)\s+/i, ''))[0] : null);
 function erklaerung(box, s) {
   if (s.beispiele) box.append(h('ul', { class: 'gl-beispiele' }, s.beispiele.map((b) => h('li', {},
     tonKnopf(b.laut || b.de), h('strong', { lang: 'de' }, b.de), ue(b.ue)))));
@@ -117,8 +131,9 @@ function tipp(box, s) { box.append(h('div', { class: 'gl-tippbox' }, h('span', {
 function kacheln(box, s) {
   const detail = h('div', { class: 'gl-detail', 'aria-live': 'polite' });
   const zeige = (k) => {
+    const d = !k.farbe ? dingZu(k.wort) : null;
     clear(detail).append(
-      k.farbe ? h('span', { class: 'gl-farbe gross', style: { background: k.farbe } }) : h('span', { class: 'gl-buchstabe', lang: 'de' }, k.gross, k.klein !== k.gross && k.klein.length === 1 ? ' ' + k.klein : ''),
+      d ? dingBild(d, 'gl-detail-bild') : k.farbe ? h('span', { class: 'gl-farbe gross', style: { background: k.farbe } }) : h('span', { class: 'gl-buchstabe', lang: 'de' }, k.gross, k.klein !== k.gross && k.klein.length === 1 ? ' ' + k.klein : ''),
       h('div', {},
         k.bild ? h('p', {}, h('strong', { lang: 'de' }, k.wort), ' = ', ue(k.ue)) : h('p', {}, h('strong', { lang: 'de' }, k.farbe ? k.wort : k.laut), ' – ', ue(k.aussprache)),
         k.bild && k.aussprache !== k.ue ? h('p', { class: 'klein' }, '🗨 ', ue(k.aussprache)) : null,
@@ -128,7 +143,7 @@ function kacheln(box, s) {
   };
   const raster = h('div', { class: 'gl-raster', dir: 'ltr' }, s.items.map((k) => h('button', { type: 'button', class: 'gl-kachel-b' + (k.hinweis ? ' wichtig' : ''), lang: 'de',
     onclick: async () => { zeige(k); await sag(k.laut); if (!k.farbe && !k.bild) sag(k.wort); } },
-    k.farbe ? h('span', { class: 'gl-farbe', style: { background: k.farbe } }) : h('span', { class: 'gl-gross' }, k.gross),
+    k.farbe ? h('span', { class: 'gl-farbe', style: { background: k.farbe } }) : dingZu(k.wort) && k.bild ? h('img', { class: 'gl-kachel-bild', src: `bilder/dinge/${dingZu(k.wort)}.webp`, width: 224, height: 224, loading: 'lazy', alt: '' }) : h('span', { class: 'gl-gross' }, k.gross),
     h('span', { class: 'gl-klein' }, k.farbe ? k.wort : k.klein))));
   zeige(s.items[0]);
   box.append(detail, raster);
@@ -154,7 +169,8 @@ function karten(box, s) {
       info.textContent = ''; return;
     }
     const k = stapel[i], deVorne = (richtung === 'de') !== umgedreht;
-    clear(flaeche).append(deVorne ? h('span', { class: 'gl-karte-de', lang: 'de' }, k.de) : ue(k.ue, 'gl-karte-ue'), h('span', { class: 'klein gl-karte-hinweis' }, umgedreht ? '' : 'Tippen zum Umdrehen'));
+    const d = dingZu(k.de);
+    clear(flaeche).append(d ? h('img', { class: 'gl-karte-bild', src: `bilder/dinge/${d}.webp`, width: 224, height: 224, alt: '' }) : null, deVorne ? h('span', { class: 'gl-karte-de', lang: 'de' }, k.de) : ue(k.ue, 'gl-karte-ue'), h('span', { class: 'klein gl-karte-hinweis' }, umgedreht ? '' : 'Tippen zum Umdrehen'));
     flaeche.classList.toggle('umgedreht', umgedreht);
     info.textContent = `Karte ${i + 1} von ${stapel.length}`;
     clear(knoepfe).append(tonKnopf(k.laut || k.de), ...(umgedreht
@@ -172,14 +188,15 @@ function karten(box, s) {
   box.append(wahl, flaeche, info, knoepfe);
   // erste Karte ohne automatischen Ton anzeigen
   const k = stapel[0];
-  flaeche.append(h('span', { class: 'gl-karte-de', lang: 'de' }, k.de), h('span', { class: 'klein gl-karte-hinweis' }, 'Tippen zum Umdrehen'));
+  const d0 = dingZu(k.de);
+  flaeche.append(d0 ? h('img', { class: 'gl-karte-bild', src: `bilder/dinge/${d0}.webp`, width: 224, height: 224, alt: '' }) : null, h('span', { class: 'gl-karte-de', lang: 'de' }, k.de), h('span', { class: 'klein gl-karte-hinweis' }, 'Tippen zum Umdrehen'));
   info.textContent = `Karte 1 von ${stapel.length}`;
   knoepfe.append(tonKnopf(k.laut || k.de), btn('Umdrehen', drehe, 'sek'));
 }
 function dialog(box, s) {
   let abbruch = false; const st = steuerung({ onStopp: () => { abbruch = true; } });
   const zeilen = h('div', { class: 'gl-dialog' }, s.zeilen.map((z, j) => h('div', { class: 'gl-zeile' + (j % 2 ? ' rechts' : '') },
-    h('span', { class: 'gl-rolle', lang: 'de' }, z.rolle),
+    h('span', { class: 'gl-rolle', lang: 'de' }, rollenBild(z.rolle), h('span', {}, z.rolle)),
     h('div', {}, h('p', { lang: 'de' }, h('button', { type: 'button', class: 'gl-ton', 'aria-label': `Anhören: ${z.de}`, onclick: (e) => { e.stopPropagation(); stopSpeak(); speakZeile(s.zeilen.map((x) => ({ rolle: x.rolle, text: x.de })), j, langsam ? { rate: 0.65 } : {}); } }, '🔊'), ' ', z.de), h('p', { class: 'gl-zeile-ue' }, ue(z.ue))))));
   const alle = btn('▶ Ganzen Dialog hören', async () => {
     abbruch = false; resetRollen(); alle.disabled = true; st.an();
@@ -197,12 +214,14 @@ export async function grundlagenLektion(seite, p) {
   if (!l) { seite.append(fehlt('Diese Lektion gibt es nicht.')); return; }
   if (!frei(l.modul)) { seite.append(kruemel(['Grundkurs', '#/grundlagen'], [`Lektion ${idx + 1}`])); gesperrt(seite, ls[idx - 1] ? `#/grundlagen/${ls[idx - 1].id}` : null); return; }
   const ex = (liste, art) => liste.map((e, i) => ({ ...e, id: `${l.id}:${art}:${i}`, bereich: e.vorlesen ? 'hoeren' : (l.modul.id === 'grammatik' ? 'grammatik' : 'wortschatz'), thema: l.titel }));
+  const bx = bildKontext(l.id, deText(l)), held = bx.szene(deText(l));
   seite.append(
     kruemel(['Grundkurs', '#/grundlagen'], [`Lektion ${idx + 1}`]),
-    h('header', { class: 'gl-lkopf' },
-      h('p', { class: 'klein' }, badge(l.modul), ' ', l.modul.icon, ' ', h('span', { lang: KS }, l.modul.titel), ` · Lektion ${idx + 1} von ${ls.length} · ca. ${l.dauer} Min.`),
-      h('h1', { lang: KS }, l.titel), h('p', { lang: KS, dir: 'auto' }, l.ziel), langsamSchalter()),
-    ...l.schritte.map((s, i) => schritt(s, i)));
+    h('header', { class: 'gl-lkopf mit-held' },
+      h('div', {}, h('p', { class: 'klein' }, badge(l.modul), ' ', l.modul.icon, ' ', h('span', { lang: KS }, l.modul.titel), ` · Lektion ${idx + 1} von ${ls.length} · ca. ${l.dauer} Min.`),
+        h('h1', { lang: KS }, l.titel), h('p', { lang: KS, dir: 'auto' }, l.ziel), langsamSchalter()),
+      szeneBild(held, 'gl-held-bild')),
+    ...l.schritte.map((s, i) => schritt(s, i, bx)));
   // Üben
   const uebLauf = h('div', { class: 'gl-lauf' });
   seite.append(h('section', { class: 'karte-box gl-ueben' },

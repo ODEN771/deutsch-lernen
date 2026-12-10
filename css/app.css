@@ -661,3 +661,101 @@ html[lang=ar] [lang=de] { direction: ltr; }
 .pr-preis strong{font-size:1.9rem}
 .pr-angebot .btn{margin-top:auto}
 .pr-angebot .btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+
+/* ===== Bilder direkt neben den Texten (bilder.js) ===== */
+.bild{margin:0}
+.bild img{display:block;width:100%;height:auto;border-radius:calc(var(--radius) - 4px);background:var(--akzent-hell)}
+.bild-szene img{aspect-ratio:1024/688;object-fit:cover;box-shadow:var(--schatten)}
+.bild-ding{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.bild-ding img{aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--rand);padding:6px}
+.bild-ding figcaption,.bild-portrait figcaption{font-weight:650;font-size:.95rem}
+.bild-portrait{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bild-portrait img{border-radius:50%;max-width:160px;border:3px solid var(--flaeche);box-shadow:var(--schatten)}
+/* Text + Bild nebeneinander; schmale Bildspalte für Dinge und Personen */
+.text-bild{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,38%);gap:22px;align-items:start}
+.text-bild.tb-ding,.text-bild.tb-figur{grid-template-columns:minmax(0,1fr) 180px}
+.text-bild.tb-links{grid-template-columns:minmax(220px,38%) minmax(0,1fr)}
+.text-bild.tb-links.tb-ding,.text-bild.tb-links.tb-figur{grid-template-columns:180px minmax(0,1fr)}
+.text-bild.tb-links>.bild{order:-1}
+.text-bild>.tb-text>:first-child{margin-top:0}
+.text-bild>.bild{position:sticky;top:84px}
+/* Leiste mit den Dingen aus dem Text */
+.bild-woerter{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px;margin:16px 0 4px;padding-top:14px;border-top:1px dashed var(--rand)}
+.bild-ding.klein img{padding:4px}.bild-ding.klein figcaption{font-size:.85rem}
+/* Banner über Seiten und Teilen */
+.bild-banner{position:relative;margin:0 0 16px}
+.bild-banner img{aspect-ratio:1024/420;object-fit:cover;object-position:center 40%;border-radius:var(--radius);box-shadow:var(--schatten)}
+.kb-ziele.mit-banner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:center}
+.kb-ziele.mit-banner .bild-banner{margin:0}.kb-ziele.mit-banner .bild-banner img{aspect-ratio:1024/688}
+.lektion-held{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin:8px 0 18px}
+.lektion-held .bild-banner{margin:0}.lektion-held .bild-banner img{aspect-ratio:1024/688}
+.lektion-held h1{margin-top:0}
+.story-kurz{display:flex;gap:14px;align-items:flex-start;background:var(--flaeche);border:1px solid var(--rand);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--schatten)}
+.story-kurz h2{font-size:1.05rem;margin:0 0 4px}.story-kurz p{margin:4px 0}
+/* Personen-Bilder */
+.bild-figur{width:56px;height:56px;object-fit:cover;flex:none}
+.bild-figur.rund{border-radius:50%;border:2px solid var(--flaeche);box-shadow:0 0 0 1px var(--rand)}
+.bild-figur.initiale{display:inline-grid;place-items:center;font-weight:800;font-size:1.05rem;color:#fff;background:hsl(var(--hue) 45% 42%);width:40px;height:40px}
+.lesetext p.mit-figur{overflow:hidden}
+.lesetext .bild-figur.absatz{float:left;width:48px;height:48px;margin:2px 12px 4px 0}
+.dialog li.mit-figur{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;list-style:none}
+.dialog li.mit-figur .bild-figur{width:40px;height:40px}
+.dialog li.mit-figur>details,.dialog li.mit-figur>div{flex-basis:100%}
+.gl-rolle{display:flex;flex-direction:column;align-items:center;gap:4px}
+.gl-rolle .bild-figur{width:44px;height:44px}
+/* Kacheln mit Bild oben */
+.kachel.mit-bild{padding-top:0;overflow:hidden}
+.kachel.mit-bild>.kachel-bild{margin:0 -20px 14px;width:calc(100% + 40px);max-width:none}
+.kachel.mit-bild>.kachel-bild img{border-radius:0;aspect-ratio:16/9;object-fit:cover;box-shadow:none}
+.kachel.mit-bild>.bild-ding.kachel-bild,.kachel.mit-bild>.bild-portrait.kachel-bild{flex-direction:row;justify-content:center;padding:12px 0 0;background:var(--akzent-hell)}
+.kachel.mit-bild>.bild-ding.kachel-bild img,.kachel.mit-bild>.bild-portrait.kachel-bild img{width:96px;aspect-ratio:1;border-radius:14px}
+.kachel.mit-bild>.bild-ding.kachel-bild figcaption{display:none}
+.gl-kachel.mit-bild,.kb-kachel.mit-bild{position:relative}
+.gl-kachel.mit-bild .gl-nr{position:absolute;top:10px;inset-inline-start:10px;z-index:1;box-shadow:0 0 0 3px var(--flaeche)}
+.kb-kachel.mit-bild{padding-left:20px}html[dir=rtl] .kb-kachel.mit-bild{padding-right:20px}
+.kb-kachel.mit-bild .kb-buchstabe{z-index:1;top:10px;left:10px;box-shadow:0 0 0 3px var(--flaeche)}
+.gl-kachel.mit-bild,.kachel.mit-bild{padding-top:0}
+/* Grundkurs */
+.gl-lkopf.mit-held{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center}
+.gl-held-bild img{aspect-ratio:1024/688}
+.gl-kachel-bild{width:64px;height:64px;object-fit:contain}
+.gl-detail-bild{max-width:140px}
+.gl-karte-bild{width:120px;height:120px;object-fit:contain;margin:0 auto 8px;display:block}
+.vokabel.mit-bild{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:12px}
+.vokabel.mit-bild>.v-bild{grid-row:1/span 6;width:72px;height:72px;object-fit:contain;background:#fff;border:1px solid var(--rand);border-radius:12px;padding:4px}
+.vokabel.mit-bild>:not(.v-bild){grid-column:2}
+.bild-karte .text-bild{margin:6px 0 10px}
+/* Tablet und Handy: Bild oben, Text darunter */
+@media (max-width:900px){
+  .text-bild,.text-bild.tb-links{grid-template-columns:minmax(0,1fr) 34%}
+  .text-bild.tb-links{grid-template-columns:34% minmax(0,1fr)}
+}
+@media (max-width:720px){
+  .text-bild,.text-bild.tb-links,.text-bild.tb-ding,.text-bild.tb-figur,.text-bild.tb-links.tb-ding,.text-bild.tb-links.tb-figur{grid-template-columns:1fr;gap:14px}
+  .text-bild>.bild{order:-1;position:static}
+  .text-bild.tb-szene>.bild img{max-height:240px}
+  .text-bild.tb-ding>.bild img,.text-bild.tb-figur>.bild img{max-width:140px;margin:0 auto}
+  .lektion-held,.gl-lkopf.mit-held,.kb-ziele.mit-banner{grid-template-columns:1fr}
+  .lektion-held .bild-banner,.gl-lkopf.mit-held .bild{order:-1}
+  .bild-woerter{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px}
+}
+@media (prefers-reduced-motion:reduce){a.kachel:hover{transform:none}}
+
+/* ---- Premium: Kasse wie bei SQL Quest ---- */
+.pr-vorteile{list-style:none;padding:0;margin:0 0 1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem}
+.pr-vorteile li{display:flex;align-items:center;gap:.5rem;padding:.6rem .8rem;border:1px solid var(--rand);border-radius:12px;background:var(--flaeche);font-weight:600;font-size:.92rem}
+.pr-vorteile li span{font-size:1.2rem}
+.pr-angebot{position:relative;padding-top:1.4rem;transition:transform .15s ease,box-shadow .15s ease}
+.pr-angebot:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.pr-angebot.beliebt{border:2px solid var(--akzent)}
+.pr-band{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--akzent);color:#fff;border-radius:999px;padding:2px 12px;font-size:.78rem;font-weight:700;white-space:nowrap}
+.pr-preis strong{font-size:1.8rem}
+.pr-status{margin:.6rem 0 0;font-size:.95rem}
+.pr-status:empty{display:none}
+.pr-status.warte::before{content:"";display:inline-block;width:.9em;height:.9em;margin-inline-end:.5em;vertical-align:-.1em;border:2px solid var(--akzent);border-top-color:transparent;border-radius:50%;animation:pr-dreh .8s linear infinite}
+.pr-status.gut{color:#067647;font-weight:700}
+.pr-ok{border:2px solid #12b76a}
+.pr-ok-titel{font-weight:700;font-size:1.1rem;margin-top:0}
+@keyframes pr-dreh{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.pr-angebot,.pr-angebot:hover{transition:none;transform:none}.pr-status.warte::before{animation:none}}
+@media (max-width:520px){.pr-angebote{grid-template-columns:1fr 1fr;gap:.8rem}.pr-preis strong{font-size:1.5rem}}

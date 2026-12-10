@@ -5,6 +5,7 @@ import { ladeNiveau } from '../content.js';
 import { runExercises, BEREICHE } from '../exercise.js';
 import { vokabelUebungen, grammatikUebungen, nachStufe, nomen } from '../gen.js';
 import { niveauTabs, fehlt, vokabelKarte } from './lernen.js';
+import { bildKontext, szeneBild, textVon } from '../bilder.js';
 
 const STUFEN = [[1, 'Leicht'], [2, 'Mittel'], [3, 'Schwer']];
 export async function bereich(seite, p, q) {
@@ -14,7 +15,7 @@ export async function bereich(seite, p, q) {
   seite.append(h('h1', {}, `${BEREICHE[b][1]} ${niveau} – ${BEREICHE[b][0]}training`), h('p', {}, `Hier trainierst du ${BEREICHE[b][0]} mit den Inhalten aller Lektionen von ${niveau}.`), await niveauTabs(niveau, (x) => `#/bereich/${b}?n=${x}`));
   if (!ls.length) { seite.append(fehlt(`Für ${niveau} gibt es noch kein Material. Das Training entsteht automatisch, sobald Lektionen da sind.`)); return; }
   const inhalt = h('div', {}); seite.append(inhalt);
-  const zurueck = `#/bereich/${b}?n=${niveau}`;
+  const zurueck = `#/bereich/${b}?n=${niveau}`, bx = bildKontext(niveau + b);
   const starte = (titel, uebungen) => { const lauf = h('div', {}); clear(inhalt).append(lauf); runExercises(lauf, { titel, uebungen, zurueck }); };
   let stufe = 1;
   const stufenWahl = () => h('div', { class: 'tabs', role: 'group', 'aria-label': 'Schwierigkeit' }, STUFEN.map(([n, t]) => h('button', { type: 'button', class: 'tab', 'aria-pressed': String(n === stufe), onclick: (e) => { stufe = n; e.currentTarget.parentNode.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === e.currentTarget))); } }, `${'★'.repeat(n)} ${t}`)));
@@ -23,7 +24,7 @@ export async function bereich(seite, p, q) {
     const alle = grammatikUebungen(ls);
     inhalt.append(h('div', { class: 'karte-box' }, h('h2', {}, 'Gemischtes Grammatiktraining'), h('p', {}, `${alle.length} Übungen aus ${ls.length} Lektionen. Wähle eine Schwierigkeit:`), stufenWahl(),
       h('div', { class: 'knopfreihe' }, btn('12 gemischte Aufgaben', () => starte(`${niveau} – Grammatiktraining`, sample(nachStufe(alle, stufe), 12))), btn('Wiederholung früherer Lektionen', () => starte(`${niveau} – Wiederholung`, sample(nachStufe(grammatikUebungen(ls.slice(0, Math.max(1, ls.length - 1))), stufe), 12)), 'sek'))),
-      h('h2', {}, 'Alle Grammatikthemen'), h('div', { class: 'gitter' }, ls.flatMap((l) => l.grammatik.map((g) => h('div', { class: 'kachel' }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, g.thema),
+      h('h2', {}, 'Alle Grammatikthemen'), h('div', { class: 'gitter' }, ls.flatMap((l) => l.grammatik.map((g) => h('div', { class: 'kachel mit-bild' }, kachelBild(bx, textVon(g.thema, g.beispiele)), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, g.thema),
         h('div', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: `#/lektion/${l.id}/grammatik` }, 'Erklärung'), btn(`Üben (${g.uebungen.length})`, () => starte(g.thema, shuffle(g.uebungen)))))))));
   } else if (b === 'wortschatz') {
     const ws = ls.flatMap((l) => l.wortschatz), themen = [...new Set(ws.map((w) => w.thema).filter(Boolean))];
@@ -41,10 +42,17 @@ export async function bereich(seite, p, q) {
     const anzahl = (l) => l[b].length;
     inhalt.append(h('div', { class: 'gitter' }, ls.filter(anzahl).map((l) => {
       const q2 = store.s.lektionen[l.id]?.bereiche[b]?.best || 0;
-      return h('a', { class: 'kachel', href: `#/lektion/${l.id}/${b}` }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel),
+      return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}/${b}` }, kachelBild(bx, textVon(l.titel, l[b].map((t) => [t.titel, t.situation]))), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel),
         h('ul', { class: 'klein' }, l[b].map((t) => h('li', {}, t.titel || t.aufgabe || t.frage || BEREICHE[b][0]))), h('p', { class: 'klein' }, q2 ? `${pct(q2)} % geschafft` : 'offen'));
     })));
     if (b === 'schreiben') inhalt.prepend(h('div', { class: 'karte-box' }, h('h2', {}, 'Gemischtes Schreibtraining'), stufenWahl(), btn('10 Aufgaben aus allen Lektionen', () => starte(`${niveau} – Schreibtraining`, sample(stufe === 1 ? ls.flatMap((l) => l.schreiben).filter((e) => e.typ !== 'freiesSchreiben') : stufe === 3 ? ls.flatMap((l) => l.schreiben).filter((e) => ['freiesSchreiben', 'kurzantwort', 'lueckentext'].includes(e.typ)) : ls.flatMap((l) => l.schreiben), 10)))));
     if (b === 'hoeren') inhalt.prepend(h('div', { class: 'karte-box' }, h('h2', {}, 'Diktat-Modus'), h('p', {}, 'Höre einen Satz und schreibe ihn. Fehler werden buchstabengenau markiert.'), h('a', { class: 'btn', href: `#/diktat?s=${niveau}` }, 'Diktat starten')));
   }
+}
+
+// Kachelbild: passende Szene (oder ein passendes Ding), immer sichtbar
+function kachelBild(bx, text) {
+  const b = bx.hauptbild(text, { bevorzugt: 'szene' });
+  if (b.art === 'szene') return szeneBild(b.id, 'kachel-bild');
+  b.el.classList.add('kachel-bild'); return b.el;
 }

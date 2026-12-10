@@ -8,6 +8,7 @@ import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio
 import { steuerung } from '../steuerung.js';
 import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich } from './kursbuch.js';
+import { bildKontext, mitBild, bannerBild, textVon, szeneBild, dingBild, dingeIn, figurenIn, figurBild, rollenBild } from '../bilder.js';
 
 export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
 export const niveauTabs = (aktiv, basis) => ladeIndex().then((idx) => h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Niveau wählen' }, idx.niveaus.map((n) =>
@@ -20,10 +21,11 @@ export async function lernen(seite, p) {
     ...(n.id !== 'A1' ? [] : [h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos starten'), h('h3', {}, '🌱 Neu hier? Starte mit dem Grundkurs „Deutsch von null“'), h('p', { class: 'klein' }, 'Alphabet, Zahlen, Aussprache, erste Wörter und Grundgrammatik – bevor du mit Lektion 1 beginnst.'))]),
     h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`));
   if (!n.lektionen.length) seite.append(fehlt(`Für ${n.id} gibt es noch keine Lektionen. Sobald Material geliefert wird, erscheinen sie hier automatisch (nur neue Datendateien, kein Code).`));
+  const bx = bildKontext(n.id);
   seite.append(h('div', { class: 'gitter' }, n.lektionen.map((l) => {
     const q = store.lektionQuote(l.id), t = store.s.lektionen[l.id]?.test;
     if (!l.datei) return h('div', { class: 'kachel gesperrt' }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, 'TODO: Material fehlt'));
-    return h('a', { class: 'kachel', href: `#/lektion/${l.id}`, style: { '--nf': n.farbe } }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, l.themen || ''), bar(q, 'Fortschritt'),
+    return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}`, style: { '--nf': n.farbe } }, szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, l.themen || ''), bar(q, 'Fortschritt'),
       h('p', { class: 'klein' }, `${pct(q)} % geübt · `, t?.bestanden ? '✔ Test bestanden' : 'Test offen'));
   })));
 }
@@ -37,10 +39,12 @@ async function hole(seite, id) {
 
 export async function lektion(seite, p) {
   const l = await hole(seite, p.id); if (!l) return;
-  const n = niveauInfo(l.niveau), st = store.s.lektionen[l.id];
+  const n = niveauInfo(l.niveau), st = store.s.lektionen[l.id], bx = bildKontext(l.id, textVon(l.titel, l.story?.text, l.lesen?.map((t) => t.titel)));
+  const held = l.bildwelt?.szene?.datei || bx.szene(textVon(l.titel, l.story?.text, l.lesen?.map((t) => t.titel), l.wortschatz?.slice(0, 20).map((w) => w.wort)));
   seite.append(kruemel(['Deutsch lernen', '#/lernen'], [l.niveau, `#/lernen/${l.niveau}`], [`Lektion ${l.nummer}`]),
-    h('h1', {}, h('span', { class: 'badge', style: { '--nf': n.farbe } }, `${n.symbol} ${l.niveau}`), ` Lektion ${l.nummer}: ${l.titel}`));
-  if (l.story) seite.append(h('aside', { class: 'karte-box story' }, h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.')));
+    h('header', { class: 'lektion-held' }, bannerBild(held), h('div', { class: 'lektion-held-text' },
+      h('h1', {}, h('span', { class: 'badge', style: { '--nf': n.farbe } }, `${n.symbol} ${l.niveau}`), ` Lektion ${l.nummer}: ${l.titel}`),
+      l.story ? h('div', { class: 'story-kurz' }, figurBild('karim', 'rund'), h('div', {}, h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.'))) : null)));
   const kbb = kursbuchBereich(l); if (kbb) seite.append(kbb);
   seite.append(h('h2', {}, kbb ? 'Training nach Fertigkeiten' : 'Die sechs Blöcke'), h('div', { class: 'gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
     const q = st?.bereiche[b]?.best || 0;
@@ -50,7 +54,7 @@ export async function lektion(seite, p) {
     st?.test ? h('p', { class: st.test.bestanden ? 'bestanden' : 'offen' }, st.test.bestanden ? `✔ Bestanden – Bestwert ${pct(st.test.best)} %` : `Noch offen – Bestwert ${pct(st.test.best)} %`) : null,
     h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/lektion/${l.id}/test` }, 'Test starten'), h('a', { class: 'btn sek', href: `#/lektion/${l.id}/test?boss=1` }, '🐲 Als Boss-Kampf spielen'))));
   seite.append(h('div', { class: 'karte-box' }, h('h2', {}, '🎮 Spiele zu dieser Lektion'), h('div', { class: 'knopfreihe' }, [['hive', '🍯 Hive'], ['artikel', '🎯 Der, die, das'], ['falling', '🌧 Falling Words'], ['connect', '🔗 Word Connection'], ['stack', '🧱 Word Stack']].map(([k, t]) => h('a', { class: 'btn sek', href: `#/spiel/${k}?s=${l.id}` }, t)))));
-  if (l.landeskunde) seite.append(h('aside', { class: 'karte-box landeskunde' }, h('h2', {}, `🗺️ Landeskunde: ${l.landeskunde.titel}`), h('p', {}, l.landeskunde.text)));
+  if (l.landeskunde) seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild(bx.hauptbild(textVon(l.landeskunde.titel, l.landeskunde.text) + ' stadt land reise', { bevorzugt: 'szene' }), [h('h2', {}, `🗺️ Landeskunde: ${l.landeskunde.titel}`), h('p', {}, l.landeskunde.text)])));
 }
 function inhaltInfo(l, b) {
   return { grammatik: `${l.grammatik.length} Themen`, wortschatz: `${l.wortschatz.length} Wörter`, sprechen: `${l.sprechen.length} Aufgaben`, schreiben: `${l.schreiben.length} Aufgaben`, lesen: `${l.lesen.length} Text(e)`, hoeren: `${l.hoeren.length} Hörtext(e)` }[b];
@@ -70,26 +74,29 @@ export async function lektionBereich(seite, p) {
   seite.append(kruemel(['Deutsch lernen', '#/lernen'], [`Lektion ${l.nummer}`, `#/lektion/${l.id}`], [BEREICHE[b][0]]), h('h1', {}, `${BEREICHE[b][1]} ${BEREICHE[b][0]} – Lektion ${l.nummer}`));
   const inhalt = h('div', {}); seite.append(inhalt);
   const zurueck = `#/lektion/${l.id}/${b}`;
-  const neu = () => { clear(inhalt); BLOECKE[b](inhalt, l, zurueck, neu); };
+  const neu = () => { clear(inhalt); BLOECKE[b](inhalt, l, zurueck, neu, bildKontext(l.id + b, textVon(l.titel, l.lesen?.map((t) => [t.titel, t.text]), l.hoeren?.map((t) => [t.titel, t.situation])))); };
   neu();
   return () => { stopSpeak(); };
 }
 const erledigt = (l, b, teil) => { const q = store.teil(l.id, b, teil); return q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null; };
 const ttsKnopf = (text, rolle) => h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${text}`, onclick: () => speak(text, { rolle }) }, '🔊');
 // Übungen mit Bildern (aus l.bildwelt): eine Karte je Bereich mit allen Übungsarten
-function bildKarte(inhalt, l, b, zurueck) {
+function bildKarte(inhalt, l, b, zurueck, bx) {
   const alle = bildUebungen(l)?.[b]; if (!alle?.length) return null;
   const arten = [...new Set(alle.map((x) => x.art || x.typ))], q = store.bild(l.id, b);
   const los = (titel, uebungen, merken) => starte(inhalt, { titel, uebungen, zurueck, onFertig: (e) => { if (merken) store.setBild(l.id, b, e.quote); } });
+  const sz0 = l.bildwelt?.szene?.datei, sz = sz0 && !bx?.hat(sz0) ? sz0 : null;
   return h('section', { class: 'karte-box bild-karte' }, h('h2', {}, '🖼 Übungen mit Bildern', q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null),
+    sz0 ? mitBild(sz ? { art: 'szene', el: szeneBild(sz) } : null, h('div', { class: 'bild-woerter' }, (l.bildwelt.dinge || []).slice(0, sz ? 6 : 8).map((d) => dingBild(d.id, 'klein')))) : null,
     h('p', {}, { lesen: 'Wörter im Bild entdecken, Bilder und Sätze zuordnen, Alltagstexte lesen.', hoeren: 'Hören und das richtige Bild antippen, Bilder ordnen, dem Weg auf dem Stadtplan folgen.', schreiben: 'Ein Bild beschreiben, eine Postkarte schreiben, ein Formular ausfüllen, einen Comic ergänzen.' }[b]),
     h('div', { class: 'knopfreihe' }, btn(`Alle Bild-Übungen (${alle.length})`, () => los(`Bild-Übungen Lektion ${l.nummer}`, alle, true)),
       arten.map((a) => h('button', { type: 'button', class: 'btn sek', onclick: () => los(BILDNAMEN[a], alle.filter((x) => (x.art || x.typ) === a)) }, h('span', {}, BILDNAMEN[a]), ` (${alle.filter((x) => (x.art || x.typ) === a).length})`))));
 }
 function starte(inhalt, opts) { const lauf = h('div', {}); clear(inhalt).append(lauf); runExercises(lauf, opts); }
 
-export function grammatikKarte(g) {
-  const box = h('article', { class: 'karte-box grammatik' }, h('h2', {}, g.thema), h('p', {}, g.erklaerung));
+export function grammatikKarte(g, bx = bildKontext(g.thema), i = 0) {
+  const bild = bx.hauptbild(textVon(g.thema, g.beispiele));
+  const box = h('article', { class: 'karte-box grammatik' }, mitBild(bild, [h('h2', {}, g.thema), h('p', {}, g.erklaerung)], i % 2 ? 'links' : 'rechts'));
   if (g.regeln?.length) box.append(h('h3', {}, 'Regeln'), h('ul', {}, g.regeln.map((r) => h('li', {}, r))));
   (g.struktur || []).forEach((s) => box.append(h('figure', { class: 'struktur' }, h('figcaption', {}, s.titel), h('div', { class: 'satzgrafik' }, s.felder.map((f) => h('span', { class: 'sg-wort' + (f.verb ? ' sg-verb' : '') }, h('small', {}, f.label), f.text))))));
   if (g.tabelle) box.append(h('div', { class: 'tabelle-rahmen' }, h('table', {}, h('thead', {}, h('tr', {}, g.tabelle.kopf.map((k) => h('th', { scope: 'col' }, k)))), h('tbody', {}, g.tabelle.zeilen.map((z) => h('tr', {}, z.map((c, i) => h(i ? 'td' : 'th', i ? {} : { scope: 'row' }, c))))))));
@@ -100,9 +107,9 @@ export function grammatikKarte(g) {
 }
 
 const BLOECKE = {
-  grammatik(inhalt, l, zurueck, neu) {
-    l.grammatik.forEach((g) => {
-      const box = grammatikKarte(g);
+  grammatik(inhalt, l, zurueck, neu, bx) {
+    l.grammatik.forEach((g, i) => {
+      const box = grammatikKarte(g, bx, i);
       box.append(h('div', { class: 'knopfreihe' }, btn(`Übungen starten (${g.uebungen.length})`, () => starte(inhalt, { titel: g.thema, uebungen: g.uebungen, zurueck, onFertig: (e) => store.setTeil(l.id, 'grammatik', g.id, e.quote, l.grammatik.length) })), erledigt(l, 'grammatik', g.id)));
       inhalt.append(box);
     });
@@ -123,15 +130,15 @@ const BLOECKE = {
       filterLeiste, liste);
     zeichne();
   },
-  sprechen(inhalt, l, zurueck, neu) {
+  sprechen(inhalt, l, zurueck, neu, bx) {
     const fertig = (t) => { store.setTeil(l.id, 'sprechen', t.id, 1, l.sprechen.length); store.addXP(10); toast('Gut gemacht! Aufgabe als erledigt markiert.'); neu(); };
     l.sprechen.forEach((t) => {
-      const box = h('article', { class: 'karte-box' }, h('h2', {}, t.titel, erledigt(l, 'sprechen', t.id)), t.situation ? h('p', {}, t.situation) : null);
+      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation, t.zeilen, t.figur)), [h('h2', {}, t.titel, erledigt(l, 'sprechen', t.id)), t.situation ? h('p', {}, t.situation) : null]));
       if (t.typ === 'dialog') {
         resetRollen();
         box.append(h('div', { class: 'knopfreihe' }, ...(() => { const st = steuerung(); return [btn('▶ Ganzen Dialog hören', async () => { st.an(); await speakDialog(t.zeilen); st.aus(); }), st.el]; })()),
           h('ol', { class: 'dialog' }, t.zeilen.map((z) => {
-            const li = h('li', {}, h('strong', {}, z.rolle + ': '), h('span', { lang: 'de' }, z.text), ' ', h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${z.text}`, onclick: () => speakZeile(t.zeilen, t.zeilen.indexOf(z)) }, '🔊'), z.ar && store.s.profile.hilfssprache ? h('div', {}, ar(z.ar)) : null);
+            const li = h('li', { class: 'mit-figur' }, rollenBild(z.rolle), h('strong', {}, z.rolle + ': '), h('span', { lang: 'de' }, z.text), ' ', h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${z.text}`, onclick: () => speakZeile(t.zeilen, t.zeilen.indexOf(z)) }, '🔊'), z.ar && store.s.profile.hilfssprache ? h('div', {}, ar(z.ar)) : null);
             li.append(h('details', {}, h('summary', {}, 'Nachsprechen (Shadowing)'), recorderWidget(z.text)));
             return li;
           })), btn('✔ Dialog geübt', () => fertig(t), 'sek'));
@@ -143,42 +150,46 @@ const BLOECKE = {
       inhalt.append(box);
     });
   },
-  schreiben(inhalt, l, zurueck) {
-    inhalt.append(bildKarte(inhalt, l, 'schreiben', zurueck));
-    inhalt.append(h('div', { class: 'karte-box' }, h('p', {}, `${l.schreiben.length} Schreibaufgaben: Satzbau, Lückentexte, Dialoge und freie Texte. Offene Aufgaben haben eine Musterlösung und eine Checkliste zur Selbstkontrolle.`),
+  schreiben(inhalt, l, zurueck, neu, bx) {
+    inhalt.append(bildKarte(inhalt, l, 'schreiben', zurueck, bx));
+    const st = textVon(l.schreiben.map((x) => [x.frage, x.aufgabe, x.titel, x.satz, x.text, x.muster]));
+    inhalt.append(h('div', { class: 'karte-box' }, mitBild(bx.hauptbild(st), h('p', {}, `${l.schreiben.length} Schreibaufgaben: Satzbau, Lückentexte, Dialoge und freie Texte. Offene Aufgaben haben eine Musterlösung und eine Checkliste zur Selbstkontrolle.`)), bx.woerter(st, 5),
       h('div', { class: 'knopfreihe' }, btn('Schreiben üben', () => starte(inhalt, { titel: `Schreiben Lektion ${l.nummer}`, uebungen: l.schreiben, zurueck, onFertig: (e) => store.setTeil(l.id, 'schreiben', 'alle', e.quote, 1) })), erledigt(l, 'schreiben', 'alle'))));
   },
-  lesen(inhalt, l, zurueck) {
-    inhalt.append(bildKarte(inhalt, l, 'lesen', zurueck));
-    l.lesen.forEach((t) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)),
-      h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t),
+  lesen(inhalt, l, zurueck, neu, bx) {
+    l.lesen.forEach((t, i) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)),
+      mitBild(bx.hauptbild(textVon(t.titel, t.text), { bevorzugt: 'szene' }), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t, { figuren: true })], i % 2 ? 'links' : 'rechts'),
+      bx.woerter(t.text, 6),
       h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
         const lauf = h('div', {}); clear(inhalt).append(h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), lesetext(t)), lauf);
         runExercises(lauf, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (e) => store.setTeil(l.id, 'lesen', t.id, e.quote, l.lesen.length) });
       })))));
+    inhalt.append(bildKarte(inhalt, l, 'lesen', zurueck, bx));
   },
-  hoeren(inhalt, l, zurueck) {
-    inhalt.append(bildKarte(inhalt, l, 'hoeren', zurueck));
-    l.hoeren.forEach((t) => {
+  hoeren(inhalt, l, zurueck, neu, bx) {
+    l.hoeren.forEach((t, i) => {
       let versucht = store.teil(l.id, 'hoeren', t.id) != null;
-      const skript = h('div', { class: 'skript', hidden: true }, h('ol', { class: 'dialog' }, t.skript.map((z) => h('li', {}, z.rolle ? h('strong', {}, z.rolle + ': ') : null, z.text))));
+      const skript = h('div', { class: 'skript', hidden: true }, h('ol', { class: 'dialog' }, t.skript.map((z) => h('li', { class: z.rolle ? 'mit-figur' : '' }, z.rolle ? [rollenBild(z.rolle), h('strong', {}, z.rolle + ': ')] : null, z.text))));
       const tKnopf = btn('📄 Transkript anzeigen', () => {
         if (!versucht && !confirm('Tipp: Versuche zuerst die Aufgaben ohne Transkript. Trotzdem jetzt anzeigen?')) return;
         skript.hidden = !skript.hidden; tKnopf.textContent = skript.hidden ? '📄 Transkript anzeigen' : '📄 Transkript verbergen';
       }, 'sek');
       const player = hoerPlayer(t);
       const aufgaben = h('div', {});
-      const box = h('article', { class: 'karte-box' }, h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), t.situation ? h('p', {}, t.situation) : null, player,
+      // Bild nur aus Titel und Situation (der Hörtext selbst bleibt ein Hörtext)
+      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation), { bevorzugt: 'szene' }), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), t.situation ? h('p', {}, t.situation) : null, player], i % 2 ? 'links' : 'rechts'),
         h('div', { class: 'knopfreihe' }, btn(`Aufgaben starten (${t.aufgaben.length})`, (e) => { e.currentTarget.remove(); runExercises(aufgaben, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (r) => { versucht = true; store.setTeil(l.id, 'hoeren', t.id, r.quote, l.hoeren.length); } }); }), tKnopf),
         h('p', { class: 'klein' }, 'Das Transkript ist erst nach deinem Versuch gedacht.'), skript, aufgaben);
       inhalt.append(box);
     });
+    inhalt.append(bildKarte(inhalt, l, 'hoeren', zurueck, bx));
   },
 };
 
 export function vokabelKarte(w) {
   const a = wa(w), pers = { ich: 'ich', du: 'du', er: 'er/sie/es', wir: 'wir', ihr: 'ihr', sie: 'sie/Sie', perfekt: 'Perfekt' };
-  return h('div', { class: 'vokabel ' + a.farbe }, h('div', { class: 'v-kopf' }, h('span', { class: 'wortart', title: a.name }, h('span', { 'aria-hidden': 'true' }, a.symbol), ' ', a.name),
+  const ding = w.wortart === 'nomen' ? dingeIn(w.wort)[0] : null;
+  return h('div', { class: 'vokabel ' + a.farbe + (ding ? ' mit-bild' : '') }, ding ? h('img', { class: 'v-bild', src: `bilder/dinge/${ding}.webp`, width: 224, height: 224, loading: 'lazy', decoding: 'async', alt: '' }) : null, h('div', { class: 'v-kopf' }, h('span', { class: 'wortart', title: a.name }, h('span', { 'aria-hidden': 'true' }, a.symbol), ' ', a.name),
     h('button', { type: 'button', class: 'chip', 'aria-label': `Aussprache: ${w.wort}`, onclick: () => speak(w.wortart === 'nomen' && w.artikel ? `${w.artikel} ${w.wort}` : w.wort) }, '🔊')),
     h('div', { class: 'v-wort', lang: 'de' }, w.wortart === 'nomen' && w.artikel ? h('span', { class: 'art-' + w.artikel }, w.artikel + ' ') : null, h('strong', {}, w.wort), w.wortart === 'nomen' && w.plural != null ? h('span', { class: 'plural' }, w.plural === '' ? ' (kein Plural)' : `, ${w.plural}`) : null),
     w.pluralVoll ? h('div', { class: 'klein' }, `Plural: ${w.pluralVoll}`) : null,
@@ -187,13 +198,17 @@ export function vokabelKarte(w) {
     w.beispiel ? h('div', { class: 'v-beispiel', lang: 'de' }, h('button', { type: 'button', class: 'chip', 'aria-label': 'Beispielsatz vorlesen', onclick: () => speak(w.beispiel) }, '🔊'), ' ', w.beispiel) : null);
 }
 
-export function lesetext(t) {
+export function lesetext(t, { figuren = false } = {}) {
+  const gezeigt = new Set();
   const keys = Object.keys(t.hilfen || {}).sort((a, b) => b.length - a.length);
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const re = keys.length ? new RegExp(`(${keys.map(esc).join('|')})`, 'g') : null;
   const box = h('div', { class: 'lesetext', lang: 'de' });
   t.text.split(/\n+/).forEach((abs) => {
     const p = h('p', {});
+    // Person im Absatz: kleines Bild am Absatzanfang (jede Person einmal)
+    const f = figuren ? figurenIn(abs).find((x) => !gezeigt.has(x)) : null;
+    if (f) { gezeigt.add(f); p.classList.add('mit-figur'); p.append(figurBild(f, 'rund absatz')); }
     (re ? abs.split(re) : [abs]).forEach((teil) => {
       if (t.hilfen?.[teil]) {
         const hilfe = t.hilfen[teil], tip = h('span', { class: 'glossar-tip', role: 'tooltip', hidden: true }, /[؀-ۿ]/.test(hilfe) ? ar(hilfe) : hilfe);

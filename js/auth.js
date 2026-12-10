@@ -2,7 +2,7 @@
 // Der Lernstand liegt zusätzlich im Browser (schnell, funktioniert offline) und wird im Hintergrund abgeglichen.
 // Gäste lernen nur lokal auf diesem Gerät.
 import { store, LocalAdapter } from './storage.js';
-import { verbinden, holeStand, speichereStand, loescheStand, istPremium } from './cloud.js';
+import { verbinden, holeStand, speichereStand, loescheStand, istPremium, bezahlStatus } from './cloud.js';
 
 const SITZUNG = 'deutschlernen.sitzung', PRE = 'deutschlernen.v1.u.', KONTEN_ALT = 'deutschlernen.konten', ALT = 'deutschlernen.v1';
 const norm = (mail) => String(mail || '').trim().toLowerCase();
@@ -57,15 +57,30 @@ function cloudAdapter(s) {
 addEventListener('pagehide', () => { if (ausstehend) hochladen(); });
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && ausstehend) hochladen(); });
 
+// Premium = Freischaltung in der Datenbank (vom Besitzer) ODER bezahlter Zugang (Stripe, wie bei SQL Quest)
+async function premiumHolen(uid) {
+  const [db, pay] = await Promise.all([istPremium(uid).catch(() => false), bezahlStatus().catch(() => null)]);
+  return { db, pay };
+}
+function premiumAnwenden({ db, pay }) {
+  const p = store.s.profile, jetzt = Date.now() / 1000;
+  if (pay) p.premiumBis = pay.bis || 0;
+  // Ist der Bezahldienst gerade nicht erreichbar, gilt das zuletzt bekannte Ablaufdatum weiter
+  const aktiv = db || (pay ? !!pay.paid : (p.premiumBis || 0) > jetzt);
+  const vorher = !!p.premium;
+  p.premium = aktiv; store.save();
+  return vorher !== aktiv;
+}
+
 // Stand aus der Datenbank holen: der neuere Stand gewinnt; Premium aus der Datenbank übernehmen
 async function abgleich(s, { neuZeichnen = true } = {}) {
   const l = lokal(s.uid), hier = l.load();
-  const [dort, premium] = await Promise.all([holeStand(s.uid), istPremium(s.uid)]);
+  const [dort, pr] = await Promise.all([holeStand(s.uid), premiumHolen(s.uid)]);
   let geaendert = false;
   if (dort?.stand && (!hier || (dort.stand._gespeichert || 0) > (hier._gespeichert || 0))) { l.save(dort.stand); geaendert = true; }
   else if (hier && (!dort || (hier._gespeichert || 0) > (dort.stand?._gespeichert || 0))) { ausstehend = { uid: s.uid, name: s.name, stand: hier }; hochladen(); }
   store.useAdapter(cloudAdapter(s));
-  if (!!store.s.profile.premium !== premium) { store.s.profile.premium = premium; store.save(); geaendert = true; }
+  if (premiumAnwenden(pr)) geaendert = true;
   if (geaendert && neuZeichnen) window.dispatchEvent(new CustomEvent('konto'));
 }
 
@@ -120,9 +135,8 @@ export const auth = {
   // Premium neu aus der Datenbank lesen (z. B. nach dem Bezahlen)
   async premiumNeuLaden() {
     const s = sitzung(); if (!s || s === 'gast') return false;
-    const p = await istPremium(s.uid);
-    if (!!store.s.profile.premium !== p) { store.s.profile.premium = p; store.save(); }
-    return p;
+    premiumAnwenden(await premiumHolen(s.uid));
+    return !!store.s.profile.premium;
   },
   async registrieren({ name, email, passwort, merken = true }) {
     name = String(name || '').trim(); email = norm(email);

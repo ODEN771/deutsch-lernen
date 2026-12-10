@@ -65,8 +65,8 @@ async function route() {
     else if (pfad === 'anmelden') treffer = { view: anmelden, p: {} };
     else if (pfad === 'registrieren') treffer = { view: registrieren, p: {} };
     else { location.replace('#/anmelden?weiter=' + encodeURIComponent(pfad)); return; }
-  } else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad : '#/'); return; }
-  else if (pfad === 'konto-anmelden' || pfad === 'konto-registrieren') { auth.abmelden(); location.replace('#/' + pfad.slice(6)); return; }
+  } else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad + (qs ? '?' + qs : '') : '#/'); return; }
+  else if (pfad === 'konto-anmelden' || pfad === 'konto-registrieren') { auth.abmelden(); location.replace('#/' + pfad.slice(6) + (qs ? '?' + qs : '')); return; }
   else treffer = finde(pfad) || { view: home, p: {} };
   try { aufraeumen?.(); } catch { /* egal */ }
   aufraeumen = null; stopSpeak(); schliesseMenu();
@@ -107,6 +107,8 @@ function zeichneKopf() {
 document.addEventListener('click', () => document.querySelectorAll('.thema-menue:not([hidden])').forEach((m) => { m.hidden = true; themaOffen = false; }));
 
 async function start() {
+  // Rückkehr von der Stripe-Kasse (?paid=…) → Premium-Seite bestätigt die Zahlung
+  if (/[?&]paid=/.test(location.search)) { try { (await import('./views/premium.js')).rueckkehrVonStripe(); } catch (e) { console.warn(e); } }
   startI18n();
   if (!(await istOffen())) await sperrBildschirm();
   if (!istGewaehlt()) sprachDialog(true);

@@ -45,6 +45,22 @@ export async function istPremium(uid) {
   try { const s = await F.getDoc(F.doc(db, 'premium', uid)); if (!s.exists() || s.data().aktiv !== true) return false; const bis = s.data().bis; return !bis || String(bis) >= new Date().toISOString().slice(0, 10); } catch { return false; }
 }
 
+// Bezahlung wie bei SQL Quest: Stripe-Zahlungslink mit client_reference_id = Konto-ID.
+// Der Stripe-Webhook vermerkt jede Zahlung; dieser kleine Dienst sagt, ob und bis wann das Konto bezahlt hat.
+export const BEZAHL_DIENST = 'https://deutsch-pay.zaidelkarim7.workers.dev';
+// { paid, bis (Sekunden) } oder null, wenn der Dienst nicht erreichbar ist
+export async function bezahlStatus() {
+  const v = await verbinden(); await v.bereit;
+  const u = v.auth.currentUser; if (!u) return null;
+  const stopp = new AbortController(), t = setTimeout(() => stopp.abort(), 8000);
+  try {
+    const r = await fetch(BEZAHL_DIENST + '/check', { method: 'POST', headers: { Authorization: 'Bearer ' + (await u.getIdToken()) }, signal: stopp.signal });
+    if (!r.ok) return null;
+    const d = await r.json();
+    return d && typeof d.paid === 'boolean' ? d : null;
+  } catch { return null; } finally { clearTimeout(t); }
+}
+
 // ---- Freunde-Rangliste (freiwillig, standardmäßig aus) ----
 // Sammlung „rangliste“, Dokument = Konto-ID: { name, code, xp, woche, serie, stufe, aktualisiert }.
 // Gelesen wird nur über den Freundescode – es gibt keine öffentliche Liste aller Lernenden.

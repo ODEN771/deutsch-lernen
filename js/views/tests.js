@@ -1,4 +1,6 @@
 import { ladeJson } from '../tresor.js';
+import { szeneBild, bildKontext } from '../bilder.js';
+const bx = bildKontext('tests');
 import { h, btn, pct, sample, shuffle, dayKey } from '../ui.js';
 import { store } from '../storage.js';
 import { ladeIndex, ladeNiveau, niveauInfo, lokalisiere } from '../content.js';
@@ -26,7 +28,7 @@ export async function tests(seite, p, q) {
   if (!da.length) { seite.append(fehlt(`Für ${niveau} gibt es noch keine Tests, weil das Material fehlt.`)); return; }
   seite.append(h('h2', {}, `Abschlusstests der Lektionen (${niveau})`), h('div', { class: 'gitter' }, da.map((l) => {
     const t = store.s.lektionen[l.id]?.test;
-    return h('div', { class: 'kachel' }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: t?.bestanden ? 'bestanden' : 'offen' }, t ? (t.bestanden ? `✔ Bestanden · ${pct(t.best)} %` : `✘ Offen · Bestwert ${pct(t.best)} %`) : 'Noch nicht versucht'),
+    return h('div', { class: 'kachel mit-bild' }, szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: t?.bestanden ? 'bestanden' : 'offen' }, t ? (t.bestanden ? `✔ Bestanden · ${pct(t.best)} %` : `✘ Offen · Bestwert ${pct(t.best)} %`) : 'Noch nicht versucht'),
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/lektion/${l.id}/test` }, 'Test'), h('a', { class: 'btn sek', href: `#/lektion/${l.id}/test?boss=1` }, '🐲 Boss-Kampf')));
   })),
   h('div', { class: 'karte-box' }, h('h2', {}, `🎓 Niveau-Abschlusstest ${niveau}`), h('p', {}, `Gemischte Aufgaben aus allen ${da.length} verfügbaren Lektionen. Ab 80 % bekommst du ein Zertifikat zum Ausdrucken.`),
