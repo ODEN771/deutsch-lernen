@@ -7,6 +7,7 @@ import { auth } from '../auth.js';
 import { premium } from './grundlagen.js';
 import { store } from '../storage.js';
 import { sprache } from '../i18n.js';
+import { themaBild } from '../titelbilder.js';
 
 // einmalig: true = Zugang für den Zeitraum (wie SQL Quest), false = Abo mit automatischer Verlängerung
 const ANGEBOTE = [
@@ -54,7 +55,7 @@ const datum = (sek) => new Date(sek * 1000).toLocaleDateString(document.document
 export function premiumSeite(seite) {
   const k = auth.aktuell(), konto = !!(k && !k.gast);
   const status = h('p', { class: 'pr-status', role: 'status', 'aria-live': 'polite' });
-  const kopf = h('section', { class: 'karte-box pr-seite' },
+  const kopf = h('section', { class: 'karte-box pr-seite' }, themaBild('premium', 'banner', 'pr-bild'),
     h('h1', {}, 'Premium'),
     h('p', {}, 'Alle Lektionen von A1 bis C1, der komplette Grundkurs mit Abschlusstest, alle Prüfungssimulationen (Goethe, telc, ÖSD), Lernspiele, Tests, Schreibtraining mit Musterlösungen und Sprechtraining.'));
   seite.append(kopf);

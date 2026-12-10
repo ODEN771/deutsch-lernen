@@ -2,6 +2,8 @@
 import { h, clear, shuffle, btn, bar, ar, pct } from './ui.js';
 import { checkExercise, punkte, satzWoerter, loesungText } from './check.js';
 import { store } from './storage.js';
+import { themaBild } from './titelbilder.js';
+import { konfetti } from './feier.js';
 import { BILDNAMEN, istBildTyp, renderBild, dokument, sagMuster } from './bilduebung.js';
 import { speak, Recorder, playUrl, aufnahmeVerfuegbar, erkennungVerfuegbar, erkenne, aehnlichkeit, ton } from './audio.js';
 
@@ -219,6 +221,7 @@ export function runExercises(root, opts) {
         weiter.focus();
       }
     }, 'gross');
+    ui.el.classList.add('lauf-schritt');
     clear(root).append(kopf, ui.el, h('div', { class: 'knopfreihe' }, pruefen), fb);
     if (!liste[i].bild) root.querySelector('.eingabe, .option, .karte')?.focus({ preventScroll: true });
     root.scrollIntoView({ block: 'start', behavior: 'instant' in window ? 'instant' : 'auto' });
@@ -230,10 +233,12 @@ export function runExercises(root, opts) {
     const proBereich = {};
     erg.forEach((e) => { const b = e.ex.bereich || 'allgemein'; (proBereich[b] ||= { p: 0, n: 0 }); proBereich[b].p += punkte(e.r.status, e.r.geschafft); proBereich[b].n++; });
     const falsche = erg.filter((e) => punkte(e.r.status, e.r.geschafft) < 1);
-    if (quote >= 0.8) ton('sieg');
-    const box = h('div', { class: 'karte-box ergebnis' },
+    if (quote >= 0.8) { ton('sieg'); konfetti(); }
+    const lob = quote >= 0.95 ? 'Ausgezeichnet! Das sitzt.' : quote >= 0.8 ? 'Stark! Du hast es geschafft.' : quote >= 0.5 ? 'Guter Anfang – mit einer Wiederholung sitzt es.' : 'Nicht aufgeben: Jeder Fehler bringt dich weiter.';
+    const box = h('div', { class: 'karte-box ergebnis' + (quote >= 0.8 ? ' geschafft' : '') },
+      quote >= 0.8 ? themaBild('feier', 'neben', 'ergebnis-bild') : null,
       h('h2', {}, opts.boss ? (quote >= 0.8 ? '🏆 Boss besiegt!' : '🐲 Der Boss steht noch …') : 'Ergebnis'),
-      h('p', { class: 'gross-zahl' }, `${pct(quote)} %`), bar(quote, 'Ergebnis'),
+      h('p', { class: 'gross-zahl' }, `${pct(quote)} %`), bar(quote, 'Ergebnis'), h('p', { class: 'ergebnis-lob' }, lob),
       h('p', {}, `${Math.round(sum * 10) / 10} von ${erg.length} Punkten · Dauer ${Math.max(1, Math.round((Date.now() - start) / 60000))} Min.`),
       opts.bestehen ? h('p', { class: quote >= 0.8 ? 'bestanden' : 'offen' }, quote >= 0.8 ? '✔ Bestanden (ab 80 %)' : '✘ Noch nicht bestanden – du brauchst 80 %.') : null);
     if (opts.zeigeBereiche || Object.keys(proBereich).length > 1) box.append(h('h3', {}, 'Ergebnis je Bereich'), h('ul', { class: 'bereich-liste' }, Object.entries(proBereich).map(([b, v]) => h('li', {}, h('span', {}, (BEREICHE[b]?.[1] || '•') + ' ' + (BEREICHE[b]?.[0] || b)), bar(v.p / v.n, b), h('span', {}, `${pct(v.p / v.n)} %`)))));

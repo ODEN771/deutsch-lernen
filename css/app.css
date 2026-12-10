@@ -783,3 +783,34 @@ html[lang=ar] [lang=de] { direction: ltr; }
 .pr-portal .klein{margin:.5rem 0 0}
 .auth-erfolg{background:#ecfdf3;border:1px solid #12b76a;border-radius:12px;padding:.8rem 1rem;margin-bottom:1rem}
 .auth-erfolg-titel{font-weight:700;color:#067647;margin:0 0 .3rem}
+
+/* Titelbilder (Lektionen, Themen), Seitenkopf, Einstieg in die Lektion */
+.titelbild img{aspect-ratio:3/2;object-fit:cover}
+.seiten-kopf{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,34%);gap:24px;align-items:center;margin:4px 0 16px}
+.seiten-kopf .sk-bild{margin:0}.seiten-kopf h1{margin-top:0}
+.weiter-karte{display:block;text-decoration:none;color:inherit;border-inline-start:4px solid var(--nf)}
+.weiter-marke{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--akzent);background:var(--akzent-hell);border-radius:999px;padding:3px 11px}
+html[lang=ar] .weiter-marke{letter-spacing:0;font-size:.85rem}
+.weiter-karte h2{margin:.15em 0}.weiter-karte .nummer{margin:.6em 0 0}.weiter-karte .btn{margin-top:8px}
+.niveau-kopf{border-top:4px solid var(--nf)}.niveau-kopf h2{margin-top:0}
+.lektion-start{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;border-inline-start:4px solid var(--nf)}
+.lektion-start h2{margin-top:0}
+.ziel-liste{list-style:none;margin:.4em 0;padding:0}.ziel-liste li{position:relative;padding:4px 0;padding-inline-start:28px}
+.ziel-liste li::before{content:"✓";position:absolute;inset-inline-start:0;top:6px;width:19px;height:19px;border-radius:50%;background:var(--gut-bg);color:var(--gut);font-size:.72rem;font-weight:800;display:grid;place-items:center}
+.ls-stand{text-align:center;min-width:180px}.ls-stand .ziel-ring{margin:0 auto 6px}.ls-stand p{margin:.25em 0}.ls-stand .btn{margin-top:6px}
+.ergebnis-bild{max-width:260px;margin:0 auto 8px}.ergebnis-lob{font-weight:650;font-size:1.05rem}
+.lauf-schritt{animation:schritt-ein .28s ease-out}@keyframes schritt-ein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.gl-kopf.mit-titelbild{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,36%);column-gap:24px;align-items:center}
+.gl-kopf.mit-titelbild>*{grid-column:1}.gl-kopf.mit-titelbild>.gl-kopf-bild{grid-column:2;grid-row:1/span 6;margin:0}
+.gl-modul-kopf{display:flex;gap:16px;align-items:center;margin:1.6em 0 .5em}.gl-modul-kopf>div{flex:1;min-width:0}.gl-modul-kopf h2{margin:0 0 .2em}.gl-modul-kopf p{margin:.2em 0 .4em}
+.gl-modul-bild{width:132px;flex:none;margin:0}
+.pr-bild{max-width:420px;margin:0 auto 10px}
+.bereich-kachel h3{margin:0}
+@media(max-width:700px){
+  .seiten-kopf,.lektion-start,.gl-kopf.mit-titelbild{grid-template-columns:1fr}
+  .seiten-kopf{gap:12px}.seiten-kopf .sk-bild{order:-1}.seiten-kopf .sk-bild img{aspect-ratio:16/9}
+  .gl-kopf.mit-titelbild>.gl-kopf-bild{grid-column:1;grid-row:auto;order:-1;margin-bottom:10px}.gl-kopf.mit-titelbild>.gl-kopf-bild img{aspect-ratio:16/9}
+  .ls-stand{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;text-align:start;min-width:0}.ls-stand .ziel-ring{margin:0}
+  .gl-modul-bild{width:88px}
+}
+.gl-kopf.mit-titelbild>.gl-gratis{justify-self:start}

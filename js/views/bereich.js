@@ -6,13 +6,14 @@ import { runExercises, BEREICHE } from '../exercise.js';
 import { vokabelUebungen, grammatikUebungen, nachStufe, nomen } from '../gen.js';
 import { niveauTabs, fehlt, vokabelKarte } from './lernen.js';
 import { bildKontext, szeneBild, textVon } from '../bilder.js';
+import { seitenKopf } from '../titelbilder.js';
 
 const STUFEN = [[1, 'Leicht'], [2, 'Mittel'], [3, 'Schwer']];
 export async function bereich(seite, p, q) {
   const b = p.bereich; if (!BEREICHE[b]) { seite.append(h('p', {}, 'Diesen Bereich gibt es nicht.')); return; }
   const niveau = q.n || store.s.profile.niveau || 'A1';
   const ls = await ladeNiveau(niveau);
-  seite.append(h('h1', {}, `${BEREICHE[b][1]} ${niveau} – ${BEREICHE[b][0]}training`), h('p', {}, `Hier trainierst du ${BEREICHE[b][0]} mit den Inhalten aller Lektionen von ${niveau}.`), await niveauTabs(niveau, (x) => `#/bereich/${b}?n=${x}`));
+  seite.append(seitenKopf(b, h('h1', {}, `${BEREICHE[b][1]} ${niveau} – ${BEREICHE[b][0]}training`), h('p', {}, `Hier trainierst du ${BEREICHE[b][0]} mit den Inhalten aller Lektionen von ${niveau}.`)), await niveauTabs(niveau, (x) => `#/bereich/${b}?n=${x}`));
   if (!ls.length) { seite.append(fehlt(`Für ${niveau} gibt es noch kein Material. Das Training entsteht automatisch, sobald Lektionen da sind.`)); return; }
   const inhalt = h('div', {}); seite.append(inhalt);
   const zurueck = `#/bereich/${b}?n=${niveau}`, bx = bildKontext(niveau + b);

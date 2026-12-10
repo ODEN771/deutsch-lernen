@@ -1,5 +1,6 @@
 // Motivation: Tagesübersicht (Flamme, Tagesziel, Erinnerung), Lernpfad mit Stufen, Tagesaufgabe, Aussprache-Sterne,
 // Lernurkunde, Freunde-Rangliste und Rahmen für den Avatar. Baut auf storage.js (Punkte, Serie, Abzeichen) auf.
+import { seitenKopf } from '../titelbilder.js';
 import { h, clear, btn, bar, ar, pct, shuffle, nomenForm, dayKey, toast } from '../ui.js';
 import { store, stufe, ABZEICHEN } from '../storage.js';
 import { ladeIndex, ladeNiveau } from '../content.js';
@@ -114,7 +115,7 @@ function tagesAufgaben(ls, r) {
 }
 export async function tagesaufgabe(seite) {
   const ls = await ladeNiveau(niveau()), heute = store.tag();
-  seite.append(h('h1', {}, '⚡ Tagesaufgabe'));
+  seite.append(seitenKopf('tagesaufgabe', h('h1', {}, '⚡ Tagesaufgabe')));
   if (ls.flatMap((l) => l.wortschatz).length < 12) { seite.append(h('p', { class: 'karte-box' }, 'Für dein Niveau gibt es noch kein Material.')); return; }
   const buehne = h('div', {}); seite.append(buehne); let uhr = null;
   const vorspann = () => clear(buehne).append(h('div', { class: 'karte-box' }, h('p', {}, 'Fünf kurze Aufgaben, zwei Minuten Zeit. Jeden Tag gibt es eine neue Tagesaufgabe – für alle dieselbe.'),

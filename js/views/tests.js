@@ -1,4 +1,5 @@
 import { ladeJson } from '../tresor.js';
+import { seitenKopf } from '../titelbilder.js';
 import { szeneBild, bildKontext } from '../bilder.js';
 const bx = bildKontext('tests');
 import { h, btn, pct, sample, shuffle, dayKey } from '../ui.js';
@@ -49,7 +50,7 @@ export async function niveautest(seite, p) {
 export async function einstufung(seite) {
   const daten = lokalisiere(await ladeJson('content/einstufung.json'));
   const uebungen = daten.aufgaben.map((a, i) => ({ id: `einstufung:${i}`, bereich: a.niveau, thema: 'Einstufung', ...a }));
-  seite.append(h('h1', {}, '🧭 Einstufungstest'), h('p', {}, `${uebungen.length} kurze Fragen von leicht bis schwer. Wenn du eine Antwort nicht weißt, rate nicht lange. Danach schlagen wir dir ein Niveau vor.`));
+  seite.append(seitenKopf('einstufung', h('h1', {}, '🧭 Einstufungstest'), h('p', {}, `${uebungen.length} kurze Fragen von leicht bis schwer. Wenn du eine Antwort nicht weißt, rate nicht lange. Danach schlagen wir dir ein Niveau vor.`)));
   const lauf = h('div', {}), danach = h('div', {}); seite.append(lauf, danach);
   runExercises(lauf, { titel: 'Einstufungstest', uebungen, zurueck: '#/lernen',
     onFertig: (e) => {

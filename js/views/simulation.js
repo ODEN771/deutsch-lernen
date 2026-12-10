@@ -1,6 +1,7 @@
 // Prüfungssimulationen (Goethe, telc, ÖSD): Übersicht, Vergleich, Seite einer Prüfung, Start eines Modellsatzes.
 import { ladeJson } from '../tresor.js';
 import { szeneBild } from '../bilder.js';
+import { seitenKopf } from '../titelbilder.js';
 // Prüfungs-Kacheln: Szene passend zum Niveau (Kurs, Einkaufen, Arbeit)
 const SIM_BILD = { A1: 'szene1', A2: 'szene3', B1: 'szene4' };
 import { h, pct } from '../ui.js';
@@ -24,8 +25,8 @@ export function simKarten(niveau) {
 }
 
 export async function simulationen(seite) {
-  seite.append(kruemel(['Prüfungen & Tests', '#/tests'], ['Prüfungssimulationen']), h('h1', {}, '🎓 Prüfungssimulationen'),
-    h('p', {}, 'Übe mit kompletten Modellsätzen im Format der bekannten Deutschprüfungen – mit Übungsmodus und Prüfungsmodus, Antwortbogen, Punkten wie in der Prüfung, Musterlösungen und einem Bericht mit deinem Verlauf.'),
+  seite.append(kruemel(['Prüfungen & Tests', '#/tests'], ['Prüfungssimulationen']), seitenKopf('pruefung', h('h1', {}, '🎓 Prüfungssimulationen'),
+    h('p', {}, 'Übe mit kompletten Modellsätzen im Format der bekannten Deutschprüfungen – mit Übungsmodus und Prüfungsmodus, Antwortbogen, Punkten wie in der Prüfung, Musterlösungen und einem Bericht mit deinem Verlauf.')),
     h('p', { class: 'sim-hinweis' }, 'Alle Texte und Aufgaben sind neu geschrieben. Das sind Übungssimulationen – keine offiziellen Prüfungen und keine Originalaufgaben der Prüfungsanbieter.'),
     h('div', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: '#/simulation/vergleich' }, '⚖ Prüfungen vergleichen')));
   for (const n of [...new Set(PRUEFUNGEN.map((K) => K.niveau))]) seite.append(h('h2', {}, `Niveau ${n}`), simKarten(n));

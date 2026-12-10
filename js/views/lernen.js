@@ -7,7 +7,8 @@ import { runExercises, BEREICHE, recorderWidget, satzGrafik } from '../exercise.
 import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio.js';
 import { steuerung } from '../steuerung.js';
 import { vokabelUebungen } from '../gen.js';
-import { kursbuchBereich } from './kursbuch.js';
+import { kursbuchBereich, teilQuote } from './kursbuch.js';
+import { lektionBild, themaBild } from '../titelbilder.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild, dingBild, dingeIn, figurenIn, figurBild, rollenBild } from '../bilder.js';
 
 export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
@@ -19,15 +20,42 @@ export async function lernen(seite, p) {
   const idx = await ladeIndex(); const nid = p.niveau || store.s.profile.niveau || 'A1'; const n = niveauInfo(nid) || idx.niveaus[0];
   seite.append(h('h1', {}, 'Deutsch lernen'), h('p', {}, 'Wähle dein Niveau und dann eine Lektion. Jede Lektion ist wie im Kursbuch in die Teile A, B und C gegliedert und endet mit einem Lektionstest.'), await niveauTabs(n.id, (x) => `#/lernen/${x}`),
     ...(n.id !== 'A1' ? [] : [h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos starten'), h('h3', {}, '🌱 Neu hier? Starte mit dem Grundkurs „Deutsch von null“'), h('p', { class: 'klein' }, 'Alphabet, Zahlen, Aussprache, erste Wörter und Grundgrammatik – bevor du mit Lektion 1 beginnst.'))]),
-    h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`));
+    niveauKopf(n));
   if (!n.lektionen.length) seite.append(fehlt(`Für ${n.id} gibt es noch keine Lektionen. Sobald Material geliefert wird, erscheinen sie hier automatisch (nur neue Datendateien, kein Code).`));
   const bx = bildKontext(n.id);
   seite.append(h('div', { class: 'gitter' }, n.lektionen.map((l) => {
     const q = store.lektionQuote(l.id), t = store.s.lektionen[l.id]?.test;
     if (!l.datei) return h('div', { class: 'kachel gesperrt' }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, 'TODO: Material fehlt'));
-    return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}`, style: { '--nf': n.farbe } }, szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, l.themen || ''), bar(q, 'Fortschritt'),
+    return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}`, style: { '--nf': n.farbe } }, lektionBild(l.id) || szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, l.themen || ''), bar(q, 'Fortschritt'),
       h('p', { class: 'klein' }, `${pct(q)} % geübt · `, t?.bestanden ? '✔ Test bestanden' : 'Test offen'));
   })));
+}
+
+// Kopf eines Niveaus: Bild, Beschreibung und Gesamtfortschritt
+function niveauKopf(n) {
+  const da = n.lektionen.filter((l) => l.datei), q = da.length ? da.reduce((a, l) => a + store.lektionQuote(l.id), 0) / da.length : 0;
+  const fertig = da.filter((l) => store.s.lektionen[l.id]?.test?.bestanden).length;
+  return h('section', { class: 'karte-box niveau-kopf', style: { '--nf': n.farbe } }, mitBild({ art: 'szene', el: themaBild('niveau-' + n.id.toLowerCase(), 'neben') || szeneBild('szene1') }, [
+    h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`), h('p', {}, n.beschreibung || ''),
+    bar(q, `Fortschritt ${n.id}`), h('p', { class: 'klein' }, `${fertig} von ${da.length} Lektionen bestanden`)]));
+}
+// Einstieg in eine Lektion: Lernziele, Stand und der nächste sinnvolle Schritt
+function lektionStart(l, n, st) {
+  const teile = l.kursbuch?.teile || [], bs = Object.keys(BEREICHE).filter((b) => l[b]?.length);
+  const ziele = [...new Set(teile.flatMap((T) => T.ziele || []))].slice(0, 4);
+  const liste = ziele.length ? ziele : l.grammatik.map((g) => g.thema).slice(0, 4);
+  const fertig = bs.filter((b) => (st?.bereiche[b]?.best || 0) >= 0.8).length, q = store.lektionQuote(l.id);
+  const teil = teile.find((T) => teilQuote(l, T) < 0.8), offen = bs.find((b) => (st?.bereiche[b]?.best || 0) < 0.8);
+  const schritt = st?.test?.bestanden ? null : teil ? [`#/lektion/${l.id}/teil/${teil.id}`, h('span', {}, `Teil ${teil.id}`)] : offen ? [`#/lektion/${l.id}/${offen}`, h('span', {}, BEREICHE[offen][0])] : [`#/lektion/${l.id}/test`, h('span', {}, 'Abschlusstest')];
+  return h('section', { class: 'karte-box lektion-start', style: { '--nf': n.farbe } },
+    h('div', { class: 'ls-ziele' }, h('h2', {}, '🎯 Das lernst du in dieser Lektion'),
+      h('ul', { class: 'ziel-liste', lang: 'de', 'data-kein-i18n': '' }, liste.map((z) => h('li', {}, z))),
+      h('p', { class: 'klein' }, h('span', {}, `${l.wortschatz.length} Wörter`), ' · ', h('span', {}, `${l.grammatik.length} Themen`), ' · ', h('span', {}, `${l.lesen.length} Text(e)`), ' · ', h('span', {}, `${l.hoeren.length} Hörtext(e)`))),
+    h('div', { class: 'ls-stand' },
+      h('div', { class: 'ziel-ring', style: { '--q': q }, role: 'progressbar', 'aria-valuenow': pct(q), 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Fortschritt' }, h('span', {}, `${pct(q)} %`)),
+      h('p', { class: 'klein' }, `${fertig} von ${bs.length} Bereichen geschafft`),
+      schritt ? [h('p', { class: 'klein ls-naechster' }, h('span', {}, 'Nächster Schritt:'), ' ', h('strong', {}, schritt[1])), h('a', { class: 'btn', href: schritt[0] }, q > 0 ? 'Lektion fortsetzen →' : 'Lektion starten →')]
+        : h('p', { class: 'bestanden' }, '✔ Lektion bestanden – stark!')));
 }
 
 export const lektionLaden = (seite, id) => hole(seite, id);
@@ -42,9 +70,10 @@ export async function lektion(seite, p) {
   const n = niveauInfo(l.niveau), st = store.s.lektionen[l.id], bx = bildKontext(l.id, textVon(l.titel, l.story?.text, l.lesen?.map((t) => t.titel)));
   const held = l.bildwelt?.szene?.datei || bx.szene(textVon(l.titel, l.story?.text, l.lesen?.map((t) => t.titel), l.wortschatz?.slice(0, 20).map((w) => w.wort)));
   seite.append(kruemel(['Deutsch lernen', '#/lernen'], [l.niveau, `#/lernen/${l.niveau}`], [`Lektion ${l.nummer}`]),
-    h('header', { class: 'lektion-held' }, bannerBild(held), h('div', { class: 'lektion-held-text' },
+    h('header', { class: 'lektion-held' }, lektionBild(l.id, 'banner') || bannerBild(held), h('div', { class: 'lektion-held-text' },
       h('h1', {}, h('span', { class: 'badge', style: { '--nf': n.farbe } }, `${n.symbol} ${l.niveau}`), ` Lektion ${l.nummer}: ${l.titel}`),
       l.story ? h('div', { class: 'story-kurz' }, figurBild('karim', 'rund'), h('div', {}, h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.'))) : null)));
+  seite.append(lektionStart(l, n, st));
   const kbb = kursbuchBereich(l); if (kbb) seite.append(kbb);
   seite.append(h('h2', {}, kbb ? 'Training nach Fertigkeiten' : 'Die sechs Blöcke'), h('div', { class: 'gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
     const q = st?.bereiche[b]?.best || 0;

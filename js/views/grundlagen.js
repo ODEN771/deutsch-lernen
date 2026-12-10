@@ -9,6 +9,7 @@ import { runExercises } from '../exercise.js';
 import { runPruefung } from '../pruefung.js';
 import { steuerung } from '../steuerung.js';
 import { kruemel, fehlt } from './lernen.js';
+import { themaBild } from '../titelbilder.js';
 import { auth } from '../auth.js';
 import { bildKontext, mitBild, bannerBild, szeneBild, dingeIn, dingBild, rollenBild } from '../bilder.js';
 // Deutscher Text einer Lektion/eines Schritts (für die Bildauswahl)
@@ -78,7 +79,7 @@ export async function grundlagen(seite) {
   const t = store.s.pruefung['grundlagen-test'];
   seite.append(
     kruemel(['Deutsch lernen', '#/lernen'], ['Grundkurs']),
-    h('header', { class: 'gl-kopf' },
+    h('header', { class: 'gl-kopf mit-titelbild' }, themaBild('grundkurs', 'banner', 'gl-kopf-bild'),
       h('span', { class: 'gl-gratis' }, 'Erste Module kostenlos'),
       h('h1', {}, kurs.titel), h('p', { lang: KS, dir: 'auto' }, kurs.untertitel),
       h('div', { class: 'gl-gesamt' }, bar(fertig / ls.length, 'Fortschritt im Grundkurs'), h('span', {}, `${fertig} von ${ls.length} Lektionen geschafft`)),
@@ -87,10 +88,12 @@ export async function grundlagen(seite) {
   let nr = 0; const bx = bildKontext('grundkurs');
   kurs.module.forEach((m, mi) => {
     seite.append(h('section', { class: 'gl-modul' },
-      h('h2', {}, h('span', { 'aria-hidden': 'true' }, m.icon + ' '), `Modul ${mi + 1}: `, h('span', { lang: KS }, m.titel), ' ', badge(m)),
+      h('div', { class: 'gl-modul-kopf' }, themaBild('gl-' + m.id, 'kachel', 'gl-modul-bild'), h('div', {},
+        h('h2', {}, h('span', { 'aria-hidden': 'true' }, m.icon + ' '), `Modul ${mi + 1}: `, h('span', { lang: KS }, m.titel), ' ', badge(m)),
+        h('p', { class: 'klein' }, `${m.lektionen.filter((l) => bestanden(l.id)).length} von ${m.lektionen.length} Lektionen geschafft`), bar(m.lektionen.filter((l) => bestanden(l.id)).length / m.lektionen.length, 'Fortschritt'))),
       h('div', { class: 'gitter gl-gitter' }, m.lektionen.map((l) => {
         nr++; const s = stand(l.id);
-        const b = bx.hauptbild(deText(l), { bevorzugt: 'ding' }), bild = b.art === 'szene' ? szeneBild(b.id, 'kachel-bild') : (b.el.classList.add('kachel-bild'), b.el);
+        const tb = themaBild(l.id), b = tb ? null : bx.hauptbild(deText(l), { bevorzugt: 'ding' }), bild = tb || (b.art === 'szene' ? szeneBild(b.id, 'kachel-bild') : (b.el.classList.add('kachel-bild'), b.el));
         return h('a', { class: 'kachel gl-kachel mit-bild' + (bestanden(l.id) ? ' fertig' : '') + (frei(m) ? '' : ' gesperrt'), href: `#/grundlagen/${l.id}` }, bild,
           h('span', { class: 'gl-nr' }, bestanden(l.id) ? '✔' : frei(m) ? nr : '🔒'),
           h('h3', { lang: KS }, l.titel), h('p', { class: 'klein', lang: KS, dir: 'auto' }, l.ziel),
@@ -228,7 +231,7 @@ export async function grundlagenLektion(seite, p) {
     h('header', { class: 'gl-lkopf mit-held' },
       h('div', {}, h('p', { class: 'klein' }, badge(l.modul), ' ', l.modul.icon, ' ', h('span', { lang: KS }, l.modul.titel), ` · Lektion ${idx + 1} von ${ls.length} · ca. ${l.dauer} Min.`),
         h('h1', { lang: KS }, l.titel), h('p', { lang: KS, dir: 'auto' }, l.ziel), langsamSchalter()),
-      szeneBild(held, 'gl-held-bild')),
+      themaBild(l.id, 'banner', 'gl-held-bild') || szeneBild(held, 'gl-held-bild')),
     ...l.schritte.map((s, i) => schritt(s, i, bx)));
   // Üben
   const uebLauf = h('div', { class: 'gl-lauf' });

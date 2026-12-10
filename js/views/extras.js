@@ -5,6 +5,7 @@ import { ladeNiveau, ladeScope, findeWort, lokalisiere } from '../content.js';
 import { runExercises } from '../exercise.js';
 import { vokabelUebungen, vokabelUebung, grammatikUebungen, diktatSaetze, ARTIKEL_REGELN, nomen, nachStufe } from '../gen.js';
 import { speak } from '../audio.js';
+import { seitenKopf } from '../titelbilder.js';
 import { bildIndex, bildPfad } from '../bildwelt.js';
 import { diffZeichen, norm } from '../check.js';
 
@@ -13,7 +14,7 @@ export async function fehlerheft(seite) {
   const zeichne = () => {
     clear(seite); const f = store.s.fehler, gruppen = {};
     f.forEach((x) => (gruppen[x.thema] ||= []).push(x));
-    seite.append(h('h1', {}, '📓 Mein Fehlerheft'), h('p', {}, 'Jede falsche Antwort landet automatisch hier – nach Thema sortiert. Wenn du eine Aufgabe hier richtig löst, verschwindet sie.'));
+    seite.append(seitenKopf('fehlerheft', h('h1', {}, '📓 Mein Fehlerheft'), h('p', {}, 'Jede falsche Antwort landet automatisch hier – nach Thema sortiert. Wenn du eine Aufgabe hier richtig löst, verschwindet sie.')));
     if (!f.length) { seite.append(h('div', { class: 'karte-box' }, h('p', {}, '🎉 Dein Fehlerheft ist leer. Mach ein paar Übungen – Fehler sind zum Lernen da!'), h('a', { class: 'btn', href: '#/lernen' }, 'Zu den Lektionen'))); return; }
     const ueben = (liste, titel) => { const lauf = h('div', {}); clear(seite).append(lauf); runExercises(lauf, { titel, uebungen: shuffle(liste.map((x) => ({ ...x.ex, lektion: x.lektion }))), fehlerheft: true, zurueck: '#/fehlerheft', onFertig: () => {} }); };
     seite.append(h('div', { class: 'knopfreihe' }, btn(`Alle ${f.length} Fehler üben`, () => ueben(f, 'Fehlerheft – alles'), 'gross')));
@@ -26,7 +27,7 @@ export async function fehlerheft(seite) {
 // ---- Intelligente Wiederholung (Leitner) ----
 export async function wiederholen(seite) {
   const faellig = store.srsDue(), s = store.s.srs, boxen = [1, 2, 3, 4, 5].map((b) => Object.values(s).filter((x) => x.box === b).length);
-  seite.append(h('h1', {}, '🗂️ Intelligente Wiederholung'), h('p', {}, 'Karteikasten mit 5 Fächern: Gewusste Wörter wandern ein Fach weiter und kommen später wieder (nach 1, 2, 4, 8, 16 Tagen). Nicht gewusste gehen zurück in Fach 1.'),
+  seite.append(seitenKopf('karteikasten', h('h1', {}, '🗂️ Intelligente Wiederholung'), h('p', {}, 'Karteikasten mit 5 Fächern: Gewusste Wörter wandern ein Fach weiter und kommen später wieder (nach 1, 2, 4, 8, 16 Tagen). Nicht gewusste gehen zurück in Fach 1.')),
     h('div', { class: 'boxen', role: 'img', 'aria-label': 'Karten pro Fach: ' + boxen.map((n, i) => `Fach ${i + 1}: ${n}`).join(', ') }, boxen.map((n, i) => h('div', { class: 'box' }, h('strong', {}, n), h('span', { class: 'klein' }, `Fach ${i + 1}`)))));
   if (!Object.keys(s).length) { seite.append(h('div', { class: 'karte-box' }, h('p', {}, 'Dein Karteikasten ist noch leer. Öffne den Wortschatz einer Lektion und tippe auf „Alle in die Wiederholung“ – oder mach Wortschatzübungen.'), h('a', { class: 'btn', href: '#/bereich/wortschatz' }, 'Zum Wortschatz'))); return; }
   if (!faellig.length) { seite.append(h('div', { class: 'karte-box' }, h('p', { class: 'bestanden' }, '✔ Heute ist nichts mehr fällig. Bis morgen!'), h('a', { class: 'btn', href: '#/' }, 'Zur Startseite'))); return; }
@@ -99,7 +100,7 @@ export async function detektiv(seite) {
 // ---- Typische Fehler für Arabischsprachige + Minimalpaare ----
 export async function stolpersteine(seite) {
   const d = lokalisiere(await ladeJson('content/stolpersteine.json'));
-  seite.append(h('h1', {}, '⚠ Typische Fehler: Arabisch → Deutsch'), h('p', {}, 'Diese Stolpersteine sind für Arabischsprachige besonders häufig. Lies die Merkkästen und trainiere dein Ohr mit Minimalpaaren.'),
+  seite.append(seitenKopf('fehler', h('h1', {}, '⚠ Typische Fehler: Arabisch → Deutsch'), h('p', {}, 'Diese Stolpersteine sind für Arabischsprachige besonders häufig. Lies die Merkkästen und trainiere dein Ohr mit Minimalpaaren.')),
     h('div', { class: 'gitter' }, d.kaesten.map((k) => h('div', { class: 'karte-box merk' }, h('h2', {}, k.titel), h('p', {}, k.text), k.ar && store.s.profile.hilfssprache ? h('p', {}, ar(k.ar)) : null, k.beispiele ? h('ul', {}, k.beispiele.map((b) => h('li', { lang: 'de' }, b))) : null))));
   const buehne = h('div', { class: 'karte-box' }); seite.append(h('h2', {}, '👂 Minimalpaar-Hörübung'), buehne);
   let richtig = 0, runde = 0;
