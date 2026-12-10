@@ -8,7 +8,7 @@ import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio
 import { steuerung } from '../steuerung.js';
 import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich, teilQuote } from './kursbuch.js';
-import { lektionBild, themaBild } from '../titelbilder.js';
+import { lektionBild, themaBild, kulturBild } from '../titelbilder.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild, dingBild, dingeIn, figurenIn, figurBild, rollenBild } from '../bilder.js';
 
 export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
@@ -83,7 +83,7 @@ export async function lektion(seite, p) {
     st?.test ? h('p', { class: st.test.bestanden ? 'bestanden' : 'offen' }, st.test.bestanden ? `✔ Bestanden – Bestwert ${pct(st.test.best)} %` : `Noch offen – Bestwert ${pct(st.test.best)} %`) : null,
     h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/lektion/${l.id}/test` }, 'Test starten'), h('a', { class: 'btn sek', href: `#/lektion/${l.id}/test?boss=1` }, '🐲 Als Boss-Kampf spielen'))));
   seite.append(h('div', { class: 'karte-box' }, h('h2', {}, '🎮 Spiele zu dieser Lektion'), h('div', { class: 'knopfreihe' }, [['hive', '🍯 Hive'], ['artikel', '🎯 Der, die, das'], ['falling', '🌧 Falling Words'], ['connect', '🔗 Word Connection'], ['stack', '🧱 Word Stack']].map(([k, t]) => h('a', { class: 'btn sek', href: `#/spiel/${k}?s=${l.id}` }, t)))));
-  if (l.landeskunde) seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild(bx.hauptbild(textVon(l.landeskunde.titel, l.landeskunde.text) + ' stadt land reise', { bevorzugt: 'szene' }), [h('h2', {}, `🗺️ Landeskunde: ${l.landeskunde.titel}`), h('p', {}, l.landeskunde.text)])));
+  if (l.landeskunde) seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild((() => { const k = kulturBild(l.id); return k ? { art: 'szene', el: k } : bx.hauptbild(textVon(l.landeskunde.titel, l.landeskunde.text)); })(), [h('h2', {}, `🗺️ Landeskunde: ${l.landeskunde.titel}`), h('p', {}, l.landeskunde.text)])));
 }
 function inhaltInfo(l, b) {
   return { grammatik: `${l.grammatik.length} Themen`, wortschatz: `${l.wortschatz.length} Wörter`, sprechen: `${l.sprechen.length} Aufgaben`, schreiben: `${l.schreiben.length} Aufgaben`, lesen: `${l.lesen.length} Text(e)`, hoeren: `${l.hoeren.length} Hörtext(e)` }[b];

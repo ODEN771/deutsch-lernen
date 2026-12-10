@@ -84,7 +84,7 @@ export function tagesWort(ls) {
 // ---------- Lernpfad: Stufen und Lektionen als Weg ----------
 export async function pfad(seite) {
   const idx = await ladeIndex(), s = store.s, st = stufe(s.xp);
-  seite.append(h('h1', {}, '🗺️ Mein Lernpfad'), h('div', { class: 'karte-box pfad-kopf' }, h('span', { class: 'stufe-marke gross' }, String(st.nr)), h('div', {}, h('h2', {}, `Stufe ${st.nr}`), bar(st.anteil, 'Fortschritt zur nächsten Stufe'), h('p', { class: 'klein' }, `${s.xp} Punkte · noch ${st.bis - s.xp} bis Stufe ${st.nr + 1}`), h('p', { class: 'klein' }, 'Punkte bekommst du für jede richtige Antwort, für Spiele, die Tagesaufgabe und die Wiederholung.'))));
+  seite.append(seitenKopf('pfad', h('h1', {}, '🗺️ Mein Lernpfad')), h('div', { class: 'karte-box pfad-kopf' }, h('span', { class: 'stufe-marke gross' }, String(st.nr)), h('div', {}, h('h2', {}, `Stufe ${st.nr}`), bar(st.anteil, 'Fortschritt zur nächsten Stufe'), h('p', { class: 'klein' }, `${s.xp} Punkte · noch ${st.bis - s.xp} bis Stufe ${st.nr + 1}`), h('p', { class: 'klein' }, 'Punkte bekommst du für jede richtige Antwort, für Spiele, die Tagesaufgabe und die Wiederholung.'))));
   let aktuellGesetzt = false;
   for (const n of idx.niveaus.filter((x) => x.lektionen.some((l) => l.datei))) {
     const knoten = n.lektionen.filter((l) => l.datei).map((l, i) => {

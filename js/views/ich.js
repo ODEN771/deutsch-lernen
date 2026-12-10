@@ -57,7 +57,7 @@ export async function profil(seite) {
     const schalter = (k, text, hilfe) => h('label', { class: 'schalter' }, h('input', { type: 'checkbox', checked: p[k], onchange: (e) => setze(k, e.target.checked) }), h('span', {}, h('strong', {}, text), hilfe ? h('span', { class: 'klein' }, ' – ' + hilfe) : null));
     const wahl = (k, optionen, label) => h('div', { class: 'tabs', role: 'group', 'aria-label': label }, optionen.map(([v, t]) => h('button', { type: 'button', class: 'tab', 'aria-pressed': String(p[k] === v), onclick: () => setze(k, v) }, t)));
     const datei = h('input', { type: 'file', accept: 'application/json', hidden: true, onchange: async (e) => { try { store.importJSON(await e.target.files[0].text()); toast('Fortschritt importiert.'); zeichne(); } catch { toast('Diese Datei konnte nicht gelesen werden.'); } } });
-    seite.append(h('h1', {}, '👤 Mein Profil'),
+    seite.append(seitenKopf('profil', h('h1', {}, '👤 Mein Profil')),
       h('div', { class: 'karte-box' }, h('label', { for: 'name' }, h('strong', {}, 'Name')), h('input', { id: 'name', class: 'eingabe', type: 'text', value: p.name, maxlength: 40, autocomplete: 'given-name', onchange: (e) => { p.name = e.target.value.trim(); store.save(); } }),
         h('p', {}, h('strong', {}, 'Avatar')), h('div', { class: 'avatar-raster', role: 'group', 'aria-label': 'Avatar wählen' }, Object.entries(AVATARE).map(([a, [n]]) => h('button', { type: 'button', class: 'avatar-wahl', 'aria-pressed': String(avatarId(p.avatar) === a), 'aria-label': `Avatar ${n}`, title: n, onclick: () => setze('avatar', a) }, avatarBild(a)))),
         h('p', {}, h('strong', {}, 'Rahmen für den Avatar'), h('span', { class: 'klein' }, ' – Belohnungen für Stufen, Lernserie und Tagesaufgaben')), rahmenWahl(zeichne),
