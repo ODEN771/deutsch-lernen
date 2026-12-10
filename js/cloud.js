@@ -61,6 +61,20 @@ export async function bezahlStatus() {
   } catch { return null; } finally { clearTimeout(t); }
 }
 
+// Besitzer-Bereich: Aufrufe an den Bezahldienst (nur mit dem angemeldeten Besitzer-Konto erlaubt – geprüft auf dem Server)
+export async function adminAufruf(was, body) {
+  const v = await verbinden(); await v.bereit;
+  const u = v.auth.currentUser; if (!u) throw new Error('Bitte melde dich an.');
+  const r = await fetch(`${BEZAHL_DIENST}/admin/${was}`, { method: 'POST', headers: { Authorization: 'Bearer ' + (await u.getIdToken()), 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.error || 'Fehler ' + r.status);
+  return d;
+}
+// Öffentlicher Hinweis (vom Besitzer gesetzt)
+export async function seitenHinweis() {
+  try { const r = await fetch(`${BEZAHL_DIENST}/info`); return r.ok ? (await r.json()).hinweis || '' : ''; } catch { return ''; }
+}
+
 // ---- Freunde-Rangliste (freiwillig, standardmäßig aus) ----
 // Sammlung „rangliste“, Dokument = Konto-ID: { name, code, xp, woche, serie, stufe, aktualisiert }.
 // Gelesen wird nur über den Freundescode – es gibt keine öffentliche Liste aller Lernenden.

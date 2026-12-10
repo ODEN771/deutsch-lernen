@@ -15,6 +15,7 @@ const ANGEBOTE = [
   { id: 'j1', titel: '1 Jahr', preis: '$50', takt: 'pro Jahr', link: 'https://buy.stripe.com/eVq4gy4Xm7Wy3ga7k87bW04', einmalig: false },
 ];
 const EINMALIG = ANGEBOTE.every((a) => a.einmalig);
+let zurKasseUnterwegs = false;
 const KAUF = 'dl-kauf-offen', BEZAHLT = 'dl-bezahlt', KASSE = 'dl-kasse';
 const merk = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* privat */ } };
 const lies = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
@@ -49,7 +50,7 @@ export function premiumSeite(seite) {
   const status = h('p', { class: 'pr-status', role: 'status', 'aria-live': 'polite' });
   const kopf = h('section', { class: 'karte-box pr-seite' },
     h('h1', {}, 'Premium'),
-    h('p', {}, 'Alle Premium-Lektionen des Grundkurses, alle Prüfungssimulationen (Goethe, telc, ÖSD – A1 bis B1), Schreibprüfung mit Musterlösungen und Sprechtraining.'));
+    h('p', {}, 'Alle Lektionen von A1 bis C1, der komplette Grundkurs mit Abschlusstest, alle Prüfungssimulationen (Goethe, telc, ÖSD), Lernspiele, Tests, Schreibtraining mit Musterlösungen und Sprechtraining.'));
   seite.append(kopf);
 
   const freigeschaltet = () => {
@@ -57,7 +58,7 @@ export function premiumSeite(seite) {
     return h('div', { class: 'karte-box pr-ok' },
       h('p', { class: 'pr-ok-titel' }, '✔ Premium ist für dein Konto freigeschaltet.'),
       bis ? h('p', { class: 'klein' }, h('span', {}, 'Gültig bis'), ' ', h('strong', { 'data-kein-i18n': '' }, datum(bis))) : null,
-      h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/grundlagen' }, 'Jetzt lernen'), h('a', { class: 'btn sek', href: '#/simulation' }, 'Prüfungssimulationen')));
+      h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/lernen' }, 'Jetzt lernen'), h('a', { class: 'btn sek', href: '#/simulation' }, 'Prüfungssimulationen')));
   };
 
   // Nach der Zahlung: bis zu 20-mal im Abstand von 2 Sekunden prüfen (wie SQL Quest)
@@ -70,7 +71,7 @@ export function premiumSeite(seite) {
       if (i > 0 && !seite.isConnected) { laeuft = false; return; } // Seite verlassen
       const ok = await auth.premiumNeuLaden().catch(() => false);
       if (ok) {
-        laeuft = false; merk(BEZAHLT, null); merk(KASSE, null);
+        laeuft = false; merk(BEZAHLT, 'bestaetigt'); merk(KASSE, null); // die neu gezeichnete Seite zeigt die Bestätigung
         status.className = 'pr-status gut'; status.textContent = 'Zahlung bestätigt – Premium ist freigeschaltet. Viel Spaß!';
         window.dispatchEvent(new CustomEvent('konto'));
         return;
@@ -90,7 +91,7 @@ export function premiumSeite(seite) {
 
   // Vorteile auf einen Blick
   seite.append(h('ul', { class: 'pr-vorteile' }, [
-    ['📘', 'Alle Lektionen A1–B1'], ['📝', 'Prüfungen wie echt'], ['🎧', 'Hören & Sprechen'], ['✍️', 'Schreiben mit Musterlösung'],
+    ['📘', 'Alle Lektionen A1–C1'], ['📝', 'Prüfungen wie echt'], ['🎧', 'Hören & Sprechen'], ['✍️', 'Schreiben mit Musterlösung'],
   ].map(([i, t]) => h('li', {}, h('span', { 'aria-hidden': 'true' }, i), t))));
 
   if (!konto) {
@@ -115,7 +116,7 @@ export function premiumSeite(seite) {
   if (!konto) return;
   // Gerade angemeldet und vorher ein Angebot gewählt → direkt weiter zur Kasse (wie SQL Quest)
   const offen = ANGEBOTE.find((a) => a.id === lies(KAUF));
-  if (offen) { status.textContent = 'Weiter zur sicheren Kasse …'; setTimeout(() => zurKasse(offen), 600); return; }
+  if (offen) { merk(KAUF, null); if (!zurKasseUnterwegs) { zurKasseUnterwegs = true; status.textContent = 'Weiter zur sicheren Kasse …'; setTimeout(() => zurKasse(offen), 600); } return; }
   // Zurück von Stripe → automatisch bestätigen
   const bezahlt = Number(lies(BEZAHLT) || 0);
   const kasse = Number(lies(KASSE) || 0);
@@ -123,4 +124,18 @@ export function premiumSeite(seite) {
   // Zurück ohne Weiterleitung (z. B. über „Zurück“): kurz nachsehen, ob die Zahlung schon da ist
   else if (kasse && Date.now() - kasse < 2 * 3600e3) setTimeout(() => pruefen(5), 300);
   if (bezahlt && Date.now() - bezahlt >= 30 * 60e3) merk(BEZAHLT, null);
+}
+
+// Sperrseite für Premium-Bereiche (Direktlinks ohne Premium landen hier)
+export function premiumSperre(seite) {
+  const k = auth.aktuell(), konto = !!(k && !k.gast);
+  seite.append(h('section', { class: 'karte-box pr-sperre' },
+    h('p', { class: 'pr-sperre-symbol', 'aria-hidden': 'true' }, '🔒'),
+    h('h1', {}, 'Dieser Bereich gehört zu Premium'),
+    h('p', {}, 'Mit Premium lernst du alle Lektionen von A1 bis C1, übst mit allen Prüfungssimulationen (Goethe, telc, ÖSD), spielst alle Lernspiele und machst alle Tests.'),
+    h('p', { class: 'klein' }, 'Der Grundkurs mit Alphabet, Zahlen, Aussprache und ersten Wörtern bleibt kostenlos.'),
+    h('div', { class: 'knopfreihe' },
+      h('a', { class: 'btn', href: '#/premium' }, 'Premium ansehen'),
+      h('a', { class: 'btn sek', href: '#/grundlagen' }, 'Kostenlosen Grundkurs öffnen')),
+    konto && (store.s.profile.premiumBis || 0) > Date.now() / 1000 ? h('p', { class: 'klein' }, 'Du hast schon bezahlt? ', h('a', { href: '#/premium' }, 'Zugang prüfen')) : null));
 }

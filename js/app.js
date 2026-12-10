@@ -1,7 +1,6 @@
 import { kursbuchTeil, lektionPruefung, niveauPruefung } from './views/kursbuch.js';
-import { grundlagen, grundlagenLektion, grundlagenTest } from './views/grundlagen.js';
+import { grundlagen, grundlagenLektion, grundlagenTest, premium } from './views/grundlagen.js';
 import { besitzer } from './views/besitzer.js';
-import { istOffen, sperrBildschirm } from './tresor.js';
 // App-Start, Navigation, Router (Hash-Routing: läuft auf jedem statischen Hoster ohne Server-Regeln)
 import { wendeThemaAn, themaWahl } from './themes.js';
 import { avatarBild } from './avatars.js';
@@ -40,6 +39,12 @@ const ROUTEN = [
   ['simulation', async (...a) => (await import('./views/simulation.js')).simulationen(...a)], ['simulation/vergleich', async (...a) => (await import('./views/simulation.js')).simVergleich(...a)], ['simulation/:exam', async (...a) => (await import('./views/simulation.js')).simPruefung(...a)], ['simulation/:exam/:satz', async (...a) => (await import('./views/simulation.js')).simLauf(...a)],
   ['admin', admin], ['diktat', diktat], ['detektiv', detektiv], ['stolpersteine', stolpersteine],
 ];
+// Kostenlos für alle: Startseite, kostenloser Grundkurs (Premium-Module sperrt die Grundkurs-Seite selbst), Konto & Profil.
+// Alles andere gehört zu Premium. Die Sperre hier ist nur die Oberfläche – Premium-Inhalte liefert allein der Bezahldienst.
+const FREI = new Set(['', 'grundlagen', 'grundlagen/test', 'premium', 'profil', 'fortschritt', 'freunde', 'besitzer']);
+const istFreiePfad = (pfad) => FREI.has(pfad) || pfad.startsWith('grundlagen/');
+const NUR_BESITZER = new Set(['admin', 'studio']);
+const sperre = async (seite) => (await import('./views/premium.js')).premiumSperre(seite);
 const main = document.getElementById('main'), nav = document.getElementById('nav'), menuKnopf = document.getElementById('menu-knopf');
 let aufraeumen = null, lauf = 0;
 
@@ -67,7 +72,11 @@ async function route() {
     else { location.replace('#/anmelden?weiter=' + encodeURIComponent(pfad)); return; }
   } else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad + (qs ? '?' + qs : '') : '#/'); return; }
   else if (pfad === 'konto-anmelden' || pfad === 'konto-registrieren') { auth.abmelden(); location.replace('#/' + pfad.slice(6) + (qs ? '?' + qs : '')); return; }
-  else treffer = finde(pfad) || { view: home, p: {} };
+  else {
+    treffer = finde(pfad) || { view: home, p: {} };
+    if (NUR_BESITZER.has(pfad.split('/')[0]) && !store.s.profile.besitzer) treffer = { view: besitzer, p: {} };
+    else if (finde(pfad) && !istFreiePfad(pfad) && !premium()) treffer = { view: sperre, p: {} };
+  }
   try { aufraeumen?.(); } catch { /* egal */ }
   aufraeumen = null; stopSpeak(); schliesseMenu();
   const seite = h('div', { class: 'seite' });
@@ -76,6 +85,7 @@ async function route() {
     if (meinLauf !== lauf) { try { r?.(); } catch { /* egal */ } return; }
     if (typeof r === 'function') aufraeumen = r;
   } catch (e) {
+    if (e?.premium) { clear(seite); await sperre(seite); if (meinLauf !== lauf) return; clear(main).append(seite); return; }
     console.error(e);
     clear(seite).append(h('div', { class: 'karte-box' }, h('h1', {}, 'Ups, das hat nicht geklappt'), h('p', {}, 'Die Seite konnte nicht geladen werden. Prüfe deine Internetverbindung und versuche es noch einmal.'), h('a', { class: 'btn', href: '#/' }, 'Zur Startseite')));
   }
@@ -110,7 +120,6 @@ async function start() {
   // Rückkehr von der Stripe-Kasse (?paid=…) → Premium-Seite bestätigt die Zahlung
   if (/[?&]paid=/.test(location.search)) { try { (await import('./views/premium.js')).rueckkehrVonStripe(); } catch (e) { console.warn(e); } }
   startI18n();
-  if (!(await istOffen())) await sperrBildschirm();
   if (!istGewaehlt()) sprachDialog(true);
   nav.append(h('ul', {}, NAV.map(([href, icon, text]) => h('li', {}, h('a', { href }, h('span', { 'aria-hidden': 'true' }, icon), ' ', text)))));
   menuKnopf.addEventListener('click', () => { const o = document.body.classList.toggle('menu-offen'); menuKnopf.setAttribute('aria-expanded', String(o)); });
@@ -119,6 +128,8 @@ async function start() {
   store.onChange(zeichneKopf); zeichneKopf();
   window.addEventListener('konto', () => { zeichneKopf(); route(); });
   starteFeiern();
+  // Hinweis des Besitzers oben auf der Seite
+  import('./cloud.js').then((c) => c.seitenHinweis()).then((t) => { if (t) main.before(h('div', { class: 'seiten-hinweis', role: 'status' }, t)); }).catch(() => {});
   // Lernzeit zählen, solange die Seite sichtbar ist
   setInterval(() => { if (document.visibilityState === 'visible' && auth.aktuell()) store.addZeit(15); }, 15000);
   try { await ladeIndex(); } catch (e) { console.error(e); clear(main).append(h('p', { class: 'karte-box' }, 'Die Inhalte konnten nicht geladen werden.')); return; }

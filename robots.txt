@@ -1,2 +1,8 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /content/
+Disallow: /backend/
+Disallow: /tools/
+Disallow: /_test/
+
+Sitemap: https://deutschstepbystep.com/sitemap.xml

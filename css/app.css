@@ -759,3 +759,23 @@ html[lang=ar] [lang=de] { direction: ltr; }
 @keyframes pr-dreh{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.pr-angebot,.pr-angebot:hover{transition:none;transform:none}.pr-status.warte::before{animation:none}}
 @media (max-width:520px){.pr-angebote{grid-template-columns:1fr 1fr;gap:.8rem}.pr-preis strong{font-size:1.5rem}}
+.pr-sperre{text-align:center;max-width:640px;margin:2rem auto}
+.pr-sperre .knopfreihe{justify-content:center}
+.pr-sperre-symbol{font-size:2.6rem;margin:0}
+.seiten-hinweis{background:var(--akzent);color:#fff;text-align:center;padding:.5rem 1rem;font-weight:600;font-size:.95rem}
+.bs-tabelle{overflow-x:auto;margin-top:.8rem}
+.bs-tabelle table{width:100%;border-collapse:collapse;font-size:.9rem}
+.bs-tabelle th,.bs-tabelle td{text-align:start;padding:.45rem .5rem;border-bottom:1px solid var(--rand);vertical-align:middle}
+.bs-tabelle tr.bs-aktiv td:first-child{font-weight:700}
+.bs-aktionen{display:flex;gap:.35rem;flex-wrap:wrap}
+.bs-aktionen .btn{padding:.3rem .6rem;font-size:.8rem}
+.bs-feld{display:grid;gap:.35rem;margin:.6rem 0}
+.bs-schalter{display:flex;gap:.6rem;align-items:flex-start;margin:1rem 0 .4rem}
+.bs-schalter input{margin-top:.25rem;width:1.1rem;height:1.1rem}
+@media (max-width:720px){
+  .bs-tabelle thead{display:none}
+  .bs-tabelle table,.bs-tabelle tbody,.bs-tabelle tr,.bs-tabelle td{display:block;width:100%}
+  .bs-tabelle tr{border:1px solid var(--rand);border-radius:12px;padding:.5rem .7rem;margin-bottom:.6rem}
+  .bs-tabelle td{border:0;padding:.15rem 0}
+  .bs-tabelle td[data-label]::before{content:attr(data-label) ": ";font-weight:600;color:var(--leise)}
+}

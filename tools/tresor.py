@@ -12,8 +12,16 @@ Verzeichnis content/audio/index.json. "verschluesseln" und "neu" nehmen den Ordn
 automatisch mit, wenn es ihn gibt.
 
 Den Klartext-Ordner NIE ins Repository legen.
+
+Öffentliche Seite (seit Dezember 2026): zwei Schlüssel statt Passwort.
+  FREI_KEY=… SITE_SECRET=… python3 tools/tresor.py veroeffentlichen ../inhalt-klar ../audio-klar freie.json
+    - kostenlos (Grundkurs-Module mit "kostenlos": true, index.json, Hörproben): Schlüssel FREI_KEY, steht offen in js/tresor.js
+      -> {"tresor": 1, …} bzw. b"DSA1"
+    - alles andere: Inhaltsschlüssel = HMAC-SHA256(SITE_SECRET, "inhalt-v1"); nur der Cloudflare-Worker deutsch-pay kennt
+      SITE_SECRET und gibt entschlüsselte Inhalte nur an zahlende Konten und den Besitzer heraus -> {"tresor": 2, …} bzw. b"DSA2"
+    - freie.json: Liste der freien Aufnahmen (node tools/freie-aufnahmen.mjs ../inhalt-klar > freie.json)
 """
-import base64, json, os, sys, glob
+import base64, json, os, sys, glob, hmac, hashlib
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
@@ -29,7 +37,7 @@ def schluessel(pw, info):
 
 def dateien(wurzel):
     return sorted(p for p in glob.glob(os.path.join(wurzel, '**', '*.json'), recursive=True)
-                  if os.path.basename(p) not in ('tresor.json', 'dateien.json') and os.sep + 'audio' + os.sep not in p)
+                  if os.path.basename(p) not in ('tresor.json', 'dateien.json', 'alle-dateien.json') and os.sep + 'audio' + os.sep not in p)
 
 def audio(pw, klar):
     """MP3-Aufnahmen verschlüsseln: Datei = b'DSA1' + 12 Byte IV + AES-GCM-Daten. Unveränderte Dateien bleiben stehen."""
@@ -74,6 +82,50 @@ def verschluesseln(pw, klar, neu=False):
     print(f'{len(liste)} Dateien verschlüsselt')
     audio(pw, os.path.join(os.path.dirname(os.path.abspath(klar)), 'audio-klar'))
 
+def veroeffentlichen(klar, audio_klar, freie_liste):
+    frei = AESGCM(base64.b64decode(os.environ['FREI_KEY']))
+    premium = AESGCM(hmac.new(os.environ['SITE_SECRET'].strip().encode(), b'inhalt-v1', hashlib.sha256).digest())
+    def schreibe(rel, obj, ist_frei):
+        daten = json.dumps(obj, ensure_ascii=False, separators=(',', ':')).encode()
+        iv = os.urandom(12); k = frei if ist_frei else premium
+        ziel = os.path.join(CONTENT, rel); os.makedirs(os.path.dirname(ziel), exist_ok=True)
+        json.dump({'tresor': 1 if ist_frei else 2, 'iv': b64(iv), 'ct': b64(k.encrypt(iv, daten, None))}, open(ziel, 'w'))
+        return 'content/' + rel.replace(os.sep, '/')
+    frei_liste, premium_liste = [], []
+    for p in dateien(klar):
+        rel = os.path.relpath(p, klar); obj = json.load(open(p, encoding='utf-8'))
+        if rel == 'grundlagen.json':
+            # frei: kostenlose Module vollständig; Premium-Module nur als Gerüst (Titel, Ziel, Dauer) für die Übersicht
+            gerüst = lambda l: {k: l[k] for k in ('id', 'titel', 'ziel', 'dauer') if k in l}
+            offen = {**obj, 'module': [m if m.get('kostenlos') else {**m, 'lektionen': [gerüst(l) for l in m['lektionen']], 'premium': True} for m in obj['module']]}
+            offen['abschluss'] = {k: v for k, v in (obj.get('abschluss') or {}).items() if k in ('titel', 'hinweis', 'dauer')}
+            frei_liste.append(schreibe(rel, offen, True))
+            voll = {'module': [m for m in obj['module'] if not m.get('kostenlos')], 'abschluss': obj.get('abschluss')}
+            premium_liste.append(schreibe('grundlagen-premium.json', voll, False))
+        elif rel == 'index.json':
+            frei_liste.append(schreibe(rel, obj, True))
+        else:
+            premium_liste.append(schreibe(rel, obj, False))
+    json.dump(frei_liste, open(os.path.join(CONTENT, 'dateien.json'), 'w'))   # vorab im Browser gespeichert
+    json.dump(frei_liste + premium_liste, open(os.path.join(CONTENT, 'alle-dateien.json'), 'w'))
+    if os.path.exists(INFO): os.remove(INFO)
+    # Aufnahmen
+    freie = set(json.load(open(freie_liste)))
+    ziel = os.path.join(CONTENT, 'audio')
+    for alt in glob.glob(os.path.join(ziel, '**', '*.bin'), recursive=True): os.remove(alt)
+    if os.path.exists(os.path.join(ziel, '.salz')): os.remove(os.path.join(ziel, '.salz'))
+    namen, nf = [], 0
+    for p in sorted(glob.glob(os.path.join(audio_klar, '**', '*.mp3'), recursive=True)):
+        name = os.path.splitext(os.path.basename(p))[0]; namen.append(name)
+        ist_frei = name in freie; nf += ist_frei
+        z = os.path.join(ziel, name[:2], name + '.bin'); os.makedirs(os.path.dirname(z), exist_ok=True)
+        iv = os.urandom(12)
+        open(z, 'wb').write((b'DSA1' if ist_frei else b'DSA2') + iv + (frei if ist_frei else premium).encrypt(iv, open(p, 'rb').read(), None))
+    iv = os.urandom(12)
+    daten = json.dumps({'format': 'mp3', 'mime': 'audio/mpeg', 'schluessel': namen, 'frei': sorted(freie & set(namen))}, separators=(',', ':')).encode()
+    json.dump({'tresor': 1, 'iv': b64(iv), 'ct': b64(frei.encrypt(iv, daten, None))}, open(os.path.join(ziel, 'index.json'), 'w'))
+    print(f'{len(frei_liste)} freie Dateien, {len(premium_liste)} Premium-Dateien, {len(namen)} Aufnahmen ({nf} frei)')
+
 def entschluesseln(pw, klar):
     k = AESGCM(schluessel(pw, json.load(open(INFO))))
     n = 0
@@ -87,6 +139,8 @@ def entschluesseln(pw, klar):
     print(f'{n} Dateien entschlüsselt nach {klar}')
 
 if __name__ == '__main__':
+    if sys.argv[1] == 'veroeffentlichen':
+        veroeffentlichen(sys.argv[2], sys.argv[3], sys.argv[4]); sys.exit()
     pw = os.environ.get('TRESOR_PASSWORT') or sys.exit('TRESOR_PASSWORT fehlt')
     befehl, klar = sys.argv[1], sys.argv[2]
     {'verschluesseln': lambda: verschluesseln(pw, klar), 'neu': lambda: verschluesseln(pw, klar, True), 'entschluesseln': lambda: entschluesseln(pw, klar), 'audio': lambda: audio(pw, klar)}[befehl]()

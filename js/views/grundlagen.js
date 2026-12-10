@@ -33,21 +33,29 @@ const mix = (text) => (KS !== 'ar' ? String(text) : String(text).split(LATEIN).m
 const ue = (text, cls = '') => h('span', { class: 'gl-ue ' + cls, lang: KS, dir: KS === 'ar' ? 'rtl' : 'ltr' }, mix(text));
 const absaetze = (text) => String(text).split('\n').map((z) => h('p', { lang: KS }, mix(z)));
 
-let kurs = null;
+let kurs = null, voll = false;
+// Frei: content/grundlagen.json (Premium-Module dort nur mit Titel). Mit Premium kommen die vollständigen Module
+// und der Abschlusstest vom Bezahldienst dazu (content/grundlagen-premium.json).
 async function laden() {
   if (!kurs) kurs = w(await ladeJson('content/grundlagen.json'));
+  if (!voll && premium()) {
+    try {
+      const p = w(await ladeJson('content/grundlagen-premium.json')), m = new Map(p.module.map((x) => [x.id, x]));
+      kurs = { ...kurs, module: kurs.module.map((x) => m.get(x.id) || x), abschluss: p.abschluss };
+      voll = true;
+    } catch (e) { if (!e?.premium) console.warn(e); }
+  }
   return kurs;
 }
 const alleLektionen = () => kurs.module.flatMap((m) => m.lektionen.map((l) => ({ ...l, modul: m })));
 const stand = (id) => (store.s.grundlagen ||= {})[id] || null;
 const bestanden = (id) => (stand(id)?.best || 0) >= 0.8;
-// Kostenlos: Module mit kostenlos=true. Premium: alles andere (Freischaltung über das Profil-Flag, bis es eine Bezahlung gibt)
-// Auf true setzen öffnet Premium vorübergehend für alle (z. B. zum Prüfen der Inhalte).
-const ALLES_OFFEN = false;
-export const premium = () => ALLES_OFFEN || !!store.s.profile.besitzer || (!!store.s.profile.premium && !!auth.aktuell() && !auth.aktuell().gast);
-const frei = (m) => !!m.kostenlos || premium();
+// Kostenlos: Module mit kostenlos=true. Premium: alles andere. Ob ein Konto Premium hat, sagt der Bezahldienst
+// (Zahlung, Besitzer oder Aktion „alles frei“) – das Flag hier steuert nur die Anzeige.
+export const premium = () => !!auth.aktuell() && !auth.aktuell().gast && !!(store.s.profile.premium || store.s.profile.besitzer);
+// Ein Premium-Modul ist erst offen, wenn sein Inhalt wirklich geladen ist
+const frei = (m) => !!m.kostenlos || (premium() && !m.premium);
 const badge = (m) => (m.kostenlos ? h('span', { class: 'gl-gratis' }, 'Kostenlos') : h('span', { class: 'gl-premium' }, '🔒 Premium'));
-// Premium kommt aus der Datenbank (Firebase, Sammlung „premium“) und wird beim Anmelden geladen
 const premiumSchalter = () => {
   const k = auth.aktuell();
   if (store.s.profile.besitzer) return h('p', { class: 'klein gl-besitzer' }, '✔ Besitzer-Zugang: alles freigeschaltet. ', h('a', { href: '#/besitzer' }, 'Verwalten'));
@@ -90,8 +98,8 @@ export async function grundlagen(seite) {
       }))));
   });
   seite.append(h('section', { class: 'karte-box gl-abschluss' },
-    h('h2', {}, '🎓 ', h('span', { lang: KS }, kurs.abschluss.titel)),
-    h('p', { lang: KS, dir: 'auto' }, kurs.abschluss.hinweis),
+    h('h2', {}, '🎓 ', h('span', { lang: KS }, kurs.abschluss?.titel || 'Abschlusstest')),
+    kurs.abschluss?.hinweis ? h('p', { lang: KS, dir: 'auto' }, kurs.abschluss.hinweis) : null,
     t ? h('p', { class: t.bestanden ? 'bestanden' : 'offen' }, t.bestanden ? `✔ Bestanden – Bestwert ${pct(t.best)} %` : `Noch offen – Bestwert ${pct(t.best)} %`) : null,
     h('a', { class: 'btn', href: '#/grundlagen/test' }, premium() ? 'Abschlusstest starten' : '🔒 Abschlusstest (Premium)')), premiumSchalter());
 }

@@ -1,4 +1,3 @@
-import { sperren } from '../tresor.js';
 import { SPRACHEN, sprache, setSprache } from '../i18n.js';
 import { h, clear, btn, bar, pct, dayKey, toast } from '../ui.js';
 import { auth } from '../auth.js';
@@ -71,7 +70,7 @@ export async function profil(seite) {
       h('div', { class: 'karte-box' }, schalter('hilfssprache', 'Hilfssprache Arabisch', 'arabische Bedeutungen anzeigen'), schalter('ton', 'Soundeffekte', 'Töne in Übungen und Spielen'), h('label', { class: 'schalter' }, h('input', { type: 'checkbox', checked: p.animation !== false, onchange: (e) => setze('animation', e.target.checked) }), h('span', {}, h('strong', {}, 'Animationen'), h('span', { class: 'klein' }, ' – Konfetti, Flamme und Bewegungen (aus, wenn dein Gerät „Bewegung reduzieren“ verlangt)')))),
       kontoKarte(),
       h('div', { class: 'karte-box' }, h('h2', {}, 'Meine Daten'), h('p', {}, 'Dein Fortschritt wird nur auf diesem Gerät gespeichert. Mit Export und Import kannst du ihn sichern oder auf ein anderes Gerät mitnehmen.'),
-        h('div', { class: 'knopfreihe' }, btn('🔒 Dieses Gerät sperren', () => sperren(), 'sek'), btn('⬇ Fortschritt exportieren', () => { const a = h('a', { href: URL.createObjectURL(new Blob([store.exportJSON()], { type: 'application/json' })), download: `deutsch-fortschritt-${dayKey()}.json` }); document.body.append(a); a.click(); a.remove(); }, 'sek'),
+        h('div', { class: 'knopfreihe' }, btn('⬇ Fortschritt exportieren', () => { const a = h('a', { href: URL.createObjectURL(new Blob([store.exportJSON()], { type: 'application/json' })), download: `deutsch-fortschritt-${dayKey()}.json` }); document.body.append(a); a.click(); a.remove(); }, 'sek'),
           btn('⬆ Fortschritt importieren', () => datei.click(), 'sek'), datei, btn('Alles zurücksetzen', () => { if (confirm('Wirklich den ganzen Fortschritt löschen? Das kann man nicht rückgängig machen.')) { store.reset(); zeichne(); } }, 'gefahr'))));
   };
   if (!store.s.profile.niveau) store.s.profile.niveau = 'A1';

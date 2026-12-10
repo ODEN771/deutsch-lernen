@@ -50,7 +50,7 @@ const UMFANG = [['a1', 'Niveau A1 (Lektionen 1–8)'], ['grundlagen', 'Grundkurs
 
 export async function studio(seite) {
   if (!store.s.profile.besitzer) { seite.append(h('section', { class: 'karte-box' }, h('h1', {}, '🎚 Audio-Studio'), h('p', {}, 'Dieser Bereich ist nur für den Besitzer.'), h('a', { class: 'btn', href: '#/besitzer' }, 'Zum Besitzer-Bereich'))); return; }
-  const dateien = await (await fetch('content/dateien.json')).json().catch(() => []);
+  const dateien = await (await fetch('content/alle-dateien.json')).json().catch(() => []);
   const wahl = new Set(['a1', 'grundlagen', 'pruefungen', 'einstufung', 'stolpersteine']);
   let langsam = true, laeuft = false, stopp = false, ordner = null;
   const status = h('p', { 'aria-live': 'polite' }, 'Wähle den Umfang und tippe auf „Plan berechnen“.');
@@ -111,7 +111,7 @@ export async function studio(seite) {
       h('div', { class: 'knopfreihe' }, start, halt), balken, log),
     h('section', { class: 'karte-box' }, h('h2', {}, '3 · Verschlüsseln und veröffentlichen'),
       h('p', {}, 'Im Terminal (im Projektordner):'),
-      h('pre', { class: 'studio-code', lang: 'en', dir: 'ltr' }, "TRESOR_PASSWORT='…' python3 site/tools/tresor.py audio content-source-PRIVATE/audio-klar"),
+      h('pre', { class: 'studio-code', lang: 'en', dir: 'ltr' }, "FREI_KEY='…' SITE_SECRET='…' python3 site/tools/tresor.py veroeffentlichen content-source-PRIVATE/inhalt-klar content-source-PRIVATE/audio-klar freie.json"),
       h('p', { class: 'klein' }, 'Danach den Ordner site/ zu GitHub hochladen. Schneller und ohne Browser geht es mit dem Werkzeug site/tools/audio-studio.mjs (Anleitung steht in der Datei).')),
     h('p', {}, h('a', { href: '#/besitzer' }, '← Zurück zum Kontrollzentrum')));
 }

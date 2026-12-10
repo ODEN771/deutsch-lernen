@@ -3,6 +3,7 @@
 // Gäste lernen nur lokal auf diesem Gerät.
 import { store, LocalAdapter } from './storage.js';
 import { verbinden, holeStand, speichereStand, loescheStand, istPremium, bezahlStatus } from './cloud.js';
+import { setzePass } from './tresor.js';
 
 const SITZUNG = 'deutschlernen.sitzung', PRE = 'deutschlernen.v1.u.', KONTEN_ALT = 'deutschlernen.konten', ALT = 'deutschlernen.v1';
 const norm = (mail) => String(mail || '').trim().toLowerCase();
@@ -58,15 +59,15 @@ addEventListener('pagehide', () => { if (ausstehend) hochladen(); });
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && ausstehend) hochladen(); });
 
 // Premium = Freischaltung in der Datenbank (vom Besitzer) ODER bezahlter Zugang (Stripe, wie bei SQL Quest)
-async function premiumHolen(uid) {
-  const [db, pay] = await Promise.all([istPremium(uid).catch(() => false), bezahlStatus().catch(() => null)]);
-  return { db, pay };
+async function premiumHolen() {
+  return { pay: await bezahlStatus().catch(() => null) };
 }
-function premiumAnwenden({ db, pay }) {
+function premiumAnwenden({ pay }) {
   const p = store.s.profile, jetzt = Date.now() / 1000;
-  if (pay) p.premiumBis = pay.bis || 0;
+  if (pay) { p.premiumBis = pay.bis || 0; p.besitzer = !!pay.besitzer; p.alleFrei = !!pay.alleFrei; setzePass(pay.zugang); }
   // Ist der Bezahldienst gerade nicht erreichbar, gilt das zuletzt bekannte Ablaufdatum weiter
-  const aktiv = db || (pay ? !!pay.paid : (p.premiumBis || 0) > jetzt);
+  // Premium-Inhalte liefert nur der Bezahldienst – er entscheidet (Zahlung, Besitzer, Aktion „alles frei“)
+  const aktiv = pay ? !!(pay.paid || pay.besitzer || pay.alleFrei) : (p.premiumBis || 0) > jetzt;
   const vorher = !!p.premium;
   p.premium = aktiv; store.save();
   return vorher !== aktiv;
@@ -184,6 +185,7 @@ export const auth = {
   alsGast() { setzeSitzung('gast', false); },
   abmelden() {
     if (ausstehend) hochladen();
+    setzePass(null);
     verbinden().then((v) => v.A.signOut(v.auth)).catch(() => {});
     setzeSitzung(null);
   },

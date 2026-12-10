@@ -17,7 +17,7 @@ export async function tests(seite, p, q) {
   const sim = store.s.pruefung[`pruefung-${niveau}`];
   // Prüfungssimulation nur anzeigen, wenn es sie für dieses Niveau gibt
   let gibtSim = false;
-  try { gibtSim = (await (await fetch('content/dateien.json')).json()).includes(`content/pruefungen/${niveau.toLowerCase()}.json`); } catch { /* offline: aus dem Cache */ }
+  try { gibtSim = (await (await fetch('content/alle-dateien.json')).json()).includes(`content/pruefungen/${niveau.toLowerCase()}.json`); } catch { /* offline: aus dem Cache */ }
   if (gibtSim) seite.append(h('div', { class: 'karte-box kb-test' }, h('h2', {}, `⏱ Prüfungssimulation ${niveau}`),
     h('p', {}, `Eine komplette Prüfung im Format der Sprachprüfungen auf Niveau ${niveau}: Hören, Lesen, Schreiben und Sprechen – mit Zeitlimit, Abgabe, Punktzahl und ausführlicher Korrektur. Alle Texte und Aufgaben sind neu geschrieben.`),
     sim ? h('p', { class: sim.bestanden ? 'bestanden' : 'offen' }, sim.bestanden ? `✔ Bestanden · Bestwert ${pct(sim.best)} %` : `Bestwert ${pct(sim.best)} %`) : null,
