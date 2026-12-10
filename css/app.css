@@ -779,3 +779,5 @@ html[lang=ar] [lang=de] { direction: ltr; }
   .bs-tabelle td{border:0;padding:.15rem 0}
   .bs-tabelle td[data-label]::before{content:attr(data-label) ": ";font-weight:600;color:var(--leise)}
 }
+.pr-portal{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--rand)}
+.pr-portal .klein{margin:.5rem 0 0}

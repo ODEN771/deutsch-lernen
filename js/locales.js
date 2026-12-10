@@ -1894,4 +1894,6 @@ export const UI = [
   ["Du hast vollen Zugang zu allen Inhalten.", "لديك وصول كامل إلى كل المحتوى.", "You have full access to all content."],
   ["Alle Lektionen von A1 bis C1, der komplette Grundkurs mit Abschlusstest, alle Prüfungssimulationen (Goethe, telc, ÖSD), Lernspiele, Tests, Schreibtraining mit Musterlösungen und Sprechtraining.", "كل الدروس من A1 إلى C1، والدورة الأساسية كاملة مع الاختبار النهائي، وكل محاكاة الامتحانات (Goethe و telc و ÖSD)، وألعاب التعلم، والاختبارات، وتدريب الكتابة مع حلول نموذجية، وتدريب المحادثة.", "All lessons from A1 to C1, the complete basics course with final test, all exam simulations (Goethe, telc, ÖSD), learning games, tests, writing practice with model answers and speaking practice."],
   ["Alle Lektionen A1–C1", "كل الدروس A1–C1", "All lessons A1–C1"],
+  ["Abo verwalten / kündigen", "إدارة الاشتراك / إلغاؤه", "Manage / cancel subscription"],
+  ["Kündigen, Zahlungsart ändern oder Rechnungen ansehen – sicher bei Stripe. Nach einer Kündigung bleibt Premium bis zum Ende des bezahlten Zeitraums aktiv.", "ألغِ الاشتراك أو غيّر طريقة الدفع أو اطّلع على الفواتير – بأمان عبر Stripe. بعد الإلغاء يبقى بريميوم فعّالًا حتى نهاية الفترة المدفوعة.", "Cancel, change your payment method or view invoices – securely with Stripe. After cancelling, Premium stays active until the end of the period you paid for."],
 ];

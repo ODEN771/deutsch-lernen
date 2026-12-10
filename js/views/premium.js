@@ -15,6 +15,10 @@ const ANGEBOTE = [
   { id: 'j1', titel: '1 Jahr', preis: '$50', takt: 'pro Jahr', link: 'https://buy.stripe.com/eVq4gy4Xm7Wy3ga7k87bW04', einmalig: false },
 ];
 const EINMALIG = ANGEBOTE.every((a) => a.einmalig);
+// Stripe-Kundenportal: Abo kündigen, Karte ändern, Rechnungen – Anmeldung mit der E-Mail per Code von Stripe
+const PORTAL = 'https://billing.stripe.com/p/login/28E28q0H6ccO3ga9sg7bW00';
+const portalLink = () => { const k = auth.aktuell(); return PORTAL + (k?.email ? '?prefilled_email=' + encodeURIComponent(k.email) : ''); };
+const aboVerwalten = (klasse = 'btn sek') => h('a', { class: klasse, href: portalLink(), target: '_blank', rel: 'noopener' }, 'Abo verwalten / kündigen');
 let zurKasseUnterwegs = false;
 const KAUF = 'dl-kauf-offen', BEZAHLT = 'dl-bezahlt', KASSE = 'dl-kasse';
 const merk = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* privat */ } };
@@ -58,7 +62,10 @@ export function premiumSeite(seite) {
     return h('div', { class: 'karte-box pr-ok' },
       h('p', { class: 'pr-ok-titel' }, '✔ Premium ist für dein Konto freigeschaltet.'),
       bis ? h('p', { class: 'klein' }, h('span', {}, 'Gültig bis'), ' ', h('strong', { 'data-kein-i18n': '' }, datum(bis))) : null,
-      h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/lernen' }, 'Jetzt lernen'), h('a', { class: 'btn sek', href: '#/simulation' }, 'Prüfungssimulationen')));
+      h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/lernen' }, 'Jetzt lernen'), h('a', { class: 'btn sek', href: '#/simulation' }, 'Prüfungssimulationen')),
+      store.s.profile.besitzer && !((store.s.profile.premiumBis || 0) > Date.now() / 1000) ? null
+        : h('div', { class: 'pr-portal' }, aboVerwalten(),
+          h('p', { class: 'klein' }, 'Kündigen, Zahlungsart ändern oder Rechnungen ansehen – sicher bei Stripe. Nach einer Kündigung bleibt Premium bis zum Ende des bezahlten Zeitraums aktiv.')));
   };
 
   // Nach der Zahlung: bis zu 20-mal im Abstand von 2 Sekunden prüfen (wie SQL Quest)
@@ -110,7 +117,7 @@ export function premiumSeite(seite) {
     h('p', { class: 'klein' }, EINMALIG ? 'Einmalige Zahlung, kein Abo – nichts verlängert sich automatisch. Bezahlt wird sicher über Stripe (Karte, Apple Pay, Google Pay).'
       : 'Das Abo verlängert sich automatisch und ist jederzeit kündbar. Bezahlt wird sicher über Stripe.'),
     h('p', { class: 'klein' }, 'Nach der Zahlung wird Premium automatisch für dieses Konto freigeschaltet. Das dauert meistens weniger als eine Minute.'),
-    konto ? h('div', { class: 'knopfreihe' }, h('button', { type: 'button', class: 'btn sek', onclick: () => pruefen(1) }, 'Ich habe bezahlt – Zugang prüfen')) : null,
+    konto ? h('div', { class: 'knopfreihe' }, h('button', { type: 'button', class: 'btn sek', onclick: () => pruefen(1) }, 'Ich habe bezahlt – Zugang prüfen'), aboVerwalten('btn sek')) : null,
     status));
 
   if (!konto) return;
