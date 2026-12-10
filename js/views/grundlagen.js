@@ -93,7 +93,7 @@ export async function grundlagen(seite) {
         h('p', { class: 'klein' }, `${m.lektionen.filter((l) => bestanden(l.id)).length} von ${m.lektionen.length} Lektionen geschafft`), bar(m.lektionen.filter((l) => bestanden(l.id)).length / m.lektionen.length, 'Fortschritt'))),
       h('div', { class: 'gitter gl-gitter' }, m.lektionen.map((l) => {
         nr++; const s = stand(l.id);
-        const tb = themaBild(l.id), b = tb ? null : bx.hauptbild(deText(l), { bevorzugt: 'ding' }), bild = tb || (b.art === 'szene' ? szeneBild(b.id, 'kachel-bild') : (b.el.classList.add('kachel-bild'), b.el));
+        const tb = themaBild(l.id), b = tb ? null : bx.hauptbild(deText(l)), bild = tb || (b ? (b.el.classList.add('kachel-bild'), b.el) : null);
         return h('a', { class: 'kachel gl-kachel mit-bild' + (bestanden(l.id) ? ' fertig' : '') + (frei(m) ? '' : ' gesperrt'), href: `#/grundlagen/${l.id}` }, bild,
           h('span', { class: 'gl-nr' }, bestanden(l.id) ? '✔' : frei(m) ? nr : '🔒'),
           h('h3', { lang: KS }, l.titel), h('p', { class: 'klein', lang: KS, dir: 'auto' }, l.ziel),

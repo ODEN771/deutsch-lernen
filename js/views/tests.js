@@ -1,5 +1,5 @@
 import { ladeJson } from '../tresor.js';
-import { seitenKopf } from '../titelbilder.js';
+import { seitenKopf, lektionBild } from '../titelbilder.js';
 import { szeneBild, bildKontext } from '../bilder.js';
 const bx = bildKontext('tests');
 import { h, btn, pct, sample, shuffle, dayKey } from '../ui.js';
@@ -13,7 +13,7 @@ import { simKarten } from './simulation.js';
 export async function tests(seite, p, q) {
   await ladeIndex(); const niveau = q.n || store.s.profile.niveau || 'A1', n = niveauInfo(niveau), nt = store.s.niveaus[niveau];
   const da = n.lektionen.filter((l) => l.datei);
-  seite.append(h('h1', {}, '📝 Prüfungen & Tests'), await niveauTabs(niveau, (x) => `#/tests?n=${x}`),
+  seite.append(seitenKopf('tests', h('h1', {}, '📝 Prüfungen & Tests')), await niveauTabs(niveau, (x) => `#/tests?n=${x}`),
     h('div', { class: 'karte-box' }, h('h2', {}, '🧭 Einstufungstest'), h('p', {}, 'Ein kurzer Test schlägt dir das passende Niveau vor. Freiwillig und jederzeit wiederholbar.'), h('a', { class: 'btn sek', href: '#/einstufung' }, 'Einstufungstest starten')));
   const sim = store.s.pruefung[`pruefung-${niveau}`];
   // Prüfungssimulation nur anzeigen, wenn es sie für dieses Niveau gibt
@@ -29,7 +29,7 @@ export async function tests(seite, p, q) {
   if (!da.length) { seite.append(fehlt(`Für ${niveau} gibt es noch keine Tests, weil das Material fehlt.`)); return; }
   seite.append(h('h2', {}, `Abschlusstests der Lektionen (${niveau})`), h('div', { class: 'gitter' }, da.map((l) => {
     const t = store.s.lektionen[l.id]?.test;
-    return h('div', { class: 'kachel mit-bild' }, szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: t?.bestanden ? 'bestanden' : 'offen' }, t ? (t.bestanden ? `✔ Bestanden · ${pct(t.best)} %` : `✘ Offen · Bestwert ${pct(t.best)} %`) : 'Noch nicht versucht'),
+    return h('div', { class: 'kachel mit-bild' }, lektionBild(l.id) || szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: t?.bestanden ? 'bestanden' : 'offen' }, t ? (t.bestanden ? `✔ Bestanden · ${pct(t.best)} %` : `✘ Offen · Bestwert ${pct(t.best)} %`) : 'Noch nicht versucht'),
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/lektion/${l.id}/test` }, 'Test'), h('a', { class: 'btn sek', href: `#/lektion/${l.id}/test?boss=1` }, '🐲 Boss-Kampf')));
   })),
   h('div', { class: 'karte-box' }, h('h2', {}, `🎓 Niveau-Abschlusstest ${niveau}`), h('p', {}, `Gemischte Aufgaben aus allen ${da.length} verfügbaren Lektionen. Ab 80 % bekommst du ein Zertifikat zum Ausdrucken.`),

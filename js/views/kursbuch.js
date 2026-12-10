@@ -9,6 +9,7 @@ import { stopSpeak } from '../audio.js';
 import { kruemel, lesetext, hoerPlayer, fehlt, lektionLaden } from './lernen.js';
 import { runPruefung, material } from '../pruefung.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild } from '../bilder.js';
+import { teilBild } from '../titelbilder.js';
 
 const ART = { lesen: ['Lesen', '📖'], hoeren: ['Hören', '🎧'], grammatik: ['Grammatik kompakt', '🧩'], wortschatz: ['Wortschatz', '📚'], sprechen: ['Sprechen', '🗣️'], schreiben: ['Schreiben', '✍️'] };
 const kb = (T) => 'kb-' + T;
@@ -25,7 +26,7 @@ export function kursbuchBereich(l) {
     h('div', { class: 'gitter kb-gitter' }, l.kursbuch.teile.map((T) => {
       const q = teilQuote(l, T);
       return h('a', { class: 'kachel kb-kachel mit-bild', href: `#/lektion/${l.id}/teil/${T.id}`, style: { '--nf': n.farbe } },
-        szeneBild(bx.szene(textVon(T.titel, T.ziele, T.aufgaben.map((a) => [a.titel, a.einleitung]))), 'kachel-bild'),
+        teilBild(l.id, T.id) || szeneBild(bx.szene(textVon(T.titel, T.ziele, T.aufgaben.map((a) => [a.titel, a.einleitung]))), 'kachel-bild'),
         h('span', { class: 'kb-buchstabe', 'aria-hidden': 'true' }, T.id),
         h('h3', {}, `Teil ${T.id}`, ': ', h('span', {}, T.titel)),
         h('p', { class: 'klein' }, (T.ziele || []).slice(0, 3).join(' · ')),
@@ -83,7 +84,7 @@ export async function kursbuchTeil(seite, p) {
   const n = niveauInfo(l.niveau), bx = bildKontext(l.id + T.id, textVon(l.titel, T.titel, T.ziele, T.aufgaben.map((a) => [a.titel, a.einleitung, a.material?.titel, a.material?.situation])));
   seite.append(kruemel(['Deutsch lernen', '#/lernen'], [`Lektion ${l.nummer}`, `#/lektion/${l.id}`], [`Teil ${T.id}`]),
     h('h1', { class: 'kb-titel' }, h('span', { class: 'kb-buchstabe gross', style: { '--nf': n.farbe }, 'aria-hidden': 'true' }, T.id), h('span', {}, h('small', {}, `Lektion ${l.nummer} · ${l.titel}`), T.titel)),
-    (() => { const box = h('div', { class: 'karte-box kb-ziele mit-banner' }, bannerBild(bx.szene(textVon(T.titel, T.ziele, T.aufgaben.map((a) => [a.titel, a.einleitung, a.material?.titel])))));
+    (() => { const box = h('div', { class: 'karte-box kb-ziele mit-banner' }, teilBild(l.id, T.id, 'banner') || bannerBild(bx.szene(textVon(T.titel, T.ziele, T.aufgaben.map((a) => [a.titel, a.einleitung, a.material?.titel])))));
       if (T.ziele?.length) box.append(h('div', { class: 'kb-ziele-text' }, h('strong', {}, 'Das lernst du hier: '), h('ul', {}, T.ziele.map((z) => h('li', {}, z)))));
       return box; })(),
     h('nav', { class: 'kb-inhalt', 'aria-label': 'Aufgaben' }, T.aufgaben.map((a) => h('a', { class: 'chip', href: `#/lektion/${l.id}/teil/${T.id}`, onclick: (e) => { e.preventDefault(); document.getElementById(`aufgabe-${a.nr}`)?.scrollIntoView({ behavior: 'smooth' }); } }, `${a.nr} `, h('span', { lang: 'de' }, a.titel)))));

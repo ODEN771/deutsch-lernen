@@ -814,3 +814,14 @@ html[lang=ar] .weiter-marke{letter-spacing:0;font-size:.85rem}
   .gl-modul-bild{width:88px}
 }
 .gl-kopf.mit-titelbild>.gl-gratis{justify-self:start}
+
+/* ---- Deutsch zuerst: kleine Übersetzung unter dem deutschen Text ---- */
+.ue-klein{display:block;margin-top:.18em;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Naskh Arabic",sans-serif;font-size:min(.74em,.84rem);font-weight:400;font-style:normal;line-height:1.4;letter-spacing:0;text-transform:none;color:color-mix(in srgb,currentColor 66%,transparent);unicode-bidi:plaintext;text-align:inherit;white-space:normal}
+h1 .ue-klein{font-size:.5em;margin-top:.3em}h2 .ue-klein{font-size:.62em}h3 .ue-klein,h4 .ue-klein{font-size:.74em}
+p .ue-klein,li .ue-klein{font-size:.82em}.klein .ue-klein{font-size:.9em}
+.de-ue{display:block;min-width:0}
+.ue-umbruch{flex-wrap:wrap}.ue-umbruch>.ue-klein{flex-basis:100%;width:100%;grid-column:1/-1}
+.nav a .ue-klein{font-size:.72em;margin-top:0;font-weight:400}
+html[lang=ar] .ue-klein{font-size:.82em}html[lang=ar] h1 .ue-klein{font-size:.56em}html[lang=ar] h2 .ue-klein{font-size:.7em}
+.logo .ue-klein{display:none}
+.de-ue>.ue-klein{font-size:min(.7em,.8rem)}

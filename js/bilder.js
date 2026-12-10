@@ -93,21 +93,18 @@ export function bildKontext(seed = '', kontext = '') {
   return {
     hat: (id) => szenen.has(id),
     szene: (text) => naechsteSzene(text),
-    // Hauptbild für einen Textblock: passendes Ding → klar passende Szene → Person → irgendeine Szene
+    // Hauptbild für einen Textblock: passendes Ding → Person → noch nicht gezeigtes Ding der Lektion → kein Bild
     hauptbild(text, { bevorzugt } = {}) {
       const ds = dingeIn(text).filter((d) => !dinge.has(d));
-      const sTreffer = bevorzugt !== 'ding' ? naechsteSzene(text, 2) : null;
-      if (sTreffer) return { art: 'szene', id: sTreffer, el: szeneBild(sTreffer) };
       if (ds.length) { dinge.add(ds[0]); return { art: 'ding', id: ds[0], el: dingBild(ds[0]) }; }
       const f = figurenIn(text)[0];
-      if (f && bevorzugt !== 'szene') return { art: 'figur', id: f, el: h('figure', { class: 'bild bild-portrait' }, figurBild(f), h('figcaption', { 'data-kein-i18n': '' }, FIGUREN[f])) };
+      if (f) return { art: 'figur', id: f, el: h('figure', { class: 'bild bild-portrait' }, figurBild(f), h('figcaption', { 'data-kein-i18n': '' }, FIGUREN[f])) };
       // Statt dasselbe Szenenbild zu wiederholen: lieber ein noch nicht gezeigtes Ding aus der Lektion
-      const vorher = new Set(szenen), s = naechsteSzene(text);
-      if (vorher.has(s)) {
-        const d = dingeIn(kontext).find((x) => !dinge.has(x));
-        if (d) { dinge.add(d); return { art: 'ding', id: d, el: dingBild(d) }; }
-      }
-      return { art: 'szene', id: s, el: szeneBild(s) };
+      // Die acht alten Szenenbilder werden nicht mehr als Schmuck wiederholt: lieber ein noch nicht gezeigtes Ding
+      // aus der Lektion – oder gar kein Bild (mitBild(null, …) zeigt dann nur den Text).
+      const d = dingeIn(kontext).find((x) => !dinge.has(x));
+      if (d) { dinge.add(d); return { art: 'ding', id: d, el: dingBild(d) }; }
+      return null;
     },
     // weitere Dinge aus dem Text als kleine Bildleiste (ohne die schon gezeigten)
     woerter(text, max = 5) {

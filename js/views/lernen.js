@@ -114,7 +114,7 @@ function bildKarte(inhalt, l, b, zurueck, bx) {
   const alle = bildUebungen(l)?.[b]; if (!alle?.length) return null;
   const arten = [...new Set(alle.map((x) => x.art || x.typ))], q = store.bild(l.id, b);
   const los = (titel, uebungen, merken) => starte(inhalt, { titel, uebungen, zurueck, onFertig: (e) => { if (merken) store.setBild(l.id, b, e.quote); } });
-  const sz0 = l.bildwelt?.szene?.datei, sz = sz0 && !bx?.hat(sz0) ? sz0 : null;
+  const sz0 = l.bildwelt?.szene?.datei, sz = null; // das Szenenbild erscheint nur noch in der Übung selbst
   return h('section', { class: 'karte-box bild-karte' }, h('h2', {}, '🖼 Übungen mit Bildern', q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null),
     sz0 ? mitBild(sz ? { art: 'szene', el: szeneBild(sz) } : null, h('div', { class: 'bild-woerter' }, (l.bildwelt.dinge || []).slice(0, sz ? 6 : 8).map((d) => dingBild(d.id, 'klein')))) : null,
     h('p', {}, { lesen: 'Wörter im Bild entdecken, Bilder und Sätze zuordnen, Alltagstexte lesen.', hoeren: 'Hören und das richtige Bild antippen, Bilder ordnen, dem Weg auf dem Stadtplan folgen.', schreiben: 'Ein Bild beschreiben, eine Postkarte schreiben, ein Formular ausfüllen, einen Comic ergänzen.' }[b]),

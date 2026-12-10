@@ -6,7 +6,7 @@ import { runExercises, BEREICHE } from '../exercise.js';
 import { vokabelUebungen, grammatikUebungen, nachStufe, nomen } from '../gen.js';
 import { niveauTabs, fehlt, vokabelKarte } from './lernen.js';
 import { bildKontext, szeneBild, textVon } from '../bilder.js';
-import { seitenKopf } from '../titelbilder.js';
+import { seitenKopf, lektionBild } from '../titelbilder.js';
 
 const STUFEN = [[1, 'Leicht'], [2, 'Mittel'], [3, 'Schwer']];
 export async function bereich(seite, p, q) {
@@ -43,7 +43,7 @@ export async function bereich(seite, p, q) {
     const anzahl = (l) => l[b].length;
     inhalt.append(h('div', { class: 'gitter' }, ls.filter(anzahl).map((l) => {
       const q2 = store.s.lektionen[l.id]?.bereiche[b]?.best || 0;
-      return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}/${b}` }, kachelBild(bx, textVon(l.titel, l[b].map((t) => [t.titel, t.situation]))), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel),
+      return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}/${b}` }, lektionBild(l.id) || kachelBild(bx, textVon(l.titel, l[b].map((t) => [t.titel, t.situation]))), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel),
         h('ul', { class: 'klein' }, l[b].map((t) => h('li', {}, t.titel || t.aufgabe || t.frage || BEREICHE[b][0]))), h('p', { class: 'klein' }, q2 ? `${pct(q2)} % geschafft` : 'offen'));
     })));
     if (b === 'schreiben') inhalt.prepend(h('div', { class: 'karte-box' }, h('h2', {}, 'Gemischtes Schreibtraining'), stufenWahl(), btn('10 Aufgaben aus allen Lektionen', () => starte(`${niveau} – Schreibtraining`, sample(stufe === 1 ? ls.flatMap((l) => l.schreiben).filter((e) => e.typ !== 'freiesSchreiben') : stufe === 3 ? ls.flatMap((l) => l.schreiben).filter((e) => ['freiesSchreiben', 'kurzantwort', 'lueckentext'].includes(e.typ)) : ls.flatMap((l) => l.schreiben), 10)))));
@@ -53,7 +53,7 @@ export async function bereich(seite, p, q) {
 
 // Kachelbild: passende Szene (oder ein passendes Ding), immer sichtbar
 function kachelBild(bx, text) {
-  const b = bx.hauptbild(text, { bevorzugt: 'szene' });
-  if (b.art === 'szene') return szeneBild(b.id, 'kachel-bild');
+  const b = bx.hauptbild(text);
+  if (!b) return null;
   b.el.classList.add('kachel-bild'); return b.el;
 }

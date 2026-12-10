@@ -1,7 +1,7 @@
 // Prüfungssimulationen (Goethe, telc, ÖSD): Übersicht, Vergleich, Seite einer Prüfung, Start eines Modellsatzes.
 import { ladeJson } from '../tresor.js';
 import { szeneBild } from '../bilder.js';
-import { seitenKopf } from '../titelbilder.js';
+import { seitenKopf, themaBild } from '../titelbilder.js';
 // Prüfungs-Kacheln: Szene passend zum Niveau (Kurs, Einkaufen, Arbeit)
 const SIM_BILD = { A1: 'szene1', A2: 'szene3', B1: 'szene4' };
 import { h, pct } from '../ui.js';
@@ -20,7 +20,7 @@ const stand = (K) => { const v = store.s.sim?.[K.id]?.versuche || []; return { n
 export function simKarten(niveau) {
   const liste = PRUEFUNGEN.filter((K) => !niveau || K.niveau === niveau); if (!liste.length) return null;
   return h('div', { class: 'gitter' }, liste.map((K) => { const s = stand(K);
-    return h('a', { class: 'kachel sim-kachel mit-bild', href: `#/simulation/${K.id}` }, szeneBild(SIM_BILD[K.niveau] || 'szene1', 'kachel-bild'), h('span', { class: 'nummer' }, h('span', { 'data-kein-i18n': '' }, K.niveau), ' · ', h('span', {}, 'im Format von')), h('h3', { 'data-kein-i18n': '' }, K.pruefung), h('p', { class: 'klein' }, `${K.module.length} Teile · ${K.module.reduce((a, m) => a + m.minuten, 0)} Minuten · ${K.saetze} Modellsätze`),
+    return h('a', { class: 'kachel sim-kachel mit-bild', href: `#/simulation/${K.id}` }, themaBild('sim-' + (PRUEFUNGEN.indexOf(K) + 1)) || szeneBild(SIM_BILD[K.niveau] || 'szene1', 'kachel-bild'), h('span', { class: 'nummer' }, h('span', { 'data-kein-i18n': '' }, K.niveau), ' · ', h('span', {}, 'im Format von')), h('h3', { 'data-kein-i18n': '' }, K.pruefung), h('p', { class: 'klein' }, `${K.module.length} Teile · ${K.module.reduce((a, m) => a + m.minuten, 0)} Minuten · ${K.saetze} Modellsätze`),
       h('p', { class: s.ok ? 'bestanden' : 'offen' }, s.n ? (s.ok ? `✔ Bestanden · Bestwert ${pct(s.best)} %` : `Bestwert ${pct(s.best)} %`) : 'Noch nicht versucht')); }));
 }
 

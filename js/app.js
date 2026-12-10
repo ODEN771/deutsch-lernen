@@ -22,7 +22,7 @@ import { spiele, spiel } from './games/index.js';
 import { admin } from './views/admin.js';
 import { auth } from './auth.js';
 import { landing, anmelden, registrieren, passwortNeu } from './views/landing.js';
-import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN } from './i18n.js';
+import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN, neuBewerten } from './i18n.js';
 
 const NAV = [
   ['#/', '🏠', 'Startseite'], ['#/grundlagen', '🌱', 'Grundkurs'], ['#/lernen', '🎓', 'Deutsch lernen'], ['#/bereich/grammatik', '🧩', 'Grammatik'], ['#/bereich/wortschatz', '📚', 'Wortschatz'],
@@ -64,6 +64,10 @@ async function route() {
   const [pfad, qs] = (location.hash.replace(/^#\/?/, '') || '').split('?');
   const konto = auth.aktuell();
   document.body.classList.toggle('aussen', !konto || pfad === 'passwort-neu');
+  // Niveau der Seite: bestimmt, wie viel Übersetzungshilfe unter dem deutschen Text steht (siehe i18n.js)
+  { const m = /(?:^|[\/=-])([abc][12])(?=$|[-\/&])/i.exec(pfad + (qs ? '?' + qs : ''));
+    const st = (m ? m[1] : pfad.startsWith('grundlagen') || !konto ? 'a1' : store.s.profile.niveau || 'a1').toLowerCase();
+    if (document.documentElement.dataset.stufe !== st) { document.documentElement.dataset.stufe = st; neuBewerten(document.querySelector('.kopf')); neuBewerten(nav); } }
   let treffer;
   if (!konto) {
     if (pfad === '') treffer = { view: landing, p: {} };

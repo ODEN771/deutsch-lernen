@@ -1,4 +1,5 @@
 import { SPRACHEN, sprache, setSprache } from '../i18n.js';
+import { seitenKopf } from '../titelbilder.js';
 import { h, clear, btn, bar, pct, dayKey, toast } from '../ui.js';
 import { auth } from '../auth.js';
 import { AVATARE, avatarId, avatarBild } from '../avatars.js';
@@ -17,7 +18,7 @@ export async function fortschritt(seite) {
   const idx = await ladeIndex(), s = store.s;
   const tage = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - (6 - i)); return { d, t: s.tage[dayKey(d)] || { sek: 0, xp: 0 } }; });
   const maxSek = Math.max(60, ...tage.map((x) => x.t.sek));
-  seite.append(h('h1', {}, '📈 Mein Lernfortschritt'), h('div', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: '#/pfad' }, '🗺️ Mein Lernpfad'), h('a', { class: 'btn sek', href: '#/urkunde' }, '📜 Meine Lernurkunde')), h('div', { class: 'gitter klein-gitter' },
+  seite.append(seitenKopf('fortschritt', h('h1', {}, '📈 Mein Lernfortschritt')), h('div', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: '#/pfad' }, '🗺️ Mein Lernpfad'), h('a', { class: 'btn sek', href: '#/urkunde' }, '📜 Meine Lernurkunde')), h('div', { class: 'gitter klein-gitter' },
     h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '⭐'), h('h3', {}, `${s.xp} Punkte`)), h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '🔥'), h('h3', {}, `${store.streakAktuell()} Tage Serie`)),
     h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '⏱️'), h('h3', {}, zeit(store.lernzeit())), h('p', { class: 'klein' }, 'Lernzeit gesamt')), h('div', { class: 'kachel' }, h('span', { class: 'icon' }, '🗂️'), h('h3', {}, `${Object.keys(s.srs).length} Wörter`), h('p', { class: 'klein' }, 'im Karteikasten'))),
   h('div', { class: 'karte-box' }, h('h2', {}, 'Die letzten 7 Tage'), h('div', { class: 'woche', role: 'img', 'aria-label': 'Lernzeit der letzten sieben Tage: ' + tage.map((x) => `${x.d.toLocaleDateString('de-DE', { weekday: 'long' })} ${Math.round(x.t.sek / 60)} Minuten`).join(', ') },
