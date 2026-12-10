@@ -781,3 +781,5 @@ html[lang=ar] [lang=de] { direction: ltr; }
 }
 .pr-portal{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--rand)}
 .pr-portal .klein{margin:.5rem 0 0}
+.auth-erfolg{background:#ecfdf3;border:1px solid #12b76a;border-radius:12px;padding:.8rem 1rem;margin-bottom:1rem}
+.auth-erfolg-titel{font-weight:700;color:#067647;margin:0 0 .3rem}

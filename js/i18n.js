@@ -12,6 +12,14 @@ export const SPRACHEN = [
 const gueltig = (l) => SPRACHEN.some((s) => s[0] === l);
 let gespeichert = null;
 try { gespeichert = localStorage.getItem(KEY); } catch { /* egal */ }
+// Noch nichts gewählt, aber der Link aus einer E-Mail nennt die Sprache (?sprache=… oder im continueUrl): übernehmen
+if (!gueltig(gespeichert)) {
+  try {
+    const q = new URLSearchParams(location.search), weiter = q.get('continueUrl');
+    const l = q.get('sprache') || (weiter ? new URL(weiter).searchParams.get('sprache') : null);
+    if (gueltig(l)) { gespeichert = l; localStorage.setItem(KEY, l); }
+  } catch { /* egal */ }
+}
 // Noch nichts gewählt: die Sprache des Browsers/Handys übernehmen (Arabisch, Englisch oder Deutsch) und merken.
 // Bei anderen Browsersprachen (z. B. Französisch) erscheint wie bisher die Sprachwahl.
 if (!gueltig(gespeichert)) {

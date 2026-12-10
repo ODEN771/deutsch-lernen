@@ -4,6 +4,7 @@
 import { store, LocalAdapter } from './storage.js';
 import { verbinden, holeStand, speichereStand, loescheStand, istPremium, bezahlStatus } from './cloud.js';
 import { setzePass } from './tresor.js';
+import { sprache } from './i18n.js';
 
 const SITZUNG = 'deutschlernen.sitzung', PRE = 'deutschlernen.v1.u.', KONTEN_ALT = 'deutschlernen.konten', ALT = 'deutschlernen.v1';
 const norm = (mail) => String(mail || '').trim().toLowerCase();
@@ -94,6 +95,8 @@ function fehler(e) {
   if (c === 'auth/too-many-requests') return new AuthFehler('passwort', 'Zu viele Versuche. Bitte warte ein paar Minuten.');
   if (c === 'auth/network-request-failed') return new AuthFehler('passwort', 'Keine Internetverbindung. Bitte versuch es noch einmal.');
   if (['auth/invalid-credential', 'auth/wrong-password', 'auth/user-not-found', 'auth/invalid-login-credentials'].includes(c)) return new AuthFehler('passwort', 'E-Mail-Adresse oder Passwort stimmt nicht.');
+  if (c === 'auth/expired-action-code' || c === 'auth/invalid-action-code') return new AuthFehler('code', 'Dieser Link ist abgelaufen oder wurde schon benutzt. Fordere bitte einen neuen Link an.');
+  if (c === 'auth/user-disabled') return new AuthFehler('code', 'Dieses Konto ist gesperrt.');
   if (c === 'auth/requires-recent-login') return new AuthFehler('passwort', 'Bitte melde dich neu an und versuch es dann noch einmal.');
   if (e instanceof AuthFehler) return e;
   if (/Failed to fetch|import|NetworkError/i.test(String(e?.message || e))) return new AuthFehler('passwort', 'Keine Verbindung zum Server. Prüfe dein Internet und versuch es noch einmal.');
@@ -192,8 +195,24 @@ export const auth = {
   async passwortVergessen(email) {
     email = norm(email);
     if (!mailOk(email)) throw new AuthFehler('email', 'Bitte gib zuerst deine E-Mail-Adresse ein.');
-    try { const v = await fb(); v.auth.languageCode = 'de'; await v.A.sendPasswordResetEmail(v.auth, email); }
+    // E-Mails immer auf Englisch. Der Link führt auf unsere eigene Seite (#/passwort-neu) und trägt die
+    // gewählte Sprache mit, damit die Seite auch auf einem anderen Gerät in dieser Sprache erscheint.
+    try {
+      const v = await fb(); v.auth.languageCode = 'en';
+      await v.A.sendPasswordResetEmail(v.auth, email, { url: `https://deutschstepbystep.com/?sprache=${sprache}#/anmelden` });
+    }
     catch (e) { if (e?.code !== 'auth/user-not-found') throw fehler(e); }
+  },
+  // Link aus der E-Mail: Code prüfen (liefert die E-Mail-Adresse) und neues Passwort setzen
+  async resetCodePruefen(code) {
+    try { const v = await fb(); return await v.A.verifyPasswordResetCode(v.auth, code); } catch (e) { throw fehler(e); }
+  },
+  async resetAbschliessen(code, neu) {
+    if (neu.length < 8) throw new AuthFehler('neu', 'Das neue Passwort braucht mindestens 8 Zeichen.');
+    try { const v = await fb(); await v.A.confirmPasswordReset(v.auth, code, neu); } catch (e) { throw fehler(e); }
+  },
+  async aktionAnwenden(code) {
+    try { const v = await fb(); await v.A.applyActionCode(v.auth, code); } catch (e) { throw fehler(e); }
   },
   async passwortAendern(alt, neu) {
     if (neu.length < 8) throw new AuthFehler('neu', 'Das neue Passwort braucht mindestens 8 Zeichen.');

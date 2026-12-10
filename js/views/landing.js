@@ -140,3 +140,51 @@ export async function registrieren(seite, p, q) {
   rahmen(seite, 'Konto erstellen', 'In einer Minute startklar – dein Lernstand gehört dann nur dir.', form);
   setTimeout(() => name.eingabe.focus(), 0);
 }
+
+// ---------- Link aus der E-Mail: neues Passwort festlegen (in der gewählten Sprache) ----------
+export async function passwortNeu(seite) {
+  let aktion = null;
+  try { aktion = JSON.parse(sessionStorage.getItem('dl-aktion') || 'null'); } catch { /* egal */ }
+  const inhalt = h('div', { class: 'auth-form' });
+  const zurAnmeldung = (text = 'Zur Anmeldung') => h('a', { class: 'btn gross auth-senden', href: '#/anmelden' }, text);
+  const fertig = (titel, text) => { clear(inhalt).append(h('div', { class: 'auth-erfolg', role: 'status' }, h('p', { class: 'auth-erfolg-titel' }, '✔ ', h('span', {}, titel)), h('p', {}, text)), zurAnmeldung('Jetzt anmelden')); };
+  const fehlerAnzeigen = (text) => { clear(inhalt).append(h('p', { class: 'auth-fehler', role: 'alert' }, text),
+    h('p', { class: 'klein' }, 'Auf der Anmeldeseite findest du unter „Passwort vergessen?“ einen neuen Link.'), zurAnmeldung()); };
+  rahmen(seite, 'Neues Passwort festlegen', 'Wähle ein neues Passwort für dein Konto.', inhalt);
+
+  if (!aktion?.code) { fehlerAnzeigen('Dieser Link ist ungültig oder unvollständig.'); return; }
+  if (aktion.mode !== 'resetPassword') { // E-Mail bestätigen / E-Mail-Änderung rückgängig
+    inhalt.append(h('p', { class: 'klein' }, 'Einen Moment …'));
+    try {
+      await auth.aktionAnwenden(aktion.code); sessionStorage.removeItem('dl-aktion');
+      fertig(aktion.mode === 'verifyEmail' ? 'E-Mail-Adresse bestätigt.' : 'Erledigt.', aktion.mode === 'verifyEmail' ? 'Danke! Du kannst dich jetzt anmelden.' : 'Deine E-Mail-Adresse wurde zurückgesetzt. Ändere zur Sicherheit auch dein Passwort.');
+    } catch (x) { fehlerAnzeigen(x.message); }
+    return;
+  }
+
+  inhalt.append(h('p', { class: 'klein' }, 'Link wird geprüft …'));
+  let email;
+  try { email = await auth.resetCodePruefen(aktion.code); } catch (x) { fehlerAnzeigen(x.message); return; }
+
+  const neu = feld('neu', 'Neues Passwort', { type: 'password', autocomplete: 'new-password', minlength: 8, placeholder: 'Mindestens 8 Zeichen' });
+  const noch = feld('noch', 'Neues Passwort wiederholen', { type: 'password', autocomplete: 'new-password', placeholder: 'Noch einmal eingeben' });
+  const senden = h('button', { class: 'btn gross auth-senden', type: 'submit' }, 'Passwort speichern');
+  const form = h('form', { class: 'auth-form', novalidate: true, onsubmit: async (e) => {
+    e.preventDefault(); neu.zeige(); noch.zeige();
+    if (neu.eingabe.value.length < 8) { neu.zeige('Das neue Passwort braucht mindestens 8 Zeichen.'); neu.eingabe.focus(); return; }
+    if (neu.eingabe.value !== noch.eingabe.value) { noch.zeige('Die beiden Passwörter sind nicht gleich.'); noch.eingabe.focus(); return; }
+    senden.disabled = true;
+    try {
+      await auth.resetAbschliessen(aktion.code, neu.eingabe.value);
+      sessionStorage.removeItem('dl-aktion');
+      fertig('Dein Passwort wurde geändert.', 'Melde dich jetzt mit deinem neuen Passwort an.');
+    } catch (x) {
+      if (x?.feld === 'code') fehlerAnzeigen(x.message); else neu.zeige(x?.message || 'Das hat nicht geklappt. Bitte versuch es noch einmal.');
+    }
+    senden.disabled = false;
+  } },
+    h('p', { class: 'klein' }, 'Konto: ', h('strong', { 'data-kein-i18n': '' }, email)),
+    neu.kiste, noch.kiste, senden);
+  clear(inhalt).append(form);
+  setTimeout(() => neu.eingabe.focus(), 0);
+}

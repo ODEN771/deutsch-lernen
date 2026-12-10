@@ -21,7 +21,7 @@ import { fehlerheft, wiederholen, mix, diktat, detektiv, stolpersteine } from '.
 import { spiele, spiel } from './games/index.js';
 import { admin } from './views/admin.js';
 import { auth } from './auth.js';
-import { landing, anmelden, registrieren } from './views/landing.js';
+import { landing, anmelden, registrieren, passwortNeu } from './views/landing.js';
 import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN } from './i18n.js';
 
 const NAV = [
@@ -63,16 +63,18 @@ async function route() {
   const meinLauf = ++lauf;
   const [pfad, qs] = (location.hash.replace(/^#\/?/, '') || '').split('?');
   const konto = auth.aktuell();
-  document.body.classList.toggle('aussen', !konto);
+  document.body.classList.toggle('aussen', !konto || pfad === 'passwort-neu');
   let treffer;
   if (!konto) {
     if (pfad === '') treffer = { view: landing, p: {} };
     else if (pfad === 'anmelden') treffer = { view: anmelden, p: {} };
     else if (pfad === 'registrieren') treffer = { view: registrieren, p: {} };
+    else if (pfad === 'passwort-neu') treffer = { view: passwortNeu, p: {} };
     // Kostenloser Grundkurs und Preise: ohne Konto direkt als Gast öffnen
     else if (pfad === 'grundlagen' || pfad.startsWith('grundlagen/') || pfad === 'premium') { auth.alsGast(); return route(); }
     else { location.replace('#/anmelden?weiter=' + encodeURIComponent(pfad)); return; }
-  } else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad + (qs ? '?' + qs : '') : '#/'); return; }
+  } else if (pfad === 'passwort-neu') treffer = { view: passwortNeu, p: {} };
+  else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad + (qs ? '?' + qs : '') : '#/'); return; }
   else if (pfad === 'konto-anmelden' || pfad === 'konto-registrieren') { auth.abmelden(); location.replace('#/' + pfad.slice(6) + (qs ? '?' + qs : '')); return; }
   else {
     treffer = finde(pfad) || { view: home, p: {} };
@@ -119,6 +121,14 @@ function zeichneKopf() {
 document.addEventListener('click', () => document.querySelectorAll('.thema-menue:not([hidden])').forEach((m) => { m.hidden = true; themaOffen = false; }));
 
 async function start() {
+  // Link aus einer Konto-E-Mail (Firebase: ?mode=resetPassword&oobCode=…): merken, Adresse aufräumen, eigene Seite zeigen
+  try {
+    const q = new URLSearchParams(location.search);
+    if (q.get('mode') && q.get('oobCode')) {
+      sessionStorage.setItem('dl-aktion', JSON.stringify({ mode: q.get('mode'), code: q.get('oobCode') }));
+      history.replaceState(null, '', location.pathname + '#/passwort-neu');
+    } else if (q.has('sprache')) history.replaceState(null, '', location.pathname + location.hash);
+  } catch { /* egal */ }
   // Rückkehr von der Stripe-Kasse (?paid=…) → Premium-Seite bestätigt die Zahlung
   if (/[?&]paid=/.test(location.search)) { try { (await import('./views/premium.js')).rueckkehrVonStripe(); } catch (e) { console.warn(e); } }
   startI18n();
