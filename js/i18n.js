@@ -12,6 +12,14 @@ export const SPRACHEN = [
 const gueltig = (l) => SPRACHEN.some((s) => s[0] === l);
 let gespeichert = null;
 try { gespeichert = localStorage.getItem(KEY); } catch { /* egal */ }
+// Noch nichts gewählt: die Sprache des Browsers/Handys übernehmen (Arabisch, Englisch oder Deutsch) und merken.
+// Bei anderen Browsersprachen (z. B. Französisch) erscheint wie bisher die Sprachwahl.
+if (!gueltig(gespeichert)) {
+  try {
+    const l = (navigator.languages?.length ? navigator.languages : [navigator.language || '']).map((x) => String(x).slice(0, 2).toLowerCase()).find(gueltig);
+    if (l) { gespeichert = l; localStorage.setItem(KEY, l); }
+  } catch { /* egal */ }
+}
 export const sprache = gueltig(gespeichert) ? gespeichert : 'de';
 export const istGewaehlt = () => gueltig(gespeichert);
 export const LOCALE = { de: 'de-DE', ar: 'ar', en: 'en-GB' }[sprache];

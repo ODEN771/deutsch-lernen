@@ -6,6 +6,7 @@ import { h } from '../ui.js';
 import { auth } from '../auth.js';
 import { premium } from './grundlagen.js';
 import { store } from '../storage.js';
+import { sprache } from '../i18n.js';
 
 // einmalig: true = Zugang für den Zeitraum (wie SQL Quest), false = Abo mit automatischer Verlängerung
 const ANGEBOTE = [
@@ -17,7 +18,7 @@ const ANGEBOTE = [
 const EINMALIG = ANGEBOTE.every((a) => a.einmalig);
 // Stripe-Kundenportal: Abo kündigen, Karte ändern, Rechnungen – Anmeldung mit der E-Mail per Code von Stripe
 const PORTAL = 'https://billing.stripe.com/p/login/28E28q0H6ccO3ga9sg7bW00';
-const portalLink = () => { const k = auth.aktuell(); return PORTAL + (k?.email ? '?prefilled_email=' + encodeURIComponent(k.email) : ''); };
+const portalLink = () => { const k = auth.aktuell(), u = new URL(PORTAL); if (k?.email) u.searchParams.set('prefilled_email', k.email); u.searchParams.set('locale', sprache); return u.toString(); };
 const aboVerwalten = (klasse = 'btn sek') => h('a', { class: klasse, href: portalLink(), target: '_blank', rel: 'noopener' }, 'Abo verwalten / kündigen');
 let zurKasseUnterwegs = false;
 const KAUF = 'dl-kauf-offen', BEZAHLT = 'dl-bezahlt', KASSE = 'dl-kasse';
@@ -44,6 +45,7 @@ function zurKasse(a) {
   const u = new URL(a.link);
   if (k.email) u.searchParams.set('prefilled_email', k.email);
   u.searchParams.set('client_reference_id', k.id);
+  u.searchParams.set('locale', sprache); // Stripe-Kasse in der gewählten Sprache
   location.href = u.toString();
 }
 
