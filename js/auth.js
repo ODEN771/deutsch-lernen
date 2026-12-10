@@ -199,7 +199,8 @@ export const auth = {
     // gewählte Sprache mit, damit die Seite auch auf einem anderen Gerät in dieser Sprache erscheint.
     try {
       const v = await fb(); v.auth.languageCode = 'en';
-      await v.A.sendPasswordResetEmail(v.auth, email, { url: `https://deutschstepbystep.com/?sprache=${sprache}#/anmelden` });
+      // handleCodeInApp: Firebase leitet den Link direkt auf unsere Seite weiter (mit mode/oobCode), statt eine eigene Seite zu zeigen
+      await v.A.sendPasswordResetEmail(v.auth, email, { url: `https://deutschstepbystep.com/?sprache=${sprache}`, handleCodeInApp: true });
     }
     catch (e) { if (e?.code !== 'auth/user-not-found') throw fehler(e); }
   },
