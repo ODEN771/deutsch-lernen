@@ -55,7 +55,7 @@ async function firebaseUid(token) {
 
 // ---- Stripe webhook signature (HMAC-SHA256 over "t.payload") ----
 async function stripeOk(payload, header, secret) {
-  if (!header || !secret) return false;
+  if (!header || !secret) return false; secret = secret.trim();
   const teile = Object.fromEntries(header.split(',').map((x) => x.split('=')).filter((x) => x.length === 2).map(([k, v]) => [k.trim(), v]));
   const t = Number(teile.t);
   if (!t || Math.abs(Date.now() / 1000 - t) > 300) return false;
