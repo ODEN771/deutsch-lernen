@@ -69,6 +69,8 @@ async function route() {
     if (pfad === '') treffer = { view: landing, p: {} };
     else if (pfad === 'anmelden') treffer = { view: anmelden, p: {} };
     else if (pfad === 'registrieren') treffer = { view: registrieren, p: {} };
+    // Kostenloser Grundkurs und Preise: ohne Konto direkt als Gast öffnen
+    else if (pfad === 'grundlagen' || pfad.startsWith('grundlagen/') || pfad === 'premium') { auth.alsGast(); return route(); }
     else { location.replace('#/anmelden?weiter=' + encodeURIComponent(pfad)); return; }
   } else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad + (qs ? '?' + qs : '') : '#/'); return; }
   else if (pfad === 'konto-anmelden' || pfad === 'konto-registrieren') { auth.abmelden(); location.replace('#/' + pfad.slice(6) + (qs ? '?' + qs : '')); return; }
