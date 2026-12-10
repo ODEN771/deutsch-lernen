@@ -1,14 +1,17 @@
-// Deutsch Schritt für Schritt – Premium check (Cloudflare Worker, free plan).
+// Deutsch Schritt für Schritt – Premium (Cloudflare Worker, free plan).
 // Same payment flow as SQL Quest: Stripe Payment Link with client_reference_id = Firebase uid.
-// The existing Stripe webhook (worker sqlquest-pay) already records every paid checkout in the shared KV
-// as 'uid:<client_reference_id>' = { session, email, amount, at }. This worker only READS that record.
-// POST /check  <- the website, with the user's Firebase ID token (project deutsch-lernen-4ee0c).
-//                 Returns { paid, bis } – access end = purchase time + months of the pass bought.
-// Binding: KV namespace PAID (the same namespace as sqlquest-pay, read only). No secrets needed.
+//
+// POST /stripe  <- Stripe webhook (destination "deutsch-premium-unlock"), signed with STRIPE_WEBHOOK_SECRET.
+//                  checkout.session.completed -> access for the months bought (by price)
+//                  invoice.paid               -> subscription renewed: access until the end of the new period
+// POST /check   <- the website, with the user's Firebase ID token (project deutsch-lernen-4ee0c).
+//                  Returns { paid, bis } (bis = end of access, seconds).
+// Bindings: KV namespace PAID (shared with sqlquest-pay), secret STRIPE_WEBHOOK_SECRET.
 const PROJECT = 'deutsch-lernen-4ee0c';
 const ORIGINS = ['https://oden771.github.io'];
-// One-time Premium passes by price (US cents) -> months of access
+// Premium prices (US cents) -> months of access per payment
 const MONATE = { 500: 1, 1200: 3, 2500: 6, 5000: 12 };
+const KULANZ = 3 * 86400; // 3 days of grace so a renewal that is a little late never locks anyone out
 
 function cors(req) {
   const o = req.headers.get('Origin');
@@ -23,8 +26,14 @@ const json = (req, body, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', ...cors(req) } });
 
 const enc = new TextEncoder();
-function b64url(s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; return Uint8Array.from(atob(s), (c) => c.charCodeAt(0)); }
+function b64url(s) {
+  s = s.replace(/-/g, '+').replace(/_/g, '/');
+  while (s.length % 4) s += '=';
+  return Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+}
+const plusMonate = (sek, m) => { const d = new Date(sek * 1000); d.setUTCMonth(d.getUTCMonth() + m); return Math.floor(d.getTime() / 1000); };
 
+// ---- Firebase ID token (RS256, Google public keys) ----
 let jwks = null, jwksAt = 0;
 async function firebaseUid(token) {
   const [h, p, s] = (token || '').split('.');
@@ -44,24 +53,68 @@ async function firebaseUid(token) {
   return ok ? body.sub : null;
 }
 
+// ---- Stripe webhook signature (HMAC-SHA256 over "t.payload") ----
+async function stripeOk(payload, header, secret) {
+  if (!header || !secret) return false;
+  const teile = Object.fromEntries(header.split(',').map((x) => x.split('=')).filter((x) => x.length === 2).map(([k, v]) => [k.trim(), v]));
+  const t = Number(teile.t);
+  if (!t || Math.abs(Date.now() / 1000 - t) > 300) return false;
+  const sigs = header.split(',').filter((x) => x.trim().startsWith('v1=')).map((x) => x.trim().slice(3));
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const mac = new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(`${t}.${payload}`)));
+  const hex = [...mac].map((b) => b.toString(16).padStart(2, '0')).join('');
+  return sigs.some((s) => s.length === hex.length && [...s].reduce((d, c, i) => d | (c.charCodeAt(0) ^ hex.charCodeAt(i)), 0) === 0);
+}
+
+async function zugangSetzen(env, uid, bis, extra) {
+  const alt = JSON.parse((await env.PAID.get('de:' + uid)) || 'null');
+  const neu = { ...(alt || {}), ...extra, bis: Math.max(bis, alt?.bis || 0), aktualisiert: Math.floor(Date.now() / 1000) };
+  await env.PAID.put('de:' + uid, JSON.stringify(neu));
+}
+
+async function stripe(req, env) {
+  const payload = await req.text();
+  if (!(await stripeOk(payload, req.headers.get('Stripe-Signature'), env.STRIPE_WEBHOOK_SECRET))) return new Response('bad signature', { status: 400 });
+  const ev = JSON.parse(payload), o = ev.data?.object || {};
+  const jetzt = Math.floor(Date.now() / 1000);
+  if (ev.type === 'checkout.session.completed' || ev.type === 'checkout.session.async_payment_succeeded') {
+    const uid = o.client_reference_id, monate = MONATE[o.amount_total];
+    if (uid && monate && o.payment_status === 'paid') {
+      const sub = typeof o.subscription === 'string' ? o.subscription : o.subscription?.id;
+      if (sub) await env.PAID.put('desub:' + sub, uid);
+      await zugangSetzen(env, uid, plusMonate(jetzt, monate) + KULANZ, { sub: sub || null, betrag: o.amount_total, session: o.id });
+    }
+  } else if (ev.type === 'invoice.paid') {
+    const sub = o.subscription || o.parent?.subscription_details?.subscription || o.lines?.data?.[0]?.subscription;
+    const uid = sub && (await env.PAID.get('desub:' + (typeof sub === 'string' ? sub : sub.id)));
+    const ende = Math.max(0, ...(o.lines?.data || []).map((l) => l.period?.end || 0));
+    if (uid && ende) await zugangSetzen(env, uid, ende + KULANZ, { letzteRechnung: o.id });
+  }
+  return new Response('ok');
+}
+
+async function check(req, env) {
+  const auth = req.headers.get('Authorization') || '';
+  let uid = null;
+  try { uid = await firebaseUid(auth.replace(/^Bearer\s+/i, '')); } catch (e) { uid = null; }
+  if (!uid) return json(req, { paid: false, error: 'not signed in' }, 401);
+  const jetzt = Date.now() / 1000;
+  let bis = 0;
+  const de = JSON.parse((await env.PAID.get('de:' + uid)) || 'null');
+  if (de) bis = de.bis || 0;
+  // Fallback: record written by sqlquest-pay for the first checkout
+  const alt = JSON.parse((await env.PAID.get('uid:' + uid)) || 'null');
+  if (alt && MONATE[alt.amount]) bis = Math.max(bis, plusMonate(Math.floor(new Date(alt.at).getTime() / 1000), MONATE[alt.amount]) + KULANZ);
+  return json(req, { paid: bis > jetzt, bis });
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors(req) });
     if (req.method !== 'POST') return new Response('Deutsch Schritt für Schritt – Premium', { status: 200 });
-    if (url.pathname === '/check') {
-      const auth = req.headers.get('Authorization') || '';
-      let uid = null;
-      try { uid = await firebaseUid(auth.replace(/^Bearer\s+/i, '')); } catch (e) { uid = null; }
-      if (!uid) return json(req, { paid: false, error: 'not signed in' }, 401);
-      const raw = await env.PAID.get('uid:' + uid);
-      if (!raw) return json(req, { paid: false });
-      const rec = JSON.parse(raw);
-      const monate = MONATE[rec.amount] || 1;
-      const d = new Date(rec.at); d.setUTCMonth(d.getUTCMonth() + monate);
-      const bis = Math.floor(d.getTime() / 1000);
-      return json(req, { paid: bis > Date.now() / 1000, bis, monate, session: rec.session });
-    }
+    if (url.pathname === '/stripe') return stripe(req, env);
+    if (url.pathname === '/check') return check(req, env);
     return new Response('not found', { status: 404 });
   }
 };
