@@ -87,7 +87,8 @@ def anwenden(lek, texte):
             fehler.append(schl)
     return fehler
 
-def auszug(klar, name, kurz=False):
+def auszug(klar, name, modus=''):
+    kurz = modus in ('kurz', 'mittel')
     lek = json.load(open(os.path.join(klar, name + '.json'), encoding='utf-8'))
     out = []
     lk = lek.get('landeskunde')
@@ -101,7 +102,7 @@ def auszug(klar, name, kurz=False):
         for j, u in enumerate([] if kurz else g.get('uebungen', [])):
             if u.get('erklaerung'): out += [f'@g{i}.u{j}', f"[{u.get('frage') or u.get('text') or ''} | Lösung: {u.get('loesung')}] {u['erklaerung']}"]
             for k, v in (u.get('fehlerHinweise') or {}).items(): out += [f'@g{i}.u{j}.h:{k}', v]
-    if kurz: print('\n'.join(out)); return
+    if modus == 'kurz': print('\n'.join(out)); return
     for i, s in enumerate(lek.get('sprechen', [])):
         out += [f'@sp{i}.titel', s['titel']]
         if s.get('situation'): out += [f'@sp{i}.sit', s['situation']]
@@ -169,6 +170,6 @@ def einbauen(klar, ar, aus):
 
 if __name__ == '__main__':
     befehl = sys.argv[1]
-    if befehl == 'auszug': auszug(sys.argv[2], sys.argv[3], len(sys.argv) > 4 and sys.argv[4] == 'kurz')
+    if befehl == 'auszug': auszug(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else '')
     elif befehl == 'pruefen': sys.exit(0 if pruefen(sys.argv[2], sys.argv[3]) else 1)
     elif befehl == 'einbauen': einbauen(sys.argv[2], sys.argv[3], sys.argv[4])
