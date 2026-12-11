@@ -844,3 +844,20 @@ span.ar-text{line-height:1.9}
 .ar-liste li{margin:.25em 0}
 .merkkasten .ar-text p{margin:.3em 0}
 html[dir=rtl] .uebung-typ{text-transform:none;letter-spacing:0;font-size:.82rem}
+
+/* Logo „Stair words“: drei Stufen (Schwarz/Rot/Gold) + STEP BY STEP als Treppe */
+.logo-bild,.z-logo{position:relative;display:inline-block;flex:none;width:46px;height:28px;background:none!important;box-shadow:none;border-radius:0;color:inherit;text-shadow:none}
+.logo-bild::after,.z-logo::after{display:none}
+.logo-bild i,.z-logo i{position:absolute;width:55%;height:31.5%;border-radius:2px}
+.logo-bild i:nth-child(1),.z-logo i:nth-child(1){left:0;bottom:1.7%;background:currentColor}
+.logo-bild i:nth-child(2),.z-logo i:nth-child(2){left:22.5%;bottom:34.2%;background:#DD0000}
+.logo-bild i:nth-child(3),.z-logo i:nth-child(3){left:45%;bottom:66.7%;background:#FFCE00}
+.z-logo{display:block;width:96px;height:58px;margin:0 auto 6px}
+.logo-text b{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:800;font-size:1.2rem;letter-spacing:-.03em}
+.logo .logo-stufen{display:flex;align-items:flex-end;gap:3px;direction:ltr;margin-top:2px;font-size:.55rem;letter-spacing:.12em;font-weight:800;text-transform:none}
+.logo-stufen span{padding:1px 3px 1px 5px;border-radius:3px;line-height:1.25}
+.logo-stufen span:nth-child(1){background:#111;color:#fff}
+.logo-stufen span:nth-child(2){background:#DD0000;color:#fff;margin-bottom:3px}
+.logo-stufen span:nth-child(3){background:#FFCE00;color:#111;margin-bottom:6px}
+.z-logo i{border-radius:4px}
+.auth-mobil .lp-logo,.auth-mobil .lp-logo b{color:var(--text)!important}

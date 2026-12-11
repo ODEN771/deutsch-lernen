@@ -66,7 +66,7 @@ export async function zertifikat(seite, p) {
   await ladeIndex(); const n = niveauInfo(p.niveau), nt = store.s.niveaus[p.niveau];
   if (!nt?.bestanden) { seite.append(h('div', { class: 'karte-box' }, h('h1', {}, 'Zertifikat'), h('p', {}, `Das Zertifikat bekommst du, wenn du den Niveau-Abschlusstest ${p.niveau} mit mindestens 80 % bestehst.`), h('a', { class: 'btn', href: `#/niveautest/${p.niveau}` }, 'Zum Niveautest'))); return; }
   const datum = new Date(nt.datum || dayKey()).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
-  seite.append(h('div', { class: 'zertifikat', style: { '--nf': n.farbe } }, h('div', { class: 'z-logo', 'aria-hidden': 'true' }, 'D'), h('p', { class: 'z-klein' }, 'Deutsch Schritt für Schritt'), h('h1', {}, 'Zertifikat'),
+  seite.append(h('div', { class: 'zertifikat', style: { '--nf': n.farbe } }, h('div', { class: 'z-logo', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), h('p', { class: 'z-klein' }, 'Deutsch Schritt für Schritt'), h('h1', {}, 'Zertifikat'),
     h('p', {}, 'Hiermit wird bestätigt, dass'), h('p', { class: 'z-name' }, store.s.profile.name || 'Lernende/r'), h('p', {}, 'den Niveau-Abschlusstest'), h('p', { class: 'z-niveau' }, `${n.symbol} Deutsch ${n.id} – ${n.titel}`),
     h('p', {}, `mit ${pct(nt.best)} % erfolgreich bestanden hat.`), h('p', { class: 'z-klein' }, datum), h('p', { class: 'z-klein' }, 'Lernzertifikat dieser Plattform – kein offizielles Sprachzertifikat.')),
   h('div', { class: 'knopfreihe nicht-drucken' }, btn('🖨 Drucken', () => window.print()), h('a', { class: 'btn sek', href: '#/profil' }, 'Namen im Profil ändern')));
