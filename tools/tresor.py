@@ -15,6 +15,7 @@ Den Klartext-Ordner NIE ins Repository legen.
 
 Öffentliche Seite (seit Dezember 2026): zwei Schlüssel statt Passwort.
   FREI_KEY=… SITE_SECRET=… python3 tools/tresor.py veroeffentlichen ../inhalt-klar ../audio-klar freie.json
+    (mit NUR_INHALT=1 bleiben die Aufnahmen unverändert, z. B. wenn sich nur Texte geändert haben)
     - kostenlos (Grundkurs-Module mit "kostenlos": true, index.json, Hörproben): Schlüssel FREI_KEY, steht offen in js/tresor.js
       -> {"tresor": 1, …} bzw. b"DSA1"
     - alles andere: Inhaltsschlüssel = HMAC-SHA256(SITE_SECRET, "inhalt-v1"); nur der Cloudflare-Worker deutsch-pay kennt
@@ -109,6 +110,8 @@ def veroeffentlichen(klar, audio_klar, freie_liste):
     json.dump(frei_liste, open(os.path.join(CONTENT, 'dateien.json'), 'w'))   # vorab im Browser gespeichert
     json.dump(frei_liste + premium_liste, open(os.path.join(CONTENT, 'alle-dateien.json'), 'w'))
     if os.path.exists(INFO): os.remove(INFO)
+    if os.environ.get('NUR_INHALT'):   # nur Texte geändert: Aufnahmen bleiben unverändert (kein riesiger Upload)
+        print(f'{len(frei_liste)} freie Dateien, {len(premium_liste)} Premium-Dateien (Aufnahmen unverändert)'); return
     # Aufnahmen
     freie = set(json.load(open(freie_liste)))
     ziel = os.path.join(CONTENT, 'audio')

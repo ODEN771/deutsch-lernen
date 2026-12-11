@@ -825,3 +825,22 @@ p .ue-klein,li .ue-klein{font-size:.82em}.klein .ue-klein{font-size:.9em}
 html[lang=ar] .ue-klein{font-size:.82em}html[lang=ar] h1 .ue-klein{font-size:.56em}html[lang=ar] h2 .ue-klein{font-size:.7em}
 .logo .ue-klein{display:none}
 .de-ue>.ue-klein{font-size:min(.7em,.8rem)}
+/* Arabisch-geführtes Lernen: arabische Erklärungen mit hervorgehobenen deutschen Begriffen */
+.ar-text{font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,sans-serif;unicode-bidi:isolate;text-align:start}
+div.ar-text p{margin:.45em 0;line-height:1.95;font-size:1.06em}
+span.ar-text{line-height:1.9}
+.de-wort{font-family:var(--sans,system-ui,sans-serif);color:var(--akzent);font-weight:600;unicode-bidi:isolate;white-space:normal}
+.ar-untertitel{color:var(--leise);margin:-6px 0 6px}.ar-untertitel p{margin:0;font-size:1em}
+.ar-hilfe{background:var(--info-bg,var(--akzent-hell));border-radius:12px;padding:8px 14px;margin:10px 0}
+.ar-hilfe-titel{margin:0;font-weight:700;font-size:.92em;color:var(--leise)}
+.ar-hilfe-kurz{color:var(--leise)}
+.de-original-box{margin-top:14px;border-top:1px dashed var(--rand);padding-top:8px}
+.de-original-box>summary{cursor:pointer;color:var(--akzent);font-weight:600;padding:4px 0}
+.de-original{direction:ltr;text-align:left;font-size:.95em}.de-original ul{padding-left:1.2em;padding-right:0}
+.de-label{margin:0 0 4px;font-weight:600}
+.de-klein{display:block;font-size:.86em;color:var(--leise);direction:ltr;text-align:left;margin-top:3px}
+.anleitung-ar{background:var(--gold-hell);border-radius:10px;padding:6px 12px;margin:6px 0 8px}.anleitung-ar p{margin:.2em 0}
+.erkl-ar>p:first-child{margin-bottom:0}
+.ar-liste li{margin:.25em 0}
+.merkkasten .ar-text p{margin:.3em 0}
+html[dir=rtl] .uebung-typ{text-transform:none;letter-spacing:0;font-size:.82rem}

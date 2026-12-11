@@ -1,5 +1,6 @@
 // Übungs-Engine: ein einheitliches Format für alle Bereiche.
 import { h, clear, shuffle, btn, bar, ar, pct } from './ui.js';
+import { AR, arText, arZeile } from './arabisch.js';
 import { checkExercise, punkte, satzWoerter, loesungText } from './check.js';
 import { store } from './storage.js';
 import { themaBild } from './titelbilder.js';
@@ -61,6 +62,8 @@ export function renderExercise(ex) {
   el.append(kopf);
   if (ex.anweisung) el.append(h('p', { class: 'anweisung', lang: ex.deutsch ? 'de' : null }, ex.anweisung));
   if (ex.vorlesen) el.append(h('div', { class: 'knopfreihe' }, btn('🔊 Anhören', () => speak(ex.vorlesen), 'sek'), btn('🐢 Langsam', () => speak(ex.vorlesen, { rate: 0.65 }), 'sek')));
+  // Arabische Anleitung (arabisch-geführtes Lernen): zuerst Arabisch, dann die deutsche Aufgabe
+  if (AR && ex.anleitungAr) el.append(arText(ex.anleitungAr, 'anleitung-ar'));
   const frage = (t) => t && el.append(h('p', { class: 'frage', dir: ex.deutsch === false ? 'auto' : null, lang: ex.deutsch && (t === ex.frage || t === ex.aufgabe) ? 'de' : null }, t, ex.frageAr ? [' ', ar(ex.frageAr, 'gross')] : null));
   let antwort = () => null, sperren = () => {}, zeige = () => {};
   if (ex.dokument) el.append(dokument(ex.dokument));
@@ -162,6 +165,8 @@ export function satzGrafik(ex) {
   return h('div', { class: 'satzgrafik' }, ws.map((w, i) => h('span', { class: 'sg-wort' + (w === ex.verb || (ex.verb2 && w === ex.verb2) ? ' sg-verb' : '') }, h('small', {}, w === ex.verb ? `Verb · Pos. ${i + 1}` : (ex.verb2 && w === ex.verb2 ? 'Verb · Satzende' : `${i + 1}`)), w)));
 }
 
+// arabischer Fehlerhinweis zu einem deutschen Hinweis (gleicher Schlüssel in fehlerHinweise / fehlerHinweiseAr)
+const hinweisAr = (ex, x) => { if (!AR || !ex.fehlerHinweiseAr || typeof x !== 'string') return null; const k = Object.keys(ex.fehlerHinweise || {}).find((k) => ex.fehlerHinweise[k] === x); return k != null ? ex.fehlerHinweiseAr[k] || null : null; };
 export function feedback(ex, r, gegeben) {
   const kopf = { richtig: ['✔', 'Richtig!'], fast: ['≈', 'Fast richtig'], falsch: ['✘', 'Leider falsch'], selbst: ['ℹ', 'Musterlösung + Selbstkontrolle'] }[r.status];
   const box = h('div', { class: 'feedback fb-' + r.status, role: 'status', 'aria-live': 'polite' }, h('h3', {}, h('span', { 'aria-hidden': 'true' }, kopf[0] + ' '), kopf[1]));
@@ -173,10 +178,11 @@ export function feedback(ex, r, gegeben) {
     if (r.muster) box.append(h('p', {}, h('strong', {}, 'Musterlösung: '), h('button', { type: 'button', class: 'chip', 'aria-label': 'Musterlösung anhören', onclick: () => sagMuster(r.muster) }, '🔊')), h('blockquote', { lang: 'de', class: 'muster' }, r.muster));
     if (r.status !== 'richtig' && r.korrekt) box.append(h('p', {}, h('strong', {}, 'Richtige Antwort: '), ex.optionenAr ? ar(r.korrekt) : h('span', { lang: ex.bild ? 'de' : null }, r.korrekt)));
     if (r.status !== 'richtig' && gegeben && typeof gegeben === 'string' && ex.typ !== 'multipleChoice') box.append(h('p', { class: 'klein' }, 'Deine Antwort: ', gegeben));
-    r.hinweise.forEach((x) => box.append(ex.hoertext && x === ex.hoertext ? h('p', { class: 'warum' }, h('strong', {}, 'Du hast gehört: '), h('span', { lang: 'de' }, x)) : h('p', { class: 'warum' }, h('strong', {}, r.status === 'falsch' ? 'Warum falsch? ' : 'Hinweis: '), x)));
+    r.hinweise.forEach((x) => box.append(ex.hoertext && x === ex.hoertext ? h('p', { class: 'warum' }, h('strong', {}, 'Du hast gehört: '), h('span', { lang: 'de' }, x)) : h('p', { class: 'warum' }, h('strong', {}, r.status === 'falsch' ? 'Warum falsch? ' : 'Hinweis: '), hinweisAr(ex, x) ? [arZeile(hinweisAr(ex, x)), h('span', { class: 'de-klein', lang: 'de' }, ' 🇩🇪 ', x)] : x)));
     if (ex.typ === 'satzbau' && ex.verb) box.append(satzGrafik(ex));
   }
-  if (ex.erklaerung) box.append(h('p', {}, h('strong', {}, 'Erklärung: '), ex.sim || ex.deutschErkl ? h('span', { lang: 'de' }, ex.erklaerung) : ex.erklaerung));
+  if (AR && ex.erklaerungAr) box.append(h('div', { class: 'erkl-ar' }, h('p', {}, h('strong', {}, 'Erklärung: ')), arText(ex.erklaerungAr), ex.erklaerung ? h('p', { class: 'de-klein', lang: 'de' }, '🇩🇪 ', ex.erklaerung) : null));
+  else if (ex.erklaerung) box.append(h('p', {}, h('strong', {}, 'Erklärung: '), ex.sim || ex.deutschErkl ? h('span', { lang: 'de' }, ex.erklaerung) : ex.erklaerung));
   if (ex.regel) box.append(h('p', { class: 'regel' }, h('strong', {}, '📐 Regel: '), ex.regel));
   if (ex.wortInfo) box.append(h('p', { class: 'regel' }, h('strong', {}, '📚 Wortschatz: '), ex.wortInfo, ex.wortAr && store.s.profile.hilfssprache ? [' · ', ar(ex.wortAr)] : null));
   return box;

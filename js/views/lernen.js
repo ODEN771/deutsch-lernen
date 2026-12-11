@@ -9,6 +9,7 @@ import { steuerung } from '../steuerung.js';
 import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich, teilQuote } from './kursbuch.js';
 import { lektionBild, themaBild, kulturBild } from '../titelbilder.js';
+import { AR, stufe, arText, arZeile, deutschOriginal } from '../arabisch.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild, dingBild, dingeIn, figurenIn, figurBild, rollenBild } from '../bilder.js';
 
 export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
@@ -83,7 +84,13 @@ export async function lektion(seite, p) {
     st?.test ? h('p', { class: st.test.bestanden ? 'bestanden' : 'offen' }, st.test.bestanden ? `✔ Bestanden – Bestwert ${pct(st.test.best)} %` : `Noch offen – Bestwert ${pct(st.test.best)} %`) : null,
     h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/lektion/${l.id}/test` }, 'Test starten'), h('a', { class: 'btn sek', href: `#/lektion/${l.id}/test?boss=1` }, '🐲 Als Boss-Kampf spielen'))));
   seite.append(h('div', { class: 'karte-box' }, h('h2', {}, '🎮 Spiele zu dieser Lektion'), h('div', { class: 'knopfreihe' }, [['hive', '🍯 Hive'], ['artikel', '🎯 Der, die, das'], ['falling', '🌧 Falling Words'], ['connect', '🔗 Word Connection'], ['stack', '🧱 Word Stack']].map(([k, t]) => h('a', { class: 'btn sek', href: `#/spiel/${k}?s=${l.id}` }, t)))));
-  if (l.landeskunde) seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild((() => { const k = kulturBild(l.id); return k ? { art: 'szene', el: k } : bx.hauptbild(textVon(l.landeskunde.titel, l.landeskunde.text)); })(), [h('h2', {}, `🗺️ Landeskunde: ${l.landeskunde.titel}`), h('p', {}, l.landeskunde.text)])));
+  if (l.landeskunde) {
+    const lk = l.landeskunde, mitAr = AR && lk.textAr, de = h('p', { lang: 'de' }, lk.text);
+    const inhaltLk = !mitAr ? [h('h2', {}, `🗺️ Landeskunde: ${lk.titel}`), h('p', {}, lk.text)]
+      : [h('h2', {}, `🗺️ Landeskunde: ${lk.titel}`), lk.titelAr ? arText(lk.titelAr, 'ar-untertitel') : null,
+        ...(stufe(l.niveau) >= 4 ? [de, h('div', { class: 'ar-hilfe' }, arText(lk.textAr))] : [arText(lk.textAr), deutschOriginal(de, l.niveau, '🇩🇪 النص بالألمانية – Auf Deutsch')])];
+    seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild((() => { const k = kulturBild(l.id); return k ? { art: 'szene', el: k } : bx.hauptbild(textVon(lk.titel, lk.text)); })(), inhaltLk)));
+  }
 }
 function inhaltInfo(l, b) {
   return { grammatik: `${l.grammatik.length} Themen`, wortschatz: `${l.wortschatz.length} Wörter`, sprechen: `${l.sprechen.length} Aufgaben`, schreiben: `${l.schreiben.length} Aufgaben`, lesen: `${l.lesen.length} Text(e)`, hoeren: `${l.hoeren.length} Hörtext(e)` }[b];
@@ -107,6 +114,9 @@ export async function lektionBereich(seite, p) {
   neu();
   return () => { stopSpeak(); };
 }
+// Situation einer Aufgabe: in der arabischen Version Arabisch zuerst, das Deutsche klein darunter (ab B2 umgekehrt)
+const situation = (t, n) => !t.situation ? [] : !(AR && t.situationAr) ? [h('p', {}, t.situation)]
+  : stufe(n) >= 4 ? [h('p', { lang: 'de' }, t.situation), arText(t.situationAr, 'ar-hilfe-kurz')] : [arText(t.situationAr), h('p', { class: 'de-klein', lang: 'de' }, t.situation)];
 const erledigt = (l, b, teil) => { const q = store.teil(l.id, b, teil); return q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null; };
 const ttsKnopf = (text, rolle) => h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${text}`, onclick: () => speak(text, { rolle }) }, '🔊');
 // Übungen mit Bildern (aus l.bildwelt): eine Karte je Bereich mit allen Übungsarten
@@ -123,22 +133,37 @@ function bildKarte(inhalt, l, b, zurueck, bx) {
 }
 function starte(inhalt, opts) { const lauf = h('div', {}); clear(inhalt).append(lauf); runExercises(lauf, opts); }
 
-export function grammatikKarte(g, bx = bildKontext(g.thema), i = 0) {
+export function grammatikKarte(g, bx = bildKontext(g.thema), i = 0, niveau = 'A1') {
   const bild = bx.hauptbild(textVon(g.thema, g.beispiele));
-  const box = h('article', { class: 'karte-box grammatik' }, mitBild(bild, [h('h2', {}, g.thema), h('p', {}, g.erklaerung)], i % 2 ? 'links' : 'rechts'));
-  if (g.regeln?.length) box.append(h('h3', {}, 'Regeln'), h('ul', {}, g.regeln.map((r) => h('li', {}, r))));
+  const a = AR ? g.ar || {} : {}, st = stufe(niveau), arZuerst = AR && a.erklaerung && st <= 3;
+  // Kopf und Erklärung: A1–B1 Arabisch zuerst, B2–C1 Deutsch zuerst mit arabischer Hilfe
+  const kopf = [h('h2', {}, a.thema ? h('span', { lang: 'de' }, g.thema) : g.thema), a.thema ? arText(a.thema, 'ar-untertitel') : null];
+  const erkl = !a.erklaerung ? [h('p', {}, g.erklaerung)]
+    : arZuerst ? [arText(a.erklaerung)] : [h('p', { lang: 'de' }, g.erklaerung), h('div', { class: 'ar-hilfe' }, h('p', { class: 'ar-hilfe-titel' }, '🔎 توضيح بالعربية'), arText(a.erklaerung))];
+  const box = h('article', { class: 'karte-box grammatik' + (AR && a.erklaerung ? ' mit-ar' : '') }, mitBild(bild, [...kopf, ...erkl], i % 2 ? 'links' : 'rechts'));
+  const deListe = (xs) => h('ul', { lang: 'de' }, xs.map((r) => h('li', {}, r)));
+  if (g.regeln?.length) {
+    if (a.regeln?.length) box.append(h('h3', {}, 'Regeln'), h('ul', { class: 'ar-liste' }, a.regeln.map((r) => h('li', {}, arZeile(r)))));
+    else box.append(h('h3', {}, 'Regeln'), h('ul', {}, g.regeln.map((r) => h('li', {}, r))));
+  }
   (g.struktur || []).forEach((s) => box.append(h('figure', { class: 'struktur' }, h('figcaption', {}, s.titel), h('div', { class: 'satzgrafik' }, s.felder.map((f) => h('span', { class: 'sg-wort' + (f.verb ? ' sg-verb' : '') }, h('small', {}, f.label), f.text))))));
   if (g.tabelle) box.append(h('div', { class: 'tabelle-rahmen' }, h('table', {}, h('thead', {}, h('tr', {}, g.tabelle.kopf.map((k) => h('th', { scope: 'col' }, k)))), h('tbody', {}, g.tabelle.zeilen.map((z) => h('tr', {}, z.map((c, i) => h(i ? 'td' : 'th', i ? {} : { scope: 'row' }, c))))))));
   if (g.beispiele?.length) box.append(h('h3', {}, 'Beispiele'), h('ul', { class: 'beispiele' }, g.beispiele.map((x) => h('li', {}, ttsKnopf(x.de), ' ', h('span', { lang: 'de' }, x.de), x.ar && store.s.profile.hilfssprache ? [' ', ar(x.ar)] : null))));
-  if (g.typischeFehler?.length) box.append(h('h3', {}, '⚠ Typische Fehler (besonders für Arabischsprachige)'), h('ul', { class: 'fehler-typisch' }, g.typischeFehler.map((f) => h('li', {}, h('span', { class: 'falsch' }, '✘ ' + f.falsch), ' → ', h('span', { class: 'richtig' }, '✔ ' + f.richtig), f.hinweis ? h('div', { class: 'klein' }, f.hinweis) : null))));
-  if (g.merkkasten) box.append(h('div', { class: 'merkkasten' }, h('strong', {}, '💡 Merke: '), g.merkkasten));
+  if (g.typischeFehler?.length) box.append(h('h3', {}, '⚠ Typische Fehler (besonders für Arabischsprachige)'), h('ul', { class: 'fehler-typisch' }, g.typischeFehler.map((f) => h('li', {}, h('span', { class: 'falsch', lang: AR ? 'de' : null }, '✘ ' + f.falsch), ' → ', h('span', { class: 'richtig', lang: AR ? 'de' : null }, '✔ ' + f.richtig),
+    AR && f.hinweisAr ? h('div', { class: 'klein' }, arZeile(f.hinweisAr), st >= 3 && f.hinweis ? h('div', { class: 'de-klein', lang: 'de' }, f.hinweis) : null) : f.hinweis ? h('div', { class: 'klein' }, f.hinweis) : null))));
+  if (g.merkkasten) {
+    if (a.merkkasten) box.append(h('div', { class: 'merkkasten' }, h('strong', {}, '💡 ', h('span', { lang: 'de' }, 'Merke!'), ' – تذكّر: '), arText(a.merkkasten), st >= 3 ? h('p', { class: 'de-klein', lang: 'de' }, g.merkkasten) : null));
+    else box.append(h('div', { class: 'merkkasten' }, h('strong', {}, '💡 Merke: '), g.merkkasten));
+  }
+  // Deutscher Originaltext: A1–B1 (wenn Arabisch zuerst kam) als eigener Block, damit nichts verloren geht
+  if (arZuerst) box.append(deutschOriginal([h('p', {}, g.erklaerung), a.regeln?.length ? deListe(g.regeln) : null, a.merkkasten && st <= 2 ? h('p', {}, h('strong', {}, 'Merke: '), g.merkkasten) : null], niveau));
   return box;
 }
 
 const BLOECKE = {
   grammatik(inhalt, l, zurueck, neu, bx) {
     l.grammatik.forEach((g, i) => {
-      const box = grammatikKarte(g, bx, i);
+      const box = grammatikKarte(g, bx, i, l.niveau);
       box.append(h('div', { class: 'knopfreihe' }, btn(`Übungen starten (${g.uebungen.length})`, () => starte(inhalt, { titel: g.thema, uebungen: g.uebungen, zurueck, onFertig: (e) => store.setTeil(l.id, 'grammatik', g.id, e.quote, l.grammatik.length) })), erledigt(l, 'grammatik', g.id)));
       inhalt.append(box);
     });
@@ -162,7 +187,7 @@ const BLOECKE = {
   sprechen(inhalt, l, zurueck, neu, bx) {
     const fertig = (t) => { store.setTeil(l.id, 'sprechen', t.id, 1, l.sprechen.length); store.addXP(10); toast('Gut gemacht! Aufgabe als erledigt markiert.'); neu(); };
     l.sprechen.forEach((t) => {
-      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation, t.zeilen, t.figur)), [h('h2', {}, t.titel, erledigt(l, 'sprechen', t.id)), t.situation ? h('p', {}, t.situation) : null]));
+      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation, t.zeilen, t.figur)), [h('h2', {}, AR && t.titelAr ? h('span', { lang: 'de' }, t.titel) : t.titel, erledigt(l, 'sprechen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null, ...situation(t, l.niveau)]));
       if (t.typ === 'dialog') {
         resetRollen();
         box.append(h('div', { class: 'knopfreihe' }, ...(() => { const st = steuerung(); return [btn('▶ Ganzen Dialog hören', async () => { st.an(); await speakDialog(t.zeilen); st.aus(); }), st.el]; })()),
@@ -186,7 +211,7 @@ const BLOECKE = {
       h('div', { class: 'knopfreihe' }, btn('Schreiben üben', () => starte(inhalt, { titel: `Schreiben Lektion ${l.nummer}`, uebungen: l.schreiben, zurueck, onFertig: (e) => store.setTeil(l.id, 'schreiben', 'alle', e.quote, 1) })), erledigt(l, 'schreiben', 'alle'))));
   },
   lesen(inhalt, l, zurueck, neu, bx) {
-    l.lesen.forEach((t, i) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)),
+    l.lesen.forEach((t, i) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null,
       mitBild(bx.hauptbild(textVon(t.titel, t.text), { bevorzugt: 'szene' }), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t, { figuren: true })], i % 2 ? 'links' : 'rechts'),
       bx.woerter(t.text, 6),
       h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
@@ -206,7 +231,7 @@ const BLOECKE = {
       const player = hoerPlayer(t);
       const aufgaben = h('div', {});
       // Bild nur aus Titel und Situation (der Hörtext selbst bleibt ein Hörtext)
-      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation), { bevorzugt: 'szene' }), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), t.situation ? h('p', {}, t.situation) : null, player], i % 2 ? 'links' : 'rechts'),
+      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation), { bevorzugt: 'szene' }), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), ...situation(t, l.niveau), player], i % 2 ? 'links' : 'rechts'),
         h('div', { class: 'knopfreihe' }, btn(`Aufgaben starten (${t.aufgaben.length})`, (e) => { e.currentTarget.remove(); runExercises(aufgaben, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (r) => { versucht = true; store.setTeil(l.id, 'hoeren', t.id, r.quote, l.hoeren.length); } }); }), tKnopf),
         h('p', { class: 'klein' }, 'Das Transkript ist erst nach deinem Versuch gedacht.'), skript, aufgaben);
       inhalt.append(box);
