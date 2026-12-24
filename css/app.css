@@ -889,3 +889,35 @@ html[lang=ar] ul.ar-liste{direction:rtl;padding-left:0;padding-right:1.4em}
 .rb-pruef{display:flex;gap:9px;align-items:center;text-align:start;font-weight:600}.rb-pruef span{flex:none;width:24px;height:24px;display:grid;place-items:center;border-radius:7px;background:var(--akzent);color:var(--akzent-text)}
 .rb-ort svg{display:block;margin:4px auto}.rb-haus{fill:var(--flaeche);stroke:var(--akzent);stroke-width:3;stroke-linejoin:round}.rb-ball{fill:var(--gold)}.rb-weg{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:900px){.text-bild.tb-regel,.text-bild.tb-links.tb-regel{grid-template-columns:1fr}.text-bild.tb-regel>.bild{order:1;position:static;width:min(320px,100%);margin:0 auto}}
+
+/* ---- Fotos (js/fotos.js) ---- */
+.foto img{object-fit:cover}.foto-lektion img,.foto-bereich img,.foto-spiel img{aspect-ratio:3/2}.foto-niveau img{aspect-ratio:16/9}.foto-kultur img{aspect-ratio:3/2}
+.kachel.mit-bild{overflow:hidden;padding-top:0}
+.kachel.mit-bild>.foto-werkzeug.kachel-bild img{aspect-ratio:4/3;object-fit:cover}
+.symbol-flaeche{display:grid;place-items:center;aspect-ratio:16/9;font-size:3rem;background:linear-gradient(135deg,var(--akzent-hell),var(--gold-hell))}
+.band-kopf{margin:4px 0 20px}.band-kopf .bild-banner{margin:0 0 14px}.band-kopf .bild-banner img{width:100%;height:auto;aspect-ratio:1600/520;object-position:center 60%}.band-kopf h1{margin:0}
+.werkzeug-kopf{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:24px;align-items:center;margin:4px 0 16px}.werkzeug-kopf h1{margin-top:0}
+.werkzeug-kopf .foto{margin:0}.werkzeug-kopf .foto img{width:100%;height:auto;border-radius:22px}
+.mit-motiv{position:relative;padding-right:180px;min-height:164px}.mit-motiv>.foto{position:absolute;right:18px;top:18px;width:136px;margin:0}.mit-motiv>.foto img{width:100%;height:auto;border-radius:16px}
+.story-karte .text-bild{align-items:center}.story-karte h2{margin-top:0}
+.kultur-karte .nummer{margin:0;font-size:.78rem;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.06em}.kultur-karte h2{margin-top:.1em}
+.regel-kachel{display:flex;flex-direction:column}.regel-kachel .rb{margin:6px 0 14px}.regel-kachel .knopfreihe{margin-top:auto}
+.held.held-foto{min-height:380px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,var(--held-3) 0%,color-mix(in srgb,var(--held-3) 88%,transparent) 38%,transparent 72%),url(../bilder/fotos/banner/home.webp) right center/cover;background-color:var(--held-3)}
+.lp-motiv{margin:0 0 16px}.lp-motiv img{width:112px;height:112px;border-radius:20px}
+.lp-niveau{margin:-20px -18px 14px;overflow:hidden;border-radius:14px 14px 0 0}.lp-niveau img{width:100%;height:auto;border-radius:0;box-shadow:none}
+.lp-schritt .foto{margin:0 0 18px}.lp-schritt .foto img{width:100%;height:auto;aspect-ratio:4/3;border-radius:18px}
+.auth-bild.auth-foto{background-image:linear-gradient(180deg,color-mix(in srgb,var(--h3) 72%,transparent) 0%,color-mix(in srgb,var(--h3) 30%,transparent) 40%,color-mix(in srgb,var(--h3) 90%,transparent) 100%),url(../bilder/fotos/auth/registrieren.webp);background-size:cover;background-position:center}
+@media(max-width:760px){
+  .held.held-foto{min-height:0;background:linear-gradient(180deg,color-mix(in srgb,var(--held-3) 94%,transparent) 0%,color-mix(in srgb,var(--held-3) 80%,transparent) 100%),url(../bilder/fotos/banner/home-k.webp) right center/cover;background-color:var(--held-3)}
+  .werkzeug-kopf{grid-template-columns:minmax(0,1fr) 96px;gap:14px}.werkzeug-kopf .foto img{border-radius:16px}
+  .mit-motiv{padding-right:16px;min-height:0}.mit-motiv>.foto{position:static;width:96px;margin:0 0 10px}
+  .band-kopf .bild-banner img{aspect-ratio:16/9;object-position:center}
+}
+.foto.foto-werkzeug img,.foto.foto-merkmal img,.kachel.mit-bild>.foto-werkzeug.kachel-bild img{aspect-ratio:1}
+.kachel.mit-bild>.foto-werkzeug.kachel-bild img{aspect-ratio:5/4}
+@media(max-width:560px){
+  .klein-gitter:has(>.mit-bild),.bereich-gitter{grid-template-columns:1fr 1fr;gap:10px}
+  .klein-gitter>.kachel.mit-bild,.bereich-gitter>.kachel.mit-bild{padding:0 12px 12px}.klein-gitter>.kachel.mit-bild>.kachel-bild,.bereich-gitter>.kachel.mit-bild>.kachel-bild{margin:0 -12px 10px;width:calc(100% + 24px)}
+  .klein-gitter>.kachel.mit-bild h3,.bereich-gitter>.kachel.mit-bild h3{font-size:1rem;overflow-wrap:anywhere;hyphens:auto}
+}
+.lp-weg{align-items:start}

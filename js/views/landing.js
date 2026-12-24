@@ -2,6 +2,7 @@
 import { h, clear, toast, ar } from '../ui.js';
 import { ladeIndex } from '../content.js';
 import { auth, AuthFehler, staerke } from '../auth.js';
+import { foto } from '../fotos.js';
 
 const logo = (href = '#/') => h('a', { class: 'logo lp-logo', href }, h('span', { class: 'logo-bild', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), h('span', { class: 'logo-text' }, h('b', {}, 'Deutsch'), h('small', { class: 'logo-stufen' }, h('span', {}, 'STEP'), h('span', {}, 'BY'), h('span', {}, 'STEP'))));
 const MUSTER = '<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"><g stroke-opacity=".10"><circle cx="430" cy="150" r="260"/><circle cx="430" cy="150" r="190"/><circle cx="430" cy="150" r="120"/><circle cx="430" cy="150" r="56"/></g><g stroke-opacity=".5" stroke-width="1.4"><path d="M0 560h110v-70h110v-70h110v-70h110v-70h160"/></g><g class="lp-gold" stroke-width="2.6" stroke-linecap="round"><path d="M30 540c60-4 62-66 132-70s62-66 118-70 62-66 116-70 70-58 128-68"/></g></svg>';
@@ -22,12 +23,12 @@ export async function landing(seite) {
   const lektionen = idx.niveaus.reduce((a, n) => a + n.lektionen.filter((l) => l.datei).length, 0);
   const zu = (id) => () => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
   const FUNKTIONEN = [
-    ['🧩', 'Sechs Blöcke pro Lektion', 'Grammatik, Wortschatz, Lesen, Hören, Schreiben und Sprechen – jede Lektion trainiert alle Fertigkeiten und endet mit einem Abschlusstest.'],
-    ['💯', 'Antwort sofort geprüft', 'Neun Übungstypen mit direkter Rückmeldung und einer Erklärung, warum eine Antwort richtig oder falsch ist.'],
-    ['🗣', 'Arabisch als Hilfssprache', 'Bedeutungen, Erklärungen und typische Stolpersteine auf Arabisch – zuschaltbar, wenn du sie brauchst.'],
-    ['🗂️', 'Wiederholen mit System', 'Der Karteikasten zeigt dir jeden Tag genau die Wörter, die du gerade zu vergessen beginnst.'],
-    ['🎮', 'Fünf Lernspiele', 'Artikel, Wortschatz und Rechtschreibung spielerisch festigen – in kurzen Runden zwischendurch.'],
-    ['📈', 'Fortschritt im Blick', 'Lernserie, Punkte, Abzeichen und ein Fehlerheft, das deine Schwächen gezielt wieder vorlegt.'],
+    ['bloecke', 'Sechs Blöcke pro Lektion', 'Grammatik, Wortschatz, Lesen, Hören, Schreiben und Sprechen – jede Lektion trainiert alle Fertigkeiten und endet mit einem Abschlusstest.'],
+    ['kontrolle', 'Antwort sofort geprüft', 'Neun Übungstypen mit direkter Rückmeldung und einer Erklärung, warum eine Antwort richtig oder falsch ist.'],
+    ['arabisch', 'Arabisch als Hilfssprache', 'Bedeutungen, Erklärungen und typische Stolpersteine auf Arabisch – zuschaltbar, wenn du sie brauchst.'],
+    ['karteikasten', 'Wiederholen mit System', 'Der Karteikasten zeigt dir jeden Tag genau die Wörter, die du gerade zu vergessen beginnst.'],
+    ['spiele', 'Acht Lernspiele', 'Artikel, Wortschatz und Rechtschreibung spielerisch festigen – in kurzen Runden zwischendurch.'],
+    ['fortschritt', 'Fortschritt im Blick', 'Lernserie, Punkte, Abzeichen und ein Fehlerheft, das deine Schwächen gezielt wieder vorlegt.'],
   ];
   seite.classList.add('lp');
   seite.append(
@@ -46,9 +47,9 @@ export async function landing(seite) {
           h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: '#/registrieren' }, 'Jetzt starten'), h('a', { class: 'btn sek gross', href: '#/anmelden' }, 'Ich habe ein Konto')),
           h('p', { class: 'lp-klein' }, 'Läuft im Browser · auch offline · auf Handy und Computer')),
         vorschau())),
-    h('section', { class: 'lp-zahlen', 'aria-label': 'Die Plattform in Zahlen' }, [[String(lektionen), 'Lektionen'], ['5', 'Niveaus A1–C1'], ['5.000+', 'Wörter mit Beispielsatz'], ['9', 'Übungstypen'], ['5', 'Lernspiele']].map(([z, t]) => h('div', {}, h('strong', {}, z), h('span', {}, t)))),
+    h('section', { class: 'lp-zahlen', 'aria-label': 'Die Plattform in Zahlen' }, [[String(lektionen), 'Lektionen'], ['5', 'Niveaus A1–C1'], ['5.000+', 'Wörter mit Beispielsatz'], ['9', 'Übungstypen'], ['8', 'Lernspiele']].map(([z, t]) => h('div', {}, h('strong', {}, z), h('span', {}, t)))),
     h('section', { class: 'lp-abschnitt', id: 'lp-funktionen' }, h('p', { class: 'lp-zeile' }, 'Funktionen'), h('h2', {}, 'Alles, was du zum Lernen brauchst – an einem Ort'),
-      h('div', { class: 'lp-gitter' }, FUNKTIONEN.map(([i, t, x]) => h('article', { class: 'lp-merkmal' }, h('span', { class: 'lp-symbol', 'aria-hidden': 'true' }, i), h('h3', {}, t), h('p', {}, x))))),
+      h('div', { class: 'lp-gitter' }, FUNKTIONEN.map(([i, t, x]) => h('article', { class: 'lp-merkmal' }, foto('merkmal', i, 'neben', 'lp-motiv'), h('h3', {}, t), h('p', {}, x))))),
     h('section', { class: 'lp-abschnitt lp-duo' },
       h('figure', { class: 'lp-foto' }, h('img', { src: 'bilder/altstadt.jpg', width: 1168, height: 880, loading: 'lazy', alt: 'Illustration: Ein junger Mann mit Rucksack steht auf einem herbstlichen Altstadtplatz und schaut auf Giebelhäuser, einen Kirchturm und eine Straßenbahn.' })),
       h('div', {}, h('p', { class: 'lp-zeile' }, 'Die Geschichte'), h('h2', {}, 'Du lernst nicht allein – du begleitest Karim'),
@@ -61,9 +62,9 @@ export async function landing(seite) {
         h('ul', { class: 'lp-liste' }, ['Hörtexte und Wörter zum Anhören, im Tempo deiner Wahl', 'Schreibaufgaben mit Musterlösung zum Vergleichen', 'Funktioniert auch ohne Internet, sobald die Seite einmal geladen ist'].map((x) => h('li', {}, x))))),
     h('section', { class: 'lp-abschnitt lp-ton', id: 'lp-niveaus' }, h('p', { class: 'lp-zeile' }, 'Der Weg'), h('h2', {}, 'Fünf Niveaus, ein roter Faden'),
       h('p', { class: 'lp-einleitung' }, 'Du begleitest Karim von den ersten Wörtern bis zur C1-Prüfung. Jede Lektion baut auf der vorherigen auf.'),
-      h('ol', { class: 'lp-weg' }, idx.niveaus.map((n) => h('li', { style: { '--nf': n.farbe } }, h('span', { class: 'lp-stufe' }, n.id), h('h3', {}, n.titel), h('p', {}, n.beschreibung), h('p', { class: 'lp-klein' }, `${n.lektionen.filter((l) => l.datei).length} Lektionen`))))),
+      h('ol', { class: 'lp-weg' }, idx.niveaus.map((n) => h('li', { style: { '--nf': n.farbe } }, foto('niveau', n.id.toLowerCase(), 'neben', 'lp-niveau'), h('span', { class: 'lp-stufe' }, n.id), h('h3', {}, n.titel), h('p', {}, n.beschreibung), h('p', { class: 'lp-klein' }, `${n.lektionen.filter((l) => l.datei).length} Lektionen`))))),
     h('section', { class: 'lp-abschnitt', id: 'lp-ablauf' }, h('p', { class: 'lp-zeile' }, 'So geht’s'), h('h2', {}, 'In drei Schritten loslegen'),
-      h('div', { class: 'lp-schritte' }, [['1', 'Konto erstellen', 'Name, E-Mail-Adresse, Passwort – in einer Minute erledigt.'], ['2', 'Niveau finden', 'Der Einstufungstest zeigt dir, bei welcher Lektion du am besten einsteigst.'], ['3', 'Täglich zehn Minuten', 'Setz dir ein Tagesziel. Die Startseite zeigt dir fällige Wörter und deine nächste Lektion.']].map(([n, t, x]) => h('div', { class: 'lp-schritt' }, h('span', { class: 'lp-nr', 'aria-hidden': 'true' }, n), h('h3', {}, t), h('p', {}, x))))),
+      h('div', { class: 'lp-schritte' }, [['1', 'Konto erstellen', 'Name, E-Mail-Adresse, Passwort – in einer Minute erledigt.'], ['2', 'Niveau finden', 'Der Einstufungstest zeigt dir, bei welcher Lektion du am besten einsteigst.'], ['3', 'Täglich zehn Minuten', 'Setz dir ein Tagesziel. Die Startseite zeigt dir fällige Wörter und deine nächste Lektion.']].map(([n, t, x]) => h('div', { class: 'lp-schritt' }, foto('schritt', n, 'neben'), h('span', { class: 'lp-nr', 'aria-hidden': 'true' }, n), h('h3', {}, t), h('p', {}, x))))),
     h('section', { class: 'lp-schluss' }, h('div', { class: 'lp-muster', 'aria-hidden': 'true', html: MUSTER }), h('h2', {}, 'Dein nächster Satz auf Deutsch beginnt heute.'), h('p', {}, ar('ابدأ اليوم – عشر دقائق تكفي.')),
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn gross', href: '#/registrieren' }, 'Konto erstellen'), h('a', { class: 'btn sek gross', href: '#/anmelden' }, 'Anmelden'))),
     h('footer', { class: 'lp-fuss' }, logo(), h('p', {}, 'Mit Konto wird dein Lernstand sicher online gespeichert. Ohne Konto bleibt er nur auf diesem Gerät.'), h('button', { type: 'button', class: 'lp-text', onclick: () => { auth.alsGast(); location.hash = '#/'; } }, 'Ohne Konto ausprobieren')));
@@ -84,7 +85,7 @@ function feld(id, label, attrs, hinweis) {
 function rahmen(seite, titel, unter, inhalt) {
   seite.classList.add('auth');
   seite.append(
-    h('aside', { class: 'auth-bild' }, h('div', { class: 'lp-muster', 'aria-hidden': 'true', html: MUSTER }), logo(),
+    h('aside', { class: 'auth-bild' + (location.hash.startsWith('#/registrieren') ? ' auth-foto' : '') }, h('div', { class: 'lp-muster', 'aria-hidden': 'true', html: MUSTER }), logo(),
       h('blockquote', {}, h('p', {}, '„Mit jeder neu gelernten Sprache erwirbst du eine neue Seele.“'), h('footer', {}, 'Sprichwort')),
       h('ul', {}, ['Eigener Lernstand für jedes Konto', 'Fortschritt, Lernserie und Fehlerheft bleiben erhalten', 'Von A1 bis C1 in einer durchgehenden Geschichte'].map((x) => h('li', {}, x)))),
     h('div', { class: 'auth-seite' }, h('div', { class: 'auth-mobil' }, logo()), h('div', { class: 'auth-karte' }, h('h1', {}, titel), h('p', { class: 'auth-unter' }, unter), inhalt),

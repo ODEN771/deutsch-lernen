@@ -7,13 +7,15 @@ import { vokabelUebungen, grammatikUebungen, nachStufe, nomen } from '../gen.js'
 import { niveauTabs, fehlt, vokabelKarte } from './lernen.js';
 import { bildKontext, szeneBild, textVon } from '../bilder.js';
 import { seitenKopf, lektionBild } from '../titelbilder.js';
+import { foto } from '../fotos.js';
+import { regelBild } from '../regelbild.js';
 
 const STUFEN = [[1, 'Leicht'], [2, 'Mittel'], [3, 'Schwer']];
 export async function bereich(seite, p, q) {
   const b = p.bereich; if (!BEREICHE[b]) { seite.append(h('p', {}, 'Diesen Bereich gibt es nicht.')); return; }
   const niveau = q.n || store.s.profile.niveau || 'A1';
   const ls = await ladeNiveau(niveau);
-  seite.append(seitenKopf(b, h('h1', {}, `${BEREICHE[b][1]} ${niveau} – ${BEREICHE[b][0]}training`), h('p', {}, `Hier trainierst du ${BEREICHE[b][0]} mit den Inhalten aller Lektionen von ${niveau}.`)), await niveauTabs(niveau, (x) => `#/bereich/${b}?n=${x}`));
+  seite.append(seitenKopf(foto('bereich', b, 'banner', 'sk-bild'), h('h1', {}, `${BEREICHE[b][1]} ${niveau} – ${BEREICHE[b][0]}training`), h('p', {}, `Hier trainierst du ${BEREICHE[b][0]} mit den Inhalten aller Lektionen von ${niveau}.`)), await niveauTabs(niveau, (x) => `#/bereich/${b}?n=${x}`));
   if (!ls.length) { seite.append(fehlt(`Für ${niveau} gibt es noch kein Material. Das Training entsteht automatisch, sobald Lektionen da sind.`)); return; }
   const inhalt = h('div', {}); seite.append(inhalt);
   const zurueck = `#/bereich/${b}?n=${niveau}`, bx = bildKontext(niveau + b);
@@ -25,7 +27,7 @@ export async function bereich(seite, p, q) {
     const alle = grammatikUebungen(ls);
     inhalt.append(h('div', { class: 'karte-box' }, h('h2', {}, 'Gemischtes Grammatiktraining'), h('p', {}, `${alle.length} Übungen aus ${ls.length} Lektionen. Wähle eine Schwierigkeit:`), stufenWahl(),
       h('div', { class: 'knopfreihe' }, btn('12 gemischte Aufgaben', () => starte(`${niveau} – Grammatiktraining`, sample(nachStufe(alle, stufe), 12))), btn('Wiederholung früherer Lektionen', () => starte(`${niveau} – Wiederholung`, sample(nachStufe(grammatikUebungen(ls.slice(0, Math.max(1, ls.length - 1))), stufe), 12)), 'sek'))),
-      h('h2', {}, 'Alle Grammatikthemen'), h('div', { class: 'gitter' }, ls.flatMap((l) => l.grammatik.map((g) => h('div', { class: 'kachel mit-bild' }, kachelBild(bx, textVon(g.thema, g.beispiele)), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, g.thema),
+      h('h2', {}, 'Alle Grammatikthemen'), h('div', { class: 'gitter' }, ls.flatMap((l) => l.grammatik.map((g) => h('div', { class: 'kachel regel-kachel' }, h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, g.thema), regelBild(g.skizze)?.el || null,
         h('div', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: `#/lektion/${l.id}/grammatik` }, 'Erklärung'), btn(`Üben (${g.uebungen.length})`, () => starte(g.thema, shuffle(g.uebungen)))))))));
   } else if (b === 'wortschatz') {
     const ws = ls.flatMap((l) => l.wortschatz), themen = [...new Set(ws.map((w) => w.thema).filter(Boolean))];

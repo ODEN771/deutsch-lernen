@@ -3,6 +3,7 @@
 // Bildbeschreibungen: [Deutsch, Arabisch, Englisch]
 import { h } from './ui.js';
 import { sprache } from './i18n.js';
+import { foto, hatFoto } from './fotos.js';
 
 export const LEKTION_ALT = {
   'a1-l01': ['Karim und Lena begrüßen sich im Flur der Sprachschule.', 'كريم ولينا يتبادلان التحية في ممر مدرسة اللغة.', 'Karim and Lena greet each other in the language school corridor.'],
@@ -224,11 +225,13 @@ function bild(ordner, id, alt, art, cls) {
   return h('figure', { class: `bild bild-szene titelbild ${art === 'banner' ? 'bild-banner ' : ''}${cls}` }, img);
 }
 // Titelbild einer Lektion; null, wenn es (noch) keines gibt – dann nimmt die Seite ein Szenenbild
-export const lektionBild = (id, art = 'kachel', cls = '') => (hatLektion(id) ? bild('lektionen', id, altVon(LEKTION_ALT[id]), art, art === 'kachel' ? 'kachel-bild ' + cls : cls) : null);
+export const lektionBild = (id, art = 'kachel', cls = '') => (hatFoto('lektion', id) ? foto('lektion', id, art, cls) : geschichteBild(id, art, cls));
+// Bild mit Karim, Lena und Mia zur Geschichte der Lektion
+export const geschichteBild = (id, art = 'neben', cls = '') => (hatLektion(id) ? bild('lektionen', id, altVon(LEKTION_ALT[id]), art, art === 'kachel' ? 'kachel-bild ' + cls : cls) : null);
 export const themaBild = (id, art = 'kachel', cls = '') => (id in THEMA_ALT ? bild('themen', id, altVon(THEMA_ALT[id]), art, art === 'kachel' ? 'kachel-bild ' + cls : cls) : null);
 export const hatThema = (id) => id in THEMA_ALT;
 // Seitenkopf mit Bild: Text links, Titelbild rechts (auf dem Handy: Bild oben)
-export const seitenKopf = (thema, ...inhalt) => h('header', { class: 'seiten-kopf' }, h('div', { class: 'sk-text' }, inhalt), themaBild(thema, 'banner', 'sk-bild'));
+export const seitenKopf = (thema, ...inhalt) => h('header', { class: 'seiten-kopf' }, h('div', { class: 'sk-text' }, inhalt), typeof thema === 'string' ? themaBild(thema, 'banner', 'sk-bild') : thema);
 // Bild eines Lektionsteils (Kursbuch A · B · C) und einer Prüfungssimulation
 export const teilBild = (lektion, teil, art = 'kachel', cls = '') => themaBild(`t-${lektion}-${String(teil).toLowerCase()}`, art, cls);
 // Zweites Bild einer Lektion: die Szene zur Landeskunde

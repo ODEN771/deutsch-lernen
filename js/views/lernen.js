@@ -8,7 +8,8 @@ import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio
 import { steuerung } from '../steuerung.js';
 import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich, teilQuote } from './kursbuch.js';
-import { lektionBild, themaBild, kulturBild } from '../titelbilder.js';
+import { lektionBild, geschichteBild, kulturBild } from '../titelbilder.js';
+import { foto, bandKopf, KULTUR } from '../fotos.js';
 import { AR, stufe, arText, arZeile, deutschOriginal } from '../arabisch.js';
 import { regelBild } from '../regelbild.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild, dingBild, dingeIn, figurenIn, figurBild, rollenBild } from '../bilder.js';
@@ -20,7 +21,7 @@ export const fehlt = (text) => h('div', { class: 'karte-box todo' }, h('strong',
 
 export async function lernen(seite, p) {
   const idx = await ladeIndex(); const nid = p.niveau || store.s.profile.niveau || 'A1'; const n = niveauInfo(nid) || idx.niveaus[0];
-  seite.append(h('h1', {}, 'Deutsch lernen'), h('p', {}, 'Wähle dein Niveau und dann eine Lektion. Jede Lektion ist wie im Kursbuch in die Teile A, B und C gegliedert und endet mit einem Lektionstest.'), await niveauTabs(n.id, (x) => `#/lernen/${x}`),
+  seite.append(bandKopf('lernen', h('h1', {}, 'Deutsch lernen'), h('p', {}, 'Wähle dein Niveau und dann eine Lektion. Jede Lektion ist wie im Kursbuch in die Teile A, B und C gegliedert und endet mit einem Lektionstest.')), await niveauTabs(n.id, (x) => `#/lernen/${x}`),
     ...(n.id !== 'A1' ? [] : [h('a', { class: 'karte-box gl-start', href: '#/grundlagen' }, h('span', { class: 'gl-gratis' }, 'Kostenlos starten'), h('h3', {}, '🌱 Neu hier? Starte mit dem Grundkurs „Deutsch von null“'), h('p', { class: 'klein' }, 'Alphabet, Zahlen, Aussprache, erste Wörter und Grundgrammatik – bevor du mit Lektion 1 beginnst.'))]),
     niveauKopf(n));
   if (!n.lektionen.length) seite.append(fehlt(`Für ${n.id} gibt es noch keine Lektionen. Sobald Material geliefert wird, erscheinen sie hier automatisch (nur neue Datendateien, kein Code).`));
@@ -31,13 +32,15 @@ export async function lernen(seite, p) {
     return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}`, style: { '--nf': n.farbe } }, lektionBild(l.id) || szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: 'klein' }, l.themen || ''), bar(q, 'Fortschritt'),
       h('p', { class: 'klein' }, `${pct(q)} % geübt · `, t?.bestanden ? '✔ Test bestanden' : 'Test offen'));
   })));
+  const k = KULTUR[n.id];
+  if (k) seite.append(h('aside', { class: 'karte-box landeskunde kultur-karte' }, mitBild({ art: 'szene', el: foto('kultur', n.id.toLowerCase(), 'neben') }, [h('p', { class: 'nummer' }, 'So lebt man in Deutschland'), h('h2', {}, k[0]), h('p', {}, k[1])])));
 }
 
 // Kopf eines Niveaus: Bild, Beschreibung und Gesamtfortschritt
 function niveauKopf(n) {
   const da = n.lektionen.filter((l) => l.datei), q = da.length ? da.reduce((a, l) => a + store.lektionQuote(l.id), 0) / da.length : 0;
   const fertig = da.filter((l) => store.s.lektionen[l.id]?.test?.bestanden).length;
-  return h('section', { class: 'karte-box niveau-kopf', style: { '--nf': n.farbe } }, mitBild({ art: 'szene', el: themaBild('niveau-' + n.id.toLowerCase(), 'neben') || szeneBild('szene1') }, [
+  return h('section', { class: 'karte-box niveau-kopf', style: { '--nf': n.farbe } }, mitBild({ art: 'szene', el: foto('niveau', n.id.toLowerCase(), 'neben') }, [
     h('h2', {}, `${n.symbol} ${n.id} – ${n.titel}`), h('p', {}, n.beschreibung || ''),
     bar(q, `Fortschritt ${n.id}`), h('p', { class: 'klein' }, `${fertig} von ${da.length} Lektionen bestanden`)]));
 }
@@ -74,12 +77,13 @@ export async function lektion(seite, p) {
   seite.append(kruemel(['Deutsch lernen', '#/lernen'], [l.niveau, `#/lernen/${l.niveau}`], [`Lektion ${l.nummer}`]),
     h('header', { class: 'lektion-held' }, lektionBild(l.id, 'banner') || bannerBild(held), h('div', { class: 'lektion-held-text' },
       h('h1', {}, h('span', { class: 'badge', style: { '--nf': n.farbe } }, `${n.symbol} ${l.niveau}`), ` Lektion ${l.nummer}: ${l.titel}`),
-      l.story ? h('div', { class: 'story-kurz' }, figurBild('karim', 'rund'), h('div', {}, h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.'))) : null)));
+      l.themen ? h('p', {}, l.themen) : null)));
   seite.append(lektionStart(l, n, st));
+  if (l.story) { const b = geschichteBild(l.id); seite.append(h('section', { class: 'karte-box story-karte' }, mitBild(b ? { art: 'szene', el: b } : null, [h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.')], 'links'))); }
   const kbb = kursbuchBereich(l); if (kbb) seite.append(kbb);
-  seite.append(h('h2', {}, kbb ? 'Training nach Fertigkeiten' : 'Die sechs Blöcke'), h('div', { class: 'gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
+  seite.append(h('h2', {}, kbb ? 'Training nach Fertigkeiten' : 'Die sechs Blöcke'), h('div', { class: 'gitter bereich-gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
     const q = st?.bereiche[b]?.best || 0;
-    return h('a', { class: 'kachel', href: `#/lektion/${l.id}/${b}`, style: { '--nf': n.farbe } }, h('span', { class: 'icon', 'aria-hidden': 'true' }, icon), h('h3', {}, name), h('p', { class: 'klein' }, inhaltInfo(l, b)), bar(q, name), h('p', { class: 'klein' }, q >= 0.8 ? '✔ geschafft' : q > 0 ? `${pct(q)} %` : 'offen'));
+    return h('a', { class: 'kachel mit-bild', href: `#/lektion/${l.id}/${b}`, style: { '--nf': n.farbe } }, foto('bereich', b), h('h3', {}, h('span', { 'aria-hidden': 'true' }, icon + ' '), h('span', {}, name)), h('p', { class: 'klein' }, inhaltInfo(l, b)), bar(q, name), h('p', { class: 'klein' }, q >= 0.8 ? '✔ geschafft' : q > 0 ? `${pct(q)} %` : 'offen'));
   })));
   seite.append(h('div', { class: 'karte-box' }, h('h2', {}, '📝 Abschlusstest'), h('p', {}, `${l.abschlusstest.length} gemischte Aufgaben aus allen sechs Bereichen. Ab 80 % ist die Lektion bestanden.`),
     st?.test ? h('p', { class: st.test.bestanden ? 'bestanden' : 'offen' }, st.test.bestanden ? `✔ Bestanden – Bestwert ${pct(st.test.best)} %` : `Noch offen – Bestwert ${pct(st.test.best)} %`) : null,

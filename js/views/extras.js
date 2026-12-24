@@ -5,7 +5,7 @@ import { ladeNiveau, ladeScope, findeWort, lokalisiere } from '../content.js';
 import { runExercises } from '../exercise.js';
 import { vokabelUebungen, vokabelUebung, grammatikUebungen, diktatSaetze, ARTIKEL_REGELN, nomen, nachStufe } from '../gen.js';
 import { speak } from '../audio.js';
-import { seitenKopf } from '../titelbilder.js';
+import { werkzeugKopf } from '../fotos.js';
 import { bildIndex, bildPfad } from '../bildwelt.js';
 import { diffZeichen, norm } from '../check.js';
 
@@ -14,7 +14,7 @@ export async function fehlerheft(seite) {
   const zeichne = () => {
     clear(seite); const f = store.s.fehler, gruppen = {};
     f.forEach((x) => (gruppen[x.thema] ||= []).push(x));
-    seite.append(seitenKopf('fehlerheft', h('h1', {}, '📓 Mein Fehlerheft'), h('p', {}, 'Jede falsche Antwort landet automatisch hier – nach Thema sortiert. Wenn du eine Aufgabe hier richtig löst, verschwindet sie.')));
+    seite.append(werkzeugKopf('fehlerheft', h('h1', {}, '📓 Mein Fehlerheft'), h('p', {}, 'Jede falsche Antwort landet automatisch hier – nach Thema sortiert. Wenn du eine Aufgabe hier richtig löst, verschwindet sie.')));
     if (!f.length) { seite.append(h('div', { class: 'karte-box' }, h('p', {}, '🎉 Dein Fehlerheft ist leer. Mach ein paar Übungen – Fehler sind zum Lernen da!'), h('a', { class: 'btn', href: '#/lernen' }, 'Zu den Lektionen'))); return; }
     const ueben = (liste, titel) => { const lauf = h('div', {}); clear(seite).append(lauf); runExercises(lauf, { titel, uebungen: shuffle(liste.map((x) => ({ ...x.ex, lektion: x.lektion }))), fehlerheft: true, zurueck: '#/fehlerheft', onFertig: () => {} }); };
     seite.append(h('div', { class: 'knopfreihe' }, btn(`Alle ${f.length} Fehler üben`, () => ueben(f, 'Fehlerheft – alles'), 'gross')));
@@ -27,7 +27,7 @@ export async function fehlerheft(seite) {
 // ---- Intelligente Wiederholung (Leitner) ----
 export async function wiederholen(seite) {
   const faellig = store.srsDue(), s = store.s.srs, boxen = [1, 2, 3, 4, 5].map((b) => Object.values(s).filter((x) => x.box === b).length);
-  seite.append(seitenKopf('karteikasten', h('h1', {}, '🗂️ Intelligente Wiederholung'), h('p', {}, 'Karteikasten mit 5 Fächern: Gewusste Wörter wandern ein Fach weiter und kommen später wieder (nach 1, 2, 4, 8, 16 Tagen). Nicht gewusste gehen zurück in Fach 1.')),
+  seite.append(werkzeugKopf('wiederholen', h('h1', {}, '🗂️ Intelligente Wiederholung'), h('p', {}, 'Karteikasten mit 5 Fächern: Gewusste Wörter wandern ein Fach weiter und kommen später wieder (nach 1, 2, 4, 8, 16 Tagen). Nicht gewusste gehen zurück in Fach 1.')),
     h('div', { class: 'boxen', role: 'img', 'aria-label': 'Karten pro Fach: ' + boxen.map((n, i) => `Fach ${i + 1}: ${n}`).join(', ') }, boxen.map((n, i) => h('div', { class: 'box' }, h('strong', {}, n), h('span', { class: 'klein' }, `Fach ${i + 1}`)))));
   if (!Object.keys(s).length) { seite.append(h('div', { class: 'karte-box' }, h('p', {}, 'Dein Karteikasten ist noch leer. Öffne den Wortschatz einer Lektion und tippe auf „Alle in die Wiederholung“ – oder mach Wortschatzübungen.'), h('a', { class: 'btn', href: '#/bereich/wortschatz' }, 'Zum Wortschatz'))); return; }
   if (!faellig.length) { seite.append(h('div', { class: 'karte-box' }, h('p', { class: 'bestanden' }, '✔ Heute ist nichts mehr fällig. Bis morgen!'), h('a', { class: 'btn', href: '#/' }, 'Zur Startseite'))); return; }
@@ -50,7 +50,7 @@ export async function wiederholen(seite) {
 // ---- Tägliche 5-Minuten-Mischung ----
 export async function mix(seite) {
   const niveau = store.s.profile.niveau || 'A1', ls = await ladeNiveau(niveau), ws = ls.flatMap((l) => l.wortschatz);
-  seite.append(h('h1', {}, '⏱️ Tägliche 5-Minuten-Mischung'));
+  seite.append(werkzeugKopf('mix', h('h1', {}, '⏱️ Tägliche 5-Minuten-Mischung')));
   if (!ws.length) { seite.append(h('p', { class: 'karte-box' }, `Für ${niveau} gibt es noch kein Material.`)); return; }
   const faellig = (await Promise.all(store.srsDue().slice(0, 6).map(findeWort))).filter(Boolean);
   const woerter = faellig.length >= 4 ? faellig : [...faellig, ...sample(ws, 6 - faellig.length)];
@@ -66,7 +66,7 @@ export async function mix(seite) {
 // ---- Diktat-Modus ----
 export async function diktat(seite, p, q) {
   const scope = q.s || store.s.profile.niveau || 'A1', { woerter, titel } = await ladeScope(scope), saetze = shuffle(diktatSaetze(woerter)).slice(0, 8);
-  seite.append(h('h1', {}, '🎧 Diktat-Modus'), h('p', {}, `${titel}: Höre den Satz und schreibe ihn genau auf. Fehler werden Buchstabe für Buchstabe markiert.`));
+  seite.append(werkzeugKopf('diktat', h('h1', {}, '🎧 Diktat-Modus'), h('p', {}, `${titel}: Höre den Satz und schreibe ihn genau auf. Fehler werden Buchstabe für Buchstabe markiert.`)));
   if (!saetze.length) { seite.append(h('p', { class: 'karte-box' }, 'Dafür gibt es noch keine Sätze.')); return; }
   const buehne = h('div', {}); seite.append(buehne); let i = 0, perfekt = 0;
   const zeige = () => {
@@ -91,7 +91,7 @@ export async function diktat(seite, p, q) {
 // ---- Artikel-Detektiv ----
 export async function detektiv(seite) {
   const ws = nomen((await ladeNiveau(store.s.profile.niveau || 'A1')).flatMap((l) => l.wortschatz)), frei = store.s.regeln;
-  seite.append(h('h1', {}, '🔎 Artikel-Detektiv'), h('p', {}, `Viele Endungen verraten den Artikel. Du schaltest eine Regel frei, wenn du im Artikeltraining oder im Spiel „Der, die oder das?“ ein passendes Wort triffst. Entdeckt: ${Object.keys(frei).length} von ${ARTIKEL_REGELN.length}.`),
+  seite.append(werkzeugKopf('detektiv', h('h1', {}, '🔎 Artikel-Detektiv'), h('p', {}, `Viele Endungen verraten den Artikel. Du schaltest eine Regel frei, wenn du im Artikeltraining oder im Spiel „Der, die oder das?“ ein passendes Wort triffst. Entdeckt: ${Object.keys(frei).length} von ${ARTIKEL_REGELN.length}.`)),
     h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/spiel/artikel' }, '🎯 Der, die oder das? spielen')),
     h('div', { class: 'gitter' }, ARTIKEL_REGELN.map(([end, art, text]) => { const offen = frei['-' + end], bsp = ws.filter((w) => w.wort.toLowerCase().endsWith(end) && w.artikel === art).slice(0, 3);
       return h('div', { class: 'kachel hinweis-karte' + (offen ? '' : ' gesperrt') }, h('span', { class: 'icon', 'aria-hidden': 'true' }, offen ? '🔓' : '🔒'), h('h3', {}, offen ? ['-' + end + ' → ', h('span', { class: 'art-' + art }, art)] : `Endung -${end} → ?`), h('p', { class: 'klein' }, offen ? text : 'Noch nicht entdeckt.'), offen && bsp.length ? h('p', { class: 'klein' }, 'Aus deinen Lektionen: ' + bsp.map(nomenForm).join(' · ')) : null); })));
@@ -100,7 +100,7 @@ export async function detektiv(seite) {
 // ---- Typische Fehler für Arabischsprachige + Minimalpaare ----
 export async function stolpersteine(seite) {
   const d = lokalisiere(await ladeJson('content/stolpersteine.json'));
-  seite.append(seitenKopf('fehler', h('h1', {}, '⚠ Typische Fehler: Arabisch → Deutsch'), h('p', {}, 'Diese Stolpersteine sind für Arabischsprachige besonders häufig. Lies die Merkkästen und trainiere dein Ohr mit Minimalpaaren.')),
+  seite.append(werkzeugKopf('stolpersteine', h('h1', {}, '⚠ Typische Fehler: Arabisch → Deutsch'), h('p', {}, 'Diese Stolpersteine sind für Arabischsprachige besonders häufig. Lies die Merkkästen und trainiere dein Ohr mit Minimalpaaren.')),
     h('div', { class: 'gitter' }, d.kaesten.map((k) => h('div', { class: 'karte-box merk' }, h('h2', {}, k.titel), h('p', {}, k.text), k.ar && store.s.profile.hilfssprache ? h('p', {}, ar(k.ar)) : null, k.beispiele ? h('ul', {}, k.beispiele.map((b) => h('li', { lang: 'de' }, b))) : null))));
   const buehne = h('div', { class: 'karte-box' }); seite.append(h('h2', {}, '👂 Minimalpaar-Hörübung'), buehne);
   let richtig = 0, runde = 0;

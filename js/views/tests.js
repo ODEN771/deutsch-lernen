@@ -1,5 +1,6 @@
 import { ladeJson } from '../tresor.js';
-import { seitenKopf, lektionBild } from '../titelbilder.js';
+import { lektionBild } from '../titelbilder.js';
+import { foto, bandKopf, werkzeugKopf } from '../fotos.js';
 import { szeneBild, bildKontext } from '../bilder.js';
 const bx = bildKontext('tests');
 import { h, btn, pct, sample, shuffle, dayKey } from '../ui.js';
@@ -13,8 +14,8 @@ import { simKarten } from './simulation.js';
 export async function tests(seite, p, q) {
   await ladeIndex(); const niveau = q.n || store.s.profile.niveau || 'A1', n = niveauInfo(niveau), nt = store.s.niveaus[niveau];
   const da = n.lektionen.filter((l) => l.datei);
-  seite.append(seitenKopf('tests', h('h1', {}, '📝 Prüfungen & Tests')), await niveauTabs(niveau, (x) => `#/tests?n=${x}`),
-    h('div', { class: 'karte-box' }, h('h2', {}, '🧭 Einstufungstest'), h('p', {}, 'Ein kurzer Test schlägt dir das passende Niveau vor. Freiwillig und jederzeit wiederholbar.'), h('a', { class: 'btn sek', href: '#/einstufung' }, 'Einstufungstest starten')));
+  seite.append(bandKopf('tests', h('h1', {}, '📝 Prüfungen & Tests')), await niveauTabs(niveau, (x) => `#/tests?n=${x}`),
+    h('div', { class: 'karte-box mit-motiv' }, foto('werkzeug', 'einstufung', 'neben'), h('h2', {}, '🧭 Einstufungstest'), h('p', {}, 'Ein kurzer Test schlägt dir das passende Niveau vor. Freiwillig und jederzeit wiederholbar.'), h('a', { class: 'btn sek', href: '#/einstufung' }, 'Einstufungstest starten')));
   const sim = store.s.pruefung[`pruefung-${niveau}`];
   // Prüfungssimulation nur anzeigen, wenn es sie für dieses Niveau gibt
   let gibtSim = false;
@@ -32,7 +33,7 @@ export async function tests(seite, p, q) {
     return h('div', { class: 'kachel mit-bild' }, lektionBild(l.id) || szeneBild(bx.szene(`${l.titel} ${l.themen || ''}`), 'kachel-bild'), h('span', { class: 'nummer' }, `Lektion ${l.nummer}`), h('h3', {}, l.titel), h('p', { class: t?.bestanden ? 'bestanden' : 'offen' }, t ? (t.bestanden ? `✔ Bestanden · ${pct(t.best)} %` : `✘ Offen · Bestwert ${pct(t.best)} %`) : 'Noch nicht versucht'),
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/lektion/${l.id}/test` }, 'Test'), h('a', { class: 'btn sek', href: `#/lektion/${l.id}/test?boss=1` }, '🐲 Boss-Kampf')));
   })),
-  h('div', { class: 'karte-box' }, h('h2', {}, `🎓 Niveau-Abschlusstest ${niveau}`), h('p', {}, `Gemischte Aufgaben aus allen ${da.length} verfügbaren Lektionen. Ab 80 % bekommst du ein Zertifikat zum Ausdrucken.`),
+  h('div', { class: 'karte-box mit-motiv' }, foto('werkzeug', nt?.bestanden ? 'zertifikat' : 'niveautest', 'neben'), h('h2', {}, `🎓 Niveau-Abschlusstest ${niveau}`), h('p', {}, `Gemischte Aufgaben aus allen ${da.length} verfügbaren Lektionen. Ab 80 % bekommst du ein Zertifikat zum Ausdrucken.`),
     nt ? h('p', { class: nt.bestanden ? 'bestanden' : 'offen' }, nt.bestanden ? `✔ Bestanden · ${pct(nt.best)} %` : `Bestwert ${pct(nt.best)} %`) : null,
     h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: `#/niveautest/${niveau}` }, 'Niveautest starten'), nt?.bestanden ? h('a', { class: 'btn sek', href: `#/zertifikat/${niveau}` }, '📜 Zertifikat ansehen') : null)));
 }
@@ -50,7 +51,7 @@ export async function niveautest(seite, p) {
 export async function einstufung(seite) {
   const daten = lokalisiere(await ladeJson('content/einstufung.json'));
   const uebungen = daten.aufgaben.map((a, i) => ({ id: `einstufung:${i}`, bereich: a.niveau, thema: 'Einstufung', ...a }));
-  seite.append(seitenKopf('einstufung', h('h1', {}, '🧭 Einstufungstest'), h('p', {}, `${uebungen.length} kurze Fragen von leicht bis schwer. Wenn du eine Antwort nicht weißt, rate nicht lange. Danach schlagen wir dir ein Niveau vor.`)));
+  seite.append(werkzeugKopf('einstufung', h('h1', {}, '🧭 Einstufungstest'), h('p', {}, `${uebungen.length} kurze Fragen von leicht bis schwer. Wenn du eine Antwort nicht weißt, rate nicht lange. Danach schlagen wir dir ein Niveau vor.`)));
   const lauf = h('div', {}), danach = h('div', {}); seite.append(lauf, danach);
   runExercises(lauf, { titel: 'Einstufungstest', uebungen, zurueck: '#/lernen',
     onFertig: (e) => {
@@ -64,7 +65,7 @@ export async function einstufung(seite) {
 
 export async function zertifikat(seite, p) {
   await ladeIndex(); const n = niveauInfo(p.niveau), nt = store.s.niveaus[p.niveau];
-  if (!nt?.bestanden) { seite.append(h('div', { class: 'karte-box' }, h('h1', {}, 'Zertifikat'), h('p', {}, `Das Zertifikat bekommst du, wenn du den Niveau-Abschlusstest ${p.niveau} mit mindestens 80 % bestehst.`), h('a', { class: 'btn', href: `#/niveautest/${p.niveau}` }, 'Zum Niveautest'))); return; }
+  if (!nt?.bestanden) { seite.append(h('div', { class: 'karte-box mit-motiv' }, foto('werkzeug', 'zertifikat', 'neben'), h('h1', {}, 'Zertifikat'), h('p', {}, `Das Zertifikat bekommst du, wenn du den Niveau-Abschlusstest ${p.niveau} mit mindestens 80 % bestehst.`), h('a', { class: 'btn', href: `#/niveautest/${p.niveau}` }, 'Zum Niveautest'))); return; }
   const datum = new Date(nt.datum || dayKey()).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
   seite.append(h('div', { class: 'zertifikat', style: { '--nf': n.farbe } }, h('div', { class: 'z-logo', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), h('p', { class: 'z-klein' }, 'Deutsch Schritt für Schritt'), h('h1', {}, 'Zertifikat'),
     h('p', {}, 'Hiermit wird bestätigt, dass'), h('p', { class: 'z-name' }, store.s.profile.name || 'Lernende/r'), h('p', {}, 'den Niveau-Abschlusstest'), h('p', { class: 'z-niveau' }, `${n.symbol} Deutsch ${n.id} – ${n.titel}`),

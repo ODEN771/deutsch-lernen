@@ -5,13 +5,21 @@ import { BEREICHE } from '../exercise.js';
 import { tagKarte, tagesWort } from './motiv.js';
 import { szeneBild, bildKontext, mitBild, textVon } from '../bilder.js';
 import { lektionBild, themaBild } from '../titelbilder.js';
+import { foto, hatFoto } from '../fotos.js';
 import { premium } from './grundlagen.js';
-const NIVEAU_BILD = { A1: 'szene1', A2: 'szene3', B1: 'szene4', B2: 'szene8', C1: 'szene2' };
-
-const HELD_SVG = '<svg viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg" fill="none"><circle cx="262" cy="74" r="118" stroke="currentColor" stroke-opacity=".10"/><circle cx="262" cy="74" r="82" stroke="currentColor" stroke-opacity=".14"/><circle cx="262" cy="74" r="46" stroke="currentColor" stroke-opacity=".18"/><g stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"><path d="M20 236h56v-34h60v-34h60v-34h60v-34h64"/></g><g fill="currentColor" fill-opacity=".07"><path d="M20 236h56v-34h60v-34h60v-34h60v-34h64v170H20z"/></g><g class="held-gold" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M34 222c30-2 34-32 72-34s34-32 62-34 32-32 60-34 34-30 62-34"/><path d="M276 78l14 8-16 6"/></g><g class="held-punkt"><circle cx="48" cy="220" r="5"/><circle cx="106" cy="188" r="5"/><circle cx="166" cy="154" r="5"/><circle cx="226" cy="120" r="5"/><circle cx="288" cy="86" r="6.5"/></g><g fill="currentColor" font-family="ui-serif,Georgia,serif" font-size="15" font-weight="600" fill-opacity=".9"><text x="36" y="254">A1</text><text x="96" y="222">A2</text><text x="156" y="188">B1</text><text x="216" y="154">B2</text><text x="278" y="120">C1</text></g></svg>';
 
 export const SPIELE = [['hive', '🍯', 'Hive', 'Wortschatz-Waben mit Honig füllen'], ['artikel', '🎯', 'Der, die oder das?', 'Alle Artikel fehlerfrei schaffen'], ['falling', '🌧', 'Falling Words', 'Das richtige Wort fangen'], ['connect', '🔗', 'Word Connection', 'Buchstaben zum Wort verbinden'], ['stack', '🧱', 'Word Stack', 'Wörter im 5×4-Raster finden'],
   ['memory', '🧠', 'Memory', 'Bild und Wort als Paar finden'], ['wisch', '👆', 'Artikel-Wischen', 'der, die, das – 60 Sekunden wischen'], ['rennen', '🏁', 'Satz-Rennen', 'Sätze bauen gegen die Uhr']];
+
+// Spielkarte: Foto, wenn es eines gibt, sonst das Symbol auf farbiger Fläche
+export const spielKachel = ([k, icon, name, text]) => h('a', { class: 'kachel mit-bild spiel-' + k, href: `#/spiel/${k}` }, hatFoto('spiel', k) ? foto('spiel', k) : h('div', { class: 'kachel-bild symbol-flaeche', 'aria-hidden': 'true' }, icon), h('h3', {}, name), h('p', { class: 'klein' }, text));
+
+// Lernwerkzeuge mit eigenem Motiv
+const WERKZEUGE = [['mix', 'mix', '5-Minuten-Mischung', 'Wörter, Grammatik und Hören – jeden Tag neu'], ['wiederholen', 'wiederholen', 'Intelligente Wiederholung', 'Fällige Wörter aus deinem Karteikasten'], ['fehlerheft', 'fehlerheft', 'Mein Fehlerheft', 'Deine Fehler gezielt üben'],
+  ['diktat', 'diktat', 'Diktat-Modus', 'Sätze hören und genau aufschreiben'], ['detektiv', 'detektiv', 'Artikel-Detektiv', 'Regeln für der, die und das entdecken'], ['stolpersteine', 'stolpersteine', 'Typische Fehler', 'Von Arabisch zu Deutsch: Was oft schiefgeht'],
+  ['einstufung', 'einstufung', 'Einstufungstest', 'Finde das passende Niveau'], ['niveautest', 'niveautest/', 'Niveautest', 'Gemischte Aufgaben aus allen Lektionen'], ['zertifikat', 'zertifikat/', 'Zertifikat', 'Nach dem Niveautest zum Ausdrucken']];
+const werkzeugKasten = (niveau) => h('section', {}, h('h2', {}, 'Deine Lernwerkzeuge'), h('div', { class: 'gitter klein-gitter' }, WERKZEUGE.map(([k, weg, name, text]) =>
+  h('a', { class: 'kachel mit-bild werkzeug-kachel', href: '#/' + weg + (weg.endsWith('/') ? niveau : '') }, foto('werkzeug', k), h('h3', {}, name), h('p', { class: 'klein' }, text)))));
 
 // Nächster Schritt für zahlende Lernende: die erste noch nicht bestandene Lektion des eigenen Niveaus
 function weiterKarte(idx) {
@@ -31,8 +39,7 @@ export async function home(seite) {
   const gruss = std < 5 ? 'Gute Nacht' : std < 11 ? 'Guten Morgen' : std < 18 ? 'Guten Tag' : 'Guten Abend';
   const motiv = std < 11 ? 'Ein guter Start in den Tag: 5 Minuten Deutsch!' : std < 18 ? 'Eine kleine Übung zwischendurch bringt dich weiter.' : 'Noch eine kurze Runde vor dem Schlafen?';
   const heute = store.tag(), min = Math.floor(heute.sek / 60), ziel = s.profile.tagesziel, faellig = store.srsDue().length;
-  seite.append(h('section', { class: 'held' },
-    h('div', { class: 'held-bild', 'aria-hidden': 'true', html: HELD_SVG }),
+  seite.append(h('section', { class: 'held held-foto' },
     h('p', { class: 'held-zeile' }, 'Deutsch · A1 bis C1'),
     h('h1', {}, `${gruss}${s.profile.name ? ', ' + s.profile.name : ''}!`),
     h('p', {}, 'Deutsch Schritt für Schritt: Lerne Deutsch von A1 bis C1 – mit echten Übungen, sofortiger Antwortkontrolle, acht Lernspielen und Arabisch als Hilfssprache.'),
@@ -49,12 +56,12 @@ export async function home(seite) {
 
   seite.append(h('section', {}, h('h2', {}, 'Die Niveaus A1–C1'), h('div', { class: 'gitter' }, idx.niveaus.map((n) => {
     const da = n.lektionen.filter((l) => l.datei), q = da.length ? da.reduce((a, l) => a + store.lektionQuote(l.id), 0) / da.length : 0;
-    return h('a', { class: 'kachel niveau-kachel mit-bild', href: `#/lernen/${n.id}`, style: { '--nf': n.farbe } }, themaBild('niveau-' + n.id.toLowerCase()) || szeneBild(NIVEAU_BILD[n.id] || 'szene1', 'kachel-bild'), h('span', { class: 'icon', 'aria-hidden': 'true' }, n.symbol), h('h3', {}, `${n.id} · ${n.titel}`), h('p', { class: 'klein' }, n.beschreibung), bar(q, `Fortschritt ${n.id}`),
+    return h('a', { class: 'kachel niveau-kachel mit-bild', href: `#/lernen/${n.id}`, style: { '--nf': n.farbe } }, foto('niveau', n.id.toLowerCase()), h('span', { class: 'icon', 'aria-hidden': 'true' }, n.symbol), h('h3', {}, `${n.id} · ${n.titel}`), h('p', { class: 'klein' }, n.beschreibung), bar(q, `Fortschritt ${n.id}`),
       h('p', { class: 'klein' }, da.length ? `${da.length} von ${n.lektionen.length} Lektionen verfügbar · ${pct(q)} %` : 'Material folgt'));
   }))));
 
-  seite.append(h('section', {}, h('h2', {}, 'Lernbereiche'), h('div', { class: 'gitter klein-gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => h('a', { class: 'kachel mit-bild bereich-kachel', href: `#/bereich/${b}` }, themaBild(b), h('h3', {}, h('span', { 'aria-hidden': 'true' }, icon + ' '), h('span', {}, name)))))));
-  seite.append(h('section', {}, h('h2', {}, 'Lernspiele'), h('div', { class: 'gitter klein-gitter' }, SPIELE.map(([k, icon, name, text]) => h('a', { class: 'kachel spiel-' + k, href: `#/spiel/${k}` }, h('span', { class: 'icon', 'aria-hidden': 'true' }, icon), h('h3', {}, name), h('p', { class: 'klein' }, text))))));
+  seite.append(h('section', {}, h('h2', {}, 'Lernbereiche'), h('div', { class: 'gitter klein-gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => h('a', { class: 'kachel mit-bild bereich-kachel', href: `#/bereich/${b}` }, foto('bereich', b), h('h3', {}, h('span', { 'aria-hidden': 'true' }, icon + ' '), h('span', {}, name)))))));
+  seite.append(h('section', {}, h('h2', {}, 'Lernspiele'), h('div', { class: 'gitter klein-gitter' }, SPIELE.map(spielKachel))));
 
   const beliebt = idx.niveaus.flatMap((n) => n.lektionen.filter((l) => l.datei).map((l) => ({ ...l, n }))).slice(0, 3);
   const bx = bildKontext('start');
@@ -63,6 +70,6 @@ export async function home(seite) {
   // Wort des Tages + Landeskunde (aus den Lektionsdaten, wechselt täglich)
   const ls = await ladeNiveau(s.profile.niveau || 'A1').catch(() => []);
   const lks = ls.filter((l) => l.landeskunde), lkL = lks[Math.floor(Date.now() / 864e5) % Math.max(1, lks.length)], lk = lkL?.landeskunde, tw = tagesWort(ls);
-  if (tw) seite.append(h('section', { class: 'gitter' }, tw, lk ? h('div', { class: 'karte-box landeskunde' }, mitBild((() => { const k = themaBild('k-' + lkL.id, 'neben'); return k ? { art: 'szene', el: k } : bx.hauptbild(textVon(lk.titel, lk.text)); })(), [h('h2', {}, `🗺️ ${lk.titel}`), h('p', {}, lk.text)])) : null));
-  seite.append(h('section', { class: 'knopfreihe' }, h('a', { class: 'btn sek', href: '#/diktat' }, '🎧 Diktat-Modus'), h('a', { class: 'btn sek', href: '#/detektiv' }, '🔎 Artikel-Detektiv'), h('a', { class: 'btn sek', href: '#/stolpersteine' }, '⚠ Typische Fehler (Arabisch → Deutsch)')));
+  if (tw) seite.append(h('section', { class: 'gitter' }, tw), lk ? h('section', { class: 'karte-box landeskunde' }, mitBild((() => { const k = themaBild('k-' + lkL.id, 'neben'); return k ? { art: 'szene', el: k } : bx.hauptbild(textVon(lk.titel, lk.text)); })(), [h('h2', {}, `🗺️ ${lk.titel}`), h('p', {}, lk.text)])) : '');
+  seite.append(werkzeugKasten(s.profile.niveau || 'A1'));
 }

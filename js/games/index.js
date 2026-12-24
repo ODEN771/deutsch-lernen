@@ -2,7 +2,8 @@
 import { h, clear, btn } from '../ui.js';
 import { store } from '../storage.js';
 import { ladeIndex, ladeScope } from '../content.js';
-import { SPIELE } from '../views/home.js';
+import { SPIELE, spielKachel } from '../views/home.js';
+import { bandKopf } from '../fotos.js';
 import { hive } from './hive.js';
 import { artikel } from './artikel.js';
 import { falling } from './falling.js';
@@ -11,13 +12,12 @@ import { stack } from './stack.js';
 import { memory } from './memory.js';
 import { wisch } from './wisch.js';
 import { rennen } from './rennen.js';
-import { seitenKopf } from '../titelbilder.js';
 
 const MODULE = { hive, artikel, falling, connect, stack, memory, wisch, rennen };
 
 export async function spiele(seite) {
-  seite.append(seitenKopf('spiele', h('h1', {}, '🎮 Lernspiele'), h('p', {}, 'Acht Spiele mit dem Wortschatz deiner Lektionen. Wähle im Spiel eine Lektion oder das ganze Niveau.')),
-    h('div', { class: 'gitter' }, SPIELE.map(([k, icon, name, text]) => h('a', { class: 'kachel spiel-' + k, href: `#/spiel/${k}` }, h('span', { class: 'icon', 'aria-hidden': 'true' }, icon), h('h3', {}, name), h('p', { class: 'klein' }, text)))));
+  seite.append(bandKopf('spiele', h('h1', {}, '🎮 Lernspiele'), h('p', {}, 'Acht Spiele mit dem Wortschatz deiner Lektionen. Wähle im Spiel eine Lektion oder das ganze Niveau.')),
+    h('div', { class: 'gitter' }, SPIELE.map(spielKachel)));
 }
 
 export async function spiel(seite, p, q) {
