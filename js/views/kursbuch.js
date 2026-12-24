@@ -51,7 +51,7 @@ function aufgabeKarte(l, T, a, gesamt, bx, nr) {
   const m = a.material, koerper = [];
   const text = textVon(a.titel, a.einleitung, a.merke, m?.titel, m?.situation, m?.art === 'hoeren' ? null : m?.text, m?.art === 'hoeren' ? m.skript : null);
   // Hörtexte: kein Bild aus dem Hörtext selbst (würde Lösungen verraten) – nur Situation und Titel
-  const bild = bx.hauptbild(m?.art === 'hoeren' ? textVon(a.titel, a.einleitung, m.situation) : text, { bevorzugt: m?.art === 'text' ? 'szene' : undefined });
+  const bild = bx.hauptbild(m?.art === 'hoeren' ? textVon(a.titel, a.einleitung, m.situation) : text, { titel: textVon(a.titel, m?.titel) });
   if (a.einleitung) koerper.push(h('p', { class: 'anweisung', lang: 'de' }, a.einleitung));
   let transkript = null;
   if (m?.art === 'hoeren') {
@@ -62,7 +62,7 @@ function aufgabeKarte(l, T, a, gesamt, bx, nr) {
   } else if (m) koerper.push(material(m));
   if (a.merke) koerper.push(h('div', { class: 'merkkasten' }, h('strong', {}, '📐 Merke: '), h('span', { lang: 'de' }, a.merke)));
   box.append(mitBild(bild, koerper, nr % 2 ? 'links' : 'rechts'));
-  if (m?.art !== 'hoeren') { const w = bx.woerter(text, 4); if (w) box.append(w); }
+  if (m?.art === 'text') { const w = bx.woerter(text, 4); if (w) box.append(w); }
   if (transkript) box.append(transkript);
   if (a.tabelle) box.append(h('details', { class: 'kb-tabelle' }, h('summary', {}, 'Lösungstabelle anzeigen'), h('div', { class: 'tabelle-scroll' }, h('table', { lang: 'de' },
     h('thead', {}, h('tr', {}, a.tabelle.kopf.map((k) => h('th', {}, k)))), h('tbody', {}, a.tabelle.zeilen.map((z) => h('tr', {}, z.map((c) => h('td', {}, c)))))))));

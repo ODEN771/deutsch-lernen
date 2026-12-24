@@ -10,6 +10,7 @@ import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich, teilQuote } from './kursbuch.js';
 import { lektionBild, themaBild, kulturBild } from '../titelbilder.js';
 import { AR, stufe, arText, arZeile, deutschOriginal } from '../arabisch.js';
+import { regelBild } from '../regelbild.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild, dingBild, dingeIn, figurenIn, figurBild, rollenBild } from '../bilder.js';
 
 export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
@@ -133,8 +134,8 @@ function bildKarte(inhalt, l, b, zurueck, bx) {
 }
 function starte(inhalt, opts) { const lauf = h('div', {}); clear(inhalt).append(lauf); runExercises(lauf, opts); }
 
-export function grammatikKarte(g, bx = bildKontext(g.thema), i = 0, niveau = 'A1') {
-  const bild = bx.hauptbild(textVon(g.thema, g.beispiele));
+export function grammatikKarte(g, i = 0, niveau = 'A1') {
+  const bild = regelBild(g.skizze); // kleine Grafik zur Regel, kein Foto
   const a = AR ? g.ar || {} : {}, st = stufe(niveau), arZuerst = AR && a.erklaerung && st <= 3;
   // Kopf und Erklärung: A1–B1 Arabisch zuerst, B2–C1 Deutsch zuerst mit arabischer Hilfe
   const kopf = [h('h2', {}, a.thema ? h('span', { lang: 'de' }, g.thema) : g.thema), a.thema ? arText(a.thema, 'ar-untertitel') : null];
@@ -163,7 +164,7 @@ export function grammatikKarte(g, bx = bildKontext(g.thema), i = 0, niveau = 'A1
 const BLOECKE = {
   grammatik(inhalt, l, zurueck, neu, bx) {
     l.grammatik.forEach((g, i) => {
-      const box = grammatikKarte(g, bx, i, l.niveau);
+      const box = grammatikKarte(g, i, l.niveau);
       box.append(h('div', { class: 'knopfreihe' }, btn(`Übungen starten (${g.uebungen.length})`, () => starte(inhalt, { titel: g.thema, uebungen: g.uebungen, zurueck, onFertig: (e) => store.setTeil(l.id, 'grammatik', g.id, e.quote, l.grammatik.length) })), erledigt(l, 'grammatik', g.id)));
       inhalt.append(box);
     });
@@ -187,7 +188,7 @@ const BLOECKE = {
   sprechen(inhalt, l, zurueck, neu, bx) {
     const fertig = (t) => { store.setTeil(l.id, 'sprechen', t.id, 1, l.sprechen.length); store.addXP(10); toast('Gut gemacht! Aufgabe als erledigt markiert.'); neu(); };
     l.sprechen.forEach((t) => {
-      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation, t.zeilen, t.figur)), [h('h2', {}, AR && t.titelAr ? h('span', { lang: 'de' }, t.titel) : t.titel, erledigt(l, 'sprechen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null, ...situation(t, l.niveau)]));
+      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation, t.zeilen, t.figur), { titel: t.titel }), [h('h2', {}, AR && t.titelAr ? h('span', { lang: 'de' }, t.titel) : t.titel, erledigt(l, 'sprechen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null, ...situation(t, l.niveau)]));
       if (t.typ === 'dialog') {
         resetRollen();
         box.append(h('div', { class: 'knopfreihe' }, ...(() => { const st = steuerung(); return [btn('▶ Ganzen Dialog hören', async () => { st.an(); await speakDialog(t.zeilen); st.aus(); }), st.el]; })()),
@@ -206,13 +207,12 @@ const BLOECKE = {
   },
   schreiben(inhalt, l, zurueck, neu, bx) {
     inhalt.append(bildKarte(inhalt, l, 'schreiben', zurueck, bx));
-    const st = textVon(l.schreiben.map((x) => [x.frage, x.aufgabe, x.titel, x.satz, x.text, x.muster]));
-    inhalt.append(h('div', { class: 'karte-box' }, mitBild(bx.hauptbild(st), h('p', {}, `${l.schreiben.length} Schreibaufgaben: Satzbau, Lückentexte, Dialoge und freie Texte. Offene Aufgaben haben eine Musterlösung und eine Checkliste zur Selbstkontrolle.`)), bx.woerter(st, 5),
+    inhalt.append(h('div', { class: 'karte-box' }, h('p', {}, `${l.schreiben.length} Schreibaufgaben: Satzbau, Lückentexte, Dialoge und freie Texte. Offene Aufgaben haben eine Musterlösung und eine Checkliste zur Selbstkontrolle.`),
       h('div', { class: 'knopfreihe' }, btn('Schreiben üben', () => starte(inhalt, { titel: `Schreiben Lektion ${l.nummer}`, uebungen: l.schreiben, zurueck, onFertig: (e) => store.setTeil(l.id, 'schreiben', 'alle', e.quote, 1) })), erledigt(l, 'schreiben', 'alle'))));
   },
   lesen(inhalt, l, zurueck, neu, bx) {
     l.lesen.forEach((t, i) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null,
-      mitBild(bx.hauptbild(textVon(t.titel, t.text), { bevorzugt: 'szene' }), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t, { figuren: true })], i % 2 ? 'links' : 'rechts'),
+      mitBild(bx.hauptbild(textVon(t.titel, t.text), { titel: t.titel }), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t, { figuren: true })], i % 2 ? 'links' : 'rechts'),
       bx.woerter(t.text, 6),
       h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
         const lauf = h('div', {}); clear(inhalt).append(h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), lesetext(t)), lauf);
@@ -231,7 +231,7 @@ const BLOECKE = {
       const player = hoerPlayer(t);
       const aufgaben = h('div', {});
       // Bild nur aus Titel und Situation (der Hörtext selbst bleibt ein Hörtext)
-      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation), { bevorzugt: 'szene' }), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), ...situation(t, l.niveau), player], i % 2 ? 'links' : 'rechts'),
+      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation), { titel: t.titel }), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), ...situation(t, l.niveau), player], i % 2 ? 'links' : 'rechts'),
         h('div', { class: 'knopfreihe' }, btn(`Aufgaben starten (${t.aufgaben.length})`, (e) => { e.currentTarget.remove(); runExercises(aufgaben, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (r) => { versucht = true; store.setTeil(l.id, 'hoeren', t.id, r.quote, l.hoeren.length); } }); }), tKnopf),
         h('p', { class: 'klein' }, 'Das Transkript ist erst nach deinem Versuch gedacht.'), skript, aufgaben);
       inhalt.append(box);

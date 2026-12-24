@@ -865,3 +865,27 @@ html[dir=rtl] .uebung-typ{text-transform:none;letter-spacing:0;font-size:.82rem}
 /* Arabische Erklärungen: rechtsbündig, Aufzählungspunkte rechts */
 html[lang=ar] div.ar-text:not(.ar-untertitel) p,html[lang=ar] ul.ar-liste li{text-align:right;direction:rtl;unicode-bidi:isolate}
 html[lang=ar] ul.ar-liste{direction:rtl;padding-left:0;padding-right:1.4em}
+
+/* Regelgrafiken neben der Grammatik (js/regelbild.js) */
+.text-bild.tb-regel{grid-template-columns:minmax(0,1fr) 250px}.text-bild.tb-links.tb-regel{grid-template-columns:250px minmax(0,1fr)}
+.rb{margin:0;padding:14px;border:1px solid var(--rand);border-radius:16px;background:var(--bg);display:flex;flex-direction:column;align-items:stretch;gap:9px;font-size:.95rem;line-height:1.3;text-align:center}
+.rb small{display:block;font-size:.78rem;color:var(--leise);font-weight:600}
+.rb-chip{padding:6px 9px;border:1.5px solid var(--rand);border-radius:10px;background:var(--flaeche);font-weight:600;overflow-wrap:break-word}.rb-paar .rb-chip{padding:6px 5px}
+.rb-kern{border-color:var(--akzent);background:var(--akzent-hell);color:var(--akzent)}
+.rb-pfeil{color:var(--gold);font-weight:800;line-height:1}
+.rb-paar{display:grid;grid-template-columns:minmax(min-content,1fr) auto minmax(min-content,1fr);gap:6px;align-items:center}
+.rb-paar.rb-hoch{grid-template-columns:1fr;gap:4px}.rb-paar.rb-hoch+.rb-paar{margin-top:7px}
+.rb-kopf{margin-bottom:-4px}
+.rb-satz{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center}.rb-satz .rb-chip{padding:5px 8px}
+.rb-satz+.rb-satz{padding-top:9px;border-top:1px dashed var(--rand)}
+.rb-feld{padding:9px 10px;border-radius:12px;border:1.5px solid var(--rand);background:var(--flaeche)}
+.rb-f1{border-color:var(--akzent);background:var(--akzent-hell)}.rb-f2{border-color:var(--gold);background:var(--gold-hell)}
+.rb-skala{display:grid;grid-template-columns:86px 1fr;gap:8px;align-items:center;text-align:start;font-weight:600}
+.rb-skala i{height:12px;border-radius:6px;background:var(--rand);overflow:hidden}.rb-skala b{display:block;height:100%;background:var(--akzent);border-radius:6px}
+.rb-zeit{display:flex;flex-direction:column;gap:14px;text-align:start;border-inline-start:3px solid var(--gold);margin-inline-start:8px;padding-inline-start:18px}
+.rb-zeit>div{position:relative}.rb-zeit>div::before{content:"";position:absolute;left:-27px;top:3px;width:15px;height:15px;box-sizing:border-box;border-radius:50%;background:var(--flaeche);border:4px solid var(--akzent)}
+.rb-blase{padding:9px 12px;border-radius:14px 14px 14px 3px;background:var(--flaeche);border:1.5px solid var(--rand);font-weight:600;text-align:start;margin-inline-end:22px}
+.rb-blase.rb-b2{border-radius:14px 14px 3px 14px;background:var(--akzent-hell);border-color:var(--akzent);margin-inline:22px 0}
+.rb-pruef{display:flex;gap:9px;align-items:center;text-align:start;font-weight:600}.rb-pruef span{flex:none;width:24px;height:24px;display:grid;place-items:center;border-radius:7px;background:var(--akzent);color:var(--akzent-text)}
+.rb-ort svg{display:block;margin:4px auto}.rb-haus{fill:var(--flaeche);stroke:var(--akzent);stroke-width:3;stroke-linejoin:round}.rb-ball{fill:var(--gold)}.rb-weg{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.text-bild.tb-regel,.text-bild.tb-links.tb-regel{grid-template-columns:1fr}.text-bild.tb-regel>.bild{order:1;position:static;width:min(320px,100%);margin:0 auto}}

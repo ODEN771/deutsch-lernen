@@ -125,7 +125,7 @@ function schritt(s, i, bx) {
     const innen = h('div', {});
     if (s.text && s.typ !== 'tipp') innen.append(...absaetze(s.text));
     if (art) art(innen, s);
-    box.append(kopf, mitBild(bx.hauptbild(deText(s)), innen, i % 2 ? 'links' : 'rechts'));
+    box.append(kopf, mitBild(bx.hauptbild(s.typ === 'dialog' ? deText(s) : '', { titel: s.titel }), innen, i % 2 ? 'links' : 'rechts'));
     return box;
   }
   box.append(kopf);

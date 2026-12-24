@@ -26,22 +26,25 @@ const ENDUNGEN = ['', 'e', 'er', 'en', 'n', 's', 'es', 'chen'];
 const AM_ENDE_OK = new Set(['haus', 'land', 'buch', 'brot', 'geld', 'turm', 'kind', 'tisch', 'stuhl', 'stadt', 'zimmer']);
 const DING_LISTE = Object.entries(DINGE).map(([id, [artikel, wort]]) => ({ id, artikel, wort, k: klein(wort) })).sort((a, b) => b.k.length - a.k.length);
 
-function dingImWort(tok) {
+// genau: nur das Wort selbst (mit Endung), keine Zusammensetzungen – sonst zeigt „Stadttheater“ eine Stadt
+function dingImWort(tok, genau) {
   if (!/^[A-ZÄÖÜ]/.test(tok)) return null; // Nomen sind großgeschrieben
   const t = klein(tok);
   for (const d of DING_LISTE) {
+    if (d.k.length < 3) { if (t === d.k || t === d.k + 'er') return d.id; continue; } // „Ein“ ist kein Ei
     const formen = [d.k, umlaut(d.k)];
     if (formen.some((f) => ENDUNGEN.some((e) => t === f + e))) return d.id;
+    if (genau) continue;
     if (d.k.length >= 5 && t.startsWith(d.k) && t.length - d.k.length >= 3) return d.id;
     if ((d.k.length >= 6 || AM_ENDE_OK.has(d.k)) && t.length > d.k.length + 2 && formen.some((f) => ENDUNGEN.some((e) => t.endsWith(f + e)))) return d.id;
   }
   return null;
 }
 // Alle Dinge, die in einem deutschen Text vorkommen (Reihenfolge des ersten Auftretens)
-export function dingeIn(text) {
+export function dingeIn(text, genau = false) {
   const out = [];
   for (const tok of String(text || '').match(/[A-Za-zÄÖÜäöüß-]+/g) || []) {
-    const id = dingImWort(tok.replace(/-$/, '')); if (id && !out.includes(id)) out.push(id);
+    const id = dingImWort(tok.replace(/-$/, ''), genau); if (id && !out.includes(id)) out.push(id);
   }
   return out;
 }
@@ -93,22 +96,18 @@ export function bildKontext(seed = '', kontext = '') {
   return {
     hat: (id) => szenen.has(id),
     szene: (text) => naechsteSzene(text),
-    // Hauptbild für einen Textblock: passendes Ding → Person → noch nicht gezeigtes Ding der Lektion → kein Bild
-    hauptbild(text, { bevorzugt } = {}) {
-      const ds = dingeIn(text).filter((d) => !dinge.has(d));
+    // Hauptbild für einen Textblock: Ein Ding nur, wenn der TITEL davon handelt (nicht, weil es irgendwo im Text steht),
+    // sonst eine Person, die im Text vorkommt, sonst kein Bild (mitBild(null, …) zeigt dann nur den Text).
+    hauptbild(text, { titel = '' } = {}) {
+      const ds = /zwischen den stühlen/i.test(titel) ? [] : dingeIn(titel, true).filter((d) => !dinge.has(d));
       if (ds.length) { dinge.add(ds[0]); return { art: 'ding', id: ds[0], el: dingBild(ds[0]) }; }
       const f = figurenIn(text)[0];
       if (f) return { art: 'figur', id: f, el: h('figure', { class: 'bild bild-portrait' }, figurBild(f), h('figcaption', { 'data-kein-i18n': '' }, FIGUREN[f])) };
-      // Statt dasselbe Szenenbild zu wiederholen: lieber ein noch nicht gezeigtes Ding aus der Lektion
-      // Die acht alten Szenenbilder werden nicht mehr als Schmuck wiederholt: lieber ein noch nicht gezeigtes Ding
-      // aus der Lektion – oder gar kein Bild (mitBild(null, …) zeigt dann nur den Text).
-      const d = dingeIn(kontext).find((x) => !dinge.has(x));
-      if (d) { dinge.add(d); return { art: 'ding', id: d, el: dingBild(d) }; }
       return null;
     },
     // weitere Dinge aus dem Text als kleine Bildleiste (ohne die schon gezeigten)
     woerter(text, max = 5) {
-      const ds = dingeIn(text).filter((d) => !dinge.has(d)).slice(0, max);
+      const ds = dingeIn(text, true).filter((d) => !dinge.has(d)).slice(0, max);
       ds.forEach((d) => dinge.add(d));
       return ds.length ? h('div', { class: 'bild-woerter' }, ds.map((d) => dingBild(d, 'klein'))) : null;
     },

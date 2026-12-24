@@ -151,6 +151,17 @@ def anweisungen(o, d):
         for v in o: n += anweisungen(v, d)
     return n
 
+def skizzen(ar, aus):
+    """_skizzen.txt: je Zeile "b2-11.1 paar kann > …" → Feld skizze im Grammatikthema (Darstellung: js/regelbild.js)"""
+    n = 0
+    for z in open(os.path.join(ar, '_skizzen.txt'), encoding='utf-8'):
+        if not z.strip(): continue
+        k, text = z.strip().split(' ', 1); niv, l, i = re.fullmatch(r'(\w\d)-(\d+)\.(\d)', k).groups()
+        p = os.path.join(aus, niv, f'lektion-{l}.json'); lek = json.load(open(p, encoding='utf-8'))
+        lek['grammatik'][int(i)]['skizze'] = text; n += 1
+        json.dump(lek, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return n
+
 def einbauen(klar, ar, aus):
     if os.path.exists(aus): shutil.rmtree(aus)
     shutil.copytree(klar, aus)
@@ -161,6 +172,7 @@ def einbauen(klar, ar, aus):
         f = anwenden(lek, bloecke(p))
         if f: sys.exit(f'{rel}: unbekannte Schlüssel {f}')
         json.dump(lek, open(z, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(skizzen(ar, aus), 'Regelgrafiken')
     d, n = allgemein(ar), 0
     for z in sorted(glob.glob(os.path.join(aus, '[ab][12]', '*.json'))):
         if os.path.basename(os.path.dirname(z)) == 'b2': continue
