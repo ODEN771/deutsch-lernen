@@ -93,7 +93,7 @@ export async function grundlagen(seite) {
         h('p', { class: 'klein' }, `${m.lektionen.filter((l) => bestanden(l.id)).length} von ${m.lektionen.length} Lektionen geschafft`), bar(m.lektionen.filter((l) => bestanden(l.id)).length / m.lektionen.length, 'Fortschritt'))),
       h('div', { class: 'gitter gl-gitter' }, m.lektionen.map((l) => {
         nr++; const s = stand(l.id);
-        const tb = themaBild(l.id), b = tb ? null : bx.hauptbild(deText(l)), bild = tb || (b ? (b.el.classList.add('kachel-bild'), b.el) : null);
+        const bild = themaBild(l.id);
         return h('a', { class: 'kachel gl-kachel mit-bild' + (bestanden(l.id) ? ' fertig' : '') + (frei(m) ? '' : ' gesperrt'), href: `#/grundlagen/${l.id}` }, bild,
           h('span', { class: 'gl-nr' }, bestanden(l.id) ? '✔' : frei(m) ? nr : '🔒'),
           h('h3', { lang: KS }, l.titel), h('p', { class: 'klein', lang: KS, dir: 'auto' }, l.ziel),
@@ -125,7 +125,7 @@ function schritt(s, i, bx) {
     const innen = h('div', {});
     if (s.text && s.typ !== 'tipp') innen.append(...absaetze(s.text));
     if (art) art(innen, s);
-    box.append(kopf, mitBild(bx.hauptbild(s.typ === 'dialog' ? deText(s) : '', { titel: s.titel }), innen, i % 2 ? 'links' : 'rechts'));
+    box.append(kopf, innen);
     return box;
   }
   box.append(kopf);

@@ -82,7 +82,7 @@ export function rollenBild(rolle) {
 // ---- Auswahl pro Seite: jede Seite bekommt einen Bild-Kontext, damit sich Bilder nicht wiederholen ----
 // kontext: Text der ganzen Seite/Lektion – passt ein Abschnitt zu keinem Thema, kommt die Szene, die zur Lektion passt
 export function bildKontext(seed = '', kontext = '') {
-  const szenen = new Set(), dinge = new Set();
+  const szenen = new Set();
   const rang = szenePunkte(kontext);
   const naechsteSzene = (text, nur) => {
     const p = szenePunkte(text);
@@ -96,21 +96,6 @@ export function bildKontext(seed = '', kontext = '') {
   return {
     hat: (id) => szenen.has(id),
     szene: (text) => naechsteSzene(text),
-    // Hauptbild für einen Textblock: Ein Ding nur, wenn der TITEL davon handelt (nicht, weil es irgendwo im Text steht),
-    // sonst eine Person, die im Text vorkommt, sonst kein Bild (mitBild(null, …) zeigt dann nur den Text).
-    hauptbild(text, { titel = '' } = {}) {
-      const ds = /zwischen den stühlen/i.test(titel) ? [] : dingeIn(titel, true).filter((d) => !dinge.has(d));
-      if (ds.length) { dinge.add(ds[0]); return { art: 'ding', id: ds[0], el: dingBild(ds[0]) }; }
-      const f = figurenIn(text)[0];
-      if (f) return { art: 'figur', id: f, el: h('figure', { class: 'bild bild-portrait' }, figurBild(f), h('figcaption', { 'data-kein-i18n': '' }, FIGUREN[f])) };
-      return null;
-    },
-    // weitere Dinge aus dem Text als kleine Bildleiste (ohne die schon gezeigten)
-    woerter(text, max = 5) {
-      const ds = dingeIn(text, true).filter((d) => !dinge.has(d)).slice(0, max);
-      ds.forEach((d) => dinge.add(d));
-      return ds.length ? h('div', { class: 'bild-woerter' }, ds.map((d) => dingBild(d, 'klein'))) : null;
-    },
   };
 }
 

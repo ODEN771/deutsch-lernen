@@ -921,3 +921,7 @@ html[lang=ar] ul.ar-liste{direction:rtl;padding-left:0;padding-right:1.4em}
   .klein-gitter>.kachel.mit-bild h3,.bereich-gitter>.kachel.mit-bild h3{font-size:1rem;overflow-wrap:anywhere;hyphens:auto}
 }
 .lp-weg{align-items:start}
+
+/* Ausgesuchtes Bild neben Lese- und Hörtexten */
+.text-bild.tb-lese{grid-template-columns:minmax(0,1fr) minmax(220px,300px)}.text-bild.tb-links.tb-lese{grid-template-columns:minmax(220px,300px) minmax(0,1fr)}
+@media(max-width:900px){.text-bild.tb-lese,.text-bild.tb-links.tb-lese{grid-template-columns:1fr}.text-bild.tb-lese>.bild{order:-1;position:static}}

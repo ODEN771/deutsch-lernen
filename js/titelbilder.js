@@ -73,7 +73,7 @@ export const THEMA_ALT = {
   'gl-ausdruecke': ['Mia und Karim grüßen den Bäcker in der Bäckerei.', 'ميا وكريم يحيّيان الخبّاز في المخبز.', 'Mia and Karim greet the baker in the bakery.'],
   'gl-grammatik': ['Mia setzt blaue, rote und grüne Puzzleteile zusammen.', 'ميا تركّب قطع أحجية زرقاء وحمراء وخضراء.', 'Mia joins blue, red and green puzzle pieces.'],
   'grundkurs': ['Karim steigt fröhlich die erste Stufe einer bunten Treppe hinauf.', 'كريم يصعد بفرح أول درجة من درج ملوّن.', 'Karim happily takes the first step of a colourful staircase.'],
-  'niveau-a1': ['Karim kommt mit Koffer und Wörterbuch am Bahnhof an und winkt.', 'كريم يصل إلى المحطة بحقيبة وقاموس ويلوّح.', 'Karim arrives at the station with a suitcase and a dictionary and waves.'],
+  'niveau-a1': ['Karim kommt mit Koffer und deutschem Wörterbuch am Bahnhof an und winkt.', 'كريم يصل إلى المحطة بحقيبة وقاموس ويلوّح.', 'Karim arrives at the station with a suitcase and a dictionary and waves.'],
   'niveau-a2': ['Karim kauft auf dem Markt ein und unterhält sich mit der Verkäuferin.', 'كريم يتسوق في السوق ويتحدث مع البائعة.', 'Karim shops at the market and chats with the seller.'],
   'niveau-b1': ['Karim erzählt Freunden im Café eine Geschichte, alle lachen.', 'كريم يروي قصة لأصدقائه في المقهى والجميع يضحك.', 'Karim tells friends a story at a café and everyone laughs.'],
   'niveau-b2': ['Karim spricht als Gast im Radiostudio selbstbewusst ins Mikrofon.', 'كريم ضيف في استوديو إذاعي ويتحدث بثقة أمام الميكروفون.', 'Karim speaks confidently into the microphone as a guest in a radio studio.'],

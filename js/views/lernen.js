@@ -12,6 +12,7 @@ import { lektionBild, geschichteBild, kulturBild } from '../titelbilder.js';
 import { foto, bandKopf, KULTUR } from '../fotos.js';
 import { AR, stufe, arText, arZeile, deutschOriginal } from '../arabisch.js';
 import { regelBild } from '../regelbild.js';
+import { textBild } from '../textbilder.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild, dingBild, dingeIn, figurenIn, figurBild, rollenBild } from '../bilder.js';
 
 export const kruemel = (...teile) => h('nav', { class: 'kruemel', 'aria-label': 'Pfad' }, teile.map(([t, href], i) => [i ? ' › ' : '', href ? h('a', { href }, t) : h('span', {}, t)]));
@@ -94,7 +95,7 @@ export async function lektion(seite, p) {
     const inhaltLk = !mitAr ? [h('h2', {}, `🗺️ Landeskunde: ${lk.titel}`), h('p', {}, lk.text)]
       : [h('h2', {}, `🗺️ Landeskunde: ${lk.titel}`), lk.titelAr ? arText(lk.titelAr, 'ar-untertitel') : null,
         ...(stufe(l.niveau) >= 4 ? [de, h('div', { class: 'ar-hilfe' }, arText(lk.textAr))] : [arText(lk.textAr), deutschOriginal(de, l.niveau, '🇩🇪 النص بالألمانية – Auf Deutsch')])];
-    seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild((() => { const k = kulturBild(l.id); return k ? { art: 'szene', el: k } : bx.hauptbild(textVon(lk.titel, lk.text)); })(), inhaltLk)));
+    seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild((() => { const k = kulturBild(l.id); return k ? { art: 'szene', el: k } : null; })(), inhaltLk)));
   }
 }
 function inhaltInfo(l, b) {
@@ -131,7 +132,6 @@ function bildKarte(inhalt, l, b, zurueck, bx) {
   const los = (titel, uebungen, merken) => starte(inhalt, { titel, uebungen, zurueck, onFertig: (e) => { if (merken) store.setBild(l.id, b, e.quote); } });
   const sz0 = l.bildwelt?.szene?.datei, sz = null; // das Szenenbild erscheint nur noch in der Übung selbst
   return h('section', { class: 'karte-box bild-karte' }, h('h2', {}, '🖼 Übungen mit Bildern', q != null ? h('span', { class: q >= 0.8 ? 'bestanden' : 'offen' }, q >= 0.8 ? ` ✔ ${pct(q)} %` : ` ${pct(q)} %`) : null),
-    sz0 ? mitBild(sz ? { art: 'szene', el: szeneBild(sz) } : null, h('div', { class: 'bild-woerter' }, (l.bildwelt.dinge || []).slice(0, sz ? 6 : 8).map((d) => dingBild(d.id, 'klein')))) : null,
     h('p', {}, { lesen: 'Wörter im Bild entdecken, Bilder und Sätze zuordnen, Alltagstexte lesen.', hoeren: 'Hören und das richtige Bild antippen, Bilder ordnen, dem Weg auf dem Stadtplan folgen.', schreiben: 'Ein Bild beschreiben, eine Postkarte schreiben, ein Formular ausfüllen, einen Comic ergänzen.' }[b]),
     h('div', { class: 'knopfreihe' }, btn(`Alle Bild-Übungen (${alle.length})`, () => los(`Bild-Übungen Lektion ${l.nummer}`, alle, true)),
       arten.map((a) => h('button', { type: 'button', class: 'btn sek', onclick: () => los(BILDNAMEN[a], alle.filter((x) => (x.art || x.typ) === a)) }, h('span', {}, BILDNAMEN[a]), ` (${alle.filter((x) => (x.art || x.typ) === a).length})`))));
@@ -192,7 +192,7 @@ const BLOECKE = {
   sprechen(inhalt, l, zurueck, neu, bx) {
     const fertig = (t) => { store.setTeil(l.id, 'sprechen', t.id, 1, l.sprechen.length); store.addXP(10); toast('Gut gemacht! Aufgabe als erledigt markiert.'); neu(); };
     l.sprechen.forEach((t) => {
-      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation, t.zeilen, t.figur), { titel: t.titel }), [h('h2', {}, AR && t.titelAr ? h('span', { lang: 'de' }, t.titel) : t.titel, erledigt(l, 'sprechen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null, ...situation(t, l.niveau)]));
+      const box = h('article', { class: 'karte-box' }, h('div', {}, [h('h2', {}, AR && t.titelAr ? h('span', { lang: 'de' }, t.titel) : t.titel, erledigt(l, 'sprechen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null, ...situation(t, l.niveau)]));
       if (t.typ === 'dialog') {
         resetRollen();
         box.append(h('div', { class: 'knopfreihe' }, ...(() => { const st = steuerung(); return [btn('▶ Ganzen Dialog hören', async () => { st.an(); await speakDialog(t.zeilen); st.aus(); }), st.el]; })()),
@@ -216,8 +216,7 @@ const BLOECKE = {
   },
   lesen(inhalt, l, zurueck, neu, bx) {
     l.lesen.forEach((t, i) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null,
-      mitBild(bx.hauptbild(textVon(t.titel, t.text), { titel: t.titel }), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t, { figuren: true })], i % 2 ? 'links' : 'rechts'),
-      bx.woerter(t.text, 6),
+      mitBild(i ? null : textBild(l.id, 'lesen'), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t, { figuren: true })], i % 2 ? 'links' : 'rechts'),
       h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
         const lauf = h('div', {}); clear(inhalt).append(h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), lesetext(t)), lauf);
         runExercises(lauf, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (e) => store.setTeil(l.id, 'lesen', t.id, e.quote, l.lesen.length) });
@@ -235,7 +234,7 @@ const BLOECKE = {
       const player = hoerPlayer(t);
       const aufgaben = h('div', {});
       // Bild nur aus Titel und Situation (der Hörtext selbst bleibt ein Hörtext)
-      const box = h('article', { class: 'karte-box' }, mitBild(bx.hauptbild(textVon(t.titel, t.situation), { titel: t.titel }), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), ...situation(t, l.niveau), player], i % 2 ? 'links' : 'rechts'),
+      const box = h('article', { class: 'karte-box' }, mitBild(i ? null : textBild(l.id, 'hoeren'), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), ...situation(t, l.niveau), player], i % 2 ? 'links' : 'rechts'),
         h('div', { class: 'knopfreihe' }, btn(`Aufgaben starten (${t.aufgaben.length})`, (e) => { e.currentTarget.remove(); runExercises(aufgaben, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (r) => { versucht = true; store.setTeil(l.id, 'hoeren', t.id, r.quote, l.hoeren.length); } }); }), tKnopf),
         h('p', { class: 'klein' }, 'Das Transkript ist erst nach deinem Versuch gedacht.'), skript, aufgaben);
       inhalt.append(box);

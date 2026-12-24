@@ -70,6 +70,6 @@ export async function home(seite) {
   // Wort des Tages + Landeskunde (aus den Lektionsdaten, wechselt täglich)
   const ls = await ladeNiveau(s.profile.niveau || 'A1').catch(() => []);
   const lks = ls.filter((l) => l.landeskunde), lkL = lks[Math.floor(Date.now() / 864e5) % Math.max(1, lks.length)], lk = lkL?.landeskunde, tw = tagesWort(ls);
-  if (tw) seite.append(h('section', { class: 'gitter' }, tw), lk ? h('section', { class: 'karte-box landeskunde' }, mitBild((() => { const k = themaBild('k-' + lkL.id, 'neben'); return k ? { art: 'szene', el: k } : bx.hauptbild(textVon(lk.titel, lk.text)); })(), [h('h2', {}, `🗺️ ${lk.titel}`), h('p', {}, lk.text)])) : '');
+  if (tw) seite.append(h('section', { class: 'gitter' }, tw), lk ? h('section', { class: 'karte-box landeskunde' }, mitBild((() => { const k = themaBild('k-' + lkL.id, 'neben'); return k ? { art: 'szene', el: k } : null; })(), [h('h2', {}, `🗺️ ${lk.titel}`), h('p', {}, lk.text)])) : '');
   seite.append(werkzeugKasten(s.profile.niveau || 'A1'));
 }
