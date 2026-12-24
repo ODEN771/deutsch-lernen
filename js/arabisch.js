@@ -8,18 +8,40 @@ import { sprache } from './i18n.js';
 export const AR = sprache === 'ar';
 export const stufe = (n) => ({ A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 })[String(n || '').toUpperCase().slice(0, 2)] || 1;
 
-// Läufe aus lateinischen Wörtern (mit Umlauten), auch mehrere Wörter, Bindestrich-Endungen und deutsche Anführungszeichen
-const LATEIN = /([„"(]?[A-Za-zÄÖÜäöüß0-9][A-Za-zÄÖÜäöüß0-9'’]*(?:(?:[ ./–-]|, )+[-A-Za-zÄÖÜäöüß0-9][A-Za-zÄÖÜäöüß0-9'’]*)*[“")]?)/g;
+// Deutsche Läufe im arabischen Text finden: alles zwischen zwei arabischen Stellen, mit Pfeilen, Kommas und Punkten darin.
+// Klammern kommen nur mit in den Lauf, wenn beide Seiten darin liegen – sonst stünden sie auf der falschen Seite.
+const W = 'A-Za-zÄÖÜäöüß0-9';
 const istWort = (s) => /[A-Za-zÄÖÜäöüß]/.test(s);
+const NICHT_AR = /([^\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF«»]+)/;
+const KERN = new RegExp(`(?:(?<![${W}])[-…„"]+ ?)?[${W}](?:.*[${W}])?(?:[-…“"?!]|…)*`, 's');
+
+// erste Klammer ohne Partner (Stelle) oder -1
+function offeneKlammer(s) {
+  const auf = [];
+  for (let i = 0; i < s.length; i++) { if (s[i] === '(') auf.push(i); else if (s[i] === ')') { if (!auf.length) return i; auf.pop(); } }
+  return auf.length ? auf[0] : -1;
+}
+function laeufe(seg) {
+  if (!istWort(seg)) return [[seg, false]];
+  const m = seg.match(KERN); if (!m) return [[seg, false]];
+  let von = m.index, bis = von + m[0].length;
+  // schließende Klammer direkt danach mitnehmen, wenn die öffnende im Lauf liegt: "Balkon (der)"
+  while (seg[bis] === ')' && offeneKlammer(seg.slice(von, bis)) >= 0 && offeneKlammer(seg.slice(von, bis + 1)) < 0) bis++;
+  const k = offeneKlammer(seg.slice(von, bis));
+  if (k >= 0) return [...(von ? [[seg.slice(0, von), false]] : []), ...laeufe(seg.slice(von, von + k)), [seg[von + k], false], ...laeufe(seg.slice(von + k + 1))].filter((x) => x[0]);
+  return [[seg.slice(0, von), false], [seg.slice(von, bis), istWort(seg.slice(von, bis))], [seg.slice(bis), false]].filter((x) => x[0]);
+}
+// Text in [Stück, istDeutsch] zerlegen; Nummern und Spiegelstriche am Zeilenanfang bleiben arabisch geordnet
+export function zerlege(text) {
+  const n = text.match(/^(?:\d+[.)]|•)\s*/), kopf = n ? n[0] : '';
+  return [...(kopf ? [[kopf, false]] : []), ...text.slice(kopf.length).split(NICHT_AR).filter(Boolean).flatMap(laeufe)];
+}
 
 function absatz(text, tag) {
   const el = h(tag, {});
   String(text).split(/\*\*(.+?)\*\*/).forEach((teil, i) => {
     const ziel = i % 2 ? h('strong', {}) : el;
-    teil.split(LATEIN).forEach((x, j) => {
-      if (!x) return;
-      ziel.append(j % 2 && istWort(x) ? h('bdi', { lang: 'de', dir: 'ltr', class: 'de-wort' }, x) : x);
-    });
+    zerlege(teil).forEach(([x, de]) => ziel.append(de ? h('bdi', { lang: 'de', dir: 'ltr', class: 'de-wort' }, x) : x));
     if (i % 2) el.append(ziel);
   });
   return el;

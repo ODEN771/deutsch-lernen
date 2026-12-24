@@ -861,3 +861,7 @@ html[dir=rtl] .uebung-typ{text-transform:none;letter-spacing:0;font-size:.82rem}
 .logo-stufen span:nth-child(3){background:#FFCE00;color:#111;margin-bottom:6px}
 .z-logo i{border-radius:4px}
 .auth-mobil .lp-logo,.auth-mobil .lp-logo b{color:var(--text)!important}
+
+/* Arabische Erklärungen: rechtsbündig, Aufzählungspunkte rechts */
+html[lang=ar] div.ar-text:not(.ar-untertitel) p,html[lang=ar] ul.ar-liste li{text-align:right;direction:rtl;unicode-bidi:isolate}
+html[lang=ar] ul.ar-liste{direction:rtl;padding-left:0;padding-right:1.4em}

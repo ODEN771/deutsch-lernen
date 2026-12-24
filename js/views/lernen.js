@@ -143,7 +143,7 @@ export function grammatikKarte(g, bx = bildKontext(g.thema), i = 0, niveau = 'A1
   const box = h('article', { class: 'karte-box grammatik' + (AR && a.erklaerung ? ' mit-ar' : '') }, mitBild(bild, [...kopf, ...erkl], i % 2 ? 'links' : 'rechts'));
   const deListe = (xs) => h('ul', { lang: 'de' }, xs.map((r) => h('li', {}, r)));
   if (g.regeln?.length) {
-    if (a.regeln?.length) box.append(h('h3', {}, 'Regeln'), h('ul', { class: 'ar-liste' }, a.regeln.map((r) => h('li', {}, arZeile(r)))));
+    if (a.regeln?.length) box.append(h('h3', {}, 'Regeln'), h('ul', { class: 'ar-liste', dir: 'rtl' }, a.regeln.map((r) => h('li', {}, arZeile(r)))));
     else box.append(h('h3', {}, 'Regeln'), h('ul', {}, g.regeln.map((r) => h('li', {}, r))));
   }
   (g.struktur || []).forEach((s) => box.append(h('figure', { class: 'struktur' }, h('figcaption', {}, s.titel), h('div', { class: 'satzgrafik' }, s.felder.map((f) => h('span', { class: 'sg-wort' + (f.verb ? ' sg-verb' : '') }, h('small', {}, f.label), f.text))))));
