@@ -31,7 +31,7 @@ def bloecke(pfad):
     def ende():
         if schl is not None: erg[schl] = '\n'.join(zeilen).strip()
     for z in open(pfad, encoding='utf-8').read().split('\n'):
-        m = re.match(r'^@(\S+)\s*$', z)
+        m = re.match(r'^@((?:lk|g\d+|sp\d+|sw\d+|ho\d+|le\d+)(?:\.\S.*?)?)\s*$', z)
         if m: ende(); schl, zeilen = m.group(1), []
         elif schl is not None: zeilen.append(z)
     ende()
