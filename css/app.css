@@ -925,3 +925,6 @@ html[lang=ar] ul.ar-liste{direction:rtl;padding-left:0;padding-right:1.4em}
 /* Ausgesuchtes Bild neben Lese- und Hörtexten */
 .text-bild.tb-lese{grid-template-columns:minmax(0,1fr) minmax(220px,300px)}.text-bild.tb-links.tb-lese{grid-template-columns:minmax(220px,300px) minmax(0,1fr)}
 @media(max-width:900px){.text-bild.tb-lese,.text-bild.tb-links.tb-lese{grid-template-columns:1fr}.text-bild.tb-lese>.bild{order:-1;position:static}}
+.pr-angebot .btn.pr-paypal{margin-top:0;background:#ffc439;color:#111;border-color:#ffc439}
+.pr-angebot .btn.pr-paypal:hover{background:#f2b52b}
+.pr-angebot .btn[hidden]{display:none}

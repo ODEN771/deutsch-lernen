@@ -65,7 +65,7 @@ async function premiumHolen() {
 }
 function premiumAnwenden({ pay }) {
   const p = store.s.profile, jetzt = Date.now() / 1000;
-  if (pay) { p.premiumBis = pay.bis || 0; p.besitzer = !!pay.besitzer; p.alleFrei = !!pay.alleFrei; setzePass(pay.zugang); }
+  if (pay) { p.premiumBis = pay.bis || 0; p.besitzer = !!pay.besitzer; p.alleFrei = !!pay.alleFrei; p.paypal = pay.paypal || ''; p.stripeAbo = !!pay.stripeAbo; setzePass(pay.zugang); }
   // Ist der Bezahldienst gerade nicht erreichbar, gilt das zuletzt bekannte Ablaufdatum weiter
   // Premium-Inhalte liefert nur der Bezahldienst – er entscheidet (Zahlung, Besitzer, Aktion „alles frei“)
   const aktiv = pay ? !!(pay.paid || pay.besitzer || pay.alleFrei) : (p.premiumBis || 0) > jetzt;

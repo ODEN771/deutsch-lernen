@@ -62,18 +62,25 @@ export async function bezahlStatus() {
 }
 
 // Besitzer-Bereich: Aufrufe an den Bezahldienst (nur mit dem angemeldeten Besitzer-Konto erlaubt – geprüft auf dem Server)
-export async function adminAufruf(was, body) {
+export const adminAufruf = (was, body) => dienstAufruf('admin/' + was, body);
+async function dienstAufruf(pfad, body) {
   const v = await verbinden(); await v.bereit;
   const u = v.auth.currentUser; if (!u) throw new Error('Bitte melde dich an.');
-  const r = await fetch(`${BEZAHL_DIENST}/admin/${was}`, { method: 'POST', headers: { Authorization: 'Bearer ' + (await u.getIdToken()), 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
+  const r = await fetch(`${BEZAHL_DIENST}/${pfad}`, { method: 'POST', headers: { Authorization: 'Bearer ' + (await u.getIdToken()), 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
   const d = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(d.error || 'Fehler ' + r.status);
   return d;
 }
 // Öffentlicher Hinweis (vom Besitzer gesetzt)
 export async function seitenHinweis() {
-  try { const r = await fetch(`${BEZAHL_DIENST}/info`); return r.ok ? (await r.json()).hinweis || '' : ''; } catch { return ''; }
+  return (await info()).hinweis || '';
 }
+let infoLauf = null;
+const info = () => (infoLauf ||= fetch(`${BEZAHL_DIENST}/info`).then((r) => (r.ok ? r.json() : {})).catch(() => { infoLauf = null; return {}; }));
+// PayPal: nur sichtbar, wenn der Besitzer es eingerichtet und eingeschaltet hat
+export const paypalAn = async () => (await info()).paypal === true;
+// was: 'abo' { id, sprache } → { link } | 'pruefen' { sub } → { ok } | 'kuendigen' → { ok, bis }
+export const paypalAufruf = (was, body) => dienstAufruf('paypal/' + was, body);
 
 // ---- Freunde-Rangliste (freiwillig, standardmäßig aus) ----
 // Sammlung „rangliste“, Dokument = Konto-ID: { name, code, xp, woche, serie, stufe, aktualisiert }.

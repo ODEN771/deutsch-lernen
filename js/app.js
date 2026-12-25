@@ -133,8 +133,8 @@ async function start() {
       history.replaceState(null, '', location.pathname + '#/passwort-neu');
     } else if (q.has('sprache')) history.replaceState(null, '', location.pathname + location.hash);
   } catch { /* egal */ }
-  // Rückkehr von der Stripe-Kasse (?paid=…) → Premium-Seite bestätigt die Zahlung
-  if (/[?&]paid=/.test(location.search)) { try { (await import('./views/premium.js')).rueckkehrVonStripe(); } catch (e) { console.warn(e); } }
+  // Rückkehr von der Kasse (Stripe ?paid=…, PayPal ?paypal=…) → Premium-Seite bestätigt die Zahlung
+  if (/[?&](paid|paypal)=/.test(location.search)) { try { (await import('./views/premium.js')).rueckkehrVonKasse(); } catch (e) { console.warn(e); } }
   startI18n();
   if (!istGewaehlt()) sprachDialog(true);
   nav.append(h('ul', {}, NAV.map(([href, icon, text]) => h('li', {}, h('a', { href }, h('span', { 'aria-hidden': 'true' }, icon), ' ', text)))));

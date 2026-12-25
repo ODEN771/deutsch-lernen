@@ -9,10 +9,16 @@
 // GET  /inhalt?pfad=content/...   header X-Zugang: <pass>
 //                   Premium content: fetched from the website, decrypted HERE and only for paying users / the owner.
 //                   The content key never leaves this worker.
-// GET  /info     <- public: announcement text set by the owner.
+// POST /paypal          <- PayPal webhook, checked with PayPal itself (verify-webhook-signature) before anything happens.
+// POST /paypal/abo      <- signed-in user: creates a PayPal subscription (custom_id = Firebase uid), returns the approval link.
+// POST /paypal/pruefen  <- signed-in user back from PayPal: reads the subscription from PayPal and unlocks if it is paid.
+// POST /paypal/kuendigen<- signed-in user: cancels the own PayPal subscription; access stays until the end of the paid period.
+// POST /admin/paypal    <- owner: { einrichten } creates product, 4 plans and the webhook in PayPal; { an: true|false } shows/hides it.
+// GET  /info     <- public: announcement text set by the owner, and whether PayPal is switched on.
 // POST /admin/*  <- owner only (Firebase token + owner record in KV). /admin/anspruch claims the owner role with the owner code.
 //
 // Bindings: KV namespace PAID (shared with sqlquest-pay). Secrets: STRIPE_WEBHOOK_SECRET, SITE_SECRET.
+// PayPal (optional): secrets PAYPAL_CLIENT_ID, PAYPAL_SECRET; variable PAYPAL_UMGEBUNG = 'sandbox' for tests (then only the owner can use it).
 // From SITE_SECRET the worker derives: content key (HMAC 'inhalt-v1'), pass key (HMAC 'zugang-v1'), owner code (HMAC 'besitzer-v1').
 const PROJECT = 'deutsch-lernen-4ee0c';
 const ORIGINS = ['https://deutschstepbystep.com', 'https://www.deutschstepbystep.com', 'https://oden771.github.io'];
@@ -107,7 +113,8 @@ async function stripeOk(payload, header, secret) {
 }
 
 // ---- access records in KV ----
-// de:<uid>       { bis, sub, betrag, email, quelle: 'stripe'|'manuell', ... }   (metadata: { bis, email, quelle })
+// de-paypal      { umgebung, produkt, plaene: { m1, m3, m6, j1 }, webhook, an }
+// de:<uid>       { bis, sub, betrag, email, quelle: 'stripe'|'paypal'|'manuell', paypalSub, paypalZahlung, paypalEnde, ... }   (metadata: { bis, email, quelle })
 // desub:<sub>    uid
 // user:<uid>     { email, name, seit }                                          (metadata: same)
 // besitzer:<uid> '1'
@@ -143,6 +150,135 @@ async function stripe(req, env) {
   return new Response('ok');
 }
 
+// ---- PayPal ----
+// Plan id -> [name, months, price in US cents]; same prices as Stripe
+const PP_PLAENE = { m1: ['1 Monat', 1, 500], m3: ['3 Monate', 3, 1200], m6: ['6 Monate', 6, 2500], j1: ['1 Jahr', 12, 5000] };
+const PP_SPRACHE = { de: 'de-DE', en: 'en-US', ar: 'ar-EG' };
+const ppSandbox = (env) => String(env.PAYPAL_UMGEBUNG || '').trim() === 'sandbox';
+const ppBereit = (env) => !!(env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET);
+const ppCfg = async (env) => { const c = JSON.parse((await env.PAID.get('de-paypal')) || 'null'); return c && c.umgebung === (ppSandbox(env) ? 'sandbox' : 'live') ? c : null; };
+const ppAn = async (env) => { const c = ppBereit(env) && await ppCfg(env); return !!(c && c.an); };
+let ppToken = null, ppTokenBis = 0;
+async function pp(env, methode, pfad, body, extra = {}) {
+  const basis = ppSandbox(env) ? 'https://api-m.sandbox.paypal.com' : 'https://api-m.paypal.com';
+  if (!ppToken || Date.now() > ppTokenBis) {
+    const r = await fetch(basis + '/v1/oauth2/token', { method: 'POST', body: 'grant_type=client_credentials',
+      headers: { Authorization: 'Basic ' + btoa(env.PAYPAL_CLIENT_ID.trim() + ':' + env.PAYPAL_SECRET.trim()), 'Content-Type': 'application/x-www-form-urlencoded' } });
+    if (!r.ok) throw new PpFehler('PayPal nimmt die Zugangsdaten nicht an.', r.status);
+    const d = await r.json(); ppToken = d.access_token; ppTokenBis = Date.now() + Math.max(60, (d.expires_in || 600) - 120) * 1000;
+  }
+  const r = await fetch(basis + pfad, { method: methode, headers: { Authorization: 'Bearer ' + ppToken, 'Content-Type': 'application/json', Accept: 'application/json', ...extra },
+    body: body == null ? undefined : typeof body === 'string' ? body : JSON.stringify(body) });
+  if (r.status === 401) ppToken = null;
+  const d = r.status === 204 ? {} : await r.json().catch(() => ({}));
+  if (!r.ok) throw new PpFehler('PayPal: ' + (d.details?.[0]?.description || d.message || 'Fehler ' + r.status), r.status, d.details?.[0]?.issue || d.name);
+  return d;
+}
+class PpFehler extends Error { constructor(t, status, name) { super(t); this.status = status; this.name = name || 'PpFehler'; this.paypal = true; } }
+
+// Reads a subscription from PayPal and records the access it has really paid for. uid = only accept this account.
+async function ppUebernehmen(env, subId, uid = null) {
+  if (!/^I-[A-Z0-9]{6,30}$/.test(String(subId || ''))) return false;
+  const c = await ppCfg(env); if (!c) return false;
+  const s = await pp(env, 'GET', '/v1/billing/subscriptions/' + subId);
+  const konto = s.custom_id, id = Object.keys(c.plaene).find((k) => c.plaene[k] === s.plan_id);
+  if (!konto || !id || (uid && konto !== uid)) return false;
+  if (ppSandbox(env) && !(await istBesitzer(env, konto))) return false; // play money never unlocks a real account
+  const z = s.billing_info?.last_payment, [, monate, cent] = PP_PLAENE[id];
+  const zeit = z?.time ? Math.floor(new Date(z.time).getTime() / 1000) : 0;
+  if (!zeit || z.amount?.currency_code !== 'USD' || Math.round(Number(z.amount?.value) * 100) !== cent) return false;
+  const alt = JSON.parse((await env.PAID.get('de:' + konto)) || 'null');
+  if (alt?.paypalSub === s.id && alt.paypalZahlung === z.time) return true; // this payment is already recorded
+  if (alt?.paypalSub && alt.paypalSub !== s.id) {
+    if (alt.paypalZahlung > z.time) return true; // late event of an older subscription
+    // a new subscription replaces an old one that is still open: nobody pays twice
+    if (!alt.paypalEnde) await pp(env, 'POST', `/v1/billing/subscriptions/${alt.paypalSub}/cancel`, { reason: 'Replaced by a new subscription' }).catch(() => {});
+  }
+  await zugangSetzen(env, konto, plusMonate(zeit, monate) + KULANZ, { paypalSub: s.id, paypalZahlung: z.time, paypalEnde: ['ACTIVE', 'APPROVED'].includes(s.status) ? null : Math.floor(Date.now() / 1000),
+    betrag: cent, email: alt?.email || s.subscriber?.email_address || '', quelle: 'paypal' });
+  return true;
+}
+async function ppBeendet(env, uid, subId) {
+  const alt = JSON.parse((await env.PAID.get('de:' + uid)) || 'null');
+  if (alt?.paypalSub === subId && !alt.paypalEnde) await zugangSetzen(env, uid, alt.bis || 0, { paypalEnde: Math.floor(Date.now() / 1000) });
+}
+
+async function paypalWebhook(req, env) {
+  const roh = await req.text(), c = ppBereit(env) && await ppCfg(env), kopf = (n) => req.headers.get('paypal-' + n) || '';
+  if (!c || !kopf('transmission-sig')) return new Response('bad signature', { status: 400 });
+  let ev; try { ev = JSON.parse(roh); } catch { return new Response('bad json', { status: 400 }); }
+  // the event goes back to PayPal exactly as it came in (no re-serialising)
+  const felder = JSON.stringify({ transmission_id: kopf('transmission-id'), transmission_time: kopf('transmission-time'), cert_url: kopf('cert-url'), auth_algo: kopf('auth-algo'), transmission_sig: kopf('transmission-sig'), webhook_id: c.webhook });
+  const p = await pp(env, 'POST', '/v1/notifications/verify-webhook-signature', felder.slice(0, -1) + ',"webhook_event":' + roh + '}');
+  if (p.verification_status !== 'SUCCESS') return new Response('bad signature', { status: 400 });
+  const o = ev.resource || {};
+  if (ev.event_type === 'PAYMENT.SALE.COMPLETED') { if (o.billing_agreement_id) await ppUebernehmen(env, o.billing_agreement_id); }
+  else if (ev.event_type === 'BILLING.SUBSCRIPTION.ACTIVATED') await ppUebernehmen(env, o.id);
+  else if (/^BILLING\.SUBSCRIPTION\.(CANCELLED|EXPIRED|SUSPENDED)$/.test(ev.event_type) && o.custom_id) await ppBeendet(env, o.custom_id, o.id);
+  return new Response('ok');
+}
+
+async function paypalNutzer(req, env, was) {
+  const n = await firebaseNutzer(req);
+  if (!n) return json(req, { error: 'Bitte melde dich an.' }, 401);
+  if (!ppBereit(env)) return json(req, { error: 'PayPal ist gerade nicht verfügbar.' }, 503);
+  const body = await req.json().catch(() => ({}));
+  try {
+    if (was === 'abo') {
+      const c = await ppCfg(env), plan = Object.hasOwn(PP_PLAENE, String(body.id)) && c?.plaene[body.id];
+      if (!c?.an && !(await istBesitzer(env, n.uid))) return json(req, { error: 'PayPal ist gerade nicht verfügbar.' }, 503);
+      if (ppSandbox(env) && !(await istBesitzer(env, n.uid))) return json(req, { error: 'PayPal ist gerade nicht verfügbar.' }, 503);
+      if (!plan) return json(req, { error: 'Angebot' }, 400);
+      const alt = JSON.parse((await env.PAID.get('de:' + n.uid)) || 'null');
+      if (alt?.paypalSub && !alt.paypalEnde && alt.bis > Date.now() / 1000) return json(req, { error: 'Dein PayPal-Abo läuft schon.' }, 409);
+      const s = await pp(env, 'POST', '/v1/billing/subscriptions', { plan_id: plan, custom_id: n.uid,
+        application_context: { brand_name: 'German Step by Step', locale: PP_SPRACHE[body.sprache] || 'en-US', shipping_preference: 'NO_SHIPPING', user_action: 'SUBSCRIBE_NOW',
+          return_url: ORIGINS[0] + '/?paypal=ok', cancel_url: ORIGINS[0] + '/?paypal=abbruch' } });
+      const link = (s.links || []).find((l) => l.rel === 'approve')?.href;
+      return link ? json(req, { link }) : json(req, { error: 'PayPal ist gerade nicht verfügbar.' }, 502);
+    }
+    if (was === 'pruefen') return json(req, { ok: await ppUebernehmen(env, body.sub, n.uid) });
+    if (was === 'kuendigen') {
+      const alt = JSON.parse((await env.PAID.get('de:' + n.uid)) || 'null');
+      if (!alt?.paypalSub) return json(req, { error: 'Kein PayPal-Abo gefunden.' }, 404);
+      if (!alt.paypalEnde) {
+        const s = await pp(env, 'GET', '/v1/billing/subscriptions/' + alt.paypalSub);
+        if (['ACTIVE', 'SUSPENDED', 'APPROVED'].includes(s.status)) await pp(env, 'POST', `/v1/billing/subscriptions/${alt.paypalSub}/cancel`, { reason: 'Cancelled by the customer on the website' });
+        await ppBeendet(env, n.uid, alt.paypalSub);
+      }
+      return json(req, { ok: true, bis: alt.bis || 0 });
+    }
+  } catch (e) { if (e.paypal) return json(req, { error: 'PayPal ist gerade nicht verfügbar.' }, 502); throw e; }
+  return json(req, { error: 'unbekannt' }, 404);
+}
+
+// Owner: creates everything PayPal needs. Can be pressed again at any time – what exists is reused.
+async function paypalAdmin(req, env, body, url) {
+  const umgebung = ppSandbox(env) ? 'sandbox' : 'live';
+  if (!ppBereit(env)) return json(req, { bereit: false, umgebung });
+  let c = await ppCfg(env);
+  if (body.einrichten) {
+    try {
+      c ||= { umgebung, produkt: null, plaene: {}, webhook: null, an: false };
+      const sichern = () => env.PAID.put('de-paypal', JSON.stringify(c));
+      if (!c.produkt) { c.produkt = (await pp(env, 'POST', '/v1/catalogs/products', { name: 'German Step by Step Premium', description: 'Online German course A1 to C1', type: 'SERVICE', home_url: ORIGINS[0] })).id; await sichern(); }
+      for (const [id, [name, monate, cent]] of Object.entries(PP_PLAENE)) if (!c.plaene[id]) {
+        c.plaene[id] = (await pp(env, 'POST', '/v1/billing/plans', { product_id: c.produkt, name: 'Premium ' + name, status: 'ACTIVE',
+          billing_cycles: [{ sequence: 1, tenure_type: 'REGULAR', total_cycles: 0, frequency: { interval_unit: 'MONTH', interval_count: monate }, pricing_scheme: { fixed_price: { value: (cent / 100).toFixed(2), currency_code: 'USD' } } }],
+          payment_preferences: { auto_bill_outstanding: true, payment_failure_threshold: 2 } })).id; await sichern();
+      }
+      if (!c.webhook) {
+        const ziel = url.origin + '/paypal', da = ((await pp(env, 'GET', '/v1/notifications/webhooks')).webhooks || []).find((w) => w.url === ziel);
+        c.webhook = da ? da.id : (await pp(env, 'POST', '/v1/notifications/webhooks', { url: ziel, event_types: ['PAYMENT.SALE.COMPLETED', 'BILLING.SUBSCRIPTION.ACTIVATED', 'BILLING.SUBSCRIPTION.CANCELLED', 'BILLING.SUBSCRIPTION.EXPIRED', 'BILLING.SUBSCRIPTION.SUSPENDED'].map((name) => ({ name })) })).id;
+      }
+      await sichern();
+    } catch (e) { if (e.paypal) return json(req, { error: e.message }, 502); throw e; }
+  }
+  const fertig = !!(c?.webhook && Object.keys(PP_PLAENE).every((k) => c.plaene[k]));
+  if ('an' in body && fertig) { c.an = !!body.an; await env.PAID.put('de-paypal', JSON.stringify(c)); }
+  return json(req, { bereit: true, umgebung, fertig, an: !!c?.an });
+}
+
 async function bezahltBis(env, uid) {
   const de = JSON.parse((await env.PAID.get('de:' + uid)) || 'null');
   if (de) return de.bis || 0;
@@ -175,7 +311,8 @@ async function check(req, env) {
   }
   const [bis, besitzer, cfg] = await Promise.all([bezahltBis(env, n.uid), istBesitzer(env, n.uid), cfgLesen(env)]);
   const paid = bis > Date.now() / 1000;
-  const antwort = { paid, bis, besitzer, alleFrei: !!cfg.alleFrei };
+  const eintrag = JSON.parse((await env.PAID.get('de:' + n.uid)) || 'null');
+  const antwort = { paid, bis, besitzer, alleFrei: !!cfg.alleFrei, paypal: eintrag?.paypalSub ? (eintrag.paypalEnde ? 'gekuendigt' : 'aktiv') : '', stripeAbo: !!eintrag?.sub };
   if ((paid || besitzer || cfg.alleFrei) && env.SITE_SECRET) antwort.zugang = await passAusstellen(env, n.uid, besitzer);
   return json(req, antwort);
 }
@@ -243,8 +380,9 @@ async function admin(req, env, url) {
     if (body.aus) return json(req, await zugangSetzen(env, uid, 0, { quelle: 'manuell', email }, true));
     const m = Math.max(1, Math.min(120, Number(body.monate) || 1));
     const ab = Math.max(jetzt, alt?.bis || 0);
-    return json(req, await zugangSetzen(env, uid, plusMonate(ab, m), { quelle: alt?.quelle?.startsWith('stripe') ? 'stripe+manuell' : 'manuell', email }, true));
+    return json(req, await zugangSetzen(env, uid, plusMonate(ab, m), { quelle: alt?.quelle?.startsWith('stripe') ? 'stripe+manuell' : alt?.quelle?.startsWith('paypal') ? 'paypal+manuell' : 'manuell', email }, true));
   }
+  if (was === 'paypal') return await paypalAdmin(req, env, body, url);
   if (was === 'einstellungen') {
     const cfg = await cfgLesen(env);
     if (req.method === 'POST') {
@@ -265,10 +403,12 @@ export default {
       if (url.pathname === '/inhalt' && req.method === 'GET') return await inhalt(req, env, url);
       if (url.pathname === '/info' && req.method === 'GET') {
         const c = await cfgLesen(env);
-        return new Response(JSON.stringify({ hinweis: c.hinweis || '' }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300', ...cors(req) } });
+        return new Response(JSON.stringify({ hinweis: c.hinweis || '', paypal: !ppSandbox(env) && await ppAn(env) }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300', ...cors(req) } });
       }
       if (req.method !== 'POST') return new Response('Deutsch Schritt für Schritt – Premium', { status: 200 });
       if (url.pathname === '/stripe') return await stripe(req, env);
+      if (url.pathname === '/paypal') return await paypalWebhook(req, env);
+      if (url.pathname.startsWith('/paypal/')) return await paypalNutzer(req, env, url.pathname.slice(8));
       if (url.pathname === '/check') return await check(req, env);
       if (url.pathname.startsWith('/admin/')) return await admin(req, env, url);
       return new Response('not found', { status: 404 });

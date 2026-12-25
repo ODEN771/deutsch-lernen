@@ -7,7 +7,7 @@ import { store } from '../storage.js';
 import { ladeIndex } from '../content.js';
 import { ladeJson } from '../tresor.js';
 import { auth } from '../auth.js';
-import { adminAufruf } from '../cloud.js';
+import { adminAufruf, paypalAufruf } from '../cloud.js';
 import { tx } from '../i18n.js';
 
 export const istBesitzer = () => !!store.s.profile.besitzer;
@@ -18,6 +18,7 @@ const LINKS = [
   ['💳', 'Stripe: Zahlungen', 'https://dashboard.stripe.com/payments'],
   ['🔁', 'Stripe: Abos', 'https://dashboard.stripe.com/subscriptions'],
   ['🔗', 'Stripe: Zahlungslinks', 'https://dashboard.stripe.com/payment-links'],
+  ['🅿️', 'PayPal: Abos', 'https://www.paypal.com/billing/subscriptions'],
   ['☁️', 'Cloudflare: Bezahldienst', 'https://dash.cloudflare.com/37b18b6e086d3258f35beada15ddfb98/workers/services/view/deutsch-pay/production'],
   ['👥', 'Firebase: Nutzerkonten', FB + '/authentication/users'],
   ['💻', 'Code auf GitHub', 'https://github.com/ODEN771/deutsch-lernen'],
@@ -89,7 +90,7 @@ export async function besitzer(seite) {
       daten = await adminAufruf('uebersicht');
       const aktiv = daten.zahlungen.filter((z) => z.bis > daten.jetzt);
       clear(zahlen).append(kachel(daten.nutzer.length, 'Konten'), kachel(aktiv.length, 'mit Premium'),
-        kachel(aktiv.filter((z) => String(z.quelle).startsWith('stripe')).length, 'zahlend (Stripe)'), kachel(aktiv.filter((z) => z.quelle === 'manuell').length, 'manuell freigeschaltet'));
+        kachel(aktiv.filter((z) => String(z.quelle).startsWith('stripe')).length, 'zahlend (Stripe)'), kachel(aktiv.filter((z) => String(z.quelle).startsWith('paypal')).length, 'zahlend (PayPal)'), kachel(aktiv.filter((z) => z.quelle === 'manuell').length, 'manuell freigeschaltet'));
       einstellungenZeigen(daten.cfg);
       zeichne();
     } catch (x) { clear(zahlen).append(h('p', { class: 'warnung' }, 'Konnte nicht geladen werden: ' + x.message)); }
@@ -99,6 +100,24 @@ export async function besitzer(seite) {
     h('p', { class: 'klein' }, 'Konten erscheinen hier, sobald sie sich einmal angemeldet haben. Stripe-Zahlungen schalten Premium automatisch frei und verlängern es bei jeder Abo-Zahlung. Hier kannst du Premium zusätzlich von Hand schenken oder beenden.'),
     h('div', { class: 'knopfreihe' }, suche, btn('↻ Neu laden', () => laden(), 'sek'), h('a', { class: 'btn sek', href: 'https://dashboard.stripe.com/payments', target: '_blank', rel: 'noopener' }, 'Zahlungen in Stripe')),
     tabelle));
+
+  // PayPal einrichten und ein-/ausschalten (die Zugangsdaten stehen nur als Secrets in Cloudflare)
+  const ppText = h('p', { role: 'status' }, 'Einen Moment …'), ppKnoepfe = h('div', { class: 'knopfreihe' });
+  const ppAktion = (text, body, sek) => btn(text, async (e) => { const b = e?.currentTarget; if (b) b.disabled = true; ppText.textContent = 'Einen Moment …'; await ppZeigen(body); }, sek);
+  const ppZeigen = async (body) => {
+    try {
+      const d = await adminAufruf('paypal', body), test = d.umgebung === 'sandbox';
+      ppText.textContent = !d.bereit ? 'PayPal ist noch nicht verbunden: In Cloudflare fehlen die Secrets PAYPAL_CLIENT_ID und PAYPAL_SECRET.'
+        : !d.fertig ? 'PayPal ist verbunden. Lege jetzt die 4 Abos bei PayPal an.'
+          : test ? 'Testmodus (Sandbox): Kunden sehen PayPal nicht. Mit einem Test-Abo kannst du alles ausprobieren.'
+            : d.an ? 'PayPal ist an: Kunden können auf der Premium-Seite mit PayPal bezahlen.' : 'PayPal ist eingerichtet, aber noch ausgeschaltet.';
+      ppKnoepfe.replaceChildren(...[!d.bereit ? ppAktion('↻ Neu laden', {}, 'sek') : !d.fertig ? ppAktion('Abos bei PayPal anlegen', { einrichten: true })
+        : test ? btn('Test-Abo öffnen', async () => { try { location.href = (await paypalAufruf('abo', { id: 'm1', sprache: 'en' })).link; } catch (x) { toast(x.message); } })
+          : d.an ? ppAktion('PayPal ausschalten', { an: false }, 'sek') : ppAktion('PayPal einschalten', { an: true })]);
+    } catch (x) { ppText.textContent = x.message; ppKnoepfe.replaceChildren(ppAktion('↻ Neu laden', {}, 'sek')); }
+  };
+  seite.append(h('section', { class: 'karte-box' }, h('h2', {}, 'PayPal'), ppText, ppKnoepfe));
+  ppZeigen({});
 
   // 2) Website-Einstellungen
   const hinweis = h('input', { class: 'eingabe', type: 'text', maxlength: '300', placeholder: 'z. B. Neu: Lektionen B2 sind da! (leer = kein Hinweis)', 'aria-label': 'Hinweis oben auf der Seite' });

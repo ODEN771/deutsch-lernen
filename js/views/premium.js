@@ -1,11 +1,13 @@
 // Premium – gleiche Bezahlung wie bei SQL Quest:
 // 1. Wer nicht angemeldet ist, erstellt zuerst ein Konto oder meldet sich an; danach geht es automatisch zur Kasse.
 // 2. Stripe-Zahlungslink mit prefilled_email + client_reference_id = Konto-ID (so gehört die Zahlung sicher zum Konto).
+// PayPal (optional): Der Bezahldienst legt das Abo an und gibt den Link zu PayPal zurück; die Knöpfe erscheinen nur, wenn PayPal eingeschaltet ist.
 // 3. Stripe schickt nach der Zahlung zurück auf ?paid=…; die Seite prüft beim Bezahldienst und schaltet frei.
 import { h } from '../ui.js';
 import { auth } from '../auth.js';
 import { premium } from './grundlagen.js';
 import { store } from '../storage.js';
+import { paypalAn, paypalAufruf } from '../cloud.js';
 import { sprache } from '../i18n.js';
 import { themaBild } from '../titelbilder.js';
 
@@ -22,15 +24,17 @@ const PORTAL = 'https://billing.stripe.com/p/login/28E28q0H6ccO3ga9sg7bW00';
 const portalLink = () => { const k = auth.aktuell(), u = new URL(PORTAL); if (k?.email) u.searchParams.set('prefilled_email', k.email); u.searchParams.set('locale', sprache); return u.toString(); };
 const aboVerwalten = (klasse = 'btn sek') => h('a', { class: klasse, href: portalLink(), target: '_blank', rel: 'noopener' }, 'Abo verwalten / kündigen');
 let zurKasseUnterwegs = false;
-const KAUF = 'dl-kauf-offen', BEZAHLT = 'dl-bezahlt', KASSE = 'dl-kasse';
+const KAUF = 'dl-kauf-offen', BEZAHLT = 'dl-bezahlt', KASSE = 'dl-kasse', PPSUB = 'dl-paypal';
 const merk = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* privat */ } };
 const lies = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 
 // Rückkehr von Stripe (…/?paid={CHECKOUT_SESSION_ID}): Adresse aufräumen und zur Premium-Seite
-export function rueckkehrVonStripe() {
+// Rückkehr von PayPal: …/?paypal=ok&subscription_id=I-… oder …/?paypal=abbruch
+export function rueckkehrVonKasse() {
   const q = new URLSearchParams(location.search);
-  if (!q.has('paid')) return false;
-  merk(BEZAHLT, String(Date.now()));
+  if (!q.has('paid') && !q.has('paypal')) return false;
+  if (q.get('paypal') === 'abbruch') merk(KASSE, null);
+  else { merk(BEZAHLT, String(Date.now())); if (q.get('subscription_id')) merk(PPSUB, q.get('subscription_id')); }
   history.replaceState(null, '', location.pathname + '#/premium');
   return true;
 }
@@ -50,6 +54,39 @@ function zurKasse(a) {
   location.href = u.toString();
 }
 
+// PayPal: Abo beim Bezahldienst anlegen lassen und zu PayPal weitergehen
+async function zuPayPal(a, status) {
+  const k = auth.aktuell();
+  if (!k || k.gast) { merk(KAUF, 'pp:' + a.id); location.hash = '#/registrieren?weiter=premium'; return; }
+  merk(KAUF, null);
+  status.className = 'pr-status warte'; status.textContent = 'Weiter zu PayPal …';
+  try {
+    const { link } = await paypalAufruf('abo', { id: a.id, sprache });
+    const u = new URL(link);
+    if (u.protocol !== 'https:' || !/(^|\.)paypal\.com$/.test(u.hostname)) throw new Error('PayPal ist gerade nicht verfügbar.');
+    merk(KASSE, String(Date.now())); location.href = u.toString();
+  } catch (e) {
+    status.className = 'pr-status'; status.textContent = /PayPal|melde/.test(e.message) ? e.message : 'PayPal ist gerade nicht verfügbar.';
+    status.scrollIntoView({ block: 'center' });
+  }
+}
+// PayPal-Abo kündigen: zwei Schritte, damit niemand aus Versehen kündigt
+function paypalKuendigen() {
+  const meldung = h('p', { class: 'klein', role: 'status' }), reihe = h('div', { class: 'knopfreihe' });
+  const start = () => { reihe.replaceChildren(h('button', { type: 'button', class: 'btn sek', onclick: fragen }, 'PayPal-Abo kündigen')); };
+  const fragen = () => {
+    meldung.textContent = 'Möchtest du dein PayPal-Abo wirklich kündigen?';
+    const ja = h('button', { type: 'button', class: 'btn', onclick: async () => {
+      ja.disabled = true;
+      try { await paypalAufruf('kuendigen'); await auth.premiumNeuLaden().catch(() => {}); window.dispatchEvent(new CustomEvent('konto')); }
+      catch (e) { meldung.textContent = /PayPal/.test(e.message) ? e.message : 'PayPal ist gerade nicht verfügbar.'; start(); }
+    } }, 'Ja, kündigen');
+    reihe.replaceChildren(ja, h('button', { type: 'button', class: 'btn sek', onclick: () => { meldung.textContent = ''; start(); } }, 'Abbrechen'));
+  };
+  start();
+  return h('div', {}, reihe, meldung);
+}
+
 const datum = (sek) => new Date(sek * 1000).toLocaleDateString(document.documentElement.lang || 'de', { day: 'numeric', month: 'long', year: 'numeric' });
 
 export function premiumSeite(seite) {
@@ -67,8 +104,11 @@ export function premiumSeite(seite) {
       bis ? h('p', { class: 'klein' }, h('span', {}, 'Gültig bis'), ' ', h('strong', { 'data-kein-i18n': '' }, datum(bis))) : null,
       h('div', { class: 'knopfreihe' }, h('a', { class: 'btn', href: '#/lernen' }, 'Jetzt lernen'), h('a', { class: 'btn sek', href: '#/simulation' }, 'Prüfungssimulationen')),
       store.s.profile.besitzer && !((store.s.profile.premiumBis || 0) > Date.now() / 1000) ? null
-        : h('div', { class: 'pr-portal' }, aboVerwalten(),
-          h('p', { class: 'klein' }, 'Kündigen, Zahlungsart ändern oder Rechnungen ansehen – sicher bei Stripe. Nach einer Kündigung bleibt Premium bis zum Ende des bezahlten Zeitraums aktiv.')));
+        : [store.s.profile.paypal ? h('div', { class: 'pr-portal' }, store.s.profile.paypal === 'aktiv' ? paypalKuendigen() : null,
+            h('p', { class: 'klein' }, store.s.profile.paypal === 'aktiv' ? 'Du bezahlst mit PayPal. Nach einer Kündigung bleibt Premium bis zum Ende des bezahlten Zeitraums aktiv.'
+              : 'Dein PayPal-Abo ist gekündigt. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv.')) : null,
+          store.s.profile.paypal && !store.s.profile.stripeAbo ? null : h('div', { class: 'pr-portal' }, aboVerwalten(),
+            h('p', { class: 'klein' }, 'Kündigen, Zahlungsart ändern oder Rechnungen ansehen – sicher bei Stripe. Nach einer Kündigung bleibt Premium bis zum Ende des bezahlten Zeitraums aktiv.'))]);
   };
 
   // Nach der Zahlung: bis zu 20-mal im Abstand von 2 Sekunden prüfen (wie SQL Quest)
@@ -79,6 +119,8 @@ export function premiumSeite(seite) {
     status.textContent = 'Zahlung wird bestätigt …';
     for (let i = 0; i < mal; i++) {
       if (i > 0 && !seite.isConnected) { laeuft = false; return; } // Seite verlassen
+      const sub = lies(PPSUB); // PayPal: direkt nachsehen, nicht auf die Nachricht von PayPal warten
+      if (sub && (await paypalAufruf('pruefen', { sub }).catch(() => ({}))).ok) merk(PPSUB, null);
       const ok = await auth.premiumNeuLaden().catch(() => false);
       if (ok) {
         laeuft = false; merk(BEZAHLT, 'bestaetigt'); merk(KASSE, null); // die neu gezeichnete Seite zeigt die Bestätigung
@@ -94,6 +136,10 @@ export function premiumSeite(seite) {
   };
 
   if (premium()) {
+    if (konto && lies(PPSUB)) { // Rückkehr von PayPal, Konto war schon offen (z. B. Aktion „alles frei“): Zahlung trotzdem eintragen
+      const sub = lies(PPSUB); merk(PPSUB, null);
+      paypalAufruf('pruefen', { sub }).then((d) => d.ok && auth.premiumNeuLaden().then(() => window.dispatchEvent(new CustomEvent('konto')))).catch(() => {});
+    }
     seite.append(freigeschaltet());
     if (lies(BEZAHLT)) { merk(BEZAHLT, null); seite.append(h('p', { class: 'pr-status gut', role: 'status' }, 'Zahlung bestätigt – Premium ist freigeschaltet. Viel Spaß!')); }
     return;
@@ -114,19 +160,26 @@ export function premiumSeite(seite) {
     a.beliebt ? h('span', { class: 'pr-band' }, 'Beliebt') : null,
     h('h2', {}, a.titel),
     h('p', { class: 'pr-preis' }, h('strong', { 'data-kein-i18n': '' }, a.preis), ' ', h('span', { class: 'klein' }, a.einmalig ? 'einmalig' : a.takt)),
-    h('button', { type: 'button', class: 'btn', onclick: () => zurKasse(a) }, a.einmalig ? 'Jetzt kaufen' : 'Abonnieren')))));
+    h('button', { type: 'button', class: 'btn', onclick: () => zurKasse(a) }, a.einmalig ? 'Jetzt kaufen' : 'Abonnieren'),
+    h('button', { type: 'button', class: 'btn pr-paypal', hidden: true, onclick: () => zuPayPal(a, status) }, 'Mit PayPal')))));
 
-  seite.append(h('div', { class: 'karte-box pr-info' },
-    h('p', { class: 'klein' }, EINMALIG ? 'Einmalige Zahlung, kein Abo – nichts verlängert sich automatisch. Bezahlt wird sicher über Stripe (Karte, Apple Pay, Google Pay).'
-      : 'Das Abo verlängert sich automatisch und ist jederzeit kündbar. Bezahlt wird sicher über Stripe.'),
+  const bezahlText = h('p', { class: 'klein' }, EINMALIG ? 'Einmalige Zahlung, kein Abo – nichts verlängert sich automatisch. Bezahlt wird sicher über Stripe (Karte, Apple Pay, Google Pay).'
+      : 'Das Abo verlängert sich automatisch und ist jederzeit kündbar. Bezahlt wird sicher über Stripe.');
+  paypalAn().then((an) => {
+    if (!an) return;
+    seite.querySelectorAll('.pr-paypal').forEach((b) => { b.hidden = false; });
+    if (!EINMALIG) bezahlText.textContent = 'Das Abo verlängert sich automatisch und ist jederzeit kündbar. Bezahlt wird sicher über Stripe oder PayPal.';
+  });
+  seite.append(h('div', { class: 'karte-box pr-info' }, bezahlText,
     h('p', { class: 'klein' }, 'Nach der Zahlung wird Premium automatisch für dieses Konto freigeschaltet. Das dauert meistens weniger als eine Minute.'),
     konto ? h('div', { class: 'knopfreihe' }, h('button', { type: 'button', class: 'btn sek', onclick: () => pruefen(1) }, 'Ich habe bezahlt – Zugang prüfen'), aboVerwalten('btn sek')) : null,
     status));
 
   if (!konto) return;
   // Gerade angemeldet und vorher ein Angebot gewählt → direkt weiter zur Kasse (wie SQL Quest)
-  const offen = ANGEBOTE.find((a) => a.id === lies(KAUF));
-  if (offen) { merk(KAUF, null); if (!zurKasseUnterwegs) { zurKasseUnterwegs = true; status.textContent = 'Weiter zur sicheren Kasse …'; setTimeout(() => zurKasse(offen), 600); } return; }
+  const wahl = lies(KAUF) || '', perPayPal = wahl.startsWith('pp:');
+  const offen = ANGEBOTE.find((a) => a.id === wahl.replace('pp:', ''));
+  if (offen) { merk(KAUF, null); if (!zurKasseUnterwegs) { zurKasseUnterwegs = true; status.textContent = 'Weiter zur sicheren Kasse …'; setTimeout(() => (perPayPal ? zuPayPal(offen, status) : zurKasse(offen)), 600); } return; }
   // Zurück von Stripe → automatisch bestätigen
   const bezahlt = Number(lies(BEZAHLT) || 0);
   const kasse = Number(lies(KASSE) || 0);
