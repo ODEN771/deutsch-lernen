@@ -928,3 +928,21 @@ html[lang=ar] ul.ar-liste{direction:rtl;padding-left:0;padding-right:1.4em}
 .pr-angebot .btn.pr-paypal{margin-top:0;background:#ffc439;color:#111;border-color:#ffc439}
 .pr-angebot .btn.pr-paypal:hover{background:#f2b52b}
 .pr-angebot .btn[hidden]{display:none}
+/* Anmelden mit Google und Apple (Maße und Farben nach den Vorgaben der Anbieter), E-Mail bestätigen */
+.auth-anbieter{display:grid;gap:12px}
+.auth-mit{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:50px;padding:0 16px;border-radius:12px;font:500 1rem/1.25 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;transition:box-shadow .15s,background .15s}
+.auth-mit:disabled{opacity:.55;cursor:default}
+.auth-mit-logo{display:inline-flex;width:20px;justify-content:center;flex:none}.auth-mit-logo svg{display:block}
+.mit-google{background:#fff;color:#1f1f1f;border:1px solid #747775}.mit-google:hover:not(:disabled){background:#f7f8f8;box-shadow:0 1px 3px rgba(60,64,67,.3)}
+.mit-apple{background:#000;color:#fff;border:1px solid #000}.mit-apple:hover:not(:disabled){background:#1c1c1e}
+.auth-mit:focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
+.auth-anbieter-kiste>.auth-fehler{margin-top:12px}
+.auth-oder{display:flex;align-items:center;gap:14px;margin:22px 0;color:var(--leise);font-size:.88rem;text-align:center}.auth-oder::before,.auth-oder::after{content:"";height:1px;flex:1;background:var(--rand)}
+.auth-anbieter-kiste[hidden]{display:none}
+.auth-mail>p{margin:0}.auth-mail strong{overflow-wrap:anywhere}
+.auth-spam{background:var(--fast-bg);border-radius:12px;padding:12px 14px;font-size:.92rem}
+.auth-mail-status:empty{display:none}.auth-mail-status{color:var(--gut);font-weight:600;font-size:.93rem}
+.konto-kopf{display:flex;align-items:center;gap:14px}.konto-kopf img{border-radius:50%}
+.konto-wege{list-style:none;margin:.4rem 0 1.1rem;padding:0;max-width:420px}.konto-wege li{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid var(--rand)}
+.konto-wege .btn{min-height:38px;padding:5px 14px}
+.auth-eingabe{position:relative}.auth-eingabe .eingabe{width:100%}.auth-eingabe .auth-zeigen{top:50%;transform:translateY(-50%)}

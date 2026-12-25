@@ -1,7 +1,8 @@
 import { SPRACHEN, sprache, setSprache } from '../i18n.js';
 import { bandKopf } from '../fotos.js';
 import { h, clear, btn, bar, pct, dayKey, toast } from '../ui.js';
-import { auth } from '../auth.js';
+import { auth, ANBIETER_NAME, istRelay } from '../auth.js';
+import { anbieterBekannt, anbieterLaden } from '../cloud.js';
 import { AVATARE, avatarId, avatarBild } from '../avatars.js';
 import { rahmenWahl } from './motiv.js';
 import { themaWahl } from '../themes.js';
@@ -43,11 +44,21 @@ function kontoKarte() {
   const neu = h('input', { class: 'eingabe', type: 'password', autocomplete: 'new-password', 'aria-label': 'Neues Passwort', placeholder: 'Neues Passwort (mindestens 8 Zeichen)' });
   const meldung = h('p', { class: 'auth-fehler', role: 'alert', hidden: true });
   const zeige = (t) => { meldung.textContent = t; meldung.hidden = !t; };
-  return h('div', { class: 'karte-box' }, h('h2', {}, 'Mein Konto'), h('p', {}, h('strong', {}, k.name), h('br'), h('span', { class: 'klein' }, `${k.email} · Konto seit ${new Date(k.erstellt).toLocaleDateString('de-DE')}`)),
-    h('form', { class: 'konto-form', onsubmit: async (e) => { e.preventDefault(); zeige(''); try { await auth.passwortAendern(alt.value, neu.value); alt.value = neu.value = ''; toast('Passwort geändert.'); } catch (x) { zeige(x.message); } } },
+  const mitPasswort = k.arten.includes('password');
+  // Anmeldearten: Passwort, Google, Apple – was noch fehlt, lässt sich verbinden
+  const wege = h('ul', { class: 'konto-wege' });
+  const zeichneWege = (an) => wege.replaceChildren(
+    ...(mitPasswort ? [h('li', {}, h('span', {}, 'E-Mail und Passwort'), h('span', { class: 'klein' }, '✔ verbunden'))] : []),
+    ...Object.entries(ANBIETER_NAME).filter(([id]) => k.arten.includes(id) || an[id]).map(([id, name]) => h('li', {}, h('span', { 'data-kein-i18n': '' }, name), k.arten.includes(id) ? h('span', { class: 'klein' }, '✔ verbunden') : h('a', { class: 'btn sek', href: '#/verbinden' }, 'Verbinden'))));
+  zeichneWege(anbieterBekannt()); anbieterLaden().then(zeichneWege);
+  return h('div', { class: 'karte-box' }, h('h2', {}, 'Mein Konto'), h('div', { class: 'konto-kopf' }, k.foto && /^https:\/\/[\w.-]+\.googleusercontent\.com\//.test(k.foto) ? h('img', { src: k.foto, alt: '', width: 48, height: 48, referrerpolicy: 'no-referrer', onerror: (e) => e.target.remove() }) : null,
+      h('p', {}, h('strong', {}, k.name), h('br'), h('span', { class: 'klein' }, `${istRelay(k.email) ? 'Private Apple-Adresse' : k.email} · Konto seit ${new Date(k.erstellt).toLocaleDateString('de-DE')}`))),
+    h('p', {}, h('strong', {}, 'Anmeldung')), wege,
+    !mitPasswort ? h('div', {}, h('p', { class: 'klein' }, 'Du kannst zusätzlich ein Passwort festlegen. Wir schicken dir dafür einen Link per E-Mail.'),
+      h('div', { class: 'knopfreihe' }, btn('Passwort festlegen', async (e) => { const b = e.currentTarget; b.disabled = true; try { await auth.passwortVergessen(k.email); toast('E-Mail gesendet. Schau auch im Spam-Ordner nach.'); } catch (x) { toast(x.message); } b.disabled = false; }, 'sek'))) : h('form', { class: 'konto-form', onsubmit: async (e) => { e.preventDefault(); zeige(''); try { await auth.passwortAendern(alt.value, neu.value); alt.value = neu.value = ''; toast('Passwort geändert.'); } catch (x) { zeige(x.message); } } },
       h('p', {}, h('strong', {}, 'Passwort ändern')), alt, neu, meldung, h('div', { class: 'knopfreihe' }, h('button', { class: 'btn sek', type: 'submit' }, 'Passwort ändern'))),
     h('div', { class: 'knopfreihe' }, btn('Abmelden', () => { auth.abmelden(); location.hash = '#/'; }, 'sek'),
-      btn('Konto löschen', async () => { const pw = prompt('Konto und ganzen Lernstand endgültig löschen? Gib zur Bestätigung dein Passwort ein.'); if (pw == null) return; try { await auth.kontoLoeschen(pw); toast('Konto gelöscht.'); location.hash = '#/'; } catch (x) { toast(x.message); } }, 'gefahr')));
+      btn('Konto löschen', async () => { let pw = ''; if (mitPasswort) { pw = prompt('Konto und ganzen Lernstand endgültig löschen? Gib zur Bestätigung dein Passwort ein.'); if (pw == null) return; } else if (!confirm('Konto und ganzen Lernstand endgültig löschen?')) return; try { await auth.kontoLoeschen(pw); toast('Konto gelöscht.'); location.hash = '#/'; } catch (x) { toast(x.message); } }, 'gefahr')));
 }
 export async function profil(seite) {
   const idx = await ladeIndex();

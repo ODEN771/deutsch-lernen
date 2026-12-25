@@ -21,7 +21,7 @@ import { fehlerheft, wiederholen, mix, diktat, detektiv, stolpersteine } from '.
 import { spiele, spiel } from './games/index.js';
 import { admin } from './views/admin.js';
 import { auth } from './auth.js';
-import { landing, anmelden, registrieren, passwortNeu } from './views/landing.js';
+import { landing, anmelden, registrieren, passwortNeu, bestaetigen, verbinden } from './views/landing.js';
 import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN, neuBewerten } from './i18n.js';
 
 const NAV = [
@@ -63,7 +63,7 @@ async function route() {
   const meinLauf = ++lauf;
   const [pfad, qs] = (location.hash.replace(/^#\/?/, '') || '').split('?');
   const konto = auth.aktuell();
-  document.body.classList.toggle('aussen', !konto || pfad === 'passwort-neu');
+  document.body.classList.toggle('aussen', !konto || konto.offen || pfad === 'passwort-neu' || pfad === 'verbinden');
   // Niveau der Seite: bestimmt, wie viel Übersetzungshilfe unter dem deutschen Text steht (siehe i18n.js)
   { const m = /(?:^|[\/=-])([abc][12])(?=$|[-\/&])/i.exec(pfad + (qs ? '?' + qs : ''));
     const st = (m ? m[1] : pfad.startsWith('grundlagen') || !konto ? 'a1' : store.s.profile.niveau || 'a1').toLowerCase();
@@ -79,6 +79,12 @@ async function route() {
     else { location.replace('#/anmelden?weiter=' + encodeURIComponent(pfad)); return; }
   } else if (pfad === 'passwort-neu') treffer = { view: passwortNeu, p: {} };
   else if (pfad === 'anmelden' || pfad === 'registrieren') { location.replace(konto.gast ? '#/konto-' + pfad + (qs ? '?' + qs : '') : '#/'); return; }
+  // Neues Konto mit unbestätigter E-Mail-Adresse: zuerst bestätigen (die Inhalte sperrt zusätzlich der Bezahldienst)
+  else if (konto.offen) {
+    if (pfad !== 'bestaetigen') { location.replace('#/bestaetigen' + (pfad ? '?weiter=' + encodeURIComponent(pfad) : '')); return; }
+    treffer = { view: bestaetigen, p: {} };
+  } else if (pfad === 'bestaetigen') { const w = new URLSearchParams(qs || '').get('weiter') || ''; location.replace('#/' + (/^(anmelden|registrieren|bestaetigen)/.test(w) ? '' : w)); return; }
+  else if (pfad === 'verbinden' && !konto.gast) treffer = { view: verbinden, p: {} };
   else if (pfad === 'konto-anmelden' || pfad === 'konto-registrieren') { auth.abmelden(); location.replace('#/' + pfad.slice(6) + (qs ? '?' + qs : '')); return; }
   else {
     treffer = finde(pfad) || { view: home, p: {} };

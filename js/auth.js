@@ -2,13 +2,21 @@
 // Der Lernstand liegt zusätzlich im Browser (schnell, funktioniert offline) und wird im Hintergrund abgeglichen.
 // Gäste lernen nur lokal auf diesem Gerät.
 import { store, LocalAdapter } from './storage.js';
-import { verbinden, holeStand, speichereStand, loescheStand, istPremium, bezahlStatus } from './cloud.js';
+import { verbinden, holeStand, speichereStand, loescheStand, istPremium, bezahlStatus, bestaetigungsMail } from './cloud.js';
 import { setzePass } from './tresor.js';
 import { sprache } from './i18n.js';
 
 const SITZUNG = 'deutschlernen.sitzung', PRE = 'deutschlernen.v1.u.', KONTEN_ALT = 'deutschlernen.konten', ALT = 'deutschlernen.v1';
 const norm = (mail) => String(mail || '').trim().toLowerCase();
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+
+// Konten ab diesem Zeitpunkt müssen ihre E-Mail-Adresse bestätigen (gleicher Wert im Bezahldienst). Ältere Konten laufen unverändert weiter.
+const STICHTAG = Date.parse('2026-12-25T18:40:00Z');
+const FREMD = ['google.com', 'apple.com'];
+export const ANBIETER_NAME = { 'google.com': 'Google', 'apple.com': 'Apple' };
+const arten = (u) => (u.providerData || []).map((p) => p.providerId);
+const istOffen = (u) => !u.emailVerified && !arten(u).some((a) => FREMD.includes(a)) && Date.parse(u.metadata?.creationTime || 0) >= STICHTAG;
+export const istRelay = (mail) => /@privaterelay\.appleid\.com$/i.test(mail || '');
 
 export class AuthFehler extends Error { constructor(feld, text) { super(text); this.feld = feld; } }
 export const mailOk = (m) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(norm(m));
@@ -98,6 +106,10 @@ function fehler(e) {
   if (c === 'auth/expired-action-code' || c === 'auth/invalid-action-code') return new AuthFehler('code', 'Dieser Link ist abgelaufen oder wurde schon benutzt. Fordere bitte einen neuen Link an.');
   if (c === 'auth/user-disabled') return new AuthFehler('code', 'Dieses Konto ist gesperrt.');
   if (c === 'auth/requires-recent-login') return new AuthFehler('passwort', 'Bitte melde dich neu an und versuch es dann noch einmal.');
+  if (c === 'auth/popup-blocked') return new AuthFehler('anbieter', 'Dein Browser hat das Anmeldefenster blockiert. Erlaube Pop-ups für diese Seite und versuch es noch einmal.');
+  if (c === 'auth/popup-closed-by-user' || c === 'auth/cancelled-popup-request' || c === 'auth/user-cancelled') return new AuthFehler('abbruch', 'Die Anmeldung wurde abgebrochen.');
+  if (c === 'auth/credential-already-in-use' || c === 'auth/email-already-exists') return new AuthFehler('anbieter', 'Diese Anmeldung gehört schon zu einem anderen Konto.');
+  if (c === 'auth/operation-not-allowed' || c === 'auth/unauthorized-domain') return new AuthFehler('anbieter', 'Diese Anmeldung ist gerade nicht verfügbar. Bitte nimm eine andere.');
   if (e instanceof AuthFehler) return e;
   if (/Failed to fetch|import|NetworkError/i.test(String(e?.message || e))) return new AuthFehler('passwort', 'Keine Verbindung zum Server. Prüfe dein Internet und versuch es noch einmal.');
   console.error(e); return new AuthFehler('passwort', 'Das hat nicht geklappt. Bitte versuch es noch einmal.');
@@ -107,7 +119,45 @@ async function fb(merken) {
   if (merken != null) await v.A.setPersistence(v.auth, merken ? v.A.browserLocalPersistence : v.A.browserSessionPersistence);
   return v;
 }
-const sitzungAus = (u, name) => ({ uid: u.uid, name: name || u.displayName || norm(u.email).split('@')[0], email: u.email, erstellt: u.metadata?.creationTime ? new Date(u.metadata.creationTime).toISOString() : new Date().toISOString() });
+const sitzungAus = (u, name) => ({ uid: u.uid, name: name || u.displayName || (istRelay(u.email) || !u.email ? 'Deutsch-Fan' : norm(u.email).split('@')[0]), email: u.email || '', arten: arten(u), offen: istOffen(u), foto: (u.providerData || []).find((p) => p.photoURL)?.photoURL || '', erstellt: u.metadata?.creationTime ? new Date(u.metadata.creationTime).toISOString() : new Date().toISOString() });
+
+// Neues Konto: der bisherige Lernstand (Gast) geht an das Konto über
+async function kontoBeginnen(u, name, merken) {
+  const alt = LocalAdapter.load();
+  const uebernommen = !!(alt && (alt.xp > 0 || Object.keys(alt.lektionen || {}).length || Object.keys(alt.grundlagen || {}).length));
+  const s = sitzungAus(u, name);
+  if (uebernommen) lokal(s.uid).save(alt);
+  setzeSitzung(s, merken);
+  if (!store.s.profile.name && s.name !== 'Deutsch-Fan') store.s.profile.name = s.name.split(/\s+/)[0];
+  store.s.profile.premium = false;
+  store.save(); await hochladen();
+  return { uebernommen, offen: s.offen };
+}
+// Sitzung nach einer Änderung am Konto (bestätigt, verknüpft) neu schreiben, ohne die Speicherart zu ändern
+function sitzungAuffrischen(u) {
+  const alt = sitzung(); if (!alt || alt === 'gast' || alt.uid !== u.uid) return;
+  const neu = { ...sitzungAus(u, alt.name), erstellt: alt.erstellt };
+  if (JSON.stringify(neu) !== JSON.stringify(alt)) (localStorage.getItem(SITZUNG) ? localStorage : sessionStorage).setItem(SITZUNG, JSON.stringify(neu));
+}
+// Anmeldung mit Google/Apple trifft auf ein bestehendes Konto mit derselben E-Mail-Adresse: Die Verknüpfung wartet,
+// bis sich die Person einmal wie bisher angemeldet hat – so kann niemand fremde Konten übernehmen.
+let wartend = null, v0 = null;
+async function verknuepfen(v, u) {
+  const w = wartend; wartend = null;
+  if (!w || !w.cred || norm(w.email) !== norm(u.email)) return null;
+  try { await v.A.linkWithCredential(u, w.cred); await u.reload(); return ANBIETER_NAME[w.id]; } catch (e) { console.warn('Verknüpfen', e?.code || e); return null; }
+}
+const anbieterObjekt = (v, id) => {
+  if (id === 'google.com') { const p = new v.A.GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' }); return p; }
+  const p = new v.A.OAuthProvider('apple.com'); p.addScope('email'); p.addScope('name'); p.setCustomParameters({ locale: { de: 'de_DE', en: 'en_US', ar: 'ar_SA' }[sprache] || 'en_US' }); return p;
+};
+async function mailSenden(v, u) {
+  const d = await bestaetigungsMail(u);
+  if (!d.ersatz) return d;
+  v.auth.languageCode = 'en'; // wie die Passwort-Mail: immer Englisch
+  await v.A.sendEmailVerification(u, { url: `https://deutschstepbystep.com/?sprache=${sprache}`, handleCodeInApp: true });
+  return { ok: true, warten: 60 };
+}
 
 // Alte, nur lokal gespeicherte Konten (vor Firebase): Lernstand beim ersten Anmelden übernehmen
 const kontenAlt = () => { try { return JSON.parse(localStorage.getItem(KONTEN_ALT)) || {}; } catch { return {}; } };
@@ -126,6 +176,9 @@ export const auth = {
       verbinden().then(async (v) => {
         const u = await v.bereit;
         if (!u || u.uid !== s.uid) { setzeSitzung(null); return; } // abgemeldet oder Konto gelöscht
+        if (s.offen) await u.reload().catch(() => {});
+        sitzungAuffrischen(u);
+        if (s.offen && !istOffen(u)) { await u.getIdToken(true).catch(() => {}); window.dispatchEvent(new CustomEvent('konto')); }
         await abgleich(s);
       }).catch((e) => console.warn('Datenbank gerade nicht erreichbar – Lernstand bleibt auf diesem Gerät', e?.code || e?.message || e));
     }
@@ -133,7 +186,7 @@ export const auth = {
   aktuell() {
     const s = sitzung(); if (!s) return null;
     if (s === 'gast') return { id: 'gast', gast: true, name: 'Gast' };
-    return { id: s.uid, name: s.name, email: s.email, erstellt: s.erstellt };
+    return { id: s.uid, name: s.name, email: s.email, erstellt: s.erstellt, offen: !!s.offen, arten: s.arten || ['password'], foto: s.foto || '' };
   },
   anzahl() { return 1; },
   // Premium neu aus der Datenbank lesen (z. B. nach dem Bezahlen)
@@ -152,23 +205,69 @@ export const auth = {
       const v = await fb(merken);
       u = (await v.A.createUserWithEmailAndPassword(v.auth, email, passwort)).user;
       await v.A.updateProfile(u, { displayName: name });
+      // Bestätigungs-E-Mail sofort; klappt es gerade nicht, bietet die nächste Seite „Noch einmal senden“ an
+      if (istOffen(u)) this.mailLauf = mailSenden(v, u).then(() => true).catch((e) => { console.warn('Bestätigungs-E-Mail', e?.code || e); return false; });
     } catch (e) { throw fehler(e); }
-    // Bisheriger Lernstand (Gast) geht an das neue Konto über
-    const alt = LocalAdapter.load();
-    const uebernommen = !!(alt && (alt.xp > 0 || Object.keys(alt.lektionen || {}).length || Object.keys(alt.grundlagen || {}).length));
-    const s = sitzungAus(u, name);
-    if (uebernommen) lokal(s.uid).save(alt);
-    setzeSitzung(s, merken);
-    if (!store.s.profile.name) store.s.profile.name = name.split(/\s+/)[0];
-    store.s.profile.premium = false;
-    store.save(); await hochladen();
-    return { uebernommen };
+    return kontoBeginnen(u, name, merken);
+  },
+  mailLauf: null,
+  // Beim Öffnen der Anmeldeseite: SDK vorab laden, damit das Fenster direkt beim Klick aufgeht (sonst blockieren es Handys)
+  vorbereiten(merken) { return fb(merken).then((v) => { v0 = v; }).catch(() => {}); },
+  // Google/Apple: Anmelden und Registrieren in einem. Ohne await vor signInWithPopup, damit der Klick noch gilt.
+  async mitAnbieter(id) {
+    let v = v0, r;
+    try {
+      if (!v) v = await fb(true);
+      r = await v.A.signInWithPopup(v.auth, anbieterObjekt(v, id));
+    } catch (e) {
+      if (e?.code === 'auth/account-exists-with-different-credential') {
+        const P = id === 'google.com' ? v.A.GoogleAuthProvider : v.A.OAuthProvider;
+        wartend = { id, cred: P.credentialFromError(e), email: e.customData?.email || '' };
+        const f = new AuthFehler('verknuepfen', 'Für diese E-Mail-Adresse gibt es schon ein Konto. Melde dich einmal so an wie bisher – danach funktionieren beide Wege.');
+        f.email = wartend.email; throw f;
+      }
+      throw fehler(e);
+    }
+    const u = r.user;
+    if (v.A.getAdditionalUserInfo(r)?.isNewUser) return { neu: true, ...(await kontoBeginnen(u, u.displayName, true)) };
+    const verknuepft = await verknuepfen(v, u);
+    setzeSitzung(sitzungAus(u), true);
+    try { await abgleich(sitzungAus(u), { neuZeichnen: false }); } catch (e) { console.warn('Abgleich später', e?.code || e); }
+    window.dispatchEvent(new CustomEvent('konto'));
+    return { neu: false, verknuepft };
+  },
+  // Google/Apple zusätzlich mit dem angemeldeten Konto verbinden (z. B. bei verborgener Apple-Adresse)
+  async verbinden(id) {
+    try {
+      const v = v0 || await fb(); const u = v.auth.currentUser;
+      if (!u) throw new AuthFehler('anbieter', 'Bitte melde dich neu an.');
+      await v.A.linkWithPopup(u, anbieterObjekt(v, id)); sitzungAuffrischen(u);
+    } catch (e) { if (e?.code === 'auth/provider-already-linked') return; throw fehler(e); }
+  },
+  // Bestätigungs-E-Mail noch einmal senden → Sekunden bis zum nächsten Versuch
+  async bestaetigungSenden() {
+    try {
+      const v = await fb(); await v.bereit; const u = v.auth.currentUser;
+      if (!u) throw new AuthFehler('mail', 'Bitte melde dich neu an.');
+      const d = await mailSenden(v, u);
+      return { gesendet: !!d.ok, bestaetigt: !!d.bestaetigt, warten: d.warten || 60, tag: !!d.tag };
+    } catch (e) { throw fehler(e); }
+  },
+  // Ist die Adresse inzwischen bestätigt (auch auf einem anderen Gerät)?
+  async bestaetigungPruefen() {
+    const v = await fb(); await v.bereit; const u = v.auth.currentUser;
+    if (!u) return false;
+    await u.reload();
+    if (istOffen(u)) return false;
+    await u.getIdToken(true); // der Bezahldienst sieht die Bestätigung im neuen Ausweis
+    sitzungAuffrischen(u); premiumAnwenden(await premiumHolen(u.uid));
+    return true;
   },
   async anmelden(email, passwort, merken = true) {
     email = norm(email);
-    let u;
+    let u, v, verknuepft = null;
     try {
-      const v = await fb(merken);
+      v = await fb(merken);
       try { u = (await v.A.signInWithEmailAndPassword(v.auth, email, passwort)).user; }
       catch (e) {
         // Altes lokales Konto mit diesem Passwort? Dann jetzt in Firebase anlegen und den Lernstand mitnehmen.
@@ -178,12 +277,15 @@ export const auth = {
         await v.A.updateProfile(u, { displayName: alt[1].name });
         const stand = (() => { try { return JSON.parse(localStorage.getItem(PRE + alt[0])); } catch { return null; } })();
         if (stand) lokal(u.uid).save(stand);
+        if (istOffen(u)) this.mailLauf = mailSenden(v, u).then(() => true).catch(() => false);
       }
+      verknuepft = await verknuepfen(v, u);
     } catch (e) { throw fehler(e); }
     const s = sitzungAus(u);
     setzeSitzung(s, merken);
     try { await abgleich(s, { neuZeichnen: false }); } catch (e) { console.warn('Abgleich später', e?.code || e); }
     window.dispatchEvent(new CustomEvent('konto'));
+    return { verknuepft, offen: s.offen };
   },
   alsGast() { setzeSitzung('gast', false); },
   abmelden() {
@@ -218,7 +320,7 @@ export const auth = {
   async passwortAendern(alt, neu) {
     if (neu.length < 8) throw new AuthFehler('neu', 'Das neue Passwort braucht mindestens 8 Zeichen.');
     try {
-      const v = await fb(); const u = await v.bereit && v.auth.currentUser;
+      const v = await fb(); await v.bereit; const u = v.auth.currentUser;
       if (!u) throw new AuthFehler('alt', 'Bitte melde dich neu an.');
       await v.A.reauthenticateWithCredential(u, v.A.EmailAuthProvider.credential(u.email, alt));
       await v.A.updatePassword(u, neu);
@@ -227,9 +329,11 @@ export const auth = {
   async kontoLoeschen(passwort) {
     const s = sitzung(); if (!s || s === 'gast') return;
     try {
-      const v = await fb(); const u = await v.bereit && v.auth.currentUser;
+      const v = await fb(); await v.bereit; const u = v.auth.currentUser;
       if (!u) throw new AuthFehler('passwort', 'Bitte melde dich neu an.');
-      await v.A.reauthenticateWithCredential(u, v.A.EmailAuthProvider.credential(u.email, passwort));
+      // Mit Passwort: Passwort prüfen. Nur Google/Apple: die Anmeldung muss frisch sein (sonst lehnt Firebase das Löschen ab).
+      if (arten(u).includes('password')) await v.A.reauthenticateWithCredential(u, v.A.EmailAuthProvider.credential(u.email, passwort));
+      else if (Date.now() - Date.parse(u.metadata.lastSignInTime) > 4 * 60e3) throw new AuthFehler('passwort', 'Melde dich zur Sicherheit ab und neu an. Danach kannst du dein Konto innerhalb von 4 Minuten löschen.');
       ausstehend = null; clearTimeout(timer); timer = null;
       await loescheStand(u.uid);
       await v.A.deleteUser(u);

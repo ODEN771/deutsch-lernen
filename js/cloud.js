@@ -23,6 +23,16 @@ export function verbinden() {
   })().catch((e) => { laden = null; throw e; }));
 }
 
+// Welche Anmelde-Anbieter sind in Firebase eingeschaltet? Der Knopf erscheint von selbst, sobald der Anbieter dort eingerichtet ist.
+const ANB = 'dl-anbieter';
+export const anbieterBekannt = () => { try { return JSON.parse(localStorage.getItem(ANB)) || {}; } catch { return {}; } };
+let anbLauf = null;
+export const anbieterLaden = () => (anbLauf ||= Promise.all(['google.com', 'apple.com'].map(async (id) => {
+  const r = await fetch('https://identitytoolkit.googleapis.com/v1/accounts:createAuthUri?key=' + FIREBASE.apiKey, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ providerId: id, continueUri: `https://${FIREBASE.authDomain}/__/auth/handler` }) });
+  if (r.status >= 500 || r.status === 429) throw new Error('Anbieter ' + r.status);
+  return [id, r.ok];
+})).then((l) => { const o = Object.fromEntries(l); try { localStorage.setItem(ANB, JSON.stringify(o)); } catch { /* privat */ } return o; }).catch(() => { anbLauf = null; return anbieterBekannt(); }));
+
 // Lernstand eines Kontos in der Datenbank
 export async function holeStand(uid) {
   const { db, F } = await verbinden();
@@ -59,6 +69,16 @@ export async function bezahlStatus() {
     const d = await r.json();
     return d && typeof d.paid === 'boolean' ? d : null;
   } catch { return null; } finally { clearTimeout(t); }
+}
+
+// Gestaltete Bestätigungs-E-Mail über den eigenen Dienst: { ok } | { warten } (zu früh) | { ersatz } (Dienst nicht eingerichtet → Firebase schickt sie)
+export async function bestaetigungsMail(u) {
+  const stopp = new AbortController(), t = setTimeout(() => stopp.abort(), 12000);
+  try {
+    const r = await fetch(BEZAHL_DIENST + '/konto/bestaetigen', { method: 'POST', headers: { Authorization: 'Bearer ' + (await u.getIdToken(true)), 'Content-Type': 'application/json' }, body: '{}', signal: stopp.signal });
+    const d = await r.json().catch(() => ({}));
+    return d.ok || d.warten ? d : { ersatz: true };
+  } catch { return { ersatz: true }; } finally { clearTimeout(t); }
 }
 
 // Besitzer-Bereich: Aufrufe an den Bezahldienst (nur mit dem angemeldeten Besitzer-Konto erlaubt – geprüft auf dem Server)

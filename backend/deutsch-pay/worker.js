@@ -15,9 +15,12 @@
 // POST /paypal/kuendigen<- signed-in user: cancels the own PayPal subscription; access stays until the end of the paid period.
 // POST /admin/paypal    <- owner: { einrichten } creates product, 4 plans and the webhook in PayPal; { an: true|false } shows/hides it.
 // GET  /info     <- public: announcement text set by the owner, and whether PayPal is switched on.
+// POST /konto/bestaetigen <- signed-in user with an unconfirmed address: sends the branded confirmation e-mail (rate limited).
+//                            Without the two mail secrets it answers 503 and the website lets Firebase send its plain e-mail instead.
 // POST /admin/*  <- owner only (Firebase token + owner record in KV). /admin/anspruch claims the owner role with the owner code.
 //
 // Bindings: KV namespace PAID (shared with sqlquest-pay). Secrets: STRIPE_WEBHOOK_SECRET, SITE_SECRET.
+// Mail (optional): secrets RESEND_KEY (resend.com) and FIREBASE_KONTO (JSON key of a service account with the role Firebase Authentication Admin); variable MAIL_VON.
 // PayPal (optional): secrets PAYPAL_CLIENT_ID, PAYPAL_SECRET; variable PAYPAL_UMGEBUNG = 'sandbox' for tests (then only the owner can use it).
 // From SITE_SECRET the worker derives: content key (HMAC 'inhalt-v1'), pass key (HMAC 'zugang-v1'), owner code (HMAC 'besitzer-v1').
 const PROJECT = 'deutsch-lernen-4ee0c';
@@ -27,6 +30,9 @@ const QUELLE = 'https://oden771.github.io/deutsch-lernen/'; // where the encrypt
 const MONATE = { 500: 1, 1200: 3, 2500: 6, 5000: 12 };
 const KULANZ = 3 * 86400; // 3 days of grace so a renewal that is a little late never locks anyone out
 const PASS_DAUER = 2 * 3600;
+// Accounts created from this moment on must confirm their e-mail address (same value in js/auth.js). Older accounts keep working as before.
+const STICHTAG = Date.parse('2026-12-25T18:40:00Z') / 1000;
+const FB_KEY = 'AIzaSyC1HD7CqhyxrTAqzZWvOigud6LWp59boRM'; // public web key (also in js/cloud.js), not a secret
 
 function cors(req) {
   const o = req.headers.get('Origin');
@@ -96,7 +102,8 @@ async function firebaseNutzer(req) {
     if (!jwk) return null;
     const key = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
     const ok = await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64url(s), enc.encode(`${h}.${p}`));
-    return ok ? { uid: body.sub, email: body.email || '', name: body.name || '' } : null;
+    return ok ? { uid: body.sub, email: body.email || '', name: body.name || '', token: `${h}.${p}.${s}`,
+      geprueft: body.email_verified === true || ['google.com', 'apple.com'].includes(body.firebase?.sign_in_provider) } : null;
   } catch (e) { return null; }
 }
 
@@ -229,6 +236,7 @@ async function paypalNutzer(req, env, was) {
       if (!c?.an && !(await istBesitzer(env, n.uid))) return json(req, { error: 'PayPal ist gerade nicht verfügbar.' }, 503);
       if (ppSandbox(env) && !(await istBesitzer(env, n.uid))) return json(req, { error: 'PayPal ist gerade nicht verfügbar.' }, 503);
       if (!plan) return json(req, { error: 'Angebot' }, 400);
+      if (!(await adresseOk(env, n)).ok) return json(req, { error: 'Bitte bestätige zuerst deine E-Mail-Adresse.' }, 403);
       const alt = JSON.parse((await env.PAID.get('de:' + n.uid)) || 'null');
       if (alt?.paypalSub && !alt.paypalEnde && alt.bis > Date.now() / 1000) return json(req, { error: 'Dein PayPal-Abo läuft schon.' }, 409);
       const s = await pp(env, 'POST', '/v1/billing/subscriptions', { plan_id: plan, custom_id: n.uid,
@@ -301,18 +309,102 @@ async function passPruefen(env, pass) {
   return p.e > Date.now() / 1000 ? p : null;
 }
 
+// ---- confirmed e-mail address ----
+// true for confirmed addresses, Google/Apple sign-ins and every account from before STICHTAG
+async function adresseOk(env, n) {
+  if (n.geprueft) return { ok: true };
+  const da = JSON.parse((await env.PAID.get('user:' + n.uid)) || 'null');
+  if (da && da.seit < STICHTAG) return { ok: true };
+  const r = await fetch('https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=' + FB_KEY, { method: 'POST', headers: { 'Content-Type': 'application/json', Referer: ORIGINS[0] + '/' }, body: JSON.stringify({ idToken: n.token }) });
+  if (!r.ok) throw new Error('lookup ' + r.status);
+  const u = (await r.json()).users?.[0], seit = Math.floor(Number(u?.createdAt || 0) / 1000);
+  return { ok: !!u && (u.emailVerified === true || (seit > 0 && seit < STICHTAG)), seit };
+}
+
+let gToken = null, gTokenBis = 0;
+async function googleToken(env) {
+  if (gToken && Date.now() < gTokenBis) return gToken;
+  const k = JSON.parse(env.FIREBASE_KONTO), jetzt = Math.floor(Date.now() / 1000);
+  const teil = (o) => zuB64url(enc.encode(JSON.stringify(o)));
+  const text = teil({ alg: 'RS256', typ: 'JWT' }) + '.' + teil({ iss: k.client_email, scope: 'https://www.googleapis.com/auth/identitytoolkit', aud: 'https://oauth2.googleapis.com/token', iat: jetzt, exp: jetzt + 3600 });
+  const der = Uint8Array.from(atob(k.private_key.replace(/-----[^-]+-----|\s/g, '')), (c) => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey('pkcs8', der, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['sign']);
+  const sig = zuB64url(new Uint8Array(await crypto.subtle.sign('RSASSA-PKCS1-v1_5', key, enc.encode(text))));
+  const r = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Ajwt-bearer&assertion=' + text + '.' + sig });
+  if (!r.ok) throw new Error('google token ' + r.status);
+  const d = await r.json(); gToken = d.access_token; gTokenBis = Date.now() + ((d.expires_in || 3600) - 300) * 1000;
+  return gToken;
+}
+
+const html = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+// Names come from the user: short, one line, and nothing that looks like a link (the mail goes to an unconfirmed address)
+const mailName = (s) => { const t = String(s || '').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim(); return !t || t.length > 40 || /[:/@]|www|\.\w{2,}/i.test(t) ? '' : t; };
+function bestaetigungsMail(name, link) {
+  const gruss = name ? 'Hello ' + name + ',' : 'Hello,', l = html(link);
+  const p = (t, extra = '') => `<p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:#2b2b2b;${extra}">${t}</p>`;
+  return {
+    subject: 'Verify Your Email – Welcome to DeutschStepByStep!',
+    text: `${gruss}\n\nWelcome to DeutschStepByStep!\n\nWe're happy to have you join our German-learning community.\n\nTo activate your account and start learning German, please confirm your email address by opening this link:\n\n${link}\n\nThe link works once and expires after a limited time. You can request a new one on the website.\n\nIf you didn't create an account, you can safely ignore this email.\n\nBest regards,\nThe DeutschStepByStep Team\n${ORIGINS[0]}`,
+    html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="color-scheme" content="light"><title>Verify your email</title></head>
+<body style="margin:0;padding:0;background:#f5f3ee;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<div style="display:none;max-height:0;overflow:hidden">Confirm your email address to activate your account.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f3ee"><tr><td align="center" style="padding:32px 16px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border:1px solid #e6e2d8;border-radius:16px">
+<tr><td style="padding:28px 32px 20px;border-bottom:1px solid #eeeae0"><table role="presentation" cellpadding="0" cellspacing="0"><tr>
+<td><img src="${ORIGINS[0]}/icons/icon-192.png" width="48" height="48" alt="" style="display:block;border-radius:10px"></td>
+<td style="padding-left:14px;font-size:20px;font-weight:700;color:#111111">DeutschStepByStep</td></tr></table></td></tr>
+<tr><td style="padding:28px 32px 8px">
+<h1 style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:26px;line-height:1.25;color:#0f4c3a">Welcome to DeutschStepByStep!</h1>
+${p(html(gruss))}${p("We're happy to have you join our German-learning community.")}${p('To activate your account and start learning German, please confirm your email address by clicking the button below.')}
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:26px 0"><tr><td style="background:#0f4c3a;border-radius:12px"><a href="${l}" style="display:inline-block;padding:15px 34px;font-size:17px;font-weight:700;color:#ffffff;text-decoration:none">Verify My Email</a></td></tr></table>
+${p('The button works once and expires after a limited time. You can request a new email on the website.', 'font-size:14px;color:#666666;')}
+${p(`Button not working? Copy this link into your browser:<br><a href="${l}" style="color:#0f4c3a;word-break:break-all">${l}</a>`, 'font-size:14px;color:#666666;')}
+${p("If you didn't create an account, you can safely ignore this email.", 'font-size:14px;color:#666666;')}
+${p('Best regards,<br>The DeutschStepByStep Team')}
+</td></tr><tr><td style="padding:16px 32px 24px;border-top:1px solid #eeeae0;font-size:13px;color:#777777"><a href="${ORIGINS[0]}" style="color:#777777">deutschstepbystep.com</a></td></tr>
+</table></td></tr></table></body></html>`,
+  };
+}
+
+async function kontoBestaetigen(req, env) {
+  const n = await firebaseNutzer(req);
+  if (!n || !n.email) return json(req, { error: 'Bitte melde dich an.' }, 401);
+  if (n.geprueft) return json(req, { ok: true, bestaetigt: true });
+  if (!env.FIREBASE_KONTO || !env.RESEND_KEY) return json(req, { ersatz: true }, 503);
+  // at most one mail per minute and six per day and account
+  const k = 'mail:' + n.uid, jetzt = Math.floor(Date.now() / 1000), alt = JSON.parse((await env.PAID.get(k)) || 'null') || { zahl: 0, letzte: 0, seit: jetzt };
+  const z = jetzt - alt.seit > 86400 ? { zahl: 0, letzte: alt.letzte, seit: jetzt } : alt;
+  if (jetzt - z.letzte < 60) return json(req, { warten: 60 - (jetzt - z.letzte) }, 429);
+  if (z.zahl >= 6) return json(req, { warten: Math.max(60, z.seit + 86400 - jetzt), tag: true }, 429);
+  await env.PAID.put(k, JSON.stringify({ zahl: z.zahl + 1, letzte: jetzt, seit: z.seit }), { expirationTtl: 2 * 86400 });
+  try {
+    const r = await fetch(`https://identitytoolkit.googleapis.com/v1/projects/${PROJECT}/accounts:sendOobCode`, { method: 'POST', headers: { Authorization: 'Bearer ' + (await googleToken(env)), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ requestType: 'VERIFY_EMAIL', email: n.email, returnOobLink: true }) });
+    if (!r.ok) throw new Error('oob ' + r.status);
+    const d = await r.json(), code = d.oobCode || new URL(d.oobLink).searchParams.get('oobCode');
+    if (!code) throw new Error('oob leer');
+    const mail = bestaetigungsMail(mailName(n.name), `${ORIGINS[0]}/?mode=verifyEmail&oobCode=${encodeURIComponent(code)}`);
+    const m = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: 'Bearer ' + env.RESEND_KEY.trim(), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ from: env.MAIL_VON || 'DeutschStepByStep <noreply@deutschstepbystep.com>', to: [n.email], ...mail }) });
+    if (!m.ok) throw new Error('mail ' + m.status);
+    return json(req, { ok: true, warten: 60 });
+  } catch (e) { console.log('Bestaetigungsmail:', e.message); return json(req, { ersatz: true }, 502); }
+}
+
 async function check(req, env) {
   const n = await firebaseNutzer(req);
   if (!n) return json(req, { paid: false, error: 'not signed in' }, 401);
+  const adresse = await adresseOk(env, n);
   // register the account once (owner overview) – one write per new account
   if (!(await env.PAID.get('user:' + n.uid))) {
-    const u = { email: n.email, name: n.name, seit: Math.floor(Date.now() / 1000) };
+    const u = { email: n.email, name: n.name, seit: adresse.seit || Math.floor(Date.now() / 1000) };
     await env.PAID.put('user:' + n.uid, JSON.stringify(u), { metadata: u });
   }
   const [bis, besitzer, cfg] = await Promise.all([bezahltBis(env, n.uid), istBesitzer(env, n.uid), cfgLesen(env)]);
   const paid = bis > Date.now() / 1000;
   const eintrag = JSON.parse((await env.PAID.get('de:' + n.uid)) || 'null');
   const antwort = { paid, bis, besitzer, alleFrei: !!cfg.alleFrei, paypal: eintrag?.paypalSub ? (eintrag.paypalEnde ? 'gekuendigt' : 'aktiv') : '', stripeAbo: !!eintrag?.sub };
+  if (!adresse.ok) return json(req, { ...antwort, paid: false, unbestaetigt: true }); // e-mail address first, then the content
   if ((paid || besitzer || cfg.alleFrei) && env.SITE_SECRET) antwort.zugang = await passAusstellen(env, n.uid, besitzer);
   return json(req, antwort);
 }
@@ -409,6 +501,7 @@ export default {
       if (url.pathname === '/stripe') return await stripe(req, env);
       if (url.pathname === '/paypal') return await paypalWebhook(req, env);
       if (url.pathname.startsWith('/paypal/')) return await paypalNutzer(req, env, url.pathname.slice(8));
+      if (url.pathname === '/konto/bestaetigen') return await kontoBestaetigen(req, env);
       if (url.pathname === '/check') return await check(req, env);
       if (url.pathname.startsWith('/admin/')) return await admin(req, env, url);
       return new Response('not found', { status: 404 });
