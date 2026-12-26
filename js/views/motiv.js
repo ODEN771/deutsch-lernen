@@ -2,6 +2,7 @@
 // Lernurkunde, Freunde-Rangliste und Rahmen für den Avatar. Baut auf storage.js (Punkte, Serie, Abzeichen) auf.
 import { seitenKopf } from '../titelbilder.js';
 import { h, clear, btn, bar, ar, pct, shuffle, nomenForm, dayKey, toast } from '../ui.js';
+import { MARKE } from '../logo.js';
 import { store, stufe, ABZEICHEN } from '../storage.js';
 import { ladeIndex, ladeNiveau } from '../content.js';
 import { speak, ton, erkennungVerfuegbar, erkenne, aehnlichkeit, aufnahmeVerfuegbar } from '../audio.js';
@@ -189,7 +190,7 @@ export async function urkunde(seite) {
   const tests = Object.values(s.lektionen).filter((l) => l.test?.bestanden).length, abz = Object.keys(s.abzeichen), std = Math.round(store.lernzeit() / 360) / 10;
   const hoechstes = idx.niveaus.filter((n) => s.niveaus[n.id]?.bestanden).pop();
   const datum = new Date().toLocaleDateString(document.documentElement.lang || 'de', { day: 'numeric', month: 'long', year: 'numeric' });
-  seite.append(h('div', { class: 'zertifikat urkunde', style: { '--nf': '#a8843f' } }, h('div', { class: 'z-logo', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), h('p', { class: 'z-klein' }, 'Deutsch Schritt für Schritt'), h('h1', {}, 'Lernurkunde'),
+  seite.append(h('div', { class: 'zertifikat urkunde', style: { '--nf': '#a8843f' } }, h('div', { class: 'z-logo', 'aria-hidden': 'true', html: MARKE }), h('p', { class: 'z-klein' }, 'Deutsch Schritt für Schritt'), h('h1', {}, 'Lernurkunde'),
     h('p', {}, 'Diese Urkunde zeigt den Lernstand von'), h('p', { class: 'z-name', 'data-kein-i18n': '' }, s.profile.name || '—'),
     h('dl', { class: 'urkunde-werte' }, [['Stufe', st.nr], ['Punkte', s.xp], ['Längste Lernserie (Tage)', s.streak.best || s.streak.count || 0], ['Lernzeit (Stunden)', String(std).replace('.', ',')], ['Bestandene Lektionstests', tests], ['Wörter im Karteikasten', Object.keys(s.srs).length], ['Abzeichen', abz.length]].map(([k, v]) => h('div', {}, h('dt', {}, k), h('dd', {}, String(v))))),
     hoechstes ? h('p', { class: 'z-niveau' }, `${hoechstes.symbol} Niveautest ${hoechstes.id} bestanden`) : null,

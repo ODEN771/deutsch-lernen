@@ -5,8 +5,9 @@ import { auth, AuthFehler, staerke, ANBIETER_NAME } from '../auth.js';
 import { anbieterBekannt, anbieterLaden } from '../cloud.js';
 import { sprache } from '../i18n.js';
 import { foto } from '../fotos.js';
+import { logo as logoLink } from '../logo.js';
 
-const logo = (href = '#/') => h('a', { class: 'logo lp-logo', href }, h('span', { class: 'logo-bild', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), h('span', { class: 'logo-text' }, h('b', {}, 'Deutsch'), h('small', { class: 'logo-stufen' }, h('span', {}, 'STEP'), h('span', {}, 'BY'), h('span', {}, 'STEP'))));
+const logo = (href = '#/') => logoLink(href, 'lp-logo');
 const MUSTER = '<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"><g stroke-opacity=".10"><circle cx="430" cy="150" r="260"/><circle cx="430" cy="150" r="190"/><circle cx="430" cy="150" r="120"/><circle cx="430" cy="150" r="56"/></g><g stroke-opacity=".5" stroke-width="1.4"><path d="M0 560h110v-70h110v-70h110v-70h110v-70h160"/></g><g class="lp-gold" stroke-width="2.6" stroke-linecap="round"><path d="M30 540c60-4 62-66 132-70s62-66 118-70 62-66 116-70 70-58 128-68"/></g></svg>';
 
 // kleine Vorschau der App im Kopfbereich (nur Dekoration)
