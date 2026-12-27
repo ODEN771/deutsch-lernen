@@ -37,7 +37,8 @@ export async function bereich(seite, p, q) {
     inhalt.append(h('div', { class: 'karte-box' }, h('h2', {}, 'Wortschatztraining'), h('p', {}, `${ws.length} Wörter aus ${ls.length} Lektionen, davon ${nomen(ws).length} Nomen.`), stufenWahl(),
       h('div', { class: 'knopfreihe' }, btn('Gemischt', () => los('Wortschatztraining', ws)), btn('Bedeutung', () => los('Bedeutungen', ws, ['bedeutung']), 'sek'), btn('Artikeltraining', () => los('Artikeltraining', nomen(ws), ['artikel']), 'sek'), btn('Pluraltraining', () => los('Pluraltraining', nomen(ws), ['plural']), 'sek'),
         btn('Verben', () => los('Verben', ws.filter((w) => w.wortart === 'verb'), ['verben', 'bedeutung']), 'sek'), btn('Adjektive & Adverbien', () => los('Adjektive & Adverbien', ws.filter((w) => ['adjektiv', 'adverb'].includes(w.wortart)), ['bedeutung', 'luecke']), 'sek')),
-      h('h3', {}, 'Wiederholung nach Thema'), h('div', { class: 'knopfreihe' }, themen.map((t) => btn(`${t} (${ws.filter((w) => w.thema === t).length})`, () => los(t, ws.filter((w) => w.thema === t)), 'sek')))),
+      // Viele Themen: auf Handy und Tablet zugeklappt, damit die Wortliste nicht weit unten steht
+      h('details', { class: 'themen-auswahl', open: matchMedia('(min-width: 1200px)').matches }, h('summary', {}, 'Wiederholung nach Thema'), h('div', { class: 'knopfreihe' }, themen.map((t) => btn(`${t} (${ws.filter((w) => w.thema === t).length})`, () => los(t, ws.filter((w) => w.thema === t)), 'sek'))))),
       h('h2', {}, 'Alle Wörter'), suche, liste);
     zeichne();
   } else {

@@ -204,7 +204,7 @@ export function runExercises(root, opts) {
     const pruefen = btn(offen(ex) ? 'Musterlösung zeigen' : 'Antwort überprüfen', () => {
       const a = ui.antwort();
       if (!offen(ex) && (a == null || a === '' || (Array.isArray(a) && (a.length === 0 || a.every((x) => !x))))) { fb.replaceChildren(h('p', { class: 'warnung', role: 'alert' }, 'Bitte gib zuerst eine Antwort.')); return; }
-      ui.sperren(); pruefen.remove();
+      ui.sperren(); const reihe = pruefen.parentElement; pruefen.remove(); if (!reihe.childElementCount) reihe.hidden = true;
       const r = ui.pruefe ? ui.pruefe(a) : checkExercise(ex, a);
       const weiter = btn(i + 1 < liste.length ? 'Weiter →' : 'Ergebnis ansehen', () => { i++; i < liste.length ? schritt() : ende(); }, 'gross');
       const abschluss = (res) => {
@@ -217,18 +217,18 @@ export function runExercises(root, opts) {
         if (opts.boss) kopf.replaceChild(bossLeiste(erg, liste.length), kopf.lastChild);
       };
       if (r.status === 'selbst') {
-        fb.replaceChildren(feedback(ex, r, a), h('div', { class: 'knopfreihe' },
+        fb.replaceChildren(feedback(ex, r, a), h('div', { class: 'knopfreihe lauf-tasten' },
           btn('✔ Geschafft', () => { abschluss({ ...r, geschafft: true }); weiter.click(); }, 'gross'),
           btn('Ich übe das noch', () => { abschluss({ ...r, geschafft: false }); weiter.click(); }, 'sek gross')));
       } else {
         ui.zeige(r); abschluss(r);
         ton(r.status === 'falsch' ? 'schlecht' : 'gut');
-        fb.replaceChildren(feedback(ex, r, typeof a === 'string' ? a : Array.isArray(a) ? a.join(' ') : ''), h('div', { class: 'knopfreihe' }, weiter));
+        fb.replaceChildren(feedback(ex, r, typeof a === 'string' ? a : Array.isArray(a) ? a.join(' ') : ''), h('div', { class: 'knopfreihe lauf-tasten' }, weiter));
         weiter.focus();
       }
     }, 'gross');
     ui.el.classList.add('lauf-schritt');
-    clear(root).append(kopf, ui.el, h('div', { class: 'knopfreihe' }, pruefen), fb);
+    clear(root).append(kopf, ui.el, h('div', { class: 'knopfreihe lauf-tasten' }, pruefen), fb);
     if (!liste[i].bild) root.querySelector('.eingabe, .option, .karte')?.focus({ preventScroll: true });
     root.scrollIntoView({ block: 'start', behavior: 'instant' in window ? 'instant' : 'auto' });
   };

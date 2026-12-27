@@ -905,6 +905,7 @@ export const UI = [
   ['Die Inhalte konnten nicht geladen werden.', 'تعذّر تحميل المحتوى.', 'The content could not be loaded.'],
   ['Zum Inhalt springen', 'انتقل إلى المحتوى', 'Skip to content'],
   ['Menü öffnen', 'فتح القائمة', 'Open menu'],
+  ['Schnellnavigation', 'تنقّل سريع', 'Quick navigation'],
   ['Hauptnavigation', 'التنقّل الرئيسي', 'Main navigation'],
   ['Wird geladen …', 'جارٍ التحميل …', 'Loading …'],
   ['Deutsch Schritt für Schritt – Deutsch lernen A1–C1', 'الألمانية خطوة بخطوة – تعلّم الألمانية من A1 إلى C1', 'German Step by Step – learn German A1–C1'],

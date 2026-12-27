@@ -24,6 +24,11 @@ import { auth } from './auth.js';
 import { landing, anmelden, registrieren, passwortNeu, bestaetigen, verbinden } from './views/landing.js';
 import { startI18n, sprachDialog, sprache, istGewaehlt, SPRACHEN, neuBewerten } from './i18n.js';
 
+// Kurze Namen für die Symbolleiste (Tablet) und die Leiste unten (Handy)
+const KURZ = { '#/': 'Start', '#/lernen': 'Lernen', '#/spiele': 'Spiele', '#/tests': 'Tests', '#/pfad': 'Lernpfad', '#/fortschritt': 'Fortschritt', '#/profil': 'Profil' };
+const TABS = ['#/', '#/grundlagen', '#/lernen', '#/spiele'];
+// Übersichten nutzen auf großen Bildschirmen mehr Breite; Lektionen und Übungen behalten eine gut lesbare Zeilenlänge
+const BREIT = /^(|grundlagen|lernen(\/.*)?|bereich\/.*|spiele|tests|simulation|fortschritt|premium|besitzer)$/;
 const NAV = [
   ['#/', '🏠', 'Startseite'], ['#/grundlagen', '🌱', 'Grundkurs'], ['#/lernen', '🎓', 'Deutsch lernen'], ['#/bereich/grammatik', '🧩', 'Grammatik'], ['#/bereich/wortschatz', '📚', 'Wortschatz'],
   ['#/bereich/lesen', '📖', 'Lesen'], ['#/bereich/hoeren', '🎧', 'Hören'], ['#/bereich/schreiben', '✍️', 'Schreiben'], ['#/bereich/sprechen', '🗣️', 'Sprechen'],
@@ -45,7 +50,7 @@ const FREI = new Set(['', 'grundlagen', 'grundlagen/test', 'premium', 'profil', 
 const istFreiePfad = (pfad) => FREI.has(pfad) || pfad.startsWith('grundlagen/');
 const NUR_BESITZER = new Set(['admin', 'studio']);
 const sperre = async (seite) => (await import('./views/premium.js')).premiumSperre(seite);
-const main = document.getElementById('main'), nav = document.getElementById('nav'), menuKnopf = document.getElementById('menu-knopf');
+const main = document.getElementById('main'), nav = document.getElementById('nav'), menuKnopf = document.getElementById('menu-knopf'), tabs = document.getElementById('tableiste');
 let aufraeumen = null, lauf = 0;
 
 function finde(pfad) {
@@ -107,10 +112,16 @@ async function route() {
   clear(main).append(seite);
   window.scrollTo(0, 0);
   const basis = '#/' + pfad.split('/').slice(0, pfad.startsWith('bereich') ? 2 : 1).join('/');
-  nav.querySelectorAll('a').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === basis || (basis === '#/lektion' && a.getAttribute('href') === '#/lernen')));
+  main.classList.toggle('breit', BREIT.test(pfad));
+  [...nav.querySelectorAll('a'), ...tabs.querySelectorAll('a')].forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === basis || (basis === '#/lektion' && a.getAttribute('href') === '#/lernen')));
   main.focus({ preventScroll: true });
 }
-function schliesseMenu() { document.body.classList.remove('menu-offen'); menuKnopf.setAttribute('aria-expanded', 'false'); }
+function schalteMenu(auf = !document.body.classList.contains('menu-offen')) {
+  document.body.classList.toggle('menu-offen', auf);
+  for (const k of [menuKnopf, tabs.querySelector('.tab-knopf')]) k?.setAttribute('aria-expanded', String(auf));
+  if (auf) (nav.querySelector('a[aria-current]') || nav.querySelector('a')).focus({ preventScroll: true });
+}
+function schliesseMenu() { if (document.body.classList.contains('menu-offen')) schalteMenu(false); }
 let themaOffen = false;
 function zeichneKopf() {
   const s = store.s, konto = auth.aktuell();
@@ -126,7 +137,7 @@ function zeichneKopf() {
     h('button', { type: 'button', class: 'thema-ausloeser sprach-ausloeser', 'aria-label': 'Sprache wählen', title: 'Sprache wählen', onclick: (e) => { e.stopPropagation(); sprachDialog(false); } }, h('span', { 'data-kein-i18n': '', 'aria-hidden': 'true' }, { de: 'DE', ar: 'ع', en: 'EN' }[sprache])),
     h('a', { href: '#/profil', class: 'avatar rahmen-' + rahmenId(), 'aria-label': 'Mein Profil', title: konto?.gast ? 'Gast' : konto?.name }, avatarBild(s.profile.avatar)),
     konto?.gast ? h('a', { href: '#/registrieren', class: 'btn kopf-konto' }, 'Konto erstellen')
-      : h('button', { type: 'button', class: 'thema-ausloeser', 'aria-label': 'Abmelden', title: 'Abmelden', onclick: () => { auth.abmelden(); location.hash = '#/'; } }, icon('logout')));
+      : h('button', { type: 'button', class: 'thema-ausloeser kopf-abmelden', 'aria-label': 'Abmelden', title: 'Abmelden', onclick: () => { auth.abmelden(); location.hash = '#/'; } }, icon('logout')));
 }
 document.addEventListener('click', () => document.querySelectorAll('.thema-menue:not([hidden])').forEach((m) => { m.hidden = true; themaOffen = false; }));
 
@@ -143,8 +154,19 @@ async function start() {
   if (/[?&](paid|paypal)=/.test(location.search)) { try { (await import('./views/premium.js')).rueckkehrVonKasse(); } catch (e) { console.warn(e); } }
   startI18n();
   if (!istGewaehlt()) sprachDialog(true);
-  nav.append(h('ul', {}, NAV.map(([href, icon, text]) => h('li', {}, h('a', { href }, h('span', { 'aria-hidden': 'true' }, icon), ' ', text)))));
-  menuKnopf.addEventListener('click', () => { const o = document.body.classList.toggle('menu-offen'); menuKnopf.setAttribute('aria-expanded', String(o)); });
+  const kurz = (href, text) => h('span', { class: 'n-kurz', 'data-kein-i18n': '', 'aria-hidden': 'true' }, KURZ[href] || text);
+  nav.append(h('ul', {}, NAV.map(([href, icon, text]) => h('li', {}, h('a', { href }, h('span', { 'aria-hidden': 'true' }, icon), h('span', { class: 'n-lang' }, text), kurz(href, text))))),
+    h('button', { type: 'button', class: 'btn sek nav-abmelden', onclick: () => { schliesseMenu(); auth.abmelden(); location.hash = '#/'; } }, icon('logout'), 'Abmelden'));
+  // Handy: Leiste am unteren Rand, mit dem Daumen erreichbar
+  const menuTab = h('button', { type: 'button', class: 'tab-knopf', 'aria-label': 'Menü öffnen', 'aria-expanded': 'false', 'aria-controls': 'nav', onclick: (e) => { e.stopPropagation(); schalteMenu(); } },
+    h('span', { 'aria-hidden': 'true', html: menuKnopf.innerHTML }), h('span', { class: 'n-kurz', 'data-kein-i18n': '', 'aria-hidden': 'true' }, 'Menü'));
+  tabs.append(...TABS.map((t) => NAV.find((n) => n[0] === t)).map(([href, icon, text]) => h('a', { href, 'aria-label': text }, h('span', { 'aria-hidden': 'true' }, icon), kurz(href, text))), menuTab);
+  // Tastatur offen (Eingabefeld aktiv): Leiste ausblenden, damit die Übung sichtbar bleibt
+  const tippt = (e) => e.target.matches?.('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]), textarea');
+  document.addEventListener('focusin', (e) => document.body.classList.toggle('tippt', !!tippt(e)));
+  document.addEventListener('focusout', (e) => { if (tippt(e)) setTimeout(() => { if (!tippt({ target: document.activeElement })) document.body.classList.remove('tippt'); }, 350); }); // erst nach dem Tippen, sonst rutscht der Knopf unter dem Finger weg
+  menuKnopf.addEventListener('click', (e) => { e.stopPropagation(); schalteMenu(); });
+  document.addEventListener('click', (e) => { if (document.body.classList.contains('menu-offen') && !nav.contains(e.target)) { e.preventDefault(); schliesseMenu(); } }, true);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') schliesseMenu(); });
   auth.start();
   store.onChange(zeichneKopf); zeichneKopf();

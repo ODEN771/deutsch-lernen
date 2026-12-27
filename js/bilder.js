@@ -60,7 +60,7 @@ const hash = (s) => [...String(s)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >
 // ---- Bild-Elemente ----
 const alt = (o) => o[sprache] || o.en || o.de;
 export function szeneBild(id, cls = '') {
-  return h('figure', { class: 'bild bild-szene ' + cls }, h('img', { src: `bilder/szenen/${id}.webp`, width: 1024, height: 688, loading: 'lazy', decoding: 'async', alt: alt(SZENEN_ALT[id]) }));
+  return h('figure', { class: 'bild bild-szene ' + cls }, h('img', { src: `bilder/szenen/${id}.webp`, srcset: `bilder/szenen/${id}-k.webp 560w, bilder/szenen/${id}.webp 1024w`, sizes: '(min-width: 960px) 520px, 92vw', width: 1024, height: 688, loading: 'lazy', decoding: 'async', alt: alt(SZENEN_ALT[id]) }));
 }
 export function dingBild(id, cls = '') {
   const [artikel, wort, en, ar] = DINGE[id];
@@ -107,7 +107,7 @@ export function mitBild(bild, inhalt, seite = 'rechts') {
 }
 // Titelbild über einer Seite oder einem Abschnitt
 export function bannerBild(id, titel) {
-  return h('figure', { class: 'bild bild-banner' }, h('img', { src: `bilder/szenen/${id}.webp`, width: 1024, height: 688, loading: 'eager', fetchpriority: 'high', decoding: 'async', alt: alt(SZENEN_ALT[id]) }), titel ? h('figcaption', {}, titel) : null);
+  return h('figure', { class: 'bild bild-banner' }, h('img', { src: `bilder/szenen/${id}.webp`, srcset: `bilder/szenen/${id}-k.webp 560w, bilder/szenen/${id}.webp 1024w`, sizes: '(min-width: 960px) 520px, 92vw', width: 1024, height: 688, loading: 'eager', fetchpriority: 'high', decoding: 'async', alt: alt(SZENEN_ALT[id]) }), titel ? h('figcaption', {}, titel) : null);
 }
 // Text aus beliebigen Lektionsdaten einsammeln (nur deutsche Felder)
 export function textVon(...xs) {

@@ -38,6 +38,7 @@ export async function spiel(seite, p, q) {
         const daten = await ladeScope(scope);
         clear(buehne);
         stopp = mod.start(buehne, { ...daten, scope, key: `${p.name}:${scope}`, neu: vorspann }) || null;
+        if (matchMedia('(max-width: 1199px)').matches) buehne.scrollIntoView({ block: 'start' }); // Handy und Tablet: Spielfeld ganz sichtbar
       }, 'gross')));
   };
   vorspann();
