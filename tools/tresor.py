@@ -185,6 +185,37 @@ def nachtragen(audio_klar):
     json.dump({'tresor': 1, 'iv': b64(iv), 'ct': b64(frei.encrypt(iv, json.dumps(stand, separators=(',', ':')).encode(), None))}, open(verz, 'w'))
     print(f'Stapel {n}: {len(offen)} neue Aufnahmen verschlüsselt, {len(stand["schluessel"])} im Verzeichnis')
 
+def ersetzen(audio_klar, entfernen=None):
+    """Vorhandene Aufnahmen durch neue ersetzen (gleicher Dateiname), ohne SITE_SECRET. Freie Aufnahmen bleiben frei (DSA1), alle anderen
+    werden als neuer Stapel (DSA3) nur für den Worker verschlüsselt. entfernen: JSON-Liste alter Schlüssel, z. B. langsame Fassungen."""
+    from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey, X25519PublicKey
+    from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
+    t = os.environ['OEFFENTLICH'].strip(); pub = X25519PublicKey.from_public_bytes(base64.urlsafe_b64decode(t + '=' * (-len(t) % 4)))
+    frei = AESGCM(base64.b64decode(re.search(r"const FREI = '([^']+)'", open(os.path.join(HIER, '..', 'js', 'tresor.js'), encoding='utf-8').read()).group(1)))
+    ziel = os.path.join(CONTENT, 'audio'); verz = os.path.join(ziel, 'index.json')
+    o = json.load(open(verz)); stand = json.loads(frei.decrypt(base64.b64decode(o['iv']), base64.b64decode(o['ct']), None))
+    fk = next(k for k in ('frei', 'freie') if k in stand); offen_frei = set(stand[fk]); alle = set(stand['schluessel'])
+    q = [p for p in sorted(glob.glob(os.path.join(audio_klar, '**', '*.mp3'), recursive=True)) if re.fullmatch(r'[0-9a-f]{16}\.mp3', os.path.basename(p))]
+    n = 1
+    while os.path.exists(os.path.join(ziel, f'schluessel-{n}.json')): n += 1
+    if n > 255: sys.exit('Zu viele Stapel')
+    roh = os.urandom(32); k = AESGCM(roh); f = p3 = 0
+    for p in q:
+        name = os.path.basename(p)[:-4]; z = os.path.join(ziel, name[:2], name + '.bin'); os.makedirs(os.path.dirname(z), exist_ok=True); iv = os.urandom(12); d = open(p, 'rb').read()
+        if name in offen_frei: b = b'DSA1' + iv + frei.encrypt(iv, d, None); f += 1
+        else: b = b'DSA3' + bytes([n]) + iv + k.encrypt(iv, d, None); p3 += 1
+        with open(z, 'wb') as h: h.write(b)
+    if p3:
+        eph = X25519PrivateKey.generate(); iv = os.urandom(12); huelle = hmac.new(eph.exchange(pub), b'huelle-v1', hashlib.sha256).digest()
+        json.dump({'stapel': n, 'epk': b64(eph.public_key().public_bytes(Encoding.Raw, PublicFormat.Raw)), 'iv': b64(iv), 'ct': b64(AESGCM(huelle).encrypt(iv, roh, None))}, open(os.path.join(ziel, f'schluessel-{n}.json'), 'w'))
+    neu = {os.path.basename(p)[:-4] for p in q}; weg = (set(json.load(open(entfernen))) if entfernen else set()) & alle - neu
+    for w in weg:
+        z = os.path.join(ziel, w[:2], w + '.bin')
+        if os.path.exists(z): os.remove(z)
+    stand['schluessel'] = sorted((alle | neu) - weg); stand[fk] = sorted(offen_frei - weg); iv = os.urandom(12)
+    json.dump({'tresor': 1, 'iv': b64(iv), 'ct': b64(frei.encrypt(iv, json.dumps(stand, separators=(',', ':')).encode(), None))}, open(verz, 'w'))
+    print(f'ersetzt: {f} frei, {p3} Premium (Stapel {n if p3 else "-"}); neu im Verzeichnis: {len(neu - alle)}; entfernt: {len(weg)}; gesamt: {len(stand["schluessel"])}')
+
 def entschluesseln(pw, klar):
     k = AESGCM(schluessel(pw, json.load(open(INFO))))
     n = 0
@@ -200,6 +231,8 @@ def entschluesseln(pw, klar):
 if __name__ == '__main__':
     if sys.argv[1] == 'veroeffentlichen':
         veroeffentlichen(sys.argv[2], sys.argv[3], sys.argv[4]); sys.exit()
+    if sys.argv[1] == 'ersetzen':
+        ersetzen(*sys.argv[2:4]); sys.exit()
     if sys.argv[1] == 'nachtragen':
         nachtragen(sys.argv[2]); sys.exit()
     if sys.argv[1] == 'ergaenzen':
