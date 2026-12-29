@@ -22,6 +22,8 @@ Den Klartext-Ordner NIE ins Repository legen.
       SITE_SECRET und gibt entschlüsselte Inhalte nur an zahlende Konten und den Besitzer heraus -> {"tresor": 2, …} bzw. b"DSA2"
     - neue Aufnahmen NACHTRAGEN, ohne die vorhandenen anzufassen (braucht nur SITE_SECRET):
         SITE_SECRET=… python3 tools/tresor.py ergaenzen ../audio-klar
+    - dasselbe OHNE SITE_SECRET (öffentlicher Schlüssel von https://<worker>/aufnahmen-schluessel; Dateien b"DSA3"):
+        OEFFENTLICH=… python3 tools/tresor.py nachtragen ../audio-klar
     - freie.json: Liste der freien Aufnahmen (node tools/freie-aufnahmen.mjs ../inhalt-klar > freie.json)
 """
 import base64, json, os, re, sys, glob, hmac, hashlib
@@ -157,6 +159,32 @@ def ergaenzen(audio_klar):
     json.dump({'tresor': 1, 'iv': b64(iv), 'ct': b64(frei.encrypt(iv, daten, None))}, open(verz, 'w'))
     print(f'{neu} neue Aufnahmen verschlüsselt, {da} waren schon da, {len(namen)} im Verzeichnis')
 
+def nachtragen(audio_klar):
+    """Neue Premium-Aufnahmen ohne SITE_SECRET hinzufügen. Jeder Aufruf ist ein Stapel mit eigenem Zufallsschlüssel, der nur für
+    den Worker verpackt wird (X25519). Vorhandene Dateien bleiben unverändert."""
+    from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey, X25519PublicKey
+    from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
+    t = os.environ['OEFFENTLICH'].strip(); pub = X25519PublicKey.from_public_bytes(base64.urlsafe_b64decode(t + '=' * (-len(t) % 4)))
+    frei = AESGCM(base64.b64decode(re.search(r"const FREI = '([^']+)'", open(os.path.join(HIER, '..', 'js', 'tresor.js'), encoding='utf-8').read()).group(1)))
+    ziel = os.path.join(CONTENT, 'audio'); verz = os.path.join(ziel, 'index.json')
+    o = json.load(open(verz)); stand = json.loads(frei.decrypt(base64.b64decode(o['iv']), base64.b64decode(o['ct']), None))
+    quellen = [p for p in sorted(glob.glob(os.path.join(audio_klar, '**', '*.mp3'), recursive=True)) if re.fullmatch(r'[0-9a-f]{16}\.mp3', os.path.basename(p))]
+    offen = [p for p in quellen if not os.path.exists(os.path.join(ziel, os.path.basename(p)[:2], os.path.basename(p)[:-4] + '.bin'))]
+    if not offen: sys.exit('Keine neuen Aufnahmen.')
+    n = 1
+    while os.path.exists(os.path.join(ziel, f'schluessel-{n}.json')): n += 1
+    if n > 255: sys.exit('Zu viele Stapel')
+    roh = os.urandom(32); k = AESGCM(roh); eph = X25519PrivateKey.generate(); iv = os.urandom(12)
+    huelle = hmac.new(eph.exchange(pub), b'huelle-v1', hashlib.sha256).digest()
+    json.dump({'stapel': n, 'epk': b64(eph.public_key().public_bytes(Encoding.Raw, PublicFormat.Raw)), 'iv': b64(iv), 'ct': b64(AESGCM(huelle).encrypt(iv, roh, None))},
+              open(os.path.join(ziel, f'schluessel-{n}.json'), 'w'))
+    for p in offen:
+        name = os.path.basename(p)[:-4]; z = os.path.join(ziel, name[:2], name + '.bin'); os.makedirs(os.path.dirname(z), exist_ok=True); iv = os.urandom(12)
+        with open(z, 'wb') as f: f.write(b'DSA3' + bytes([n]) + iv + k.encrypt(iv, open(p, 'rb').read(), None))
+    stand['schluessel'] = sorted(set(stand['schluessel']) | {os.path.basename(p)[:-4] for p in offen}); iv = os.urandom(12)
+    json.dump({'tresor': 1, 'iv': b64(iv), 'ct': b64(frei.encrypt(iv, json.dumps(stand, separators=(',', ':')).encode(), None))}, open(verz, 'w'))
+    print(f'Stapel {n}: {len(offen)} neue Aufnahmen verschlüsselt, {len(stand["schluessel"])} im Verzeichnis')
+
 def entschluesseln(pw, klar):
     k = AESGCM(schluessel(pw, json.load(open(INFO))))
     n = 0
@@ -172,6 +200,8 @@ def entschluesseln(pw, klar):
 if __name__ == '__main__':
     if sys.argv[1] == 'veroeffentlichen':
         veroeffentlichen(sys.argv[2], sys.argv[3], sys.argv[4]); sys.exit()
+    if sys.argv[1] == 'nachtragen':
+        nachtragen(sys.argv[2]); sys.exit()
     if sys.argv[1] == 'ergaenzen':
         ergaenzen(sys.argv[2]); sys.exit()
     pw = os.environ.get('TRESOR_PASSWORT') or sys.exit('TRESOR_PASSWORT fehlt')

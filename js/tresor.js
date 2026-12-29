@@ -49,7 +49,7 @@ export async function ladeJson(url) {
   return JSON.parse(new TextDecoder().decode(klar));
 }
 
-// Aufnahmen: „DSA1“ + 12 Byte IV + Daten (frei) oder „DSA2“ (Premium, über den Bezahldienst).
+// Aufnahmen: „DSA1“ + 12 Byte IV + Daten (frei) oder „DSA2“/„DSA3“ (Premium, über den Bezahldienst).
 // premium = true: gleich beim Dienst anfragen (aus dem Verzeichnis bekannt).
 export async function ladeBinaer(url, premium = false) {
   if (premium) return vomDienst(url, 'bin');
@@ -57,6 +57,6 @@ export async function ladeBinaer(url, premium = false) {
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   const u = new Uint8Array(await r.arrayBuffer());
   if (u.length < 17 || u[0] !== 68 || u[1] !== 83 || u[2] !== 65) return u.buffer;
-  if (u[3] === 50) return vomDienst(url, 'bin');
+  if (u[3] === 50 || u[3] === 51) return vomDienst(url, 'bin');
   return crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(4, 16) }, await freiKey(), u.subarray(16));
 }

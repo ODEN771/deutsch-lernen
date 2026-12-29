@@ -9,6 +9,7 @@
 // GET  /inhalt?pfad=content/...   header X-Zugang: <pass>
 //                   Premium content: fetched from the website, decrypted HERE and only for paying users / the owner.
 //                   The content key never leaves this worker.
+// GET  /aufnahmen-schluessel <- public: the public key for adding recordings (tools/tresor.py nachtragen). Not a secret.
 // POST /paypal          <- PayPal webhook, checked with PayPal itself (verify-webhook-signature) before anything happens.
 // POST /paypal/abo      <- signed-in user: creates a PayPal subscription (custom_id = Firebase uid), returns the approval link.
 // POST /paypal/pruefen  <- signed-in user back from PayPal: reads the subscription from PayPal and unlocks if it is paid.
@@ -75,6 +76,29 @@ async function hmac(roh, text) {
 let inhaltsKey = null;
 async function inhaltSchluessel(env) {
   return (inhaltsKey ||= await crypto.subtle.importKey('raw', await ableiten(env, 'inhalt-v1'), 'AES-GCM', false, ['decrypt']));
+}
+// ---- recordings added later ("DSA3") ----
+// The worker has an X25519 key pair derived from SITE_SECRET. Its public half (GET /aufnahmen-schluessel) is enough to add new
+// recordings without knowing SITE_SECRET: each batch has its own random key, wrapped in content/audio/schluessel-<n>.json.
+async function aufnahmenPaar(env) {
+  const vor = [48, 46, 2, 1, 0, 48, 5, 6, 3, 43, 101, 110, 4, 34, 4, 32]; // PKCS#8 header for X25519
+  return crypto.subtle.importKey('pkcs8', new Uint8Array([...vor, ...(await ableiten(env, 'aufnahmen-v1'))]), { name: 'X25519' }, false, ['deriveBits']);
+}
+async function x25519(privat, oeffentlich) {
+  const pub = await crypto.subtle.importKey('raw', oeffentlich, { name: 'X25519' }, false, []);
+  return new Uint8Array(await crypto.subtle.deriveBits({ name: 'X25519', public: pub }, privat, 256));
+}
+async function aufnahmenOeffentlich(env) { const basis = new Uint8Array(32); basis[0] = 9; return x25519(await aufnahmenPaar(env), basis); }
+const stapel = new Map();
+async function stapelSchluessel(env, n) {
+  if (stapel.has(n)) return stapel.get(n);
+  const r = await fetch(`${QUELLE}content/audio/schluessel-${n}.json`, { cf: { cacheTtl: 300, cacheEverything: true } });
+  if (!r.ok) throw new Error('Stapelschluessel fehlt');
+  const o = await r.json(), huelle = await hmac(await x25519(await aufnahmenPaar(env), b64url(o.epk)), 'huelle-v1');
+  const h = await crypto.subtle.importKey('raw', huelle, 'AES-GCM', false, ['decrypt']);
+  const roh = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64url(o.iv) }, h, b64url(o.ct));
+  const k = await crypto.subtle.importKey('raw', roh, 'AES-GCM', false, ['decrypt']);
+  stapel.set(n, k); return k;
 }
 // Owner code: 4 groups of 5 characters, derived from SITE_SECRET (never stored in the website)
 async function besitzerCode(env) {
@@ -426,6 +450,10 @@ async function inhalt(req, env, url) {
     return new Response(klar, { headers: { ...kopf, 'Content-Type': 'application/json; charset=utf-8' } });
   }
   const u = new Uint8Array(await r.arrayBuffer());
+  if (u.length > 33 && u[0] === 68 && u[1] === 83 && u[2] === 65 && u[3] === 51) { // DSA3 + batch number + IV + data
+    const ton = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(5, 17) }, await stapelSchluessel(env, u[4]), u.subarray(17));
+    return new Response(ton, { headers: { ...kopf, 'Content-Type': 'audio/mpeg' } });
+  }
   if (u.length < 17 || u[0] !== 68 || u[1] !== 83 || u[2] !== 65 || u[3] !== 50) return new Response(u, { headers: { ...kopf, 'Content-Type': 'application/octet-stream' } });
   const klar = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(4, 16) }, k, u.subarray(16));
   return new Response(klar, { headers: { ...kopf, 'Content-Type': 'audio/mpeg' } });
@@ -493,6 +521,7 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors(req) });
     try {
       if (url.pathname === '/inhalt' && req.method === 'GET') return await inhalt(req, env, url);
+      if (url.pathname === '/aufnahmen-schluessel' && req.method === 'GET') return json(req, { x25519: zuB64url(await aufnahmenOeffentlich(env)) });
       if (url.pathname === '/info' && req.method === 'GET') {
         const c = await cfgLesen(env);
         return new Response(JSON.stringify({ hinweis: c.hinweis || '', paypal: !ppSandbox(env) && await ppAn(env) }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300', ...cors(req) } });
