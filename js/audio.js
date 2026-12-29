@@ -285,7 +285,7 @@ export async function speakDialog(zeilen, opts = {}) {
 
 // ---- Hörfolge: mehrere Aufnahmen als EIN Hörtext (mit Zeitleiste, Springen und Tempo) ----
 // zeilen: [{ text, rolle }] (Gespräch) oder [{ text, sid }] (feste Erzählstimme). beiStand({ zeit, dauer, laeuft, zeile, ende })
-export function hoerfolge(zeilen, { beiStand = () => {}, pause = 0.45 } = {}) {
+export function hoerfolge(zeilen, { beiStand = () => {}, pause = 0.45, innen = 0.3 } = {}) {
   let teile = null, laden = null, tempo = 1, zeit = 0, laeuft = false, meins = null, takt = null;
   const dauer = () => { const l = teile?.[teile.length - 1]; return l ? l.start + l.dauer : 0; };
   const stand = (ende = false) => beiStand({ zeit, dauer: dauer(), laeuft, ende, zeile: teile && (laeuft || zeit) ? (teile.findLast((t) => t.start <= zeit + 0.01) || teile[0]).zeile : -1 });
@@ -294,7 +294,7 @@ export function hoerfolge(zeilen, { beiStand = () => {}, pause = 0.45 } = {}) {
   const lade = () => (laden ||= (async () => {
     const rollen = besetze(zeilen), b = neuro.besetzung(), liste = [];
     zeilen.forEach((z, zi) => { const st = stuecke(z.text), sid = z.sid || stimmeFuer(rollen.get(z.rolle ?? 0), b);
-      st.forEach((text, i) => liste.push({ text, sid, zeile: zi, pause: i < st.length - 1 ? 0.3 : pause })); });
+      st.forEach((text, i) => liste.push({ text, sid, zeile: zi, pause: i < st.length - 1 ? innen : pause })); });
     // Fehlt eine Aufnahme, sofort aufgeben: dann liest speakDialog vor, ohne dass man warten muss
     if (!(await neuro.mitFrist(Promise.all(liste.map((t) => neuro.hatAufnahme(t.text, t.sid))), 10000)).every(Boolean)) throw new Error('keine Aufnahme');
     let n = 0;

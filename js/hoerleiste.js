@@ -17,7 +17,7 @@ export function hoerleiste(zeilen, { name = 'Anhören', max = 0, pruefung = fals
   const info = h('span', { class: 'klein hl-info', 'aria-live': 'polite' });
   const restText = () => { info.textContent = !max ? '' : uebrig > 0 ? (pruefung ? (uebrig === max ? (max === 1 ? 'Du hörst den Text einmal.' : `Du hörst den Text ${max}-mal.`) : `Noch ${uebrig}× abspielbar`) : `Noch ${uebrig}× hören möglich`) : (pruefung ? 'Kein weiterer Durchgang.' : 'Keine Wiederholung mehr. Jetzt die Aufgaben lösen!'); };
   const zeile = (i) => { if (i !== letzte) { letzte = i; beiZeile?.(i); } };
-  const folge = hoerfolge(zeilen, { pause: pause ?? ({ A1: 0.8, A2: 0.65, B1: 0.5, B2: 0.4, C1: 0.35 }[niveau] || 0.5), beiStand(s) {
+  const folge = hoerfolge(zeilen, { pause: pause ?? ({ A1: 0.45, A2: 0.45, B1: 0.5, B2: 0.4, C1: 0.35 }[niveau] || 0.5), innen: niveau === 'A1' ? 0.15 : 0.3, beiStand(s) {
     if (!zieht) balken.value = String(s.dauer ? Math.round(s.zeit / s.dauer * 1000) : 0);
     balken.style.setProperty('--hl', `${+balken.value / 10}%`);
     balken.setAttribute('aria-valuetext', `${mmss(s.zeit)} / ${mmss(s.dauer)}`);
