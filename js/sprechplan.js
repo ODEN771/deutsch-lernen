@@ -77,13 +77,13 @@ export function regieStimmen(zeilen) {
 }
 // Gespräche dieser Niveaus sind mit ElevenLabs-Stimmen aufgenommen (Zuordnung: tools/stimmen-elevenlabs.json). Ihre Stimmen heißen
 // 'M5e' statt 'M5', damit sie sich nie mit den älteren Aufnahmen mischen; fehlt eine Aufnahme, gilt die Grundstimme 'M5'.
-export const STUDIO_NIVEAUS = new Set(['A2']);
+export const STUDIO_NIVEAUS = new Set(['A1', 'A2']);
 export const grundStimme = (sid) => String(sid ?? '').replace(/e$/, '') || sid;
-// Lektionen ab A2: jeder Gesprächszeile ihre feste Stimme mitgeben (z.sid). Die Seite (js/content.js) und das Audio-Studio
+// Lektionen: jeder Gesprächszeile ihre feste Stimme mitgeben (z.sid). Die Seite (js/content.js) und das Audio-Studio
 // rufen beide diese Funktion auf – so passt die Aufnahme immer zur Person, auch bei Sätzen, die in mehreren Lektionen vorkommen.
 export const istGespraech = (o) => Array.isArray(o) && o.length > 0 && o.every((x) => x && typeof x === 'object' && 'rolle' in x && typeof (x.text ?? x.de) === 'string');
 export function mitStimmen(l) {
-  if (!l?.wortschatz || !l.niveau || l.niveau === 'A1') return l;
+  if (!l?.wortschatz || !l.niveau) return l;
   const e = STUDIO_NIVEAUS.has(l.niveau) ? 'e' : '';
   const geh = (o) => {
     if (istGespraech(o)) { const s = regieStimmen(o); for (const x of o) x.sid = s.get(x.rolle ?? 0) + e; return; }
