@@ -223,6 +223,7 @@ function geraetSprich(text, opts = {}) {
     aktuell = u; // Referenz halten: Chrome verliert sonst manchmal die Ereignisse (Garbage Collection)
     const los = () => {
       if (fertig) return;
+      if (pausiert && opts.intern) return ende(false); // Pause genau vor dem Sprechen: der Satz kommt beim Fortsetzen
       if (synth.paused) synth.resume();
       synth.speak(u);
       netz = setTimeout(() => ende(true), 4000 + text.length * 160); // Sicherheitsnetz, falls onend ausbleibt
@@ -317,7 +318,7 @@ export function hoerfolge(zeilen, { beiStand = () => {}, pause = 0.45 } = {}) {
           player.onended = () => fertig(true); player.onerror = () => fertig(false); ctl.weg = () => fertig(false);
           player.preservesPitch = true; player.webkitPreservesPitch = true;
           player.defaultPlaybackRate = tempo; player.src = x.url; player.playbackRate = tempo; player.volume = 1;
-          const start = () => { if (ab > 0.02) player.currentTime = ab; };
+          const start = () => { if (lauf === nr && ab > 0.02) player.currentTime = ab; };
           if (ab > 0.02) player.addEventListener('loadedmetadata', start, { once: true });
           clearInterval(takt); takt = setInterval(() => { if (lauf !== nr) return fertig(false); if (!player.paused) { zeit = x.start + Math.min(x.dauer, player.currentTime); stand(); } }, 120);
           player.play().catch((e) => { if (e?.name !== 'AbortError') fertig(false); });

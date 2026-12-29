@@ -25,7 +25,10 @@ export function hoerleiste(zeilen, { name = 'Anhören', max = 0, pruefung = fals
     if (s.ende) { begonnen = false; restText(); }
     knopf(s.laeuft); zeile(s.laeuft || s.zeit ? s.zeile : -1);
   } });
-  const knopf = (laeuft) => { play.replaceChildren(...btn(laeuft ? '⏸' : '▶').childNodes); play.setAttribute('aria-label', laeuft ? 'Pause' : name); play.disabled = wartet || (!laeuft && !begonnen && uebrig <= 0); zurueck.disabled = vorn.disabled = balken.disabled = !folge.bereit() || (!begonnen && uebrig <= 0); if (pruefung) balken.disabled = true; };
+  // Das Symbol nur beim Wechsel neu zeichnen: beiStand kommt etwa 8-mal pro Sekunde, und wird das Symbol zwischen Drücken und
+  // Loslassen ersetzt, verwirft der Browser den Klick (Pause reagierte dann „manchmal“ nicht).
+  let gezeigt = null;
+  const knopf = (laeuft) => { if (gezeigt !== !!laeuft) { gezeigt = !!laeuft; play.replaceChildren(...btn(laeuft ? '⏸' : '▶').childNodes); play.setAttribute('aria-label', laeuft ? 'Pause' : name); } play.disabled = wartet || (!laeuft && !begonnen && uebrig <= 0); zurueck.disabled = vorn.disabled = balken.disabled = !folge.bereit() || (!begonnen && uebrig <= 0); if (pruefung) balken.disabled = true; };
   const nimm = () => { if (begonnen) return true; if (uebrig <= 0) return false; begonnen = true; uebrig--; return true; };
 
   // Ersatz ohne Aufnahmen: Computerstimme wie bisher
