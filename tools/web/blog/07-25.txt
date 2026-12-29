@@ -1,0 +1,132 @@
+tag: 07-25
+stufe: B1
+slug_de: bayreuth-wacken-musikfestivals
+links: b1, vocabulary, listening
+siehe: 02-22, 03-21, 05-27
+vokabeln:
+- das Festival, -s | festival | مهرجان
+- die Festspiele (Plural) | (opera or theatre) festival | مهرجان مسرحي أو أوبرالي
+- die Eintrittskarte, -n | ticket (for an event) | تذكرة دخول
+- der Auftritt, -e | performance, appearance on stage | عرض، ظهور على المسرح
+- die Bühne, -n | stage | خشبة المسرح
+- das Publikum (nur Singular) | audience | جمهور
+- ausverkauft | sold out | نفدت التذاكر
+- zelten, zeltet, hat gezeltet | to camp in a tent | يخيّم
+=== en
+titel: Bayreuth, Wacken and the German summer of music
+seo: German music festivals: Bayreuth, Wacken and more
+meta: Opera in Bayreuth since 1876, heavy metal in Wacken since 1990, folk music in Rudolstadt: three German festivals and the words for tickets and stages.
+alt: Two friends with tickets outside a lit theatre at night while a street musician plays guitar
+---
+At the end of July two very different crowds are on their way in Germany. Some carry an evening dress to a town in Bavaria. Others carry a tent and rubber boots to a village in the far north. Both have waited a long time for this week.
+
+## Bayreuth: one composer, one house
+The {Bayreuther Festspiele} usually run from late July to late August. The programme is devoted to the operas of Richard Wagner, who had a theatre built for them on a hill above the town. It opened in August 1876 with the complete {Ring des Nibelungen}, four operas on four evenings.
+
+The orchestra sits in a covered pit, so the audience cannot see it. Many performances last a whole afternoon and evening, with long breaks.
+
+Wagner's music is admired all over the world. He was also an antisemite: in 1850 he published an essay against Jews in music, and in 1869 he had it printed again under his own name. In the National Socialist period Winifred Wagner, a supporter of Hitler, directed the festival. Since 2012 a permanent exhibition in the park below the theatre, {Verstummte Stimmen}, has remembered Jewish artists who were excluded and persecuted.
+
+## Wacken: from gravel pit to giant
+In 1990 a few friends in the village of Wacken in Schleswig-Holstein organised two days of rock and metal in a former gravel pit. About 800 people came. Today the {Wacken Open Air} has room for around 85,000 visitors, in a place with roughly 1,800 residents (as of 2026). It takes place around the end of July and the beginning of August.
+
+It often rains, and mud is part of many festival stories. The word is {der Schlamm}.
+
+## Rudolstadt: music from everywhere
+On the first full weekend in July, the town of Rudolstadt in Thuringia fills with folk and world music. The festival has existed in this form since 1991. Concerts take place in the streets, in a park and at a castle.
+
+## Words at the entrance
+
+| German | Meaning |
+| {Einlass ab 17 Uhr} | doors open at 5 p.m. |
+| {Beginn: 18 Uhr} | the concert starts at 6 p.m. |
+| {ausverkauft} | sold out |
+| {der Auftritt} | the performance |
+
+Useful questions are {Gibt es noch Karten?} and {Wer tritt heute Abend auf?} {Auftreten} is separable and forms the {Perfekt} with {sein}: {Die Band ist um neun aufgetreten.}
+
+> You do not need a famous name. Many towns have a free {Stadtfest} in summer with a stage and local bands.
+
+If you would like to learn from the lyrics, read [how to learn German with songs](tag:02-22). Another composer and his city are waiting in the article on [Bach and Leipzig](tag:03-21).
+
+quiz: The ticket says: {Einlass 17 Uhr, Beginn 18 Uhr.} When does the music start?
+- [ ] at 5 p.m.
+- [x] at 6 p.m.
+- [ ] at 8 p.m.
+! {Der Einlass} is the time from which you may go in. {Der Beginn} is the start, and {18 Uhr} is 6 p.m.
+=== de
+titel: Bayreuth und Wacken: zwei Festivals, zwei Welten
+seo: Musikfestivals in Deutschland: Bayreuth und Wacken
+meta: Oper in Bayreuth seit 1876, Heavy Metal in Wacken seit 1990 und Musik aus aller Welt in Rudolstadt: Festivals und wichtige Wörter dazu.
+alt: Zwei Freunde stehen nachts mit Karten vor einem Theater, ein Straßenmusiker spielt Gitarre
+---
+Ende Juli sind in Deutschland viele Musikfans unterwegs. Die einen fahren mit Abendkleidung nach Bayern, die anderen mit Zelt und Gummistiefeln nach Schleswig-Holstein.
+
+## Bayreuth: Opern von Richard Wagner
+Die Bayreuther Festspiele dauern meistens von Ende Juli bis Ende August. Im Mittelpunkt stehen die Opern von Richard Wagner. Er ließ für sie ein eigenes Theater bauen. Im August 1876 begannen dort die ersten Festspiele mit dem „Ring des Nibelungen“. Das sind vier Opern an vier Abenden. Das Orchester sitzt so, dass das Publikum es nicht sieht.
+
+Wagners Musik ist weltberühmt. Wagner war aber auch Antisemit. 1850 veröffentlichte er einen Text gegen Juden in der Musik, 1869 noch einmal unter seinem eigenen Namen. In der Zeit des Nationalsozialismus leitete Winifred Wagner die Festspiele. Sie unterstützte Hitler. Seit 2012 erinnert die Ausstellung „Verstummte Stimmen“ im Park unter dem Festspielhaus an jüdische Künstlerinnen und Künstler, die ausgeschlossen und verfolgt wurden.
+
+## Wacken: Metal auf dem Dorf
+1990 organisierten Freunde in Wacken ein kleines Festival in einer alten Kiesgrube. Etwa 800 Menschen kamen. Heute hat das Wacken Open Air Platz für rund 85.000 Besucher. Im Dorf selbst leben ungefähr 1.800 Menschen (Stand 2026). Das Festival findet um den Monatswechsel von Juli zu August statt. Wenn es regnet, gibt es viel Schlamm.
+
+## Rudolstadt: Musik aus vielen Ländern
+Am ersten vollen Wochenende im Juli hört man in Rudolstadt in Thüringen Folk und Weltmusik. In dieser Form gibt es das Festival seit 1991.
+
+## Wörter am Eingang
+
+| Wort | Bedeutung |
+| Einlass ab 17 Uhr | Ab 17 Uhr darfst du hinein. |
+| Beginn: 18 Uhr | Um 18 Uhr fängt das Konzert an. |
+| ausverkauft | Es gibt keine Karten mehr. |
+| der Auftritt | Eine Band spielt auf der Bühne. |
+
+Frag zum Beispiel: „Gibt es noch Karten?“ oder „Wer tritt heute Abend auf?“
+
+> Viele Städte haben im Sommer ein Stadtfest. Dort kannst du oft kostenlos Musik hören.
+
+Du möchtest [mit Liedern Deutsch lernen](tag:02-22)? Oder interessierst du dich für [Bach und Leipzig](tag:03-21)?
+
+quiz: Auf der Karte steht: „Einlass 17 Uhr, Beginn 18 Uhr.“ Wann fängt die Musik an?
+- [ ] um 17 Uhr
+- [x] um 18 Uhr
+- [ ] um 20 Uhr
+! Beim Einlass öffnen die Türen. Der Beginn ist der Anfang des Konzerts.
+=== ar
+titel: بايرويت وفاكن: مهرجانات الموسيقى في صيف ألمانيا
+seo: مهرجانات الموسيقى في ألمانيا: بايرويت وفاكن
+meta: أوبرا في بايرويت منذ 1876، وموسيقى الميتال في قرية فاكن منذ 1990، وموسيقى الشعوب في رودولشتات، مع كلمات التذاكر والمسرح بالألمانية.
+alt: صديقان يحملان تذاكر أمام مسرح مضاء ليلًا وعازف غيتار في الشارع
+---
+في نهاية يوليو يسافر في ألمانيا جمهوران مختلفان تمامًا. جمهور يحمل ملابس السهرة إلى مدينة في بافاريا، وجمهور يحمل خيمة وحذاءً مطاطيًا إلى قرية في أقصى الشمال. وكلاهما انتظر هذا الأسبوع طويلًا.
+
+## بايرويت: مؤلف واحد ومسرح واحد
+يقام مهرجان {Bayreuther Festspiele} عادةً من أواخر يوليو إلى أواخر أغسطس، ويدور برنامجه حول أوبرات ريتشارد فاغنر الذي بُني المسرح خصيصًا لأعماله. افتُتح في أغسطس 1876 بعرض {Der Ring des Nibelungen} كاملًا، وهو أربع أوبرات في أربع أمسيات. وتجلس الأوركسترا في مكان مغطى لا يراه الجمهور.
+
+موسيقى فاغنر مشهورة في العالم، لكنه كان أيضًا معاديًا لليهود. نشر عام 1850 مقالًا ضد اليهود في الموسيقى، ثم أعاد نشره باسمه الصريح عام 1869. وفي العهد النازي أدارت المهرجان فينيفرد فاغنر، وكانت من مؤيدي هتلر. ومنذ 2012 يذكّر معرض دائم في الحديقة أسفل المسرح، اسمه {Verstummte Stimmen} أي «أصوات أُسكتت»، بفنانين يهود أُقصوا واضطُهدوا.
+
+## فاكن: قرية تستقبل العالم
+عام 1990 نظّم أصدقاء في قرية {Wacken} بولاية شليسفيغ هولشتاين يومين من موسيقى الروك والميتال في محجر حصى قديم، وحضر نحو 800 شخص. أما اليوم فيتسع مهرجان {Wacken Open Air} لنحو 85 ألف زائر، في قرية يسكنها قرابة 1800 شخص (حتى عام 2026). ويقام في أواخر يوليو وأوائل أغسطس. وكثيرًا ما يهطل المطر، فاحفظ كلمة {der Schlamm}، أي الوحل.
+
+## رودولشتات: موسيقى من بلدان كثيرة
+في أول عطلة أسبوع كاملة من يوليو تمتلئ مدينة {Rudolstadt} في تورينغن بالموسيقى الشعبية وموسيقى العالم. والمهرجان بشكله الحالي قائم منذ 1991.
+
+## كلمات عند المدخل
+
+| الألمانية | المعنى |
+| {Einlass ab 17 Uhr} | تُفتح الأبواب من الخامسة مساءً |
+| {Beginn: 18 Uhr} | يبدأ الحفل في السادسة مساءً |
+| {ausverkauft} | نفدت التذاكر |
+| {der Auftritt} | العرض على المسرح |
+
+اسأل عند الشباك: {Gibt es noch Karten?} هل بقيت تذاكر؟ أو اسأل من سيعزف الليلة: {Wer tritt heute Abend auf?}
+
+> لست بحاجة إلى اسم كبير. تقيم مدن كثيرة في الصيف {Stadtfest}، أي مهرجان المدينة، وفيه موسيقى مجانية في الغالب.
+
+إذا أردت أن تتعلم من كلمات الأغاني فاقرأ [تعلّم الألمانية بالأغاني](tag:02-22)، ولمؤلف آخر ومدينته اقرأ عن [باخ ولايبتزغ](tag:03-21).
+
+quiz: مكتوب على التذكرة: {Einlass 17 Uhr, Beginn 18 Uhr.} متى تبدأ الموسيقى؟
+- [ ] الخامسة مساءً
+- [x] السادسة مساءً
+- [ ] الثامنة مساءً
+! {Der Einlass} هو وقت فتح الأبواب، و{der Beginn} هو وقت البداية، والساعة {18 Uhr} هي السادسة مساءً.

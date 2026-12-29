@@ -1,0 +1,160 @@
+tag: 07-28
+stufe: A2
+slug_de: ueber-das-wetter-sprechen
+links: speaking, a2, listening
+siehe: 04-09, 01-14, 01-02
+vokabeln:
+- die Hitze (nur Singular) | heat | حر شديد
+- schwül | humid, muggy | حار ورطب
+- das Gewitter, - | thunderstorm | عاصفة رعدية
+- die Warnung, -en | warning | تحذير
+- der Schatten, - | shade, shadow | ظل
+- schwitzen, schwitzt, hat geschwitzt | to sweat | يتعرق
+- sich abkühlen, kühlt sich ab, hat sich abgekühlt | to cool down | يبرد، ينتعش
+- der Blitz, -e | lightning, flash | برق
+=== en
+titel: Talking about the weather in German on a hot day
+seo: Talk about the weather in German: summer phrases
+meta: Ganz schön heiß heute! Easy German for weather small talk, words for heat and thunderstorms, and what the warnings of the weather service mean.
+alt: A young man shakes hands with an older man who lifts his hat in the evening sun
+---
+{Ganz schön heiß heute, oder?} You meet a neighbour in the street, and this one sentence is enough to start. {Ganz schön} does not mean "beautiful" here. It means "pretty", as in "pretty hot".
+
+## A short chat in the street
+- **Herr Krause:** {Guten Abend! Endlich wird es ein bisschen kühler.}
+- **Omar:** {Ja, zum Glück! In meiner Wohnung sind es 29 Grad.}
+- **Herr Krause:** {Oje! Morgen soll es noch wärmer werden.}
+- **Omar:** {Dann bleibe ich im Schatten. Schönen Abend noch!}
+
+Three moves make the conversation: say something, agree or react, add a small detail about yourself. Good reactions are {Stimmt!}, {Ja, wirklich!} and {Mir ist es auch zu warm.} In the last one you need {mir}. {Ich bin heiß} says something else and is better avoided.
+
+{Es soll …} is useful for forecasts: people say so, but it is not certain.
+
+## Words for hot days
+
+| German | Meaning |
+| {Es ist heiß.} | It is hot. |
+| {Es ist schwül.} | The air is hot and damp. |
+| {Es ist drückend.} | The heat feels heavy. |
+| {Es weht kein Wind.} | There is no wind. |
+| {Es kühlt ab.} | It is cooling down. |
+
+If you like the heat, say {Ich mag es, wenn es so warm ist.} If not: {Das ist mir zu heiß.}
+
+## When the sky goes dark
+After hot days there is often {ein Gewitter}. {Es blitzt} is what you see, {es donnert} is what you hear. Useful sentences are {Es zieht sich zu}, the clouds are closing in, and {Komm, wir gehen lieber rein}.
+
+If you hear thunder outdoors, go into a building or a car with a metal roof. Stay away from single trees and open hills, and get out of the water.
+
+## What a warning says
+The German weather service, {der Deutsche Wetterdienst (DWD)}, publishes warnings in four levels, shown in yellow, orange, red and violet. A {Gewitter} can be {stark}, {schwer} or {extrem}.
+
+For heat there are two levels, based on how hot it feels, {die gefühlte Temperatur}: {starke Wärmebelastung} at about 32 degrees and {extreme Wärmebelastung} above 38 degrees (as of 2026). On such days many cities advise people to drink enough and avoid sport at midday. If heat makes you feel ill, get medical help.
+
+> Ask older neighbours if they need something: {Soll ich Ihnen etwas mitbringen?} That is small talk with a purpose.
+
+For showers and changeable days, use the words in [April weather](tag:04-09). To keep a conversation going, try these [five small talk phrases](tag:01-02).
+
+quiz: It is 34 degrees and you feel too warm. Which sentence is right?
+- [ ] {Ich bin zu heiß.}
+- [x] {Mir ist zu heiß.}
+- [ ] {Ich habe zu heiß.}
+! For how you feel, German uses the dative: {Mir ist heiß, mir ist kalt.}
+=== de
+titel: Über das Wetter sprechen: Sätze für heiße Tage
+seo: Über das Wetter sprechen: einfache Sätze im Sommer
+meta: Ganz schön heiß heute! Einfache Sätze für Small Talk, Wörter für Hitze und Gewitter und was die Warnungen vom Wetterdienst bedeuten.
+alt: Ein junger Mann gibt einem älteren Mann die Hand, der in der Abendsonne seinen Hut hebt
+---
+„Ganz schön heiß heute, oder?“ Mit diesem Satz kannst du auf der Straße ein Gespräch beginnen. „Ganz schön“ bedeutet hier: ziemlich.
+
+## Ein kurzes Gespräch
+- **Herr Krause:** Guten Abend! Endlich wird es ein bisschen kühler.
+- **Omar:** Ja, zum Glück! In meiner Wohnung sind es 29 Grad.
+- **Herr Krause:** Oje! Morgen soll es noch wärmer werden.
+- **Omar:** Dann bleibe ich im Schatten. Schönen Abend noch!
+
+So kannst du reagieren: „Stimmt!“ oder „Ja, wirklich!“ oder „Mir ist es auch zu warm.“ Wichtig ist das Wort „mir“: Mir ist heiß.
+
+## Wörter für heiße Tage
+
+| Satz | Bedeutung |
+| Es ist schwül. | Es ist heiß, und die Luft ist feucht. |
+| Es ist drückend. | Die Hitze ist unangenehm. |
+| Es weht kein Wind. | Die Luft bewegt sich nicht. |
+| Es kühlt ab. | Es wird kühler. |
+
+## Ein Gewitter kommt
+Nach heißen Tagen gibt es oft ein Gewitter. Man sieht Blitze und hört Donner: Es blitzt und donnert. Dann sagst du: „Komm, wir gehen lieber rein.“
+
+Geh bei Gewitter in ein Haus oder in ein Auto mit Metalldach. Bleib nicht unter einem einzelnen Baum und geh aus dem Wasser.
+
+## Was bedeutet die Warnung?
+Der Deutsche Wetterdienst (DWD) warnt in vier Stufen. Die Farben sind Gelb, Orange, Rot und Violett. Ein Gewitter kann stark, schwer oder extrem sein.
+
+Bei Hitze gibt es zwei Stufen. Wichtig ist die gefühlte Temperatur (Stand 2026):
+
+- starke Wärmebelastung: etwa 32 Grad
+- extreme Wärmebelastung: über 38 Grad
+
+Trink an solchen Tagen genug und mach mittags lieber keinen Sport. Geht es dir schlecht? Dann hol medizinische Hilfe.
+
+> Frag auch ältere Nachbarn: „Soll ich Ihnen etwas mitbringen?“
+
+Wörter für Regen und Wolken findest du beim [Aprilwetter](tag:04-09). Für das nächste Gespräch helfen dir [fünf Sätze für Small Talk](tag:01-02).
+
+quiz: Es sind 34 Grad. Das ist zu warm für dich. Was sagst du?
+- [ ] Ich bin zu heiß.
+- [x] Mir ist zu heiß.
+- [ ] Ich habe zu heiß.
+! Beim Gefühl brauchst du den Dativ: Mir ist heiß, mir ist kalt.
+=== ar
+titel: الحديث عن الطقس بالألمانية في يوم حار
+seo: الحديث عن الطقس بالألمانية: جمل لأيام الصيف
+meta: Ganz schön heiß heute! جمل سهلة لبدء حديث عن الطقس بالألمانية، وكلمات الحر والعاصفة الرعدية، ومعنى تحذيرات هيئة الأرصاد الألمانية.
+alt: شاب يصافح رجلًا مسنًا يرفع قبعته في شمس المساء
+---
+{Ganz schön heiß heute, oder?} الجو حار جدًا اليوم، أليس كذلك؟ تلتقي جارك في الشارع، وهذه الجملة وحدها تكفي لبدء الحديث. ولا علاقة لعبارة {ganz schön} هنا بالجمال، فمعناها «إلى حد كبير».
+
+## حديث قصير في الشارع
+- **Herr Krause:** {Guten Abend! Endlich wird es ein bisschen kühler.} مساء الخير! أخيرًا بدأ الجو يبرد قليلًا.
+- **Omar:** {Ja, zum Glück! In meiner Wohnung sind es 29 Grad.} نعم، لحسن الحظ! الحرارة في شقتي 29 درجة.
+- **Herr Krause:** {Oje! Morgen soll es noch wärmer werden.} يا إلهي! يُقال إن غدًا سيكون أشد حرًا.
+- **Omar:** {Dann bleibe ich im Schatten. Schönen Abend noch!} إذن سأبقى في الظل. مساءً سعيدًا!
+
+تأمل الجملة الثالثة: {es soll} تعني أن هذا ما تقوله التوقعات من دون تأكيد. وللرد يكفيك {Stimmt!} أي «صحيح».
+
+ونقول بالعربية «أنا حرّان»، لكن الألمانية تقول «لي حارّ»: {Mir ist heiß.} أما {Ich bin heiß} فلها معنى آخر، فتجنبها.
+
+## كلمات الأيام الحارة
+
+| الجملة | المعنى |
+| {Es ist schwül.} | الجو حار ورطب |
+| {Es ist drückend.} | الحر خانق |
+| {Es weht kein Wind.} | لا توجد ريح |
+| {Es kühlt ab.} | الجو يبرد |
+
+## حين تُظلم السماء
+كثيرًا ما تأتي بعد الأيام الحارة عاصفة رعدية {ein Gewitter}. {Es blitzt} لما تراه، و{es donnert} لما تسمعه. وقل لمن معك: {Komm, wir gehen lieber rein.} تعال، الأفضل أن ندخل.
+
+إذا سمعت الرعد في الخارج فادخل مبنى أو سيارة ذات سقف معدني. ابتعد عن الشجرة المنفردة والتلال المكشوفة، واخرج من الماء.
+
+## ماذا يعني التحذير؟
+تنشر هيئة الأرصاد الألمانية {Deutscher Wetterdienst (DWD)} تحذيراتها في أربع درجات ألوانها الأصفر والبرتقالي والأحمر والبنفسجي. وتوصف العاصفة بأنها {stark} قوية أو {schwer} شديدة أو {extrem} بالغة الشدة.
+
+أما تحذير الحر فله درجتان تعتمدان على الحرارة المحسوسة {die gefühlte Temperatur} (حتى عام 2026):
+
+- {starke Wärmebelastung}: نحو 32 درجة
+- {extreme Wärmebelastung}: فوق 38 درجة
+
+قد تكون معتادًا على حر أشد، لكن بيوتًا كثيرة في ألمانيا بلا تكييف. اشرب ما يكفي من الماء وتجنب الرياضة وقت الظهيرة، وإذا شعرت بالمرض فاطلب مساعدة طبية.
+
+> اسأل جيرانك المسنين: {Soll ich Ihnen etwas mitbringen?} هل أحضر لكم شيئًا معي؟
+
+لكلمات المطر والغيوم اقرأ عن [طقس أبريل](tag:04-09)، ولمواصلة الحديث جرّب [خمس عبارات للأحاديث القصيرة](tag:01-02).
+
+quiz: الحرارة 34 درجة وأنت تشعر بحر شديد. أي جملة صحيحة؟
+- [ ] {Ich bin zu heiß.}
+- [x] {Mir ist zu heiß.}
+- [ ] {Ich habe zu heiß.}
+! للتعبير عن الإحساس بالحر أو البرد تستعمل الألمانية {Dativ}: {Mir ist heiß, mir ist kalt.}

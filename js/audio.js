@@ -128,7 +128,7 @@ export function weiterSpeak() {
 }
 
 // ---- KI-Stimme abspielen ----
-function spiele(url, opts, text) {
+function spiele(url, opts, text, wieSchnell = 1) {
   return new Promise((resolve) => {
     let fertig = false;
     const ctl = {
@@ -138,7 +138,7 @@ function spiele(url, opts, text) {
     // Immer Originalgeschwindigkeit: kein Dehnen, keine verstellte Tonhöhe (das klingt roboterhaft).
     // Das Tempo steuert die KI selbst beim Sprechen (laenge).
     player.preservesPitch = true; player.mozPreservesPitch = true; player.webkitPreservesPitch = true;
-    player.defaultPlaybackRate = 1; player.src = url; player.playbackRate = 1; player.volume = 1;
+    player.defaultPlaybackRate = wieSchnell; player.src = url; player.playbackRate = wieSchnell; player.volume = 1;
     player.onended = () => ctl.ende(true);
     player.onerror = () => ctl.ende('ersatz');
     player.play().then(() => melde()).catch((e) => {
@@ -163,14 +163,18 @@ async function neuroSprich(text, opts, meinLauf) {
     if (teile[i + 1]) neuro.clip(teile[i + 1], wer, rate).catch(() => {});
     else if (opts.vorladen?.text) {
       const v = opts.vorladen;
-      neuro.clip(stuecke(v.text)[0], sidFuer(v.rolle), rate).catch(() => {});
+      neuro.clip(stuecke(v.text)[0], v.sid ?? sidFuer(v.rolle), rate).catch(() => {});
     }
-    let url;
+    let url, schnell = 1;
     try { url = await neuro.mitFrist(p, i ? 25000 : 15000); } catch (e) { neuro.fehlschlag(e); url = null; }
+    // Keine Aufnahme in diesem Tempo? Dann die normale Aufnahme etwas langsamer/schneller abspielen (besser als die Gerätestimme)
+    if (!url && rate !== 1 && lauf === meinLauf) {
+      try { url = await neuro.mitFrist(neuro.clip(teile[i], wer, 1), 15000); schnell = Math.min(1.5, Math.max(0.75, rate)); } catch { url = null; }
+    }
     if (lauf !== meinLauf) return false;
     if (!url) return { rest: teile.slice(i).join(' '), von: i };
     while (pausiert) { await new Promise((r) => { pauseWarten = r; }); if (lauf !== meinLauf) return false; }
-    const ok = await spiele(url, opts, teile[i]);
+    const ok = await spiele(url, opts, teile[i], schnell);
     if (ok === 'ersatz') { neuro.fehlschlag(); return { rest: teile.slice(i).join(' '), von: i }; }
     if (!ok || lauf !== meinLauf) return false;
     neuro.erfolg();
@@ -240,7 +244,7 @@ export function besetzen(zeilen) {
 // Eine einzelne Zeile eines Gesprächs vorlesen – mit derselben Stimme wie im ganzen Gespräch
 export function speakZeile(zeilen, i, opts = {}) {
   besetzen(zeilen);
-  return speak(zeilen[i].text, { ...opts, rolle: zeilen[i].rolle ?? 0 });
+  return speak(zeilen[i].text, { ...opts, rolle: zeilen[i].rolle ?? 0, sid: zeilen[i].sid });
 }
 export async function speakDialog(zeilen, opts = {}) {
   stopSpeak(); const meinLauf = lauf;
@@ -252,7 +256,7 @@ export async function speakDialog(zeilen, opts = {}) {
     while (neuro.vielleicht()) {
       if (lauf !== meinLauf || opts.abbruch?.()) return false;
       if (pausiert) { await new Promise((r) => { pauseWarten = r; }); continue; }
-      const r = await speak(z.text, { rolle: z.rolle ?? 0, rate: opts.rate, intern: true, nurKi: true, vorladen: zeilen[zi + 1] });
+      const r = await speak(z.text, { rolle: z.rolle ?? 0, sid: z.sid, rate: opts.rate, intern: true, nurKi: true, vorladen: zeilen[zi + 1] });
       if (lauf !== meinLauf) return false;
       if (r === 'keinKi') break;
       if (pausiert && r !== true) continue;
@@ -276,6 +280,68 @@ export async function speakDialog(zeilen, opts = {}) {
   }
   melde();
   return true;
+}
+
+// ---- Hörfolge: mehrere Aufnahmen als EIN Hörtext (mit Zeitleiste, Springen und Tempo) ----
+// zeilen: [{ text, rolle }] (Gespräch) oder [{ text, sid }] (feste Erzählstimme). beiStand({ zeit, dauer, laeuft, zeile, ende })
+export function hoerfolge(zeilen, { beiStand = () => {}, pause = 0.45 } = {}) {
+  let teile = null, laden = null, tempo = 1, zeit = 0, laeuft = false, meins = null, takt = null;
+  const dauer = () => { const l = teile?.[teile.length - 1]; return l ? l.start + l.dauer : 0; };
+  const stand = (ende = false) => beiStand({ zeit, dauer: dauer(), laeuft, ende, zeile: teile && (laeuft || zeit) ? (teile.findLast((t) => t.start <= zeit + 0.01) || teile[0]).zeile : -1 });
+  const laenge = (url) => new Promise((ok, nein) => { const a = new Audio(); a.preload = 'metadata'; a.onloadedmetadata = () => ok(a.duration); a.onerror = () => nein(new Error('Aufnahme defekt')); a.src = url; });
+  // Alle Aufnahmen holen; fehlt eine, gibt es keine Zeitleiste (dann liest speakDialog vor)
+  const lade = () => (laden ||= (async () => {
+    const rollen = besetze(zeilen), b = neuro.besetzung(), liste = [];
+    zeilen.forEach((z, zi) => { const st = stuecke(z.text), sid = z.sid || stimmeFuer(rollen.get(z.rolle ?? 0), b);
+      st.forEach((text, i) => liste.push({ text, sid, zeile: zi, pause: i < st.length - 1 ? 0.3 : pause })); });
+    // Fehlt eine Aufnahme, sofort aufgeben: dann liest speakDialog vor, ohne dass man warten muss
+    if (!(await neuro.mitFrist(Promise.all(liste.map((t) => neuro.hatAufnahme(t.text, t.sid))), 10000)).every(Boolean)) throw new Error('keine Aufnahme');
+    let n = 0;
+    const arbeiter = async () => { while (n < liste.length) { const t = liste[n++]; const url = await neuro.mitFrist(neuro.clip(t.text, t.sid, 1), 25000); if (!url) throw new Error('keine Aufnahme'); t.url = url; t.dauer = await laenge(url); } };
+    await Promise.all(Array.from({ length: 6 }, arbeiter));
+    let s = 0; for (const t of liste) { t.start = s; s += t.dauer + t.pause; }
+    teile = liste; stand();
+  })().catch((e) => { laden = null; throw e; }));
+  const halt = () => { clearInterval(takt); takt = null; laeuft = false; };
+  // Ab einer Stelle spielen. Andere Wiedergaben werden beendet; beginnt danach eine andere, hält diese hier an.
+  async function spieleAb(t, nochmal = true) {
+    stopSpeak(); const nr = lauf; zeit = Math.max(0, Math.min(t, dauer() - 0.05)); laeuft = true;
+    const ctl = meins = { ende() { if (neuAktiv === ctl) neuAktiv = null; if (meins === ctl) { halt(); meins = null; stand(); melde(); } } };
+    neuAktiv = ctl; stand();
+    let i = teile.findLastIndex((x) => x.start <= zeit);
+    let ab = zeit - teile[i].start;
+    for (; i < teile.length; i++) {
+      const x = teile[i];
+      if (ab < x.dauer - 0.02) {
+        const ok = await new Promise((fertig) => {
+          player.onended = () => fertig(true); player.onerror = () => fertig(false); ctl.weg = () => fertig(false);
+          player.preservesPitch = true; player.webkitPreservesPitch = true;
+          player.defaultPlaybackRate = tempo; player.src = x.url; player.playbackRate = tempo; player.volume = 1;
+          const start = () => { if (ab > 0.02) player.currentTime = ab; };
+          if (ab > 0.02) player.addEventListener('loadedmetadata', start, { once: true });
+          clearInterval(takt); takt = setInterval(() => { if (lauf !== nr) return fertig(false); if (!player.paused) { zeit = x.start + Math.min(x.dauer, player.currentTime); stand(); } }, 120);
+          player.play().catch((e) => { if (e?.name !== 'AbortError') fertig(false); });
+        });
+        clearInterval(takt);
+        if (lauf !== nr) return false;
+        if (!ok) { player.onended = player.onerror = null; ctl.ende(); laden = null; const wo = zeit;
+          // Adresse abgelaufen (lange Pause)? Einmal neu laden und an derselben Stelle weiter
+          if (nochmal && lauf === nr) { try { await lade(); if (lauf === nr) return spieleAb(wo, false); } catch { /* unten */ } }
+          return false; }
+      }
+      ab = 0;
+      if (i < teile.length - 1) { zeit = x.start + x.dauer; await new Promise((r) => setTimeout(r, x.pause * 1000 / tempo)); if (lauf !== nr) return false; zeit = teile[i + 1].start; }
+    }
+    player.onended = player.onerror = null; halt(); meins = null; neuAktiv = null; zeit = 0; stand(true); melde();
+    return true;
+  }
+  return {
+    lade, bereit: () => !!teile, laeuft: () => laeuft, zeit: () => zeit, dauer,
+    spiele: () => spieleAb(zeit),
+    pause() { if (laeuft) stopSpeak(); },
+    springe(t) { zeit = Math.max(0, Math.min(t, dauer())); if (laeuft) return spieleAb(zeit); stand(); return Promise.resolve(false); },
+    setTempo(t) { tempo = t; if (laeuft) { player.defaultPlaybackRate = t; player.playbackRate = t; } },
+  };
 }
 
 // ---- Aufnahme ----

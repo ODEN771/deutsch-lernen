@@ -1,0 +1,163 @@
+tag: 01-15
+stufe: A1
+slug_de: deutsch-lernen-15-minuten-am-tag
+links: exercises, listening, courses, pricing
+siehe: 01-03, 01-21, 01-09
+vokabeln:
+- die Minute, -n | minute | الدقيقة
+- üben | to practise | يتدرّب
+- wiederholen | to repeat, to review | يراجع، يكرّر
+- jeden Tag | every day | كل يوم
+- die Gewohnheit, -en | habit | العادة
+- der Wecker, - | alarm clock | المنبّه
+- laut | loud, aloud | بصوت عالٍ
+=== en
+titel: A 15-minute daily German routine that works
+seo: 15-minute daily German routine: a plan minute by minute
+meta: Review, listen, speak, write: a simple 15-minute plan for learning German every day, with a weekly variation and a two-minute version for bad days.
+alt: A woman ticks off a checklist, next to her a stopwatch and a calendar with a flame.
+---
+Set a timer for 15 minutes and split it into four parts. You always know what comes next, so no time is lost choosing between apps, books and videos.
+
+## Minutes 0–4: bring back yesterday's words
+
+Start with what you already met, not with something new. Look at the English word, say the German one aloud with its article, then check. If you missed it, put it back in the pile for tomorrow.
+
+Recalling a word is harder than rereading it, and that effort is what makes it stick. There is more on this in [how to memorise vocabulary faster](tag:01-03).
+
+## Minutes 4–9: one short text, three times
+
+Choose a dialogue of about a minute.
+
+1. Listen without reading. Catch the topic.
+2. Listen and read along. Mark two or three words you want to keep.
+3. Listen once more without the text.
+
+Take something you can mostly follow. If you understand almost nothing, it is the wrong text for a 15-minute slot.
+
+## Minutes 9–13: say it, then write it
+
+Read three sentences from the dialogue aloud. Then change them so that they are true for you. {Lena wohnt in Hamburg} becomes {Ich wohne in Leeds}. Write your three sentences down by hand.
+
+No partner? Describe what you are doing: {Ich koche Kaffee. Ich suche mein Handy.} It feels odd for two days and then becomes normal.
+
+## Minutes 13–15: close the day
+
+Correct one mistake, write tomorrow's five words on a card and stop. Stopping while you could still go on makes it easier to begin again tomorrow.
+
+## Keep it alive for more than a week
+
+**Tie it to something fixed.** "After my morning coffee" works better than "sometime today".
+
+**Change the middle part.** The frame stays the same, the content rotates:
+
+| Day | Focus |
+| Monday, Thursday | listening |
+| Tuesday, Friday | grammar exercise |
+| Wednesday | reading |
+| Weekend | a game, a song or a film scene |
+
+**Have a two-minute version.** On a terrible day you review five words and that counts. A small session protects the habit better than a heroic hour on Sunday.
+
+> Fifteen minutes a day add up to about 90 hours in a year. That is real progress, but it is not fluency. If you have an exam date, plan extra time.
+
+On our platform, flashcards with spaced repetition, dictation and the mistake notebook fit this plan. They are part of [Premium](page:pricing), while the first ten lessons of the basic course are free. You can see how the levels are built on the [course page](page:courses).
+
+quiz: Which sentence means "I practise German every day"?
+- [ ] {Ich übe jeder Tag Deutsch.}
+- [x] {Ich übe jeden Tag Deutsch.}
+- [ ] {Ich übe jedem Tag Deutsch.}
+! Time expressions without a preposition stand in the accusative: {der Tag} becomes {jeden Tag}.
+=== de
+titel: Jeden Tag 15 Minuten Deutsch: ein einfacher Plan
+seo: Deutsch lernen in 15 Minuten am Tag: der Plan
+meta: Wörter wiederholen, hören, sprechen, schreiben: Dieser Plan zeigt dir Minute für Minute, wie du jeden Tag Deutsch übst. Auch für Tage mit wenig Zeit.
+alt: Eine Frau hakt eine Checkliste ab, neben ihr sind eine Stoppuhr und ein Kalender mit einer Flamme.
+---
+Stell deinen Wecker auf 15 Minuten. Der Plan hat vier Teile. So weißt du immer: Was kommt jetzt?
+
+## Minute 0 bis 4: Wörter von gestern
+
+Nimm fünf bis zehn Karten. Lies das Wort in deiner Sprache und sag das deutsche Wort laut. Sag auch den Artikel: der Wecker, die Minute. Dann dreh die Karte um. War es falsch? Dann kommt die Karte morgen wieder.
+
+## Minute 4 bis 9: ein kurzer Dialog
+
+1. Hör den Dialog ohne Text. Was ist das Thema?
+2. Hör ihn noch einmal und lies mit.
+3. Hör ihn wieder ohne Text.
+
+Der Dialog soll leicht sein. Du verstehst fast nichts? Dann nimm einen anderen.
+
+## Minute 9 bis 13: sprechen und schreiben
+
+Lies drei Sätze laut. Dann mach neue Sätze über dich:
+
+- Lena wohnt in Hamburg. → Ich wohne in Wien.
+- Karim trinkt gern Tee. → Ich trinke gern Kaffee.
+
+Du bist allein? Sag, was du gerade machst: Ich koche Kaffee. Ich suche mein Handy.
+
+## Minute 13 bis 15: Schluss für heute
+
+Verbessere einen Fehler. Schreib fünf Wörter für morgen auf. Dann ist Schluss.
+
+## Und an schlechten Tagen?
+
+Mach die kleine Version: zwei Minuten, fünf Wörter. Das zählt auch! Üb immer zur gleichen Zeit, zum Beispiel nach dem Frühstück. Dann wird es eine Gewohnheit.
+
+> 15 Minuten am Tag sind etwa 90 Stunden im Jahr.
+
+Mehr Ideen für Karten findest du im Text [Wörter schneller lernen](tag:01-03). Kurze Aufgaben für die Mitte gibt es auf der Seite [Übungen](page:exercises).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich übe jeder Tag Deutsch.
+- [x] Ich übe jeden Tag Deutsch.
+- [ ] Ich übe jedem Tag Deutsch.
+! Die Zeit steht hier ohne Präposition im Akkusativ: der Tag, jeden Tag.
+=== ar
+titel: خطة يومية من 15 دقيقة لتعلّم الألمانية
+seo: تعلّم الألمانية في 15 دقيقة يومياً: خطة عملية
+meta: خطة واضحة دقيقة بدقيقة: مراجعة الكلمات، ثم الاستماع، ثم التحدث والكتابة. ومعها نسخة من دقيقتين للأيام المزدحمة وجدول بسيط للأسبوع.
+alt: امرأة تضع علامات على قائمة مهام، وبجانبها ساعة توقيت وتقويم عليه شعلة.
+---
+اضبط المنبّه على 15 دقيقة وقسّمها إلى أربعة أجزاء ثابتة. حين تعرف مسبقاً ما الذي ستفعله، لن يضيع نصف الوقت في الاختيار بين تطبيق وكتاب ومقطع فيديو.
+
+## من 0 إلى 4: كلمات الأمس
+
+ابدأ بما رأيته من قبل. انظر إلى الكلمة العربية، وقل الألمانية بصوت عالٍ مع أداتها، مثل {der Wecker}، ثم تحقق. وما أخطأت فيه يعود غداً.
+
+لا تكتفِ بإعادة القراءة، فمحاولة استرجاع الكلمة من الذاكرة هي التي تثبّتها. وللمزيد اقرأ [كيف تحفظ الكلمات أسرع](tag:01-03).
+
+## من 4 إلى 9: حوار قصير ثلاث مرات
+
+1. استمع من دون النص وحاول أن تعرف الموضوع.
+2. استمع واقرأ في الوقت نفسه، وضع علامة على كلمتين أو ثلاث.
+3. استمع مرة أخيرة من دون النص.
+
+اختر حواراً تفهم معظمه. وإذا لم تفهم منه شيئاً تقريباً فاتركه لوقت لاحق.
+
+## من 9 إلى 13: تكلّم ثم اكتب
+
+اقرأ ثلاث جمل من الحوار بصوت مسموع، ثم غيّرها لتصبح عنك أنت. الجملة {Lena wohnt in Hamburg} تصبح {Ich wohne in Amman}. اكتب جملك الثلاث بخط اليد، فهذا يدرّبك أيضاً على الحروف اللاتينية والكتابة من اليسار إلى اليمين.
+
+وإن كنت وحدك فصف ما تفعله: {Ich koche Kaffee. Ich suche mein Handy.}
+
+## من 13 إلى 15: الختام
+
+صحّح خطأً واحداً، واكتب خمس كلمات للغد، ثم توقّف. التوقف وأنت لا تزال راغباً في المتابعة يسهّل عليك العودة غداً.
+
+## كيف تستمر بعد الأسبوع الأول؟
+
+- **اربط الخطة بعادة ثابتة:** «بعد قهوة الصباح» أفضل من «في وقت ما اليوم».
+- **غيّر المحتوى لا الإطار:** يوم للاستماع، ويوم للقواعد، ويوم للقراءة، وفي العطلة لعبة أو أغنية.
+- **جهّز نسخة من دقيقتين:** في اليوم الصعب راجع خمس كلمات فقط، وهذا يُحسب.
+
+> 15 دقيقة يومياً تعادل نحو 90 ساعة في السنة. هذا تقدم حقيقي، لكنه لا يكفي وحده للطلاقة. وإذا كان لديك موعد امتحان فأضف وقتاً آخر.
+
+في منصتنا بطاقات للمراجعة على فترات متباعدة وإملاء ودفتر للأخطاء، وهي ضمن [الاشتراك المدفوع](page:pricing). أما الدروس العشرة الأولى من الدورة الأساسية فمجانية. ويمكنك الاطلاع على المستويات في [صفحة الدورات](page:courses).
+
+quiz: أي جملة تعني «أتدرّب على الألمانية كل يوم»؟
+- [ ] {Ich übe jeder Tag Deutsch.}
+- [x] {Ich übe jeden Tag Deutsch.}
+- [ ] {Ich übe jedem Tag Deutsch.}
+! ظرف الزمان بلا حرف جر يأتي في حالة النصب {Akkusativ}: {der Tag} تصبح {jeden Tag}.

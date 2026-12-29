@@ -20,9 +20,11 @@ Den Klartext-Ordner NIE ins Repository legen.
       -> {"tresor": 1, …} bzw. b"DSA1"
     - alles andere: Inhaltsschlüssel = HMAC-SHA256(SITE_SECRET, "inhalt-v1"); nur der Cloudflare-Worker deutsch-pay kennt
       SITE_SECRET und gibt entschlüsselte Inhalte nur an zahlende Konten und den Besitzer heraus -> {"tresor": 2, …} bzw. b"DSA2"
+    - neue Aufnahmen NACHTRAGEN, ohne die vorhandenen anzufassen (braucht nur SITE_SECRET):
+        SITE_SECRET=… python3 tools/tresor.py ergaenzen ../audio-klar
     - freie.json: Liste der freien Aufnahmen (node tools/freie-aufnahmen.mjs ../inhalt-klar > freie.json)
 """
-import base64, json, os, sys, glob, hmac, hashlib
+import base64, json, os, re, sys, glob, hmac, hashlib
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
@@ -129,6 +131,32 @@ def veroeffentlichen(klar, audio_klar, freie_liste):
     json.dump({'tresor': 1, 'iv': b64(iv), 'ct': b64(frei.encrypt(iv, daten, None))}, open(os.path.join(ziel, 'index.json'), 'w'))
     print(f'{len(frei_liste)} freie Dateien, {len(premium_liste)} Premium-Dateien, {len(namen)} Aufnahmen ({nf} frei)')
 
+def ergaenzen(audio_klar):
+    """Neue Premium-Aufnahmen hinzufügen. Vorhandene Dateien bleiben unverändert; bricht vor dem Schreiben ab, wenn SITE_SECRET nicht passt."""
+    geheim = os.environ.get('SITE_SECRET', '').strip() or sys.exit('SITE_SECRET fehlt')
+    premium = AESGCM(hmac.new(geheim.encode(), b'inhalt-v1', hashlib.sha256).digest())
+    frei = AESGCM(base64.b64decode(re.search(r"const FREI = '([^']+)'", open(os.path.join(HIER, '..', 'js', 'tresor.js'), encoding='utf-8').read()).group(1)))
+    ziel = os.path.join(CONTENT, 'audio'); verz = os.path.join(ziel, 'index.json')
+    o = json.load(open(verz)); stand = json.loads(frei.decrypt(base64.b64decode(o['iv']), base64.b64decode(o['ct']), None))
+    # Passt der Schlüssel zu den vorhandenen Premium-Inhalten?
+    probe = json.load(open(os.path.join(CONTENT, 'stolpersteine.json')))
+    try: premium.decrypt(base64.b64decode(probe['iv']), base64.b64decode(probe['ct']), None)
+    except Exception: sys.exit('SITE_SECRET passt nicht zu den vorhandenen Inhalten – nichts geändert.')
+    quellen = sorted(glob.glob(os.path.join(audio_klar, '**', '*.mp3'), recursive=True)) or sys.exit(f'Keine MP3-Dateien in {audio_klar}')
+    namen, neu, da = set(stand['schluessel']), 0, 0
+    for p in quellen:
+        name = os.path.splitext(os.path.basename(p))[0]
+        if not re.fullmatch(r'[0-9a-f]{16}', name): continue
+        z = os.path.join(ziel, name[:2], name + '.bin'); namen.add(name)
+        if os.path.exists(z): da += 1; continue
+        os.makedirs(os.path.dirname(z), exist_ok=True); iv = os.urandom(12)
+        with open(z + '.teil', 'wb') as f: f.write(b'DSA2' + iv + premium.encrypt(iv, open(p, 'rb').read(), None))
+        os.replace(z + '.teil', z); neu += 1
+    stand['schluessel'] = sorted(namen); iv = os.urandom(12)
+    daten = json.dumps(stand, separators=(',', ':')).encode()
+    json.dump({'tresor': 1, 'iv': b64(iv), 'ct': b64(frei.encrypt(iv, daten, None))}, open(verz, 'w'))
+    print(f'{neu} neue Aufnahmen verschlüsselt, {da} waren schon da, {len(namen)} im Verzeichnis')
+
 def entschluesseln(pw, klar):
     k = AESGCM(schluessel(pw, json.load(open(INFO))))
     n = 0
@@ -144,6 +172,8 @@ def entschluesseln(pw, klar):
 if __name__ == '__main__':
     if sys.argv[1] == 'veroeffentlichen':
         veroeffentlichen(sys.argv[2], sys.argv[3], sys.argv[4]); sys.exit()
+    if sys.argv[1] == 'ergaenzen':
+        ergaenzen(sys.argv[2]); sys.exit()
     pw = os.environ.get('TRESOR_PASSWORT') or sys.exit('TRESOR_PASSWORT fehlt')
     befehl, klar = sys.argv[1], sys.argv[2]
     {'verschluesseln': lambda: verschluesseln(pw, klar), 'neu': lambda: verschluesseln(pw, klar, True), 'entschluesseln': lambda: entschluesseln(pw, klar), 'audio': lambda: audio(pw, klar)}[befehl]()

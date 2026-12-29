@@ -1,0 +1,148 @@
+tag: 05-16
+stufe: A2
+slug_de: praepositionen-mit-akkusativ
+links: grammar, a2, exercises
+siehe: 05-10, 03-10, 01-23
+vokabeln:
+- durch (+ accusative) | through | عبر، خلال
+- für (+ accusative) | for | لِـ، من أجل
+- gegen (+ accusative) | against; around (time) | ضد؛ نحو (للوقت)
+- ohne (+ accusative) | without | بدون
+- um (+ accusative) | around; at (clock time) | حول؛ في (الساعة)
+- der Weg, -e | path, way | طريق
+- der Wald, ¨-er | forest | غابة
+=== en
+titel: Durch, für, gegen, ohne, um: accusative prepositions
+seo: German accusative prepositions: durch, für, gegen
+meta: Five German prepositions always take the accusative: durch, für, gegen, ohne and um. Learn them with one walk, a small table and typical traps.
+alt: A walker follows a winding path through green hills
+---
+{Lena geht ohne ihren Hund durch den Wald.} Two prepositions, two accusatives, and no question to ask first. After {durch, für, gegen, ohne} and {um} the case is always the accusative. Movement or no movement makes no difference.
+
+## One walk, five prepositions
+- {Der Weg führt **durch** einen Wald.} The path leads through a forest.
+- {Lena hat Wasser **für** den Nachmittag dabei.} Lena has water with her for the afternoon.
+- {Sie läuft **gegen** den Wind.} She walks against the wind.
+- {Heute wandert sie **ohne** ihren Bruder.} Today she is hiking without her brother.
+- {Dann geht sie **um** den See.} Then she walks around the lake.
+
+To remember the group, take the first letters in this order: **F**ür, **U**m, **D**urch, **G**egen, **O**hne. That gives FUDGO.
+
+## Only the masculine changes
+In the accusative, feminine, neuter and plural articles look the same as in the dictionary form. So you only have to watch masculine words.
+
+| | {der}-words | {ein, mein, kein} |
+| masculine | {durch den Park} | {für meinen Bruder} |
+| feminine | {durch die Stadt} | {für meine Schwester} |
+| neuter | {um das Haus} | {ohne mein Handy} |
+| plural | {gegen die Regeln} | {ohne meine Freunde} |
+
+Pronouns change too: {für mich, für dich, für ihn, ohne uns}. In everyday German, {durch das} often becomes {durchs}, {für das} becomes {fürs} and {um das} becomes {ums}.
+
+## Small words with a second job
+**Um and gegen with time.** {um acht Uhr} is exactly eight o'clock. {gegen acht Uhr} is around eight.
+
+**Ohne without an article.** For things in general there is often no article: {Kaffee ohne Zucker, ohne Probleme}.
+
+**Gegen for remedies.** {Tabletten gegen Kopfschmerzen} are tablets for a headache. The German logic is that they work against the pain.
+
+## The trap for English speakers
+"For" is not always {für}. "I have been learning German for two years" is {Ich lerne seit zwei Jahren Deutsch}. {Seit} belongs to the [prepositions with the dative](tag:05-10). And with {in, an, auf} you still have to ask {Wo?} or {Wohin?}, as shown in [two-way prepositions](tag:03-10).
+
+> Learn each preposition with one masculine example, such as {für den Freund}. There you can hear the case.
+
+More topics at this level are on the [A2 page](page:a2).
+
+quiz: Complete the sentence: {Ich kaufe ein Geschenk für ___ Bruder.}
+- [ ] {mein}
+- [ ] {meinem}
+- [x] {meinen}
+! {Für} always takes the accusative, and {der Bruder} is masculine, so {mein} becomes {meinen}. {Meinem} would be the dative.
+=== de
+titel: Präpositionen mit Akkusativ: durch, für, gegen, ohne, um
+seo: Präpositionen mit Akkusativ: durch, für, gegen
+meta: Nach durch, für, gegen, ohne und um steht immer der Akkusativ. Lerne die fünf Wörter mit einem Spaziergang, einer Tabelle und einem Quiz.
+alt: Ein Wanderer geht auf einem Weg durch grüne Hügel
+---
+Lena geht ohne ihren Hund durch den Wald. In diesem Satz stehen zwei Präpositionen: ohne und durch. Nach beiden kommt der Akkusativ. Das ist bei diesen fünf Wörtern immer so: durch, für, gegen, ohne, um.
+
+## Ein Spaziergang
+- Der Weg führt **durch** einen Wald.
+- Lena hat Wasser **für** den Nachmittag dabei.
+- Sie läuft **gegen** den Wind.
+- Heute wandert sie **ohne** ihren Bruder.
+- Dann geht sie **um** den See.
+
+Ein Merkwort hilft dir: FUDGO. Das sind die ersten Buchstaben von für, um, durch, gegen und ohne.
+
+## Nur maskuline Wörter ändern sich
+
+| | der, die, das | ein, mein, kein |
+| maskulin | durch den Park | für meinen Bruder |
+| feminin | durch die Stadt | für meine Schwester |
+| neutral | um das Haus | ohne mein Handy |
+| Plural | gegen die Regeln | ohne meine Freunde |
+
+Auch Pronomen stehen im Akkusativ: für mich, für dich, für ihn, ohne uns. Im Alltag gibt es kurze Formen: durchs (durch das), fürs (für das) und ums (um das).
+
+## Noch eine Bedeutung
+**Uhrzeit:** „Um acht Uhr“ ist genau acht Uhr. „Gegen acht Uhr“ ist ungefähr acht Uhr.
+
+**Ohne Artikel:** Nach „ohne“ steht oft kein Artikel: Kaffee ohne Zucker.
+
+**Medikamente:** Man nimmt Tabletten gegen Kopfschmerzen, nicht für Kopfschmerzen.
+
+## Vorsicht bei „seit“
+Du lernst noch immer Deutsch? Dann sagst du: Ich lerne seit zwei Jahren Deutsch. Sag hier nicht „für zwei Jahre“. „Seit“ gehört zu den [Präpositionen mit Dativ](tag:05-10). Bei „in“, „an“ und „auf“ musst du fragen: [Wo oder wohin?](tag:03-10)
+
+> Lern jede Präposition mit einem maskulinen Wort, zum Beispiel: für den Freund. Dann hörst du den Akkusativ.
+
+quiz: Ergänze: Ich kaufe ein Geschenk für ___ Bruder.
+- [ ] mein
+- [ ] meinem
+- [x] meinen
+! Nach „für“ steht immer der Akkusativ. „Der Bruder“ ist maskulin, also heißt es „meinen Bruder“. „Meinem“ ist Dativ.
+=== ar
+titel: حروف الجر مع Akkusativ: durch وfür وgegen وohne وum
+seo: حروف الجر الألمانية مع Akkusativ: شرح وأمثلة
+meta: خمسة حروف جر ألمانية يأتي بعدها Akkusativ دائمًا. تعلّمها من خلال نزهة واحدة وجدول صغير، مع معاني um وgegen في الوقت وخطأ شائع.
+alt: شخص يمشي على طريق متعرج بين تلال خضراء
+---
+في العربية يجرّ حرف الجر الاسم الذي بعده دائمًا: في البيتِ، من البيتِ، بلا استثناء. في الألمانية لكل حرف حالته الخاصة، وهناك خمسة حروف يأتي بعدها {Akkusativ} دائمًا: {durch, für, gegen, ohne, um}. لا تحتاج هنا إلى السؤال عن الحركة أو السكون.
+
+## نزهة واحدة وخمسة حروف
+- {Der Weg führt **durch** einen Wald.} يمر الطريق عبر غابة.
+- {Lena hat Wasser **für** den Nachmittag dabei.} مع لينا ماء لفترة ما بعد الظهر.
+- {Sie läuft **gegen** den Wind.} تمشي عكس الريح.
+- {Heute wandert sie **ohne** ihren Bruder.} تتنزه اليوم بدون أخيها.
+- {Dann geht sie **um** den See.} ثم تمشي حول البحيرة.
+
+ولحفظ المجموعة خذ الحروف الأولى بهذا الترتيب: {für, um, durch, gegen, ohne}، فتحصل على كلمة FUDGO.
+
+## المذكر وحده يتغير
+
+| الجنس | مع {der, die, das} | مع {ein, mein, kein} |
+| المذكر | {durch den Park} | {für meinen Bruder} |
+| المؤنث | {durch die Stadt} | {für meine Schwester} |
+| المحايد | {um das Haus} | {ohne mein Handy} |
+| الجمع | {gegen die Regeln} | {ohne meine Freunde} |
+
+والضمائر تتبع القاعدة نفسها: {für mich, für dich, für ihn, ohne uns}. وفي الكلام اليومي تُختصر بعض التراكيب: {durchs} من {durch das}، و{fürs} من {für das}، و{ums} من {um das}.
+
+## معانٍ أخرى للحروف نفسها
+**الوقت:** {um acht Uhr} تعني الثامنة تمامًا، و{gegen acht Uhr} تعني نحو الثامنة.
+
+**من دون أداة:** بعد {ohne} تغيب الأداة كثيرًا، مثل {Kaffee ohne Zucker}، قهوة بدون سكر.
+
+**الدواء:** نقول {Tabletten gegen Kopfschmerzen}. في العربية نقول «حبوب للصداع»، أما الألمانية فتقول «ضد الصداع».
+
+## خطأ شائع
+«أتعلم الألمانية منذ سنتين» هي {Ich lerne seit zwei Jahren Deutsch}، لا {für zwei Jahre}. والحرف {seit} من [حروف الجر مع Dativ](tag:05-10). أما {in} و{an} و{auf} فتحتاج إلى السؤال {Wo?} أو {Wohin?} كما في مقال [حروف الجر ذات الحالتين](tag:03-10).
+
+> احفظ كل حرف مع كلمة مذكرة، مثل {für den Freund}، ففيها تسمع الحالة بوضوح.
+
+quiz: أكمل الجملة: {Ich kaufe ein Geschenk für ___ Bruder.}
+- [ ] {mein}
+- [ ] {meinem}
+- [x] {meinen}
+! بعد {für} يأتي {Akkusativ} دائمًا، و{der Bruder} مذكر، فتصبح {mein} هنا {meinen}. أما {meinem} فهي صيغة {Dativ}.

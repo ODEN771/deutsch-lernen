@@ -1,0 +1,175 @@
+tag: 12-30
+stufe: B1
+slug_de: deutscher-satzbau-wiederholung
+links: grammar, b1, exercises, writing
+siehe: 01-11, 01-29, 01-17
+vokabeln:
+- der Hauptsatz, ¨-e | main clause | جملة رئيسية
+- der Nebensatz, ¨-e | subordinate clause | جملة فرعية
+- die Satzklammer, -n | sentence bracket | قوس الجملة (جزءا الفعل)
+- das Verb, -en | verb | فعل
+- die Reihenfolge, -n | order, sequence | ترتيب
+- wiederholen | to repeat, to review | يراجع، يكرر
+- verneinen | to negate | ينفي
+=== en
+titel: German sentence structure: five patterns to review
+seo: German sentence structure: a clear review (A2–B1)
+meta: Review German word order with five patterns: verb second, sentence bracket, subordinate clauses, time before place, and the position of nicht.
+alt: Two learners put coloured blocks into a row on a table.
+---
+Find the verb first. In German, almost every question about word order becomes easier once you know where the verb stands. These five patterns cover most sentences you will need up to B1.
+
+## 1. The conjugated verb takes second place
+
+"Second" means the second element, which can be longer than one word. Whatever you put first, the verb follows, and the subject moves behind it if necessary.
+
+| Position 1 | Verb | Rest |
+| {Ich} | {fahre} | {morgen nach Köln.} |
+| {Morgen} | {fahre} | {ich nach Köln.} |
+| {Am letzten Tag des Jahres} | {fahre} | {ich nach Köln.} |
+
+In yes/no questions the verb comes first: {Fährst du morgen nach Köln?} There is more practice in our article on [verb-second word order](tag:01-11).
+
+## 2. Two verb parts form a bracket
+
+One part stays in position two, the other goes to the end.
+
+- {Ich **habe** gestern meine Tante **angerufen**.}
+- {Wir **wollen** im Januar einen Kurs **machen**.}
+- {Der Zug **fährt** um acht Uhr **ab**.}
+
+Everything else sits between them. When you listen, wait for the end: it often carries the real meaning.
+
+## 3. After weil, dass and wenn, the verb goes last
+
+{Ich bleibe zu Hause, weil ich müde **bin**.} If the subordinate clause comes first, it counts as position one, so the main verb comes next: {Weil ich müde bin, **bleibe** ich zu Hause.}
+
+Words such as {und}, {aber}, {oder} and {denn} change nothing. The normal order follows them: {Ich bleibe zu Hause, denn ich bin müde.}
+
+## 4. Time usually comes before place
+
+{Ich fahre **am Montag** **mit dem Zug** **nach Bremen**.} When, how, where: this is a neutral order, not a law. English often does the opposite, which is why learners write {Ich fahre nach Bremen am Montag}. It is understandable, but it sounds unusual in writing.
+
+## 5. Nicht: what are you negating?
+
+To negate a whole statement, put {nicht} near the end, but before the second verb part, an adjective or a direction.
+
+- {Ich kenne den Mann nicht.}
+- {Ich habe den Film nicht gesehen.}
+- {Wir fahren nicht nach Berlin.}
+
+If you negate one element, {nicht} stands right in front of it: {Nicht ich, sondern mein Bruder hat angerufen.}
+
+> A ten-minute review: write five sentences about your year. Underline every verb and check its position before you check anything else.
+
+You will find the remaining topics on our [German grammar page](page:grammar).
+
+quiz: Which sentence has the correct word order?
+- [ ] {Wenn ich Zeit habe, ich lerne Deutsch.}
+- [ ] {Wenn ich habe Zeit, lerne ich Deutsch.}
+- [x] {Wenn ich Zeit habe, lerne ich Deutsch.}
+! In the {wenn} clause the verb goes last. The whole clause is position one, so {lerne} follows immediately after the comma.
+=== de
+titel: Deutscher Satzbau: Fünf Muster zum Wiederholen
+seo: Deutscher Satzbau: Übersicht mit Beispielen
+meta: Verb auf Position 2, Satzklammer, Nebensatz, Zeit vor Ort und die Stelle von „nicht“: Wiederhole den deutschen Satzbau mit klaren Beispielen.
+alt: Zwei Lernende legen auf einem Tisch bunte Bausteine in eine Reihe.
+---
+Such zuerst das Verb. Wenn du weißt, wo es steht, ist der Rest des Satzes viel leichter. Diese fünf Muster brauchst du fast jeden Tag.
+
+## 1. Verb auf Position 2
+
+| Position 1 | Verb | Rest |
+| Ich | fahre | morgen nach Köln. |
+| Morgen | fahre | ich nach Köln. |
+
+Position 1 kann auch lang sein: „Am letzten Tag des Jahres fahre ich nach Köln.“ Bei Ja-/Nein-Fragen steht das Verb am Anfang. Mehr dazu liest du im Artikel über [das Verb auf Position 2](tag:01-11).
+
+## 2. Die Satzklammer
+
+Hat das Verb zwei Teile, steht ein Teil am Ende:
+
+- Ich **habe** gestern meine Tante **angerufen**.
+- Wir **wollen** im Januar einen Kurs **machen**.
+- Der Zug **fährt** um acht Uhr **ab**.
+
+## 3. Der Nebensatz
+
+Nach „weil“, „dass“ und „wenn“ steht das konjugierte Verb am Ende: „Ich bleibe zu Hause, weil ich müde **bin**.“ Der Nebensatz kann auch vorne stehen. Dann folgt sofort das Verb vom Hauptsatz: „Weil ich müde bin, **bleibe** ich zu Hause.“
+
+## 4. Zeit vor Ort
+
+„Ich fahre am Montag mit dem Zug nach Bremen.“ Erst wann, dann wie, dann wohin. Das ist die normale Reihenfolge. Du kannst sie ändern, wenn du etwas betonen willst.
+
+## 5. Wo steht „nicht“?
+
+„Nicht“ steht oft weit hinten, aber vor dem zweiten Verbteil und vor einer Richtung:
+
+- Ich kenne den Mann nicht.
+- Ich habe den Film nicht gesehen.
+- Wir fahren nicht nach Berlin.
+
+> Schreib fünf Sätze über dein Jahr. Markiere alle Verben und prüfe zuerst ihre Position.
+
+Weitere Themen findest du in der [Übersicht zur Grammatik](page:grammar).
+
+quiz: Welcher Satz hat die richtige Wortstellung?
+- [ ] Wenn ich Zeit habe, ich lerne Deutsch.
+- [ ] Wenn ich habe Zeit, lerne ich Deutsch.
+- [x] Wenn ich Zeit habe, lerne ich Deutsch.
+! Im Satz mit „wenn“ steht das Verb am Ende. Der ganze Nebensatz ist Position 1, deshalb kommt „lerne“ direkt nach dem Komma.
+=== ar
+titel: ترتيب الجملة الألمانية: مراجعة في خمس قواعد
+seo: ترتيب الجملة في اللغة الألمانية: مراجعة شاملة
+meta: راجع بناء الجملة الألمانية في خمس قواعد مع أمثلة: الفعل في المركز الثاني، وقوس الجملة، والجملة الفرعية، والزمان قبل المكان، وموضع nicht.
+alt: متعلمان يرتبان مكعبات ملونة في صف على طاولة.
+---
+ابحث عن الفعل أولًا. في العربية يمكن أن تبدأ الجملة بالفعل أو بالاسم، وقد تخلو من الفعل تمامًا. أما الألمانية فتحدد للفعل مكانًا ثابتًا، ومنه تفهم بقية الجملة.
+
+## 1. الفعل المصرَّف في المركز الثاني
+
+المركز الثاني يعني العنصر الثاني، لا الكلمة الثانية بالضرورة. فإذا بدأت بالزمان انتقل الفاعل إلى ما بعد الفعل.
+
+| المركز 1 | الفعل | بقية الجملة |
+| {Ich} | {fahre} | {morgen nach Köln.} |
+| {Morgen} | {fahre} | {ich nach Köln.} |
+
+وفي السؤال الذي جوابه نعم أو لا يأتي الفعل أولًا: {Fährst du morgen nach Köln?} للمزيد اقرأ عن [الفعل في المركز الثاني](tag:01-11).
+
+## 2. قوس الجملة
+
+عندما يتكون الفعل من جزأين يبقى الأول في مكانه ويذهب الثاني إلى النهاية:
+
+- {Ich **habe** gestern meine Tante **angerufen**.}
+- {Wir **wollen** im Januar einen Kurs **machen**.}
+- {Der Zug **fährt** um acht Uhr **ab**.}
+
+لذلك انتظر آخر الجملة حين تستمع، فقد يكون المعنى كله هناك.
+
+## 3. بعد weil وdass وwenn
+
+ينتقل الفعل إلى آخر الجملة الفرعية: {Ich bleibe zu Hause, weil ich müde **bin**.} وإذا تقدمت الجملة الفرعية جاء فعل الجملة الرئيسية بعد الفاصلة مباشرة: {Weil ich müde bin, **bleibe** ich zu Hause.}
+
+أما {und} و{aber} و{oder} و{denn} فلا تغير الترتيب.
+
+## 4. الزمان قبل المكان
+
+{Ich fahre am Montag mit dem Zug nach Bremen.} متى، ثم كيف، ثم إلى أين. هذا هو الترتيب المحايد، ويمكن تغييره للتأكيد.
+
+## 5. أين نضع nicht؟
+
+أداة النفي في العربية تسبق الفعل: «لا أعرف الرجل». في الألمانية تأتي {nicht} غالبًا قرب النهاية، لكن قبل الجزء الثاني من الفعل وقبل الاتجاه:
+
+- {Ich kenne den Mann nicht.}
+- {Ich habe den Film nicht gesehen.}
+- {Wir fahren nicht nach Berlin.}
+
+> اكتب خمس جمل عن سنتك، وضع خطًا تحت كل فعل، وتأكد من موضعه قبل أي شيء آخر.
+
+تجد بقية الموضوعات في [صفحة القواعد الألمانية](page:grammar).
+
+quiz: أي جملة ترتيبها صحيح؟
+- [ ] {Wenn ich Zeit habe, ich lerne Deutsch.}
+- [ ] {Wenn ich habe Zeit, lerne ich Deutsch.}
+- [x] {Wenn ich Zeit habe, lerne ich Deutsch.}
+! في جملة {wenn} يأتي الفعل في النهاية. والجملة الفرعية كلها تشغل المركز الأول، فيأتي {lerne} بعد الفاصلة مباشرة.

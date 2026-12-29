@@ -1,0 +1,154 @@
+tag: 05-21
+stufe: B1
+slug_de: gehaltsabrechnung-verstehen
+links: work, b1, vocabulary, reading
+siehe: 04-29, 04-15, 05-02
+vokabeln:
+- die Gehaltsabrechnung, -en | payslip | قسيمة الراتب
+- das Bruttogehalt, ¨-er | gross salary | الراتب الإجمالي
+- der Nettolohn, ¨-e | net pay | الأجر الصافي
+- der Abzug, ¨-e | deduction | خصم، استقطاع
+- die Lohnsteuer (usually singular) | wage tax | ضريبة الأجور
+- die Steuerklasse, -n | tax class | الفئة الضريبية
+- die Rentenversicherung, -en | pension insurance | تأمين التقاعد
+- der Mindestlohn, ¨-e | minimum wage | الحد الأدنى للأجور
+=== en
+titel: How to read a German payslip
+seo: German payslip explained: Brutto, Netto, deductions
+meta: Brutto, Netto, Steuerklasse, RV and AV: what the lines on a German payslip mean, with an invented example that adds up and questions for HR.
+alt: A woman signs a contract in an office while a man sits opposite her
+---
+The figure in your contract and the figure in your bank account are not the same, and the payslip explains the gap. It is called {die Gehaltsabrechnung}, {die Lohnabrechnung} or {die Entgeltabrechnung}. The layout differs from firm to firm, but the building blocks stay the same.
+
+## From Brutto to Netto
+{Brutto} is your pay before deductions. {Netto} is what remains after them. The amount that is transferred stands at the bottom, often as {Auszahlungsbetrag}.
+
+This example is invented. The person has no children and pays no church tax; the insurance lines use average rates for 2027.
+
+| Line | Euros |
+| {Bruttogehalt} | 2,800.00 |
+| {Lohnsteuer} | − 250.00 |
+| {Krankenversicherung (KV)} | − 245.00 |
+| {Pflegeversicherung (PV)} | − 75.60 |
+| {Rentenversicherung (RV)} | − 260.40 |
+| {Arbeitslosenversicherung (AV)} | − 36.40 |
+| {Nettogehalt} | 1,932.60 |
+
+Your own slip will look different, because tax class, health insurer, children and state all play a part. Tax and contribution rates can also change every January.
+
+## Tax and insurance
+{Die Lohnsteuer} is income tax that your employer sends to the tax office for you. How much is taken each month depends partly on your {Steuerklasse}, a number from I to VI. {Die Kirchensteuer} appears only if you belong to a church that collects it. {Der Solidaritätszuschlag}, or {Soli}, is zero for most employees (as of 2026).
+
+Then come four insurance contributions. They cover health, long-term care, pension and unemployment. For pension and unemployment insurance, you and your employer normally pay half each. In 2027 the full rates are 18.6 and 2.6 percent, so your share is 9.3 and 1.3 percent. In long-term care insurance, people without children pay more from the age of 23. Under a law passed in December 2026 their own share rises from 2.4 to 2.7 percent in January 2027; in Saxony it is higher. How health insurance works is explained in [this overview](tag:04-29).
+
+Accident insurance is missing from the list for a good reason: the employer pays all of it.
+
+## Is the hourly wage right?
+Since 1 January 2027 the statutory minimum wage has been 14.60 euros gross per hour. In 2026 it was 13.90 euros. Some groups are exempt, such as trainees, who have rules of their own. Divide your gross pay by the hours you were paid for and compare.
+
+> Check four things every month: name, tax class, hours and bank details. Then file the slip. Offices, banks and landlords may ask for recent ones.
+
+## If something looks wrong
+- {Können Sie mir diese Zeile bitte erklären?} Could you explain this line to me, please?
+- {Ich glaube, meine Überstunden fehlen.} I think my overtime is missing.
+- {Meine Steuerklasse stimmt nicht.} My tax class is not correct.
+
+This is language help, not tax or legal advice. For your own case, ask the payroll office, the tax office or a {Lohnsteuerhilfeverein}. More words about money are in [this list](tag:04-15).
+
+quiz: Which amount arrives in your account?
+- [ ] {das Bruttogehalt}
+- [x] {der Auszahlungsbetrag}
+- [ ] {die Lohnsteuer}
+! {Auszahlen} means to pay out. {Das Bruttogehalt} is the sum before deductions, and {die Lohnsteuer} goes to the tax office.
+=== de
+titel: Die Gehaltsabrechnung Zeile für Zeile verstehen
+seo: Gehaltsabrechnung verstehen: Brutto, Netto, Abzüge
+meta: Was bedeuten Brutto, Netto, Steuerklasse, KV und RV? Eine Gehaltsabrechnung mit erfundenem Beispiel und Fragen für das Gespräch im Büro.
+alt: Eine Frau unterschreibt im Büro einen Vertrag, ein Mann sitzt ihr gegenüber
+---
+Im Vertrag stehen 2.800 Euro, aber auf dem Konto kommen nur 1.932,60 Euro an. Wo ist der Rest? Das steht auf der Gehaltsabrechnung. Manche Firmen nennen sie auch Lohnabrechnung oder Entgeltabrechnung.
+
+## Vom Brutto zum Netto
+Brutto ist dein Gehalt vor den Abzügen. Netto ist das, was danach übrig bleibt.
+
+Dieses Beispiel ist erfunden. Die Person hat keine Kinder und zahlt keine Kirchensteuer. Bei den Versicherungen haben wir mit durchschnittlichen Werten für 2027 gerechnet.
+
+| Zeile | Euro |
+| Bruttogehalt | 2.800,00 |
+| Lohnsteuer | − 250,00 |
+| Krankenversicherung (KV) | − 245,00 |
+| Pflegeversicherung (PV) | − 75,60 |
+| Rentenversicherung (RV) | − 260,40 |
+| Arbeitslosenversicherung (AV) | − 36,40 |
+| Nettogehalt | 1.932,60 |
+
+Deine Abrechnung sieht sicher anders aus. Steuerklasse, Krankenkasse, Kinder und Bundesland spielen eine Rolle. Außerdem können sich die Sätze jedes Jahr im Januar ändern.
+
+## Steuern und Versicherungen
+Die Lohnsteuer schickt dein Arbeitgeber direkt an das Finanzamt. Wie viel er jeden Monat abzieht, hängt auch von deiner Steuerklasse ab. Kirchensteuer zahlst du nur, wenn du zu einer Kirche gehörst, die sie erhebt. Den Solidaritätszuschlag zahlen die meisten Angestellten nicht mehr (Stand 2026).
+
+Die Beiträge zur Renten- und Arbeitslosenversicherung teilen sich normalerweise beide Seiten: Du zahlst die Hälfte, und dein Arbeitgeber zahlt die andere Hälfte. Die Unfallversicherung bezahlt er allein. Deshalb findest du sie nicht bei deinen Abzügen. Mehr zur Krankenkasse liest du im Artikel über die [Krankenversicherung](tag:04-29).
+
+## Mindestlohn
+Der gesetzliche Mindestlohn beträgt seit dem 1. Januar 2027 genau 14,60 Euro brutto pro Stunde. 2026 waren es 13,90 Euro. Es gibt Ausnahmen, zum Beispiel für Auszubildende.
+
+> Prüfe jeden Monat Name, Steuerklasse, Stunden und Bankverbindung. Bewahre die Abrechnungen gut auf.
+
+## Fragen im Büro
+- Können Sie mir diese Zeile bitte erklären?
+- Ich glaube, meine Überstunden fehlen.
+- Meine Steuerklasse stimmt nicht.
+
+Dieser Text hilft dir bei der Sprache. Er ist keine Steuer- oder Rechtsberatung.
+
+quiz: Welcher Betrag kommt auf deinem Konto an?
+- [ ] das Bruttogehalt
+- [x] der Auszahlungsbetrag
+- [ ] die Lohnsteuer
+! „Auszahlen“ bedeutet: Jemand gibt dir das Geld. Das Bruttogehalt ist die Summe vor den Abzügen, und die Lohnsteuer geht an das Finanzamt.
+=== ar
+titel: كيف تقرأ قسيمة الراتب الألمانية؟
+seo: قسيمة الراتب في ألمانيا: شرح Brutto و Netto
+meta: لماذا يصل إلى حسابك أقل مما في العقد؟ شرح سطور قسيمة الراتب الألمانية من Brutto إلى Netto، مع مثال مُختلَق وأسئلة تطرحها على قسم الرواتب.
+alt: امرأة توقّع عقدًا في مكتب ويجلس رجل قبالتها
+---
+وقّعت عقدًا براتب 2800 يورو، ثم وصل إلى حسابك أقل من ألفين. لم يخطئ أحد في الغالب: العقد يذكر الراتب الإجمالي {brutto}، والحساب يستقبل الصافي {netto}. وما بينهما تشرحه ورقة اسمها {die Gehaltsabrechnung}، وتسمى أيضًا {Lohnabrechnung} أو {Entgeltabrechnung}.
+
+## من الإجمالي إلى الصافي
+المثال التالي مُختلَق للشرح فقط. صاحبه بلا أطفال ولا يدفع ضريبة الكنيسة، وحُسبت التأمينات بنسب متوسطة لعام 2027.
+
+| السطر | المعنى | يورو |
+| {Bruttogehalt} | الراتب الإجمالي | 2800.00 |
+| {Lohnsteuer} | ضريبة الأجور | 250.00 |
+| {Krankenversicherung (KV)} | التأمين الصحي | 245.00 |
+| {Pflegeversicherung (PV)} | تأمين الرعاية | 75.60 |
+| {Rentenversicherung (RV)} | تأمين التقاعد | 260.40 |
+| {Arbeitslosenversicherung (AV)} | تأمين البطالة | 36.40 |
+| {Nettogehalt} | الراتب الصافي | 1932.60 |
+
+السطور الخمسة الوسطى تُطرح من الإجمالي، ومجموعها 867.40 يورو. ستختلف قسيمتك عن هذا المثال، فالفئة الضريبية وصندوق التأمين والأطفال والولاية كلها تؤثر في النتيجة، كما أن النسب قد تتغير في يناير من كل عام. والمبلغ المحوّل فعلًا تجده في الأسفل، وكثيرًا ما يسمى {Auszahlungsbetrag}.
+
+## الضرائب والتأمينات
+يقتطع صاحب العمل {die Lohnsteuer} ويرسلها إلى مصلحة الضرائب نيابة عنك. ويتوقف المبلغ الشهري على أمور منها فئتك الضريبية {die Steuerklasse}، وهي رقم من {I} إلى {VI}. أما {die Kirchensteuer} فلا تظهر إلا لمن ينتمي إلى كنيسة تجبي هذه الضريبة. ومعظم الموظفين لا يدفعون ضريبة التضامن {Solidaritätszuschlag} (حتى عام 2026).
+
+في تأمين التقاعد وتأمين البطالة تدفع أنت النصف ويدفع صاحب العمل النصف الآخر عادة. النسبتان الكاملتان في عام 2027 هما 18.6 و2.6 في المئة، فتكون حصتك 9.3 و1.3 في المئة. وفي تأمين الرعاية يدفع من ليس له أطفال نسبة أعلى ابتداءً من سن 23. وبموجب قانون أُقرّ في ديسمبر 2026 ترتفع حصته من 2.4 إلى 2.7 في المئة في يناير 2027، وهي أعلى في ولاية ساكسونيا. وللتأمين الصحي [مقال مستقل](tag:04-29).
+
+لن تجد التأمين ضد حوادث العمل بين الخصومات، لأن صاحب العمل يدفعه وحده.
+
+## هل أجر الساعة صحيح؟
+الحد الأدنى للأجور 14.60 يورو إجماليًا في الساعة منذ 1 يناير 2027، وكان 13.90 يورو في عام 2026. وهناك استثناءات، منها المتدربون في التدريب المهني فلهم قواعد خاصة. اقسم راتبك الإجمالي على عدد الساعات المدفوعة ثم قارن.
+
+> راجع كل شهر أربعة أشياء: الاسم والفئة الضريبية والساعات ورقم الحساب. واحتفظ بالقسائم، فقد يطلبها منك البنك أو المؤجر أو إحدى الدوائر.
+
+## إذا وجدت خطأ
+- {Können Sie mir diese Zeile bitte erklären?} هل يمكنكم شرح هذا السطر لي؟
+- {Ich glaube, meine Überstunden fehlen.} أظن أن ساعاتي الإضافية غير محسوبة.
+- {Meine Steuerklasse stimmt nicht.} فئتي الضريبية غير صحيحة.
+
+هذا المقال عون لغوي وليس استشارة ضريبية أو قانونية. وفي حالتك الخاصة اسأل قسم الرواتب أو مصلحة الضرائب. ولمزيد من المفردات اقرأ [كلمات المال بالألمانية](tag:04-15).
+
+quiz: أي مبلغ يصل إلى حسابك؟
+- [ ] {das Bruttogehalt}
+- [x] {der Auszahlungsbetrag}
+- [ ] {die Lohnsteuer}
+! الفعل {auszahlen} يعني يدفع المال لصاحبه. أما {das Bruttogehalt} فهو المبلغ قبل الخصم، و{die Lohnsteuer} تذهب إلى مصلحة الضرائب.

@@ -1,0 +1,175 @@
+links: beginners, courses, exams, faq
+=== en
+titel: Prices: what is free and what Premium costs
+seo: Learn German online: free lessons and Premium prices
+meta: See which German lessons are free, what Premium includes and what it costs from $5 a month. With clear notes on renewal and cancellation.
+alt: A woman opens a golden door with a key
+---
+You can start with ten German lessons for free, without an account and without a payment card. Premium costs from $5 for one month and opens everything else. Try the free part first; it shows you how the lessons work.
+
+## What is free
+The basic course has 25 lessons, and the first ten are free:
+
+- three lessons on the alphabet
+- three lessons on numbers
+- two lessons on pronunciation
+- two lessons with your first words
+
+All public pages and the blog are free as well. You can use the free lessons as a guest. Your progress is then saved only on the device you are using. If you are new to German, the page for [complete beginners](page:beginners) shows you how to begin.
+
+## What Premium contains
+- the other 15 basic lessons (vocabulary, essential expressions, basic grammar) and the final test
+- all 54 lessons from A1 to C1, with grammar, vocabulary, reading, listening, writing and speaking
+- eight learning games
+- 27 exam practice sets in the format of Goethe, telc and ÖSD for A1, A2 and B1
+- flashcards with spaced repetition, mistake notebook, dictation, placement test and level tests
+
+You need an account for Premium, so your progress is also synchronised between your devices.
+
+## The four prices
+All plans contain exactly the same. Only the length is different. Prices in US dollars, as of 2026.
+
+| Plan | Price | Per month |
+| 1 month | $5 | $5.00 |
+| 3 months | $12 | $4.00 |
+| 6 months | $25 | about $4.17 |
+| 1 year | $50 | about $4.17 |
+
+Per month, the three-month plan costs the least. The longer plans are not cheaper per month; they simply renew less often.
+
+## Renewal and cancellation
+A subscription renews automatically at the end of the period you chose. You can cancel at any time in the Stripe customer portal. The link is on the Premium page after you sign in. After you cancel, you keep access until the end of the period you have paid for.
+
+Payment is handled by Stripe. PayPal is available only if you see it at checkout.
+
+> Put a reminder in your calendar a few days before the renewal date. Then you decide calmly whether you still need Premium.
+
+## Which plan fits you?
+- **You are not sure yet:** Stay with the free lessons. Take one month when you have finished them and want to go on.
+- **You have an exam soon:** One month is enough to work through the practice sets for one exam if you already have the level. Look at the [exam overview](page:exams) first.
+- **You want to finish a level:** Three months give you time for regular study.
+- **You study for a longer time:** Six months or a year make sense if you prefer fewer renewals. For the lowest price per month, choose three months.
+
+If you want a teacher who corrects you, Premium is not the right product. It is self-study, and you compare your writing and speaking with models yourself.
+
+quiz: You read on a German website: {Das Abo verlängert sich automatisch.} What does it mean?
+- [ ] The subscription ends automatically.
+- [x] The subscription renews automatically.
+- [ ] The subscription gets cheaper automatically.
+! {sich verlängern} means to be extended. The opposite action is {kündigen}, to cancel: {Ich möchte mein Abo kündigen.}
+=== de
+titel: Preise: Was ist kostenlos, was kostet Premium?
+seo: Deutsch lernen: kostenlose Lektionen und Preise
+meta: Zehn Deutschlektionen sind kostenlos. Hier siehst du, was Premium enthält, was es kostet und wie du dein Abo ganz einfach wieder kündigst.
+alt: Eine Frau öffnet eine goldene Tür mit einem Schlüssel
+---
+Du kannst mit zehn Lektionen kostenlos anfangen. Du brauchst dafür kein Konto und keine Bankkarte. Premium kostet ab 5 US-Dollar für einen Monat.
+
+## Das ist kostenlos
+Der Grundkurs hat 25 Lektionen. Die ersten zehn sind frei:
+
+- drei Lektionen zum Alphabet
+- drei Lektionen zu den Zahlen
+- zwei Lektionen zur Aussprache
+- zwei Lektionen mit ersten Wörtern
+
+Auch alle öffentlichen Seiten und der Blog sind frei. Du kannst als Gast lernen. Dann ist dein Lernstand nur auf diesem Gerät. Die Seite für [Anfänger](page:beginners) hilft dir beim Start.
+
+## Das ist in Premium
+- die anderen 15 Lektionen im Grundkurs und der Abschlusstest
+- alle 54 Lektionen von A1 bis C1
+- acht Lernspiele
+- 27 Übungssätze für Prüfungen (A1, A2 und B1)
+- Karteikarten, Fehlerheft, Diktat, Einstufungstest und Niveautests
+
+Für Premium brauchst du ein Konto. Dein Lernstand ist dann auf allen deinen Geräten gleich.
+
+## Die vier Preise
+Alle Pläne haben den gleichen Inhalt. Die Preise sind in US-Dollar, Stand 2026.
+
+| Plan | Preis | Pro Monat |
+| 1 Monat | $5 | $5,00 |
+| 3 Monate | $12 | $4,00 |
+| 6 Monate | $25 | ca. $4,17 |
+| 1 Jahr | $50 | ca. $4,17 |
+
+Pro Monat ist der Plan für drei Monate am günstigsten. Die langen Pläne sind pro Monat nicht billiger. Sie verlängern sich nur seltener.
+
+## Verlängern und kündigen
+Das Abo verlängert sich automatisch. Du kannst es jederzeit im Kundenportal von Stripe kündigen. Melde dich an und öffne die Premium-Seite. Dort findest du den Link. Nach der Kündigung hast du Zugang bis zum Ende der bezahlten Zeit.
+
+Du bezahlst über Stripe. PayPal gibt es nur, wenn du es an der Kasse siehst.
+
+> Schreib dir den Tag der Verlängerung in den Kalender. Dann vergisst du ihn nicht.
+
+## Welcher Plan passt zu dir?
+- **Du bist noch nicht sicher:** Lerne zuerst kostenlos.
+- **Du hast bald eine Prüfung:** Nimm einen Monat. Lies vorher die [Übersicht zu den Prüfungen](page:exams).
+- **Du möchtest ein Niveau schaffen:** Drei Monate geben dir mehr Zeit.
+- **Du lernst sehr lange:** Sechs Monate oder ein Jahr passen, wenn du selten verlängern möchtest.
+
+Möchtest du einen Lehrer, der deine Texte korrigiert? Dann ist Premium nicht das Richtige. Hier lernst du allein.
+
+quiz: Du liest: „Das Abo verlängert sich automatisch.“ Was bedeutet das?
+- [ ] Das Abo endet von allein.
+- [x] Das Abo geht von allein weiter.
+- [ ] Das Abo wird von allein billiger.
+! „Sich verlängern“ heißt: länger dauern. Möchtest du das nicht, musst du kündigen: „Ich möchte mein Abo kündigen.“
+=== ar
+titel: الأسعار: ما المجاني وما تكلفة Premium؟
+seo: تعلم الألمانية: دروس مجانية وأسعار Premium
+meta: تعرّف على دروس الألمانية المجانية ومحتوى Premium وأسعاره ابتداءً من 5 دولارات للشهر، وكيف يتجدد الاشتراك وكيف تلغيه في أي وقت.
+alt: امرأة تفتح بابًا ذهبيًا بمفتاح
+---
+يمكنك أن تبدأ بعشرة دروس مجانية، دون حساب ودون بطاقة دفع. أما Premium فيبدأ من 5 دولارات للشهر ويفتح لك كل المحتوى الباقي. جرّب الجزء المجاني أولًا لترى كيف تسير الدروس.
+
+## ما المجاني؟
+تتكون الدورة الأساسية من 25 درسًا، والعشرة الأولى مجانية:
+
+- ثلاثة دروس عن الحروف
+- ثلاثة دروس عن الأرقام
+- درسان عن النطق
+- درسان في الكلمات الأولى
+
+كل الصفحات العامة والمدونة مجانية أيضًا. يمكنك التعلم ضيفًا، لكن تقدمك يُحفظ حينها على جهازك هذا فقط. إن كانت الألمانية جديدة عليك تمامًا، فابدأ من [صفحة المبتدئين](page:beginners).
+
+## ماذا يشمل Premium؟
+- الدروس الأساسية الخمسة عشر الباقية (مفردات وعبارات ضرورية وقواعد أولى) مع الاختبار النهائي
+- كل الدروس من A1 إلى C1، وعددها 54، وفيها القواعد والمفردات والقراءة والاستماع والكتابة والتحدث
+- ثماني ألعاب تعليمية
+- 27 مجموعة تدريبية بصيغة امتحانات Goethe وtelc وÖSD لمستويات A1 وA2 وB1
+- بطاقات بالتكرار المتباعد، ودفتر الأخطاء، والإملاء، واختبار تحديد المستوى، واختبارات المستويات
+
+يحتاج Premium إلى حساب، وبفضله يتزامن تقدمك بين أجهزتك.
+
+## الأسعار الأربعة
+كل الخطط تشمل المحتوى نفسه، والفرق في المدة فقط. الأسعار بالدولار الأمريكي حتى عام 2026.
+
+| الخطة | السعر | لكل شهر |
+| شهر واحد | $5 | $5.00 |
+| 3 أشهر | $12 | $4.00 |
+| 6 أشهر | $25 | نحو $4.17 |
+| سنة | $50 | نحو $4.17 |
+
+خطة الأشهر الثلاثة هي الأقل تكلفة لكل شهر. الخطط الأطول ليست أرخص شهريًا، لكنها تتجدد مرات أقل.
+
+## التجديد والإلغاء
+يتجدد الاشتراك تلقائيًا في نهاية المدة التي اخترتها. ويمكنك إلغاؤه في أي وقت من بوابة عملاء Stripe، وتجد رابطها في صفحة Premium بعد تسجيل الدخول. وبعد الإلغاء يبقى المحتوى متاحًا لك حتى نهاية المدة المدفوعة.
+
+يتم الدفع عبر Stripe، ولا يتوفر PayPal إلا إذا ظهر لك عند الدفع.
+
+> ضع تذكيرًا في تقويمك قبل موعد التجديد بأيام قليلة، لتقرر بهدوء هل ما زلت تحتاج إلى Premium.
+
+## أي خطة تناسبك؟
+- **لم تقرر بعد:** ابقَ مع الدروس المجانية، ثم خذ شهرًا واحدًا إن أنهيتها وأردت المتابعة.
+- **امتحانك قريب:** يكفي شهر واحد لحل المجموعات التدريبية لامتحان واحد إن كان مستواك جاهزًا. اطلع أولًا على [دليل الامتحانات](page:exams).
+- **تريد إنهاء مستوى كامل:** ثلاثة أشهر تمنحك وقتًا للدراسة المنتظمة.
+- **تدرس لفترة طويلة:** ستة أشهر أو سنة تناسبك إن كنت تفضل تجديدًا أقل. أما أقل سعر شهري فهو في خطة الأشهر الثلاثة.
+
+إن كنت تبحث عن معلم يصحح لك، فليس Premium ما تحتاج إليه. هذا تعلم ذاتي تقارن فيه كتابتك ونطقك بالنماذج بنفسك.
+
+quiz: قرأت في موقع ألماني: {Das Abo verlängert sich automatisch.} ما المعنى؟
+- [ ] ينتهي الاشتراك تلقائيًا.
+- [x] يتجدد الاشتراك تلقائيًا.
+- [ ] ينخفض سعر الاشتراك تلقائيًا.
+! {sich verlängern} تعني «يمتد» أو «يتجدد». وللإلغاء نستعمل الفعل {kündigen}: {Ich möchte mein Abo kündigen.}

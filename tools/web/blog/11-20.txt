@@ -1,0 +1,149 @@
+tag: 11-20
+stufe: B1
+slug_de: deutsche-buerokratie-briefe-und-formulare
+links: b1, reading, writing, vocabulary
+siehe: 09-24, 02-12, 04-11
+vokabeln:
+- der Bescheid, -e | official decision (letter) | قرار رسمي مكتوب
+- die Frist, -en | deadline, time limit | مهلة
+- der Antrag, ¨-e | application | طلب رسمي
+- der Widerspruch, ¨-e | formal objection | اعتراض رسمي
+- das Aktenzeichen, - | file reference number | رقم الملف
+- beglaubigt | certified | مصدّق
+- der Ordner, - | ring binder, folder | ملف لحفظ الأوراق
+- einreichen, reicht ein, hat eingereicht | to submit | يقدّم (أوراقًا)
+=== en
+titel: German bureaucracy: how to read the letters and forms
+seo: German bureaucracy: official letters and forms explained
+meta: Bescheid, Frist, Aktenzeichen: learn how an official German letter is built, what forms ask for and how to keep your papers in order.
+alt: A man on the phone fills in a form while a woman with a name badge points to a line on it
+---
+{Die Bürokratie} literally means rule by the desk: the first half is the French {bureau}, the second half is Greek. Many people in Germany complain about it, including those who grew up with it. The letters look intimidating, yet they are built in a very regular way.
+
+## Read a letter from the outside in
+Before you start at line one, find four things:
+
+1. **Who writes?** The office is named at the top.
+2. **{Das Aktenzeichen}** or {Geschäftszeichen}: your file number. Quote it in every answer.
+3. **{Der Betreff}**: one line that names the topic.
+4. **{Die Frist}**: a date by which something must happen.
+
+Then look for the type of letter. {Eine Eingangsbestätigung} says that your papers have arrived. {Ein Bescheid} contains a decision. {Eine Mahnung} is a reminder that something is overdue.
+
+## When you disagree
+At the end of a {Bescheid} there is usually a paragraph called {Rechtsbehelfsbelehrung}. It explains what you can do against the decision, where and by when. For a {Widerspruch} the usual time limit is one month (as of 2026). The paragraph in your own letter is what counts, so read it first. For real cases, ask an advice centre. This article only helps with the language.
+
+## What forms really ask
+
+| On the form | What you do |
+| {Zutreffendes bitte ankreuzen} | tick what applies to you |
+| {Nichtzutreffendes streichen} | cross out what does not apply |
+| {in Druckbuchstaben} | in block letters |
+| {ggf.} ({gegebenenfalls}) | only if it applies |
+| {Ort, Datum, Unterschrift} | place, date, signature |
+
+Forms love nouns. {Bei Änderung der Anschrift} simply means {wenn sich Ihre Adresse ändert}. Turning such a phrase into a sentence with a verb is the best trick for understanding it.
+
+## Copy, certified copy, original
+{Eine Kopie} comes from any copier. {Eine beglaubigte Kopie} carries a stamp and a signature confirming that it matches the original. Ask which one is needed: {Reicht eine einfache Kopie?} Hand over an original only if it is clearly required, and ask when you will get it back.
+
+At home, one {Ordner} with dividers for housing, work, insurance and authorities saves hours. Write the date of arrival on each letter.
+
+> Need more time to send documents? Ask before the date passes: {Können Sie die Frist bitte verlängern?} Do not count on this for a {Widerspruch}: that time limit is set by law.
+
+More and more applications can be made online, although this differs from town to town. For the counter itself, see [at the Bürgeramt](tag:09-24), and for the first form most newcomers meet, [the Anmeldung](tag:02-12).
+
+quiz: A letter says: {Bitte reichen Sie die Unterlagen bis zum 15. Dezember ein.} What should you do?
+- [x] send the documents by 15 December
+- [ ] collect the documents on 15 December
+- [ ] wait for documents until 15 December
+! {Einreichen} means to submit, and {bis zum} names the last possible day. To collect is {abholen}.
+=== de
+titel: Papiere, Stempel, Ordner: Briefe vom Amt verstehen
+seo: Behördenbriefe verstehen: Bescheid, Frist, Formular
+meta: Was ist ein Bescheid, wo steht die Frist und was bedeutet „Zutreffendes ankreuzen“? So liest du Briefe und Formulare von deutschen Ämtern.
+alt: Ein Mann füllt beim Telefonieren ein Formular aus, eine Frau mit Namensschild zeigt auf eine Zeile
+---
+Über die Bürokratie schimpfen in Deutschland viele Menschen, auch solche, die hier aufgewachsen sind. Ein Brief vom Amt sieht schwierig aus. Aber die meisten Briefe sind ähnlich aufgebaut.
+
+## Vier Dinge zuerst suchen
+1. **Wer schreibt?** Das Amt steht oben.
+2. **Das Aktenzeichen:** Das ist die Nummer von deinem Fall. Schreib sie in jede Antwort.
+3. **Der Betreff:** Diese Zeile nennt das Thema.
+4. **Die Frist:** Bis zu diesem Datum musst du etwas tun.
+
+Dann schaust du, was für ein Brief es ist. Eine Eingangsbestätigung sagt: Deine Papiere sind da. In einem Bescheid steht eine Entscheidung. Eine Mahnung bedeutet: Etwas ist zu spät.
+
+## Wenn du nicht einverstanden bist
+Am Ende eines Bescheids steht meistens die Rechtsbehelfsbelehrung. Dort liest du, was du gegen die Entscheidung tun kannst, wo und bis wann. Für einen Widerspruch hat man normalerweise einen Monat Zeit (Stand 2026). Wichtig ist, was in deinem Brief steht. Dieser Text hilft dir nur bei der Sprache. Bei einem Problem frag eine Beratungsstelle.
+
+## Formulare verstehen
+
+| Im Formular | Das machst du |
+| Zutreffendes bitte ankreuzen | Du machst ein Kreuz bei dem, was stimmt. |
+| Nichtzutreffendes streichen | Du streichst durch, was nicht stimmt. |
+| in Druckbuchstaben | Du schreibst jeden Buchstaben einzeln. |
+| ggf. (gegebenenfalls) | nur wenn es für dich gilt |
+
+In Formularen stehen viele Nomen. „Bei Änderung der Anschrift“ heißt einfach: wenn sich deine Adresse ändert.
+
+## Kopie oder Original?
+Auf einer beglaubigten Kopie sind ein Stempel und eine Unterschrift. Sie bestätigen, dass die Kopie zum Original passt. Frag vorher: „Reicht eine einfache Kopie?“
+
+Zu Hause hilft ein Ordner mit vier Teilen: Wohnung, Arbeit, Versicherung, Ämter. Schreib auf jeden Brief, wann er angekommen ist.
+
+> Du brauchst mehr Zeit für deine Unterlagen? Schreib, bevor die Frist zu Ende ist: „Können Sie die Frist bitte verlängern?“ Beim Widerspruch geht das normalerweise nicht, denn diese Frist steht im Gesetz.
+
+Sätze für das Gespräch am Schalter findest du im Text über das [Bürgeramt](tag:09-24).
+
+quiz: Im Brief steht: „Bitte reichen Sie die Unterlagen bis zum 15. Dezember ein.“ Was musst du tun?
+- [x] die Unterlagen spätestens am 15. Dezember abgeben oder schicken
+- [ ] die Unterlagen am 15. Dezember abholen
+- [ ] bis zum 15. Dezember auf die Unterlagen warten
+! „Einreichen“ heißt: Papiere abgeben oder schicken. „Bis zum“ nennt den letzten möglichen Tag.
+=== ar
+titel: أوراق وأختام وملفات: كيف تفهم رسائل الدوائر الألمانية؟
+seo: البيروقراطية الألمانية: كيف تقرأ الرسائل والاستمارات؟
+meta: ما هو Bescheid وأين تجد المهلة Frist ورقم الملف؟ دليل لغوي لقراءة رسائل الدوائر الألمانية وملء الاستمارات وترتيب أوراقك في البيت.
+alt: رجل يتحدث بالهاتف ويملأ استمارة، وامرأة تحمل بطاقة اسم تشير إلى سطر فيها
+---
+يشكو كثيرون في ألمانيا من {die Bürokratie}، ومنهم من وُلد فيها ونشأ. تبدو رسالة الدائرة الرسمية مخيفة للوهلة الأولى، لكنها مبنية على نظام ثابت، ومن عرف النظام وجد طريقه بسرعة.
+
+## ابحث عن أربعة أشياء أولًا
+لا تبدأ من السطر الأول، بل فتّش عن:
+
+1. **المرسل:** اسم الدائرة في أعلى الصفحة.
+2. **{das Aktenzeichen}** أو {Geschäftszeichen}: رقم ملفك، واذكره في كل رد.
+3. **{der Betreff}:** سطر يلخّص الموضوع.
+4. **{die Frist}:** المهلة، أي آخر يوم للقيام بأمر ما.
+
+ثم حدّد نوع الرسالة. {Eingangsbestätigung} تعني أن أوراقك وصلت، و{Bescheid} يحمل قرارًا، و{Mahnung} تذكير بأمر تأخر عن موعده.
+
+## إذا لم توافق على القرار
+في نهاية {Bescheid} تجد عادة فقرة عنوانها الطويل {Rechtsbehelfsbelehrung}. هي تشرح ما يمكنك فعله ضد القرار وأين وحتى متى. والمهلة المعتادة لتقديم الاعتراض {der Widerspruch} شهر واحد (حتى عام 2026)، لكن المعتمد هو ما كُتب في رسالتك أنت. هذا المقال للمساعدة اللغوية وليس استشارة قانونية، فاستعن بمركز استشارة عند الحاجة.
+
+## لغة الاستمارات
+
+| ما تقرؤه | ما تفعله |
+| {Zutreffendes bitte ankreuzen} | ضع علامة أمام ما ينطبق عليك |
+| {Nichtzutreffendes streichen} | اشطب ما لا ينطبق عليك |
+| {in Druckbuchstaben} | اكتب بحروف منفصلة واضحة |
+| {ggf.} ({gegebenenfalls}) | فقط إن كان ينطبق عليك |
+| {Ort, Datum, Unterschrift} | المكان والتاريخ والتوقيع |
+
+تميل الاستمارات إلى الأسماء بدل الأفعال. فعبارة {Bei Änderung der Anschrift}، أي «عند تغيير العنوان»، معناها ببساطة {wenn sich Ihre Adresse ändert}. حوّل الاسم إلى فعل، تتضح لك الجملة.
+
+## نسخة عادية أم مصدّقة؟
+{Eine beglaubigte Kopie} نسخة عليها ختم وتوقيع يؤكدان مطابقتها للأصل. اسأل قبل أن تدفع ثمن التصديق: {Reicht eine einfache Kopie?} هل تكفي نسخة عادية؟ ولا تسلّم الأصل إلا إذا طُلب بوضوح، واسأل متى يعود إليك.
+
+وفي البيت خصّص ملفًا واحدًا {ein Ordner} بأقسام للسكن والعمل والتأمين والدوائر، واكتب على كل رسالة تاريخ وصولها.
+
+> إذا احتجت إلى وقت إضافي لإرسال الوثائق فاكتب قبل انتهاء المهلة: {Können Sie die Frist bitte verlängern?} هل يمكنكم تمديد المهلة؟ ولا تعتمد على ذلك في الاعتراض {Widerspruch}، فمهلته محددة في القانون.
+
+لجمل الحديث أمام الموظف اقرأ [في دائرة Bürgeramt](tag:09-24)، ولأول استمارة يصادفها معظم القادمين الجدد اقرأ [تسجيل العنوان](tag:02-12).
+
+quiz: جاء في رسالة: {Bitte reichen Sie die Unterlagen bis zum 15. Dezember ein.} ماذا عليك أن تفعل؟
+- [x] تقدّم الوثائق في موعد أقصاه 15 ديسمبر
+- [ ] تستلم الوثائق يوم 15 ديسمبر
+- [ ] تنتظر وصول الوثائق حتى 15 ديسمبر
+! {einreichen} تعني تقديم الأوراق، و{bis zum} تحدد آخر يوم ممكن. أما الاستلام فهو {abholen}.

@@ -1,0 +1,141 @@
+tag: 11-26
+stufe: A2
+slug_de: weihnachtsmarkt-in-deutschland
+links: a2, speaking, vocabulary
+siehe: 11-30, 11-27, 07-05
+vokabeln:
+- der Weihnachtsmarkt, ¨-e | Christmas market | سوق عيد الميلاد
+- die Bude, -n | stall, booth | كشك خشبي
+- der Glühwein, -e | mulled wine | نبيذ ساخن متبّل
+- der Kinderpunsch, -e | hot spiced punch without alcohol | شراب ساخن بلا كحول
+- gebrannte Mandeln (Plural) | sugar-roasted almonds | لوز محمّص بالسكر
+- der Becher, - | mug, cup | كوب
+- das Pfand (hier nur Singular) | deposit | رهن، تأمين يُسترد
+- das Karussell, -s | merry-go-round | دوّامة خيل
+=== en
+titel: German Christmas markets: history, mugs and useful sentences
+seo: German Christmas markets: customs, history and phrases
+meta: Why the mug at a German Christmas market costs a deposit, what to order without alcohol and why Nuremberg's market turned out to be younger.
+alt: Snow-covered stalls with lights stand around a tall Christmas tree and a merry-go-round in front of a church
+---
+The mug costs extra, and that is not a trick. At most Christmas markets you pay {das Pfand} for it, a deposit, and get the money back when you return the mug. If you like the picture on it, you can usually keep it, and then the deposit is gone.
+
+## One market, many names
+{Der Weihnachtsmarkt} is the general word. In the south you also find {Christkindlmarkt}, in Nuremberg {Christkindlesmarkt}, and in Dresden {Striezelmarkt}. {Striezel} is an old word for the Christmas cake now known as {Stollen}.
+
+Many markets open in the week before the first Sunday of Advent and close shortly before Christmas. By custom they often wait until after {Totensonntag}, the Sunday on which Protestants remember their dead, but some start earlier. Check your town's dates each year.
+
+## How old is old?
+Dresden traces its market back to 1434, when the ruler of Saxony allowed an open market there. Nuremberg had a surprise in 2025. The oldest evidence for its market is a small painted wooden box with a handwritten note, long dated to 1628. The city archive checked the two women named on it. The owner was only born in 1663, so the smudged year must be 1678. The market lost fifty years overnight.
+
+## At the stall
+
+| You want | You say |
+| a hot drink without alcohol | {Einen Kinderpunsch, bitte.} |
+| to know what is inside | {Ist da Alkohol drin? Ist da Schweinefleisch drin?} |
+| almonds | {Eine kleine Tüte gebrannte Mandeln, bitte.} |
+| your deposit back | {Ich möchte den Becher zurückgeben.} |
+
+{Glühwein} is warm wine with spices such as cinnamon and cloves, so it does contain alcohol. {Kinderpunsch} is normally made without it, and adults order it too. A {Bratwurst} is often made with pork. Many markets also sell potato pancakes, {Kartoffelpuffer}, mushrooms or crêpes.
+
+Bring some cash, since not every stall takes cards.
+
+## Going together
+The market is a meeting place more than a shop. Colleagues stand around a high table after work, and children pull their parents towards {das Karussell}. An invitation is easy:
+
+- {Gehen wir am Freitag zusammen auf den Weihnachtsmarkt?}
+- {Gern! Treffen wir uns am großen Baum?}
+
+Notice {auf den Weihnachtsmarkt} for going there, and {auf dem Weihnachtsmarkt} for being there.
+
+> Weekday afternoons are often calmer than Saturday evenings.
+
+What happens at home in the same weeks is described in [the Adventskranz](tag:11-30). For the words on the stalls, see [Christmas vocabulary](tag:11-27).
+
+quiz: You return your mug. What do you get back?
+- [ ] {das Karussell}
+- [x] {das Pfand}
+- [ ] {den Glühwein}
+! {Das Pfand} is the deposit you paid for the mug. The same word is used for [bottles](tag:01-24).
+=== de
+titel: Auf dem Weihnachtsmarkt: Becher, Mandeln und Lichter
+seo: Weihnachtsmarkt in Deutschland: Geschichte und Sätze
+meta: Warum bezahlst du Pfand für den Becher? Wie alt sind die Märkte in Dresden und Nürnberg? Einfache Sätze für deinen Besuch auf dem Markt.
+alt: Verschneite Buden mit Lichtern stehen um einen großen Weihnachtsbaum und ein Karussell vor einer Kirche
+---
+Du kaufst einen heißen Saft und bezahlst auch für den Becher. Warum? Das ist das Pfand. Du gibst den Becher zurück und bekommst dieses Geld wieder.
+
+## Viele Namen
+Meistens sagt man „Weihnachtsmarkt“. In Nürnberg heißt er „Christkindlesmarkt“ und in Dresden „Striezelmarkt“. „Striezel“ ist ein altes Wort für den Stollen, einen Kuchen für die Weihnachtszeit.
+
+Viele Märkte öffnen in der Woche vor dem ersten Advent. Kurz vor Weihnachten ist meistens Schluss. Die genauen Tage sind in jeder Stadt anders.
+
+## Wie alt sind die Märkte?
+Der Markt in Dresden geht auf das Jahr 1434 zurück. In Nürnberg gab es 2025 eine Überraschung. Dort gibt es eine kleine alte Schachtel aus Holz. Darauf stehen zwei Namen und ein Jahr. Früher las man: 1628. Aber die Besitzerin ist erst 1663 geboren! Das richtige Jahr ist also 1678.
+
+## An der Bude
+
+| Du möchtest | Du sagst |
+| ein heißes Getränk ohne Alkohol | Einen Kinderpunsch, bitte. |
+| wissen, was drin ist | Ist da Alkohol drin? Ist da Schweinefleisch drin? |
+| Mandeln | Eine kleine Tüte gebrannte Mandeln, bitte. |
+| das Pfand zurück | Ich möchte den Becher zurückgeben. |
+
+Glühwein ist warmer Wein mit Gewürzen. Er hat Alkohol. Kinderpunsch ist normalerweise ohne Alkohol, und auch Erwachsene trinken ihn. Nimm etwas Bargeld mit, denn nicht jede Bude nimmt Karten.
+
+## Zusammen gehen
+Viele Menschen treffen auf dem Markt Freunde oder Kollegen.
+
+- Gehen wir am Freitag zusammen auf den Weihnachtsmarkt?
+- Gern! Treffen wir uns am großen Baum?
+
+> Wohin? Auf **den** Weihnachtsmarkt. Wo? Auf **dem** Weihnachtsmarkt.
+
+Mehr Wörter findest du bei den [Weihnachtswörtern](tag:11-27). Im Text über den [Adventskranz](tag:11-30) liest du, was viele Familien zu Hause machen.
+
+quiz: Du gibst deinen Becher zurück. Was bekommst du?
+- [ ] das Karussell
+- [x] das Pfand
+- [ ] den Glühwein
+! Das Pfand ist das Geld für den Becher. Auch bei [Flaschen](tag:01-24) gibt es Pfand.
+=== ar
+titel: أسواق عيد الميلاد في ألمانيا: تاريخها وجمل لزيارتها
+seo: أسواق عيد الميلاد في ألمانيا: عادات وجمل بالألمانية
+meta: لماذا تدفع رهنًا عن الكوب؟ وكيف تسأل عن الكحول ولحم الخنزير؟ دليل لزيارة أسواق عيد الميلاد الألمانية مع قصة علبة نورنبرغ الخشبية.
+alt: أكشاك مضاءة يغطيها الثلج حول شجرة ميلاد عالية ودوّامة خيل أمام كنيسة
+---
+تطلب شرابًا ساخنًا فتجد أن الحساب يشمل الكوب أيضًا. هذا هو {das Pfand}: رهن صغير يعود إليك حين تعيد الكوب. وإن أعجبتك الرسمة عليه فيمكنك عادة الاحتفاظ به، ويبقى الرهن عند البائع.
+
+## سوق واحد وأسماء كثيرة
+الاسم العام هو {der Weihnachtsmarkt}. وفي الجنوب تسمع {Christkindlmarkt}، وفي نورنبرغ {Christkindlesmarkt}، وفي دريسدن {Striezelmarkt}، نسبة إلى كعكة الميلاد التي تُعرف اليوم باسم {Stollen}.
+
+تفتح أسواق كثيرة في الأسبوع السابق للأحد الأول من {Advent}، وهي فترة الأسابيع التي تسبق عيد الميلاد، وتغلق قبيل العيد. وتختلف المواعيد من مدينة إلى أخرى، فتحقق منها كل عام.
+
+## كم عمر هذه الأسواق؟
+يرجع سوق دريسدن إلى عام 1434 حين أذن حاكم ساكسونيا بإقامة سوق مفتوح فيها. أما نورنبرغ فكانت لها مفاجأة عام 2025. أقدم دليل على سوقها علبة خشبية صغيرة ملونة عليها إهداء بخط اليد، وكان يُظن أن تاريخها 1628. ثم بحث أرشيف المدينة عن المرأتين المذكورتين عليها، فتبين أن صاحبة العلبة وُلدت عام 1663. فالتاريخ الصحيح إذن 1678، وصار السوق أصغر بخمسين عامًا.
+
+## أمام الكشك
+
+| ما تريده | ما تقوله |
+| شراب ساخن بلا كحول | {Einen Kinderpunsch, bitte.} |
+| معرفة المكونات | {Ist da Alkohol drin? Ist da Schweinefleisch drin?} |
+| لوز بالسكر | {Eine kleine Tüte gebrannte Mandeln, bitte.} |
+| استرداد الرهن | {Ich möchte den Becher zurückgeben.} |
+
+{Glühwein} نبيذ ساخن بالقرفة والقرنفل، وفيه كحول. أما {Kinderpunsch} فيُحضَّر عادة بلا كحول، ويطلبه الكبار أيضًا. وكثيرًا ما تُصنع نقانق {Bratwurst} من لحم الخنزير، فاسأل قبل أن تطلب. وتجد في أسواق كثيرة أقراص البطاطا {Kartoffelpuffer} أو الفطر. واحمل معك بعض النقود، فليست كل الأكشاك تقبل البطاقة.
+
+## اذهب مع غيرك
+يقصد كثيرون السوق للقاء الأصدقاء والزملاء أكثر من الشراء، ولا يلزم أن تحتفل بالعيد كي تستمتع بالأضواء. ولدعوة شخص قل:
+
+- {Gehen wir am Freitag zusammen auf den Weihnachtsmarkt?} هل نذهب معًا يوم الجمعة إلى السوق؟
+- {Gern! Treffen wir uns am großen Baum?} بكل سرور! هل نلتقي عند الشجرة الكبيرة؟
+
+> للاتجاه نقول {auf den Weihnachtsmarkt}، وللمكان {auf dem Weihnachtsmarkt}.
+
+لما يجري في البيوت خلال هذه الأسابيع اقرأ [إكليل الشموع Adventskranz](tag:11-30)، ولمزيد من الكلمات اقرأ [مفردات عيد الميلاد](tag:11-27).
+
+quiz: أعدت الكوب إلى البائع. ماذا تسترد؟
+- [ ] {das Karussell}
+- [x] {das Pfand}
+- [ ] {den Glühwein}
+! {das Pfand} هو الرهن الذي دفعته عن الكوب، والكلمة نفسها تُستعمل مع [الزجاجات](tag:01-24).

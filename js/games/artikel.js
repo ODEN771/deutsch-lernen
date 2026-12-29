@@ -20,7 +20,7 @@ export const artikel = {
         if (a === w.artikel) {
           store.s.zaehler.artikelRichtig++; store.addXP(2); ton('gut');
           clear(erg).append(h('div', { class: 'feedback fb-richtig' }, h('h3', {}, '✔ Richtig!'), h('p', { class: 'gross-wort' }, h('span', { class: 'art-' + w.artikel }, w.artikel), ' ', nomenForm(w).replace(/^\S+ /, ''))));
-          timer = setTimeout(() => { i++; if (i >= liste.length) gewonnen(); else zeige(); }, 1100);
+          timer = setTimeout(() => { i++; if (i >= liste.length) gewonnen(); else zeige(); }, 800);
         } else {
           ton('schlecht'); store.save();
           store.addFehler({ key: `gen:multipleChoice:${w.id}:artikel`, ex: { id: `gen:multipleChoice:${w.id}:artikel`, typ: 'multipleChoice', bereich: 'wortschatz', thema: 'Artikel', frage: `Der, die oder das? ___ ${w.wort}`, optionen: ['der', 'die', 'das'], fest: true, loesung: w.artikel, erklaerung: erkl, wortId: w.id }, gegeben: a, loesung: w.artikel, thema: 'Artikel', bereich: 'wortschatz', lektion: w.lektion });

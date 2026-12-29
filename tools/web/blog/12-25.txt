@@ -1,0 +1,137 @@
+tag: 12-25
+stufe: B1
+slug_de: erster-und-zweiter-weihnachtstag
+links: b1, grammar, reading
+siehe: 12-24, 12-28, 11-06
+vokabeln:
+- der Weihnachtstag, -e | Christmas Day (first or second) | يوم من يومي عيد الميلاد
+- der Gänsebraten, - | roast goose | إوزة مشوية
+- der Rotkohl (singular) | red cabbage | ملفوف أحمر
+- der Kloß, ¨-e / der Knödel, - | dumpling | كرة من عجين البطاطس أو الخبز
+- die Verwandten (plural) | relatives | الأقارب
+- der Notdienst, -e | emergency service, on-call service | خدمة الطوارئ
+- geschlossen | closed | مغلق
+=== en
+titel: The first and second Christmas days in Germany
+seo: German Christmas holidays: 25 and 26 December
+meta: Why Germany has two Christmas holidays, what is open on 25 and 26 December, and how to use erster, zweiter, an and zu with Weihnachten.
+alt: A family with grandparents and two children eats together at a long wooden table
+---
+English has one Christmas Day; German counts two. {Der erste Weihnachtstag} is 25 December and {der zweite Weihnachtstag} is 26 December. Both are public holidays in all 16 states, which is not true of every [German holiday](tag:11-06).
+
+## Why two days?
+
+The first day marks the birth of Jesus. The second is linked to Saint Stephen, who is regarded as the first Christian martyr. That is why some people, mainly in the south, say {Stephanstag} or {Stefanitag}.
+
+There used to be even more. Prussia, for example, had a third Christmas holiday until 1773. King Frederick II abolished it because he wanted more working days.
+
+## What the days look like
+
+After the evening of [Heiligabend](tag:12-24), many people sleep late and eat a long lunch. {Gänsebraten} or duck with {Rotkohl} and {Klöße} is a classic. In the south the dumplings are usually called {Knödel}. Plenty of families cook something quite different, or eat what is left.
+
+The two days are often divided between relatives:
+
+- {Am ersten Weihnachtstag kommen meine Eltern zu uns.}
+- {Am zweiten Weihnachtstag fahren wir zu den Großeltern.}
+
+Others go for a walk, visit friends or simply enjoy two days without appointments.
+
+## What is open?
+
+Most shops stay closed on both days. The exceptions depend on the state. In North Rhine-Westphalia, for example, bakeries may open for up to five hours on 25 December, but not on 26 December (as of 2026). Many restaurants open, but it is wise to book.
+
+| You need | On the holidays |
+| medicine | {die Notdienst-Apotheke} |
+| a doctor, not life-threatening | telephone 116117 |
+| help in an emergency | telephone 112 |
+
+## Small words, common mistakes
+
+{Erster} and {zweiter} take adjective endings. After {am} the ending is {-en}: {am ersten Weihnachtstag}. With the date it works the same way: {am 25. Dezember} is spoken {am fünfundzwanzigsten Dezember}.
+
+{Weihnachten} usually has no article. You will hear both {an Weihnachten}, mostly in the south, and {zu Weihnachten}, more often in the north. Both are correct.
+
+As a subject it is normally singular: {Weihnachten ist vorbei.} In a wish it is plural: {Frohe Weihnachten!}
+
+> In a greeting on its own, write {Frohe Weihnachten!} with a capital F. Inside a sentence the adjective is small: {Wir wünschen euch frohe Weihnachten.}
+
+quiz: Complete the sentence: {Wir besuchen Oma am ___ Weihnachtstag.}
+- [ ] {zweite}
+- [ ] {zweiter}
+- [x] {zweiten}
+! {Am} is short for {an dem}, so the dative follows. After the article the adjective ends in {-en}: {am zweiten Weihnachtstag}.
+=== de
+titel: Der erste und der zweite Weihnachtstag
+seo: Erster und zweiter Weihnachtstag: Bedeutung und Sprache
+meta: Warum gibt es in Deutschland zwei Weihnachtstage, was ist geöffnet, und heißt es „an“ oder „zu“ Weihnachten? Antworten mit Beispielen für B1.
+alt: Eine Familie mit Großeltern und zwei Kindern isst zusammen an einem langen Holztisch
+---
+Weihnachten hat in Deutschland zwei Feiertage: den 25. und den 26. Dezember. An beiden Tagen ist in allen 16 Bundesländern frei. Das ist nicht bei [jedem Feiertag](tag:11-06) so.
+
+## Warum sind es zwei Tage?
+Am ersten Tag erinnern Christen an die Geburt von Jesus. Der zweite Tag gehört in der Kirche zum heiligen Stephanus, der als erster christlicher Märtyrer gilt. Deshalb sagen manche Menschen, vor allem im Süden, auch „Stephanstag“ oder „Stefanitag“.
+
+Früher gab es sogar noch mehr Feiertage. In Preußen wurde der dritte Weihnachtstag erst 1773 abgeschafft, weil König Friedrich II. mehr Arbeitstage wollte.
+
+## So verbringen viele die Tage
+Nach dem [Heiligabend](tag:12-24) schlafen viele Menschen lange und essen dann in Ruhe zu Mittag. Ein Klassiker ist Gans oder Ente mit Rotkohl und Klößen. Im Süden sagt man meistens Knödel. In vielen Familien gibt es aber etwas ganz anderes.
+
+- Am ersten Weihnachtstag kommen meine Eltern zu uns.
+- Am zweiten Weihnachtstag fahren wir zu den Großeltern.
+
+## Was ist geöffnet?
+Die meisten Geschäfte bleiben an beiden Tagen geschlossen. Die Ausnahmen regelt jedes Bundesland selbst. In Nordrhein-Westfalen dürfen Bäckereien zum Beispiel am 25. Dezember bis zu fünf Stunden öffnen, am 26. Dezember aber nicht (Stand 2026).
+
+Brauchst du ein Medikament, dann such eine Apotheke mit Notdienst. Unter 116117 erreichst du den ärztlichen Bereitschaftsdienst. Im Notfall wählst du 112.
+
+## Kleine Wörter, häufige Fehler
+Nach „am“ endet das Adjektiv auf -en: am ersten Weihnachtstag, am zweiten Weihnachtstag. „Am 25. Dezember“ spricht man so: am fünfundzwanzigsten Dezember.
+
+„An Weihnachten“ hört man eher im Süden, „zu Weihnachten“ eher im Norden. Beides ist richtig.
+
+> Allein schreibst du „Frohe Weihnachten!“ mit großem F. Im Satz ist das Adjektiv klein: Wir wünschen euch frohe Weihnachten.
+
+quiz: Ergänze: Wir besuchen Oma am ___ Weihnachtstag.
+- [ ] zweite
+- [ ] zweiter
+- [x] zweiten
+! „Am“ bedeutet „an dem“. Danach steht der Dativ, und das Adjektiv endet auf -en: am zweiten Weihnachtstag.
+=== ar
+titel: يوما عيد الميلاد الأول والثاني في ألمانيا
+seo: عطلة عيد الميلاد في ألمانيا: 25 و26 ديسمبر
+meta: لماذا لعيد الميلاد في ألمانيا يومان من العطلة الرسمية؟ وماذا يفتح فيهما؟ ومتى تقول an Weihnachten ومتى تقول zu Weihnachten؟ شرح مع أمثلة.
+alt: عائلة من أجداد وآباء وطفلين تأكل معًا حول طاولة خشبية طويلة
+---
+لعيد الميلاد في ألمانيا يومان رسميان: {der erste Weihnachtstag} في 25 ديسمبر، و{der zweite Weihnachtstag} في 26 ديسمبر. وكلاهما عطلة في الولايات الست عشرة كلها، وهذا لا ينطبق على [كل العطل الألمانية](tag:11-06).
+
+## لماذا يومان؟
+يحيي المسيحيون في اليوم الأول ذكرى ميلاد المسيح. أما اليوم الثاني فيرتبط في الكنيسة بالقديس إسطفانوس، الذي يُعد أول شهيد في المسيحية. ولهذا يسميه بعض الناس، وخاصة في الجنوب، {Stephanstag} أو {Stefanitag}.
+
+وكانت أيام العيد في الماضي أكثر من ذلك. ففي بروسيا بقي يوم ثالث حتى عام 1773، ثم ألغاه الملك فريدريش الثاني لأنه أراد زيادة أيام العمل.
+
+## كيف يقضي الناس اليومين؟
+بعد [ليلة العيد](tag:12-24) ينام كثيرون حتى وقت متأخر، ثم يجتمعون على غداء طويل. ومن الأطباق المعروفة الإوز أو البط مع الملفوف الأحمر {der Rotkohl} وكرات العجين {Klöße}، وتسمى في الجنوب غالبًا {Knödel}. وتطبخ عائلات كثيرة شيئًا آخر تمامًا. وكثيرًا ما تُوزَّع الزيارات على اليومين، كما يحدث في أيام العيد عندنا:
+
+- {Am ersten Weihnachtstag kommen meine Eltern zu uns.} في اليوم الأول يأتي والداي إلينا.
+- {Am zweiten Weihnachtstag fahren wir zu den Großeltern.} وفي اليوم الثاني نذهب إلى الجدين.
+
+## ماذا يفتح في العطلة؟
+تبقى معظم المتاجر مغلقة في اليومين، والاستثناءات تختلف من ولاية إلى أخرى. ففي شمال الراين-وستفاليا مثلًا يجوز للمخابز أن تفتح خمس ساعات على الأكثر في 25 ديسمبر، ولا يجوز ذلك في 26 ديسمبر (حتى عام 2026).
+
+| تحتاج إلى | في العطلة |
+| دواء | صيدلية مناوبة: {die Notdienst-Apotheke} |
+| طبيب لحالة لا تهدد الحياة | الرقم 116117 |
+| إسعاف في حالة خطرة | الرقم 112 |
+
+## كلمات صغيرة وأخطاء شائعة
+العدد الترتيبي في الألمانية يُعامل معاملة الصفة ويأخذ نهايتها. وبعد {am} تكون النهاية {-en}: {am ersten Weihnachtstag}. والتاريخ كذلك: {am 25. Dezember} نقرؤها {am fünfundzwanzigsten Dezember}.
+
+كلمة {Weihnachten} تأتي عادة من دون أداة. تسمع {an Weihnachten} في الجنوب أكثر، و{zu Weihnachten} في الشمال أكثر، وكلتاهما صحيحة.
+
+> إذا كتبت التهنئة وحدها فابدأ بحرف كبير: {Frohe Weihnachten!} أما داخل الجملة فتُكتب الصفة بحرف صغير: {Wir wünschen euch frohe Weihnachten.}
+
+quiz: أكمل الجملة: {Wir besuchen Oma am ___ Weihnachtstag.}
+- [ ] {zweite}
+- [ ] {zweiter}
+- [x] {zweiten}
+! {am} اختصار {an dem}، وبعدها {Dativ}، فتنتهي الصفة بـ {-en}: {am zweiten Weihnachtstag}.

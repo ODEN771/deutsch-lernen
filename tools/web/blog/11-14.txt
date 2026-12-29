@@ -1,0 +1,160 @@
+tag: 11-14
+stufe: A2
+slug_de: welcher-arzt-fachaerzte-auf-deutsch
+links: vocabulary, a2, speaking
+siehe: 01-13, 04-07, 02-08
+vokabeln:
+- der Hausarzt, ¨-e / die Hausärztin, -nen | family doctor, GP | طبيب الأسرة / طبيبة الأسرة
+- der Facharzt, ¨-e / die Fachärztin, -nen | specialist | طبيب مختص / طبيبة مختصة
+- die Überweisung, -en | referral | إحالة
+- die Haut | skin | جلد
+- das Ohr, -en | ear | أذن
+- das Herz, -en | heart | قلب
+- die Station, -en | hospital ward | قسم في المستشفى
+=== en
+titel: Which doctor? German names for medical specialists
+seo: Doctors in German: names of medical specialists
+meta: Hautarzt, HNO-Arzt, Orthopädin: learn the German names for medical specialists, how the words are built and what a referral is, with useful phrases.
+alt: A doctor with a stethoscope and a nurse listen to relatives at the bed of an older patient in hospital
+---
+Three letters on a door, {HNO}, and you have no idea what is treated behind it. The solution is simply a list of body parts: {Hals, Nase, Ohren}, throat, nose and ears. Many German names for doctors are as practical as this one.
+
+## The easy ones: body part plus Arzt
+
+| German | What for |
+| {der Augenarzt} | eyes |
+| {der Hautarzt} | skin |
+| {der Zahnarzt} | teeth |
+| {der HNO-Arzt} | ears, nose and throat |
+| {der Frauenarzt} | women's health |
+| {der Kinderarzt} | children |
+
+For a woman it is always {-ärztin}: {die Augenärztin, die Zahnärztin}.
+
+## The Greek ones
+Some specialists only have an international name, and you may recognise it from your own language:
+
+- {der Orthopäde, die Orthopädin}: bones, joints, back
+- {der Kardiologe, die Kardiologin}: heart
+- {der Neurologe, die Neurologin}: nerves and brain
+- {der Urologe, die Urologin}: bladder and kidneys
+
+On door signs you will also see {Dermatologe} for {Hautarzt} and {Gynäkologin} for {Frauenärztin}.
+
+A little grammar comes with them. The masculine forms in {-e} get an {-n} in the accusative and dative: {Ich brauche einen Termin beim Kardiologen.}
+
+## Where do I go first?
+For most problems people start with the {Hausarzt}, the family doctor. If you need a specialist, you may get {eine Überweisung}, a referral. Some practices ask for one, others do not, so find out when you call:
+
+- {Brauche ich eine Überweisung?}
+- {Können Sie mir einen Hautarzt empfehlen?}
+- {Ich habe eine Überweisung zum Orthopäden.}
+
+If you have public insurance, the appointment service on 116117 can help with the search. For eye doctors and gynaecologists it does not ask for a referral (as of 2026). The rules for seeing specialists are under discussion, so check them again. The phone call itself is covered in [making a doctor's appointment](tag:01-13).
+
+## In hospital
+Here the job titles are different again. {Die Pflegekraft} is a nurse, {die Oberärztin} a senior doctor, and {der Chefarzt} is the head of a department. As a visitor you ask at the desk: {Auf welcher Station liegt Frau Seidel?}
+
+> {Der Arzt} is the job, {der Doktor} is an academic title. In conversation many patients still say {Herr Doktor} or {Frau Doktor}.
+
+This article explains words, not illnesses. In an emergency, call 112. To say what is wrong, use our phrases for [describing symptoms](tag:04-07).
+
+quiz: Your ear hurts. Which specialist treats ears?
+- [ ] {der Hautarzt}
+- [ ] {der Augenarzt}
+- [x] {der HNO-Arzt}
+! {HNO} stands for {Hals, Nase, Ohren}. {Die Haut} is the skin and {das Auge} is the eye.
+=== de
+titel: Zu welchem Arzt? Fachärzte und ihre Namen
+seo: Fachärzte auf Deutsch: Hautarzt, HNO-Arzt und mehr
+meta: Was macht ein HNO-Arzt, was macht eine Orthopädin? Lerne die Namen der Fachärzte, das Wort Überweisung und einfache Sätze für die Praxis.
+alt: Ein Arzt und eine Pflegerin sprechen im Krankenhaus mit den Angehörigen einer älteren Patientin
+---
+HNO: Diese drei Buchstaben stehen oft an der Tür einer Praxis. Sie bedeuten Hals, Nase, Ohren. Viele deutsche Namen für Ärzte sind so praktisch.
+
+## Körperteil + Arzt
+
+| Name | Was behandelt er? |
+| der Augenarzt | die Augen |
+| der Hautarzt | die Haut |
+| der Zahnarzt | die Zähne |
+| der HNO-Arzt | Hals, Nase und Ohren |
+
+Der Kinderarzt behandelt Kinder. Zum Frauenarzt gehen Frauen. Für Frauen in diesem Beruf sagt man Ärztin: die Augenärztin, die Zahnärztin.
+
+## Internationale Namen
+- der Orthopäde, die Orthopädin: Knochen und Rücken
+- der Kardiologe, die Kardiologin: Herz
+- der Neurologe, die Neurologin: Nerven und Gehirn
+
+Achtung bei den Wörtern mit -e: Ich habe einen Termin beim Orthopäden. Im Akkusativ und Dativ kommt ein -n dazu.
+
+## Zuerst zum Hausarzt
+Mit den meisten Problemen gehst du zuerst zum Hausarzt oder zur Hausärztin. Manchmal bekommst du dort eine Überweisung. Das ist ein Papier für den Facharzt. Nicht jede Praxis möchte eine Überweisung. Frag am Telefon:
+
+- Brauche ich eine Überweisung?
+- Können Sie mir einen Hautarzt empfehlen?
+- Ich habe eine Überweisung zum Orthopäden.
+
+So machst du [einen Termin beim Arzt](tag:01-13).
+
+## Im Krankenhaus
+Im Krankenhaus arbeiten Ärztinnen, Ärzte und Pflegekräfte. Der Chefarzt leitet eine Abteilung. Du möchtest jemanden besuchen? Dann frag: „Auf welcher Station liegt Frau Seidel?“
+
+> „Arzt“ ist der Beruf, „Doktor“ ist ein Titel. Viele Patienten sagen trotzdem „Herr Doktor“ oder „Frau Doktor“.
+
+Dieser Text hilft dir nur bei der Sprache. Im Notfall rufst du die 112 an. Wie du über Schmerzen sprichst, liest du im Text [Symptome beschreiben](tag:04-07).
+
+quiz: Dein Ohr tut weh. Welcher Facharzt behandelt Ohren?
+- [ ] der Hautarzt
+- [ ] der Augenarzt
+- [x] der HNO-Arzt
+! HNO bedeutet Hals, Nase, Ohren. Der Hautarzt behandelt die Haut, der Augenarzt die Augen.
+=== ar
+titel: إلى أي طبيب أذهب؟ أسماء الأطباء المختصين بالألمانية
+seo: أسماء الأطباء المختصين بالألمانية وتخصصاتهم
+meta: ماذا يعني HNO؟ وما اسم طبيب الجلد أو العظام أو القلب بالألمانية؟ قائمة بأسماء الأطباء المختصين مع معنى Überweisung وجمل تقولها في العيادة.
+alt: طبيب وممرضة يستمعان إلى أقارب مريضة مسنّة عند سريرها في المستشفى
+---
+ترى على باب عيادة ثلاثة أحرف: {HNO}. إنها اختصار {Hals, Nase, Ohren}، أي الحلق والأنف والأذن. ومعظم أسماء الأطباء في الألمانية عملية بهذا الشكل: عضو الجسم ثم كلمة {Arzt}.
+
+## عضو الجسم + Arzt
+
+| بالألمانية | التخصص |
+| {der Augenarzt} | طبيب عيون |
+| {der Hautarzt} | طبيب جلدية |
+| {der Zahnarzt} | طبيب أسنان |
+| {der HNO-Arzt} | طبيب أنف وأذن وحنجرة |
+| {der Frauenarzt} | طبيب نساء |
+| {der Kinderarzt} | طبيب أطفال |
+
+للمؤنث نقول دائمًا {-ärztin}: {die Augenärztin} و{die Zahnärztin}. وإذا كنتِ تفضلين طبيبة فاسألي: {Gibt es bei Ihnen auch eine Ärztin?}
+
+## أسماء من اليونانية
+- {der Orthopäde, die Orthopädin}: العظام والمفاصل والظهر
+- {der Kardiologe, die Kardiologin}: القلب
+- {der Neurologe, die Neurologin}: الأعصاب والدماغ
+- {der Urologe, die Urologin}: المسالك البولية
+
+الأسماء المذكرة المنتهية بـ{-e} تأخذ {-n} في حالتي {Akkusativ} و{Dativ}: {Ich habe einen Termin beim Kardiologen.}
+
+## من أين أبدأ؟
+يبدأ الناس في معظم الحالات بطبيب الأسرة {der Hausarzt}، وقد يعطيك {eine Überweisung}، أي إحالة إلى الطبيب المختص. بعض العيادات تطلب الإحالة وبعضها لا يطلبها، فاسأل عند الاتصال:
+
+- {Brauche ich eine Überweisung?} هل أحتاج إلى إحالة؟
+- {Können Sie mir einen Hautarzt empfehlen?} هل يمكنكم أن توصوا بطبيب جلدية؟
+
+ولمن لديهم تأمين صحي عام تساعد خدمة المواعيد على الرقم 116117 في البحث، وهي لا تشترط إحالة لأطباء العيون والنساء (حتى عام 2026). وقواعد زيارة المختصين موضع نقاش سياسي، فتحقق منها مجددًا. أما المكالمة نفسها فشرحناها في [حجز موعد عند الطبيب](tag:01-13).
+
+## في المستشفى
+{Die Pflegekraft} تعني الممرض أو الممرضة، و{die Oberärztin} طبيبة مسؤولة ذات خبرة، و{der Chefarzt} رئيس القسم. وإذا جئت زائرًا فاسأل في الاستقبال: {Auf welcher Station liegt Frau Seidel?} في أي قسم ترقد السيدة زايدل؟
+
+> {Der Arzt} هو المهنة، و{der Doktor} لقب أكاديمي. ومع ذلك يقول كثير من المرضى {Herr Doktor} أو {Frau Doktor}.
+
+هذا المقال يشرح الكلمات لا الأمراض. في حالات الطوارئ اتصل بالرقم 112. ولوصف ما تشعر به انظر [وصف الأعراض](tag:04-07).
+
+quiz: أذنك تؤلمك. أي طبيب مختص بالأذن؟
+- [ ] {der Hautarzt}
+- [ ] {der Augenarzt}
+- [x] {der HNO-Arzt}
+! {HNO} اختصار {Hals, Nase, Ohren}. أما {die Haut} فهي الجلد، و{das Auge} العين.

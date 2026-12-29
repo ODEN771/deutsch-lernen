@@ -1,0 +1,147 @@
+tag: 03-07
+stufe: B1
+slug_de: fluesse-in-deutschland-rhein-elbe-donau
+links: b1, reading, vocabulary
+siehe: 01-04, 02-13, 03-03
+vokabeln:
+- der Fluss, ¨-e | river | النهر
+- die Quelle, -n | source, spring | المنبع
+- die Mündung, -en | mouth (of a river) | المصب
+- entspringen, entspringt, ist entsprungen | to rise, have its source | ينبع
+- fließen, fließt, ist geflossen | to flow | يجري، يتدفق
+- münden (in + Akkusativ) | to flow (into) | يصبّ في
+- das Ufer, - | bank, shore | الضفة
+- der Nebenfluss, ¨-e | tributary | الرافد
+=== en
+titel: Rhine, Elbe, Danube: German rivers to know
+seo: German rivers: Rhine, Elbe, Danube and more
+meta: Where do the Rhine, Elbe and Danube begin, which cities stand on them, and is it der or die? German rivers with lengths and useful grammar.
+alt: A man looks out of a train window at a river valley
+---
+Take the train between Koblenz and Bingen and sit on the river side. The window shows the Rhine, steep vineyards and one castle after another. This stretch, the Upper Middle Rhine Valley, has been a UNESCO World Heritage site since 2002.
+
+## Three rivers that cross borders
+None of the three best-known rivers stays in Germany.
+
+| River | Total length | In Germany |
+| {der Rhein} | about 1,230 km | about 865 km |
+| {die Elbe} | about 1,100 km | about 730 km |
+| {die Donau} | about 2,850 km | about 650 km |
+
+The figures are rounded, because sources measure from different starting points.
+
+**The Rhine** rises in the Swiss Alps, forms part of the border with France and reaches the North Sea in the Netherlands. Cologne, Düsseldorf and Mainz stand on its banks.
+
+**The Elbe** begins in the Czech Republic, where it is called {Labe}. It passes Dresden, Magdeburg and Hamburg and flows into the North Sea near Cuxhaven.
+
+**The Danube** goes the other way, towards the east. It gets its name at Donaueschingen, where two small rivers, the Brigach and the Breg, meet. After Ulm, Regensburg and Passau it leaves Germany. It flows through or along ten countries and ends in the Black Sea.
+
+## Four more names
+- {der Main}: joins the Rhine at Mainz. Frankfurt's full name is {Frankfurt am Main}.
+- {die Weser}: begins at Hann. Münden, where the Werra and the Fulda meet, and flows through Bremen.
+- {die Mosel}: comes from France and meets the Rhine in Koblenz.
+- {die Spree}: runs through the middle of Berlin.
+
+## Der or die?
+Most rivers in Germany are feminine: {die Elbe, die Donau, die Weser, die Mosel, die Spree, die Oder}. A small group is masculine, and you should learn it: {der Rhein, der Main, der Neckar, der Inn}.
+
+The gender matters as soon as you say where a city is. {An} takes the dative here: {Köln liegt am Rhein}, but {Dresden liegt an der Elbe}.
+
+## Three verbs for every river
+A river has a beginning, a course and an end, and German has a verb for each:
+
+- {Der Rhein entspringt in den Schweizer Alpen.}
+- {Die Donau fließt durch Ulm und Regensburg.}
+- {Die Elbe mündet in die Nordsee.}
+
+> {Durch} always takes the accusative. {Münden in} takes it too, because the water moves towards the sea.
+
+Which river is nearest to you? Describe it with these three verbs. To place the cities on the map, use our overview of the [16 German states](tag:01-04). More about the best-known building on the Rhine is in [Cologne Cathedral](tag:02-13).
+
+quiz: Complete the sentence: {Dresden liegt ___ Elbe.}
+- [ ] {am}
+- [x] {an der}
+- [ ] {an die}
+! {Die Elbe} is feminine, and a position takes the dative: {an der Elbe}. {Am} fits masculine rivers: {am Rhein, am Main}.
+=== de
+titel: Rhein, Elbe, Donau: Flüsse in Deutschland
+seo: Flüsse in Deutschland: Rhein, Elbe, Donau und mehr
+meta: Wo entspringen Rhein, Elbe und Donau, welche Städte liegen an ihren Ufern und warum heißt es am Rhein, aber an der Elbe? Mit Längen und Beispielen.
+alt: Ein Mann schaut aus dem Zugfenster auf ein Flusstal
+---
+Wer mit dem Zug von Koblenz nach Bingen fährt, sollte am Fenster sitzen. Draußen sieht man den Rhein, Weinberge und viele Burgen. Das Obere Mittelrheintal gehört seit 2002 zum UNESCO-Welterbe.
+
+## Drei große Flüsse
+
+| Fluss | Gesamtlänge | In Deutschland |
+| der Rhein | etwa 1.230 km | etwa 865 km |
+| die Elbe | etwa 1.100 km | etwa 730 km |
+| die Donau | etwa 2.850 km | etwa 650 km |
+
+Die Zahlen sind gerundet, denn nicht alle Quellen messen vom gleichen Punkt aus.
+
+- **Der Rhein** entspringt in den Schweizer Alpen und mündet in den Niederlanden in die Nordsee. Köln, Düsseldorf und Mainz liegen am Rhein.
+- **Die Elbe** kommt aus Tschechien. Sie fließt durch Dresden, Magdeburg und Hamburg und mündet bei Cuxhaven in die Nordsee.
+- **Die Donau** fließt nach Osten. Ihr Name beginnt in Donaueschingen, wo sich die Flüsse Brigach und Breg treffen. Sie verbindet zehn Länder und mündet ins Schwarze Meer.
+
+## Vier weitere Namen
+Der Main mündet bei Mainz in den Rhein. Die Weser beginnt in Hann. Münden, wo Werra und Fulda zusammenfließen. Die Mosel kommt aus Frankreich und trifft in Koblenz auf den Rhein. Die Spree fließt mitten durch Berlin.
+
+## Am Rhein, aber an der Elbe
+Die meisten deutschen Flüsse sind feminin. Maskulin sind zum Beispiel der Rhein, der Main, der Neckar und der Inn. Das ist wichtig, wenn du sagst, wo eine Stadt liegt: Köln liegt am Rhein. Dresden liegt an der Elbe.
+
+> Drei Verben passen zu jedem Fluss: Er entspringt in den Bergen, fließt durch eine Stadt und mündet ins Meer oder in einen anderen Fluss.
+
+Welcher Fluss ist in deiner Nähe? Beschreib ihn mit diesen drei Verben. In welchem Bundesland die Städte liegen, siehst du in der Übersicht über die [16 Bundesländer](tag:01-04).
+
+quiz: Ergänze: Dresden liegt ___ Elbe.
+- [ ] am
+- [x] an der
+- [ ] an die
+! Die Elbe ist feminin. Auf die Frage „Wo?“ folgt der Dativ: an der Elbe. Am passt zu maskulinen Flüssen: am Rhein.
+=== ar
+titel: الراين والإلبه والدانوب: أنهار ألمانيا التي تهمك
+seo: أنهار ألمانيا: الراين والإلبه والدانوب وأطوالها
+meta: من أين ينبع الراين والإلبه والدانوب، وأي مدن تقع عليها؟ تعرّف على أهم أنهار ألمانيا وأطوالها، ولماذا نقول am Rhein ولكن an der Elbe.
+alt: رجل ينظر من نافذة القطار إلى وادي نهر
+---
+كثير من المدن الألمانية يحمل اسم نهره: {Frankfurt am Main} هي «فرانكفورت على نهر الماين». ومن يعرف الأنهار يفهم خريطة ألمانيا أسرع، ويتعلم معها درسًا صغيرًا في القواعد.
+
+## ثلاثة أنهار تعبر الحدود
+
+| النهر | الطول الكلي | داخل ألمانيا |
+| {der Rhein} الراين | نحو 1230 كم | نحو 865 كم |
+| {die Elbe} الإلبه | نحو 1100 كم | نحو 730 كم |
+| {die Donau} الدانوب | نحو 2850 كم | نحو 650 كم |
+
+الأرقام مقرّبة، لأن المصادر لا تقيس كلها من النقطة نفسها.
+
+**الراين** ينبع من جبال الألب السويسرية، ويشكّل جزءًا من الحدود مع فرنسا، ثم يصب في بحر الشمال في هولندا. وتقع عليه كولونيا ودوسلدورف وماينتس. وبين كوبلنتس وبينغن يمر القطار بمحاذاة كروم وقلاع كثيرة في وادٍ أدرجته اليونسكو في قائمة التراث العالمي عام 2002.
+
+**الإلبه** يأتي من التشيك، ويمر بدريسدن وماغديبورغ وهامبورغ، ويصب في بحر الشمال قرب كوكسهافن.
+
+**الدانوب** يجري نحو الشرق. يبدأ اسمه في مدينة دوناوإشينغن حيث يلتقي نهرا بريغاخ وبريغ، ثم يمر بأولم وريغنسبورغ وباساو. ويربط عشر دول قبل أن يصب في البحر الأسود.
+
+## أسماء أخرى ستسمعها
+- {der Main} الماين: يصب في الراين عند ماينتس.
+- {die Weser} الفيزر: يبدأ من التقاء نهري فيرا وفولدا، ويمر ببريمن.
+- {die Mosel} الموزل: يأتي من فرنسا ويلتقي بالراين في كوبلنتس.
+- {die Spree} الشبريه: يمر وسط برلين.
+
+## مذكر أم مؤنث؟
+النهر في العربية مذكر دائمًا، أما في الألمانية فلكل نهر أداته. معظم أنهار ألمانيا مؤنث، ومن المذكر: {der Rhein, der Main, der Neckar, der Inn}. ويظهر الفرق حين تحدد موقع مدينة: {Köln liegt am Rhein}، لكن {Dresden liegt an der Elbe}.
+
+## ثلاثة أفعال تصف أي نهر
+- {Der Rhein entspringt in den Schweizer Alpen.} ينبع
+- {Die Donau fließt durch Ulm und Regensburg.} يجري عبر
+- {Die Elbe mündet in die Nordsee.} يصب في
+
+> جرّب الأفعال الثلاثة مع نهر تعرفه: {Der Nil fließt durch Kairo und mündet ins Mittelmeer.}
+
+ولتعرف في أي ولاية تقع هذه المدن، اقرأ عن [الولايات الألمانية الست عشرة](tag:01-04).
+
+quiz: أكمل الجملة: {Dresden liegt ___ Elbe.}
+- [ ] {am}
+- [x] {an der}
+- [ ] {an die}
+! {Die Elbe} مؤنث، والموقع الثابت يأخذ {Dativ}: {an der Elbe}. أما {am} فمع الأنهار المذكرة، مثل {am Rhein}.

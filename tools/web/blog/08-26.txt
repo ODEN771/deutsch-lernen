@@ -1,0 +1,197 @@
+tag: 08-26
+stufe: A1
+slug_de: gegenteile-auf-deutsch
+links: vocabulary, a1, exercises
+siehe: 08-12, 04-27, 01-03
+vokabeln:
+- das Gegenteil, -e | opposite | ضد، عكس
+- hell | bright, light | مضيء، فاتح
+- dunkel | dark | مظلم، داكن
+- die Treppe, -n | stairs | درج
+- oben | at the top, upstairs | في الأعلى
+- unten | at the bottom, downstairs | في الأسفل
+- leicht | light, easy | خفيف، سهل
+- schwer | heavy, difficult | ثقيل، صعب
+=== en
+titel: Forty German opposites: 20 pairs to learn together
+seo: German opposites: 20 pairs with examples
+meta: Twenty pairs of German opposites, from hell and dunkel to oben and unten, with sentences, words that have two opposites, and a quick way to practise.
+alt: A dark staircase with light falling through a window at the top
+---
+{Unten ist es dunkel, oben ist es hell.} One picture of a staircase, two pairs of words. Learning opposites together saves work, because each word reminds you of the other.
+
+## Ten pairs for describing things
+
+| German | English |
+| {groß – klein} | big – small |
+| {lang – kurz} | long – short |
+| {hell – dunkel} | bright – dark |
+| {warm – kalt} | warm – cold |
+| {laut – leise} | loud – quiet |
+| {schnell – langsam} | fast – slow |
+| {teuer – billig} | expensive – cheap |
+| {voll – leer} | full – empty |
+| {sauber – schmutzig} | clean – dirty |
+| {richtig – falsch} | right – wrong |
+
+Put them into one sentence with {aber}: {Das Zimmer ist klein, aber hell. Der Bus ist billig, aber langsam.}
+
+## Five pairs for place and time
+- {oben – unten}: at the top – at the bottom
+- {links – rechts}: left – right
+- {drinnen – draußen}: inside – outside
+- {vorn – hinten}: at the front – at the back
+- {früh – spät}: early – late
+
+In sentences like these, the words take no ending: {Die Küche ist unten. Die Kinder sind draußen.}
+
+## Five pairs of verbs
+- {öffnen – schließen}: to open – to close
+- {fragen – antworten}: to ask – to answer
+- {kaufen – verkaufen}: to buy – to sell
+- {kommen – gehen}: to come – to go
+- {anfangen – aufhören}: to start – to stop
+
+{Anfangen} and {aufhören} are separable: {Der Kurs fängt um neun an und hört um zwölf auf.}
+
+## One word, two opposites
+This is where many learners make mistakes.
+
+| Word | Opposite 1 | Opposite 2 |
+| {alt} | {neu}: {ein neues Auto} | {jung}: {ein junger Mann} |
+| {leicht} | {schwer}: {ein schwerer Koffer} | {schwierig} or {schwer}: {eine schwierige Frage} |
+
+Things are {neu}, people and animals are {jung}. A {neuer Mann} is possible, but then he is a different man, not a young one.
+
+For some adjectives you only need {un-}: {freundlich – unfreundlich}, {möglich – unmöglich}. Do not try it with every word. {Ungroß} does not exist.
+
+> Play "Nein" with a friend. One person says {Der Kaffee ist heiß}, the other answers {Nein, er ist kalt}. You practise the pair and the pronoun at the same time.
+
+More words for people are in [adjectives to describe people](tag:04-27). If you like learning words in groups, read about [word families](tag:08-12).
+
+quiz: {Mein Opa ist 80 Jahre alt. Mein Bruder ist 12. Er ist noch ___.}
+- [ ] {neu}
+- [x] {jung}
+- [ ] {kurz}
+! People are {jung}. {Neu} is for things, and {kurz} is about length or time, not about people.
+=== de
+titel: Vierzig Wörter in zwanzig Paaren: Gegenteile
+seo: Gegenteile auf Deutsch: 20 Wortpaare für A1
+meta: Hell und dunkel, oben und unten, kaufen und verkaufen: Lerne zwanzig Paare mit einfachen Beispielen und einem kleinen Spiel zum Üben.
+alt: Eine dunkle Treppe, oben fällt Licht durch ein Fenster
+---
+Unten ist es dunkel, oben ist es hell. Das sind schon zwei Paare. Lerne Gegenteile immer zusammen. Dann hilft ein Wort dem anderen.
+
+## Zehn Adjektive und ihr Gegenteil
+
+| Wort | Gegenteil |
+| groß | klein |
+| lang | kurz |
+| hell | dunkel |
+| warm | kalt |
+| laut | leise |
+| schnell | langsam |
+| teuer | billig |
+| voll | leer |
+| sauber | schmutzig |
+| richtig | falsch |
+
+Mach Sätze mit „aber“: Das Zimmer ist klein, aber hell. Der Bus ist billig, aber langsam.
+
+## Wo und wann?
+- oben – unten: Das Bad ist oben. Die Küche ist unten.
+- links – rechts: Links ist die Bank, rechts ist die Post.
+- drinnen – draußen: Es regnet. Wir bleiben drinnen.
+- vorn – hinten: Ich sitze im Bus gern vorn.
+- früh – spät: Lena steht früh auf. Karim kommt spät nach Hause.
+
+## Fünf Paare mit Verben
+- öffnen – schließen
+- fragen – antworten
+- kaufen – verkaufen
+- kommen – gehen
+- anfangen – aufhören: Der Kurs fängt um neun an und hört um zwölf auf.
+
+## Ein Wort, zwei Gegenteile
+
+| Wort | Gegenteil | Beispiel |
+| alt | neu | Das Auto ist neu. |
+| alt | jung | Das Kind ist jung. |
+| leicht | schwer | Der Koffer ist schwer. |
+| leicht | schwierig | Die Frage ist schwierig. |
+
+Dinge sind neu. Menschen und Tiere sind jung.
+
+Manchmal hilft auch un-: freundlich – unfreundlich, möglich – unmöglich. Das geht aber nicht mit jedem Wort.
+
+> Spiel zu zweit. Person A sagt: „Der Kaffee ist heiß.“ Person B sagt: „Nein, er ist kalt.“
+
+Mehr Wörter für Menschen findest du [in diesem Text über Adjektive](tag:04-27). Und so lernst du [Wörter in Gruppen](tag:08-12).
+
+quiz: Mein Opa ist 80 Jahre alt. Mein Bruder ist 12. Er ist noch ___.
+- [ ] neu
+- [x] jung
+- [ ] kurz
+! Menschen sind jung. Dinge sind neu.
+=== ar
+titel: الأضداد في الألمانية: أربعون كلمة في عشرين زوجًا
+seo: الأضداد بالألمانية: 20 زوجًا من الكلمات مع أمثلة
+meta: كبير وصغير، مضيء ومظلم، فوق وتحت: عشرون زوجًا من الأضداد الألمانية مع جمل سهلة، وكلمات لها ضدان، ولعبة قصيرة للتدريب مع صديق.
+alt: درج مظلم يسقط عليه الضوء من نافذة في الأعلى
+---
+{Unten ist es dunkel, oben ist es hell.} في الأسفل ظلام وفي الأعلى ضوء. صورة درج واحدة أعطتك أربع كلمات. احفظ الكلمة مع ضدها دائمًا، فكل واحدة تذكّرك بالأخرى.
+
+## عشرة أزواج لوصف الأشياء
+
+| بالألمانية | بالعربية |
+| {groß – klein} | كبير – صغير |
+| {lang – kurz} | طويل – قصير |
+| {hell – dunkel} | مضيء – مظلم |
+| {warm – kalt} | دافئ – بارد |
+| {laut – leise} | صاخب – هادئ |
+| {schnell – langsam} | سريع – بطيء |
+| {teuer – billig} | غالٍ – رخيص |
+| {voll – leer} | ممتلئ – فارغ |
+| {sauber – schmutzig} | نظيف – متسخ |
+| {richtig – falsch} | صحيح – خطأ |
+
+اربط صفتين بكلمة {aber} أي «لكن»: {Das Zimmer ist klein, aber hell.} الغرفة صغيرة لكنها مضيئة. لاحظ أن الصفة بعد {ist} لا تتغير، حتى لو كان الاسم مؤنثًا.
+
+## خمسة أزواج للمكان والزمان
+- {oben – unten}: في الأعلى – في الأسفل
+- {links – rechts}: يسارًا – يمينًا
+- {drinnen – draußen}: في الداخل – في الخارج
+- {vorn – hinten}: في الأمام – في الخلف
+- {früh – spät}: مبكرًا – متأخرًا
+
+مثال: {Die Küche ist unten. Die Kinder sind draußen.}
+
+## خمسة أزواج من الأفعال
+- {öffnen – schließen}: يفتح – يغلق
+- {fragen – antworten}: يسأل – يجيب
+- {kaufen – verkaufen}: يشتري – يبيع
+- {kommen – gehen}: يأتي – يذهب
+- {anfangen – aufhören}: يبدأ – يتوقف
+
+الفعلان الأخيران ينفصلان: {Der Kurs fängt um neun an und hört um zwölf auf.}
+
+## كلمة واحدة وضدّان
+هنا يخطئ كثيرون:
+
+| الكلمة | الضد الأول | الضد الثاني |
+| {alt} | {neu} للأشياء: {ein neues Auto} | {jung} للناس والحيوانات: {ein junger Mann} |
+| {leicht} | {schwer} ثقيل: {ein schwerer Koffer} | {schwierig} صعب: {eine schwierige Frage} |
+
+وانتبه إلى «طويل» و«قصير». في العربية نصف بهما الإنسان والطريق معًا، أما في الألمانية فالإنسان {groß} أو {klein}، والطريق {lang} أو {kurz}.
+
+وتكفي أحيانًا البادئة {un-}: {freundlich – unfreundlich} ودود وغير ودود. لكنها لا تصلح مع كل كلمة.
+
+> العب مع صديق: يقول الأول {Der Kaffee ist heiß}، ويرد الثاني {Nein, er ist kalt}. هكذا تتدرب على الضد وعلى الضمير معًا.
+
+ستجد صفات أخرى للناس في مقال [وصف الأشخاص بالألمانية](tag:04-27)، وطريقة لحفظ الكلمات [في عائلات](tag:08-12).
+
+quiz: {Mein Opa ist 80 Jahre alt. Mein Bruder ist 12. Er ist noch ___.}
+- [ ] {neu}
+- [x] {jung}
+- [ ] {kurz}
+! نقول عن الناس {jung} أي صغير السن. أما {neu} فللأشياء، و{kurz} للطول أو المدة لا للناس.

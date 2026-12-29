@@ -1,0 +1,151 @@
+tag: 07-30
+stufe: B1
+slug_de: freunde-oder-bekannte
+links: speaking, vocabulary, b1
+siehe: 02-23, 04-28, 07-22
+vokabeln:
+- die Freundschaft, -en | friendship | صداقة
+- der Bekannte, -n / ein Bekannter | acquaintance (man) | شخص من المعارف
+- die Bekannte, -n / eine Bekannte | acquaintance (woman) | امرأة من المعارف
+- der Kumpel, -s | mate, buddy (informal) | رفيق (عامية)
+- kennenlernen, lernt kennen, hat kennengelernt | to get to know, to meet | يتعرف إلى
+- sich verabreden, verabredet sich, hat sich verabredet | to arrange to meet | يتفق على موعد
+- vertrauen (+ Dativ), vertraut, hat vertraut | to trust | يثق بـ
+- eng | close, narrow | وثيق، ضيق
+=== en
+titel: Freunde or Bekannte? Friendship in Germany
+seo: Freunde or Bekannte: friendship words in German
+meta: What is the difference between Freund and Bekannter, how do you say a friend of mine, and which first steps help to make friends in Germany?
+alt: Neighbours of different ages eat and laugh at a long table outdoors
+---
+You have had lunch with a colleague every Tuesday for six months. Then you hear them introduce you: {Das ist ein Bekannter von mir.} Only an acquaintance? Before you feel hurt, look at the word. It often says less about you than about how carefully many German speakers use {Freund}.
+
+## Three words, three distances
+- {der Bekannte, die Bekannte}: somebody you know and perhaps like. {Ein guter Bekannter} is quite a warm phrase.
+- {der Kumpel}: a mate, informal, often for someone you do things with.
+- {der Freund, die Freundin}: somebody you trust. {Eine enge Freundin} is a close friend.
+
+People draw these lines differently. Some call half their class {Freunde}, others use the word for three people. In an online survey by YouGov and the Sinus Institute in 2018, adults in Germany named on average 3.7 close friends, 11 people in the wider circle of friends and 42.5 people they know altogether.
+
+## Careful with mein
+{Mein Freund} and {meine Freundin} can also mean "my boyfriend" and "my girlfriend". If you want to avoid the question, change the phrase:
+
+| You mean | Say |
+| a friend | {ein Freund von mir, eine Freundin von mir} |
+| your partner | {mein Freund, meine Freundin} |
+| your friends | {meine Freunde} |
+
+With a name it is usually clear: {mein Freund Karim} can simply be a friend.
+
+{Bekannter} behaves like an adjective: {der Bekannte}, but {ein Bekannter}, and {eine Bekannte} for a woman.
+
+## How acquaintances become friends
+Many newcomers say that people are polite but that the next step takes long. Others find friends within weeks. It depends on the place, the age, the job and luck.
+
+What often helps is seeing the same people again and again: a course, a choir, a football team, a neighbourhood party. [German clubs](tag:04-28) are made for this.
+
+Then somebody has to go first. A vague {Wir müssen uns mal treffen} may stay a kind phrase. A concrete idea is easier to answer: {Hast du Lust, am Samstag auf den Flohmarkt zu gehen?} A no that comes with another day is a good sign.
+
+## Sentences that bring people closer
+- {Wie ist es eigentlich gelaufen?} You remembered what they told you.
+- {Du kannst mich jederzeit anrufen.} Say it only if you mean it.
+
+> The United Nations made 30 July the International Day of Friendship in 2011. A short message to someone you have not heard from for a long time is enough: {Wie geht es dir? Ich habe lange nichts von dir gehört.}
+
+If you are still saying {Sie} to each other, read about [the change to du](tag:02-23). And once the first invitation comes, here is [what to say and bring](tag:07-22).
+
+quiz: You want to say that Lena is a friend, not your partner. Which phrase is clearest?
+- [ ] {Lena ist meine Freundin.}
+- [x] {Lena ist eine Freundin von mir.}
+- [ ] {Lena ist meine feste Freundin.}
+! {Eine Freundin von mir} means one of my friends. {Meine Freundin} is often understood as a partner, and {feste Freundin} always is.
+=== de
+titel: Freunde oder Bekannte? Über Freundschaft sprechen
+seo: Freund oder Bekannter? Der Unterschied erklärt
+meta: Wann sagt man Freund, wann Bekannter oder Kumpel? Und was heißt „mein Freund“? Wörter und Ideen für neue Freundschaften in Deutschland.
+alt: Nachbarn in verschiedenem Alter essen und lachen draußen an einem langen Tisch
+---
+Du isst seit Monaten jeden Dienstag mit einem Kollegen zu Mittag. Dann sagt er über dich: „Das ist ein Bekannter von mir.“ Nur ein Bekannter? Das ist nicht unfreundlich gemeint. Viele Menschen benutzen das Wort „Freund“ sehr vorsichtig.
+
+## Drei Wörter
+- **der Bekannte, die Bekannte:** Man kennt sich und findet sich vielleicht nett.
+- **der Kumpel:** Das ist Umgangssprache. Man unternimmt oft etwas zusammen.
+- **der Freund, die Freundin:** Man vertraut sich.
+
+Aber nicht alle sehen das gleich. Manche haben viele Freunde, andere nennen nur drei Menschen so. In einer Online-Umfrage von YouGov und dem Sinus-Institut aus dem Jahr 2018 nannten Erwachsene in Deutschland im Durchschnitt 3,7 enge Freunde. Insgesamt kannten sie 42,5 Personen.
+
+## Vorsicht bei „mein Freund“
+„Mein Freund“ und „meine Freundin“ können auch Partner sein.
+
+| Du meinst | Du sagst |
+| einen von deinen Freunden | ein Freund von mir |
+| eine von deinen Freundinnen | eine Freundin von mir |
+| deinen Partner oder deine Partnerin | mein Freund, meine Freundin |
+
+„Bekannter“ hat Endungen wie ein Adjektiv: der Bekannte, aber ein Bekannter.
+
+## Wie findet man Freunde?
+Manche finden in einer neuen Stadt schnell Freunde, bei anderen dauert es lange. Das hängt vom Ort, vom Alter und auch vom Glück ab. Oft hilft es, dieselben Menschen regelmäßig zu sehen, zum Beispiel in einem Kurs oder in einem [Verein](tag:04-28).
+
+„Wir müssen uns mal treffen“ ist nett, aber nicht konkret. Besser ist eine klare Idee: „Hast du Lust, am Samstag auf den Flohmarkt zu gehen?“ Kann die andere Person nicht und schlägt einen neuen Tag vor? Das ist ein gutes Zeichen.
+
+## Sätze, die verbinden
+- Wie ist es eigentlich gelaufen?
+- Ich habe an dich gedacht.
+- Du kannst mich jederzeit anrufen.
+
+> Seit 2011 ist der 30. Juli der Internationale Tag der Freundschaft der Vereinten Nationen. Schreib doch jemandem: „Ich habe lange nichts von dir gehört. Wie geht es dir?“
+
+Ihr sagt noch „Sie“? Dann lies, [wie man zum Du wechselt](tag:02-23). Für die erste Einladung gibt es [Tipps zum Besuch bei Freunden](tag:07-22).
+
+quiz: Lena ist nicht deine Partnerin. Welcher Satz ist am klarsten?
+- [ ] Lena ist meine Freundin.
+- [x] Lena ist eine Freundin von mir.
+- [ ] Lena ist meine feste Freundin.
+! „Eine Freundin von mir“ bedeutet: eine von meinen Freundinnen. „Meine feste Freundin“ ist immer die Partnerin.
+=== ar
+titel: Freunde أم Bekannte؟ الصداقة في ألمانيا
+seo: الفرق بين Freund وBekannter: الصداقة بالألمانية
+meta: ما الفرق بين Freund وBekannter وKumpel، ولماذا قد تعني mein Freund الحبيب، وكيف تنتقل من التعارف إلى الصداقة في ألمانيا؟ كلمات وجمل مفيدة.
+alt: جيران من أعمار مختلفة يأكلون ويضحكون حول مائدة طويلة في الهواء الطلق
+---
+تتغدى مع زميل كل ثلاثاء منذ ستة أشهر، ثم تسمعه يعرّف بك: {Das ist ein Bekannter von mir.} أي أنك «من معارفه». قبل أن تنزعج، تذكّر أن العربية أيضًا تفرّق بين الصديق والزميل ومن نعرفه معرفة سطحية. لكن كثيرين من المتحدثين بالألمانية يحتفظون بكلمة {Freund} لعدد قليل من الناس.
+
+## ثلاث كلمات وثلاث مسافات
+- {der Bekannte, die Bekannte}: شخص تعرفه وربما ترتاح إليه. وعبارة {ein guter Bekannter} فيها مودة.
+- {der Kumpel}: رفيق، كلمة عامية لمن تخرج معه وتشاركه نشاطًا.
+- {der Freund, die Freundin}: شخص تثق به. و{eine enge Freundin} صديقة مقرّبة.
+
+والناس يختلفون في رسم هذه الحدود. في استطلاع عبر الإنترنت أجرته YouGov مع معهد Sinus عام 2018 ذكر البالغون في ألمانيا في المتوسط 3.7 أصدقاء مقرّبين، و11 شخصًا في دائرة الأصدقاء الأوسع، و42.5 شخصًا في مجموع معارفهم.
+
+## انتبه إلى mein
+قد تعني {mein Freund} «حبيبي» و{meine Freundin} «حبيبتي». ولتجنب سوء الفهم غيّر العبارة:
+
+| ما تقصده | ما تقوله |
+| صديق أو صديقة | {ein Freund von mir, eine Freundin von mir} |
+| الشريك أو الشريكة | {mein Freund, meine Freundin} |
+| أصدقاؤك | {meine Freunde} |
+
+وكلمة {Bekannter} تأخذ نهايات الصفة: {der Bekannte} لكن {ein Bekannter}، وللمرأة {eine Bekannte}.
+
+## من التعارف إلى الصداقة
+يقول بعض القادمين الجدد إن الناس لطفاء لكن الخطوة التالية تطول، ويجد آخرون أصدقاء خلال أسابيع. يتوقف ذلك على المكان والعمر والعمل والحظ. ومن ينتقل إلى مدينة جديدة داخل ألمانيا يعرف الصعوبة نفسها.
+
+يساعدك أن ترى الأشخاص أنفسهم مرة بعد مرة: دورة أو جوقة أو فريق رياضي أو [نادٍ من النوادي الألمانية](tag:04-28).
+
+ثم لا بد أن يبدأ أحد. جملة {Wir müssen uns mal treffen} تشبه قولنا «لازم نشوفك»: قد تبقى مجاملة. أما الاقتراح المحدد فأسهل في الرد: {Hast du Lust, am Samstag auf den Flohmarkt zu gehen?} هل ترغب في الذهاب إلى سوق الأشياء المستعملة يوم السبت؟ وإذا اعتذر واقترح يومًا آخر فهذه علامة جيدة.
+
+## جمل تقرّب الناس
+- {Wie ist es eigentlich gelaufen?} كيف سار الأمر؟ أي أنك تذكّرت ما حكاه لك.
+- {Ich habe an dich gedacht.} فكرت فيك.
+- {Du kannst mich jederzeit anrufen.} يمكنك الاتصال بي في أي وقت.
+
+> جعلت الأمم المتحدة عام 2011 يوم 30 يوليو يومًا دوليًا للصداقة. تكفي رسالة قصيرة لمن انقطعت أخباره: {Ich habe lange nichts von dir gehört. Wie geht es dir?}
+
+إن كنتما ما زلتما تستعملان {Sie} فاقرأ [متى ننتقل إلى du](tag:02-23)، وإذا جاءت الدعوة الأولى فإليك [ماذا تقول وماذا تحضر](tag:07-22).
+
+quiz: تريد أن تقول إن لينا صديقة وليست شريكتك. أي عبارة أوضح؟
+- [ ] {Lena ist meine Freundin.}
+- [x] {Lena ist eine Freundin von mir.}
+- [ ] {Lena ist meine feste Freundin.}
+! {Eine Freundin von mir} تعني واحدة من صديقاتي. أما {meine Freundin} فكثيرًا ما تُفهم بمعنى الحبيبة، و{feste Freundin} تعني ذلك دائمًا.

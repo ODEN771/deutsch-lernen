@@ -1,0 +1,149 @@
+tag: 01-26
+stufe: A1
+slug_de: familie-auf-deutsch-woerter
+links: vocabulary, a1, arabic
+siehe: 01-07, 01-02, 01-05
+vokabeln:
+- die Eltern (plural only) | parents | الوالدان
+- die Geschwister (plural) | brothers and sisters | الإخوة والأخوات
+- die Großmutter, ¨- | grandmother | الجدة
+- der Enkel, - | grandson, grandchild | الحفيد
+- die Tante, -n | aunt | العمة، الخالة
+- der Schwager, ¨- | brother-in-law | الصهر، أخو الزوج أو الزوجة
+- die Patchworkfamilie, -n | blended family | عائلة مختلطة من زواج سابق
+- alleinerziehend | raising a child alone | يربي أطفاله بمفرده
+=== en
+titel: German family words from Oma to Patchworkfamilie
+seo: German family words: from Oma to Patchworkfamilie
+meta: Family members in German with articles and plurals: Oma, Geschwister, Schwager and Patchworkfamilie, plus simple sentences about your family.
+alt: A large family of several generations with a framed photo
+---
+{Oma} and {Opa} are often the first German family words people pick up, and grown-ups use them too. The formal words, {die Großmutter} and {der Großvater}, sound more like a form or a family tree.
+
+## The people closest to you
+
+| He | She | Together |
+| {der Vater} (Papa) | {die Mutter} (Mama) | {die Eltern} |
+| {der Bruder} | {die Schwester} | {die Geschwister} |
+| {der Sohn} | {die Tochter} | {die Kinder} |
+| {der Opa} | {die Oma} | {die Großeltern} |
+
+{Die Geschwister} means brothers and sisters in one word, and {Hast du Geschwister?} is a friendly question in a first conversation. {Eltern} has no everyday singular. For one parent you say {die Mutter}, {der Vater} or, in formal texts, {ein Elternteil}.
+
+Several plurals only add an umlaut: {der Vater, die Väter}; {die Mutter, die Mütter}; {der Bruder, die Brüder}; {die Tochter, die Töchter}.
+
+## Aunts, cousins and in-laws
+{Der Onkel} and {die Tante} cover both sides of the family. {Der Cousin} and {die Cousine} do the same; {der Vetter} is an older word for a male cousin that you still meet.
+
+For the family of your husband or wife, put {Schwieger-} in front: {die Schwiegermutter}, {der Schwiegervater}, {der Schwiegersohn}. Two words are different: {der Schwager} (brother-in-law) and {die Schwägerin} (sister-in-law).
+
+> Watch {mein Mann} and {meine Frau}. They normally mean "my husband" and "my wife".
+
+## Families come in many forms
+{Die Patchworkfamilie} looks English, but English speakers say "blended family". It is a family with children from earlier relationships. You may also hear {der Stiefvater} (stepfather) and {die Halbschwester} (half-sister). A parent who brings up a child alone is {alleinerziehend}: {Mein Bruder ist alleinerziehend.}
+
+Partners who are not married simply say {mein Partner} or {meine Partnerin}. {Mein Freund} can mean a boyfriend; for just a friend, many people say {ein Freund von mir}.
+
+## Talk about your own family
+Take a photo and say four sentences about it. Use these as a model:
+
+- {Ich habe zwei Brüder und eine Schwester.}
+- {Meine Schwester ist verheiratet und hat einen Sohn.}
+- {Meine Großeltern leben in Marokko.}
+- {Ich habe keine Geschwister.}
+
+{Haben} takes the accusative, so a brother becomes {einen Bruder}. Sisters are easier: {eine Schwester} does not change. These sentences also fit well when you [introduce yourself in German](tag:01-07).
+
+quiz: Which sentence is correct?
+- [ ] {Ich habe ein Bruder und eine Schwester.}
+- [x] {Ich habe einen Bruder und eine Schwester.}
+- [ ] {Ich habe einen Bruder und einen Schwester.}
+! {Bruder} is masculine, so after {haben} you need {einen}. {Schwester} is feminine and keeps {eine}.
+=== de
+titel: Familie auf Deutsch: von Oma bis Patchworkfamilie
+seo: Familie auf Deutsch: Wörter, Plural, Beispiele
+meta: Mutter, Bruder, Schwager, Enkel: Lerne die Familienwörter mit Artikel und Plural und sprich in einfachen Sätzen über deine Familie.
+alt: Eine große Familie mit mehreren Generationen und einem gerahmten Foto
+---
+Wer gehört zu deiner Familie? Nimm ein Foto und zeig auf die Personen. Mit diesen Wörtern kannst du alle vorstellen.
+
+## Eltern, Kinder, Großeltern
+
+| Mann | Frau | Zusammen |
+| der Vater (Papa) | die Mutter (Mama) | die Eltern |
+| der Bruder | die Schwester | die Geschwister |
+| der Sohn | die Tochter | die Kinder |
+| der Opa | die Oma | die Großeltern |
+
+„Oma“ und „Opa“ sagt man im Alltag. „Großmutter“ und „Großvater“ sind formeller.
+
+Achte auf den Plural: der Vater, die Väter. Die Mutter, die Mütter. Der Bruder, die Brüder.
+
+## Onkel, Tante und Schwager
+Der Bruder von deiner Mutter ist dein **Onkel**. Der Bruder von deinem Vater ist auch dein Onkel. Die Kinder von Onkel und Tante sind dein **Cousin** und deine **Cousine**.
+
+Du bist verheiratet? Dann hast du vielleicht eine Schwiegermutter, einen Schwiegervater, einen Schwager oder eine Schwägerin.
+
+> „Mein Mann“ und „meine Frau“ bedeuten meistens: Wir sind verheiratet.
+
+## Viele Familien, viele Formen
+In einer **Patchworkfamilie** leben Kinder aus früheren Beziehungen. Dort gibt es zum Beispiel einen Stiefvater oder eine Halbschwester. Eine Mutter oder ein Vater ohne Partner im Alltag ist **alleinerziehend**.
+
+## Sprich über deine Familie
+- Ich habe zwei Brüder und eine Schwester.
+- Meine Schwester ist verheiratet und hat einen Sohn.
+- Meine Großeltern leben in Marokko.
+- Ich habe keine Geschwister.
+
+Diese Sätze passen gut, wenn du dich [auf Deutsch vorstellst](tag:01-07).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich habe ein Bruder und eine Schwester.
+- [x] Ich habe einen Bruder und eine Schwester.
+- [ ] Ich habe einen Bruder und einen Schwester.
+! Nach „haben“ steht der Akkusativ: der Bruder, einen Bruder. „Eine Schwester“ bleibt gleich.
+=== ar
+titel: كلمات العائلة بالألمانية من Oma إلى Patchworkfamilie
+seo: أفراد العائلة بالألمانية مع الأدوات والجمع
+meta: تعلّم أسماء أفراد العائلة بالألمانية مع أدواتها وجمعها، والفرق بينها وبين العربية في العم والخال، مع جمل بسيطة تتحدث بها عن عائلتك.
+alt: عائلة كبيرة من عدة أجيال مع صورة في إطار
+---
+العم والخال في الألمانية كلمة واحدة: {der Onkel}. والعمة والخالة كذلك: {die Tante}. إن كنت تتكلم العربية، فستجد أن كلمات العائلة الألمانية أقل عددًا مما اعتدت عليه.
+
+## أقرب الناس إليك
+
+| المذكر | المؤنث | معًا |
+| {der Vater} الأب | {die Mutter} الأم | {die Eltern} الوالدان |
+| {der Bruder} الأخ | {die Schwester} الأخت | {die Geschwister} الإخوة والأخوات |
+| {der Sohn} الابن | {die Tochter} الابنة | {die Kinder} الأولاد |
+| {der Opa} الجد | {die Oma} الجدة | {die Großeltern} الجدان |
+
+كلمتا {Oma} و{Opa} للحياة اليومية، ويستخدمهما الكبار أيضًا. أما {Großmutter} و{Großvater} فأكثر رسمية. ولا تعرف الألمانية المثنى، فتقول ببساطة: {zwei Brüder}.
+
+انتبه إلى الجمع الذي يتغير فيه حرف العلة فقط: {der Vater, die Väter}، {die Mutter, die Mütter}، {der Bruder, die Brüder}.
+
+## أبناء العم والخال، وأهل الزوج
+{Der Cousin} هو ابن العم أو العمة أو الخال أو الخالة، و{die Cousine} هي البنت. وإن أردت التحديد فقل: {mein Onkel, der Bruder meiner Mutter}.
+
+ولأهل الزوج أو الزوجة أضف {Schwieger-} في البداية: {die Schwiegermutter} الحماة، {der Schwiegervater} الحمو. وتختلف كلمتان: {der Schwager} و{die Schwägerin} لأخي الزوج أو الزوجة وأختهما، ولزوج الأخت وزوجة الأخ.
+
+> {mein Mann} تعني عادة «زوجي» و{meine Frau} تعني «زوجتي».
+
+## أشكال مختلفة من العائلات
+{Die Patchworkfamilie} عائلة يعيش فيها أطفال من علاقات أو زيجات سابقة. وقد تسمع فيها {der Stiefvater} زوج الأم، و{die Halbschwester} الأخت غير الشقيقة. ومن يربي أطفاله بمفرده يوصف بأنه {alleinerziehend}.
+
+## تحدث عن عائلتك
+خذ صورة عائلية وقل أربع جمل عنها، مثلًا:
+
+- {Ich habe zwei Brüder und eine Schwester.} لدي أخوان وأخت.
+- {Meine Schwester ist verheiratet und hat einen Sohn.} أختي متزوجة ولديها ابن.
+- {Meine Großeltern leben in Marokko.} جدي وجدتي يعيشان في المغرب.
+- {Ich habe keine Geschwister.} ليس لدي إخوة ولا أخوات.
+
+تنفعك هذه الجمل عندما [تعرّف بنفسك بالألمانية](tag:01-07). ولمن يتعلم انطلاقًا من العربية أعددنا صفحة [الألمانية للناطقين بالعربية](page:arabic).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich habe ein Bruder und eine Schwester.}
+- [x] {Ich habe einen Bruder und eine Schwester.}
+- [ ] {Ich habe einen Bruder und einen Schwester.}
+! كلمة {Bruder} مذكرة، فتصبح الأداة {einen} بعد {haben}. وكلمة {Schwester} مؤنثة وتبقى أداتها {eine}.

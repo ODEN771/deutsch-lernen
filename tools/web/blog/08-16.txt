@@ -1,0 +1,148 @@
+tag: 08-16
+stufe: B1
+slug_de: obwohl-oder-trotzdem
+links: grammar, b1, writing
+siehe: 05-20, 04-10, 03-31
+vokabeln:
+- obwohl | although | مع أنّ، رغم أنّ
+- trotzdem | nevertheless, still | ومع ذلك، رغم ذلك
+- zwar … aber | it is true that … but | صحيح أنّ … لكن
+- der Gegensatz, ¨-e | contrast | تناقض، تعارض
+- der Nebensatz, ¨-e | subordinate clause | جملة فرعية
+- der Hauptsatz, ¨-e | main clause | جملة رئيسية
+- der Kassenbon, -s | receipt | إيصال الشراء
+=== en
+titel: Obwohl or trotzdem? Two ways to say it
+seo: Obwohl or trotzdem? The difference with examples
+meta: Obwohl introduces the obstacle, trotzdem the surprise. Learn where the verb goes, how to turn one sentence into the other and which mistake to avoid.
+alt: A woman stands at a shop counter and talks to the assistant about a toaster
+---
+The toaster is two weeks old and it does not work. A customer can say this in two ways: {Obwohl der Toaster neu ist, funktioniert er nicht.} Or: {Der Toaster ist neu. Trotzdem funktioniert er nicht.} The facts are the same. The grammar is not.
+
+## Which half gets the word?
+Every contrast like this has two halves: a circumstance and a result you did not expect.
+
+- {Obwohl} belongs to the circumstance: {obwohl der Toaster neu ist}
+- {Trotzdem} belongs to the unexpected result: {trotzdem funktioniert er nicht}
+
+So the two words never swap places. If you put {trotzdem} in front of "the toaster is new", the sentence says something else.
+
+## Where the verb goes
+
+| | Type | Position of the verb |
+| {obwohl} | subordinate clause | at the end: {obwohl er neu **ist**} |
+| {trotzdem} | main clause | directly after: {trotzdem **funktioniert** er nicht} |
+
+If the {obwohl} part comes first, the main clause begins with its verb: {Obwohl ich den Kassenbon habe, **bekomme** ich kein Geld zurück.} You can also put it second: {Ich bekomme kein Geld zurück, obwohl ich den Kassenbon **habe**.}
+
+{Trotzdem} can move into the middle: {Er funktioniert trotzdem nicht.} There it sounds calmer.
+
+## Turn one into the other
+Take {Es ist spät. Trotzdem ruft sie an.} and do three things:
+
+1. Put {obwohl} in front of the first sentence.
+2. Move its verb to the end: {Obwohl es spät ist}
+3. Delete {trotzdem} and start with the verb: {…, ruft sie an.}
+
+Try it with {Das Handy war teuer. Trotzdem ist der Akku schwach.} Your result should be {Obwohl das Handy teuer war, ist der Akku schwach.}
+
+> Use one of them, not both. English speakers rarely say "although … nevertheless", and German does not need the double signal either.
+
+## A softer third way
+{Zwar … aber} admits something first and then objects: {Der Toaster ist zwar billig, aber er ist gut.} It is useful for opinions and complaints because it sounds fair. More words of this type are in the article on [connectors](tag:05-20). If the verb at the end still feels strange, go back to [weil and dass](tag:04-10): {obwohl} follows the same rule. And if your own toaster is broken, here is how to [return something](tag:03-31).
+
+quiz: Which word fits? {___ das Handy neu ist, hält der Akku nur zwei Stunden.}
+- [ ] {Trotzdem}
+- [x] {Obwohl}
+- [ ] {Aber}
+! The verb {ist} stands at the end of the first part, so it must be a subordinate clause. After {trotzdem} the verb would come at once, and after {aber} it would be in second place.
+=== de
+titel: Obwohl oder trotzdem? So benutzt du beide richtig
+seo: Obwohl oder trotzdem? Unterschied und Beispiele
+meta: Obwohl steht im Nebensatz, trotzdem im Hauptsatz. Mit Beispielen aus dem Alltag, einer kleinen Umformung in drei Schritten und einem Quiz.
+alt: Eine Frau steht an einer Ladentheke und spricht mit dem Verkäufer über einen Toaster
+---
+Ein Toaster ist zwei Wochen alt und schon kaputt. Die Kundin hat zwei Möglichkeiten:
+
+- Obwohl der Toaster neu ist, funktioniert er nicht.
+- Der Toaster ist neu. Trotzdem funktioniert er nicht.
+
+Beide Sätze sagen das Gleiche, aber sie sind anders gebaut.
+
+## Was steht wo?
+In solchen Sätzen gibt es zwei Teile: eine Tatsache und ein Ergebnis, das man nicht erwartet. „Obwohl“ steht bei der Tatsache. „Trotzdem“ steht beim überraschenden Ergebnis.
+
+| | Satzart | Verb |
+| obwohl | Nebensatz | am Ende: obwohl er neu **ist** |
+| trotzdem | Hauptsatz | direkt danach: trotzdem **funktioniert** er nicht |
+
+Beginnt der Satz mit „obwohl“, dann fängt der Hauptsatz mit dem Verb an: Obwohl ich den Kassenbon habe, **bekomme** ich kein Geld zurück.
+
+„Trotzdem“ kann auch in der Mitte stehen: Er funktioniert trotzdem nicht.
+
+## In drei Schritten umformen
+Es ist spät. Trotzdem ruft sie an.
+
+1. Setz „obwohl“ vor den ersten Satz.
+2. Stell das Verb ans Ende: Obwohl es spät ist
+3. Streich „trotzdem“ und beginne mit dem Verb: …, ruft sie an.
+
+Probier es selbst: Das Handy war teuer. Trotzdem ist der Akku schwach. Die Lösung: Obwohl das Handy teuer war, ist der Akku schwach.
+
+> Benutze nur eines der beiden Wörter. Zusammen in einem Satz braucht man sie nicht.
+
+## Zwar … aber
+Etwas freundlicher klingt diese Form: Der Toaster ist zwar billig, aber er ist gut. Du gibst zuerst etwas zu und sagst dann deine Meinung.
+
+Weitere Wörter dieser Art findest du im Text über [Konnektoren](tag:05-20). Die Regel für das Verb am Ende erklärt der Text über [weil und dass](tag:04-10). Und wenn dein eigener Toaster kaputt ist, hilft dir der Text zur [Rückgabe im Geschäft](tag:03-31).
+
+quiz: Welches Wort passt? ___ das Handy neu ist, hält der Akku nur zwei Stunden.
+- [ ] Trotzdem
+- [x] Obwohl
+- [ ] Aber
+! Das Verb „ist“ steht am Ende des ersten Teils. Das ist also ein Nebensatz, und dazu passt nur „obwohl“. Nach „trotzdem“ kommt das Verb sofort.
+=== ar
+titel: الفرق بين obwohl وtrotzdem في الألمانية
+seo: الفرق بين obwohl وtrotzdem مع أمثلة وتمرين
+meta: كلمة obwohl تقابل «مع أنّ»، وكلمة trotzdem تقابل «ومع ذلك». تعرّف على موقع الفعل بعد كل منهما وكيف تحوّل الجملة من صيغة إلى أخرى.
+alt: امرأة تقف أمام طاولة متجر وتتحدث مع البائع عن محمصة خبز
+---
+في العربية نقول: «مع أن المحمصة جديدة، فهي لا تعمل»، أو: «المحمصة جديدة، ومع ذلك لا تعمل». وللألمانية الخياران نفسهما:
+
+- {Obwohl der Toaster neu ist, funktioniert er nicht.}
+- {Der Toaster ist neu. Trotzdem funktioniert er nicht.}
+
+إذا ربطت {obwohl} بـ«مع أنّ» و{trotzdem} بـ«ومع ذلك» فقد فهمت نصف الدرس. والنصف الآخر هو موقع الفعل.
+
+## أي جزء يأخذ الكلمة؟
+في كل جملة من هذا النوع أمر واقع ونتيجة لم نتوقعها. تأتي {obwohl} مع الأمر الواقع، وتأتي {trotzdem} مع النتيجة المفاجئة. ولا يجوز أن تتبادلا المكان، تمامًا كما في العربية.
+
+| الكلمة | نوع الجملة | موقع الفعل |
+| {obwohl} | فرعية {Nebensatz} | في النهاية: {obwohl er neu **ist**} |
+| {trotzdem} | رئيسية {Hauptsatz} | بعدها مباشرة: {trotzdem **funktioniert** er nicht} |
+
+وإذا بدأت بـ{obwohl} فإن الجملة الرئيسية بعد الفاصلة تبدأ بفعلها: {Obwohl ich den Kassenbon habe, **bekomme** ich kein Geld zurück.} أي: مع أن الإيصال معي، لا أستردّ نقودي.
+
+ويمكن أن تأتي {trotzdem} في وسط الجملة: {Er funktioniert trotzdem nicht.}
+
+## حوّل الجملة في ثلاث خطوات
+لدينا: {Es ist spät. Trotzdem ruft sie an.} الوقت متأخر، ومع ذلك تتصل.
+
+1. ضع {obwohl} قبل الجملة الأولى.
+2. انقل فعلها إلى النهاية: {Obwohl es spät ist}
+3. احذف {trotzdem} وابدأ بالفعل: {…, ruft sie an.}
+
+جرّب بنفسك مع: {Das Handy war teuer. Trotzdem ist der Akku schwach.} والحل: {Obwohl das Handy teuer war, ist der Akku schwach.}
+
+> في العربية قد نجمع بينهما فنقول «مع أنه جديد إلا أنه لا يعمل». أما في الألمانية فتكفي كلمة واحدة، فلا تكتب {obwohl} و{trotzdem} معًا.
+
+## طريقة ثالثة ألطف
+{Zwar … aber} تقابل «صحيح أنّ … لكن»: {Der Toaster ist zwar billig, aber er ist gut.} وهي مناسبة لإبداء الرأي وللشكوى لأنها تعترف بشيء قبل أن تعترض.
+
+تجد كلمات ربط أخرى في مقال [deshalb وtrotzdem وأخواتهما](tag:05-20)، وشرح الفعل في نهاية الجملة في مقال [weil وdass](tag:04-10). وإذا تعطلت محمصتك فعلًا فاقرأ [كيف تعيد سلعة إلى المتجر](tag:03-31).
+
+quiz: ما الكلمة المناسبة؟ {___ das Handy neu ist, hält der Akku nur zwei Stunden.}
+- [ ] {Trotzdem}
+- [x] {Obwohl}
+- [ ] {Aber}
+! جاء الفعل {ist} في آخر الجزء الأول، فهي جملة فرعية ولا يناسبها إلا {obwohl}. أما بعد {trotzdem} فيأتي الفعل مباشرة.

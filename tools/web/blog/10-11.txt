@@ -1,0 +1,146 @@
+tag: 10-11
+stufe: A2
+slug_de: endungen-und-artikel-der-die-das
+links: grammar, a2, exercises
+siehe: 01-05, 01-28, 02-26
+vokabeln:
+- die Endung, -en | ending | نهاية الكلمة
+- das Nomen, - | noun | اسم
+- die Regel, -n | rule | قاعدة
+- die Ausnahme, -n | exception | استثناء
+- die Bäckerei, -en | bakery | مخبز
+- das Instrument, -e | instrument | آلة، أداة
+- das Ergebnis, -se | result | نتيجة
+- der Motor, -en | engine, motor | محرّك
+=== en
+titel: Der, die or das? Noun endings that tell you
+seo: German noun endings: how they reveal der, die or das
+meta: The end of a German noun often shows its gender. A table of reliable endings, a list of helpful tendencies, common exceptions and a quick test.
+alt: A man stacks three toy blocks with the letters A, B and C on top of each other
+---
+You have never seen the word {Digitalisierung} before, and still you can know its article. It ends in {-ung}, so it is {die Digitalisierung}. The last letters of a noun often work like a label. You may have met the first few of them in our [tips for remembering articles](tag:01-28). Here is the wider set.
+
+## Endings you can trust
+
+| {die} | {das} | {der} |
+| {-ung: die Wohnung} | {-chen: das Mädchen} | {-ling: der Frühling} |
+| {-heit, -keit: die Krankheit} | {-lein: das Büchlein} | {-ismus: der Tourismus} |
+| {-schaft: die Freundschaft} | {-um: das Museum} | {-or: der Motor} |
+| {-ion: die Information} | {-ment: das Instrument} | |
+| {-tät: die Universität} | | |
+| {-ei: die Bäckerei} | | |
+
+Look at the first column. The feminine list is the longest, so it pays to learn it first. Their plural is easy too, because it ends in {-en}: {die Wohnungen, die Universitäten}.
+
+## Endings that only give a hint
+**-e is often feminine:** {die Lampe, die Straße, die Tasse}. But there are common words that do not follow: {der Name, der Käse, das Auge, das Ende}. Words for boys, men and some animals are masculine: {der Junge, der Kollege, der Löwe}.
+
+**-er is often masculine,** above all for people and machines that do something: {der Lehrer, der Drucker, der Computer}. Yet you say {das Fenster, das Zimmer, die Butter}.
+
+**-nis is mostly neuter:** {das Ergebnis, das Zeugnis}. Some are feminine, such as {die Erlaubnis}.
+
+## Three traps
+1. **The ending must be a real ending.** In {der Sprung} (jump) the letters {-ung} belong to the word itself. The same is true of {das Ei} and {-ei}.
+2. **Some rules have famous exceptions.** {Der Moment} and {der Zement} are masculine, {das Stadion} and {das Labor} are neuter. The {-um} rule is for foreign words, not for {der Raum}.
+3. **The meaning does not help.** {Das Mädchen} is neuter because of {-chen}, although a girl is female.
+
+> In compounds only the last part counts. {Die Wohnung} decides, so it is {die Ferienwohnung}, although {Ferien} is plural.
+
+## A two-minute test
+Cover the solution and give the article: {Zeitung, Kätzchen, Polizei, Lehrling, Dokument, Mannschaft}.
+
+Solution: {die Zeitung, das Kätzchen, die Polizei, der Lehrling, das Dokument, die Mannschaft}.
+
+Did you get five? Then use the endings actively. Each time you read a German text, underline ten nouns and look only at their last letters. For words without any useful ending, such as {Tisch} or {Bett}, you still have to learn the article with the noun. The basics are in [der, die, das explained](tag:01-05), and [German compounds](tag:02-26) shows how long words are built.
+
+quiz: Which article is correct for {Möglichkeit}?
+- [ ] {der}
+- [x] {die}
+- [ ] {das}
+! Nouns with the ending {-keit} are always feminine: {die Möglichkeit}, plural {die Möglichkeiten}.
+=== de
+titel: Der, die oder das? Schau auf die Endung
+seo: Der, die, das: Endungen zeigen den Artikel
+meta: Wörter mit -ung sind feminin, Wörter mit -chen sind neutral. Lerne die wichtigsten Endungen mit Tabelle, Ausnahmen und einem kurzen Test.
+alt: Ein Mann baut einen Turm aus drei Würfeln mit den Buchstaben A, B und C
+---
+Du kennst das Wort „Digitalisierung“ nicht? Den Artikel kannst du trotzdem finden. Das Wort endet auf -ung, also heißt es „die Digitalisierung“. Oft zeigt dir das Ende den Artikel.
+
+## Sichere Endungen
+
+| die | das | der |
+| -ung: die Wohnung | -chen: das Mädchen | -ling: der Frühling |
+| -heit, -keit: die Krankheit | -lein: das Büchlein | -ismus: der Tourismus |
+| -schaft: die Freundschaft | -um: das Museum | -or: der Motor |
+| -ion: die Information | -ment: das Instrument | |
+| -tät: die Universität | | |
+| -ei: die Bäckerei | | |
+
+Lerne zuerst die Endungen mit „die“. Der Plural ist dort leicht: die Wohnungen, die Universitäten.
+
+## Diese Endungen helfen nur manchmal
+- **-e ist oft feminin:** die Lampe, die Straße. Aber: der Name, der Käse, das Auge.
+- **-er ist oft maskulin:** der Lehrer, der Computer. Aber: das Fenster, die Butter.
+- **-nis ist meistens neutral:** das Ergebnis. Aber: die Erlaubnis.
+
+## Pass auf!
+Es gibt Ausnahmen: der Moment, das Stadion, das Labor. Und bei „der Sprung“ ist -ung keine Endung. Die Buchstaben gehören zum Wort.
+
+> Bei langen Wörtern ist nur der letzte Teil wichtig: die Ferien + die Wohnung = die Ferienwohnung.
+
+## Kleiner Test
+Wie heißt der Artikel? Zeitung, Kätzchen, Polizei, Lehrling, Dokument, Mannschaft.
+
+Lösung: die Zeitung, das Kätzchen, die Polizei, der Lehrling, das Dokument, die Mannschaft.
+
+Manche Wörter haben keine hilfreiche Endung, zum Beispiel „Tisch“ oder „Bett“. Lerne sie immer mit dem Artikel. Tipps dafür stehen im Text über das [Merken von Artikeln](tag:01-28).
+
+quiz: Welcher Artikel passt zu „Möglichkeit“?
+- [ ] der
+- [x] die
+- [ ] das
+! Wörter mit der Endung -keit sind immer feminin: die Möglichkeit. Der Plural ist „die Möglichkeiten“.
+=== ar
+titel: نهايات تكشف جنس الاسم الألماني: der أم die أم das؟
+seo: نهايات الأسماء الألمانية: كيف تعرف der وdie وdas
+meta: نهاية الاسم الألماني تدلك غالبًا على أداته. جدول بالنهايات الموثوقة، ونهايات ترجّح فقط، وأشهر الاستثناءات، واختبار سريع من ست كلمات.
+alt: رجل يضع ثلاثة مكعبات عليها الحروف A وB وC بعضها فوق بعض
+---
+في العربية تكفيك التاء المربوطة غالبًا لتعرف أن الاسم مؤنث: مدرسة، سيارة، جامعة. وفي الألمانية علامات مشابهة في آخر الكلمة، لكنها أكثر عددًا. فقد لا تعرف كلمة {Digitalisierung}، ومع ذلك تعرف أداتها: تنتهي بـ{-ung}، إذن {die}.
+
+## نهايات تثق بها
+
+| {die} | {das} | {der} |
+| {-ung: die Wohnung} | {-chen: das Mädchen} | {-ling: der Frühling} |
+| {-heit, -keit: die Krankheit} | {-lein: das Büchlein} | {-ismus: der Tourismus} |
+| {-schaft: die Freundschaft} | {-um: das Museum} | {-or: der Motor} |
+| {-ion: die Information} | {-ment: das Instrument} | |
+| {-tät: die Universität} | | |
+| {-ei: die Bäckerei} | | |
+
+ابدأ بعمود المؤنث فهو الأطول والأنفع. وجمع كلماته سهل، إذ ينتهي بـ{-en}: {die Wohnungen, die Universitäten}.
+
+## نهايات ترجّح ولا تحسم
+- **{-e} مؤنثة غالبًا:** {die Lampe, die Straße}. لكن نقول {der Name, der Käse, das Auge}.
+- **{-er} مذكرة غالبًا،** وخاصة لمن يعمل عملًا أو لآلة تؤديه: {der Lehrer, der Computer}. لكن نقول {das Fenster} و{die Butter}.
+- **{-nis} محايدة في الأغلب:** {das Ergebnis}. لكن نقول {die Erlaubnis}.
+
+## ثلاثة أمور تنتبه إليها
+1. يجب أن تكون النهاية زائدة على الكلمة. ففي {der Sprung} (القفزة) الحروف {-ung} من أصل الكلمة.
+2. هناك استثناءات مشهورة: {der Moment} و{das Stadion} و{das Labor}.
+3. المعنى لا يساعدك دائمًا: {das Mädchen} (الفتاة) محايدة بسبب {-chen}.
+
+> في الكلمات المركبة يحكم الجزء الأخير وحده: {die Ferienwohnung} مؤنثة لأن {die Wohnung} مؤنثة. وهذا عكس الإضافة في العربية، حيث الكلمة الأولى هي الأساس.
+
+## اختبار في دقيقتين
+ما أداة كل كلمة؟ {Zeitung, Kätzchen, Polizei, Lehrling, Dokument, Mannschaft}
+
+الحل: {die Zeitung, das Kätzchen, die Polizei, der Lehrling, das Dokument, die Mannschaft}.
+
+أما الكلمات التي لا تحمل نهاية مفيدة مثل {Tisch} و{Bett} فاحفظها مع أداتها من البداية، وتساعدك في ذلك [ست طرق لتذكر الأدوات](tag:01-28). وإذا أردت الأساس فاقرأ [شرح der وdie وdas](tag:01-05).
+
+quiz: ما الأداة الصحيحة لكلمة {Möglichkeit}؟
+- [ ] {der}
+- [x] {die}
+- [ ] {das}
+! كل اسم ينتهي باللاحقة {-keit} مؤنث: {die Möglichkeit}، والجمع {die Möglichkeiten}.

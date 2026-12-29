@@ -1,0 +1,57 @@
+name: Maroc
+adresse: apprendre-l-allemand-au-maroc
+links: beginners, ausbildung, goethe, a1
+=== fr
+titel: Apprendre l’allemand au Maroc : tes langues t’aident
+seo: Apprendre l’allemand au Maroc : examens et visa
+meta: Apprendre l’allemand au Maroc : ce que la darija et le français facilitent, où passer l’examen Goethe à Rabat ou Casablanca et ce que demande l’ambassade.
+alt: Un homme et une femme se présentent devant une carte du monde
+---
+Si tu parles darija et français, tu as déjà presque tous les sons de l’allemand. Voici comment en profiter, où passer l’examen au Maroc et quel niveau viser pour partir.
+
+## La darija t’aide aussi
+Le français te donne {ü} (« tu ») et {ö} (« peu »). La darija te donne le reste.
+
+| Allemand | Darija | Exemple |
+| {ch} dans {acht} | le son kh, comme dans « khobz » | {Nacht, Buch, machen} |
+| {r} au début | proche du gh pour beaucoup d’Allemands | {rot, Reise} |
+| {h} | le h bien audible, comme dans « hna » | {Haus, Hand} |
+| {Str-, -rbst} | plusieurs consonnes de suite, comme « ktbt » | {Straße, Herbst} |
+
+Un francophone de France doit souvent travailler le {h} et le {ch}. Toi, tu les as déjà. Seul le {ch} doux de {ich} demande un peu d’exercice : dis « ch » en souriant, avec la langue plus en avant du palais.
+
+quiz: Dans quel mot le {ch} se dit-il comme le kh de « khobz » ?
+- [ ] {ich}
+- [x] {Buch}
+- [ ] {Milch}
+! Après {a, o, u} et {au}, {ch} est dur : {Buch, Nacht, auch}. Après {i, e} et une consonne, il est doux : {ich, Milch}.
+
+## Les faux amis du français
+- {das Gymnasium} est un lycée, pas un gymnase.
+- {die Infusion} est une perfusion, pas une tisane.
+- {der Chef} est le patron. Le chef de cuisine s’appelle {der Küchenchef}.
+- « Le garage » devient féminin : {die Garage}.
+
+## Où passer l’examen au Maroc ?
+- **Goethe-Institut :** examens de A1 à C2 à Rabat et à Casablanca. Rabat reçoit la ville, le nord, Meknès, Fès et Oujda ; Casablanca reçoit sa région et le sud. Il n’y a pas de Goethe-Institut à Marrakech. L’inscription se fait en ligne.
+- **Tarifs :** la liste officielle datée de janvier 2024 indique pour les candidats externes 1 950 dirhams pour A1 et 2 500 dirhams pour B1. Vérifie le prix actuel avant de payer.
+- **ÖSD et telc :** ces examens ont aussi des partenaires au Maroc. Les centres actuels sont sur osd.at et telc.net.
+
+La page sur l’[examen Goethe](page:goethe) décrit chaque épreuve.
+
+## Ce que demande l’ambassade à Rabat
+- **{Ausbildung} :** le niveau B1.
+- **Rejoindre un époux ou une épouse :** le niveau A1.
+- **Certificat :** en règle générale, moins d’un an.
+- **Traductions :** pour les documents qui ne sont ni en allemand, ni en anglais, ni en français.
+
+L’authentification des documents marocains dépend du type de document. Demande à l’ambassade avant de payer un intermédiaire. Informations de décembre 2026.
+
+> Ton projet est une formation ? Lis d’abord le guide de l’[Ausbildung depuis le Maghreb](page:ausbildung), car le calendrier et l’argent se préparent longtemps à l’avance.
+
+## Te présenter
+- {Ich komme aus Marokko, aus Agadir.} Je viens du Maroc, d’Agadir.
+- {Ich bin Marokkaner.} / {Ich bin Marokkanerin.} Je suis marocain / marocaine.
+- {Ich spreche Darija, Tamazight und Französisch.} Je parle darija, tamazight et français.
+
+En allemand, la nationalité est ici un nom : elle prend une majuscule. Pour commencer, ouvre les [dix leçons gratuites](page:beginners).

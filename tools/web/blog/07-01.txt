@@ -1,0 +1,136 @@
+tag: 07-01
+stufe: A2
+slug_de: sommerferien-in-deutschland
+links: a2, reading, vocabulary
+siehe: 01-16, 01-04, 03-13
+vokabeln:
+- die Ferien (Plural) | school holidays | العطلة المدرسية
+- der Urlaub, -e | leave, holiday from work | إجازة من العمل
+- das Bundesland, ¨-er | federal state | ولاية اتحادية
+- das Schuljahr, -e | school year | عام دراسي
+- das Zeugnis, -se | school report | شهادة مدرسية
+- der Stau, -s | traffic jam | ازدحام مروري
+- dauern, dauert, hat gedauert | to last | يستمر، يدوم
+=== en
+titel: Why German summer holidays start at different times
+seo: Summer holidays in Germany: why the dates differ
+meta: Why schools in Hesse and Bavaria do not start the summer holidays together, how the rotating system works and why Ferien and Urlaub are not the same.
+alt: A teacher stands at a whiteboard while a man and a woman shake hands in a classroom
+---
+In 2027, children in Hesse start their summer holidays on 28 June. Children in Bavaria have to wait until 2 August. That is five weeks later, in the same country and for the same six weeks or so of freedom. The reason is a plan that all 16 states make together.
+
+## One plan for sixteen states
+Each state decides on its own autumn, Christmas and Easter holidays. {Die Sommerferien} are different: the education ministers of the states agree on the dates years in advance, and the list already runs to 2030.
+
+If everybody left on the same day, the motorways would be full and holiday flats hard to find. So the dates are spread between 20 June and 15 September. The holidays should last at least six weeks.
+
+## Five groups that take turns
+The states are divided into five groups. Most of them change places over the years: a state that starts early now may start late a few years later. These were the agreed first days for 2027:
+
+| State | First day in 2027 |
+| {Hessen, Rheinland-Pfalz, Saarland} | 28 June |
+| {Berlin, Brandenburg, Hamburg} | 1 July |
+| {Nordrhein-Westfalen} | 19 July |
+| {Baden-Württemberg} | 29 July |
+| {Bayern} | 2 August |
+
+> Planning a trip? Look up your own state on the website of the {Kultusministerkonferenz} (kmk.org). Dates from last year will not help you.
+
+## Why the south is always last
+Bavaria and Baden-Württemberg do not take turns with the others. Both traditionally have {Pfingstferien}, a break around Whitsun in May or June. If summer began soon after it, there would be too little time left for lessons and exams. So these two states keep the last place in the calendar.
+
+## Ferien or Urlaub?
+English says "holidays" for both. German separates them.
+
+- {Ferien} belong to schools and universities. The word is always plural: {Die Ferien beginnen am Montag.}
+- {Urlaub} is the time an employee takes off work: {Ich habe im August zwei Wochen Urlaub.}
+
+A teacher has {Ferien}, a nurse takes {Urlaub}. When you travel, you can say {Ich fahre in den Urlaub}, whatever your job is.
+
+Before the break, pupils receive their {Zeugnis}, the report with their marks. What those marks mean is explained in [how the German school system works](tag:01-16). And if the names of the states are new to you, start with [the 16 German states](tag:01-04).
+
+quiz: Mia works in an office. Complete her sentence: {Im Juli habe ich zwei Wochen ___.}
+- [ ] {Ferien}
+- [x] {Urlaub}
+- [ ] {Schuljahr}
+! Employees take {Urlaub}. {Ferien} is the word for schools and universities, and {das Schuljahr} is the school year.
+=== de
+titel: Sommerferien: Warum nicht alle gleichzeitig frei haben
+seo: Sommerferien in Deutschland: Warum so viele Termine?
+meta: Hessen beginnt oft früh, Bayern immer spät: Lies, wie die Länder ihre Sommerferien planen und was der Unterschied zwischen Ferien und Urlaub ist.
+alt: Eine Lehrerin steht an der Tafel, ein Mann und eine Frau geben sich im Klassenzimmer die Hand
+---
+Im Jahr 2027 beginnen die Sommerferien in Hessen am 28. Juni. In Bayern beginnen sie erst am 2. August. Das sind fünf Wochen Unterschied. Warum ist das so?
+
+## Ein Plan für alle Länder
+Die Herbstferien oder die Osterferien plant jedes Bundesland allein. Die Sommerferien planen die 16 Länder zusammen, und zwar viele Jahre vorher.
+
+Wenn alle am gleichen Tag losfahren, gibt es lange Staus. Auch Ferienwohnungen sind dann schnell weg. Deshalb liegen die Termine zwischen dem 20. Juni und dem 15. September. Die Sommerferien sollen mindestens sechs Wochen dauern.
+
+## Fünf Gruppen
+Es gibt fünf Gruppen. Die meisten Länder wechseln: Manchmal beginnen sie früh, manchmal spät. Hier sind Termine für 2027:
+
+| Bundesland | erster Ferientag 2027 |
+| Hessen, Rheinland-Pfalz, Saarland | 28. Juni |
+| Berlin, Brandenburg, Hamburg | 1. Juli |
+| Nordrhein-Westfalen | 19. Juli |
+| Baden-Württemberg | 29. Juli |
+| Bayern | 2. August |
+
+> Die Termine für dein Bundesland findest du bei der Kultusministerkonferenz (kmk.org).
+
+## Der Süden kommt zuletzt
+Bayern und Baden-Württemberg wechseln nicht mit den anderen. Dort gibt es traditionell Pfingstferien im Mai oder Juni. Danach brauchen die Schulen noch genug Zeit für Unterricht und Prüfungen. Deshalb beginnt der Sommer dort später.
+
+## Ferien oder Urlaub?
+- Schüler und Studierende haben Ferien. Das Wort steht immer im Plural: Die Ferien beginnen am Montag.
+- Wer arbeitet, nimmt Urlaub: Ich habe im August zwei Wochen Urlaub.
+
+Vor den Ferien bekommen die Kinder ihr Zeugnis. Mehr darüber steht im Text über [das deutsche Schulsystem](tag:01-16). Die Namen aller Länder findest du im Text über [die 16 Bundesländer](tag:01-04).
+
+quiz: Mia arbeitet in einem Büro. Ergänze: Im Juli habe ich zwei Wochen ___.
+- [ ] Ferien
+- [x] Urlaub
+- [ ] Schuljahr
+! Wer arbeitet, nimmt Urlaub. „Ferien“ sagt man bei Schulen und Universitäten. Das Schuljahr ist die Zeit, in der man zur Schule geht.
+=== ar
+titel: لماذا لا تبدأ العطلة الصيفية في ألمانيا في يوم واحد؟
+seo: العطلة الصيفية في ألمانيا: لماذا تختلف مواعيدها؟
+meta: تبدأ العطلة الصيفية في هيسن قبل بافاريا بأسابيع. تعرّف على نظام التناوب بين الولايات الألمانية وعلى الفرق بين كلمتي Ferien وUrlaub.
+alt: معلمة تقف عند السبورة ورجل وامرأة يتصافحان في غرفة الصف
+---
+لك قريب في فرانكفورت وآخر في ميونيخ، ولا يستطيع أولادهما قضاء بداية الصيف معًا. ففي عام 2027 تبدأ العطلة في هيسن يوم 28 يونيو، وفي بافاريا يوم 2 أغسطس. خمسة أسابيع تفصل بينهما، ووراءها خطة متفق عليها.
+
+## ست عشرة ولاية وخطة واحدة
+تحدد كل ولاية وحدها عطلة الخريف وعطلة عيد الفصح. أما {die Sommerferien}، أي العطلة الصيفية، فتتفق الولايات على مواعيدها معًا قبل سنوات، والقائمة جاهزة حتى عام 2030.
+
+والسبب عملي: لو سافر الجميع في يوم واحد لازدحمت الطرق السريعة وصعب العثور على مسكن للعطلة. لذلك توزَّع المواعيد بين 20 يونيو و15 سبتمبر، على ألا تقل العطلة عن ستة أسابيع.
+
+## خمس مجموعات تتناوب
+قُسّمت الولايات إلى خمس مجموعات، ومعظمها يتبادل الأدوار: من يبدأ مبكرًا اليوم قد يبدأ متأخرًا بعد أعوام. وهذه أمثلة من مواعيد 2027:
+
+| الولاية | أول يوم عطلة في 2027 |
+| {Hessen, Rheinland-Pfalz, Saarland} | 28 يونيو |
+| {Berlin, Brandenburg, Hamburg} | 1 يوليو |
+| {Nordrhein-Westfalen} | 19 يوليو |
+| {Baden-Württemberg} | 29 يوليو |
+| {Bayern} | 2 أغسطس |
+
+> قبل أن تحجز رحلة، ابحث عن موعد ولايتك في موقع {Kultusministerkonferenz} (kmk.org)، فمواعيد العام الماضي لا تنفعك.
+
+## الجنوب في آخر القائمة دائمًا
+لا تشارك بافاريا وبادن-فورتمبرغ في هذا التناوب. ففيهما عطلة تقليدية في مايو أو يونيو اسمها {Pfingstferien}، حول عيد العنصرة. ولو بدأ الصيف بعدها مباشرة لما بقي وقت كافٍ للدروس والامتحانات.
+
+## Ferien أم Urlaub؟
+قد تقول بالعربية «أنا في إجازة» طالبًا كنت أو موظفًا. أما الألمانية فتفرّق:
+
+- {Ferien} للمدارس والجامعات، وهي كلمة لا تأتي إلا جمعًا: {Die Ferien beginnen am Montag.} تبدأ العطلة يوم الاثنين.
+- {Urlaub} للإجازة من العمل: {Ich habe im August zwei Wochen Urlaub.} عندي إجازة أسبوعين في أغسطس.
+
+وقبل العطلة يتسلم التلاميذ {das Zeugnis}، أي شهادة الدرجات. تجد شرح الدرجات وأنواع المدارس في [مقال النظام المدرسي](tag:01-16)، وأسماء الولايات وعواصمها في [مقال الولايات الست عشرة](tag:01-04).
+
+quiz: تعمل {Mia} في مكتب. أكمل جملتها: {Im Juli habe ich zwei Wochen ___.}
+- [ ] {Ferien}
+- [x] {Urlaub}
+- [ ] {Schuljahr}
+! الموظف يأخذ {Urlaub}. أما {Ferien} فللمدارس والجامعات، و{das Schuljahr} هو العام الدراسي.

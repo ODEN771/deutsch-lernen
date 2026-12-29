@@ -25,9 +25,9 @@ const { sprechtext } = await js('sprechtext.js');
 const { sprechplan, schluessel, VORAUSWAHL, KANDIDATEN_ALLE } = await js('sprechplan.js');
 
 const arg = process.argv.slice(2), opt = (n, d) => { const i = arg.indexOf('--' + n); return i < 0 ? d : arg[i + 1]; };
-const [klar, ziel] = arg.filter((a, i) => !a.startsWith('--') && !(arg[i - 1] || '').match(/^--(nur|raten|modell|teil|python)$/));
+const [klar, ziel] = arg.filter((a, i) => !a.startsWith('--') && !(arg[i - 1] || '').match(/^--(nur|raten|modell|teil|python|ohne|liste)$/));
 if (!klar || !ziel) { console.error('Aufruf: node audio-studio.mjs <inhalt-klar> <audio-klar> [--nur a1,grundlagen,pruefungen] [--raten 1,0.65] [--modell ORDNER] [--probe]'); process.exit(1); }
-const NUR = opt('nur', 'a1,grundlagen,pruefungen,einstufung,stolpersteine').split(','), RATEN = opt('raten', '1,0.65').split(',').map(Number);
+const NUR = opt('nur', 'a1,a2,b1,b2,c1,grundlagen,pruefungen,einstufung,stolpersteine').split(','), RATEN = opt('raten', '1,0.65').split(',').map(Number);
 const MODELL = opt('modell', path.join(os.homedir(), '.cache', 'deutsch-lernen-stimmen'));
 // Hörproben für das Profil (Stimmen anhören, auch ohne geladenes Modell)
 const PROBEN = { frau: 'Hallo! Schön, dass du da bist. Wie geht es dir heute?', mann: 'Hallo! Schön, dich kennenzulernen. Wie geht es dir?' };
@@ -49,7 +49,7 @@ async function datei(name, url) {
 let ort;
 try { ort = await import('onnxruntime-node'); } catch { console.error('Bitte zuerst installieren:  npm install onnxruntime-node'); process.exit(1); }
 const json = async (n, u) => JSON.parse(fs.readFileSync(await datei(n, u), 'utf8'));
-const sitz = async (n) => ort.InferenceSession.create(await datei(n, TEILE[n]));
+const sitz = async (n) => ort.InferenceSession.create(await datei(n, TEILE[n]), process.env.FAEDEN ? { intraOpNumThreads: +process.env.FAEDEN } : {});
 const kern = new Kern(ort, { cfg: await json('tts.json', TEILE['tts.json']), indexer: await json('unicode_indexer.json', TEILE['unicode_indexer.json']),
   dp: await sitz('duration_predictor.onnx'), enc: await sitz('text_encoder.onnx'), est: await sitz('vector_estimator.onnx'), voc: await sitz('vocoder.onnx') });
 const stile = new Map();
@@ -59,16 +59,21 @@ const stil = async (sid) => { if (!stile.has(sid)) stile.set(sid, kern.stil(awai
 const dateien = [];
 const sammle = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) sammle(p); else if (e.name.endsWith('.json')) dateien.push(p); } };
 sammle(klar);
+dateien.sort(); // a1 vor a2 …: kommt ein Satz mehrfach vor, zählt das niedrigste Niveau
+// --ohne DATEI: Liste (JSON) schon veröffentlichter Aufnahmen, die nicht noch einmal erzeugt werden
+const OHNE = new Set(opt('ohne') ? JSON.parse(fs.readFileSync(opt('ohne'), 'utf8')) : []);
 const plan = new Map();
 for (const p of dateien) {
   const rel = path.relative(klar, p).split(path.sep), bereich = rel.length > 1 ? rel[0] : rel[0].replace(/\.json$/, '');
   if (!NUR.includes(bereich) && !NUR.includes('alles')) continue;
-  for (const x of sprechplan(JSON.parse(fs.readFileSync(p, 'utf8')), VORAUSWAHL, RATEN)) plan.set(`${x.sid}|${x.marke}|${x.text}`, x);
+  for (const x of sprechplan(JSON.parse(fs.readFileSync(p, 'utf8')), VORAUSWAHL, RATEN)) { const k = `${x.sid}|${x.marke}|${x.text}`; if (!plan.has(k)) plan.set(k, x); }
 }
 for (const g of ['frau', 'mann']) for (const sid of KANDIDATEN_ALLE[g]) plan.set(`${sid}|probe`, { text: PROBEN[g], sid, marke: '1.00', rate: 1, langsam: false });
 const liste = [...plan.values()];
 const zeichen = liste.reduce((a, x) => a + x.text.length, 0);
 console.log(`${liste.length} Aufnahmen geplant (${zeichen} Zeichen, ca. ${Math.round(zeichen / 12 / 60)} Minuten Ton) aus: ${NUR.join(', ')}`);
+// --liste DATEI: Plan als JSON (für Berichte und die nachträgliche Hörprüfung)
+if (opt('liste')) { for (const x of liste) x.k = await schluessel(x.text, x.sid, x.marke); fs.writeFileSync(opt('liste'), JSON.stringify(liste)); }
 if (arg.includes('--probe')) process.exit(0);
 
 // ---- Erzeugen und als MP3 speichern ----
@@ -100,7 +105,7 @@ let neu = 0, da = 0, sek = 0; const t0 = Date.now();
 for (const [i, x] of liste.entries()) {
   if (i % teilVon !== teilNr - 1) continue;
   const k = await schluessel(x.text, x.sid, x.marke), p = path.join(ziel, k.slice(0, 2), k + '.mp3');
-  if (fs.existsSync(p)) { da++; continue; }
+  if (OHNE.has(k) || (fs.existsSync(p) && fs.statSync(p).size > 0)) { da++; continue; }
   fs.mkdirSync(path.dirname(p), { recursive: true });
   const pcm = await sprich(kern, x.text, await stil(x.sid), { rate: x.rate, langsam: x.langsam, stimme: x.sid, pruefer, beiMangel: (satz, f) => mangel.push(`${x.sid} ${x.marke} (${f}): ${satz}`) });
   await mp3(pcm, kern.sr, p); neu++; sek += pcm.length / kern.sr;

@@ -1,0 +1,144 @@
+tag: 05-29
+stufe: A2
+slug_de: nationalparks-in-deutschland
+links: a2, reading, vocabulary
+siehe: 04-22, 04-08, 03-07
+vokabeln:
+- der Nationalpark, -s | national park | حديقة وطنية
+- der Gipfel, - | summit | قمة
+- der Weg, -e | path | طريق، درب
+- wandern, wandert, ist gewandert | to hike | يتنزه سيرًا على الأقدام
+- die Küste, -n | coast | ساحل
+- schützen, schützt, hat geschützt | to protect | يحمي
+- das Zelt, -e | tent | خيمة
+- die Leine, -n | lead, leash | مقود (الكلب)
+=== en
+titel: German national parks: mudflats, chalk cliffs and Alps
+seo: National parks in Germany: where to go and the rules
+meta: Germany has 16 national parks (as of 2026). Get to know six of them, from the Wadden Sea to the Alps, and read the signs about paths, dogs and tents.
+alt: A hiker stands on a summit above misty mountains
+---
+An old spruce falls across the slope, and nobody clears it away. Years later, young trees grow out of the dead wood. In a national park this is not neglect. It is the plan: on most of the area, nature should follow its own course as far as possible.
+
+## Sixteen parks, one idea
+Germany has 16 national parks (as of 2026). Together they cover about 0.6 percent of the country's land area; the large stretches of sea and mudflats are not counted in this figure. The first one, {der Nationalpark Bayerischer Wald}, was founded in 1970. The youngest, {Hunsrück-Hochwald}, followed in 2015. Here are six to begin with:
+
+| Park | What you find there |
+| {Schleswig-Holsteinisches Wattenmeer} | the largest: sea, islands and mudflats |
+| {Jasmund} on Rügen | the smallest: white chalk cliffs and beech forest |
+| {Harz} | forest, bogs and the Brocken, 1,141 metres high |
+| {Sächsische Schweiz} | sandstone rocks above the Elbe |
+| {Bayerischer Wald} | wild forest on the Czech border |
+| {Berchtesgaden} | the only German national park in the Alps |
+
+Do not walk far out onto the mudflats alone. The tide comes back quickly, so go with a guide.
+
+## Can I put up a tent?
+As a rule, no. Camping in the wild is generally not allowed in national parks, and staying overnight without a tent is usually forbidden too. Each park has its own rules, and a few offer exceptions. The Bavarian Forest, for example, has a small number of official pitches, and you must register for the tent places there. In Saxon Switzerland, climbers may sleep under certain rocks, but only at approved spots and not all year round.
+
+Check the park's website before you travel. A campsite outside the boundary is the easy solution: {Wo ist der nächste Campingplatz?}
+
+## Read the signs
+- {Bitte bleiben Sie auf den Wegen.} Please stay on the paths.
+- {Hunde an die Leine!} Dogs on a lead!
+- {Kein offenes Feuer!} No open fires!
+- {Betreten verboten.} No entry.
+
+> German has two plurals for the word: {die Nationalparks} and {die Nationalparke}. You hear the first in everyday speech, and you often read the second in official texts.
+
+## Three sentences from the top
+{Ich stehe auf dem Gipfel. Unter mir ist Nebel. Die Aussicht ist wunderschön.} Describe your own photo in the same way: where you are, what you see, how you like it.
+
+Why forests mean so much to many people here is a story of its own, told in [Germans and the forest](tag:04-22). And if you prefer cherry cake with your view, read about the [Black Forest](tag:04-08), which has a national park as well.
+
+quiz: You read {Hunde an die Leine!} What does the sign want?
+- [ ] Dogs are not allowed here.
+- [x] Dogs must be kept on a lead.
+- [ ] Dogs may run free here.
+! {Die Leine} is the lead. Dogs may come along, but not run free. A ban would read {Hunde verboten}.
+=== de
+titel: Nationalparks in Deutschland: vom Meer bis zu den Alpen
+seo: Nationalparks in Deutschland: Orte und Regeln
+meta: In Deutschland gibt es 16 Nationalparks (Stand 2026). Lies, wo sie liegen, was du dort siehst und warum du meistens nicht zelten darfst.
+alt: Ein Wanderer steht auf einem Gipfel über Bergen im Nebel
+---
+Ein alter Baum fällt um, und niemand räumt ihn weg. Im Nationalpark ist das richtig so. Hier soll die Natur möglichst allein arbeiten.
+
+## 16 Nationalparks
+In Deutschland gibt es 16 Nationalparks (Stand 2026). Der erste ist der Nationalpark Bayerischer Wald. Es gibt ihn seit 1970. Der jüngste heißt Hunsrück-Hochwald. Er kam 2015 dazu. Hier sind sechs Beispiele:
+
+| Nationalpark | Das siehst du dort |
+| Schleswig-Holsteinisches Wattenmeer | Meer, Inseln und Watt |
+| Jasmund auf Rügen | weiße Felsen aus Kreide |
+| Harz | Wald, Moore und den Berg Brocken |
+| Sächsische Schweiz | hohe Felsen an der Elbe |
+| Bayerischer Wald | viel wilden Wald |
+| Berchtesgaden | hohe Berge in den Alpen |
+
+Das Schleswig-Holsteinische Wattenmeer ist der größte Nationalpark, Jasmund ist der kleinste.
+
+Geh im Watt nicht allein weit hinaus. Das Wasser kommt schnell zurück. Mach lieber eine Tour mit einer Führung.
+
+## Darf ich zelten?
+Meistens nicht. Wildes Zelten ist in Nationalparks grundsätzlich verboten. Jeder Park hat eigene Regeln, und es gibt wenige Ausnahmen. Lies vor der Reise die Internetseite des Parks. Oder such einen Campingplatz in der Nähe.
+
+## Schilder verstehen
+- Bitte bleiben Sie auf den Wegen.
+- Hunde an die Leine!
+- Kein offenes Feuer!
+- Betreten verboten.
+
+> Es gibt zwei Pluralformen: die Nationalparks und die Nationalparke. Beide sind richtig.
+
+## Auf dem Gipfel
+So kannst du ein Foto beschreiben: Ich stehe auf dem Gipfel. Unter mir ist Nebel. Die Aussicht ist wunderschön. Mehr über Wald und Wandern liest du im Artikel über [die Deutschen und den Wald](tag:04-22). Auch im [Schwarzwald](tag:04-08) gibt es einen Nationalpark.
+
+quiz: Auf dem Schild steht: „Hunde an die Leine!“ Was bedeutet das?
+- [ ] Hunde dürfen hier nicht sein.
+- [x] Hunde müssen an der Leine bleiben.
+- [ ] Hunde dürfen hier frei laufen.
+! Der Hund darf mitkommen, aber er darf nicht frei laufen. Bei einem Verbot steht dort: „Hunde verboten“.
+=== ar
+titel: الحدائق الوطنية في ألمانيا: من بحر الشمال إلى الألب
+seo: الحدائق الوطنية في ألمانيا: أماكن وقواعد الزيارة
+meta: في ألمانيا 16 حديقة وطنية حتى عام 2026. تعرّف على ست منها، وعلى قاعدة التخييم، وعلى معنى اللافتات الألمانية قبل أن تبدأ نزهتك.
+alt: متنزه يقف على قمة فوق جبال يغطيها الضباب
+---
+لا تتوقع حديقة فيها أزهار ومقاعد. {Der Nationalpark} مساحة واسعة من غابة أو جبل أو بحر، تُترك الطبيعة في معظمها لتسير وحدها قدر الإمكان. وإذا سقطت شجرة عجوز فقد تبقى في مكانها، لأن الحشرات والفطريات والأشجار الجديدة تعيش عليها.
+
+## ست عشرة حديقة
+في ألمانيا 16 حديقة وطنية (حتى عام 2026)، وتغطي معًا نحو 0.6 في المئة من مساحة اليابسة، من دون حساب مساحات البحر. أقدمها {Bayerischer Wald} التي تأسست عام 1970، وأحدثها {Hunsrück-Hochwald} منذ عام 2015. وهذه ست وجهات للبداية:
+
+| الحديقة | ماذا ترى فيها؟ |
+| {Schleswig-Holsteinisches Wattenmeer} | الأكبر: بحر وجزر وسهول طينية |
+| {Jasmund} في جزيرة روغن | الأصغر: منحدرات طباشيرية بيضاء وغابة زان |
+| {Harz} | غابات وجبل {Brocken} بارتفاع 1141 مترًا |
+| {Sächsische Schweiz} | صخور رملية فوق نهر الإلبه |
+| {Bayerischer Wald} | غابة برية على الحدود التشيكية |
+| {Berchtesgaden} | الحديقة الوطنية الألمانية الوحيدة في جبال الألب |
+
+{Das Watt} هو قاع البحر الذي ينكشف عند الجزر فيمشي الناس عليه. لا تبتعد فيه وحدك، فالماء يعود بسرعة، والأفضل أن ترافق مرشدًا.
+
+## هل يجوز نصب خيمة؟
+الأصل أن الجواب لا. التخييم الحر ممنوع عمومًا في الحدائق الوطنية، وكذلك المبيت في العراء في الغالب. ولكل حديقة قواعدها واستثناءاتها القليلة: ففي {Bayerischer Wald} مثلًا عدد محدود من الأماكن الرسمية للخيام مع تسجيل مسبق. لذلك راجع موقع الحديقة قبل السفر، أو اسأل عن مخيم خارج حدودها: {Wo ist der nächste Campingplatz?}
+
+## اقرأ اللافتات
+- {Bitte bleiben Sie auf den Wegen.} يُرجى البقاء على الدروب.
+- {Hunde an die Leine!} الكلاب بالمقود!
+- {Kein offenes Feuer!} ممنوع إشعال النار!
+- {Betreten verboten.} ممنوع الدخول.
+
+لاحظ أن لغة اللافتات تحذف الأفعال كثيرًا، فتكفي كلمتان لتفهم الأمر أو المنع.
+
+> للكلمة جمعان صحيحان: {die Nationalparks} في الكلام اليومي، و{die Nationalparke} في النصوص الرسمية غالبًا.
+
+## ثلاث جمل من القمة
+{Ich stehe auf dem Gipfel. Unter mir ist Nebel. Die Aussicht ist wunderschön.} أقف على القمة، وتحتي ضباب، والمنظر رائع. صف صورة من نزهتك بالطريقة نفسها: أين أنت، وماذا ترى، وما رأيك؟
+
+ولمعرفة سر حب كثيرين هنا للغابة اقرأ [الألمان والغابة](tag:04-22). وفي [الغابة السوداء](tag:04-08) حديقة وطنية أيضًا.
+
+quiz: قرأت على لافتة: {Hunde an die Leine!} ما المطلوب؟
+- [ ] الكلاب ممنوعة هنا.
+- [x] يجب إبقاء الكلاب مربوطة بالمقود.
+- [ ] يمكن للكلاب أن تركض بحرية هنا.
+! {Die Leine} هي المقود. الكلب مسموح به لكن لا يُترك حرًا. ولو كان ممنوعًا لكُتب {Hunde verboten}.

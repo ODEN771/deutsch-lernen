@@ -1,0 +1,138 @@
+tag: 10-09
+stufe: B1
+slug_de: deutsch-lernen-mit-filmen
+links: listening, b1, speaking
+siehe: 03-18, 10-08, 02-10
+vokabeln:
+- der Film, -e | film | فيلم
+- die Szene, -n | scene | مشهد
+- die Handlung, -en | plot | الأحداث، الحبكة
+- der Schauspieler, - / die Schauspielerin, -nen | actor / actress | الممثل / الممثلة
+- der Untertitel, - | subtitle | الترجمة المكتوبة على الشاشة
+- synchronisieren, synchronisiert, hat synchronisiert | to dub | يدبلج
+- spannend | exciting, gripping | مشوّق
+=== en
+titel: How to learn German with films without studying all evening
+seo: Learn German with films: a simple method that works
+meta: Watch German films and really learn from them: choose the right film, prepare ten minutes, use audio description and talk about the plot afterwards.
+alt: Three friends hold cinema tickets in front of a brightly lit cinema with a red carpet at night
+---
+If you stop a film every thirty seconds to look up a word, you will soon stop watching films. So divide the work: ten minutes before, one scene during, ten minutes after. The rest of the evening is just a film.
+
+## Before: know the story
+Read a short summary in German and find out the names of the main characters. Then you can give your attention to the language.
+
+Everyday stories with a lot of conversation are easier than historical films or fast comedies. A film you have already seen in your own language is a very good first choice, even in the German dubbed version. Dubbed voices are recorded in a studio and are often clearer than original sound.
+
+## Four well-known German films
+- {Lola rennt} (1998): Lola has twenty minutes to find 100,000 marks. Short dialogues, repeated situations.
+- {Good Bye, Lenin!} (2003): a son hides the end of the GDR from his ill mother.
+- {Das Leben der Anderen} (2006): a Stasi officer spies on a writer in East Berlin. It won the Oscar for best foreign-language film.
+- {Almanya – Willkommen in Deutschland} (2011): a comedy about three generations of a Turkish-German family.
+
+## During: one scene, one task
+Watch normally. Mark the time of one scene that you like and return to it later. The question of which subtitles to use is answered in our article on [German subtitles](tag:03-18).
+
+Here is a less familiar tool: {die Audiodeskription}. It is made for blind and partially sighted people. In the pauses between the dialogues, a voice describes what can be seen, for example {Sie öffnet langsam die Tür.} For you this means short, clear sentences in the present tense while you see the action. Public television often offers it as {Hörfassung}.
+
+## After: talk about it
+Answer four questions aloud or in writing:
+
+1. {Worum geht es in dem Film?} What is it about?
+2. {Wer ist die Hauptfigur?} Who is the main character?
+3. {Welche Szene hat dir am besten gefallen?} Which scene did you like best?
+4. {Würdest du den Film empfehlen?} Would you recommend it?
+
+Useful openings: {In dem Film geht es um … Die Hauptrolle spielt … Am Ende …} Tell the plot in the present tense. That is normal in German and also easier.
+
+> At the cinema, look at the letters after the title. {OV} is the original version, {OmU} is the original with subtitles. Without such a note, a foreign film is usually dubbed into German.
+
+If you like crime stories, try the [Sunday series Tatort](tag:10-08) next. For fast speech, use the [tactics for real conversations](tag:02-10).
+
+quiz: The cinema shows a French film as {OmU}. What do you get?
+- [ ] French actors, but German voices
+- [x] French sound and subtitles
+- [ ] French sound without subtitles
+! {OmU} stands for {Original mit Untertiteln}. German voices would be the dubbed version, {die Synchronfassung}. {OV} alone does not promise subtitles.
+=== de
+titel: Deutsch lernen mit Filmen: vorher, dabei und danach
+seo: Deutsch lernen mit Filmen: So klappt es
+meta: Welcher Film passt zu dir, was machst du vorher und worüber sprichst du danach? Eine einfache Methode für B1 mit vier bekannten deutschen Filmen.
+alt: Drei Freunde stehen am Abend mit Karten vor einem beleuchteten Kino mit rotem Teppich
+---
+Wer den Film jede halbe Minute stoppt, hat bald keine Lust mehr. Arbeite deshalb nur ein bisschen: zehn Minuten vorher und zehn Minuten danach. Dazwischen darfst du den Film genießen.
+
+## Vorher
+Lies eine kurze Zusammenfassung auf Deutsch. So kennst du die Personen und die Handlung. Leicht sind Filme mit vielen Gesprächen aus dem Alltag. Gut ist auch ein Film, den du schon in deiner Sprache gesehen hast.
+
+## Vier bekannte Filme
+- „Lola rennt“ (1998): Lola hat zwanzig Minuten Zeit und braucht 100.000 Mark.
+- „Good Bye, Lenin!“ (2003): Ein Sohn erzählt seiner kranken Mutter nicht, dass die DDR am Ende ist.
+- „Das Leben der Anderen“ (2006): Ein Stasi-Offizier überwacht einen Schriftsteller. Der Film hat einen Oscar gewonnen.
+- „Almanya – Willkommen in Deutschland“ (2011): eine Komödie über eine deutsch-türkische Familie.
+
+## Während des Films
+Schau den Film ganz normal. Merk dir nur eine Szene, die dir gefällt. Diese Szene siehst du dir später noch einmal an. Welche Untertitel dir helfen, liest du im Text über [Untertitel](tag:03-18).
+
+Kennst du die Hörfassung? Sie ist für blinde und sehbehinderte Menschen gemacht. Eine Stimme beschreibt in den Pausen, was man sieht: „Sie öffnet langsam die Tür.“ Solche kurzen Sätze sind auch für dich eine gute Übung.
+
+## Danach
+Beantworte diese Fragen laut oder schriftlich:
+
+1. Worum geht es in dem Film?
+2. Wer ist die Hauptfigur?
+3. Welche Szene hat dir am besten gefallen?
+4. Würdest du den Film empfehlen?
+
+Erzähl die Handlung im Präsens. Das ist im Deutschen normal.
+
+> Im Kino steht manchmal „OmU“ hinter dem Titel. Das bedeutet: Original mit Untertiteln.
+
+Du magst Krimis? Dann probier am Sonntag den [Tatort](tag:10-08).
+
+quiz: Das Kino zeigt einen französischen Film als „OmU“. Was bekommst du?
+- [ ] französische Schauspieler mit deutschen Stimmen
+- [x] französischen Ton und Untertitel
+- [ ] französischen Ton ohne Untertitel
+! „OmU“ heißt „Original mit Untertiteln“. Mit deutschen Stimmen ist es die Synchronfassung.
+=== ar
+titel: كيف تتعلم الألمانية بالأفلام من دون أن تفسد السهرة؟
+seo: تعلم الألمانية بالأفلام: طريقة بسيطة وأفلام مقترحة
+meta: طريقة من ثلاث مراحل لتعلم الألمانية بالأفلام: قبل المشاهدة وأثناءها وبعدها، مع أربعة أفلام ألمانية معروفة وجمل جاهزة للحديث عن القصة.
+alt: ثلاثة أصدقاء يحملون تذاكر أمام دار سينما مضاءة ليلًا وسجادة حمراء
+---
+من يوقف الفيلم كل نصف دقيقة ليبحث عن كلمة سيكره الأفلام سريعًا. وزّع الجهد إذن: عشر دقائق قبل الفيلم، ومشهد واحد منه، وعشر دقائق بعده. وما تبقى للمتعة.
+
+## قبل الفيلم: اعرف القصة
+اقرأ ملخصًا قصيرًا بالألمانية وتعرّف إلى أسماء الشخصيات. لا بأس إن عرفت الأحداث، فأنت تريد أن توجه انتباهك إلى اللغة.
+
+ثم اختر بعناية. القصص اليومية الكثيرة الحوار أسهل من الأفلام التاريخية. ومن الخيارات الجيدة فيلم سبق أن شاهدته بالعربية أو مترجمًا إليها، حتى في نسخته المدبلجة إلى الألمانية، لأن أصوات الدبلجة تُسجَّل في الاستوديو وتكون واضحة غالبًا.
+
+## أربعة أفلام ألمانية معروفة
+- {Lola rennt} (1998): أمام لولا عشرون دقيقة لتجد 100 ألف مارك.
+- {Good Bye, Lenin!} (2003): ابن يخفي عن أمه المريضة نهاية ألمانيا الشرقية.
+- {Das Leben der Anderen} (2006): ضابط من {Stasi} يتنصت على كاتب في برلين الشرقية. نال الفيلم أوسكار أفضل فيلم بلغة أجنبية.
+- {Almanya – Willkommen in Deutschland} (2011): كوميديا عن ثلاثة أجيال من عائلة تركية ألمانية.
+
+## أثناء الفيلم: مشهد واحد فقط
+شاهد كالمعتاد، وسجّل وقت مشهد أعجبك لتعود إليه لاحقًا. أما أي ترجمة مكتوبة تختار فقد شرحناه في مقال [الترجمة على الشاشة](tag:03-18).
+
+وهناك وسيلة لا يعرفها كثيرون: {die Hörfassung}، وهي نسخة أُعدت للمكفوفين وضعاف البصر. يصف فيها صوت ما يظهر على الشاشة في الوقفات بين الحوارات، مثل: {Sie öffnet langsam die Tür.} تفتح الباب ببطء. إنها جمل قصيرة وواضحة في المضارع، وأنت ترى الحدث أمامك.
+
+## بعد الفيلم: تحدث عنه
+1. {Worum geht es in dem Film?} عمّ يتحدث الفيلم؟
+2. {Wer ist die Hauptfigur?} من الشخصية الرئيسية؟
+3. {Welche Szene hat dir am besten gefallen?} أي مشهد أعجبك أكثر؟
+4. {Würdest du den Film empfehlen?} هل تنصح به؟
+
+ابدأ بعبارة {In dem Film geht es um …} واروِ الأحداث بصيغة {Präsens}، فهذا هو المألوف في الألمانية، وهو أسهل عليك أيضًا.
+
+> قد تجد في برنامج السينما {OmU} بعد العنوان، أي النسخة الأصلية مع ترجمة مكتوبة. وإن لم يُذكر شيء فالفيلم الأجنبي مدبلج في الغالب.
+
+وإذا كنت تحب القصص البوليسية فجرّب [سلسلة Tatort](tag:10-08)، ولفهم الكلام السريع اقرأ [نصائح المحادثات الحقيقية](tag:02-10).
+
+quiz: تعرض السينما فيلمًا فرنسيًا مع إشارة {OmU}. ماذا ستجد؟
+- [ ] ممثلين فرنسيين بأصوات ألمانية
+- [x] صوتًا فرنسيًا وترجمة مكتوبة
+- [ ] صوتًا فرنسيًا بلا ترجمة
+! {OmU} اختصار {Original mit Untertiteln}. أما الأصوات الألمانية فهي النسخة المدبلجة {die Synchronfassung}.

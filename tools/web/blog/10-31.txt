@@ -1,0 +1,142 @@
+tag: 10-31
+stufe: B1
+slug_de: reformationstag-und-halloween
+links: reading, vocabulary, b1
+siehe: 11-01, 11-06, 10-13
+vokabeln:
+- der Reformationstag (Singular) | Reformation Day | يوم الإصلاح الديني
+- der Feiertag, -e | public holiday | عطلة رسمية
+- die These, -n | thesis | أطروحة
+- der Kürbis, -se | pumpkin | يقطين
+- sich verkleiden, verkleidet sich, hat sich verkleidet | to dress up | يتنكّر
+- klingeln, klingelt, hat geklingelt | to ring (the bell) | يقرع الجرس
+- evangelisch | Protestant | بروتستانتي
+- die Süßigkeit, -en | sweet, candy | حلوى
+=== en
+titel: 31 October in Germany: Reformation Day and Halloween
+seo: 31 October in Germany: Reformation Day or Halloween?
+meta: What happened in 1517, which nine German states have a day off on 31 October, how Halloween came to Germany and what to say to children at your door.
+alt: A narrow cobbled lane between old half-timbered houses at dusk, with a lit shop window
+---
+On the evening of 31 October, a church service and a group of small ghosts may share the same street. The two events have nothing to do with each other except the date. One goes back to a letter from the year 1517, the other became popular in Germany only in the 1990s.
+
+## A letter from Wittenberg
+On 31 October 1517 the monk and professor Martin Luther sent a text with 95 theses to Archbishop Albrecht. He criticised the trade in {Ablassbriefe}, letters of indulgence: people paid money and hoped for less punishment for their sins. The text was soon printed and spread quickly. It is seen as the start of the {Reformation}, which led to the Protestant churches.
+
+Did Luther really nail the paper to the church door in Wittenberg? The scene is famous, but historians disagree about whether it happened. In German you can leave the question open: {Luther soll die Thesen an die Tür geschlagen haben.} {Soll} means here "is said to".
+
+## A day off in nine states
+{Der Reformationstag} is a public holiday in the five eastern states of Brandenburg, Mecklenburg-Vorpommern, Saxony, Saxony-Anhalt and Thuringia, and in four northern ones: Bremen, Hamburg, Lower Saxony and Schleswig-Holstein (as of 2026). Most shops are closed there.
+
+In the rest of the country, including Berlin, it is an ordinary day. Five states have the next day off instead: [All Saints' Day](tag:11-01).
+
+## How the pumpkins came
+The name {Halloween} comes from "All Hallows' Eve", the evening before All Saints' Day. Emigrants from Ireland and Scotland took their customs to America in the 19th century. In Germany the festival spread from the early 1990s. According to the German knowledge site Planet Wissen, costume and sweet makers helped: Carnival was cancelled in 1991 because of the Gulf War, and they had to sell their goods.
+
+Today some children go from door to door and some adults have parties. Others do not take part at all, for religious reasons or because they do not like it. Both are normal.
+
+| German | English |
+| {einen Kürbis aushöhlen} | to hollow out a pumpkin |
+| {sich als Hexe verkleiden} | to dress up as a witch |
+| {gruselig} | spooky |
+
+## When the doorbell rings
+The children shout {Süßes oder Saures!}, literally "something sweet or something sour". You can answer:
+
+- {Oh, seid ihr gruselig! Nehmt euch etwas.} Oh, you're scary! Take something.
+- {Tut mir leid, ich habe leider nichts da.} Sorry, I have nothing here.
+
+> You do not have to open the door. If you do not want visitors, a small note is enough: {Bitte nicht klingeln.}
+
+Why holidays depend on the state at all is the subject of [another article](tag:11-06).
+
+quiz: In which state is 31 October a public holiday?
+- [ ] {in Bayern}
+- [x] {in Sachsen}
+- [ ] {in Berlin}
+! Saxony is one of nine states with a holiday on Reformation Day. In Bavaria the free day is 1 November, and in Berlin both days are normal days.
+=== de
+titel: Der 31. Oktober: Reformationstag und Halloween
+seo: Reformationstag und Halloween am 31. Oktober
+meta: Was geschah 1517 in Wittenberg, in welchen neun Bundesländern ist der 31. Oktober frei und was sagst du, wenn Kinder an Halloween klingeln?
+alt: Eine enge Gasse mit Kopfsteinpflaster zwischen alten Fachwerkhäusern am Abend, ein Schaufenster ist beleuchtet
+---
+Am 31. Oktober treffen zwei sehr verschiedene Tage zusammen. Evangelische Christen erinnern an Martin Luther, und viele Kinder verkleiden sich als Hexen und Gespenster.
+
+## Luther und seine Thesen
+Am 31. Oktober 1517 schickte der Mönch und Professor Martin Luther 95 Thesen an den Erzbischof Albrecht. Er kritisierte darin den Handel mit Ablassbriefen. Menschen kauften diese Briefe und hofften auf weniger Strafe für ihre Sünden. Der Text wurde schnell bekannt. Damit begann die Reformation, und später entstanden die evangelischen Kirchen.
+
+Luther soll die Thesen auch an die Tür der Schlosskirche in Wittenberg geschlagen haben. Ob das wirklich passiert ist, wissen wir nicht sicher.
+
+## Wo ist frei?
+Der Reformationstag ist in neun Bundesländern ein Feiertag (Stand 2026):
+
+- im Osten: Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt, Thüringen
+- im Norden: Bremen, Hamburg, Niedersachsen, Schleswig-Holstein
+
+In den anderen Ländern und auch in Berlin ist es ein normaler Tag. Fünf Länder haben dafür am nächsten Tag frei: an [Allerheiligen](tag:11-01).
+
+## Halloween in Deutschland
+Halloween kommt von „All Hallows' Eve“, dem Abend vor Allerheiligen. Auswanderer aus Irland und Schottland brachten den Brauch im 19. Jahrhundert nach Amerika. In Deutschland wurde er erst in den 1990er-Jahren bekannt. Heute höhlen manche Familien Kürbisse aus, andere feiern nicht. Beides ist normal.
+
+## Es klingelt
+Kinder rufen an der Tür: „Süßes oder Saures!“ Du kannst antworten:
+
+- Oh, seid ihr gruselig! Nehmt euch etwas.
+- Tut mir leid, ich habe leider nichts da.
+
+> Du möchtest keinen Besuch? Dann reicht ein Zettel: „Bitte nicht klingeln.“
+
+Warum nicht alle Länder die gleichen Feiertage haben, steht [in diesem Artikel](tag:11-06).
+
+quiz: In welchem Bundesland ist der 31. Oktober ein Feiertag?
+- [ ] in Bayern
+- [x] in Sachsen
+- [ ] in Berlin
+! Sachsen ist eines von neun Ländern mit diesem Feiertag. Bayern hat am 1. November frei, Berlin an keinem der beiden Tage.
+=== ar
+titel: 31 أكتوبر في ألمانيا: يوم الإصلاح الديني وهالوين
+seo: 31 أكتوبر في ألمانيا: يوم الإصلاح الديني وهالوين
+meta: ماذا حدث في فيتنبرغ عام 1517؟ وفي أي تسع ولايات يكون 31 أكتوبر عطلة؟ وكيف وصل هالوين إلى ألمانيا، وماذا تقول إذا قرع الأطفال بابك؟
+alt: زقاق ضيق مرصوف بالحجارة بين بيوت قديمة نصف خشبية عند الغسق وواجهة متجر مضاءة
+---
+قد تذهب في 31 أكتوبر إلى عملك كالمعتاد، بينما يستريح صديقك في هامبورغ. وقد يقرع بابك مساءً أطفال متنكرون. مناسبتان مختلفتان تمامًا لا يجمعهما إلا التاريخ: يوم الإصلاح الديني {der Reformationstag}، وهالوين.
+
+## رسالة من فيتنبرغ
+في 31 أكتوبر 1517 أرسل الراهب والأستاذ الجامعي مارتن لوثر إلى رئيس الأساقفة ألبرشت نصًا فيه 95 أطروحة. انتقد فيه تجارة صكوك الغفران {Ablassbriefe}، التي كان الناس يشترونها أملًا في تخفيف العقاب عن ذنوبهم. انتشر النص سريعًا، ويُعد بداية حركة الإصلاح الديني التي نشأت عنها الكنائس البروتستانتية.
+
+وهل علّق لوثر أطروحاته حقًا على باب كنيسة القصر؟ المشهد مشهور، لكن المؤرخين مختلفون في وقوعه. وللألمانية صيغة تناسب هذا الشك: {Luther soll die Thesen an die Tür geschlagen haben.} ومعنى {soll} هنا «يُقال إنه».
+
+## عطلة في تسع ولايات
+هذا اليوم عطلة رسمية (حتى عام 2026) في:
+
+- الشرق: براندنبورغ ومكلنبورغ-فوربومرن وساكسونيا وساكسونيا-أنهالت وتورينغن
+- الشمال: بريمن وهامبورغ وساكسونيا السفلى وشليسفيغ-هولشتاين
+
+تُغلق هناك معظم المتاجر، فاشترِ حاجاتك قبلها بيوم. أما في بقية الولايات، ومنها برلين، فهو يوم عادي. وفي خمس ولايات تكون العطلة في اليوم التالي: [عيد جميع القديسين](tag:11-01).
+
+## كيف وصل هالوين؟
+الاسم مأخوذ من {All Hallows' Eve}، أي ليلة عيد جميع القديسين. حمل المهاجرون من أيرلندا واسكتلندا عاداتهم إلى أمريكا في القرن التاسع عشر. أما في ألمانيا فانتشر الاحتفال منذ مطلع التسعينيات. ويذكر موقع Planet Wissen الألماني أن منتجي الأزياء والحلوى روّجوا له بعد إلغاء الكرنفال عام 1991 بسبب حرب الخليج.
+
+يحتفل به اليوم بعض الناس، ولا يشارك فيه آخرون لأسباب دينية أو لأنه لا يعجبهم. والأمران مألوفان.
+
+| بالألمانية | المعنى |
+| {einen Kürbis aushöhlen} | يفرغ يقطينة من داخلها |
+| {sich als Hexe verkleiden} | يتنكر بزي ساحرة |
+| {gruselig} | مخيف |
+
+## إذا قرع الأطفال الباب
+سينادون: {Süßes oder Saures!} وترجمتها الحرفية «حلو أو حامض». يمكنك أن تجيب:
+
+- {Oh, seid ihr gruselig! Nehmt euch etwas.} كم أنتم مخيفون! خذوا شيئًا.
+- {Tut mir leid, ich habe leider nichts da.} آسف، ليس عندي شيء.
+
+> لست مضطرًا إلى فتح الباب. تكفي ورقة صغيرة: {Bitte nicht klingeln.} الرجاء عدم قرع الجرس.
+
+ولماذا تختلف العطل بين ولاية وأخرى أصلًا؟ الجواب في [هذا المقال عن العطل الرسمية](tag:11-06).
+
+quiz: في أي ولاية يكون 31 أكتوبر عطلة رسمية؟
+- [ ] {in Bayern}
+- [x] {in Sachsen}
+- [ ] {in Berlin}
+! ساكسونيا إحدى تسع ولايات تعطّل في يوم الإصلاح الديني. وعطلة بافاريا في 1 نوفمبر، أما برلين فلا عطلة فيها في اليومين.

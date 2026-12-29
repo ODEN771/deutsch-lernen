@@ -1,0 +1,63 @@
+name: Examen Goethe
+adresse: examen-goethe-a1-a2-b1
+links: a1, b1, ausbildung, courses
+=== fr
+titel: Examen Goethe A1, A2 et B1 : épreuves, durée, points
+seo: Examen Goethe A1, A2, B1 : épreuves et préparation
+meta: Toutes les épreuves du Goethe-Zertifikat A1, A2 et B1 en tableaux : durée, tâches, points pour réussir, avec des conseils et deux questions d’entraînement.
+alt: Un homme avec un café se tient sur les marches d’un bâtiment historique
+---
+Pour réussir le Goethe-Zertifikat A1 ou A2, il faut 60 points sur 100. Au niveau B1, il y a quatre modules, et il faut 60 points sur 100 dans chacun. Les tableaux ont été vérifiés en décembre 2026.
+
+## Goethe-Zertifikat A1 : Start Deutsch 1
+| Épreuve | Durée | Tâches |
+| Écouter | 20 min | conversations, annonces, messages téléphoniques |
+| Lire | 25 min | messages courts, petites annonces, panneaux |
+| Écrire | 20 min | un formulaire, un message d’environ 30 mots |
+| Parler | 15 min | te présenter, poser des questions, faire une demande |
+
+L’oral se passe en groupe, jusqu’à quatre personnes, sans temps de préparation.
+
+## Goethe-Zertifikat A2
+| Épreuve | Durée | Tâches |
+| Lire | 30 min | article, panneau d’information, e-mail, annonces |
+| Écouter | 30 min | radio, dialogues courts, interview |
+| Écrire | 30 min | un message personnel, un e-mail semi-formel |
+| Parler | 15 min | questions, parler de toi, organiser quelque chose à deux |
+
+Il faut au moins 45 points dans les trois épreuves écrites et au moins 15 à l’oral.
+
+## Goethe-Zertifikat B1
+| Module | Durée | Tâches |
+| Lire | 65 min | blog, presse, annonces, opinions, règlement |
+| Écouter | 40 min | textes courts, exposé, conversation, débat |
+| Écrire | 60 min | e-mail personnel, avis sur un forum, message formel |
+| Parler | 15 min | planifier à deux, présenter un thème, réagir |
+
+Tu peux passer les modules ensemble ou séparément. Il n’y a pas de note globale.
+
+## Conseils pour les francophones
+- **Écrire :** après {Sehr geehrte Damen und Herren,} continue avec une minuscule. Tous les noms prennent une majuscule.
+- **Parler :** prononce les lettres finales et le {h}. {Haus} sans {h} est difficile à comprendre.
+- **Écouter :** entraîne-toi aux nombres à deux chiffres, car l’unité vient d’abord.
+- **Lire :** lis la question avant le texte. Méfie-toi des mots qui ressemblent au français.
+
+> Tu n’as pas compris à l’oral ? Demande : {Können Sie das bitte wiederholen?} C’est normal et poli.
+
+quiz: Sur la porte d’un magasin : {Heute ab 13 Uhr geschlossen.} Qu’est-ce qui est vrai ?
+- [ ] Le magasin ouvre à 13 h.
+- [x] Tu peux y faire tes achats le matin.
+- [ ] Le magasin est fermé toute la journée.
+! {ab 13 Uhr} signifie « à partir de 13 h ». Avant, le magasin est ouvert.
+
+quiz: Tu écris à ton propriétaire, {Herr Wagner}. Comment commences-tu ?
+- [ ] {Lieber Wagner,}
+- [x] {Sehr geehrter Herr Wagner,}
+- [ ] {Hallo du,}
+! {Sehr geehrter Herr …} est la formule polie pour un homme, {Sehr geehrte Frau …} pour une femme.
+
+## Où passer l’examen au Maghreb ?
+Au Maroc, l’institut examine à Rabat et à Casablanca, en Algérie à Alger et en Tunisie à Tunis. Les détails et les tarifs que nous avons trouvés sont sur les pages [Maroc](page:morocco), [Algérie](page:algeria) et [Tunisie](page:tunisia).
+
+## T’entraîner ici
+Premium contient trois séries au format Goethe pour A1, A2 et B1, mais rien pour B2, C1 ou C2. Deutsch Step by Step est une plateforme indépendante, sans lien avec le Goethe-Institut. Nos exercices ne sont pas des sujets officiels. Pour la langue elle-même, commence par le [cours A1](page:a1).

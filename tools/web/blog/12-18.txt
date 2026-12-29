@@ -1,0 +1,150 @@
+tag: 12-18
+stufe: B1
+slug_de: unregelmaessige-verben-nach-mustern
+links: grammar, b1, exercises
+siehe: 02-21, 08-03, 04-16
+vokabeln:
+- das Muster, - | pattern | نمط
+- unregelmäßig | irregular | غير منتظم، شاذ
+- der Vokal, -e | vowel | حرف صوتي (حركة)
+- steigen, stieg, ist gestiegen | to climb, to rise | يصعد، يرتفع
+- schneiden, schnitt, hat geschnitten | to cut | يقطع
+- gewinnen, gewann, hat gewonnen | to win | يفوز
+- schließen, schloss, hat geschlossen | to close | يغلق
+- tragen, trug, hat getragen | to carry, to wear | يحمل، يرتدي
+=== en
+titel: German irregular verbs in patterns
+seo: German irregular verbs: learn them by vowel pattern
+meta: Learn German irregular verbs in families instead of from A to Z: ei-ie-ie, i-a-u, e-a-o and others, with correct forms and the exceptions to know.
+alt: A hand pushes a yellow wooden block into a tower of coloured blocks
+---
+{Singen, sang, gesungen. Trinken, trank, getrunken. Finden, fand, gefunden.} Say these three verbs aloud and your ear finds the pattern before your head does. Alphabetical lists hide this music, so sort your verbs by sound.
+
+## Two families that start with ei
+Irregular verbs with {ei} mostly split into two groups. The long sound {ie} or the short sound {i} then stays in both past forms.
+
+| {ei – ie – ie} | {ei – i – i} |
+| {bleiben, blieb, ist geblieben} | {schneiden, schnitt, hat geschnitten} |
+| {schreiben, schrieb, hat geschrieben} | {beißen, biss, hat gebissen} |
+| {steigen, stieg, ist gestiegen} | {greifen, griff, hat gegriffen} |
+| {leihen, lieh, hat geliehen} | {reiten, ritt, ist geritten} |
+
+Notice the doubled consonants on the right: {schnitt, biss, griff, ritt}. They show that the vowel is short.
+
+## Families that go through a
+In these three groups the second form has an {a}. Only the last vowel differs.
+
+- **i – a – u:** {finden, fand, gefunden}; {singen, sang, gesungen}; {trinken, trank, getrunken}; {springen, sprang, ist gesprungen}
+- **i – a – o:** {beginnen, begann, begonnen}; {gewinnen, gewann, gewonnen}; {schwimmen, schwamm, ist geschwommen}
+- **e – a – o:** {sprechen, sprach, gesprochen}; {helfen, half, geholfen}; {nehmen, nahm, genommen}; {treffen, traf, getroffen}
+
+A tip for the first two: before {nn} or {mm} the last vowel is {o}, before {nd}, {ng} or {nk} it is {u}. This works for the verbs above and for most others of this type.
+
+## Three more groups
+
+- **e – a – e:** {geben, gab, gegeben}; {lesen, las, gelesen}; {sehen, sah, gesehen}; {essen, aß, gegessen}
+- **ie – o – o:** {fliegen, flog, ist geflogen}; {verlieren, verlor, verloren}; {schließen, schloss, geschlossen}
+- **a – u – a:** {fahren, fuhr, ist gefahren}; {tragen, trug, getragen}; {waschen, wusch, gewaschen}
+
+Where no helper verb is given in these lists, it is {hat}. How to choose between the two is explained in [haben or sein](tag:02-21).
+
+## What the patterns cannot do
+They help you remember, but they do not let you predict. {Zeigen} looks like {steigen} and is regular: {zeigte, gezeigt}. {Reisen} is regular too. And some of the most common verbs walk alone: {gehen, ging, ist gegangen}; {kommen, kam, ist gekommen}; {stehen, stand, gestanden}; {bringen, brachte, gebracht}.
+
+> Learn four verbs from one family per day and put some of them into one sentence: {Ich blieb zu Hause, schrieb eine E-Mail und lieh mir ein Buch.}
+
+How {ge-} behaves with prefixes is in [past participles](tag:08-03). When you need the second form at all is in [the Präteritum](tag:04-16).
+
+quiz: Complete the sentence: {Die Preise sind im Dezember ___.} ({steigen})
+- [ ] {gesteigt}
+- [x] {gestiegen}
+- [ ] {gestigen}
+! {Steigen} belongs to the group ei – ie – ie: {steigen, stieg, ist gestiegen}. The long vowel is written {ie}, so {gestigen} is a spelling mistake.
+=== de
+titel: Unregelmäßige Verben: Muster statt Listen
+seo: Unregelmäßige Verben lernen: Muster und Beispiele
+meta: Lerne unregelmäßige Verben in Gruppen: ei-ie-ie, i-a-u, e-a-o und andere. Mit richtigen Formen, einem kleinen Trick und wichtigen Ausnahmen.
+alt: Eine Hand schiebt einen gelben Holzstein in einen Turm aus bunten Steinen
+---
+Singen, sang, gesungen. Trinken, trank, getrunken. Sprich diese Formen laut. Du hörst sofort, dass sie zusammengehören. Deshalb lernt man unregelmäßige Verben besser in Gruppen als von A bis Z.
+
+## Zwei Gruppen mit ei
+
+| ei – ie – ie | ei – i – i |
+| bleiben, blieb, ist geblieben | schneiden, schnitt, hat geschnitten |
+| schreiben, schrieb, hat geschrieben | beißen, biss, hat gebissen |
+| steigen, stieg, ist gestiegen | greifen, griff, hat gegriffen |
+| leihen, lieh, hat geliehen | reiten, ritt, ist geritten |
+
+Rechts ist der Vokal kurz. Das siehst du am doppelten Konsonanten: schnitt, biss, griff, ritt.
+
+## Gruppen mit a in der Mitte
+- **i – a – u:** finden, fand, gefunden; singen, sang, gesungen; trinken, trank, getrunken
+- **i – a – o:** beginnen, begann, begonnen; gewinnen, gewann, gewonnen; schwimmen, schwamm, ist geschwommen
+- **e – a – o:** sprechen, sprach, gesprochen; helfen, half, geholfen; nehmen, nahm, genommen
+- **e – a – e:** geben, gab, gegeben; lesen, las, gelesen; essen, aß, gegessen
+
+Ein kleiner Trick für die ersten beiden Gruppen: Vor nn und mm hat die dritte Form meist ein o, vor nd, ng und nk ein u.
+
+## Noch zwei Gruppen
+- **ie – o – o:** fliegen, flog, ist geflogen; verlieren, verlor, verloren; schließen, schloss, geschlossen
+- **a – u – a:** fahren, fuhr, ist gefahren; tragen, trug, getragen; waschen, wusch, gewaschen
+
+Wo in den Listen kein Hilfsverb steht, brauchst du „hat“. Mehr dazu liest du bei [haben oder sein](tag:02-21).
+
+## Vorsicht bei den Ausnahmen
+„Zeigen“ sieht aus wie „steigen“, ist aber regelmäßig: zeigte, gezeigt. Manche häufigen Verben passen in keine dieser Gruppen: gehen, ging, ist gegangen; kommen, kam, ist gekommen; bringen, brachte, gebracht.
+
+> Nimm jeden Tag vier Verben aus einer Gruppe und bilde einen Satz: Ich blieb zu Hause, schrieb eine E-Mail und lieh mir ein Buch.
+
+quiz: Ergänze: Die Preise sind im Dezember ___. (steigen)
+- [ ] gesteigt
+- [x] gestiegen
+- [ ] gestigen
+! „Steigen“ gehört zur Gruppe ei – ie – ie: steigen, stieg, ist gestiegen. Der lange Vokal wird mit ie geschrieben.
+=== ar
+titel: الأفعال الشاذة في الألمانية: احفظها بالأنماط
+seo: الأفعال الشاذة في الألمانية مرتبة حسب الأنماط
+meta: لا تحفظ الأفعال الألمانية الشاذة بترتيب الأبجدية، بل في عائلات صوتية مثل ei-ie-ie وi-a-u، مع الصيغ الصحيحة وأهم الاستثناءات.
+alt: يد تدفع قطعة خشبية صفراء إلى برج من القطع الملونة
+---
+من يعرف «كتبَ» و«كُتِبَ» و«كاتب» يعرف أن المعنى قد يتغير بتغيّر الحركات وحدها. شيء شبيه بذلك يحدث في الأفعال الألمانية الشاذة: تبقى الحروف الساكنة غالبًا، ويتبدل الصوت بينها: {singen, sang, gesungen}. وكما للأفعال العربية أوزان، لهذه الأفعال أنماط.
+
+## عائلتان تبدآن بـ ei
+
+| {ei – ie – ie} | {ei – i – i} |
+| {bleiben, blieb, ist geblieben} يبقى | {schneiden, schnitt, hat geschnitten} يقطع |
+| {schreiben, schrieb, hat geschrieben} يكتب | {beißen, biss, hat gebissen} يعضّ |
+| {steigen, stieg, ist gestiegen} يصعد | {greifen, griff, hat gegriffen} يمسك |
+| {leihen, lieh, hat geliehen} يعير | {reiten, ritt, ist geritten} يركب الخيل |
+
+الصوت في العمود الأول طويل يشبه الياء في «كبير»، وفي الثاني قصير يشبه الكسرة. ويدلك على القِصر الحرف المضاعف: {schnitt, biss, griff}.
+
+## عائلات يتوسطها a
+
+- **i – a – u:** {finden, fand, gefunden} يجد، {singen, sang, gesungen} يغني، {trinken, trank, getrunken} يشرب
+- **i – a – o:** {beginnen, begann, begonnen} يبدأ، {gewinnen, gewann, gewonnen} يفوز، {schwimmen, schwamm, ist geschwommen} يسبح
+- **e – a – o:** {sprechen, sprach, gesprochen} يتكلم، {helfen, half, geholfen} يساعد، {nehmen, nahm, genommen} يأخذ
+- **e – a – e:** {geben, gab, gegeben} يعطي، {lesen, las, gelesen} يقرأ، {essen, aß, gegessen} يأكل
+
+ولتفرّق بين العائلتين الأوليين انظر إلى ما بعد الصوت: قبل {nn} و{mm} يكون صوت الصيغة الثالثة عادة {o}، وقبل {nd} و{ng} و{nk} يكون {u}.
+
+## عائلتان أخريان
+
+- **ie – o – o:** {fliegen, flog, ist geflogen} يطير، {verlieren, verlor, verloren} يخسر أو يفقد، {schließen, schloss, geschlossen} يغلق
+- **a – u – a:** {fahren, fuhr, ist gefahren} يسافر أو يقود، {tragen, trug, getragen} يحمل أو يرتدي، {waschen, wusch, gewaschen} يغسل
+
+إذا لم تجد فعلًا مساعدًا في القائمة فهو {hat}. وقاعدة الاختيار مشروحة في مقال [haben أم sein](tag:02-21).
+
+## حدود هذه الطريقة
+الأنماط تعينك على التذكر لا على التخمين. ففعل {zeigen} يشبه {steigen} في الشكل لكنه منتظم: {zeigte, gezeigt}. وبعض أكثر الأفعال استعمالًا لا ينتمي إلى أي من هذه المجموعات: {gehen, ging, ist gegangen}، {kommen, kam, ist gekommen}، {bringen, brachte, gebracht}.
+
+> خذ كل يوم أربعة أفعال من عائلة واحدة واجمع بعضها في جملة: {Ich blieb zu Hause, schrieb eine E-Mail und lieh mir ein Buch.}
+
+ولمعرفة متى تحتاج إلى الصيغة الثانية راجع [صيغة Präteritum](tag:04-16).
+
+quiz: أكمل الجملة: {Die Preise sind im Dezember ___.} ({steigen})
+- [ ] {gesteigt}
+- [x] {gestiegen}
+- [ ] {gestigen}
+! ينتمي {steigen} إلى نمط ei – ie – ie: {steigen, stieg, ist gestiegen}. والصوت الطويل يُكتب {ie}، لذلك {gestigen} خطأ إملائي.

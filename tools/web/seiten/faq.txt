@@ -1,0 +1,181 @@
+links: beginners, courses, pricing, contact
+=== en
+titel: Frequently asked questions
+seo: FAQ: learning German online with Deutsch Step by Step
+meta: Short answers about levels, free lessons, Premium, devices, saved progress, exam practice, interface languages and the AI voices in the audio.
+alt: A man interviews a woman in the street, speech bubbles above them
+---
+Here are short answers to the questions that come up before and during learning. If yours is missing, the [contact page](page:contact) tells you what to do.
+
+## Choosing a level
+faq: I know no German at all. Where do I start?
+Start with the basic course. It teaches the alphabet, numbers, pronunciation and first words before you go to A1. The page for [beginners](page:beginners) explains the first steps.
+
+faq: How do I find my level?
+Premium contains a placement test that suggests a lesson to start with. Without Premium, read the descriptions in the [course overview](page:courses). If you can already talk about your family, your day and your last weekend, A2 is a good place to try.
+
+faq: Which levels are there?
+There are 54 lessons: 8 for A1, 10 for A2 and 12 each for B1, B2 and C1. There is no C2 course.
+
+## Free and paid
+faq: What can I use for free?
+The first ten lessons of the basic course, all public pages and the blog. You do not need an account for them.
+
+faq: How much does Premium cost?
+As of 2026: $5 for one month, $12 for three months, $25 for six months and $50 for one year. All plans contain the same. The [price page](page:pricing) compares them.
+
+faq: How do I cancel?
+Sign in, open the Premium page and follow the link to the Stripe customer portal. You can cancel there at any time and keep access until the end of the paid period.
+
+## Devices and progress
+faq: Do I have to install anything?
+No. The platform runs in the browser on phone, tablet and computer. If you like, you can install it as an app from the browser.
+
+faq: Is my progress saved?
+Yes. As a guest, it is saved only on the device you use. With an account it is synchronised, so you can start on the phone and continue on the computer.
+
+## Exams and certificates
+faq: Can I prepare for an official exam here?
+For A1, A2 and B1, yes. There are practice sets in the format of Goethe, telc and ÖSD, three for each exam. There are none for B2, C1 or C2. The platform is independent of these organisations.
+
+faq: Do I get a certificate?
+After a level test you can print a certificate from the platform. It is a personal record of your learning. It is not an official language certificate for authorities or universities.
+
+faq: Does a teacher correct my texts?
+No. You get a model solution and compare your text with it. For speaking, you record yourself, listen and compare. Grammar and vocabulary exercises are checked immediately, with an explanation.
+
+## Languages and voices
+faq: Which languages can I use for the menus?
+English, German, Arabic and French. Vocabulary, dialogues and word help have English and Arabic translations.
+
+faq: Are the voices real people?
+No. They are AI voices, several male and several female ones in German. You can slow them down to 0.75× or speed them up to 1.5×.
+
+## A useful question in German
+When you do not know a word, ask for it in German. This keeps the conversation going, and people usually answer with a simple explanation.
+
+quiz: You want to know a German word. Which question is correct?
+- [ ] {Wie sagt das man auf Deutsch?}
+- [x] {Wie sagt man das auf Deutsch?}
+- [ ] {Wie man sagt das auf Deutsch?}
+! After the question word comes the verb, then the subject: {Wie sagt man …?} The word {man} means people in general.
+=== de
+titel: Häufige Fragen und kurze Antworten
+seo: Häufige Fragen zum Deutschlernen online
+meta: Kurze Antworten zu Niveau, kostenlosen Lektionen, Premium, Geräten, Lernstand, Prüfungen, Sprachen und KI-Stimmen bei Deutsch Step by Step.
+alt: Ein Mann interviewt eine Frau auf der Straße, darüber Sprechblasen
+---
+Hier findest du kurze Antworten. Deine Frage ist nicht dabei? Dann öffne die Seite [Kontakt und Hilfe](page:contact).
+
+## Das richtige Niveau
+faq: Ich kann noch kein Deutsch. Wo fange ich an?
+Beginne mit dem Grundkurs. Dort lernst du das Alphabet, Zahlen, Aussprache und erste Wörter. Mehr steht auf der Seite für [Anfänger](page:beginners).
+
+faq: Wie finde ich mein Niveau?
+In Premium gibt es einen Einstufungstest. Ohne Premium hilft dir die [Übersicht der Kurse](page:courses). Kannst du schon über deine Familie und dein letztes Wochenende sprechen? Dann probiere A2.
+
+faq: Welche Niveaus gibt es?
+Es gibt 54 Lektionen: 8 für A1, 10 für A2 und je 12 für B1, B2 und C1. Einen C2-Kurs gibt es nicht.
+
+## Kostenlos und bezahlt
+faq: Was ist kostenlos?
+Die ersten zehn Lektionen im Grundkurs, alle öffentlichen Seiten und der Blog. Du brauchst dafür kein Konto.
+
+faq: Was kostet Premium?
+Stand 2026: ein Monat $5, drei Monate $12, sechs Monate $25, ein Jahr $50. Der Inhalt ist immer gleich. Hier findest du [alle Preise](page:pricing).
+
+faq: Wie kündige ich?
+Melde dich an und öffne die Premium-Seite. Dort ist der Link zum Kundenportal von Stripe. Nach der Kündigung hast du Zugang bis zum Ende der bezahlten Zeit.
+
+## Geräte und Lernstand
+faq: Muss ich etwas installieren?
+Nein. Du lernst im Browser auf Handy, Tablet oder Computer. Du kannst die Seite aber als App installieren.
+
+faq: Wird mein Lernstand gespeichert?
+Ja. Als Gast nur auf deinem Gerät. Mit Konto ist er auf allen deinen Geräten gleich.
+
+## Prüfungen und Zertifikate
+faq: Kann ich hier für eine offizielle Prüfung üben?
+Ja, für A1, A2 und B1. Es gibt Übungssätze im Format von Goethe, telc und ÖSD. Für B2, C1 und C2 gibt es keine. Die Plattform ist unabhängig von diesen Anbietern.
+
+faq: Bekomme ich ein Zertifikat?
+Nach einem Niveautest kannst du ein Zertifikat der Plattform drucken. Es ist kein offizielles Sprachzertifikat.
+
+faq: Korrigiert ein Lehrer meine Texte?
+Nein. Du vergleichst deinen Text mit einer Musterlösung. Beim Sprechen nimmst du dich auf und hörst dich an. Andere Übungen prüft das Programm sofort.
+
+## Sprachen und Stimmen
+faq: In welchen Sprachen gibt es die Menüs?
+Auf Deutsch, Englisch, Arabisch und Französisch. Wörter und Dialoge haben englische und arabische Übersetzungen.
+
+faq: Sprechen echte Menschen?
+Nein. Es sind KI-Stimmen, männliche und weibliche. Du kannst sie langsamer (0,75×) oder schneller (1,5×) hören.
+
+## Eine nützliche Frage
+Du kennst ein Wort nicht? Dann frag auf Deutsch.
+
+quiz: Du suchst ein deutsches Wort. Welche Frage ist richtig?
+- [ ] Wie sagt das man auf Deutsch?
+- [x] Wie sagt man das auf Deutsch?
+- [ ] Wie man sagt das auf Deutsch?
+! Nach dem Fragewort kommt das Verb, dann das Subjekt: „Wie sagt man …?“
+=== ar
+titel: أسئلة شائعة وإجابات قصيرة
+seo: أسئلة شائعة عن تعلم الألمانية عبر الإنترنت
+meta: إجابات قصيرة عن اختيار المستوى والدروس المجانية وPremium والأجهزة وحفظ التقدم والامتحانات ولغات الواجهة وأصوات الذكاء الاصطناعي.
+alt: رجل يجري مقابلة مع امرأة في الشارع وفوقهما فقاعات كلام
+---
+هذه إجابات قصيرة عن أسئلة تتكرر قبل بدء التعلم وفي أثنائه. إن لم تجد سؤالك فانتقل إلى [صفحة المساعدة والتواصل](page:contact).
+
+## اختيار المستوى
+faq: لا أعرف أي شيء من الألمانية، فمن أين أبدأ؟
+ابدأ بالدورة الأساسية. تتعلم فيها الحروف والأرقام والنطق والكلمات الأولى قبل الانتقال إلى A1. وتشرح لك [صفحة المبتدئين](page:beginners) الخطوات الأولى.
+
+faq: كيف أعرف مستواي؟
+يضم Premium اختبارًا لتحديد المستوى يقترح عليك درسًا للبداية. ومن دونه اقرأ وصف المستويات في [صفحة الدورات](page:courses). إن كنت تستطيع الحديث عن أسرتك ويومك وعطلتك الماضية، فجرّب A2.
+
+faq: ما المستويات المتاحة؟
+يوجد 54 درسًا: 8 للمستوى A1 و10 للمستوى A2 و12 لكل من B1 وB2 وC1. ولا توجد دورة C2.
+
+## المجاني والمدفوع
+faq: ما الذي أستعمله مجانًا؟
+الدروس العشرة الأولى من الدورة الأساسية وكل الصفحات العامة والمدونة، ولا تحتاج إلى حساب.
+
+faq: كم يكلف Premium؟
+حتى عام 2026: شهر بـ $5، وثلاثة أشهر بـ $12، وستة أشهر بـ $25، وسنة بـ $50. المحتوى واحد في كل الخطط، وتجد المقارنة في [صفحة الأسعار](page:pricing).
+
+faq: كيف ألغي الاشتراك؟
+سجّل الدخول وافتح صفحة Premium ثم اتبع الرابط إلى بوابة عملاء Stripe. يمكنك الإلغاء هناك في أي وقت، ويبقى المحتوى متاحًا حتى نهاية المدة المدفوعة.
+
+## الأجهزة وحفظ التقدم
+faq: هل يجب أن أثبّت شيئًا؟
+لا. تعمل المنصة في المتصفح على الهاتف والجهاز اللوحي والحاسوب. ويمكنك تثبيتها كتطبيق إن أردت.
+
+faq: هل يُحفظ تقدمي؟
+نعم. إن كنت ضيفًا فيُحفظ على جهازك فقط. ومع حساب يتزامن بين أجهزتك، فتبدأ على الهاتف وتكمل على الحاسوب.
+
+## الامتحانات والشهادات
+faq: هل يمكنني التحضير لامتحان رسمي هنا؟
+نعم لمستويات A1 وA2 وB1. توجد مجموعات تدريبية بصيغة Goethe وtelc وÖSD، ثلاث لكل امتحان. ولا توجد لمستويات B2 وC1 وC2. والمنصة مستقلة عن هذه الجهات.
+
+faq: هل أحصل على شهادة؟
+بعد اختبار المستوى يمكنك طباعة شهادة من المنصة توثق تعلمك. وهي ليست شهادة لغة رسمية للسلطات أو الجامعات.
+
+faq: هل يصحح معلم نصوصي؟
+لا. تحصل على حل نموذجي وتقارن نصك به. وفي التحدث تسجل صوتك وتستمع وتقارن. أما التمارين الأخرى فتُصحَّح فورًا مع شرح.
+
+## اللغات والأصوات
+faq: ما لغات الواجهة؟
+العربية والفرنسية والألمانية والإنجليزية. وللمفردات والحوارات ومساعدة الكلمات ترجمة عربية وإنجليزية.
+
+faq: هل الأصوات لأشخاص حقيقيين؟
+لا، هي أصوات ذكاء اصطناعي ألمانية، رجالية ونسائية. ويمكنك إبطاؤها إلى 0.75× أو تسريعها إلى 1.5×.
+
+## سؤال مفيد بالألمانية
+إن لم تعرف كلمة فاسأل عنها بالألمانية. هكذا تستمر المحادثة، وغالبًا ما يأتيك شرح بسيط.
+
+quiz: تريد أن تعرف كلمة ألمانية. أي سؤال صحيح؟
+- [ ] {Wie sagt das man auf Deutsch?}
+- [x] {Wie sagt man das auf Deutsch?}
+- [ ] {Wie man sagt das auf Deutsch?}
+! بعد أداة الاستفهام يأتي الفعل ثم الفاعل: {Wie sagt man …?} وكلمة {man} تعني الناس عمومًا، فالمعنى قريب من «كيف يُقال».

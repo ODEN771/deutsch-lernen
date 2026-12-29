@@ -1,0 +1,285 @@
+links: beginners, a1, exercises, goethe
+=== en
+titel: German vocabulary: word lists and how to learn them
+seo: German vocabulary list by topic with articles, plurals
+meta: How many German words you need for A1, A2 and B1, four short word lists with article and plural, and a simple method that makes new words stay.
+alt: People pin picture cards with everyday words to a wall
+---
+A German noun has three parts: the word, its article and its plural. Learn all three together and you save yourself a second round of memorising later. The lists below are built that way.
+
+## How many words do you need per level?
+The Goethe-Institut publishes official word lists for its exams. They give a good idea of the size of each level.
+
+| Level | Words in the Goethe list |
+| A1 | about 650 |
+| A2 | about 1,300 |
+| B1 | about 2,400 |
+
+These are words you should recognise when you read or hear them. For A1, the Goethe-Institut expects you to use only about half of them actively. Many A1 words come back in the A2 and B1 lists, so you do not start from zero at each level.
+
+## Word lists: home and food
+Read each word aloud with its article, then say the plural.
+
+| Home | Plural | English |
+| {die Wohnung} | {die Wohnungen} | flat, apartment |
+| {die Küche} | {die Küchen} | kitchen |
+| {der Schlüssel} | {die Schlüssel} | key |
+| {das Fenster} | {die Fenster} | window |
+| {der Stuhl} | {die Stühle} | chair |
+| {das Bett} | {die Betten} | bed |
+
+| Food | Plural | English |
+| {das Brot} | {die Brote} | bread, loaf |
+| {der Apfel} | {die Äpfel} | apple |
+| {die Kartoffel} | {die Kartoffeln} | potato |
+| {das Ei} | {die Eier} | egg |
+| {der Kuchen} | {die Kuchen} | cake |
+| {die Flasche} | {die Flaschen} | bottle |
+
+For your next shopping trip, there are 20 more in the [German supermarket vocabulary](tag:01-20).
+
+## Word lists: work and travel
+
+| Work | Plural | English |
+| {der Beruf} | {die Berufe} | profession |
+| {die Firma} | {die Firmen} | company |
+| {das Büro} | {die Büros} | office |
+| {die Kollegin} | {die Kolleginnen} | female colleague |
+| {der Termin} | {die Termine} | appointment |
+| {die Pause} | {die Pausen} | break |
+
+| Travel | Plural | English |
+| {der Bahnhof} | {die Bahnhöfe} | railway station |
+| {das Gleis} | {die Gleise} | platform, track |
+| {die Fahrkarte} | {die Fahrkarten} | ticket |
+| {die Haltestelle} | {die Haltestellen} | bus or tram stop |
+| {der Koffer} | {die Koffer} | suitcase |
+| {das Flugzeug} | {die Flugzeuge} | aeroplane |
+
+Most feminine nouns form the plural with {-n} or {-en}. Many masculine nouns add {-e}, often with an umlaut. Family members are the next useful topic: see the [German family words](tag:01-26).
+
+quiz: What is the plural of {der Zug} (train)?
+- [ ] {die Zugs}
+- [ ] {die Zugen}
+- [x] {die Züge}
+! {Zug} follows a common masculine pattern: umlaut plus {-e}, like {der Stuhl, die Stühle}.
+
+## Long words are short words in a row
+German joins nouns together. Read them from the end: the last part tells you what the thing is, and it also gives the article.
+
+- {das Haus} + {die Tür} = {die Haustür} (front door)
+- {die Hand} + {der Schuh} = {der Handschuh} (glove)
+- {der Kaffee} + {die Tasse} = {die Kaffeetasse} (coffee cup)
+
+This means that every short noun you know helps you with many longer ones.
+
+quiz: Which article does {Haustürschlüssel} take?
+- [x] {der}
+- [ ] {die}
+- [ ] {das}
+! The last part decides: {der Schlüssel}, so {der Haustürschlüssel}.
+
+## A method that makes words stay
+1. Choose eight to ten words from one topic, not thirty from everywhere.
+2. Write each noun with article and plural, and add one short sentence: {Ich suche meinen Schlüssel.}
+3. Cover the German side and say the word aloud before you check.
+4. Repeat after one day, three days, one week and one month. Words you miss go back to day one.
+5. Use three of the words the same day, in a message, a note or a conversation.
+
+Recalling a word from memory helps more than reading a list again. There are more ideas in [how to memorise German vocabulary faster](tag:01-03).
+
+> Learn verbs with their partners: {warten auf}, {einen Termin machen}, {Hunger haben}. You can use the whole phrase straight away.
+
+faq: Can I practise German words here for free?
+Yes. The first ten lessons of the basic course are free and work without an account; two of them cover first words. Flashcards with spaced repetition and the vocabulary of the A1 to C1 lessons are part of Premium.
+
+faq: Should I translate every word?
+A translation is fine for things like {der Löffel} (spoon). For verbs and small words such as {doch} or {mal}, an example sentence is more useful, because one English word rarely covers them.
+=== de
+titel: Deutscher Wortschatz: Wortlisten und Lernmethode
+seo: Deutscher Wortschatz: Wortlisten mit Artikel und Plural
+meta: Wie viele Wörter brauchst du für A1, A2 und B1? Mit vier kurzen Wortlisten zu Wohnen, Essen, Arbeit und Reise und einer einfachen Lernmethode.
+alt: Menschen hängen Bildkarten mit Alltagswörtern an eine Wand
+---
+Lerne ein Nomen immer mit Artikel und Plural: die Wohnung, die Wohnungen. Dann musst du später nicht noch einmal lernen. So sind auch die Listen auf dieser Seite gemacht.
+
+## Wie viele Wörter brauchst du?
+Das Goethe-Institut hat offizielle Wortlisten für seine Prüfungen. Sie zeigen, wie groß der Wortschatz auf jedem Niveau ist.
+
+| Niveau | Wörter in der Goethe-Liste |
+| A1 | etwa 650 |
+| A2 | etwa 1300 |
+| B1 | etwa 2400 |
+
+Diese Wörter sollst du beim Lesen und Hören verstehen. In A1 musst du nur etwa die Hälfte selbst benutzen.
+
+## Wortlisten: Wohnen und Essen
+Lies jedes Wort laut mit Artikel. Dann sag den Plural.
+
+| Wohnen | Plural | Beispiel |
+| die Wohnung | die Wohnungen | Die Wohnung hat zwei Zimmer. |
+| die Küche | die Küchen | Ich koche in der Küche. |
+| der Schlüssel | die Schlüssel | Wo ist mein Schlüssel? |
+| das Fenster | die Fenster | Mach bitte das Fenster zu. |
+| der Stuhl | die Stühle | Der Stuhl ist noch frei. |
+| das Bett | die Betten | Das Bett ist bequem. |
+
+| Essen | Plural | Beispiel |
+| das Brot | die Brote | Das Brot ist frisch. |
+| der Apfel | die Äpfel | Ich esse einen Apfel. |
+| die Kartoffel | die Kartoffeln | Die Kartoffeln kochen schon. |
+| das Ei | die Eier | Möchtest du ein Ei? |
+| der Kuchen | die Kuchen | Der Kuchen schmeckt gut. |
+| die Flasche | die Flaschen | Die Flasche ist leer. |
+
+Noch mehr Wörter findest du im [Wortschatz für den Supermarkt](tag:01-20).
+
+## Wortlisten: Arbeit und Reise
+
+| Arbeit | Plural | Beispiel |
+| der Beruf | die Berufe | Was sind Sie von Beruf? |
+| die Firma | die Firmen | Die Firma ist klein. |
+| das Büro | die Büros | Ich bin heute im Büro. |
+| die Kollegin | die Kolleginnen | Meine Kollegin hilft mir. |
+| der Termin | die Termine | Ich habe um neun einen Termin. |
+| die Pause | die Pausen | Wir machen jetzt Pause. |
+
+| Reise | Plural | Beispiel |
+| der Bahnhof | die Bahnhöfe | Der Bahnhof ist in der Nähe. |
+| das Gleis | die Gleise | Der Zug fährt von Gleis 3. |
+| die Fahrkarte | die Fahrkarten | Ich kaufe eine Fahrkarte. |
+| die Haltestelle | die Haltestellen | Wo ist die Haltestelle? |
+| der Koffer | die Koffer | Mein Koffer ist schwer. |
+| das Flugzeug | die Flugzeuge | Das Flugzeug landet gleich. |
+
+Viele feminine Nomen haben im Plural -n oder -en. Viele maskuline Nomen haben -e, oft mit Umlaut. Als nächstes Thema passt gut: [Wörter für die Familie](tag:01-26).
+
+quiz: Wie heißt der Plural von „der Zug“?
+- [ ] die Zugs
+- [ ] die Zugen
+- [x] die Züge
+! Das ist ein häufiges Muster bei maskulinen Nomen: Umlaut und -e, wie bei „der Stuhl, die Stühle“.
+
+## Lange Wörter verstehen
+Lange deutsche Wörter bestehen aus kurzen Wörtern. Lies sie von hinten. Der letzte Teil ist das Hauptwort und gibt den Artikel.
+
+- das Haus + die Tür = die Haustür
+- die Hand + der Schuh = der Handschuh
+- der Kaffee + die Tasse = die Kaffeetasse
+
+quiz: Welchen Artikel hat „Haustürschlüssel“?
+- [x] der
+- [ ] die
+- [ ] das
+! Der letzte Teil entscheidet: der Schlüssel, also der Haustürschlüssel.
+
+## So bleiben Wörter im Kopf
+1. Nimm acht bis zehn Wörter aus einem Thema.
+2. Schreib Artikel, Plural und einen kurzen Satz dazu.
+3. Deck das deutsche Wort zu und sag es laut. Dann kontrolliere.
+4. Wiederhole nach einem Tag, drei Tagen, einer Woche und einem Monat.
+5. Benutze drei Wörter noch am gleichen Tag.
+
+Mehr Ideen stehen in [Vokabeln schneller lernen](tag:01-03).
+
+> Lerne Verben zusammen mit ihren Partnern: warten auf, einen Termin machen, Hunger haben.
+
+faq: Kann ich hier kostenlos Wörter üben?
+Ja. Die ersten zehn Lektionen im Grundkurs sind kostenlos, auch ohne Konto. Zwei davon üben erste Wörter. Die Karteikarten und die Lektionen von A1 bis C1 gehören zu Premium.
+
+faq: Soll ich jedes Wort übersetzen?
+Bei Dingen wie „der Löffel“ hilft eine Übersetzung. Bei kleinen Wörtern wie „doch“ oder „mal“ hilft ein Beispielsatz mehr.
+=== ar
+titel: مفردات اللغة الألمانية: قوائم كلمات وطريقة لحفظها
+seo: مفردات اللغة الألمانية مع الأداة والجمع والترجمة
+meta: كم كلمة ألمانية تحتاج إلى A1 وA2 وB1؟ أربع قوائم قصيرة عن البيت والطعام والعمل والسفر، مع الأداة والجمع، وطريقة عملية لتثبيت الكلمات.
+alt: أشخاص يعلّقون على الجدار بطاقات مصورة لكلمات يومية
+---
+للاسم في الألمانية ثلاثة أجزاء: الكلمة وأداتها وجمعها. احفظها معًا من البداية حتى لا تعود إليها مرة ثانية. فالجمع الألماني، مثل جمع التكسير في العربية، لا تكفيه قاعدة واحدة، والقوائم التالية مرتبة على هذا الأساس.
+
+## كم كلمة تحتاج في كل مستوى؟
+ينشر معهد غوته قوائم كلمات رسمية لامتحاناته، وهي تعطيك فكرة جيدة عن حجم كل مستوى.
+
+| المستوى | عدد الكلمات في قائمة غوته |
+| A1 | نحو 650 |
+| A2 | نحو 1300 |
+| B1 | نحو 2400 |
+
+المطلوب أن تفهم هذه الكلمات عندما تقرؤها أو تسمعها. وفي A1 يكفي أن تستعمل نصفها تقريبًا بنفسك في الكلام والكتابة.
+
+## قوائم الكلمات: البيت والطعام
+اقرأ كل كلمة بصوت مسموع مع أداتها، ثم قل الجمع.
+
+| البيت | الجمع | المعنى |
+| {die Wohnung} | {die Wohnungen} | شقة |
+| {die Küche} | {die Küchen} | مطبخ |
+| {der Schlüssel} | {die Schlüssel} | مفتاح |
+| {das Fenster} | {die Fenster} | نافذة |
+| {der Stuhl} | {die Stühle} | كرسي |
+| {das Bett} | {die Betten} | سرير |
+
+| الطعام | الجمع | المعنى |
+| {das Brot} | {die Brote} | خبز، رغيف |
+| {der Apfel} | {die Äpfel} | تفاحة |
+| {die Kartoffel} | {die Kartoffeln} | حبة بطاطس |
+| {das Ei} | {die Eier} | بيضة |
+| {der Kuchen} | {die Kuchen} | كعكة |
+| {die Flasche} | {die Flaschen} | زجاجة |
+
+وقبل أن تذهب إلى التسوق، راجع [كلمات السوبرماركت بالألمانية](tag:01-20).
+
+## قوائم الكلمات: العمل والسفر
+
+| العمل | الجمع | المعنى |
+| {der Beruf} | {die Berufe} | مهنة |
+| {die Firma} | {die Firmen} | شركة |
+| {das Büro} | {die Büros} | مكتب |
+| {die Kollegin} | {die Kolleginnen} | زميلة |
+| {der Termin} | {die Termine} | موعد |
+| {die Pause} | {die Pausen} | استراحة |
+
+| السفر | الجمع | المعنى |
+| {der Bahnhof} | {die Bahnhöfe} | محطة القطار |
+| {das Gleis} | {die Gleise} | رصيف القطار، سكة |
+| {die Fahrkarte} | {die Fahrkarten} | تذكرة سفر |
+| {die Haltestelle} | {die Haltestellen} | موقف الحافلة أو الترام |
+| {der Koffer} | {die Koffer} | حقيبة سفر |
+| {das Flugzeug} | {die Flugzeuge} | طائرة |
+
+معظم الأسماء المؤنثة تُجمع بإضافة {-n} أو {-en}، وكثير من الأسماء المذكرة يُجمع بإضافة {-e} مع {Umlaut} في أحيان كثيرة. والموضوع المفيد التالي هو [كلمات العائلة بالألمانية](tag:01-26).
+
+quiz: ما جمع {der Zug} (القطار)؟
+- [ ] {die Zugs}
+- [ ] {die Zugen}
+- [x] {die Züge}
+! هذا نمط شائع في الأسماء المذكرة: {Umlaut} مع {-e}، مثل {der Stuhl, die Stühle}.
+
+## الكلمات الطويلة كلمات قصيرة متصلة
+تجمع الألمانية الأسماء في كلمة واحدة. اقرأها من آخرها: الجزء الأخير هو الأساس، وهو الذي يحدد الأداة. وهذا عكس الإضافة العربية، ففي «باب البيت» يأتي الأساس أولًا.
+
+- {das Haus} + {die Tür} = {die Haustür} (باب البيت)
+- {die Hand} + {der Schuh} = {der Handschuh} (القفاز)
+- {der Kaffee} + {die Tasse} = {die Kaffeetasse} (فنجان القهوة)
+
+quiz: ما أداة الكلمة {Haustürschlüssel}؟
+- [x] {der}
+- [ ] {die}
+- [ ] {das}
+! الجزء الأخير هو الذي يقرر: {der Schlüssel}، إذن {der Haustürschlüssel}.
+
+## طريقة تثبّت الكلمات
+1. اختر ثماني إلى عشر كلمات من موضوع واحد.
+2. اكتب الاسم مع أداته وجمعه، وأضف جملة قصيرة: {Ich suche meinen Schlüssel.}
+3. غطِّ الكلمة الألمانية وقلها بصوت مسموع قبل أن تتحقق.
+4. راجع بعد يوم، ثم بعد ثلاثة أيام، ثم بعد أسبوع، ثم بعد شهر. والكلمة التي نسيتها تعود إلى البداية.
+5. استعمل ثلاثًا من الكلمات في اليوم نفسه، في رسالة أو ملاحظة أو حديث.
+
+استرجاع الكلمة من الذاكرة أنفع من قراءة القائمة مرة أخرى. وتجد أفكارًا أخرى في [طرق حفظ المفردات الألمانية أسرع](tag:01-03).
+
+> احفظ الفعل مع ما يرافقه: {warten auf} (ينتظر)، {einen Termin machen} (يحدد موعدًا)، {Hunger haben} (يشعر بالجوع).
+
+faq: هل يمكنني التدرب على الكلمات هنا مجانًا؟
+نعم. الدروس العشرة الأولى من الدورة الأساسية مجانية ولا تحتاج إلى حساب، ومنها درسان للكلمات الأولى. أما بطاقات المراجعة المتباعدة ومفردات دروس A1 إلى C1 فهي ضمن Premium.
+
+faq: هل أترجم كل كلمة؟
+الترجمة تكفي للأشياء مثل {der Löffel} (الملعقة). أما الكلمات الصغيرة مثل {doch} و{mal} فالجملة المثال أنفع لها، لأنه لا توجد كلمة عربية واحدة تقابلها دائمًا.

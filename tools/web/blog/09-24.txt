@@ -1,0 +1,153 @@
+tag: 09-24
+stufe: A2
+slug_de: im-buergeramt
+links: speaking, a2, vocabulary
+siehe: 02-12, 09-29, 03-12
+vokabeln:
+- das Bürgeramt, ¨-er | citizens' office | مكتب خدمات المواطنين
+- der Termin, -e | appointment | موعد
+- die Wartenummer, -n | queue number | رقم الدور
+- der Schalter, - | counter | شباك الخدمة
+- beantragen, beantragt, hat beantragt | to apply for | يتقدّم بطلب للحصول على
+- abholen, holt ab, hat abgeholt | to collect, to pick up | يستلم
+- gültig | valid | ساري المفعول
+- die Unterschrift, -en | signature | توقيع
+=== en
+titel: At the Bürgeramt: what it does and what you say there
+seo: Bürgeramt in Germany: services, phrases, online options
+meta: What the Bürgeramt can do for you, which office handles the rest, what to say at the counter in German and who can register an address online in 2026.
+alt: A smiling official sits at her desk while a man scratches his head over an extremely long form
+---
+{„B 47, Schalter 3, bitte.“} A number lights up, a tone sounds, and it is your turn. A visit to the {Bürgeramt} has a fixed order, and once you know it, the German is quite predictable.
+
+## What this office does
+The {Bürgeramt} is the town's office for everyday papers. Its name varies: {Bürgerbüro}, {Bürgerservice} and {Kundenzentrum} are common too. Typical reasons to go there are:
+
+- registering or changing your address
+- {eine Meldebescheinigung}, a certificate of your registered address
+- an identity card or passport, if you are a German citizen
+- {ein Führungszeugnis}, a criminal record certificate, which some employers ask for (13 euros as of 2026)
+
+Other matters belong elsewhere. Your residence permit is a case for {die Ausländerbehörde}, marriage and birth certificates for {das Standesamt}, tax questions for {das Finanzamt}.
+
+## Before you go
+Most offices work with appointments. Look on your town's website or, where it is available, ring the public service number 115. Then check three things: is your passport still valid, do you have every document on the list, and how can you pay?
+
+{Ich möchte einen Termin vereinbaren.} is the sentence for the phone. If the date they offer is far away, ask {Gibt es auch einen früheren Termin?}
+
+## At the counter
+
+| You hear | You can say |
+| {Haben Sie einen Termin?} | {Ja, um Viertel nach zehn.} |
+| {Was kann ich für Sie tun?} | {Ich brauche eine Meldebescheinigung.} |
+| {Haben Sie einen Ausweis dabei?} | {Ja, hier ist mein Pass.} |
+| {Es fehlt noch eine Unterschrift.} | {Wo soll ich unterschreiben?} |
+
+Before you leave, ask {Wann kann ich das Dokument abholen?}
+
+> You do not have to sign a form you do not understand. {Können Sie mir das bitte kurz erklären?} is a fair question.
+
+## Registering an address: at the desk or online
+After you move in, you have two weeks to register. You need a confirmation from the person who gives you the home, {die Wohnungsgeberbestätigung}. All details are in [our Anmeldung guide](tag:02-12).
+
+Many towns now offer this online. As of 2026 it is made for people who are already registered in Germany and move to a new address. It works with a German ID card or, for EU citizens, an eID card, each with the online function and PIN. A residence permit card is not yet accepted. If you are moving to Germany from abroad, plan a visit in person. Your town's website has the current rules.
+
+After your first registration a letter with your tax ID follows. What to do with it is explained in [tax ID and social security number](tag:09-29). This article is language help, not legal advice.
+
+quiz: The screen says: {Bitte warten Sie, bis Ihre Nummer aufgerufen wird.} What do you do?
+- [ ] You go straight to the counter.
+- [x] You wait until your number is called.
+- [ ] You phone the office.
+! {Aufrufen} means to call someone up, here by number. {Anrufen} would be to phone.
+=== de
+titel: Im Bürgeramt: So läuft dein Termin
+seo: Im Bürgeramt: Termin, Papiere und wichtige Sätze
+meta: Was macht das Bürgeramt, was bringst du zum Termin mit und was sagst du am Schalter? Mit Mini-Dialog und Infos zur Anmeldung im Internet.
+alt: Eine freundliche Beamtin sitzt am Schreibtisch, ein Mann hält ein sehr langes Formular und kratzt sich am Kopf
+---
+„B 47, Schalter 3, bitte.“ Das ist deine Nummer, und jetzt bist du dran. Was sagst du am Schalter?
+
+## Was macht das Bürgeramt?
+Das Amt heißt nicht überall gleich. In manchen Städten heißt es Bürgerbüro, Bürgerservice oder Kundenzentrum. Dort kannst du zum Beispiel:
+
+- deine Adresse anmelden
+- eine Meldebescheinigung bekommen
+- ein Führungszeugnis beantragen (13 Euro, Stand 2026)
+- einen deutschen Pass oder Personalausweis beantragen, wenn du Deutsche oder Deutscher bist
+
+Für deinen Aufenthaltstitel gehst du zur Ausländerbehörde. Bei Fragen zur Steuer hilft das Finanzamt.
+
+## Vor dem Termin
+Meistens brauchst du einen Termin. Du bekommst ihn auf der Internetseite deiner Stadt oder am Telefon. Prüfe vorher: Ist dein Pass noch gültig? Hast du alle Papiere? Wie kannst du bezahlen?
+
+Am Telefon sagst du: „Ich möchte einen Termin vereinbaren.“
+
+## Am Schalter
+
+| Du hörst | Du sagst |
+| Haben Sie einen Termin? | Ja, um Viertel nach zehn. |
+| Was kann ich für Sie tun? | Ich brauche eine Meldebescheinigung. |
+| Haben Sie einen Ausweis dabei? | Ja, hier ist mein Pass. |
+| Es fehlt noch eine Unterschrift. | Wo soll ich unterschreiben? |
+
+Am Ende fragst du: „Wann kann ich das Dokument abholen?“
+
+> Du verstehst das Formular nicht? Dann unterschreib noch nicht. Frag zuerst: „Können Sie mir das bitte kurz erklären?“
+
+## Anmelden: im Amt oder im Internet
+Nach dem Einzug hast du zwei Wochen Zeit für die Anmeldung. Du brauchst dafür die Wohnungsgeberbestätigung. Mehr dazu steht im Artikel über die [Anmeldung](tag:02-12).
+
+In vielen Städten geht das auch online (Stand 2026). Das ist für Menschen, die schon in Deutschland gemeldet sind und umziehen. Man braucht einen deutschen Personalausweis oder als EU-Bürger eine eID-Karte, mit Online-Funktion und PIN. Mit einem Aufenthaltstitel geht es noch nicht. Du kommst neu aus dem Ausland? Dann plane einen Termin im Amt.
+
+Nach der ersten Anmeldung bekommst du einen Brief mit deiner [Steuer-ID](tag:09-29). Dieser Text hilft dir bei der Sprache. Er ist keine Rechtsberatung.
+
+quiz: Auf dem Bildschirm steht: „Bitte warten Sie, bis Ihre Nummer aufgerufen wird.“ Was machst du?
+- [ ] Ich gehe sofort zum Schalter.
+- [x] Ich warte auf meine Nummer.
+- [ ] Ich rufe im Amt an.
+! „Aufrufen“ heißt hier: Man zeigt oder sagt deine Nummer. „Anrufen“ macht man mit dem Telefon.
+=== ar
+titel: في مكتب المواطنين Bürgeramt: ماذا تطلب وماذا تقول؟
+seo: مكتب المواطنين Bürgeramt في ألمانيا: الخدمات والجمل
+meta: ما الخدمات التي يقدمها Bürgeramt، وأي معاملات تنجزها دوائر أخرى، وماذا تقول عند الشباك بالألمانية، ومن يستطيع تسجيل عنوانه عبر الإنترنت.
+alt: موظفة مبتسمة خلف مكتبها، ورجل يحك رأسه وهو يمسك باستمارة طويلة جدًا
+---
+{„B 47, Schalter 3, bitte.“} يظهر رقمك على الشاشة ويحين دورك. الزيارة في {Bürgeramt} تسير دائمًا بالترتيب نفسه تقريبًا، ولهذا يمكنك أن تتوقع معظم الجمل وتحضّرها في البيت.
+
+## ماذا ينجز هذا المكتب؟
+هو مكتب البلدية للأوراق اليومية. وقد تجده باسم آخر مثل {Bürgerbüro} أو {Bürgerservice} أو {Kundenzentrum}. ومن خدماته:
+
+- تسجيل العنوان أو تغييره
+- {die Meldebescheinigung}: شهادة بعنوانك المسجل
+- {das Führungszeugnis}: شهادة السجل الجنائي التي يطلبها بعض أصحاب العمل (13 يورو حتى عام 2026)
+- جواز السفر والهوية لمن يحمل الجنسية الألمانية
+
+ولا تتوقع أن يحل كل شيء. تصريح الإقامة من اختصاص {die Ausländerbehörde}، وعقود الزواج وشهادات الميلاد من اختصاص {das Standesamt}، والضرائب من اختصاص {das Finanzamt}.
+
+## قبل الزيارة
+تعمل معظم المكاتب بالمواعيد. احجز من موقع مدينتك أو بالهاتف: {Ich möchte einen Termin vereinbaren.} أود حجز موعد. وإن كان الموعد بعيدًا فاسأل: {Gibt es auch einen früheren Termin?} ثم تأكد من أن جوازك ساري المفعول، وأن أوراقك كاملة، ومن طريقة الدفع المقبولة.
+
+## عند الشباك
+
+| تسمع | تقول |
+| {Haben Sie einen Termin?} هل لديك موعد؟ | {Ja, um Viertel nach zehn.} نعم، في العاشرة والربع. |
+| {Was kann ich für Sie tun?} كيف أخدمك؟ | {Ich brauche eine Meldebescheinigung.} أحتاج إلى شهادة تسجيل السكن. |
+| {Haben Sie einen Ausweis dabei?} هل معك هوية؟ | {Ja, hier ist mein Pass.} نعم، هذا جواز سفري. |
+| {Es fehlt noch eine Unterschrift.} ينقص توقيع. | {Wo soll ich unterschreiben?} أين أوقّع؟ |
+
+وقبل أن تغادر اسأل: {Wann kann ich das Dokument abholen?} متى أستلم الوثيقة؟
+
+> لا توقّع على استمارة لا تفهمها. اطلب الشرح: {Können Sie mir das bitte kurz erklären?}
+
+## تسجيل العنوان: في المكتب أم عبر الإنترنت؟
+أمامك أسبوعان بعد الانتقال إلى المسكن، وتحتاج إلى تأكيد من مقدّم السكن اسمه {Wohnungsgeberbestätigung}. والتفاصيل في [دليل تسجيل السكن](tag:02-12).
+
+تتيح مدن كثيرة التسجيل عبر الإنترنت (حتى عام 2026)، لكنه مخصص لمن هو مسجل في ألمانيا أصلًا وينتقل إلى عنوان جديد. ويلزم له هوية ألمانية، أو بطاقة {eID} لمواطني الاتحاد الأوروبي، مع تفعيل الخدمة الإلكترونية والرقم السري. ولا تصلح له بطاقة الإقامة حتى الآن. فإذا كنت قادمًا من خارج ألمانيا فاحجز موعدًا شخصيًا، وراجع موقع مدينتك لأن الخدمة ما زالت تتوسع.
+
+بعد أول تسجيل تصلك رسالة فيها [رقمك الضريبي](tag:09-29). وهذا المقال للمساعدة اللغوية وليس استشارة قانونية.
+
+quiz: تقرأ على الشاشة: {Bitte warten Sie, bis Ihre Nummer aufgerufen wird.} ماذا تفعل؟
+- [ ] أذهب إلى الشباك فورًا.
+- [x] أنتظر حتى يُنادى على رقمي.
+- [ ] أتصل بالمكتب هاتفيًا.
+! الفعل {aufrufen} يعني هنا المناداة على الرقم، أما {anrufen} فهو الاتصال بالهاتف. البادئة وحدها غيّرت المعنى.

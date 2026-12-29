@@ -1,0 +1,120 @@
+tag: 02-07
+stufe: B1
+slug_de: deutsche-erfindungen-im-alltag
+links: reading, b1, vocabulary
+siehe: 01-24, 03-14, 01-30
+vokabeln:
+- die Erfindung, -en | invention | اختراع
+- der Erfinder, - / die Erfinderin, -nen | inventor | مخترع / مخترعة
+- erfinden, erfindet, hat erfunden | to invent | يخترع
+- entdecken, entdeckt, hat entdeckt | to discover | يكتشف
+- das Patent, -e | patent | براءة اختراع
+- anmelden, meldet an, hat angemeldet | to register, apply for | يسجّل، يقدّم طلبًا
+- der Alltag (singular) | everyday life | الحياة اليومية
+=== en
+titel: Eight German inventions you use every day
+seo: Famous German inventions: 8 everyday examples
+meta: From the coffee filter to the MP3: eight everyday inventions from Germany with name, year and place, plus the difference between erfinden and entdecken.
+alt: Three people work with a microscope and a small robot in a laboratory
+---
+In 1908 Melitta Bentz from Dresden was annoyed by the coffee grounds in her cup. She punched holes in a metal pot, put in a sheet of blotting paper from her son's school things, and the paper coffee filter was born.
+
+## In the kitchen
+- **{Der Kaffeefilter}**: Melitta Bentz registered her filter at the patent office in Berlin in 1908 and founded a company the same year.
+- **{Die Thermosflasche}**: Vacuum vessels already existed in laboratories. Reinhold Burger, a glass technician in Berlin, turned them into a robust bottle for everyday use and patented it in 1903.
+- **{Das Gummibärchen}**: Hans Riegel of Bonn made his {Tanzbär}, a "dancing bear" of fruit gum, in 1922. His firm took its name from his: {HAns RIegel BOnn}.
+
+## On the desk
+- **{Der Buchdruck}**: Around 1450 Johannes Gutenberg printed books with movable metal type in Mainz. Movable type had been known in East Asia for centuries. Gutenberg developed a system of his own that spread quickly in Europe.
+- **{Der Locher}**: Friedrich Soennecken of Bonn patented a hole punch for letter files in 1886. Other punching tools already existed.
+
+## On the road, on the wall, in your ear
+- **{Das Auto}**: On 29 January 1886 Carl Benz applied for a patent on his three-wheeled motor car. This patent is often called the birth certificate of the automobile.
+- **{Der Dübel}**: Artur Fischer applied for a patent on his nylon wall plug in 1958. It spreads inside the wall and holds the screw firmly. Simpler plastic plugs already existed.
+- **{Die MP3-Datei}**: A team at the Fraunhofer Institute and the university in Erlangen, with Karlheinz Brandenburg among them, played a leading part in this format. The ending {.mp3} was chosen in 1995.
+
+## Erfinden or entdecken?
+German separates two ideas, as English does. What did not exist before is invented: {Reinhold Burger hat die Thermosflasche erfunden.} What was already there is discovered: {Wilhelm Conrad Röntgen hat 1895 die Röntgenstrahlen entdeckt.} So Röntgen, the man behind the X-ray, is missing from the list above.
+
+Texts about inventions love the passive in the past: {Das Patent wurde 1903 angemeldet.} You only need to recognise it: {wurde} plus a participle at the end.
+
+> Look for compounds. {Kaffee + der Filter = der Kaffeefilter}, {Buch + der Druck = der Buchdruck}. The last word gives you the article.
+
+## Your turn
+Choose one object from your desk and write three sentences: who, when, what for. {Friedrich Soennecken hat den Locher 1886 zum Patent angemeldet. Man macht damit Löcher in Papier.} To read about another scientist, wait for [Albert Einstein's birthday](tag:03-14). Your coffee filter, meanwhile, goes well with [Kaffee und Kuchen](tag:01-30).
+
+quiz: Complete the sentence: {Melitta Bentz hat den Kaffeefilter ___.}
+- [ ] {entdeckt}
+- [ ] {gefunden}
+- [x] {erfunden}
+! The filter did not exist before, so it was invented: {erfinden, hat erfunden}. {Entdeckt} is for things that were already there, and {gefunden} means "found".
+=== de
+titel: Acht deutsche Erfindungen für jeden Tag
+seo: Deutsche Erfindungen: acht Beispiele aus dem Alltag
+meta: Kaffeefilter, Dübel, MP3: Wer hat das erfunden und wann? Acht Erfindungen aus Deutschland und der Unterschied zwischen erfinden und entdecken.
+alt: Drei Personen arbeiten in einem Labor mit einem Mikroskop und einem kleinen Roboter
+---
+Melitta Bentz aus Dresden mochte keinen Kaffeesatz in der Tasse. Sie machte Löcher in einen Metalltopf und legte Löschpapier hinein. So entstand 1908 der Kaffeefilter aus Papier.
+
+## In der Küche
+- **Der Kaffeefilter:** Melitta Bentz meldete ihn 1908 beim Patentamt an und gründete noch im selben Jahr eine Firma.
+- **Die Thermosflasche:** Ähnliche Gefäße gab es schon im Labor. Reinhold Burger aus Berlin machte daraus eine stabile Flasche für den Alltag. Das Patent ist von 1903.
+- **Das Gummibärchen:** Hans Riegel aus Bonn stellte 1922 seinen „Tanzbären“ aus Fruchtgummi her.
+
+## Auf dem Schreibtisch
+- **Der Buchdruck:** Johannes Gutenberg druckte um 1450 in Mainz Bücher mit beweglichen Lettern aus Metall. In Ostasien kannte man bewegliche Lettern schon früher.
+- **Der Locher:** Friedrich Soennecken aus Bonn meldete 1886 ein Patent für einen Papierlocher an.
+
+## Unterwegs und zu Hause
+- **Das Auto:** Carl Benz meldete am 29. Januar 1886 seinen Motorwagen mit drei Rädern zum Patent an.
+- **Der Dübel:** Artur Fischer entwickelte 1958 einen Dübel aus Nylon. Er hält Schrauben fest in der Wand.
+- **Die MP3-Datei:** Ein Team in Erlangen hatte großen Anteil an diesem Format. Zum Team gehörte auch Karlheinz Brandenburg. Die Endung .mp3 gibt es seit 1995.
+
+## Erfinden oder entdecken?
+Etwas ist ganz neu: Dann hat es jemand erfunden. Reinhold Burger hat die Thermosflasche erfunden.
+
+Etwas war schon da, aber niemand kannte es: Dann hat es jemand entdeckt. Wilhelm Conrad Röntgen hat 1895 die Röntgenstrahlen entdeckt.
+
+> In Texten über Erfindungen steht oft das Passiv: Das Patent wurde 1903 angemeldet.
+
+Such dir einen Gegenstand aus und schreib drei Sätze: Wer hat ihn erfunden? Wann? Wozu braucht man ihn? Mehr über einen berühmten Physiker liest du bei [Albert Einstein](tag:03-14).
+
+quiz: Ergänze: Melitta Bentz hat den Kaffeefilter ___.
+- [ ] entdeckt
+- [ ] gefunden
+- [x] erfunden
+! Vorher gab es diesen Filter nicht. Deshalb passt „erfunden“.
+=== ar
+titel: ثمانية اختراعات ألمانية تستخدمها كل يوم
+seo: اختراعات ألمانية في حياتنا اليومية: 8 أمثلة
+meta: من مرشّح القهوة إلى ملف MP3: ثمانية اختراعات من ألمانيا مع اسم المخترع والسنة والمدينة، والفرق بين الفعلين erfinden و entdecken بالأمثلة.
+alt: ثلاثة أشخاص يعملون في مختبر مع مجهر وروبوت صغير
+---
+كانت ميليتا بنتس ({Melitta Bentz}) من مدينة دريسدن تكره بقايا البن في فنجانها. فثقبت وعاءً معدنيًا ووضعت فيه ورق نشاف من أدوات ابنها المدرسية، وهكذا ظهر مرشّح القهوة الورقي عام 1908.
+
+## في المطبخ
+- **{Der Kaffeefilter}** مرشّح القهوة: سجّلته ميليتا بنتس لدى مكتب براءات الاختراع في برلين عام 1908، وأسست شركتها في السنة نفسها.
+- **{Die Thermosflasche}** الترمس: كانت الأوعية المفرغة من الهواء معروفة في المختبرات، ثم جعل منها {Reinhold Burger} في برلين قارورة متينة للاستعمال اليومي، وبراءتها من عام 1903.
+- **{Das Gummibärchen}** حلوى الدببة: صنع {Hans Riegel} من مدينة بون «الدب الراقص» {Tanzbär} عام 1922. ومن اسمه ومدينته جاء اسم الشركة: {HAns RIegel BOnn}. وكثير من هذه الحلوى يحتوي على جيلاتين حيواني، فاقرأ المكونات إن كان ذلك يهمك.
+
+## على المكتب
+- **{Der Buchdruck}** طباعة الكتب: طبع {Johannes Gutenberg} في ماينتس نحو عام 1450 كتبًا بحروف معدنية متحركة. وكانت الحروف المتحركة معروفة في شرق آسيا قبله بقرون، لكنه طوّر نظامًا خاصًا انتشر بسرعة في أوروبا.
+- **{Der Locher}** خرّامة الورق: حصل {Friedrich Soennecken} من بون على براءة خرّامة مخصصة للملفات من عام 1886.
+
+## في الطريق وعلى الجدار وفي الأذن
+- **{Das Auto}** السيارة: قدّم {Carl Benz} في 29 يناير 1886 طلب براءة لعربته ذات المحرك والعجلات الثلاث. وكثيرًا ما تسمى هذه البراءة شهادة ميلاد السيارة.
+- **{Der Dübel}** سدادة البراغي: طوّر {Artur Fischer} عام 1958 سدادة من النايلون تتمدد داخل الجدار وتثبّت البرغي. وكانت هناك سدادات بلاستيكية قبلها.
+- **{Die MP3-Datei}** ملف الصوت: كان لفريق في مدينة إرلانغن، منه {Karlheinz Brandenburg}، دور رئيسي في تطوير هذه الصيغة. واختير الامتداد {.mp3} عام 1995.
+
+## اخترع أم اكتشف؟
+الفرق هو نفسه في العربية. ما لم يكن موجودًا نخترعه: {Reinhold Burger hat die Thermosflasche erfunden.} وما كان موجودًا ولم يعرفه أحد نكتشفه: {Wilhelm Conrad Röntgen hat 1895 die Röntgenstrahlen entdeckt.} ولهذا لا تجد الأشعة السينية في القائمة. وفي الألمانية تحمل هذه الأشعة اسم مكتشفها.
+
+> تكثر في هذه النصوص صيغة المبني للمجهول: {Das Patent wurde 1903 angemeldet.} علامتها {wurde} مع اسم المفعول في آخر الجملة.
+
+اختر شيئًا من مكتبك واكتب عنه ثلاث جمل: من اخترعه؟ متى؟ ولماذا نستخدمه؟ وللقراءة عن عالم آخر، انتقل إلى مقال [ألبرت أينشتاين](tag:03-14).
+
+quiz: أكمل الجملة: {Melitta Bentz hat den Kaffeefilter ___.}
+- [ ] {entdeckt}
+- [ ] {gefunden}
+- [x] {erfunden}
+! لم يكن هذا المرشّح موجودًا من قبل، فالفعل المناسب هو {erfinden}. أما {gefunden} فمعناها «وُجد» أو «عُثر عليه».

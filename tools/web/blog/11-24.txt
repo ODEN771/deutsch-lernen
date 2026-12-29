@@ -1,0 +1,168 @@
+tag: 11-24
+stufe: A2
+slug_de: online-bestellen-auf-deutsch
+links: a2, reading, writing
+siehe: 03-31, 06-02, 01-31
+vokabeln:
+- die Bestellung, -en | order | طلبية
+- der Lieferschein, -e | delivery note | إشعار التسليم
+- die Rechnung, -en | invoice, bill | فاتورة
+- die Lieferung, -en | delivery | توصيل، شحنة
+- der Warenkorb, ¨-e | shopping basket (online) | سلة التسوق
+- fehlen, fehlt, hat gefehlt | to be missing | ينقص
+- die Sendung, -en | shipment, parcel | شحنة، طرد
+- zahlungspflichtig | with obligation to pay | مُلزِم بالدفع
+=== en
+titel: Online orders in German: from the basket to the delivery note
+seo: Order online in German: basket, invoice, delivery note
+meta: What the order button says, what your tracking status means, how a Lieferschein differs from a Rechnung and what to write if an item is missing.
+alt: A courier hands over a parcel at a door while three friends in the street compare two boxes of headphones
+---
+One button in many German online shops is wordier than the rest: {zahlungspflichtig bestellen}. The law asks for this phrase or something just as clear, such as {jetzt kaufen}. Before that click you are only looking. After it you have placed an order that costs money.
+
+## Words before the click
+- {in den Warenkorb legen}: to put in the basket
+- {zur Kasse gehen}: to go to the checkout
+- {Lieferadresse} and {Rechnungsadresse}: where the parcel goes, and whose name is on the bill
+- {zzgl. Versand}: plus postage ({zzgl.} is short for {zuzüglich})
+- {auf Rechnung}: the goods come first, you pay afterwards
+
+Check one line in particular: {Lieferzeit: 3–5 Werktage}. {Werktage} leaves out Sundays and public holidays. Some shops do not count Saturday either.
+
+## Where is my parcel?
+
+| Status | What it means |
+| {Ihre Bestellung wird bearbeitet.} | The shop is preparing it. |
+| {Die Ware wurde versandt.} | It has left the warehouse. |
+| {Die Sendung ist in Zustellung.} | It is in the delivery van. |
+| {Zugestellt} | It has been delivered. |
+
+Expecting nothing and still getting a text message about a parcel? Do not tap the link. Open the shop's or carrier's website yourself.
+
+## Two sheets of paper that look alike
+**{Der Lieferschein}** lists what should be in the box, often without prices. **{Die Rechnung}** tells you what you owe and by when. Keep the invoice, because you may need it later as proof of purchase.
+
+Compare the {Lieferschein} with the contents before you throw the box away. The key words are {Menge} (quantity) and {Artikelnummer}.
+
+## Something is missing or wrong
+Write briefly, with your order number and the facts:
+
+{Guten Tag, ich habe am 20. November zwei Kopfhörer bestellt (Bestellnummer 4718). Auf dem Lieferschein stehen zwei, im Paket war aber nur einer. Bitte schicken Sie mir den fehlenden Kopfhörer. Mit freundlichen Grüßen, Samir Aziz}
+
+More short sentences for the subject line or a chat:
+
+- {Mein Paket ist noch nicht angekommen.}
+- {Sie haben mir die falsche Größe geschickt.}
+- {Der Artikel ist beschädigt.}
+
+> Take a photo of damaged goods and of the packaging before you clean up.
+
+You simply do not like it? Then you usually have 14 days to withdraw from an online purchase (as of 2026). The rules, the exceptions and the warranty are explained in [returning something in Germany](tag:03-31). For the counter and the card in your letterbox, read [sending and collecting a parcel](tag:06-02).
+
+quiz: The status says: {Ihre Sendung wurde bei einem Nachbarn abgegeben.} What do you do?
+- [ ] You wait at home for the courier.
+- [x] You ring a neighbour's doorbell and ask for the parcel.
+- [ ] You send the parcel back to the shop.
+! {Abgegeben} means handed in or left with someone. The parcel is already in the building or next door.
+=== de
+titel: Online bestellen: vom Warenkorb bis zum Lieferschein
+seo: Online bestellen auf Deutsch: Wörter und Mustertext
+meta: Was bedeutet „zahlungspflichtig bestellen“? Was ist ein Lieferschein? Wichtige Wörter für Bestellungen und eine Nachricht, wenn etwas fehlt.
+alt: Ein Bote übergibt an einer Tür ein Paket, auf der Straße vergleichen drei Freunde zwei Packungen mit Kopfhörern
+---
+„Zahlungspflichtig bestellen“: So heißt in vielen Online-Shops der letzte Knopf. Vorher schaust du nur. Nach diesem Klick hast du bestellt und musst bezahlen.
+
+## Vor dem Klick
+- **in den Warenkorb legen:** Du sammelst, was du kaufen möchtest.
+- **zur Kasse gehen:** Du möchtest bezahlen.
+- **die Lieferadresse:** Dorthin kommt das Paket.
+- **zzgl. Versand:** Du bezahlst noch Geld für den Transport.
+- **auf Rechnung:** Zuerst kommt die Ware, danach bezahlst du.
+
+„Lieferzeit: 3–5 Werktage“ heißt: Sonntage und Feiertage zählen nicht. Manche Shops zählen auch den Samstag nicht.
+
+## Wo ist mein Paket?
+
+| Du liest | Das bedeutet |
+| Ihre Bestellung wird bearbeitet. | Der Shop bereitet das Paket vor. |
+| Die Ware wurde versandt. | Das Paket ist unterwegs. |
+| Die Sendung ist in Zustellung. | Das Paket kommt wahrscheinlich heute. |
+| Zugestellt | Das Paket ist angekommen. |
+
+Du hast nichts bestellt und bekommst trotzdem eine SMS über ein Paket? Dann klick nicht auf den Link.
+
+## Lieferschein und Rechnung
+Auf dem **Lieferschein** steht, was im Paket sein soll. Auf der **Rechnung** steht, wie viel du bezahlen musst. Vergleich den Lieferschein mit dem Paket. Die Rechnung solltest du behalten.
+
+## Wenn etwas fehlt
+Schreib kurz und nenn die Bestellnummer:
+
+„Guten Tag, ich habe am 20. November zwei Kopfhörer bestellt (Bestellnummer 4718). Auf dem Lieferschein stehen zwei, im Paket war aber nur einer. Bitte schicken Sie mir den fehlenden Kopfhörer. Mit freundlichen Grüßen, Samir Aziz“
+
+Andere Probleme:
+
+- Mein Paket ist noch nicht angekommen.
+- Sie haben mir die falsche Größe geschickt.
+- Der Artikel ist beschädigt.
+
+> Ist etwas kaputt? Mach zuerst ein Foto von der Ware und vom Paket.
+
+Dir gefällt die Ware nicht? Beim Online-Kauf hast du meistens 14 Tage Zeit für den Widerruf (Stand 2026). Mehr dazu steht im Text über [Umtausch und Rückgabe](tag:03-31).
+
+quiz: Du liest: „Ihre Sendung wurde bei einem Nachbarn abgegeben.“ Was machst du?
+- [ ] Ich warte zu Hause auf den Boten.
+- [x] Ich klingle bei einem Nachbarn und frage nach dem Paket.
+- [ ] Ich schicke das Paket zurück.
+! „Abgegeben“ heißt: Der Bote war schon da. Dein Nachbar hat jetzt das Paket.
+=== ar
+titel: الشراء عبر الإنترنت بالألمانية: من السلة إلى Lieferschein
+seo: الطلب عبر الإنترنت بالألمانية: كلمات ورسالة جاهزة
+meta: ماذا يعني زر zahlungspflichtig bestellen؟ وما الفرق بين Lieferschein وRechnung؟ كلمات الطلب والتتبع ونموذج رسالة إذا نقص شيء من الطرد.
+alt: ساعٍ يسلّم طردًا عند باب، وثلاثة أصدقاء في الشارع يقارنون بين علبتي سماعات
+---
+في كثير من المتاجر الإلكترونية الألمانية زر عبارته أطول من غيرها: {zahlungspflichtig bestellen}، أي «اطلب مع الالتزام بالدفع». يشترط القانون هذه العبارة أو ما يساويها وضوحًا. قبل الضغط عليه أنت تتصفح، وبعده صار عليك طلب يُدفع ثمنه.
+
+## كلمات قبل الضغط
+- {in den Warenkorb legen}: أضف إلى السلة
+- {zur Kasse gehen}: انتقل إلى الدفع
+- {die Lieferadresse}: عنوان التوصيل، و{die Rechnungsadresse}: عنوان الفاتورة
+- {zzgl. Versand}: تُضاف أجرة الشحن
+- {auf Rechnung}: تصلك البضاعة أولًا ثم تدفع
+
+وانتبه إلى مدة التوصيل: {3–5 Werktage} لا تشمل أيام الأحد والعطل الرسمية، وبعض المتاجر لا يحسب السبت أيضًا.
+
+## أين وصل طردي؟
+
+| ما تقرؤه | معناه |
+| {Ihre Bestellung wird bearbeitet.} | المتجر يجهّز طلبك |
+| {Die Ware wurde versandt.} | خرجت البضاعة من المستودع |
+| {Die Sendung ist in Zustellung.} | الطرد في سيارة التوصيل |
+| {Zugestellt} | تم التسليم |
+
+وإن وصلتك رسالة نصية عن طرد لم تطلبه فلا تضغط على الرابط، بل افتح موقع المتجر أو شركة الشحن بنفسك.
+
+## ورقتان متشابهتان
+**{der Lieferschein}** قائمة بما يجب أن يكون داخل الطرد، وغالبًا بلا أسعار. و**{die Rechnung}** هي الفاتورة: كم تدفع وحتى متى. احتفظ بالفاتورة فقد تحتاج إليها لإثبات الشراء، وقارن محتوى الطرد بالقائمة قبل أن ترمي العلبة. ابحث عن كلمة {Menge}، أي الكمية.
+
+## إذا نقص شيء
+اكتب باختصار واذكر رقم الطلب:
+
+{Guten Tag, ich habe am 20. November zwei Kopfhörer bestellt (Bestellnummer 4718). Auf dem Lieferschein stehen zwei, im Paket war aber nur einer. Bitte schicken Sie mir den fehlenden Kopfhörer. Mit freundlichen Grüßen, Samir Aziz}
+
+مضمون الرسالة: طلبتُ سماعتين، والقائمة تذكر اثنتين، لكنني وجدت واحدة فقط، فأرجو إرسال الناقصة.
+
+ولمشكلات أخرى:
+
+- {Mein Paket ist noch nicht angekommen.} لم يصل طردي بعد.
+- {Sie haben mir die falsche Größe geschickt.} أرسلتم إليّ مقاسًا خاطئًا.
+- {Der Artikel ist beschädigt.} السلعة متضررة.
+
+> صوّر السلعة المتضررة والتغليف قبل أن ترتب المكان.
+
+وإذا لم تعجبك السلعة فلديك عادة 14 يومًا للتراجع عن الشراء عبر الإنترنت (حتى عام 2026). تجد القواعد والاستثناءات في [إرجاع المشتريات في ألمانيا](tag:03-31)، وعبارات مكتب البريد في [إرسال الطرود واستلامها](tag:06-02).
+
+quiz: تقرأ: {Ihre Sendung wurde bei einem Nachbarn abgegeben.} ماذا تفعل؟
+- [ ] تنتظر الساعي في البيت.
+- [x] تقرع باب أحد الجيران وتسأل عن الطرد.
+- [ ] تعيد الطرد إلى المتجر.
+! {abgegeben} تعني أن الساعي سلّم الطرد، وهو الآن عند أحد جيرانك.

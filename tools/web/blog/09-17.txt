@@ -1,0 +1,131 @@
+tag: 09-17
+stufe: A2
+slug_de: oktoberfest-einfach-erklaert
+links: a2, reading, vocabulary
+siehe: 05-15, 08-11, 05-14
+vokabeln:
+- das Volksfest, -e | public festival, funfair | مهرجان شعبي
+- das Zelt, -e | tent | خيمة
+- die Wiese, -n | meadow | مرج
+- die Hochzeit, -en | wedding | زفاف
+- reservieren, reserviert, hat reserviert | to reserve | يحجز
+- das Fahrgeschäft, -e | (funfair) ride | لعبة ملاهٍ
+- der Platz, ¨-e | seat, space | مكان، مقعد
+- alkoholfrei | alcohol-free | خالٍ من الكحول
+=== en
+titel: What is Oktoberfest, and why does it start in September?
+seo: What is Oktoberfest? Origin, dates and practical words
+meta: Oktoberfest in Munich explained: the royal wedding of 1810, the reason for the September start, the dates for 2027, finding a seat and what you can drink.
+alt: A cook grills sausages at an open-air festival while two friends hold plates with sausages and rolls
+---
+Oktoberfest spends most of its time in September. In Munich it opens on the first Saturday after 15 September and usually ends on the first Sunday in October. In 2027 it runs from 18 September to 3 October.
+
+## It began with a wedding
+On 12 October 1810 the Bavarian crown prince Ludwig married Princess Therese of Saxe-Hildburghausen. The people of Munich celebrated for days, and at the end there was a horse race on a meadow outside the city. The meadow was named after the bride: {die Theresienwiese}. The race was repeated, and a festival grew around it.
+
+So why September? In 1872 the start was moved forward because the weather is often milder then. The name stayed.
+
+In Munich people simply say {die Wiesn}, from {Wiese}, meadow. {Gehst du auf die Wiesn?} The word is singular here.
+
+## What you find there today
+Around 7.4 million people came in 2026, the highest number so far according to the city. There are large beer tents, but the festival is also a huge funfair with rides, roasted almonds and gingerbread hearts. Many families come in the daytime. In 2026 there were reduced prices at many rides and stalls on Tuesdays until 7 p.m.
+
+Entry to the grounds and to the tents is free. You pay for food, drinks and rides.
+
+## Finding a seat
+Many tables are reserved, especially in the evening and at weekends. Without a reservation a small group has better chances on a weekday, or outside in the beer garden of a tent when the weather is good. Tables are shared, so ask:
+
+- {Ist hier noch frei?} Is this seat free?
+- {Wir sind zu dritt.} There are three of us.
+- {Haben Sie auch etwas ohne Fleisch?} Do you also have something without meat?
+
+If you do not eat pork, ask about sausages and sauces. The sentences are in [food allergies and diets](tag:05-14).
+
+## Without alcohol
+You can enjoy the day without beer. Every tent that serves beer also has alcohol-free beer, {alkoholfreies Bier}, which may still contain a trace of alcohol. There is also water, lemonade and {Spezi}, a mix of cola and orange lemonade. Drinks are expensive in the tents, but ten public fountains give free drinking water (as of 2026).
+
+> Festival beer is stronger than many people expect, and the big glass, {die Maß}, holds a litre. Nobody has to order one. {Für mich ein Wasser, bitte} is enough.
+
+Oktoberfest belongs to Munich. Other towns have their own festivals, with other names and customs: read about [Volksfeste beyond Oktoberfest](tag:08-11). What else the city offers is in our [Munich article](tag:05-15).
+
+quiz: A friend in Munich writes: {Wir gehen am Samstag auf die Wiesn.} Where are they going?
+- [ ] to a park for a picnic
+- [x] to Oktoberfest
+- [ ] to a wedding
+! {Die Wiesn} is the Munich name for Oktoberfest. It comes from {die Theresienwiese}, the place where it is held.
+=== de
+titel: Was ist das Oktoberfest?
+seo: Oktoberfest einfach erklärt: Geschichte und Termin
+meta: Warum beginnt das Oktoberfest im September? Hier liest du etwas über die Hochzeit von 1810, die Termine für 2027, Plätze im Zelt und Getränke ohne Alkohol.
+alt: Ein Koch grillt Würste auf einem Fest, zwei Freunde halten Teller mit Wurst und Brötchen
+---
+Das Oktoberfest in München beginnt nicht im Oktober, sondern im September. Es startet am ersten Samstag nach dem 15. September. 2027 dauert es vom 18. September bis zum 3. Oktober.
+
+## Am Anfang war eine Hochzeit
+Am 12. Oktober 1810 heiratete der bayerische Kronprinz Ludwig die Prinzessin Therese. München feierte mehrere Tage. Am Ende gab es ein Pferderennen auf einer Wiese vor der Stadt. Die Wiese bekam den Namen der Braut: Theresienwiese. Später feierte man dort wieder, und so entstand das Fest.
+
+Seit 1872 beginnt es schon im September, denn dann ist das Wetter oft schöner. Der Name ist geblieben. In München sagt man auch „die Wiesn“.
+
+## Was gibt es dort?
+2026 kamen etwa 7,4 Millionen Menschen. Das war ein Rekord. Es gibt große Zelte mit Essen, Getränken und Musik. Draußen gibt es viele Fahrgeschäfte, gebrannte Mandeln und Lebkuchenherzen. Am Tag kommen auch viele Familien.
+
+Der Eintritt ist frei. Essen, Getränke und Fahrten musst du bezahlen.
+
+## Einen Platz finden
+Am Abend und am Wochenende sind viele Tische reserviert. An einem Wochentag findest du leichter einen Platz. Man sitzt oft mit fremden Menschen an einem Tisch. Frag einfach:
+
+- Ist hier noch frei?
+- Wir sind zu dritt.
+- Haben Sie auch etwas ohne Fleisch?
+
+## Ohne Alkohol
+Du musst kein Bier trinken. In jedem Bierzelt gibt es auch alkoholfreies Bier. Es kann aber noch ein bisschen Alkohol enthalten. Außerdem gibt es Wasser, Limonade und Spezi, also Cola mit Orangenlimonade. An zehn Brunnen bekommst du kostenlos Trinkwasser (Stand 2026).
+
+> Ein großes Glas Bier heißt „die Maß“. Das ist ein Liter. „Für mich ein Wasser, bitte“ ist auch völlig in Ordnung.
+
+Volksfeste gibt es auch in anderen Städten. Mehr liest du im Artikel über [andere Volksfeste](tag:08-11). Und was du sonst noch in der Stadt sehen kannst, steht im Text über [München](tag:05-15).
+
+quiz: Ein Freund aus München schreibt: „Wir gehen am Samstag auf die Wiesn.“ Wohin geht er?
+- [ ] zum Picknick in einen Park
+- [x] auf das Oktoberfest
+- [ ] zu einer Hochzeit
+! „Die Wiesn“ ist in München ein anderer Name für das Oktoberfest. Der Name kommt von der Theresienwiese.
+=== ar
+titel: ما هو مهرجان أكتوبر، ولماذا يبدأ في سبتمبر؟
+seo: مهرجان أكتوبر في ميونخ: القصة والموعد
+meta: قصة Oktoberfest في ميونخ من زفاف عام 1810 إلى اليوم: لماذا يبدأ في سبتمبر، ومواعيد 2027، وكيف تجد مكانًا، وماذا تشرب وتأكل بلا كحول ولا لحم خنزير.
+alt: طباخ يشوي النقانق في مهرجان في الهواء الطلق، وصديقان يحملان صحنين فيهما نقانق وخبز
+---
+اسمه مهرجان أكتوبر، لكن معظم أيامه في سبتمبر. يبدأ {Oktoberfest} في ميونخ في أول سبت بعد الخامس عشر من سبتمبر، ويمتد في عام 2027 من 18 سبتمبر إلى 3 أكتوبر.
+
+## البداية زفاف أمير
+في 12 أكتوبر 1810 تزوج لودفيغ، ولي عهد بافاريا، من الأميرة تيريزه. احتفلت المدينة أيامًا، وكان الختام سباق خيل في مرج خارج ميونخ. وسُمّي المرج باسم العروس: {die Theresienwiese}، أي مرج تيريزه. ثم تكرر الاحتفال في السنوات التالية وكبر.
+
+ولماذا سبتمبر؟ في عام 1872 قُدّم الموعد لأن الطقس يكون ألطف في الغالب، وبقي الاسم القديم. ويسميه أهل ميونخ {die Wiesn}، من كلمة {Wiese} أي مرج.
+
+## ماذا ترى هناك؟
+بلغ عدد الزوار عام 2026 نحو 7.4 مليون، وهو أعلى رقم حتى ذلك العام بحسب المدينة. هناك خيام كبيرة فيها طعام وموسيقى، وتُشرب فيها البيرة كثيرًا. لكن المهرجان مدينة ملاهٍ ضخمة أيضًا، فيها ألعاب ولوز محمّص بالسكر وقلوب من كعك الزنجبيل، وتقصده عائلات كثيرة في النهار.
+
+الدخول إلى الساحة والخيام مجاني، والدفع للطعام والشراب والألعاب.
+
+## كيف تجد مكانًا؟
+طاولات كثيرة محجوزة في المساء وفي عطلة نهاية الأسبوع. وفرصتك أفضل في يوم عمل عادي. والجلوس مع أشخاص لا تعرفهم إلى طاولة واحدة أمر معتاد:
+
+- {Ist hier noch frei?} هل هذا المكان خالٍ؟
+- {Wir sind zu dritt.} نحن ثلاثة.
+- {Haben Sie auch etwas ohne Fleisch?} هل لديكم شيء بلا لحم؟
+
+## إن كنت لا تشرب الكحول ولا تأكل لحم الخنزير
+لا يُطلب منك أن تشرب البيرة. ففي المهرجان ماء وعصير ليمون غازي و{Spezi}، وهو كولا ممزوجة بشراب البرتقال الغازي، وفيه عشرة صنابير عامة لماء الشرب المجاني (حتى عام 2026). وفي كل خيمة تقدم البيرة نوع منها يوصف بأنه {alkoholfrei} أي خالٍ من الكحول. وانتبه إلى أن المشروب الذي يحمل هذا الوصف في ألمانيا قد يحتوي على أثر ضئيل من الكحول.
+
+أما النقانق فكثير منها من لحم الخنزير، فاسأل قبل الطلب: {Ist da Schweinefleisch drin?} وتجد جملًا أخرى في مقال [الحساسية وأنظمة الطعام](tag:05-14).
+
+> {Für mich ein Wasser, bitte.} جملة كافية، ولا تحتاج إلى تبرير.
+
+وفي مدن أخرى مهرجانات لها أسماء وعادات مختلفة، تجدها في مقال [المهرجانات الشعبية](tag:08-11). ولزيارة المدينة نفسها اقرأ [دليل ميونخ](tag:05-15).
+
+quiz: يكتب لك صديق من ميونخ: {Wir gehen am Samstag auf die Wiesn.} إلى أين سيذهبون؟
+- [ ] إلى نزهة في حديقة
+- [x] إلى مهرجان أكتوبر
+- [ ] إلى حفل زفاف
+! {die Wiesn} هو الاسم المحلي لمهرجان أكتوبر في ميونخ، نسبة إلى الساحة {Theresienwiese}.

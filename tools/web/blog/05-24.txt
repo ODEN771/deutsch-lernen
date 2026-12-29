@@ -1,0 +1,158 @@
+tag: 05-24
+stufe: B1
+slug_de: hoeflich-mit-konjunktiv-2
+links: grammar, b1, speaking
+siehe: 02-03, 02-27, 05-26
+vokabeln:
+- höflich | polite | مهذب
+- die Bitte, -n | request | طلب
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- der Schlüssel, - | key | مفتاح
+- das Handtuch, ¨-er | towel | منشفة
+- wecken, weckt, hat geweckt | to wake (someone) | يوقظ
+- empfehlen, empfiehlt, hat empfohlen | to recommend | يوصي بـ
+=== en
+titel: Könnten Sie …? Polite German with Konjunktiv II
+seo: Könnten Sie? Polite requests with Konjunktiv II
+meta: Könnten, würden, hätte, wäre: five Konjunktiv II forms that make German requests polite, with a table, hotel examples and the umlaut trap.
+alt: A woman speaks to the receptionist at a hotel desk
+---
+Two guests want the same thing at a hotel desk. One says {Ich will ein anderes Zimmer.} The other says {Könnte ich vielleicht ein anderes Zimmer bekommen?} Both sentences are grammatically correct. The second one leaves the receptionist some room, and that is what the {Konjunktiv II} does.
+
+## You already know one
+In {Ich möchte einen Kaffee}, the verb is a {Konjunktiv II} form of {mögen}. So you have been using this mood since your first café. Now add five more verbs:
+
+| Verb | {ich / er / sie} | {Sie / sie / wir} | Typical use |
+| {können} | {könnte} | {könnten} | asking for something |
+| {werden} | {würde} | {würden} | asking somebody to act |
+| {haben} | {hätte} | {hätten} | ordering, wishing |
+| {sein} | {wäre} | {wären} | reacting, suggesting |
+| {dürfen} | {dürfte} | {dürften} | asking permission |
+
+The {du} form adds {-st}: {könntest du, würdest du, hättest du}. Notice that {ich} and {er} are the same.
+
+## Requests, suggestions, advice
+- {Können Sie mir helfen?} friendly and normal
+- {Könnten Sie mir helfen?} more polite
+- {Könnten Sie mir vielleicht kurz helfen?} very careful
+
+{Würden} works in the same places and takes an infinitive at the end: {Würden Sie mich bitte um sieben Uhr wecken?}
+
+With {hätte} you order without a second verb: {Ich hätte gern ein Zimmer zum Garten.} With {wäre} you react to an offer: {Das wäre sehr nett.}
+
+{Wir könnten heute im Hotel essen} is an idea, not a decision. For advice, German uses {sollte}: {Sie sollten den Dom besuchen.} Without that mood, {Sie sollen den Dom besuchen} would sound as if somebody had given an order.
+
+## The two dots decide
+{Konnten} and {könnten}, {hatte} and {hätte}, {wurde} and {würde}: the umlaut is the whole difference between past and politeness.
+
+- {Konnten Sie gut schlafen?} Were you able to sleep well?
+- {Könnten Sie leiser sprechen?} Could you speak more quietly?
+
+Say the pairs aloud: {hatte, hätte; konnte, könnte; wurde, würde}.
+
+> Politeness is not length. In a shop {Ein Brötchen, bitte} is perfectly fine. Use the {Konjunktiv II} when you ask for a favour, for something extra or for somebody's time.
+
+## Practise at the front desk
+Change these into polite requests: {Geben Sie mir den Schlüssel. Bringen Sie mir ein Handtuch. Empfehlen Sie mir ein Restaurant.} One solution for the first is {Könnten Sie mir bitte den Schlüssel geben?} The direct forms belong to the [imperative](tag:02-27), and the basic forms of {können} and {dürfen} are in the text on [modal verbs](tag:02-03). When something has gone wrong and you want it fixed, you also need [the right order for a complaint](tag:05-26).
+
+quiz: Which sentence is a polite request?
+- [ ] {Konnten Sie mir das Zimmer zeigen?}
+- [x] {Könnten Sie mir das Zimmer zeigen?}
+- [ ] {Sie konnten mir das Zimmer zeigen.}
+! {Könnten} with an umlaut is {Konjunktiv II}. {Konnten} is the past: somebody was able to do it.
+=== de
+titel: Könnten Sie …? Höflich bitten mit dem Konjunktiv II
+seo: Konjunktiv II für höfliche Bitten: könnten, würden
+meta: Mit könnten, würden, hätte und wäre klingt dein Deutsch höflicher. Formen, Beispiele aus dem Hotel und der Unterschied zu konnten und hatte.
+alt: Eine Frau spricht an der Hotelrezeption mit dem Mitarbeiter
+---
+„Ich will ein anderes Zimmer.“ – „Könnte ich vielleicht ein anderes Zimmer bekommen?“ Beide Sätze sind grammatisch richtig. Aber der zweite klingt viel freundlicher. Das liegt am Konjunktiv II.
+
+## Die wichtigsten Formen
+Eine Form kennst du schon lange: „ich möchte“. Sie kommt vom Verb „mögen“. Diese fünf Verben sind genauso nützlich:
+
+| Verb | ich / er / sie | wir / Sie | du |
+| können | könnte | könnten | könntest |
+| werden | würde | würden | würdest |
+| haben | hätte | hätten | hättest |
+| sein | wäre | wären | wärst |
+| dürfen | dürfte | dürften | dürftest |
+
+## Bitten, Vorschläge, Ratschläge
+- Können Sie mir helfen? (freundlich und normal)
+- Könnten Sie mir helfen? (höflicher)
+- Könnten Sie mir vielleicht kurz helfen? (sehr vorsichtig)
+
+Nach „würden“ steht ein Infinitiv am Satzende: Würden Sie mich bitte um sieben Uhr wecken?
+
+Mit „hätte gern“ kannst du etwas bestellen: Ich hätte gern ein Zimmer zum Garten. Mit „wäre“ kannst du auf ein Angebot reagieren: Das wäre sehr nett.
+
+„Wir könnten heute im Hotel essen“ ist ein Vorschlag. „Sie sollten den Dom besuchen“ ist ein Rat. Ohne Konjunktiv klingt der Satz anders: „Sie sollen den Dom besuchen“ bedeutet, dass jemand anders das möchte.
+
+## Auf den Umlaut achten
+Zwei kleine Punkte ändern die Bedeutung:
+
+- Konnten Sie gut schlafen? (Vergangenheit)
+- Könnten Sie leiser sprechen? (höfliche Bitte)
+
+Das gilt auch für hatte und hätte und für wurde und würde.
+
+> Du musst nicht immer den Konjunktiv benutzen. Beim Bäcker reicht „Ein Brötchen, bitte“ völlig aus.
+
+## Übung
+Mach aus diesen Sätzen höfliche Bitten: Geben Sie mir den Schlüssel. Bringen Sie mir ein Handtuch. Eine Lösung für den ersten Satz ist: Könnten Sie mir bitte den Schlüssel geben? Die Grundformen findest du im Artikel über [Modalverben](tag:02-03), die direkte Form beim [Imperativ](tag:02-27).
+
+quiz: Welcher Satz ist eine höfliche Bitte?
+- [ ] Konnten Sie mir das Zimmer zeigen?
+- [x] Könnten Sie mir das Zimmer zeigen?
+- [ ] Sie konnten mir das Zimmer zeigen.
+! „Könnten“ mit Umlaut ist Konjunktiv II. „Konnten“ ist Präteritum und spricht über die Vergangenheit.
+=== ar
+titel: كيف تطلب بأدب؟ صيغة Könnten Sie في الألمانية
+seo: الطلب المهذب بالألمانية مع Konjunktiv II
+meta: تعلّم صيغ könnte وwürde وhätte وwäre لتطلب بأدب في الألمانية، مع جدول وأمثلة من الفندق، والفرق بين konnten وkönnten الذي تصنعه نقطتان.
+alt: امرأة تتحدث مع موظف الاستقبال في فندق
+---
+حين نقول بالعربية «كنت أود أن أسأل» لا نتحدث عن الماضي، بل نلطّف الطلب بصيغة أبعد. والألمانية تفعل شيئًا قريبًا من ذلك: لديها صيغة اسمها {Konjunktiv II} تجعل الطلب أخف على السامع.
+
+قارن بين نزيلين في فندق. يقول الأول: {Ich will ein anderes Zimmer.} أريد غرفة أخرى. ويقول الثاني: {Könnte ich vielleicht ein anderes Zimmer bekommen?} هل يمكنني ربما أن أحصل على غرفة أخرى؟ الجملتان صحيحتان نحويًا، لكن الثانية ألطف بكثير.
+
+## خمسة أفعال تكفي للبداية
+أنت تعرف إحدى هذه الصيغ من قبل: {ich möchte} من الفعل {mögen}. أضف إليها:
+
+| الفعل | {ich / er / sie} | {wir / Sie} | الاستعمال |
+| {können} | {könnte} | {könnten} | طلب شيء |
+| {werden} | {würde} | {würden} | طلب فعل من شخص |
+| {haben} | {hätte} | {hätten} | الشراء والتمني |
+| {sein} | {wäre} | {wären} | الرد على عرض |
+| {dürfen} | {dürfte} | {dürften} | الاستئذان |
+
+ومع {du} تضاف {-st}: {könntest du, würdest du, hättest du}.
+
+## الطلب والاقتراح والنصيحة
+- {Können Sie mir helfen?} طلب عادي وودود.
+- {Könnten Sie mir helfen?} أكثر تهذيبًا.
+- {Könnten Sie mir vielleicht kurz helfen?} شديد اللطف.
+
+بعد {würden} يأتي المصدر في آخر الجملة: {Würden Sie mich bitte um sieben Uhr wecken?} هل توقظونني في السابعة من فضلكم؟ ومع {hätte gern} لا تحتاج إلى فعل ثانٍ: {Ich hätte gern ein Zimmer zum Garten.} أود غرفة تطل على الحديقة. وإذا عُرضت عليك مساعدة فقل: {Das wäre sehr nett.}
+
+{Wir könnten heute im Hotel essen} اقتراح وليس قرارًا. وللنصيحة نستعمل {sollte}: {Sie sollten den Dom besuchen.} أنصحكم بزيارة الكاتدرائية. أما {Sie sollen} من دون هذه الصيغة فتعني أن شخصًا آخر يطلب ذلك منكم.
+
+## نقطتان تغيّران المعنى
+علامة {Umlaut} هنا ليست زينة، فهي تفصل بين الماضي والتهذيب:
+
+- {Konnten Sie gut schlafen?} هل استطعتم النوم جيدًا؟ (ماضٍ)
+- {Könnten Sie leiser sprechen?} هل يمكنكم التحدث بصوت أخفض؟ (طلب)
+
+كرّر الأزواج بصوت عالٍ: {hatte, hätte; konnte, könnte; wurde, würde}.
+
+> التهذيب لا يعني الإطالة. عند الخباز تكفي عبارة {Ein Brötchen, bitte}. احتفظ بصيغة {Konjunktiv II} لمن تطلب منه معروفًا أو شيئًا إضافيًا أو بعض وقته.
+
+## تمرين
+حوّل الأوامر إلى طلبات: {Geben Sie mir den Schlüssel. Bringen Sie mir ein Handtuch.} من الحلول للأولى: {Könnten Sie mir bitte den Schlüssel geben?} وللمراجعة اقرأ [أفعال مثل können وdürfen](tag:02-03) و[صيغة الأمر](tag:02-27). وإذا كان هناك خلل تريد إصلاحه فانتقل إلى [الشكوى بأدب](tag:05-26).
+
+quiz: أي جملة طلب مهذب؟
+- [ ] {Konnten Sie mir das Zimmer zeigen?}
+- [x] {Könnten Sie mir das Zimmer zeigen?}
+- [ ] {Sie konnten mir das Zimmer zeigen.}
+! {Könnten} بعلامة {Umlaut} هي صيغة {Konjunktiv II}. أما {konnten} فماضٍ يعني «استطاعوا» أو «استطعتم».

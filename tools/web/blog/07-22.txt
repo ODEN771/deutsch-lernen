@@ -1,0 +1,143 @@
+tag: 07-22
+stufe: A2
+slug_de: freunde-besuchen-in-deutschland
+links: speaking, a2, vocabulary
+siehe: 05-05, 04-18, 01-12
+vokabeln:
+- der Besuch, -e | visit, visitors | زيارة، زوار
+- der Gast, ¨-e | guest | ضيف
+- das Gastgeschenk, -e | gift for the host | هدية للمضيف
+- klingeln, klingelt, hat geklingelt | to ring the bell | يقرع الجرس
+- mitbringen, bringt mit, hat mitgebracht | to bring along | يحضر معه
+- ausziehen, zieht aus, hat ausgezogen | to take off (clothes) | يخلع
+- der Hausschuh, -e | slipper | خف منزلي
+- pünktlich | on time | في الموعد
+=== en
+titel: Visiting friends in Germany: what to say and bring
+seo: Visiting friends in Germany: gifts, shoes, phrases
+meta: Invited to a friend's home in Germany? When to arrive, what to do with your shoes, which small gifts work and how to say goodbye in German.
+alt: A visitor waves as she comes in while one friend cooks and another reads
+---
+{Komm rein!} The door is open, something is cooking, and you are standing in the hall with your bag. The next two minutes are the part that guests worry about most. Every home has its own habits, so treat what follows as a guide and watch what the others do.
+
+## At the door
+- {Hallo! Schön, dass du da bist!} Hello, good to see you!
+- {Danke für die Einladung!} Thank you for inviting me!
+- {Wo kann ich meine Jacke hinhängen?} Where can I hang my jacket?
+- {Soll ich die Schuhe ausziehen?} Shall I take my shoes off?
+
+The last question is worth asking every time. In many homes people take off their shoes, in others guests keep them on. If you hear {Lass sie ruhig an}, keep them on. If you hear {Ja, bitte}, you may be offered {Hausschuhe}, slippers.
+
+## When to ring
+For a meal, many hosts expect you at the agreed time or a few minutes after it. Being early can be awkward, because someone may still be in the shower. If you are more than about ten minutes late, send a message: {Ich komme eine Viertelstunde später. Tut mir leid!} At a party with an open start, nobody checks the clock. There is more on this in [our article on punctuality](tag:01-12).
+
+## Something in your hand
+A small gift is common, but it is not an entrance ticket. Good choices are flowers, chocolate, fruit, something you baked or a speciality from your country. Hand it over with one sentence: {Ich habe dir eine Kleinigkeit mitgebracht.}
+
+Think about the person. Not everyone drinks alcohol, and some people avoid gelatine or nuts. If you do not know, ask before you come: {Kann ich etwas zum Essen mitbringen?}
+
+Some hosts unwrap a present at once, others put it aside and open it later. Neither means that they dislike it.
+
+## During the visit
+
+| You want to | You say |
+| help | {Kann ich dir helfen?} |
+| find the bathroom | {Wo ist bitte die Toilette?} |
+| praise the flat | {Ihr habt es wirklich schön hier!} |
+| leave | {Ich muss langsam los.} |
+
+{Langsam} does not mean that you walk slowly. It announces that you will go soon, and it often opens another ten minutes of talking. At the door you can say {Danke für den schönen Abend! Nächstes Mal kommt ihr zu mir.}
+
+> A short message the next day is a friendly touch: {Es war sehr schön gestern. Danke noch mal!}
+
+How to write or accept the invitation is covered in [inviting someone](tag:05-05). For the meal itself, read about [table manners](tag:04-18).
+
+quiz: You ask: {Soll ich die Schuhe ausziehen?} Your friend says: {Nein, lass sie ruhig an.} What do you do?
+- [x] You keep your shoes on.
+- [ ] You take your shoes off.
+- [ ] You put on slippers.
+! {Anlassen} means to keep something on. {Ruhig} here means "feel free to", not "quiet".
+=== de
+titel: Bei Freunden zu Besuch: Schuhe, Geschenke, Sätze
+seo: Freunde besuchen in Deutschland: Tipps und Sätze
+meta: Du bist bei Freunden eingeladen? Wann du klingelst, was du mitbringst und was du an der Tür sagst: einfache Sätze für deinen Besuch.
+alt: Eine Besucherin winkt an der Tür, ein Freund liest, eine Freundin kocht
+---
+„Komm rein!“ Die Tür ist offen, und es riecht nach Essen. Was sagst du jetzt? Jede Wohnung hat ihre eigenen Regeln. Diese Tipps helfen dir am Anfang.
+
+## An der Tür
+- Hallo! Danke für die Einladung!
+- Wo kann ich meine Jacke hinhängen?
+- Soll ich die Schuhe ausziehen?
+
+Die letzte Frage ist immer gut. In vielen Wohnungen zieht man die Schuhe aus, in anderen nicht. „Lass sie ruhig an“ heißt: Du kannst die Schuhe anbehalten. Manchmal bekommst du auch Hausschuhe.
+
+## Wann klingelst du?
+Beim Essen kommen viele Gäste pünktlich oder ein paar Minuten später. Komm lieber nicht zu früh. Kommst du mehr als zehn Minuten zu spät? Dann schreib kurz: „Ich komme eine Viertelstunde später. Tut mir leid!“ Mehr liest du im Text über [Pünktlichkeit](tag:01-12).
+
+## Ein kleines Geschenk
+Viele Gäste bringen etwas mit, aber es ist keine Pflicht. Blumen, Schokolade, Obst oder etwas aus deinem Land sind gute Ideen. Dazu sagst du: „Ich habe dir eine Kleinigkeit mitgebracht.“
+
+Nicht alle Menschen trinken Alkohol, und manche essen keine Nüsse oder keine Gelatine. Frag vorher: „Kann ich etwas zum Essen mitbringen?“
+
+## Während des Besuchs
+
+| Du möchtest | Du sagst |
+| helfen | Kann ich dir helfen? |
+| ins Bad gehen | Wo ist bitte die Toilette? |
+| etwas Nettes sagen | Ihr habt es wirklich schön hier! |
+| nach Hause gehen | Ich muss langsam los. |
+
+„Langsam“ bedeutet hier: bald. Zum Abschied kannst du sagen: „Danke für den schönen Abend! Nächstes Mal kommt ihr zu mir.“
+
+> Schreib am nächsten Tag eine kurze Nachricht: „Es war sehr schön gestern. Danke noch mal!“
+
+So kannst du selbst [jemanden einladen](tag:05-05). Und das sagt man [beim Essen](tag:04-18).
+
+quiz: Du fragst: „Soll ich die Schuhe ausziehen?“ Dein Freund sagt: „Nein, lass sie ruhig an.“ Was machst du?
+- [x] Du behältst die Schuhe an.
+- [ ] Du ziehst die Schuhe aus.
+- [ ] Du ziehst Hausschuhe an.
+! „Anlassen“ heißt: Man zieht etwas nicht aus. „Ruhig“ bedeutet hier: Das ist kein Problem.
+=== ar
+titel: زيارة الأصدقاء في ألمانيا: ماذا تقول وماذا تحضر؟
+seo: زيارة الأصدقاء في ألمانيا: الهدية والحذاء والجمل
+meta: دعاك صديق إلى بيته في ألمانيا؟ متى تصل، وهل تخلع حذاءك، وما الهدية الصغيرة المناسبة، وجمل ألمانية من لحظة الدخول حتى الوداع.
+alt: زائرة تلوّح بيدها عند الباب وصديقة تطبخ وصديق يقرأ
+---
+{Komm rein!} أي: تفضل بالدخول. فُتح الباب ورائحة الطعام في المكان وأنت واقف في المدخل. لكل بيت عاداته في ألمانيا كما في غيرها، فخذ ما يأتي على أنه إرشاد لا قانون، وانظر إلى ما يفعله الآخرون.
+
+## عند الباب
+- {Danke für die Einladung!} شكرًا على الدعوة!
+- {Wo kann ich meine Jacke hinhängen?} أين أعلّق سترتي؟
+- {Soll ich die Schuhe ausziehen?} هل أخلع حذائي؟
+
+السؤال الأخير مفيد في كل زيارة. فكثيرون في ألمانيا يخلعون أحذيتهم في البيت، وآخرون لا يفعلون. إذا سمعت {Lass sie ruhig an} فأبقِ حذاءك، وإذا سمعت {Ja, bitte} فقد يقدمون لك {Hausschuhe}، أي خفًّا منزليًا.
+
+## متى تقرع الجرس؟
+إذا كنت مدعوًا إلى الطعام فالمتوقع غالبًا أن تصل في الموعد أو بعده بدقائق قليلة. ولا تصل قبله، فربما ما زال المضيف يستعد. وإن تأخرت أكثر من عشر دقائق تقريبًا فأرسل رسالة: {Ich komme eine Viertelstunde später. Tut mir leid!} سأتأخر ربع ساعة، آسف! وللمزيد اقرأ عن [المواعيد في ألمانيا](tag:01-12).
+
+## هدية صغيرة
+اعتاد كثير من الضيوف أن يحضروا شيئًا بسيطًا، لكنه ليس واجبًا. تصلح الورود والشوكولاتة والفاكهة، وكذلك حلوى من بلدك، وهي بداية جيدة للحديث. قل وأنت تقدمها: {Ich habe dir eine Kleinigkeit mitgebracht.} أحضرت لك شيئًا بسيطًا.
+
+فكّر في الشخص نفسه: ليس كل الناس يشربون الكحول، وبعضهم لا يأكل الجيلاتين أو المكسرات. وإن كنت أنت من لا يأكل شيئًا معينًا فأخبر المضيف قبل الزيارة. وقد تُفتح الهدية فورًا وقد تُترك إلى ما بعد، ولا يعني ذلك أنها لم تعجبهم.
+
+## أثناء الزيارة
+
+| تريد أن | تقول |
+| تساعد | {Kann ich dir helfen?} |
+| تسأل عن الحمام | {Wo ist bitte die Toilette?} |
+| تمدح البيت | {Ihr habt es wirklich schön hier!} |
+| تنصرف | {Ich muss langsam los.} |
+
+كلمة {langsam} تعني «ببطء»، لكنها هنا تعني أنك ستنصرف بعد قليل، وكثيرًا ما يمتد الحديث بعدها عشر دقائق. وعند الباب قل: {Danke für den schönen Abend! Nächstes Mal kommt ihr zu mir.} شكرًا على الأمسية الجميلة، في المرة القادمة تأتون إليّ.
+
+> رسالة قصيرة في اليوم التالي لفتة لطيفة: {Es war sehr schön gestern. Danke noch mal!}
+
+لكتابة الدعوة أو الرد عليها اقرأ [كيف تدعو شخصًا بالألمانية](tag:05-05)، وللحديث على المائدة اقرأ [آداب الطعام](tag:04-18).
+
+quiz: تسأل: {Soll ich die Schuhe ausziehen?} فيقول صديقك: {Nein, lass sie ruhig an.} ماذا تفعل؟
+- [x] تبقي حذاءك في قدميك.
+- [ ] تخلع حذاءك.
+- [ ] تلبس خفًّا منزليًا.
+! {Anlassen} تعني أن تُبقي ما تلبسه. وكلمة {ruhig} معناها هنا «لا بأس، تفضل» وليس «هادئ».

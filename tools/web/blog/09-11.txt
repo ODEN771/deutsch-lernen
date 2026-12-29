@@ -1,0 +1,144 @@
+tag: 09-11
+stufe: B1
+slug_de: tag-des-offenen-denkmals-einfach-erklaert
+links: b1, reading, speaking
+siehe: 07-17, 06-29, 06-10
+vokabeln:
+- das Denkmal, ¨-er (auch: -e) | monument, listed building | نصب تذكاري، مبنى أثري محمي
+- der Denkmalschutz (Sg.) | heritage protection | حماية المباني التاريخية
+- die Führung, -en | guided tour | جولة مع مرشد
+- das Gebäude, - | building | مبنى
+- erhalten, erhält, hat erhalten | to preserve; to receive | يحافظ على؛ يتلقى
+- der Eintritt (Sg.) | admission | الدخول، رسم الدخول
+- abreißen, reißt ab, hat abgerissen | to demolish | يهدم
+=== en
+titel: Tag des offenen Denkmals: old doors open for a day
+seo: Tag des offenen Denkmals: Open Monument Day explained
+meta: On the second Sunday in September thousands of historic buildings in Germany open their doors. What to expect, plus German questions for your guided tour.
+alt: A row of old houses in a small town next to a new building with scaffolding and a crane
+---
+A water tower, a factory hall, a farmhouse from another century: once a year you can walk into places that are usually locked. {Der Tag des offenen Denkmals} takes place on the second Sunday in September, so the date changes. In 2027 it is 12 September, in 2028 it is 10 September.
+
+## What happens on this Sunday
+The day has existed throughout Germany since 1993. {Die Deutsche Stiftung Denkmalschutz}, a foundation for the protection of historic buildings, coordinates it, and it is the German part of the European Heritage Days. In 2026 more than 7,000 monuments took part.
+
+There are tours, talks and concerts. Admission is normally free. Popular tours may need a booking, so look at the programme on the official website a few days before. Every year has its own theme, and some cities, such as Berlin, start on the Saturday.
+
+## Denkmal does not only mean statue
+In a dictionary you find "monument" for {das Denkmal}, and many people think of a man on a horse. In German the word is wider. A house, a bridge or a railway station can be {ein Denkmal} if it is protected by law because of its value for history, art or science.
+
+| German | Meaning |
+| {das Denkmal} | monument, protected building |
+| {der Denkmalschutz} | protection of historic buildings |
+| {das Mahnmal} | memorial that warns against repeating a wrong |
+| {das Baudenkmal} | protected building or structure |
+
+The usual phrase is {unter Denkmalschutz stehen}: {Das Haus steht unter Denkmalschutz.} The owner then needs permission before changing it. Each state has its own law on this.
+
+You will see two plurals, {Denkmäler} and {Denkmale}. Both are correct.
+
+## Old next to new
+Many towns look like our picture: old fronts on one side, a crane on the other. That gives you good material for speaking. {Soll man das alte Haus erhalten oder abreißen?} Try one reason for each side: {Es gehört zur Geschichte der Stadt.} {Die Stadt braucht neue Wohnungen.}
+
+## Questions for the guide
+- {Wann wurde das Gebäude gebaut?} When was the building built?
+- {Wer hat hier früher gewohnt?} Who used to live here?
+- {Was wurde später verändert?} What was changed later?
+- {Darf man hier fotografieren?} May one take photos here?
+
+Two of these use the passive in the past. If {wurde gebaut} is new to you, read [the German passive](tag:06-10) first.
+
+> Can't follow the tour? Ask at the start: {Könnten Sie bitte etwas langsamer sprechen? Ich lerne noch Deutsch.}
+
+For places that are open all year, see our articles on [UNESCO sites](tag:07-17) and [five castles](tag:06-29).
+
+quiz: You read on a sign: {Dieses Haus steht unter Denkmalschutz.} What does it mean?
+- [ ] The house will soon be demolished.
+- [x] The house is protected because of its historic value.
+- [ ] There is a statue under the house.
+! {Unter Denkmalschutz stehen} is a fixed phrase: the law protects the building. {Unter} does not describe a place here.
+=== de
+titel: Tag des offenen Denkmals: Türen auf!
+seo: Tag des offenen Denkmals: Termin, Programm, Wörter
+meta: Am zweiten Sonntag im September öffnen viele alte Gebäude ihre Türen. Was du dort sehen kannst, was ein Denkmal ist und welche Fragen du stellen kannst.
+alt: Alte Häuser in einer kleinen Stadt, daneben ein Neubau mit Gerüst und Kran
+---
+Ein alter Wasserturm, eine Fabrik oder ein Bauernhaus: Viele historische Gebäude sind normalerweise geschlossen. Am Tag des offenen Denkmals kannst du sie besuchen. Er findet immer am zweiten Sonntag im September statt, 2027 also am 12. September und 2028 am 10. September.
+
+## Was passiert an diesem Tag?
+Den Tag gibt es in ganz Deutschland seit 1993. Die Deutsche Stiftung Denkmalschutz koordiniert ihn. 2026 haben mehr als 7.000 Denkmale mitgemacht. Es gibt Führungen, Vorträge und Konzerte. Der Eintritt ist normalerweise kostenlos. Für manche Führungen musst du dich anmelden. Das Programm steht vorher im Internet.
+
+## Was ist ein Denkmal?
+Viele denken bei diesem Wort an eine Statue. Aber auch ein Wohnhaus, eine Brücke oder ein Bahnhof kann ein Denkmal sein. Das Gebäude ist dann wichtig für die Geschichte, die Kunst oder die Wissenschaft, und ein Gesetz schützt es. Man sagt: Das Haus steht unter Denkmalschutz. Wer es verändern will, braucht eine Erlaubnis.
+
+Der Plural hat zwei richtige Formen: die Denkmäler und die Denkmale.
+
+## Erhalten oder abreißen?
+In vielen Städten stehen alte Häuser neben neuen. Darüber kann man gut diskutieren:
+
+- Das alte Haus gehört zur Geschichte der Stadt. Man soll es erhalten.
+- Die Stadt braucht neue Wohnungen. Man soll es abreißen.
+
+Was meinst du? Schreib zwei Sätze mit „weil“.
+
+## Fragen für die Führung
+- Wann wurde das Gebäude gebaut?
+- Wer hat hier früher gewohnt?
+- Was wurde später verändert?
+- Darf man hier fotografieren?
+
+> Du verstehst nicht alles? Sag am Anfang: „Könnten Sie bitte etwas langsamer sprechen? Ich lerne noch Deutsch.“
+
+„Wurde gebaut“ ist Passiv. Mehr dazu liest du im Artikel über [das Passiv](tag:06-10). Orte für das ganze Jahr findest du bei den [Burgen und Schlössern](tag:06-29).
+
+quiz: Auf einem Schild steht: „Dieses Haus steht unter Denkmalschutz.“ Was bedeutet das?
+- [ ] Das Haus wird bald abgerissen.
+- [x] Das Haus ist geschützt, weil es historisch wichtig ist.
+- [ ] Unter dem Haus steht eine Statue.
+! „Unter Denkmalschutz stehen“ ist ein fester Ausdruck: Ein Gesetz schützt das Gebäude.
+=== ar
+titel: يوم المعالم المفتوحة: أبواب قديمة تُفتح يومًا واحدًا
+seo: Tag des offenen Denkmals: يوم المعالم في ألمانيا
+meta: في الأحد الثاني من سبتمبر تفتح آلاف المباني التاريخية في ألمانيا أبوابها للزوار. تعرّف إلى هذا اليوم ومعنى Denkmal، وتعلّم أسئلة تطرحها على المرشد.
+alt: صف من البيوت القديمة في مدينة صغيرة، وبجانبها مبنى جديد عليه سقالات ورافعة
+---
+برج ماء قديم، أو مصنع متوقف، أو بيت ريفي عمره قرون: أماكن تمر بها طوال السنة وبابها مغلق. في {Tag des offenen Denkmals} يمكنك أن تدخلها. موعده الأحد الثاني من شهر سبتمبر، فالتاريخ يتغير: 12 سبتمبر في عام 2027، و10 سبتمبر في عام 2028.
+
+## ماذا يحدث في هذا الأحد؟
+يقام هذا اليوم في أنحاء ألمانيا منذ عام 1993، وتنسقه مؤسسة تُعنى بحماية المباني التاريخية اسمها {Deutsche Stiftung Denkmalschutz}. وهو المشاركة الألمانية في أيام التراث الأوروبي. وفي عام 2026 شارك فيه أكثر من 7000 معلم.
+
+ستجد جولات مع مرشدين ومحاضرات وحفلات موسيقية. الدخول مجاني في العادة، غير أن بعض الجولات يحتاج إلى حجز مسبق، فاطّلع على البرنامج في الموقع الرسمي قبل أيام. ولكل سنة شعار خاص بها.
+
+## Denkmal ليست تمثالًا فقط
+كلمة {das Denkmal} قريبة في تركيبها من كلمة «تذكار»، ففيها الفعل {denken} أي «يفكر». لكنها لا تعني النصب والتماثيل وحدها، فقد يكون البيت أو الجسر أو محطة القطار {ein Denkmal} إذا كان القانون يحميه لقيمته التاريخية أو الفنية أو العلمية.
+
+| الكلمة | المعنى |
+| {das Denkmal} | نصب، أو مبنى تاريخي محمي |
+| {der Denkmalschutz} | حماية المباني التاريخية |
+| {das Mahnmal} | نصب يحذّر من تكرار مأساة |
+
+والعبارة الثابتة هي: {Das Haus steht unter Denkmalschutz.} أي إن البيت محمي قانونًا، ولا يجوز لمالكه أن يغيّر فيه من دون إذن. وللكلمة صيغتا جمع صحيحتان: {Denkmäler} و{Denkmale}.
+
+## القديم بجوار الجديد
+في مدن كثيرة ترى واجهات قديمة في جانب ورافعة بناء في الجانب الآخر. وهذا موضوع جيد للتدرب على النقاش: {Soll man das alte Haus erhalten oder abreißen?} هل نحافظ على البيت القديم أم نهدمه؟
+
+- {Es gehört zur Geschichte der Stadt.} إنه جزء من تاريخ المدينة.
+- {Die Stadt braucht neue Wohnungen.} المدينة بحاجة إلى مساكن جديدة.
+
+## أسئلة تطرحها على المرشد
+- {Wann wurde das Gebäude gebaut?} متى بُني هذا المبنى؟
+- {Wer hat hier früher gewohnt?} من كان يسكن هنا قديمًا؟
+- {Was wurde später verändert?} ما الذي تغيّر لاحقًا؟
+- {Darf man hier fotografieren?} هل التصوير مسموح هنا؟
+
+لاحظ أن {wurde gebaut} تقابل «بُني»، أي الفعل المبني للمجهول، وتجد شرحه في مقال [المبني للمجهول](tag:06-10).
+
+> إن كان الكلام سريعًا فقل في البداية: {Könnten Sie bitte etwas langsamer sprechen? Ich lerne noch Deutsch.}
+
+وإذا أردت أماكن تزورها في بقية السنة، فاقرأ عن [خمس قلاع ألمانية](tag:06-29).
+
+quiz: تقرأ على لافتة: {Dieses Haus steht unter Denkmalschutz.} ما معناها؟
+- [ ] سيُهدم البيت قريبًا.
+- [x] البيت محمي لقيمته التاريخية.
+- [ ] يوجد تمثال تحت البيت.
+! {Unter Denkmalschutz stehen} عبارة ثابتة معناها أن القانون يحمي المبنى، ولا تدل {unter} هنا على المكان.

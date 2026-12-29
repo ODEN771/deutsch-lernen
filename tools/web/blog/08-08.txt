@@ -1,0 +1,169 @@
+tag: 08-08
+stufe: A2
+slug_de: kleidung-und-materialien-auf-deutsch
+links: vocabulary, a2, exercises
+siehe: 01-31, 07-02, 03-17
+vokabeln:
+- der Pullover, - | jumper, sweater | كنزة
+- die Baumwolle (Singular) | cotton | قطن
+- die Wolle (Singular) | wool | صوف
+- das Leder (Singular) | leather | جلد
+- gestreift | striped | مخطط
+- kariert | checked | بمربعات
+- waschen, wäscht, hat gewaschen | to wash | يغسل
+- der Trockner, - | tumble dryer | مجفف ملابس
+=== en
+titel: German words for clothes and materials
+seo: German clothes vocabulary: items, materials, care
+meta: Clothes with their articles, materials with aus, patterns from striped to checked and the words on a care label: German vocabulary for your wardrobe.
+alt: A man holds up a patterned jumper and a woman a red jacket in a launderette
+---
+{Ist der Pullover aus Wolle?} Ask this before you put a jumper into the washing machine, and you may save it. With the names of clothes, five materials and a few words from the care label, you can sort a whole basket of laundry in German.
+
+## Clothes with their articles
+
+| {der} | {die} | {das} |
+| {der Pullover} (jumper) | {die Hose} (trousers) | {das Hemd} (shirt) |
+| {der Rock} (skirt) | {die Jacke} (jacket) | {das Kleid} (dress) |
+| {der Mantel} (coat) | {die Bluse} (blouse) | {das T-Shirt} (T-shirt) |
+| {der Gürtel} (belt) | {die Mütze} (woolly hat) | {das Tuch} (scarf, cloth) |
+
+Some things usually come in pairs and appear in the plural: {die Schuhe, die Socken, die Handschuhe}. The last one is a small gift: {Handschuhe} are literally "hand shoes".
+
+## Material and pattern
+Use {aus} and the material, without an article:
+
+- {aus Baumwolle}: made of cotton
+- {aus Wolle}: made of wool
+- {aus Leinen}: made of linen
+- {aus Seide}: made of silk
+- {aus Leder}: made of leather
+
+{Die Jacke ist aus Leder. Ich suche ein Hemd aus Baumwolle.} You can also build one word: {die Lederjacke, das Baumwollhemd, der Wollpullover}. The last part decides the article.
+
+Now the pattern: {gestreift} means striped, {kariert} checked, {gepunktet} spotted, {gemustert} patterned and {einfarbig} in one colour. After {sein} these words stay as they are: {Das Hemd ist kariert.} Before the noun they need an ending: {ein kariertes Hemd}. The first rules are in our [introduction to adjective endings](tag:03-17).
+
+## Reading the label
+Care instructions are often short infinitives without a subject:
+
+- {Bei 30 Grad waschen.} Wash at 30 degrees.
+- {Von Hand waschen.} Wash by hand.
+- {Nicht in den Trockner geben.} Do not tumble dry.
+- {Nicht bügeln.} Do not iron.
+
+If something has gone wrong, you will need this sentence: {Mein Pullover ist beim Waschen eingelaufen.} My jumper shrank in the wash.
+
+## Three verbs for wearing
+{Tragen} and {anhaben} both mean "to wear": {Sie trägt eine rote Jacke. Sie hat eine rote Jacke an.} The second is more common in conversation. {Anziehen} is the moment when you put something on: {Zieh eine Jacke an, es ist kalt!}
+
+> Open your wardrobe and describe five things in one sentence each: item, colour, material. {Mein Mantel ist grau und aus Wolle.}
+
+How to ask for a size and try things on is in [shopping for clothes](tag:01-31).
+
+quiz: Complete the sentence: {Die Socken sind ___ Baumwolle.}
+- [ ] {von}
+- [x] {aus}
+- [ ] {bei}
+! For the material, German uses {aus} without an article: {aus Baumwolle, aus Leder, aus Seide}.
+=== de
+titel: Kleidung und Materialien: wichtige Wörter
+seo: Kleidung auf Deutsch: Wörter, Materialien, Muster
+meta: Der Pullover aus Wolle, das karierte Hemd: Lerne Kleidung mit Artikel, Materialien, Muster und die Wörter auf dem Etikett.
+alt: Ein Mann hält einen gemusterten Pullover hoch, eine Frau eine rote Jacke, hinter ihnen Waschmaschinen
+---
+Ist der Pullover aus Wolle? Das ist eine gute Frage vor dem Waschen. Hier lernst du Wörter für Kleidung, für Materialien und für das Etikett.
+
+## Kleidung mit Artikel
+
+| der | die | das |
+| der Pullover | die Hose | das Hemd |
+| der Rock | die Jacke | das Kleid |
+| der Mantel | die Bluse | das T-Shirt |
+| der Gürtel | die Mütze | das Tuch |
+
+Diese Wörter stehen meistens im Plural: die Schuhe, die Socken, die Handschuhe.
+
+## Material und Muster
+Sag „aus“ und das Material. Du brauchst keinen Artikel:
+
+- Das Hemd ist aus Baumwolle.
+- Der Schal ist aus Wolle.
+- Die Hose ist aus Leinen.
+- Die Bluse ist aus Seide.
+- Die Jacke ist aus Leder.
+
+Oft gibt es auch ein langes Wort: die Lederjacke, das Baumwollhemd, der Wollpullover.
+
+Und das Muster? Ein Hemd kann gestreift, kariert, gepunktet oder einfarbig sein. Vor dem Nomen bekommt das Wort eine Endung: Das Hemd ist kariert. Es ist ein kariertes Hemd. Mehr dazu steht im Text über [Adjektivendungen](tag:03-17).
+
+## Was steht auf dem Etikett?
+- Bei 30 Grad waschen.
+- Von Hand waschen.
+- Nicht in den Trockner geben.
+- Nicht bügeln.
+
+Ist der Pullover nach dem Waschen zu klein? Dann sagst du: Mein Pullover ist eingelaufen.
+
+## Tragen, anhaben, anziehen
+Sie trägt eine rote Jacke. Sie hat eine rote Jacke an. Beide Sätze bedeuten das Gleiche. „Anziehen“ ist anders: Ich ziehe die Jacke an, und dann gehe ich aus dem Haus.
+
+> Mach deinen Kleiderschrank auf und beschreib fünf Dinge: Mein Mantel ist grau und aus Wolle.
+
+Sätze für das Geschäft findest du im Text [Kleidung kaufen](tag:01-31).
+
+quiz: Ergänze: Die Socken sind ___ Baumwolle.
+- [ ] von
+- [x] aus
+- [ ] bei
+! Beim Material sagt man „aus“, ohne Artikel: aus Baumwolle, aus Leder, aus Seide.
+=== ar
+titel: الملابس والأقمشة بالألمانية: كلمات وجمل
+seo: الملابس بالألمانية: الأسماء والأقمشة وبطاقة الغسيل
+meta: أسماء الملابس مع أدوات التعريف، وكيف تقول من القطن أو من الصوف، والنقوش مثل المخطط والمربعات، وكلمات بطاقة العناية بالملابس بالألمانية.
+alt: رجل يرفع كنزة منقوشة وامرأة تحمل سترة حمراء في مغسلة ملابس عامة
+---
+{Ist der Pullover aus Wolle?} هل الكنزة من الصوف؟ سؤال صغير قبل تشغيل الغسالة قد ينقذ كنزتك. وتكفيك أسماء الملابس وخمسة أقمشة وبعض كلمات بطاقة الغسيل لتفرز سلة كاملة بالألمانية.
+
+## الملابس مع أداة التعريف
+
+| {der} | {die} | {das} |
+| {der Pullover} كنزة | {die Hose} بنطال | {das Hemd} قميص |
+| {der Rock} تنورة | {die Jacke} سترة | {das Kleid} فستان |
+| {der Mantel} معطف | {die Bluse} بلوزة | {das T-Shirt} تي شيرت |
+| {der Gürtel} حزام | {die Mütze} قبعة صوفية | {das Tuch} وشاح أو قطعة قماش |
+
+ولاحظ أن {der Rock} مذكر مع أن التنورة مؤنثة في العربية. وهناك أشياء تأتي أزواجًا فتُستعمل بالجمع: {die Schuhe} الأحذية، {die Socken} الجوارب، {die Handschuhe} القفازات، وحرفيًا «أحذية اليدين».
+
+## القماش والنقش
+الأمر هنا قريب من العربية: «من القطن» هي {aus Baumwolle}، لكن من دون أداة تعريف.
+
+- {aus Baumwolle} من القطن
+- {aus Wolle} من الصوف
+- {aus Leinen} من الكتان
+- {aus Seide} من الحرير
+- {aus Leder} من الجلد
+
+مثال: {Ich suche ein Hemd aus Baumwolle.} ويمكنك دمج الكلمتين: {die Lederjacke} سترة جلدية، {der Wollpullover} كنزة صوفية. والكلمة الأخيرة هي التي تحدد الأداة.
+
+ولوصف النقش: {gestreift} مخطط، {kariert} بمربعات، {gepunktet} منقّط، {gemustert} منقوش، {einfarbig} بلون واحد. تبقى الصفة كما هي بعد {sein}: {Das Hemd ist kariert.} وتأخذ نهاية قبل الاسم: {ein kariertes Hemd}. راجع [بداية هادئة مع نهايات الصفات](tag:03-17).
+
+## ماذا كُتب على البطاقة؟
+- {Bei 30 Grad waschen.} يُغسل على 30 درجة.
+- {Von Hand waschen.} يُغسل باليد.
+- {Nicht in den Trockner geben.} لا يوضع في المجفف.
+- {Nicht bügeln.} لا يُكوى.
+
+وإذا فات الأوان فالجملة هي: {Mein Pullover ist beim Waschen eingelaufen.} انكمشت كنزتي في الغسيل.
+
+## يلبس أم يرتدي؟
+في العربية تقول «ألبس السترة» وأنت تضعها عليك، وتقولها أحيانًا وهي عليك. الألمانية تفرّق: {anziehen} لحظة اللبس، و{tragen} أو {anhaben} حين تكون الملابس عليك. {Zieh eine Jacke an, es ist kalt!} البس سترة، الجو بارد! {Sie hat eine rote Jacke an.} هي ترتدي سترة حمراء.
+
+> افتح خزانتك وصف خمس قطع: {Mein Mantel ist grau und aus Wolle.}
+
+أما المقاسات وغرفة القياس فتجدها في مقال [شراء الملابس بالألمانية](tag:01-31).
+
+quiz: أكمل الجملة: {Die Socken sind ___ Baumwolle.}
+- [ ] {von}
+- [x] {aus}
+- [ ] {bei}
+! للحديث عن المادة نستعمل {aus} بلا أداة تعريف: {aus Baumwolle, aus Leder, aus Seide}.

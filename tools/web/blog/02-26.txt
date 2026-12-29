@@ -1,0 +1,142 @@
+tag: 02-26
+stufe: A2
+slug_de: lange-deutsche-woerter-verstehen
+links: vocabulary, a2, reading
+siehe: 01-05, 01-03, 02-15
+vokabeln:
+- das Wort, ¨-er | word | كلمة
+- der Schlüssel, - | key | مفتاح
+- der Kühlschrank, ¨-e | fridge | ثلاجة
+- die Sonnenblume, -n | sunflower | زهرة عباد الشمس
+- die Spielkarte, -n | playing card | ورقة لعب
+- das Kartenspiel, -e | card game | لعبة ورق
+- zusammensetzen, setzt zusammen, hat zusammengesetzt | to put together | يركّب، يجمع
+=== en
+titel: How German builds such long words
+seo: German compound words: how to read long words
+meta: Haustürschlüssel is three small words in one. Learn to read German compounds from right to left, find their gender and place the linking s.
+alt: A hand builds a tower from coloured wooden blocks
+---
+{Haustürschlüssel} looks like a wall of letters. Take it apart and you find three words from your first weeks of German: {Haus}, {Tür}, {Schlüssel}. It is the key to the front door. German stacks words like wooden blocks, and English often does the same but leaves spaces.
+
+## Read from the right
+The last block tells you what the thing is. Everything before it only describes it.
+
+- {die Tischlampe}: a lamp, for the table
+- {der Kartoffelsalat}: a salad, made with potatoes
+- {das Kartenspiel}: a game, played with cards
+- {die Spielkarte}: a card, used for playing
+
+The last two show that order matters. Swap the blocks and you get a different thing.
+
+## One word decides the article
+The last block also decides gender and plural. You do not need to learn the article of a long word again if you know the short one.
+
+| Parts | Compound | Plural |
+| {das Haus + die Tür} | {die Haustür} | {die Haustüren} |
+| {die Sonne + die Blume} | {die Sonnenblume} | {die Sonnenblumen} |
+| {kühl + der Schrank} | {der Kühlschrank} | {die Kühlschränke} |
+
+The first part can be a noun, an adjective ({die Großstadt}) or a verb without its ending ({das Wohnzimmer}, from {wohnen}).
+
+## The glue between the blocks
+Sometimes a letter or two appears in between: {der Geburtstag}, {die Sonnenbrille}, {der Kindergarten}. More than half of all compounds have no such glue. The most common one is {-s-}.
+
+One pattern is reliable. After {-ung}, {-heit}, {-keit}, {-schaft} and {-ion}, you normally add {-s-}: {die Wohnungstür}, {die Gesundheitskarte}, {der Informationsabend}. For other words, learn the compound as you hear it.
+
+> Say the first block with the strongest stress: {HAUStür}, {KÜHLschrank}. This helps listeners notice that the parts belong together.
+
+## How long can it get?
+There is no fixed limit. A famous example was a law in the state of Mecklenburg-Vorpommern. Part of its title was {Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz}, 63 letters about who checks beef labels. The law was repealed in 2013. In daily life most compounds have two or three parts.
+
+When you meet a monster in a letter, draw lines between the parts, start at the end and work back. The article rules behind the last block are in [der, die, das explained](tag:01-05), and short words to combine are waiting on the [vocabulary page](page:vocabulary).
+
+quiz: Which article is right for {Haustürschlüssel}?
+- [ ] {das}, because of {das Haus}
+- [ ] {die}, because of {die Tür}
+- [x] {der}, because of {der Schlüssel}
+! The last part decides: {der Schlüssel}, so {der Haustürschlüssel}.
+=== de
+titel: Warum sind deutsche Wörter so lang?
+seo: Lange deutsche Wörter: Komposita einfach erklärt
+meta: Haus + Tür + Schlüssel = Haustürschlüssel. So liest du lange Wörter von rechts nach links, findest den Artikel und lernst das Fugen-s kennen.
+alt: Eine Hand baut einen Turm aus bunten Holzklötzen
+---
+Haustürschlüssel: Das Wort ist lang, aber nicht schwer. Es hat drei Teile: Haus, Tür und Schlüssel. Mit diesem Schlüssel öffnest du die Haustür. So ein Wort heißt Kompositum.
+
+## Lies von rechts nach links
+Das letzte Wort sagt, was es ist. Die Wörter davor beschreiben es genauer.
+
+- die Tischlampe: eine Lampe für den Tisch
+- der Kartoffelsalat: ein Salat aus Kartoffeln
+- das Kartenspiel: ein Spiel mit Karten
+- die Spielkarte: eine Karte zum Spielen
+
+## Das letzte Wort hat den Artikel
+
+| Teile | Kompositum | Plural |
+| das Haus + die Tür | die Haustür | die Haustüren |
+| die Sonne + die Blume | die Sonnenblume | die Sonnenblumen |
+| kühl + der Schrank | der Kühlschrank | die Kühlschränke |
+
+Der erste Teil ist oft ein Nomen. Es kann aber auch ein Adjektiv sein (die Großstadt) oder ein Verb (das Wohnzimmer).
+
+## Buchstaben in der Mitte
+Manchmal stehen zwischen den Teilen ein oder zwei Buchstaben: der Geburtstag, die Sonnenbrille, der Kindergarten. Nach -ung, -heit, -keit, -schaft und -ion steht normalerweise ein s: die Wohnungstür, die Gesundheitskarte, der Informationsabend.
+
+> Sprich den ersten Teil am stärksten: HAUStür, KÜHLschrank.
+
+## Wie lang kann ein Wort sein?
+Es gibt keine feste Grenze. In Mecklenburg-Vorpommern gab es bis 2013 ein Gesetz mit einem Wort aus 63 Buchstaben im Titel: Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz. Im Alltag haben die meisten langen Wörter nur zwei oder drei Teile.
+
+Findest du in einem Text ein langes Wort? Mach Striche zwischen die Teile und beginne am Ende. Den Artikel vom letzten Wort musst du kennen. Hier hilft der Artikel zu [der, die und das](tag:01-05). Neue Wörter findest du auf der Seite [Wortschatz](page:vocabulary).
+
+quiz: Welcher Artikel ist richtig für „Haustürschlüssel“?
+- [ ] das, denn es heißt das Haus
+- [ ] die, denn es heißt die Tür
+- [x] der, denn es heißt der Schlüssel
+! Das letzte Wort entscheidet: der Schlüssel, also der Haustürschlüssel.
+=== ar
+titel: كيف تبني الألمانية كلماتها الطويلة؟
+seo: الكلمات المركبة في الألمانية: كيف تقرأ الكلمة الطويلة
+meta: كلمة Haustürschlüssel ثلاث كلمات في واحدة. تعلّم قراءة الكلمات الألمانية المركبة من آخرها، ومعرفة أداتها وجمعها، ومتى تضيف حرف s في الوسط.
+alt: يد تبني برجًا من مكعبات خشبية ملونة
+---
+«مفتاح باب البيت» ثلاث كلمات في العربية، وكلمة واحدة في الألمانية: {Haustürschlüssel}. والطريف أن الترتيب معكوس تمامًا: {Haus} (بيت) ثم {Tür} (باب) ثم {Schlüssel} (مفتاح). فإذا كنت تفهم الإضافة في العربية فقد فهمت نصف القاعدة.
+
+## ابدأ من الآخر
+في الإضافة العربية تأتي الكلمة الأساسية أولًا: «مفتاح» الباب. أما في الألمانية فتأتي أخيرًا، وكل ما قبلها يصفها.
+
+- {die Tischlampe}: مصباح للطاولة
+- {der Kartoffelsalat}: سلطة بطاطس
+- {das Kartenspiel}: لعبة ورق
+- {die Spielkarte}: ورقة لعب
+
+انظر إلى المثالين الأخيرين: الكلمتان نفسهما، لكن تبديل الترتيب يغير المعنى، كما يختلف «كتاب المعلم» عن «معلم الكتاب».
+
+## الكلمة الأخيرة تحدد الأداة والجمع
+
+| الأجزاء | الكلمة المركبة | الجمع |
+| {das Haus + die Tür} | {die Haustür} | {die Haustüren} |
+| {die Sonne + die Blume} | {die Sonnenblume} | {die Sonnenblumen} |
+| {kühl + der Schrank} | {der Kühlschrank} | {die Kühlschränke} |
+
+لذلك لا تحتاج إلى حفظ أداة جديدة إذا عرفت أداة الكلمة الأخيرة. والجزء الأول قد يكون اسمًا، أو صفة مثل {die Großstadt} (المدينة الكبيرة)، أو جذر فعل مثل {das Wohnzimmer} (غرفة الجلوس).
+
+## حروف تصل بين الأجزاء
+قد يظهر حرف أو حرفان في الوسط: {der Geburtstag, die Sonnenbrille, der Kindergarten}. أكثر من نصف الكلمات المركبة لا يحتاج إلى ذلك، وأشهر هذه الحروف هو {-s-}.
+
+والقاعدة الأوضح أن {-s-} تأتي عادة بعد النهايات {-ung, -heit, -keit, -schaft, -ion}: {die Wohnungstür, die Gesundheitskarte, der Informationsabend}. أما غيرها فاحفظ الكلمة كما تسمعها.
+
+> اجعل النبر الأقوى على الجزء الأول: {HAUStür, KÜHLschrank}.
+
+## إلى أي حد تطول الكلمة؟
+لا يوجد حد ثابت. ومن أشهر الأمثلة كلمة من 63 حرفًا في عنوان قانون بولاية مكلنبورغ فوربومرن عن مراقبة ملصقات لحم البقر: {Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz}. أُلغي القانون عام 2013. أما في الحياة اليومية فتتكون معظم الكلمات المركبة من جزأين أو ثلاثة.
+
+إذا صادفت كلمة طويلة في رسالة فضع خطوطًا بين أجزائها وابدأ من الجزء الأخير. وللتأكد من أداته راجع شرح [أدوات التعريف der و die و das](tag:01-05)، ثم اجمع كلمات جديدة من صفحة [المفردات](page:vocabulary).
+
+quiz: ما الأداة الصحيحة لكلمة {Haustürschlüssel}؟
+- [ ] {das} بسبب {das Haus}
+- [ ] {die} بسبب {die Tür}
+- [x] {der} بسبب {der Schlüssel}
+! الجزء الأخير هو الذي يحدد الأداة: {der Schlüssel}، إذن {der Haustürschlüssel}.

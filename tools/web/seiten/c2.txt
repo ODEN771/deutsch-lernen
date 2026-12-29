@@ -1,0 +1,208 @@
+links: c1, exams, reading, listening
+=== en
+titel: German C2: what it means and how to get there from C1
+seo: German C2 level: meaning, exams and how to study
+meta: What separates German C2 from C1, which exams exist, and how to work with radio, novels and debates. An honest guide without a C2 course.
+alt: A woman with a map looks at a winding path to a mountain top
+---
+Deutsch Step by Step ends at C1. We have no C2 course, no C2 exercises and no C2 exam practice. This page explains what the highest level involves and how you can reach it with material made for German speakers.
+
+## What C2 really means
+
+C2 is the top level of the European reference framework. You understand practically everything you read or hear, you can bring several sources together in one coherent account, and you express fine shades of meaning without searching for words.
+
+It does not mean “like a native speaker”. An accent is fine.
+
+## The difference is in the nuances
+
+At C1 you say what you mean. At C2 you also control what you imply. Compare:
+
+| Sentence | What the speaker signals |
+| {Sie hat das Buch gelesen.} | I state it as a fact. |
+| {Sie soll das Buch gelesen haben.} | I heard this from others. |
+| {Sie will das Buch gelesen haben.} | She claims it, and I have my doubts. |
+| {Sie dürfte das Buch gelesen haben.} | I consider it likely. |
+
+In careful usage, {Er ist anscheinend krank} means that everything points to it. {Er ist scheinbar krank} means that he only seems to be ill. In everyday speech many people mix the two.
+
+quiz: {Der Zeuge will nichts gesehen haben.} What does the sentence say?
+- [ ] The witness does not want to see anything.
+- [x] The witness claims that he saw nothing.
+- [ ] The witness probably saw nothing.
+! {Wollen} with a perfect infinitive reports what people claim about themselves. The speaker keeps a distance from it.
+
+## A weekly routine with real material
+
+1. **Listen closely:** Take five minutes of a discussion on public radio, for example Deutschlandfunk. Write down every phrase you understood but would not have used.
+2. **Read two views:** Choose two commentaries on one topic from different newspapers. Summarise both in 150 words without judging them.
+3. **Study spoken argument:** The Bundestag publishes the transcripts of its debates. Watch how speakers concede a point and then turn it around.
+4. **Read slowly:** Two pages of a novel or an essay, sentence by sentence. Ask why this word stands here and not its synonym.
+5. **Get corrected:** Give one text a week to a teacher, tutor or skilled friend. At this level you hardly notice your own mistakes.
+
+> Keep a notebook of word partners instead of single words: {eine Frage aufwerfen}, {Zweifel hegen}, {einer Sache auf den Grund gehen}.
+
+quiz: Which verb goes with {Zweifel}?
+- [ ] {Zweifel führen}
+- [x] {Zweifel hegen}
+- [ ] {Zweifel treffen}
+! {Zweifel hegen} is a fixed, rather formal phrase. In conversation, {Zweifel haben} is the normal choice.
+
+## Which C2 exams exist
+
+As of 2026, three well-known examinations are:
+
+- **Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom (GDS).** It has four modules, reading, listening, writing and speaking, which you can take separately or together.
+- **ÖSD Zertifikat C2.** It also has four modules. There is a separate version for business German.
+- **telc Deutsch C2.** Check the current structure with the provider.
+
+The providers publish model or practice materials. Work through one complete set before you pay a fee.
+
+## Do you need C2 at all?
+
+Often you do not. Look at the exact requirement of your university, employer or authority first. If it says C1, a strong C1 result may be worth more to you than months of extra preparation. C2 makes sense for people who live by language, such as translators, teachers, editors and academics, or who simply enjoy the challenge.
+
+## Where we can still help
+
+If the table above was new to you, first close gaps with the [C1 course](page:c1). Its twelve lessons are premium. Our free page about [listening to German](page:listening) has ideas that also work with radio programmes. The [exam overview](page:exams) lists our simulations for A1 to B1.
+
+faq: Can I go from B2 straight to C2?
+You can take an exam without a C1 certificate, but the gap is large. Most learners need a long period of intensive reading, writing and correction in between.
+
+faq: Does your certificate prove C2?
+No. Our level tests end at C1, and their certificate is not an official language certificate.
+=== de
+titel: Deutsch C2: Bedeutung, Prüfungen und der Weg ab C1
+seo: Deutsch C2: Was das Niveau bedeutet
+meta: Was unterscheidet C2 von C1, welche Prüfungen gibt es und wie lernst du mit Radio, Romanen und Debatten? Ein ehrlicher Wegweiser ohne Kurs.
+alt: Eine Frau mit einer Karte blickt auf einen gewundenen Weg zu einem Berggipfel
+---
+Deutsch Step by Step endet mit C1. Einen C2-Kurs, C2-Übungen oder C2-Prüfungstraining gibt es hier nicht. Du erfährst auf dieser Seite aber, was das höchste Niveau bedeutet und wie du es mit authentischem Material erreichst.
+
+## Was C2 bedeutet
+
+C2 ist die höchste Stufe des Europäischen Referenzrahmens. Du verstehst praktisch alles, was du liest oder hörst. Du kannst Informationen aus mehreren Quellen zusammenhängend wiedergeben und feine Unterschiede ausdrücken. Einen Akzent darfst du trotzdem haben.
+
+## Es geht um Nuancen
+
+| Satz | Das schwingt mit |
+| Sie hat das Buch gelesen. | Ich stelle es als Tatsache dar. |
+| Sie soll das Buch gelesen haben. | Ich habe es von anderen gehört. |
+| Sie will das Buch gelesen haben. | Sie behauptet es, ich habe Zweifel. |
+| Sie dürfte das Buch gelesen haben. | Ich halte es für wahrscheinlich. |
+
+Genau hinsehen lohnt sich auch hier: „Er ist anscheinend krank“ heißt, dass alles darauf hindeutet. „Er ist scheinbar krank“ heißt streng genommen, dass es nur so aussieht. In der Alltagssprache wird das oft vermischt.
+
+quiz: „Der Zeuge will nichts gesehen haben.“ Was bedeutet der Satz?
+- [ ] Der Zeuge möchte nichts sehen.
+- [x] Der Zeuge behauptet, dass er nichts gesehen hat.
+- [ ] Der Zeuge hat wahrscheinlich nichts gesehen.
+! „Wollen“ mit Infinitiv Perfekt gibt wieder, was jemand über sich selbst behauptet. Wer so spricht, hält Distanz.
+
+## Eine Woche mit echtem Material
+
+1. **Genau hören:** Nimm fünf Minuten einer Diskussion, zum Beispiel aus dem Deutschlandfunk. Notiere Wendungen, die du verstehst, aber selbst nicht benutzt hättest.
+2. **Zwei Meinungen lesen:** Fasse zwei Kommentare zum selben Thema in 150 Wörtern neutral zusammen.
+3. **Argumente untersuchen:** Der Bundestag veröffentlicht die Protokolle seiner Debatten. Achte darauf, wie jemand etwas zugibt und dann widerspricht.
+4. **Langsam lesen:** Lies zwei Seiten eines Romans. Frag dich, warum genau dieses Wort dort steht.
+5. **Korrigieren lassen:** Gib jede Woche einen Text ab, denn eigene Fehler bemerkt man auf diesem Niveau kaum noch.
+
+> Sammle Wortverbindungen statt einzelner Wörter: eine Frage aufwerfen, Zweifel hegen, einer Sache auf den Grund gehen.
+
+quiz: Welches Verb passt zu „Zweifel“?
+- [ ] Zweifel führen
+- [x] Zweifel hegen
+- [ ] Zweifel treffen
+! „Zweifel hegen“ ist eine feste, eher gehobene Verbindung. Im Gespräch sagt man meistens „Zweifel haben“.
+
+## Prüfungen auf C2
+
+Drei bekannte Prüfungen, Stand 2026:
+
+- **Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom (GDS)** mit vier Modulen, die man einzeln oder zusammen ablegen kann
+- **ÖSD Zertifikat C2**, ebenfalls mit vier Modulen und mit einer eigenen Variante für Wirtschaftssprache
+- **telc Deutsch C2**; den aktuellen Aufbau nennt der Anbieter
+
+Bearbeite einen kompletten Übungssatz des Anbieters, bevor du eine Gebühr bezahlst.
+
+## Brauchst du C2 wirklich?
+
+Prüfe zuerst, was deine Hochschule, dein Arbeitgeber oder die Behörde genau verlangt. Oft genügt ein niedrigeres Niveau. Sinnvoll ist C2 vor allem für Menschen, die beruflich mit Sprache arbeiten, etwa beim Übersetzen, Unterrichten oder Lektorieren.
+
+## Wobei wir helfen können
+
+War die Tabelle oben neu für dich? Dann schließe Lücken zuerst mit dem [C1-Kurs](page:c1), der zu Premium gehört. Ideen für die Arbeit mit Radiosendungen findest du kostenlos auf der Seite [Hören](page:listening). Simulationen für A1 bis B1 zeigt die [Prüfungsübersicht](page:exams).
+
+faq: Kann ich von B2 direkt zu C2 gehen?
+Du kannst dich ohne C1-Zertifikat zu einer Prüfung anmelden, aber der Abstand ist groß. Die meisten brauchen dazwischen viel Lektüre, Schreibpraxis und Korrektur.
+
+faq: Kann ich bei euch C2 nachweisen?
+Nein. Unsere Niveautests enden bei C1, und das Zertifikat der Plattform ist kein offizielles Sprachzertifikat.
+=== ar
+titel: مستوى C2 في الألمانية: معناه وامتحاناته والطريق إليه
+seo: مستوى C2 في الألمانية: المعنى والامتحانات
+meta: ما الفرق بين C1 وC2 في الألمانية؟ وما الامتحانات المتاحة؟ دليل صريح للتعلم من الإذاعة والروايات والنقاشات، من دون دورة C2.
+alt: امرأة تحمل خريطة وتنظر إلى طريق متعرج نحو قمة جبل
+---
+تنتهي منصة Deutsch Step by Step عند مستوى C1. ليست لدينا دورة C2 ولا تمارين ولا تدريب على امتحاناته. تشرح لك هذه الصفحة معنى أعلى مستوى في اللغة، وكيف تصل إليه بمواد موجهة إلى أهل اللغة أنفسهم.
+
+## ما معنى C2؟
+
+هو أعلى درجات الإطار الأوروبي المرجعي للغات. تفهم فيه عمليًا كل ما تقرؤه أو تسمعه، وتجمع معلومات من مصادر عدة في عرض مترابط، وتعبر عن الفروق الدقيقة من دون أن تبحث عن الكلمات. ولا يعني ذلك أن تتخلص من لكنتك.
+
+## الفرق في التفاصيل الدقيقة
+
+في C1 تقول ما تعنيه، وفي C2 تتحكم أيضًا فيما توحي به. قارن بين هذه الجمل:
+
+| الجملة | ما يوحي به المتكلم |
+| {Sie hat das Buch gelesen.} | أقول ذلك على أنه حقيقة. |
+| {Sie soll das Buch gelesen haben.} | سمعت ذلك من غيري (يقال إنها قرأته). |
+| {Sie will das Buch gelesen haben.} | هي تزعم ذلك، ولدي شك. |
+| {Sie dürfte das Buch gelesen haben.} | أرجح أنها قرأته. |
+
+تستعين العربية هنا بكلمات مثل «يُقال» و«يزعم» و«لعل»، بينما تكتفي الألمانية بتغيير الفعل المساعد. وانتبه أيضًا إلى الفرق بين {anscheinend}، أي «على ما يبدو»، و{scheinbar}، أي «في الظاهر فقط»، مع أن كثيرين يخلطون بينهما في الكلام اليومي.
+
+quiz: {Der Zeuge will nichts gesehen haben.} ما معنى الجملة؟
+- [ ] لا يريد الشاهد أن يرى شيئًا.
+- [x] يزعم الشاهد أنه لم ير شيئًا.
+- [ ] من المرجح أن الشاهد لم ير شيئًا.
+! {wollen} مع المصدر في الماضي تنقل ما يدعيه الشخص عن نفسه، ويحتفظ المتكلم بمسافة من هذا الادعاء.
+
+## برنامج أسبوعي بمواد حقيقية
+
+1. **استماع دقيق:** خمس دقائق من نقاش إذاعي، مثلًا على {Deutschlandfunk}. دوّن العبارات التي فهمتها لكنك ما كنت لتستخدمها.
+2. **رأيان في موضوع واحد:** اقرأ مقالي رأي من صحيفتين ولخصهما في 150 كلمة بحياد.
+3. **فن الحجاج:** ينشر البرلمان الألماني {Bundestag} محاضر جلساته. راقب كيف يسلّم المتحدث بنقطة ثم يقلبها لصالحه.
+4. **قراءة بطيئة:** صفحتان من رواية جملة جملة. اسأل: لماذا هذه الكلمة وليس مرادفها؟
+5. **تصحيح:** قدم نصًا كل أسبوع إلى مدرس أو صديق متمكن، فأخطاؤك في هذا المستوى يصعب أن تراها وحدك.
+
+> اجمع العبارات لا الكلمات المفردة: {eine Frage aufwerfen} (يثير سؤالًا)، {Zweifel hegen} (تساوره شكوك)، {einer Sache auf den Grund gehen} (يتقصى حقيقة الأمر).
+
+quiz: أي فعل يأتي مع {Zweifel}؟
+- [ ] {Zweifel führen}
+- [x] {Zweifel hegen}
+- [ ] {Zweifel treffen}
+! {Zweifel hegen} عبارة ثابتة ذات طابع رسمي. وفي الحديث اليومي يقال عادةً {Zweifel haben}.
+
+## امتحانات C2
+
+من أشهر الامتحانات حتى عام 2026:
+
+- **{Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom (GDS)}:** أربع وحدات للقراءة والاستماع والكتابة والتحدث، ويمكن التقدم لها منفردة أو مجتمعة.
+- **{ÖSD Zertifikat C2}:** أربع وحدات أيضًا، وله نسخة مستقلة للغة الاقتصاد والأعمال.
+- **{telc Deutsch C2}:** راجع بنيته الحالية لدى الجهة المنظمة.
+
+حل نموذجًا تدريبيًا كاملًا من الجهة المنظمة قبل أن تدفع الرسوم.
+
+## هل تحتاج إلى C2 فعلًا؟
+
+غالبًا لا. اقرأ أولًا الشرط الدقيق لجامعتك أو جهة عملك أو الدائرة الرسمية، فقد يكفي مستوى أدنى. ويفيد C2 خصوصًا من يعمل باللغة نفسها، كالمترجمين والمعلمين والمحررين والباحثين.
+
+## كيف نساعدك مع ذلك؟
+
+إن كان الجدول السابق جديدًا عليك فسُدَّ الثغرات أولًا في [دورة C1](page:c1)، وهي ضمن الاشتراك المميز. وفي صفحة [الاستماع بالألمانية](page:listening) المجانية أفكار تصلح للبرامج الإذاعية أيضًا. أما المحاكاة المتاحة لمستويات A1 إلى B1 فتجدها في [صفحة الامتحانات](page:exams).
+
+faq: هل يمكن الانتقال من B2 إلى C2 مباشرة؟
+يمكنك التسجيل في الامتحان من دون شهادة C1، لكن المسافة كبيرة. يحتاج معظم المتعلمين بينهما إلى قراءة وكتابة وتصحيح مكثف لفترة طويلة.
+
+faq: هل تثبت شهادتكم مستوى C2؟
+لا. تنتهي اختباراتنا عند C1، وشهادة المنصة ليست شهادة لغة رسمية.

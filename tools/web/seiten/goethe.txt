@@ -1,0 +1,178 @@
+links: exams, a1, a2, b1, arabic
+=== en
+titel: Goethe-Zertifikat A1, A2 and B1: format and tips
+seo: Goethe-Zertifikat A1, A2, B1: parts, minutes, pass mark
+meta: All parts of the Goethe-Zertifikat A1, A2 and B1 with minutes, task types and pass rules, plus practical tips and a short exam-style quiz.
+alt: A man with a coffee stands on the steps of a historic building
+---
+You pass the Goethe-Zertifikat A1 or A2 with 60 of 100 points. At B1 there are four modules, and you need 60 of 100 points in each one. The tables below show every part, checked in December 2026.
+
+## Goethe-Zertifikat A1: Start Deutsch 1
+| Section | Time | Tasks |
+| Listening | 20 min | everyday conversations, announcements, phone messages |
+| Reading | 25 min | short messages, choosing between two ads, signs and notices |
+| Writing | 20 min | a form with five gaps, a message of about 30 words |
+| Speaking | 15 min | introduce yourself, ask and answer, make requests |
+
+Each section counts for up to 25 points. You hear conversations and phone messages twice, but announcements only once. Speaking is a group exam with up to four people, without preparation time.
+
+## Goethe-Zertifikat A2
+| Section | Time | Tasks |
+| Reading | 30 min | newspaper text, information board, e-mail, matching ads |
+| Listening | 30 min | radio and voicemail, a conversation, five short dialogues, an interview |
+| Writing | 30 min | a personal message (20–30 words), a semi-formal e-mail (30–40 words) |
+| Speaking | 15 min | questions with word cards, talk about yourself, plan something together |
+
+Each section counts for up to 25 points. You need 60 points in total, with at least 45 in the three written sections and at least 15 in speaking.
+
+## Goethe-Zertifikat B1
+| Module | Time | Tasks |
+| Reading | 65 min | blog or e-mail, two press texts, ads, opinions, house rules or instructions |
+| Listening | 40 min | five short texts, a talk, a conversation, a radio discussion |
+| Writing | 60 min | personal e-mail (80 words), forum opinion (80 words), formal message (40 words) |
+| Speaking | 15 min | plan together, give a short presentation, react and ask a question |
+
+You can take the modules together or one by one. There is no overall grade. Speaking is usually done in pairs, after 15 minutes of preparation. The talk and the conversation in the listening module are played only once.
+
+## Tips for each part
+- **Reading:** Read the question first, then look for the matching sentence. In ad tasks, cross out ads you have already used. At A2 and B1 one situation may have no matching ad.
+- **Listening:** Use the pause to underline names, times and places. If you miss an answer, mark one and move on.
+- **Writing:** Tick off every point of the task. Decide on {du} or {Sie} before you start and keep it to the end.
+- **Speaking:** Practise spelling your name and saying phone numbers for A1. For B1, learn five sentences that open and close a presentation.
+
+> If you do not understand in the speaking test, ask: {Können Sie das bitte wiederholen?} That is normal communication.
+
+quiz: A1 reading. A sign on a shop door says: {Heute ab 13 Uhr geschlossen.} What is correct?
+- [ ] The shop opens at 1 p.m.
+- [x] You can shop there in the morning.
+- [ ] The shop is closed all day.
+! {ab 13 Uhr} means from 1 p.m. on. Before that time the shop is open.
+
+quiz: You write to your landlord, {Herr Wagner}. Which greeting fits?
+- [ ] {Lieber Wagner,}
+- [x] {Sehr geehrter Herr Wagner,}
+- [ ] {Hallo du,}
+! A formal message starts with {Sehr geehrter Herr …} or {Sehr geehrte Frau …}. After the comma you continue with a small letter.
+
+## Practise in the exam format
+Here you find three practice sets each for Goethe A1, A2 and B1, as part of Premium. We have no simulations for B2, C1 or C2. For the language itself, start with the [A1 course](page:a1) or the [B1 course](page:b1).
+
+Deutsch Step by Step is an independent platform. It is not affiliated with the Goethe-Institut, and the tasks are our own, not original exam papers. For dates, fees and registration, ask your test centre.
+=== de
+titel: Goethe-Zertifikat A1, A2 und B1: So läuft es ab
+seo: Goethe-Zertifikat A1, A2, B1: Aufbau und Punkte
+meta: So ist das Goethe-Zertifikat A1, A2 und B1 aufgebaut: alle Teile, Minuten und Punkte in Tabellen, dazu einfache Tipps und kleine Übungen.
+alt: Ein Mann mit Kaffee steht auf der Treppe eines alten Gebäudes
+---
+Für A1 und A2 brauchst du 60 von 100 Punkten. Bei B1 gibt es vier Module. Du brauchst in jedem Modul 60 von 100 Punkten. Die Angaben sind vom Dezember 2026.
+
+## Goethe-Zertifikat A1: Start Deutsch 1
+| Teil | Zeit | Aufgaben |
+| Hören | 20 Min. | Alltagsgespräche, Durchsagen, Nachrichten am Telefon |
+| Lesen | 25 Min. | kurze Nachrichten, Anzeigen, Schilder |
+| Schreiben | 20 Min. | Formular, Nachricht mit ca. 30 Wörtern |
+| Sprechen | 15 Min. | sich vorstellen, fragen und antworten, um etwas bitten |
+
+Jeder Teil hat 25 Punkte. Die Durchsagen hörst du nur einmal. Beim Sprechen seid ihr bis zu vier Personen. Es gibt keine Vorbereitungszeit.
+
+## Goethe-Zertifikat A2
+| Teil | Zeit | Aufgaben |
+| Lesen | 30 Min. | Zeitungstext, Informationstafel, E-Mail, Anzeigen |
+| Hören | 30 Min. | Radio und Anrufbeantworter, Gespräche, Interview |
+| Schreiben | 30 Min. | Kurznachricht (20–30 Wörter), E-Mail (30–40 Wörter) |
+| Sprechen | 15 Min. | Fragen stellen, von sich erzählen, etwas planen |
+
+Du brauchst zusammen 60 Punkte: mindestens 45 im schriftlichen Teil und mindestens 15 beim Sprechen.
+
+## Goethe-Zertifikat B1
+| Modul | Zeit | Aufgaben |
+| Lesen | 65 Min. | Blog, Pressetexte, Anzeigen, Kommentare, Hausordnung oder Anleitung |
+| Hören | 40 Min. | kurze Texte, Vortrag, Gespräch, Radiodiskussion |
+| Schreiben | 60 Min. | E-Mail (80 Wörter), Meinung (80 Wörter), formelle Nachricht (40 Wörter) |
+| Sprechen | 15 Min. | gemeinsam planen, ein Thema präsentieren, reagieren und fragen |
+
+Du kannst die Module einzeln oder zusammen machen. Vor dem Sprechen hast du 15 Minuten Vorbereitung. Meist sprichst du mit einem Partner oder einer Partnerin.
+
+## Tipps für jeden Teil
+- **Lesen:** Lies zuerst die Frage. Such dann den passenden Satz.
+- **Hören:** Markiere in der Pause Namen, Zeiten und Orte.
+- **Schreiben:** Schreib zu jedem Punkt etwas. Bleib bei du oder bei Sie.
+- **Sprechen:** Übe für A1 das Buchstabieren. Lerne für B1 fünf gute Sätze für die Präsentation.
+
+> Du hast etwas nicht verstanden? Frag ruhig: „Können Sie das bitte wiederholen?“
+
+quiz: Lesen A1. An einer Ladentür steht: „Heute ab 13 Uhr geschlossen.“ Was ist richtig?
+- [ ] Der Laden öffnet um 13 Uhr.
+- [x] Am Vormittag kannst du dort einkaufen.
+- [ ] Der Laden ist den ganzen Tag zu.
+! „Ab 13 Uhr“ heißt: von 13 Uhr an. Vorher ist der Laden offen.
+
+quiz: Du schreibst an deinen Vermieter, Herrn Wagner. Welche Anrede passt?
+- [ ] Lieber Wagner,
+- [x] Sehr geehrter Herr Wagner,
+- [ ] Hallo du,
+! Eine formelle Nachricht beginnt mit „Sehr geehrter Herr …“ oder „Sehr geehrte Frau …“. Nach dem Komma schreibst du klein weiter.
+
+## Hier üben
+Bei uns gibt es je drei Übungssätze für Goethe A1, A2 und B1. Sie gehören zu Premium. Für B2, C1 und C2 gibt es keine Simulationen. Die Sprache lernst du im [A1-Kurs](page:a1) und im [B1-Kurs](page:b1).
+
+Deutsch Step by Step ist unabhängig und gehört nicht zum Goethe-Institut. Die Aufgaben sind eigene Aufgaben, keine Originalprüfungen. Termine und Preise bekommst du beim Prüfungszentrum.
+=== ar
+titel: امتحان Goethe للمستويات A1 وA2 وB1: الأجزاء والنقاط
+seo: امتحان Goethe A1 وA2 وB1: الأجزاء والوقت والنجاح
+meta: كل أجزاء امتحان Goethe-Zertifikat للمستويات A1 وA2 وB1 في جداول: الدقائق وأنواع الأسئلة وشروط النجاح، مع نصائح عملية وأسئلة قصيرة.
+alt: رجل يحمل قهوة ويقف على درج مبنى تاريخي
+---
+تنجح في امتحان Goethe للمستوى A1 أو A2 إذا جمعت 60 نقطة من 100. أما B1 فيتكون من أربع وحدات، وتحتاج إلى 60 من 100 نقطة في كل وحدة. المعلومات التالية مراجَعة في ديسمبر 2026.
+
+## امتحان A1: {Start Deutsch 1}
+| القسم | الوقت | المهام |
+| الاستماع | 20 دقيقة | محادثات يومية، إعلانات صوتية، رسائل هاتفية |
+| القراءة | 25 دقيقة | رسائل قصيرة، اختيار بين إعلانين، لافتات |
+| الكتابة | 20 دقيقة | استمارة بخمس معلومات، رسالة من نحو 30 كلمة |
+| التحدث | 15 دقيقة | تقديم النفس، سؤال وجواب، صياغة الطلبات |
+
+لكل قسم 25 نقطة كحد أقصى. تسمع المحادثات والرسائل الهاتفية مرتين، والإعلانات الصوتية مرة واحدة فقط. التحدث امتحان جماعي يضم حتى أربعة أشخاص ودون وقت للتحضير.
+
+## امتحان A2
+| القسم | الوقت | المهام |
+| القراءة | 30 دقيقة | نص صحفي، لوحة معلومات، بريد إلكتروني، مطابقة إعلانات |
+| الاستماع | 30 دقيقة | راديو ورسائل صوتية، محادثة، خمسة حوارات قصيرة، مقابلة |
+| الكتابة | 30 دقيقة | رسالة شخصية (20–30 كلمة)، بريد شبه رسمي (30–40 كلمة) |
+| التحدث | 15 دقيقة | أسئلة ببطاقات كلمات، الحديث عن النفس، التخطيط معًا |
+
+لكل قسم 25 نقطة. تحتاج إلى 60 نقطة في المجموع، منها 45 على الأقل في الأقسام الكتابية الثلاثة و15 على الأقل في التحدث.
+
+## امتحان B1
+| الوحدة | الوقت | المهام |
+| القراءة | 65 دقيقة | مدونة أو بريد، نصان صحفيان، إعلانات، آراء قراء، نظام سكن أو تعليمات |
+| الاستماع | 40 دقيقة | خمسة نصوص قصيرة، محاضرة، محادثة، نقاش إذاعي |
+| الكتابة | 60 دقيقة | بريد شخصي (80 كلمة)، رأي في منتدى (80 كلمة)، رسالة رسمية (40 كلمة) |
+| التحدث | 15 دقيقة | التخطيط معًا، عرض موضوع، التعليق وطرح سؤال |
+
+يمكنك تقديم الوحدات معًا أو كل واحدة على حدة، ولا توجد علامة إجمالية. يكون التحدث غالبًا مع شريك بعد 15 دقيقة من التحضير. وفي الاستماع تُشغَّل المحاضرة والمحادثة مرة واحدة فقط.
+
+## نصائح لكل قسم
+- **القراءة:** اقرأ السؤال أولًا ثم ابحث عن الجملة المناسبة. في مهام الإعلانات اشطب ما استعملته. وفي A2 وB1 قد لا يناسب أي إعلان إحدى الحالات.
+- **الاستماع:** استغل فترة الصمت لتضع خطًا تحت الأسماء والأوقات والأماكن. إن فاتك جواب فاختر واحدًا وتابع.
+- **الكتابة:** ضع علامة عند كل نقطة أجبت عنها. قرر بين {du} و{Sie} قبل أن تبدأ ولا تخلط بينهما.
+- **التحدث:** تدرّب في A1 على تهجئة اسمك وقول أرقام الهاتف. وفي B1 احفظ خمس جمل لافتتاح العرض وختامه.
+
+> إن لم تفهم في امتحان التحدث فقل: {Können Sie das bitte wiederholen?} هذا تواصل طبيعي.
+
+quiz: قراءة A1. على باب متجر كُتب: {Heute ab 13 Uhr geschlossen.} ما الصحيح؟
+- [ ] يفتح المتجر في الساعة الواحدة ظهرًا.
+- [x] يمكنك التسوق فيه صباحًا.
+- [ ] المتجر مغلق طوال اليوم.
+! {ab 13 Uhr} تعني «ابتداءً من الساعة الواحدة ظهرًا». قبل ذلك يكون المتجر مفتوحًا.
+
+quiz: تكتب إلى مالك شقتك {Herr Wagner}. أي تحية تناسب؟
+- [ ] {Lieber Wagner,}
+- [x] {Sehr geehrter Herr Wagner,}
+- [ ] {Hallo du,}
+! تبدأ الرسالة الرسمية بعبارة {Sehr geehrter Herr …} أو {Sehr geehrte Frau …}. وبعد الفاصلة تتابع بحرف صغير.
+
+## تدرّب بصيغة الامتحان
+تجد هنا ثلاث مجموعات تدريبية لكل من Goethe A1 وA2 وB1 ضمن Premium. لا توجد محاكاة لمستويات B2 وC1 وC2. ولتعلّم اللغة نفسها ابدأ من [دورة A1](page:a1) أو [دورة B1](page:b1).
+
+منصة Deutsch Step by Step مستقلة ولا تتبع Goethe-Institut، والمهام من إعدادنا وليست أوراق امتحان أصلية. أما المواعيد والرسوم والتسجيل فاسأل عنها مركز الامتحانات.

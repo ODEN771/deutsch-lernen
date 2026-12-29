@@ -1,0 +1,140 @@
+tag: 05-19
+stufe: B1
+slug_de: wohnungsbesichtigung-fragen-auf-deutsch
+links: speaking, b1, vocabulary
+siehe: 02-01, 02-12, 03-15
+vokabeln:
+- die Besichtigung, -en | viewing | معاينة الشقة
+- der Makler, - / die Maklerin, -nen | estate agent | سمسار عقارات / سمسارة عقارات
+- die Provision, -en | commission, agent's fee | عمولة
+- die Heizkosten (plural) | heating costs | تكاليف التدفئة
+- der Energieausweis, -e | energy certificate | شهادة كفاءة الطاقة
+- die Selbstauskunft, ¨-e | self-disclosure form for tenants | استمارة معلومات عن المستأجر
+- einziehen, zieht ein, ist eingezogen | to move in | ينتقل إلى السكن
+- der Schimmel (no plural) | mould | عفن
+=== en
+titel: At a flat viewing: questions to ask in German
+seo: Flat viewing in Germany: questions to ask in German
+meta: German questions for a flat viewing, what a landlord may ask you at each stage, who pays the agent and how to say that you would like the flat.
+alt: A couple looks at a floor plan in a new flat while movers carry a sofa
+---
+A viewing often lasts only a quarter of an hour, and other people may be waiting on the stairs. Bring three written questions and a tape measure. The words from the advert, such as {Kaltmiete} and {Kaution}, are explained in [renting in Germany](tag:02-01), so here we start at the front door.
+
+## Questions worth asking
+- {Ab wann ist die Wohnung frei?} From when is the flat available?
+- {Wie hoch waren die Heizkosten im letzten Jahr?} How high were the heating costs last year?
+- {Bleibt die Küche in der Wohnung?} Does the kitchen stay?
+- {Kann ich den Energieausweis sehen?} As a rule, it must be shown at the viewing at the latest.
+- {Ist der Mietvertrag befristet?} Is the contract for a limited time?
+
+While you walk around, open a window, turn on a tap and look at the corners. If you see dark spots, ask: {Ist das Schimmel? Wird das vor dem Einzug beseitigt?}
+
+## What may they ask you?
+The German data protection authorities distinguish between stages (guidance as of January 2026):
+
+| Stage | Usually fine | Usually not allowed |
+| at the viewing | name, address, a look at your ID | a copy of your ID, your income |
+| when you say you want the flat | job, net income, number of people moving in | religion, nationality, pregnancy, plans for children |
+| when they have chosen you | proof of income | contact details of your old landlord |
+
+In practice, many owners hand out a form, {die Selbstauskunft}, much earlier. According to the authorities, you do not have to answer questions that are not allowed. If you feel you were refused because of your origin or religion, the {Antidiskriminierungsstelle des Bundes} gives advice.
+
+## Who pays the agent?
+For rented flats, the person who hires the agent pays (as of 2026). This is usually the landlord. You only owe a fee if you gave the agent a search order yourself and the agent found the flat only because of that order. {Provisionsfrei} in an advert means that there is no agent's fee.
+
+> Do not pay anything in cash at a viewing, and do not sign under pressure.
+
+## Saying yes
+{Die Wohnung gefällt uns sehr gut. Wir würden sie gern mieten. Wie geht es jetzt weiter?} After that, a short email on the same day helps the owner to remember you. When you have signed and moved in, remember to [register your new address](tag:02-12).
+
+This article helps with the language and is not legal advice. A tenants' association, {der Mieterverein}, can look at your own case.
+
+quiz: The advert says: {Die Wohnung ist provisionsfrei.} What does this mean?
+- [ ] You do not pay a deposit.
+- [x] You do not pay an agent's fee.
+- [ ] You do not pay any service costs.
+! {Die Provision} is the agent's fee, and {-frei} means "without". The deposit is {die Kaution}, the service costs are {die Nebenkosten}.
+=== de
+titel: Wohnungsbesichtigung: Fragen, die du stellen kannst
+seo: Wohnungsbesichtigung: Fragen auf Deutsch
+meta: Was fragst du bei der Besichtigung, was darf der Vermieter wissen und wer bezahlt den Makler? Sätze und Regeln für deine Wohnungssuche.
+alt: Ein Paar schaut in einer neuen Wohnung auf einen Grundriss, Umzugshelfer tragen ein Sofa
+---
+Eine Besichtigung dauert oft nur eine Viertelstunde. Schreib dir deshalb vorher drei Fragen auf und nimm ein Maßband mit. Wörter wie Kaltmiete und Kaution findest du im Text über das [Mieten in Deutschland](tag:02-01).
+
+## Gute Fragen
+- Ab wann ist die Wohnung frei?
+- Wie hoch waren die Heizkosten im letzten Jahr?
+- Bleibt die Küche in der Wohnung?
+- Kann ich den Energieausweis sehen? (In der Regel muss man ihn spätestens bei der Besichtigung zeigen.)
+- Ist der Mietvertrag befristet?
+
+Öffne ein Fenster, dreh den Wasserhahn auf und schau in die Ecken. Siehst du dunkle Flecken? Dann frag: „Ist das Schimmel? Wird das vor dem Einzug beseitigt?“
+
+## Was darf der Vermieter fragen?
+Die deutschen Datenschutzbehörden unterscheiden drei Phasen (Stand Januar 2026):
+
+| Phase | meistens in Ordnung | in der Regel nicht erlaubt |
+| bei der Besichtigung | Name, Adresse, Ausweis zeigen | Kopie vom Ausweis, Einkommen |
+| wenn du die Wohnung möchtest | Beruf, Nettoeinkommen, Zahl der Personen | Religion, Staatsangehörigkeit, Schwangerschaft, Kinderwunsch |
+| wenn man dich ausgewählt hat | Nachweis über dein Einkommen | Kontaktdaten des alten Vermieters |
+
+In der Praxis bekommt man das Formular für die Selbstauskunft oft schon früher. Unzulässige Fragen musst du nach Ansicht der Behörden nicht beantworten. Glaubst du, dass du wegen deiner Herkunft oder Religion abgelehnt wurdest? Dann berät dich die Antidiskriminierungsstelle des Bundes.
+
+## Wer bezahlt den Makler?
+Bei Mietwohnungen gilt: Wer den Makler beauftragt, bezahlt ihn auch (Stand 2026). Das ist meistens der Vermieter. Du bezahlst nur, wenn du selbst einen Makler beauftragt hast und er die Wohnung nur wegen dieses Auftrags gesucht hat.
+
+> Bezahl bei einer Besichtigung nichts in bar und unterschreib nichts unter Druck.
+
+## Wenn dir die Wohnung gefällt
+„Die Wohnung gefällt uns sehr gut. Wir würden sie gern mieten. Wie geht es jetzt weiter?“ Schreib am selben Tag noch eine kurze E-Mail. Nach dem Einzug musst du deine [neue Adresse anmelden](tag:02-12).
+
+Dieser Text hilft dir bei der Sprache. Er ist keine Rechtsberatung. Bei Fragen zu deinem Fall hilft zum Beispiel ein Mieterverein.
+
+quiz: In der Anzeige steht: „Die Wohnung ist provisionsfrei.“ Was bedeutet das?
+- [ ] Man bezahlt keine Kaution.
+- [x] Man bezahlt kein Geld an einen Makler.
+- [ ] Man bezahlt keine Nebenkosten.
+! Die Provision ist das Geld für den Makler. „-frei“ heißt hier „ohne“.
+=== ar
+titel: معاينة شقة في ألمانيا: ماذا تسأل وماذا يحق لهم أن يسألوا؟
+seo: معاينة شقة في ألمانيا: أسئلة وجمل بالألمانية
+meta: أسئلة بالألمانية لمعاينة الشقة، وما يجوز للمؤجر أن يسألك عنه في كل مرحلة، ومن يدفع عمولة السمسار، وكيف تقول إنك تريد استئجار الشقة.
+alt: زوجان ينظران إلى مخطط شقة جديدة بينما يحمل عمال النقل أريكة
+---
+قد لا تستغرق المعاينة أكثر من ربع ساعة، وربما ينتظر آخرون على الدرج. لذلك اكتب ثلاثة أسئلة مسبقًا وخذ معك مترًا للقياس. أما كلمات الإعلان مثل {Kaltmiete} و{Kaution} فقد شرحناها في مقال [الإيجار في ألمانيا](tag:02-01)، ونبدأ هنا من باب الشقة.
+
+## أسئلة مفيدة
+- {Ab wann ist die Wohnung frei?} متى تصبح الشقة متاحة؟
+- {Wie hoch waren die Heizkosten im letzten Jahr?} كم بلغت تكاليف التدفئة في العام الماضي؟
+- {Bleibt die Küche in der Wohnung?} هل يبقى المطبخ في الشقة؟ فبعض الشقق تُؤجَّر من دون مطبخ مجهز.
+- {Kann ich den Energieausweis sehen?} هل يمكنني رؤية شهادة الطاقة؟ القاعدة أن تُعرض عند المعاينة على أبعد تقدير.
+- {Ist der Mietvertrag befristet?} هل عقد الإيجار محدد المدة؟
+
+افتح نافذة وصنبور ماء وانظر إلى الزوايا. وإذا رأيت بقعًا داكنة فاسأل: {Ist das Schimmel? Wird das vor dem Einzug beseitigt?} هل هذا عفن؟ وهل يُصلح قبل الانتقال؟
+
+## ماذا يجوز أن يسألوك؟
+تميز هيئات حماية البيانات الألمانية بين ثلاث مراحل (حتى يناير 2026):
+
+| المرحلة | مقبول عادة | غير مسموح في العادة |
+| عند المعاينة | الاسم والعنوان وإظهار الهوية | نسخة من الهوية، الدخل |
+| عندما تقول إنك تريد الشقة | المهنة، صافي الدخل، عدد الساكنين | الدين، الجنسية، الحمل، الرغبة في الإنجاب |
+| عندما يختارونك | إثبات الدخل | بيانات الاتصال بالمؤجر السابق |
+
+في الواقع يوزع كثيرون استمارة {die Selbstauskunft} قبل ذلك بكثير. وبحسب هذه الهيئات لست ملزمًا بالإجابة عن الأسئلة غير المسموحة. وإذا شعرت أنك رُفضت بسبب أصلك أو دينك، فإن {Antidiskriminierungsstelle des Bundes}، وهي الهيئة الاتحادية لمكافحة التمييز، تقدم المشورة.
+
+## من يدفع للسمسار؟
+في الشقق المؤجرة يدفع من كلّف السمسار (حتى عام 2026)، وهو المؤجر في الغالب. لا تدفع أنت إلا إذا كلّفته بنفسك بالبحث ولم يحصل على عرض الشقة إلا من أجل طلبك. وكلمة {provisionsfrei} في الإعلان تعني: من دون عمولة.
+
+> لا تدفع نقودًا أثناء المعاينة، ولا توقّع تحت الضغط.
+
+## إذا أعجبتك الشقة
+{Die Wohnung gefällt uns sehr gut. Wir würden sie gern mieten. Wie geht es jetzt weiter?} أي: الشقة تعجبنا كثيرًا ونود استئجارها، فما الخطوة التالية؟ وأرسل في اليوم نفسه رسالة قصيرة كي يتذكرك المؤجر. وبعد الانتقال لا تنسَ [تسجيل عنوانك الجديد](tag:02-12).
+
+هذا المقال يساعدك في اللغة وليس استشارة قانونية. ولحالتك الخاصة يمكنك أن تسأل جمعية المستأجرين {der Mieterverein}.
+
+quiz: تقرأ في الإعلان: {Die Wohnung ist provisionsfrei.} ماذا يعني ذلك؟
+- [ ] لا تدفع مبلغ ضمان.
+- [x] لا تدفع عمولة للسمسار.
+- [ ] لا تدفع تكاليف إضافية.
+! {Die Provision} هي عمولة السمسار، و{-frei} تعني «من دون». أما الضمان فهو {die Kaution}، والتكاليف الإضافية {die Nebenkosten}.

@@ -1,0 +1,154 @@
+tag: 11-29
+stufe: B1
+slug_de: zweiteilige-konnektoren-sowohl-als-auch
+links: grammar, b1, writing
+siehe: 05-20, 09-03, 08-16
+vokabeln:
+- sowohl … als auch | both … and | كلٌّ من … و…
+- entweder … oder | either … or | إما … أو
+- weder … noch | neither … nor | لا … ولا
+- nicht nur …, sondern auch | not only … but also | ليس فقط … بل أيضًا
+- zwar …, aber | admittedly … but | صحيح أن … لكن
+- einerseits …, andererseits | on the one hand … on the other | من جهة … ومن جهة أخرى
+- das Komma, -s | comma | فاصلة
+=== en
+titel: Sowohl … als auch: German connectors that come in pairs
+seo: Sowohl als auch, weder noch: German paired connectors
+meta: Use sowohl als auch, entweder oder, weder noch, nicht nur sondern auch and zwar aber correctly: meaning, word order, commas and a quiz.
+alt: A hand places a wooden disc on a table, the other discs are joined by a golden line
+---
+Some connectors only work as a pair. When you hear {zwar}, you can be fairly sure that an {aber} is on its way. That makes them helpful for listening too: the first half tells you what kind of second half to expect.
+
+## Six pairs and what they do
+
+| Pair | Meaning | Example |
+| {sowohl … als auch} | A and B | {Sie spricht sowohl Arabisch als auch Französisch.} |
+| {nicht nur …, sondern auch} | A, and even B | {Das Zimmer ist nicht nur hell, sondern auch billig.} |
+| {entweder … oder} | A or B | {Wir fahren entweder am Samstag oder am Sonntag.} |
+| {weder … noch} | not A, not B | {Er hat weder Zeit noch Geld.} |
+| {zwar …, aber} | A is true, but B | {Die Wohnung ist zwar klein, aber gemütlich.} |
+| {einerseits …, andererseits} | two sides | {Einerseits möchte ich reisen, andererseits muss ich sparen.} |
+
+{Sowohl … als auch} sounds slightly formal. In conversation {und} or {beides} often does the job. It is most useful when you want to stress that both things are true.
+
+## The two halves must match
+What follows the first part should have the same form as what follows the second:
+
+- {Ich lerne sowohl **zu Hause** als auch **im Zug**.}
+- {Er kann weder **kochen** noch **backen**.}
+
+A frequent slip is {Ich sowohl lerne zu Hause als auch im Zug}. In a main clause the verb keeps its second position, and the pair stands around the elements it compares.
+
+## When there are two full sentences
+Now the words behave differently.
+
+- **{oder, aber, sondern}** take no position. After them the normal order starts: {Entweder rufst du an, oder **du schreibst** eine Nachricht.}
+- **{weder, noch, einerseits, andererseits}** take a position when they stand at the front, so the verb follows at once: {Weder **hat** er angerufen, noch **hat** er geschrieben.}
+
+{Entweder} can do both: {Entweder rufst du an …} and {Entweder du rufst an …} are correct.
+
+## Three details people ask about
+- **Commas:** In these pairs, always before {sondern} and {aber}. No comma before {als auch}, {oder} or {noch} when they only join words: {weder Kaffee noch Tee}.
+- **No double negative:** {weder … noch} already contains the "not". Say {Ich habe weder Hunger noch Durst}, without {kein}.
+- **Verb form:** Two people with {sowohl … als auch} normally take the plural: {Sowohl Lena als auch Omar kommen.}
+
+> Describe your last purchase with three pairs: {Die Jacke ist zwar teuer, aber warm. Sie ist nicht nur leicht, sondern auch wasserdicht.}
+
+In an exam text, one or two of these pairs are plenty. For single connectors such as {deshalb} and {trotzdem}, see [this overview](tag:05-20). Another famous pair, {je … desto}, has [its own article](tag:09-03).
+
+quiz: {Ich trinke keinen Kaffee und auch keinen Tee.} Which sentence means the same?
+- [ ] {Ich trinke entweder Kaffee oder Tee.}
+- [x] {Ich trinke weder Kaffee noch Tee.}
+- [ ] {Ich trinke sowohl Kaffee als auch Tee.}
+! {Weder … noch} negates both. {Entweder … oder} means one of the two, and {sowohl … als auch} means both.
+=== de
+titel: Sowohl … als auch, weder … noch: Konnektoren in Paaren
+seo: Zweiteilige Konnektoren: sowohl als auch, weder noch
+meta: Sowohl … als auch, entweder … oder, weder … noch, zwar … aber: Bedeutung, Wortstellung und Kommas mit Beispielen und einem Quiz auf B1.
+alt: Eine Hand legt eine Holzscheibe auf einen Tisch, die anderen Scheiben sind mit einer goldenen Linie verbunden
+---
+Manche Konnektoren gibt es nur im Doppelpack. Wenn jemand „zwar“ sagt, kommt später meistens ein „aber“. Das hilft dir auch beim Hören, denn du weißt schon, was folgt.
+
+## Sechs Paare
+
+| Paar | Bedeutung | Beispiel |
+| sowohl … als auch | A und B | Sie spricht sowohl Arabisch als auch Französisch. |
+| nicht nur …, sondern auch | A und sogar B | Das Zimmer ist nicht nur hell, sondern auch billig. |
+| entweder … oder | A oder B | Wir fahren entweder am Samstag oder am Sonntag. |
+| weder … noch | nicht A und nicht B | Er hat weder Zeit noch Geld. |
+| zwar …, aber | A stimmt, aber B auch | Die Wohnung ist zwar klein, aber gemütlich. |
+| einerseits …, andererseits | zwei Seiten | Einerseits möchte ich reisen, andererseits muss ich sparen. |
+
+## Beide Teile haben die gleiche Form
+- Ich lerne sowohl **zu Hause** als auch **im Zug**.
+- Er kann weder **kochen** noch **backen**.
+
+Das Verb bleibt im Hauptsatz auf Position 2. Falsch ist also: „Ich sowohl lerne zu Hause …“
+
+## Zwei ganze Sätze verbinden
+„Oder“, „aber“ und „sondern“ stehen auf Position 0. Danach kommt die normale Wortstellung: Entweder rufst du an, oder du schreibst eine Nachricht.
+
+„Weder“, „noch“, „einerseits“ und „andererseits“ können auf Position 1 stehen. Dann folgt sofort das Verb: Weder hat er angerufen, noch hat er geschrieben.
+
+## Kommas und Verneinung
+- Vor „sondern“ und „aber“ steht in diesen Paaren immer ein Komma.
+- Vor „als auch“, „oder“ und „noch“ steht kein Komma, wenn sie nur Wörter verbinden: weder Kaffee noch Tee.
+- „Weder … noch“ ist schon negativ. Deshalb brauchst du kein „kein“: Ich habe weder Hunger noch Durst.
+
+> Beschreib etwas, was du gekauft hast: Die Jacke ist zwar teuer, aber warm. Sie ist nicht nur leicht, sondern auch wasserdicht.
+
+Einfache Konnektoren wie „deshalb“ und „trotzdem“ findest du in [dieser Übersicht](tag:05-20). Über „je … desto“ gibt es [einen eigenen Text](tag:09-03).
+
+quiz: „Ich trinke keinen Kaffee und auch keinen Tee.“ Welcher Satz bedeutet das Gleiche?
+- [ ] Ich trinke entweder Kaffee oder Tee.
+- [x] Ich trinke weder Kaffee noch Tee.
+- [ ] Ich trinke sowohl Kaffee als auch Tee.
+! „Weder … noch“ verneint beide Dinge. „Entweder … oder“ heißt: eins von beiden. „Sowohl … als auch“ heißt: beides.
+=== ar
+titel: أدوات ربط مزدوجة: sowohl … als auch وأخواتها
+seo: أدوات الربط المزدوجة بالألمانية: weder noch وأخواتها
+meta: شرح sowohl als auch وentweder oder وweder noch وzwar aber بمقارنة مع العربية: المعنى وموضع الفعل والفاصلة، مع أمثلة واختبار قصير.
+alt: يد تضع قرصًا خشبيًا على طاولة، والأقراص الأخرى يصل بينها خط ذهبي
+---
+تعرف العربية أدوات تأتي أزواجًا، مثل «إما … أو» و«لا … ولا». وفي الألمانية ستة أزواج شائعة، ومعرفتها تفيدك في الاستماع أيضًا: إذا سمعت {zwar} فانتظر {aber}.
+
+## ستة أزواج ومعانيها
+
+| الزوج | المعنى | مثال |
+| {sowohl … als auch} | كلا الأمرين | {Sie spricht sowohl Arabisch als auch Französisch.} |
+| {nicht nur …, sondern auch} | ليس فقط … بل أيضًا | {Das Zimmer ist nicht nur hell, sondern auch billig.} |
+| {entweder … oder} | إما … أو | {Wir fahren entweder am Samstag oder am Sonntag.} |
+| {weder … noch} | لا … ولا | {Er hat weder Zeit noch Geld.} |
+| {zwar …, aber} | صحيح أن … لكن | {Die Wohnung ist zwar klein, aber gemütlich.} |
+| {einerseits …, andererseits} | من جهة … ومن جهة أخرى | {Einerseits möchte ich reisen, andererseits muss ich sparen.} |
+
+تميل {sowohl … als auch} إلى الأسلوب الرسمي قليلًا، وفي الحديث اليومي تكفي غالبًا {und}.
+
+## الطرفان متوازنان
+ما يأتي بعد الجزء الأول ينبغي أن يكون من نوع ما يأتي بعد الثاني:
+
+- {Ich lerne sowohl zu Hause als auch im Zug.} أتعلم في البيت وفي القطار أيضًا.
+- {Er kann weder kochen noch backen.} لا يجيد الطبخ ولا الخَبز.
+
+ويبقى الفعل في الموضع الثاني من الجملة الرئيسية، فلا تقل {Ich sowohl lerne}.
+
+## عند ربط جملتين كاملتين
+هنا تنقسم الأدوات قسمين:
+
+- **{oder, aber, sondern}** لا تشغل موضعًا، فيبدأ الترتيب العادي بعدها: {Entweder rufst du an, oder du schreibst eine Nachricht.}
+- **{weder, noch, einerseits, andererseits}** تشغل الموضع الأول إذا تصدّرت الجملة، فيليها الفعل مباشرة: {Weder hat er angerufen, noch hat er geschrieben.}
+
+## النفي والفاصلة
+في العربية نكرر النفي: «لا أشرب القهوة ولا الشاي». أما {weder … noch} فتحمل النفي وحدها، ولا تحتاج معها إلى {kein} أو {nicht}: {Ich habe weder Hunger noch Durst.}
+
+ضع في هذه الأزواج فاصلة دائمًا قبل {sondern} و{aber}، ولا تضعها قبل {als auch} و{oder} و{noch} إذا ربطت كلمات فقط: {weder Kaffee noch Tee}.
+
+> صف شيئًا اشتريته: {Die Jacke ist zwar teuer, aber warm. Sie ist nicht nur leicht, sondern auch wasserdicht.}
+
+لأدوات مفردة مثل {deshalb} و{trotzdem} راجع [هذا العرض](tag:05-20)، وللزوج {je … desto} [مقال مستقل](tag:09-03).
+
+quiz: {Ich trinke keinen Kaffee und auch keinen Tee.} أي جملة تحمل المعنى نفسه؟
+- [ ] {Ich trinke entweder Kaffee oder Tee.}
+- [x] {Ich trinke weder Kaffee noch Tee.}
+- [ ] {Ich trinke sowohl Kaffee als auch Tee.}
+! {weder … noch} تنفي الاثنين، و{entweder … oder} تعني واحدًا منهما، و{sowohl … als auch} تعني كليهما.

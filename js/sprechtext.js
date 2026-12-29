@@ -43,8 +43,10 @@ const MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'A
 const MONAT_RE = 'Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|Jan\\.|Feb\\.|Mär\\.|Apr\\.|Jun\\.|Jul\\.|Aug\\.|Sept?\\.|Okt\\.|Nov\\.|Dez\\.';
 const MONAT_LANG = { 'jan.': 'Januar', 'feb.': 'Februar', 'mär.': 'März', 'apr.': 'April', 'jun.': 'Juni', 'jul.': 'Juli', 'aug.': 'August', 'sep.': 'September', 'sept.': 'September', 'okt.': 'Oktober', 'nov.': 'November', 'dez.': 'Dezember' };
 // Nach diesen Wörtern steht die Ordnungszahl im Dativ/Akkusativ (-en), sonst Nominativ (-e)
-const VOR_EN = /(?:^|[\s(])(am|vom|zum|beim|im|seit dem|ab dem|bis zum|nach dem|vor dem|an dem|den|dem|seit|ab|bis)\s+$/i;
+const VOR_EN = /(?:^|[\s(])(am|vom|zum|beim|im|des|seit dem|ab dem|bis zum|nach dem|vor dem|an dem|den|dem|seit|ab|bis)\s+$/i;
 const ordnung = (n, davor) => ordnungsstamm(+n) + (VOR_EN.test(davor) ? 'en' : 'e');
+// Datum ohne Artikel: „14. Mai“ → „vierzehnter Mai“ (nach „der“ bleibt „vierzehnte“)
+const datum = (n, davor) => ordnungsstamm(+n) + (VOR_EN.test(davor) ? 'en' : /(?:^|[\s(])(der|die|das|jeder|dieser)\s+$/i.test(davor) ? 'e' : 'er');
 
 // Deutsche Buchstabennamen (für Buchstabieren und Abkürzungen wie „EU“, „WG“)
 const BUCHSTABEN = { a: 'A', b: 'Be', c: 'Ce', d: 'De', e: 'E', f: 'Eff', g: 'Ge', h: 'Ha', i: 'I', j: 'Jott', k: 'Ka', l: 'Ell', m: 'Emm', n: 'Enn', o: 'O', p: 'Pe', q: 'Ku', r: 'Err', s: 'Ess', t: 'Te', u: 'U', v: 'Vau', w: 'We', x: 'Ix', y: 'Ypsilon', z: 'Zett', 'ä': 'Ä', 'ö': 'Ö', 'ü': 'Ü', 'ß': 'Eszett' };
@@ -75,6 +77,10 @@ export function sprechtext(roh) {
   t = t.replace(/[„“”«»]/g, '"').replace(/[‚‘’´`]/g, "'").replace(/ | /g, ' ').replace(/…/g, '...');
   t = t.replace(/\b_{2,}\b|_{2,}/g, ' ... ');
 
+  // Tausender mit Leerzeichen: „86 000“ (keine Telefonnummern: davor steht dort eine weitere Zifferngruppe)
+  t = t.replace(/(?<![\d,.+/-]\s?)\b([1-9]\d{0,2})\s000\b(?!\s?\d)/g, (_, n) => zahlwort(+n * 1000));
+  // Abkürzung in Anführungszeichen wird erklärt („EG“ bedeutet Erdgeschoss): buchstabieren statt ausschreiben
+  t = t.replace(/"(EG|OG|DG|NK|KM|WM)"/g, (_, a) => `"${a.split('').map(buchstabe).join(' ')}"`);
   // Buchstabieren: „H – A – D“, „H-A-D-D-A-D“, „M wie Martha“ bleibt Text
   t = t.replace(/(?<![\p{L}\d])(\p{L}(?:\s?[-–—]\s?\p{L}){2,})(?![\p{L}\d])/gu, (m) => m.split(/\s?[-–—]\s?/).map(buchstabe).join(', ') + (/[.!?]$/.test(m) ? '' : ''));
   // E-Mail-Adressen und Internetadressen
@@ -97,9 +103,9 @@ export function sprechtext(roh) {
   t = t.replace(/(^|.*?)(\b)(\d{1,2})\.\s?(\d{1,2})\.(?:(\d{4}|\d{2})\b|\s(\d{4})\b)?(?!\d)/g, (m, davor, _b, tag, mon, j1, j2) => {
     const j = j1 || j2;
     if (+mon < 1 || +mon > 12 || +tag < 1 || +tag > 31) return m;
-    return `${davor}${ordnung(tag, davor)} ${MONATE[+mon - 1]}${j ? ' ' + jahr(j.length === 2 ? 2000 + +j : +j) : ''}`;
+    return `${davor}${datum(tag, davor)} ${MONATE[+mon - 1]}${j ? ' ' + jahr(j.length === 2 ? 2000 + +j : +j) : ''}`;
   });
-  t = t.replace(new RegExp(`(^|.*?)\\b(\\d{1,2})\\.\\s?(${MONAT_RE})(\\s\\d{4})?`, 'g'), (_, davor, tag, mon, j) => `${davor}${ordnung(tag, davor)} ${MONAT_LANG[mon.toLowerCase()] || mon}${j ? ' ' + jahr(+j) : ''}`);
+  t = t.replace(new RegExp(`(^|.*?)\\b(\\d{1,2})\\.\\s?(${MONAT_RE})(\\s\\d{4})?`, 'g'), (_, davor, tag, mon, j) => `${davor}${datum(tag, davor)} ${MONAT_LANG[mon.toLowerCase()] || mon}${j ? ' ' + jahr(+j) : ''}`);
   // Ordnungszahlen vor einem kleingeschriebenen oder großgeschriebenen Nomen: „im 2. Stock“, „die 1. Etage“
   t = t.replace(/(^|.*?)\b(\d{1,2})\.(?=\s(?:Stock|Etage|Klasse|Mal|Tag|Woche|Monat|Jahr|Straße|Reihe|Platz|Teil|Lektion|Obergeschoss|Semester|Gleis)\b)/g, (_, davor, n) => `${davor}${ordnung(n, davor)}`);
   // Jahreszahlen nach „im Jahr“, „seit“, „von … bis“, „19xx“ allein
@@ -119,7 +125,7 @@ export function sprechtext(roh) {
     if (nur.length < 7 || (!/^[+0]/.test(m.trim()) && !/[\s/-]/.test(m.trim()))) return m;
     return m.trim().replace(/^\+/, 'plus ').split(/[\s/-]+/).map((g) => (/^plus/.test(g) ? 'plus ' + ziffern(g) : ziffern(g))).join(', ');
   });
-  t = t.replace(/\b(0\d{2,5})\b/g, (m) => ziffern(m));
+  t = t.replace(/(?<![\d][.])\b(0\d{2,5})\b/g, (m) => ziffern(m));
   t = t.replace(/\b(\d{5})(?=\s+[A-ZÄÖÜ][a-zäöüß]+)/g, (m) => ziffern(m)); // Postleitzahl vor Ortsname
 
   // Dezimalzahlen und Tausenderpunkte
@@ -130,14 +136,14 @@ export function sprechtext(roh) {
   t = t.replace(/\b([US])\s?(\d{1,2})\b/g, (_, b, n) => `${buchstabe(b)} ${zahlwort(+n)}`);
   // Bereich „3–5“, Rechenzeichen
   t = t.replace(/(\d)\s?[–-]\s?(?=\d)/g, '$1 bis ');
-  t = t.replace(/(\d)\s?\+\s?(?=\d)/g, '$1 plus ').replace(/(\d)\s?=\s?(?=\d)/g, '$1 ist ').replace(/(\d)\s?[x×]\s?(?=\d)/g, '$1 mal ');
+  t = t.replace(/(\d)\s?\+\s?(?=\d)/g, '$1 plus ').replace(/(\p{L})\s\+\s(?=\p{L})/gu, '$1 plus ').replace(/(\d)\s?=\s?(?=\d)/g, '$1 ist ').replace(/(\d)\s?[x×]\s?(?=\d)/g, '$1 mal ');
   // Alle übrigen Zahlen; „1“ vor einem Nomen heißt „ein“ wird nicht erraten – „eins“ ist beim Zählen richtig
   t = t.replace(/(?<![\d.,])(1[1-9]\d{2})(?![\d.,]\d)\b/g, (m) => jahr(+m));
   t = t.replace(/\d+/g, (m) => (m.length > 9 ? ziffern(m) : zahlwort(+m)));
 
   // Großbuchstaben-Abkürzungen buchstabieren (EU, WG, PLZ, ICE, DVD …), bekannte Wörter nicht
-  const WORT = new Set(['UNO', 'NATO', 'IKEA', 'ALDI', 'OK', 'TÜV', 'AIDS', 'UFO', 'WLAN']);
-  t = t.replace(/(?<![\p{L}])([A-ZÄÖÜ]{2,4})(?![\p{L}])/gu, (m) => (WORT.has(m) ? (m === 'OK' ? 'okay' : m === 'WLAN' ? 'We-Lan' : m) : m.split('').map(buchstabe).join(' ')));
+  const WORT = new Set(['UNO', 'NATO', 'IKEA', 'ALDI', 'OK', 'TÜV', 'AIDS', 'UFO', 'WLAN', 'IBAN', 'PIN']);
+  t = t.replace(/(?<![\p{L}])([A-ZÄÖÜ]{2,4}|DSGVO)(?![\p{L}])/gu, (m) => (WORT.has(m) ? (m === 'OK' ? 'okay' : m === 'WLAN' ? 'We-Lan' : m === 'IBAN' || m === 'PIN' ? m[0] + m.slice(1).toLowerCase() : m) : m.split('').map(buchstabe).join(' ')));
 
   t = t.replace(/&/g, ' und ').replace(/@/g, ' ät ').replace(/\s*[=→←↔]\s*/g, ', ').replace(/[*#|\\[\]{}<>^~]/g, ' ').replace(/\//g, ' ');
   t = t.replace(/\s+([,.;:!?])/g, '$1').replace(/\(\s*/g, ', ').replace(/\s*\)/g, ',').replace(/,\s*([.!?;:,])/g, '$1').replace(/\s[–—-]\s/g, ', ');

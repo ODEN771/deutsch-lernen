@@ -1,0 +1,165 @@
+tag: 11-05
+stufe: B1
+slug_de: private-haftpflichtversicherung-fragen-und-woerter
+links: vocabulary, b1, speaking
+siehe: 04-29, 07-16, 02-01
+vokabeln:
+- die Haftpflichtversicherung, -en | liability insurance | تأمين المسؤولية تجاه الغير
+- der Schaden, ¨- | damage | ضرر
+- haften, haftet, hat gehaftet (für + Akk.) | to be liable (for) | يتحمل المسؤولية القانونية (عن)
+- der Beitrag, ¨-e | premium, contribution | قسط التأمين
+- die Versicherungssumme, -n | sum insured | الحد الأقصى للتغطية
+- die Selbstbeteiligung, -en | excess, deductible | الجزء الذي يتحمله المؤمَّن له
+- melden, meldet, hat gemeldet | to report | يبلّغ عن
+- aus Versehen | by accident | من غير قصد
+=== en
+titel: Private liability insurance in German: what to ask
+seo: Haftpflichtversicherung: German words and questions
+meta: What a private Haftpflichtversicherung is for, which questions to ask before you sign, the words in the contract and how to report damage in German.
+alt: A woman signs a document at a table while a man in a suit sits with her
+---
+You knock over a friend's laptop. A tap you forgot floods the flat below. In both cases German law says, in general, that the person who carelessly causes damage must pay for it, and there is no fixed upper limit. {Die private Haftpflichtversicherung} is the insurance for such moments.
+
+## What the long word means
+{Haften} is to be liable, {die Pflicht} is a duty, {die Versicherung} is insurance. It is about damage **you** cause to **other people**. In principle that means:
+
+| Situation | Usually a case for it? |
+| You break a neighbour's window by accident. | yes |
+| Your own phone falls into the water. | no |
+| You damage something on purpose. | no |
+| You cause an accident with your car. | no, car owners need separate insurance |
+
+Private liability insurance is not required by law. The German consumer advice centres, {die Verbraucherzentralen}, still count it among the most important policies. Some landlords ask about it.
+
+## Questions before you sign
+- {Wie hoch ist die Versicherungssumme?} What is the maximum the insurer pays? The consumer advice centres recommend at least 10 million euros (as of 2026).
+- {Sind mein Partner und meine Kinder mitversichert?} Are my partner and children covered too?
+- {Was passiert, wenn mein kleines Kind etwas kaputt macht?} Children under seven are not liable by law, so ask what the contract says.
+- {Sind Schäden in der Mietwohnung versichert?} Is damage to a rented flat covered?
+- {Sind verlorene Schlüssel mitversichert?} Are lost keys covered?
+- {Gibt es eine Selbstbeteiligung?} Is there a part I have to pay myself?
+
+You do not have to decide at the table. {Können Sie mir das Angebot schriftlich geben?} gives you time to compare.
+
+## Words in the contract
+{Der Beitrag} is what you pay, monthly or yearly. {Die Laufzeit} is how long the contract runs, and {die Kündigungsfrist} tells you by when you must cancel. {Der Versicherungsschein} or {die Police} is the document that proves your insurance. How to end a contract is explained in [die Kündigung](tag:07-16).
+
+## Something has happened
+Tell the insurer soon and stick to the facts: when, where, what.
+
+- {Ich möchte einen Schaden melden.}
+- {Ich habe gestern aus Versehen den Laptop eines Freundes vom Tisch gestoßen.}
+- {Welche Unterlagen brauchen Sie von mir?}
+
+{Aus Versehen} means "by accident". Use it only if it is true. Take photos and keep the broken object until the insurer has answered.
+
+> This is help with language, not insurance advice. The {Verbraucherzentrale} in your state offers independent advice, often for a fee.
+
+Health insurance is a different subject with different rules. You find it in [this overview](tag:04-29).
+
+quiz: Which case is typical for private liability insurance?
+- [ ] {Mein Fahrrad wurde gestohlen.}
+- [x] {Ich habe aus Versehen die Brille meiner Kollegin zerbrochen.}
+- [ ] {Mein eigenes Handy ist ins Wasser gefallen.}
+! The insurance is for damage you cause to others, here a colleague's glasses. A stolen bicycle and your own phone are losses of your own.
+=== de
+titel: Private Haftpflichtversicherung: Das solltest du fragen
+seo: Private Haftpflichtversicherung: Wörter und Fragen
+meta: Wofür ist eine private Haftpflichtversicherung, was fragst du vor der Unterschrift und wie meldest du einen Schaden? Wörter und Sätze.
+alt: Eine Frau unterschreibt an einem Tisch ein Dokument, ein Mann im Anzug sitzt mit am Tisch
+---
+Du stößt den Laptop eines Freundes vom Tisch. Wer bezahlt das? In Deutschland gilt im Allgemeinen: Wer aus Unachtsamkeit einen Schaden verursacht, muss ihn ersetzen. Für solche Fälle gibt es die private Haftpflichtversicherung.
+
+## Was bedeutet das Wort?
+„Haften“ heißt: für einen Schaden verantwortlich sein. Die Versicherung ist für Schäden, die **du anderen** zufügst.
+
+| Situation | Normalerweise ein Fall für die Versicherung? |
+| Du machst aus Versehen das Fenster des Nachbarn kaputt. | ja |
+| Dein eigenes Handy fällt ins Wasser. | nein |
+| Du machst etwas mit Absicht kaputt. | nein |
+
+Das Gesetz schreibt diese Versicherung nicht vor. Die Verbraucherzentralen halten sie aber für sehr wichtig. Für ein Auto braucht man eine eigene Versicherung.
+
+## Fragen vor der Unterschrift
+- Wie hoch ist die Versicherungssumme? Die Verbraucherzentralen empfehlen mindestens 10 Millionen Euro (Stand 2026).
+- Sind mein Partner und meine Kinder mitversichert?
+- Was passiert, wenn mein kleines Kind etwas kaputt macht? Kinder unter sieben Jahren haften nach dem Gesetz nicht.
+- Sind Schäden in der Mietwohnung versichert?
+- Sind verlorene Schlüssel mitversichert?
+- Gibt es eine Selbstbeteiligung?
+
+Du musst nicht sofort unterschreiben. Frag: „Können Sie mir das Angebot schriftlich geben?“
+
+## Wörter im Vertrag
+- **Der Beitrag** ist das Geld, das du regelmäßig bezahlst.
+- **Die Selbstbeteiligung** ist der Teil des Schadens, den du selbst bezahlst.
+- **Die Laufzeit** sagt, wie lange der Vertrag gilt.
+- **Die Kündigungsfrist** sagt, bis wann du kündigen musst. Mehr dazu steht im Artikel über die [Kündigung](tag:07-16).
+
+## Einen Schaden melden
+Melde den Schaden bald und bleib bei den Tatsachen:
+
+- Ich möchte einen Schaden melden.
+- Ich habe gestern aus Versehen den Laptop eines Freundes vom Tisch gestoßen.
+- Welche Unterlagen brauchen Sie von mir?
+
+> Dieser Text hilft dir bei der Sprache. Er ist keine Versicherungsberatung. Unabhängige Beratung bekommst du zum Beispiel bei der Verbraucherzentrale, oft gegen eine Gebühr.
+
+quiz: Welcher Fall ist typisch für die private Haftpflichtversicherung?
+- [ ] Mein Fahrrad wurde gestohlen.
+- [x] Ich habe aus Versehen die Brille meiner Kollegin zerbrochen.
+- [ ] Mein eigenes Handy ist ins Wasser gefallen.
+! Die Versicherung ist für Schäden bei anderen Menschen. Das Fahrrad und das Handy gehören dir selbst.
+=== ar
+titel: تأمين المسؤولية الخاص في ألمانيا: ماذا تسأل قبل التوقيع؟
+seo: تأمين Haftpflichtversicherung: كلمات وأسئلة
+meta: ما هو تأمين المسؤولية الخاص في ألمانيا وماذا يغطي؟ أسئلة ألمانية جاهزة قبل التوقيع، وكلمات العقد المهمة، وكيف تبلّغ عن ضرر سببته لغيرك.
+alt: امرأة توقّع ورقة على طاولة ويجلس معها إلى الطاولة رجل يرتدي بدلة
+---
+أسقطتَ حاسوب صديقك من غير قصد، أو نسيتَ الصنبور مفتوحًا فتسرب الماء إلى شقة الجيران. القاعدة العامة في القانون الألماني أن من يسبب ضررًا بإهماله يعوّضه، ولا سقف محددًا للمبلغ. لمثل هذه الحالات يوجد {die private Haftpflichtversicherung}، أي تأمين المسؤولية تجاه الغير.
+
+## تفكيك الكلمة الطويلة
+{haften} يعني يتحمل المسؤولية، و{die Pflicht} الواجب، و{die Versicherung} التأمين. والفكرة أن التأمين يخص ضررًا سببتَه **أنت** لشخص **آخر**:
+
+| الموقف | هل يشمله عادةً؟ |
+| كسرتَ نافذة الجار من غير قصد | نعم |
+| سقط هاتفك أنت في الماء | لا |
+| أتلفتَ شيئًا عمدًا | لا |
+| سببتَ حادثًا بسيارتك | لا، فللسيارة تأمين مستقل |
+
+هذا التأمين ليس إلزاميًا بحكم القانون، لكن مراكز حماية المستهلك {die Verbraucherzentralen} تعدّه من أهم أنواع التأمين. وقد يسألك عنه بعض المؤجرين.
+
+## أسئلة قبل التوقيع
+- {Wie hoch ist die Versicherungssumme?} ما الحد الأقصى للتغطية؟ توصي مراكز حماية المستهلك بعشرة ملايين يورو على الأقل (حتى عام 2026).
+- {Sind mein Partner und meine Kinder mitversichert?} هل يشمل التأمين شريك حياتي وأطفالي؟
+- {Was passiert, wenn mein kleines Kind etwas kaputt macht?} ماذا لو أتلف طفلي الصغير شيئًا؟ فالطفل دون السابعة لا يُسأل قانونًا عن الضرر، ولذلك اسأل عمّا ينص عليه العقد.
+- {Sind Schäden in der Mietwohnung versichert?} هل تشمل التغطية أضرار الشقة المستأجرة؟
+- {Sind verlorene Schlüssel mitversichert?} هل تشمل المفاتيح المفقودة؟
+- {Gibt es eine Selbstbeteiligung?} هل أتحمل جزءًا من المبلغ بنفسي؟
+
+ولا تتعجل القرار. جملة {Können Sie mir das Angebot schriftlich geben?}، أي «هل تعطيني العرض مكتوبًا؟»، تمنحك وقتًا للمقارنة.
+
+## كلمات في العقد
+- {der Beitrag}: القسط الذي تدفعه شهريًا أو سنويًا
+- {die Laufzeit}: مدة العقد
+- {die Kündigungsfrist}: المهلة التي يجب أن تلغي العقد خلالها، وتفاصيلها في مقال [إلغاء العقود](tag:07-16)
+- {der Versicherungsschein}: الوثيقة التي تثبت تأمينك
+
+## إذا وقع الضرر
+أبلغ الشركة سريعًا والتزم بالوقائع: متى وأين وماذا حدث.
+
+- {Ich möchte einen Schaden melden.} أود الإبلاغ عن ضرر.
+- {Ich habe gestern aus Versehen den Laptop eines Freundes vom Tisch gestoßen.} أسقطتُ أمس حاسوب صديق لي عن الطاولة من غير قصد.
+- {Welche Unterlagen brauchen Sie von mir?} ما الوثائق التي تحتاجون إليها مني؟
+
+والتقط صورًا، واحتفظ بالشيء المتضرر حتى يأتيك الرد.
+
+> هذا المقال مساعدة لغوية وليس استشارة تأمينية. وتقدم {Verbraucherzentrale} في ولايتك مشورة مستقلة، وكثيرًا ما تكون برسوم.
+
+أما التأمين الصحي فموضوع آخر له قواعده، وتجده في [هذا الشرح](tag:04-29).
+
+quiz: أي حالة يشملها عادةً تأمين المسؤولية الخاص؟
+- [ ] {Mein Fahrrad wurde gestohlen.}
+- [x] {Ich habe aus Versehen die Brille meiner Kollegin zerbrochen.}
+- [ ] {Mein eigenes Handy ist ins Wasser gefallen.}
+! التأمين للضرر الذي تسببه لغيرك، وهو هنا كسر نظارة زميلتك. أما الدراجة المسروقة والهاتف الذي سقط في الماء فهما خسارتك أنت.

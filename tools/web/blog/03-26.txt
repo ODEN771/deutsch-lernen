@@ -1,0 +1,152 @@
+tag: 03-26
+stufe: A2
+slug_de: fruehjahrsputz-und-kehrwoche
+links: vocabulary, a2, exercises
+siehe: 02-17, 03-15, 01-29
+vokabeln:
+- der Frühjahrsputz (singular) | spring cleaning | تنظيف الربيع
+- die Kehrwoche, -n | weekly cleaning turn (Swabia) | أسبوع الكنس (في شفابن)
+- putzen, putzt, hat geputzt | to clean | ينظف
+- wischen, wischt, hat gewischt | to wipe, mop | يمسح
+- aufräumen, räumt auf, hat aufgeräumt | to tidy up | يرتب
+- der Besen, - | broom | المكنسة اليدوية
+- der Lappen, - | cloth | قطعة قماش للتنظيف
+- das Treppenhaus, ¨-er | stairwell | بيت الدرج
+=== en
+titel: Frühjahrsputz: spring cleaning and Kehrwoche
+seo: Frühjahrsputz and Kehrwoche: German cleaning customs
+meta: What Germans mean by Frühjahrsputz, why the Kehrwoche belongs to Swabia and not to the whole country, and the German verbs you need for cleaning.
+alt: A man hangs a picture in a tidy, bright room
+---
+The first sunny days of March are honest: suddenly you can see every mark on the window. {Der Frühjahrsputz}, spring cleaning, is the word for the big clean that some households do at this time of year. Nobody has to do it, but the word turns up in adverts, small talk and cleaning tips.
+
+## Verbs for the job
+German has a verb for almost every step:
+
+| Verb | What you do |
+| {aufräumen} | put things back in their place |
+| {ausmisten} | sort out things you no longer need |
+| {staubsaugen} | vacuum |
+| {wischen} | mop the floor, wipe a table |
+| {putzen} | clean, for example windows or the bathroom |
+
+{Aufräumen} and {ausmisten} are separable: {Ich räume das Zimmer auf. Wir misten den Schrank aus.} The [rules for separable verbs](tag:01-29) help you put the small part in the right place. In the perfect it is {Ich habe aufgeräumt.}
+
+## What is a {Kehrwoche}?
+{Kehren} means "to sweep", above all in the south, and {die Kehrwoche} is a week in which it is your turn to clean the shared parts of the building. The custom belongs to Swabia, the region around Stuttgart. In Hamburg or Berlin many people know the word only from jokes about Swabians.
+
+Two kinds are common:
+
+- **{Die kleine Kehrwoche}:** your part of the stairs and the landing in front of your flat.
+- **{Die große Kehrwoche}:** shared areas such as the entrance, the cellar stairs and the pavement.
+
+A sign on the door often shows whose turn it is. The idea is old: Stuttgart's town law of 1492 already told residents to keep the town clean. Until 1988 the pavements there had to be swept every week. Today they are cleaned when it is necessary.
+
+## Do you have to clean the stairs?
+That depends on your contract, in Swabia and elsewhere. Look in {der Mietvertrag} and the house rules that belong to it. If nothing is agreed there, cleaning the stairwell is normally the landlord's task. Many buildings pay a cleaning company, and the tenants may share the cost. This is general information, not legal advice.
+
+If you have just moved in, ask a neighbour:
+
+- {Wer putzt hier das Treppenhaus?} Who cleans the stairwell here?
+- {Wann bin ich dran?} When is it my turn?
+- {Gibt es einen Putzplan?} Is there a cleaning rota?
+
+> Shared flats use {der Putzplan} too. It is a good list for learning verbs, because the same ones return every week.
+
+What leaves the flat after the big clean has to be sorted as well. That part is covered in [why Germans separate their rubbish](tag:02-17).
+
+quiz: Which sentence is correct?
+- [ ] {Ich aufräume das Zimmer.}
+- [x] {Ich räume das Zimmer auf.}
+- [ ] {Ich räume auf das Zimmer.}
+! {Aufräumen} is separable. The verb {räume} is in second position and {auf} goes to the end.
+=== de
+titel: Frühjahrsputz und Kehrwoche: Wer putzt wann?
+seo: Frühjahrsputz und Kehrwoche einfach erklärt (A2)
+meta: Was ist ein Frühjahrsputz, und was bedeutet Kehrwoche? Lerne wichtige Verben zum Putzen und die Fragen für das Gespräch mit deinen Nachbarn.
+alt: Ein Mann hängt in einem ordentlichen, hellen Zimmer ein Bild auf
+---
+Im März scheint die Sonne wieder öfter ins Zimmer. Dann sieht man den Staub und die schmutzigen Fenster. Manche Leute putzen jetzt die ganze Wohnung. Das heißt Frühjahrsputz.
+
+## Verben zum Putzen
+
+| Verb | Beispiel |
+| aufräumen | Ich räume das Zimmer auf. |
+| ausmisten | Wir misten den Schrank aus. |
+| staubsaugen | Ich muss noch staubsaugen. |
+| wischen | Er wischt den Boden. |
+| putzen | Sie putzt die Fenster. |
+
+„Aufräumen“ und „ausmisten“ sind [trennbare Verben](tag:01-29).
+
+## Was ist die Kehrwoche?
+„Kehren“ bedeutet: mit dem Besen sauber machen. Die Kehrwoche gibt es vor allem in Schwaben, also in der Region um Stuttgart. Sie ist kein Brauch in ganz Deutschland. Jede Woche ist eine andere Wohnung dran.
+
+- Kleine Kehrwoche: Du putzt die Treppe und den Flur vor deiner Wohnung.
+- Große Kehrwoche: Du putzt zum Beispiel den Eingang, die Kellertreppe und den Gehweg.
+
+Die Idee ist alt. Schon 1492 gab es in Stuttgart Regeln für eine saubere Stadt. Bis 1988 musste man dort den Gehweg jede Woche kehren. Heute macht man das, wenn es nötig ist.
+
+## Muss ich das Treppenhaus putzen?
+Das steht in deinem Mietvertrag und in der Hausordnung, die dazugehört. Steht dort nichts, ist normalerweise der Vermieter zuständig. Oft kommt auch eine Putzfirma. Das ist eine allgemeine Information, keine Rechtsberatung.
+
+Frag deine Nachbarn:
+
+- Wer putzt hier das Treppenhaus?
+- Wann bin ich dran?
+- Gibt es einen Putzplan?
+
+> Auch viele WGs haben einen Putzplan. Dort lernst du die Verben ganz nebenbei.
+
+Nach dem Putzen gibt es oft viel Müll. Wohin kommt er? Das liest du im Artikel über [Mülltrennung](tag:02-17).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich aufräume das Zimmer.
+- [x] Ich räume das Zimmer auf.
+- [ ] Ich räume auf das Zimmer.
+! „Aufräumen“ ist trennbar. „Räume“ steht auf Position 2, „auf“ steht am Ende.
+=== ar
+titel: Frühjahrsputz و Kehrwoche: تنظيف الربيع في ألمانيا
+seo: ما معنى Kehrwoche و Frühjahrsputz في ألمانيا؟
+meta: ما هو تنظيف الربيع في ألمانيا؟ ولماذا ترتبط Kehrwoche بمنطقة شفابن وحدها؟ مع أهم أفعال التنظيف وأسئلة تطرحها على جيرانك عن الدرج.
+alt: رجل يعلق لوحة في غرفة مرتبة ومضيئة
+---
+كما تنظف أسر عربية كثيرة البيت كله قبل رمضان أو العيد، تختار بعض الأسر في ألمانيا بداية الربيع لحملة التنظيف الكبيرة. واسمها {der Frühjahrsputz}، وهي عادة وليست واجبًا، وستجد الكلمة في الإعلانات وأحاديث الجيران.
+
+## أفعال التنظيف
+
+| الفعل | المعنى |
+| {aufräumen} | يرتب ويعيد الأشياء إلى مكانها |
+| {ausmisten} | يفرز ما لم يعد يحتاج إليه |
+| {staubsaugen} | ينظف بالمكنسة الكهربائية |
+| {wischen} | يمسح الأرض أو الطاولة |
+| {putzen} | ينظف، مثل النوافذ والحمام |
+
+الفعلان {aufräumen} و{ausmisten} منفصلان، فيذهب الجزء الأول إلى آخر الجملة: {Ich räume das Zimmer auf. Wir misten den Schrank aus.} والتفصيل في مقال [الأفعال المنفصلة](tag:01-29).
+
+## ما هي {Kehrwoche}؟
+{kehren} تعني «يكنس»، و{die Kehrwoche} هي الأسبوع الذي يحين فيه دورك لتنظيف الأجزاء المشتركة من المبنى. وهي عادة من منطقة شفابن حول مدينة شتوتغارت، وليست عادة ألمانية عامة. وفي هامبورغ أو برلين يعرفها كثيرون من النكات فقط.
+
+- {die kleine Kehrwoche}: الدرج والممر أمام شقتك.
+- {die große Kehrwoche}: الأجزاء المشتركة مثل المدخل ودرج القبو والرصيف.
+
+وكثيرًا ما تُعلَّق لافتة على باب من عليه الدور. والفكرة قديمة، ففي عام 1492 نص قانون مدينة شتوتغارت على واجب السكان في الحفاظ على نظافتها. وحتى عام 1988 كان كنس الأرصفة هناك إلزاميًا كل أسبوع، أما اليوم فتُنظَّف عند الحاجة.
+
+## هل عليك أن تنظف الدرج؟
+الجواب في عقد الإيجار {der Mietvertrag} وفي نظام المبنى المرفق به. فإن لم يُذكر شيء، فالتنظيف عادة من مسؤولية المؤجر. وفي مبانٍ كثيرة تتولاه شركة تنظيف، وقد يتقاسم المستأجرون تكلفتها. هذه معلومات عامة وليست استشارة قانونية.
+
+واسأل جيرانك عند الانتقال:
+
+- {Wer putzt hier das Treppenhaus?} من ينظف الدرج هنا؟
+- {Wann bin ich dran?} متى يأتي دوري؟
+- {Gibt es einen Putzplan?} هل يوجد جدول للتنظيف؟
+
+> في السكن المشترك أيضًا يوجد غالبًا {der Putzplan}. وهو فرصة جيدة لحفظ الأفعال، لأنها تتكرر كل أسبوع.
+
+وبعد التنظيف يأتي دور القمامة، ولها قواعدها: اقرأ [لماذا يفرز الناس النفايات في ألمانيا](tag:02-17).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich aufräume das Zimmer.}
+- [x] {Ich räume das Zimmer auf.}
+- [ ] {Ich räume auf das Zimmer.}
+! الفعل {aufräumen} منفصل: تأتي {räume} في الموقع الثاني، وتذهب {auf} إلى آخر الجملة.

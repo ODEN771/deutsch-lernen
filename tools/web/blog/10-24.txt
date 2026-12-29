@@ -1,0 +1,185 @@
+tag: 10-24
+stufe: A2
+slug_de: ueber-das-heimatland-sprechen
+links: speaking, a2, arabic
+siehe: 08-09, 01-07, 07-22
+vokabeln:
+- das Heimatland, ¨-er | home country | الوطن، البلد الأم
+- die Hauptstadt, ¨-e | capital city | عاصمة
+- die Landschaft, -en | landscape | طبيعة، مشهد طبيعي
+- das Gericht, -e | dish (food) | طبق، أكلة
+- vermissen, vermisst, hat vermisst | to miss | يشتاق إلى
+- aufwachsen, wächst auf, ist aufgewachsen | to grow up | ينشأ، يترعرع
+- typisch | typical | نموذجي، معتاد
+- verschieden | different | مختلف
+=== en
+titel: Talking about your home country in German
+seo: Talk about your home country in German: phrases
+meta: Where you come from, what the country is like, what you miss: simple German sentences about your home country, and polite answers to difficult questions.
+alt: Six people laugh and shake hands at a table full of different dishes, small flags hang above them
+---
+{Und wie ist es bei euch?} At a shared meal this question comes sooner or later, usually between two bites. A short, friendly answer keeps the conversation going better than a geography lesson.
+
+## Three sentences to begin
+1. {Ich komme aus Marokko.}
+2. {Ich bin in Fès aufgewachsen.}
+3. {Das ist eine alte Stadt im Norden.}
+
+Some countries need an article: {Ich komme aus dem Libanon, aus der Türkei, aus den USA.} You will find more of them in [countries with articles](tag:08-09).
+
+You can choose how much you say. If you were born in one place and feel at home in another, this works well: {Meine Familie kommt aus Syrien, aber ich lebe schon lange in Leipzig.}
+
+## What is it like there?
+
+| Topic | Sentence |
+| Position | {Das Land liegt am Mittelmeer.} |
+| Landscape | {Es gibt hohe Berge und eine lange Küste.} |
+| Weather | {Im Sommer ist es sehr heiß und trocken.} |
+| Language | {Viele Leute sprechen Arabisch und Französisch.} |
+| Food | {Ein bekanntes Gericht heißt Tajine.} |
+
+{Es gibt} is your best friend here, and it always takes the accusative: {Es gibt einen großen Markt.}
+
+When you explain a dish, say what is in it: {Das ist ein Gericht mit Gemüse, Fleisch und Gewürzen. Man isst es mit Brot.}
+
+## Compare without judging
+{Bei uns} means "in my country" or "in my family":
+
+- {Bei uns isst man abends oft warm.}
+- {Hier ist es ruhiger als bei uns.}
+- {Das ist von Familie zu Familie verschieden.}
+
+The last sentence is very useful. No country is the same everywhere, so {viele} and {oft} are fairer than {alle} and {immer}.
+
+## Feelings and difficult questions
+- {Ich vermisse meine Freunde und das Meer.}
+- {Am meisten vermisse ich das Essen von meiner Oma.}
+
+{Vermissen} takes the accusative and needs no preposition.
+
+Perhaps you left because of a war, or politics is a painful subject. You do not owe anybody the story. These sentences close the topic in a friendly way:
+
+- {Darüber möchte ich lieber nicht sprechen.}
+- {Das ist eine lange Geschichte. Vielleicht ein anderes Mal.}
+
+Then you can open a new one: {Und du? Wo bist du aufgewachsen?}
+
+> If you ask others, {Wo bist du aufgewachsen?} is often a kinder question than {Woher kommst du wirklich?}
+
+Prepare five sentences about your country, record them and listen once. If you are invited to someone's home, there is more help in [visiting friends](tag:07-22).
+
+quiz: You want to say that you miss your brother. Which sentence is correct?
+- [ ] {Ich vermisse mein Bruder.}
+- [x] {Ich vermisse meinen Bruder.}
+- [ ] {Ich vermisse nach meinem Bruder.}
+! {Vermissen} takes the accusative directly. {Der Bruder} is masculine, so it is {meinen Bruder}.
+=== de
+titel: Über dein Heimatland sprechen: einfache Sätze
+seo: Über das Heimatland sprechen: Sätze für A2
+meta: Woher kommst du, wie ist es dort und was vermisst du? Einfache Sätze über dein Heimatland und höfliche Antworten auf schwierige Fragen.
+alt: Sechs Personen lachen an einem Tisch mit vielen Speisen, zwei geben sich die Hand, oben hängen Fahnen
+---
+„Und wie ist es bei euch?“ Diese Frage hörst du oft, zum Beispiel beim Essen mit Freunden. Mit ein paar einfachen Sätzen kannst du gut antworten.
+
+## So fängst du an
+1. Ich komme aus Marokko.
+2. Ich bin in Fès aufgewachsen.
+3. Das ist eine alte Stadt im Norden.
+
+Manche Länder haben einen Artikel: Ich komme aus dem Libanon. Ich komme aus der Türkei. Mehr dazu findest du unter [Länder mit Artikel](tag:08-09).
+
+## Wie ist es dort?
+
+| Thema | Satz |
+| Lage | Das Land liegt am Mittelmeer. |
+| Landschaft | Es gibt hohe Berge und eine lange Küste. |
+| Wetter | Im Sommer ist es sehr heiß. |
+| Sprache | Viele Leute sprechen Arabisch und Französisch. |
+| Essen | Ein bekanntes Gericht heißt Tajine. |
+
+So erklärst du ein Gericht: Das ist ein Gericht mit Gemüse, Fleisch und Gewürzen. Man isst es mit Brot.
+
+## Vergleichen
+„Bei uns“ heißt: in meinem Land oder in meiner Familie.
+
+- Bei uns isst man abends oft warm.
+- Hier ist es ruhiger als bei uns.
+- Das ist von Familie zu Familie verschieden.
+
+Kein Land ist überall gleich. Sag deshalb lieber „viele“ und „oft“, nicht „alle“ und „immer“.
+
+## Gefühle und schwierige Fragen
+Was vermisst du? Nach „vermissen“ steht der Akkusativ: Ich vermisse meine Freunde und das Meer.
+
+Über manche Dinge möchtest du vielleicht nicht sprechen. Das ist in Ordnung. Du kannst sagen:
+
+- Darüber möchte ich lieber nicht sprechen.
+- Das ist eine lange Geschichte. Vielleicht ein anderes Mal.
+
+Stell dann selbst eine Frage: Und du? Wo bist du aufgewachsen?
+
+> Schreib fünf Sätze über dein Land, lies sie laut und nimm dich auf.
+
+Bist du bei jemandem eingeladen? Dann hilft dir auch der Text über das [Besuchen von Freunden](tag:07-22).
+
+quiz: Dein Bruder fehlt dir. Was sagst du?
+- [ ] Ich vermisse mein Bruder.
+- [x] Ich vermisse meinen Bruder.
+- [ ] Ich vermisse nach meinem Bruder.
+! „Vermissen“ hat keine Präposition und braucht den Akkusativ. „Der Bruder“ ist maskulin, also: meinen Bruder.
+=== ar
+titel: كيف تتحدث عن بلدك بالألمانية؟
+seo: الحديث عن بلدك بالألمانية: جمل جاهزة لمستوى A2
+meta: من أين أنت، وكيف هو بلدك، وماذا تشتاق إليه؟ جمل ألمانية سهلة للحديث عن الوطن والطعام والطبيعة، وردود مهذبة على الأسئلة الصعبة.
+alt: ستة أشخاص يضحكون حول مائدة فيها أطباق كثيرة واثنان يتصافحان وفوقهم أعلام صغيرة
+---
+{Und wie ist es bei euch?} «وكيف الحال عندكم؟» سؤال يصلك غالبًا على مائدة مشتركة بين لقمتين. لا أحد ينتظر منك درسًا في الجغرافيا، فبضع جمل ودودة تكفي ليستمر الحديث.
+
+## ثلاث جمل للبداية
+1. {Ich komme aus Marokko.} أنا من المغرب.
+2. {Ich bin in Fès aufgewachsen.} نشأت في فاس.
+3. {Das ist eine alte Stadt im Norden.} وهي مدينة قديمة في الشمال.
+
+بعض البلدان تأخذ أداة تعريف، ومنها بلدان عربية: {Ich komme aus dem Libanon, aus dem Irak, aus dem Jemen.} أما مصر وسوريا والأردن فبلا أداة: {aus Ägypten, aus Syrien, aus Jordanien}. وتجد غيرها في مقال [بلدان مع أداة تعريف](tag:08-09).
+
+وإن كان لك أكثر من موطن فقل: {Meine Familie kommt aus Syrien, aber ich lebe schon lange in Leipzig.} عائلتي من سوريا، لكنني أعيش في لايبزيغ منذ زمن طويل.
+
+## كيف يبدو بلدك؟
+
+| الموضوع | الجملة |
+| الموقع | {Das Land liegt am Mittelmeer.} يقع على البحر المتوسط |
+| الطبيعة | {Es gibt hohe Berge und eine lange Küste.} فيه جبال عالية وساحل طويل |
+| الطقس | {Im Sommer ist es sehr heiß und trocken.} صيفه حار وجاف جدًا |
+| اللغة | {Viele Leute sprechen Arabisch und Französisch.} يتحدث كثيرون العربية والفرنسية |
+| الطعام | {Ein bekanntes Gericht heißt Tajine.} من أطباقه المعروفة الطاجين |
+
+كيف تشرح طبقًا لا يعرفه أحد على المائدة؟ اذكر مكوناته: {Das ist ein Gericht mit Gemüse, Fleisch und Gewürzen. Man isst es mit Brot.} طبق من الخضار واللحم والتوابل، ويؤكل مع الخبز.
+
+## قارن من دون أن تحكم
+عبارة {bei uns} تعادل «عندنا» تمامًا، في البلد أو في العائلة:
+
+- {Bei uns isst man abends oft warm.} عندنا يتناول الناس في المساء طعامًا ساخنًا في الغالب.
+- {Hier ist es ruhiger als bei uns.} المكان هنا أهدأ مما هو عندنا.
+- {Das ist von Familie zu Familie verschieden.} يختلف هذا من عائلة إلى أخرى.
+
+لا بلد متشابه في كل أنحائه، لذلك {viele} و{oft} أصدق من {alle} و{immer}.
+
+## الشوق والأسئلة الصعبة
+الفعل {vermissen} يأخذ مفعولًا مباشرًا، بينما نقول نحن «أشتاق إلى»: {Ich vermisse meine Freunde und das Meer.} أشتاق إلى أصدقائي وإلى البحر.
+
+وربما تركت بلدك بسبب حرب، أو كانت السياسة موضوعًا مؤلمًا. لست مدينًا لأحد بالحكاية، ويمكنك أن تغلق الموضوع بلطف:
+
+- {Darüber möchte ich lieber nicht sprechen.} أفضّل ألا أتحدث عن هذا.
+- {Das ist eine lange Geschichte. Vielleicht ein anderes Mal.} هذه قصة طويلة، ربما في مرة أخرى.
+
+ثم اسأل أنت: {Und du? Wo bist du aufgewachsen?} وأنت، أين نشأت؟
+
+> حضّر خمس جمل عن بلدك، وسجّلها بصوتك واستمع إليها مرة واحدة.
+
+وإن كنت مدعوًا إلى بيت أحدهم فاقرأ أيضًا مقال [زيارة الأصدقاء](tag:07-22).
+
+quiz: تريد أن تقول إنك تشتاق إلى أخيك. أي جملة صحيحة؟
+- [ ] {Ich vermisse mein Bruder.}
+- [x] {Ich vermisse meinen Bruder.}
+- [ ] {Ich vermisse nach meinem Bruder.}
+! يأخذ {vermissen} حالة {Akkusativ} مباشرة من دون حرف جر. و{der Bruder} مذكر، فنقول {meinen Bruder}.

@@ -1,0 +1,149 @@
+tag: 10-14
+stufe: B1
+slug_de: sonntagsruhe-in-deutschland
+links: reading, b1, speaking
+siehe: 03-15, 01-30, 10-08
+vokabeln:
+- die Sonntagsruhe (nur Singular) | Sunday rest | راحة يوم الأحد
+- der Feiertag, -e | public holiday | عطلة رسمية
+- geschlossen | closed | مغلق
+- die Ausnahme, -n | exception | استثناء
+- ausschlafen, schläft aus, hat ausgeschlafen | to sleep in | ينام حتى يشبع
+- der Spaziergang, ¨-e | walk | نزهة سيرًا على الأقدام
+- sich ausruhen, ruht sich aus, hat sich ausgeruht | to rest | يستريح
+=== en
+titel: Sonntagsruhe: a typical Sunday in Germany
+seo: Sunday in Germany: why shops close, what is open
+meta: Why German shops stay closed on Sundays, where you can still buy bread or milk, what people do with the day, and how to talk about your own Sunday.
+alt: A woman with glasses reads a red book in a green armchair while a cat sleeps beside her
+---
+The fridge is empty, it is Sunday morning, and the supermarket is dark. Many people have this experience soon after they move to Germany. After that they shop on Saturday.
+
+## A quiet day with a long history
+The protection of Sunday is part of the constitution. The {Grundgesetz} took over a sentence from the constitution of 1919: Sundays and public holidays are protected as days of rest from work and of {seelische Erhebung}, an old expression that means something like spiritual uplift.
+
+The day has Christian roots. Today trade unions defend it as well as churches, because a shared free day gives families and friends time together. Others would like longer opening hours, and the debate comes back regularly.
+
+The working time law says that employees may in principle not work on Sundays. The list of exceptions is long: hospitals, police, trains, restaurants, museums and many more.
+
+## What is open?
+Shop hours are a matter for the states, so details differ (as of 2026). This is what you can usually expect:
+
+| Place | On Sunday |
+| supermarkets, clothes shops | closed |
+| bakeries | many open for a few hours |
+| shops in large stations and airports | often open |
+| petrol stations, restaurants, cafés | often open |
+| pharmacies | one nearby is on emergency duty |
+
+On a few Sundays a year a town may let its shops open, often together with a market or a festival. The sign says {verkaufsoffener Sonntag}.
+
+> Check the calendar. When a public holiday falls on a Monday, the shops are closed for two days in a row, and Saturday can be busy.
+
+## And what do people do?
+There is no single German Sunday. Some people work, some catch up on sleep, some go to church. Many visit relatives, do sport or go for a walk. A late breakfast, [coffee and cake](tag:01-30) in the afternoon and a crime film in the evening are habits you will often hear about.
+
+Loud work is a different matter: drilling and mowing the lawn have to wait. The details are in the article on [quiet hours](tag:03-15).
+
+## Talk about your Sunday
+- {Sonntags schlafe ich aus.} On Sundays I sleep in.
+- {Am Sonntag haben wir einen Ausflug gemacht.} On Sunday we went on a trip.
+- {Ich muss diesen Sonntag leider arbeiten.} Unfortunately I have to work this Sunday.
+
+Look at the small difference: {am Sonntag} is one particular Sunday, or Sunday in general. {Sonntags}, with a small letter and {-s}, means every Sunday.
+
+quiz: It is Saturday evening. What does your flatmate mean? {Wir müssen noch schnell einkaufen, morgen ist alles zu.}
+- [ ] The shops have already closed.
+- [x] The shops will be closed tomorrow.
+- [ ] The shops open early tomorrow.
+! {Zu sein} is the everyday expression for {geschlossen sein}. {Morgen} means tomorrow here.
+=== de
+titel: Sonntagsruhe: So sieht der Sonntag in Deutschland aus
+seo: Sonntagsruhe in Deutschland: Was ist geöffnet?
+meta: Warum sind sonntags die meisten Geschäfte zu? Wo bekommst du trotzdem Brot, was machen viele Leute und wie erzählst du von deinem Sonntag?
+alt: Eine Frau mit Brille liest in einem grünen Sessel ein rotes Buch, neben ihr schläft eine Katze
+---
+Der Kühlschrank ist leer, es ist Sonntag und der Supermarkt ist zu. Das passiert vielen, die neu in Deutschland sind. Danach kaufen sie am Samstag ein.
+
+## Ein ruhiger Tag mit Geschichte
+Der Sonntag ist sogar durch das Grundgesetz geschützt. Dort gilt bis heute ein Satz aus der Verfassung von 1919: Sonntage und Feiertage sind Tage der Arbeitsruhe.
+
+Der freie Sonntag kommt aus dem Christentum. Heute sind nicht nur die Kirchen für ihn, sondern auch die Gewerkschaften. So haben viele Menschen gemeinsam frei. Andere wünschen sich längere Öffnungszeiten.
+
+Trotzdem arbeiten sonntags viele Leute, zum Beispiel in Krankenhäusern, in Zügen, bei der Polizei und in Restaurants.
+
+## Was ist geöffnet?
+Die Regeln sind in jedem Bundesland etwas anders (Stand 2026). Meistens ist es so:
+
+| Ort | Am Sonntag |
+| Supermärkte, Kleidergeschäfte | geschlossen |
+| Bäckereien | viele ein paar Stunden offen |
+| Geschäfte in großen Bahnhöfen | oft offen |
+| Tankstellen, Restaurants, Cafés | oft offen |
+| Apotheken | eine in der Nähe hat Notdienst |
+
+An wenigen Sonntagen im Jahr dürfen die Geschäfte in einer Stadt öffnen. Das heißt „verkaufsoffener Sonntag“.
+
+> Schau in den Kalender. Ist am Montag ein Feiertag, sind die Geschäfte zwei Tage lang zu.
+
+## Was machen die Leute?
+Den typischen Sonntag für alle gibt es nicht. Manche arbeiten, manche schlafen aus, manche gehen in die Kirche. Viele besuchen Verwandte, machen Sport oder gehen spazieren. Beliebt ist auch [Kaffee und Kuchen](tag:01-30) am Nachmittag.
+
+Bohren und Rasenmähen müssen warten. Mehr dazu liest du unter [Ruhezeiten](tag:03-15).
+
+## Erzähl von deinem Sonntag
+- Sonntags schlafe ich aus.
+- Am Sonntag haben wir einen Ausflug gemacht.
+- Ich muss diesen Sonntag leider arbeiten.
+
+„Sonntags“ schreibt man klein. Es bedeutet: jeden Sonntag.
+
+quiz: Es ist Samstagabend. Was meint deine Mitbewohnerin? „Wir müssen noch schnell einkaufen, morgen ist alles zu.“
+- [ ] Die Geschäfte sind schon geschlossen.
+- [x] Die Geschäfte sind morgen geschlossen.
+- [ ] Die Geschäfte öffnen morgen früh.
+! „Zu sein“ bedeutet in der Alltagssprache „geschlossen sein“.
+=== ar
+titel: يوم الأحد في ألمانيا: لماذا يهدأ كل شيء؟
+seo: يوم الأحد في ألمانيا: ما المفتوح وما المغلق؟
+meta: لماذا تغلق المتاجر الألمانية يوم الأحد، وأين تجد الخبز والحليب رغم ذلك، وكيف يقضي الناس يومهم، وكيف تتحدث بالألمانية عن يوم الأحد الخاص بك.
+alt: امرأة بنظارة تقرأ كتابًا أحمر في كرسي أخضر وبجانبها قطة نائمة
+---
+من اعتاد مدنًا لا تنام أسواقها يستغرب أول يوم أحد له في ألمانيا: شوارع هادئة ومتاجر مظلمة وثلاجة ربما كانت فارغة. بعد هذه التجربة يصبح السبت يوم التسوق.
+
+## يوم يحميه الدستور
+حماية الأحد جزء من الدستور الألماني {Grundgesetz}. فقد أخذ عن دستور عام 1919 جملة تصون الأحد والعطل الرسمية بوصفها أيام راحة من العمل.
+
+أصل هذا اليوم مسيحي، كما أن للجمعة مكانتها في البلدان الإسلامية. لكن النقابات تدافع عنه اليوم إلى جانب الكنائس، لأن يوم العطلة المشترك يجمع الأسر والأصدقاء. وهناك من يطالب بساعات فتح أطول، ويتجدد هذا النقاش من حين إلى آخر.
+
+ويمنع قانون ساعات العمل تشغيل الموظفين يوم الأحد من حيث المبدأ، غير أن الاستثناءات كثيرة: المستشفيات والشرطة والقطارات والمطاعم والمتاحف وغيرها.
+
+## ما الذي تجده مفتوحًا؟
+تحدد كل ولاية قواعدها، فتختلف التفاصيل (حتى عام 2026). والمعتاد هو:
+
+| المكان | يوم الأحد |
+| محلات السوبرماركت والملابس | مغلقة |
+| المخابز | كثير منها يفتح بضع ساعات |
+| متاجر المحطات الكبيرة والمطارات | مفتوحة غالبًا |
+| محطات الوقود والمطاعم والمقاهي | مفتوحة غالبًا |
+| الصيدليات | صيدلية مناوبة في المنطقة |
+
+وفي آحاد قليلة من السنة تسمح المدينة بفتح المتاجر، وغالبًا مع سوق أو مهرجان. ابحث عندها عن عبارة {verkaufsoffener Sonntag}.
+
+> راقب التقويم: إذا وقعت عطلة رسمية يوم الاثنين أغلقت المتاجر يومين متتاليين.
+
+## كيف يقضي الناس يومهم؟
+ليس هناك برنامج واحد للجميع. فهناك من يعمل، ومن ينام حتى الظهر، ومن يذهب إلى الكنيسة. وكثيرون يزورون الأقارب أو يمارسون الرياضة أو يتمشون. ومن العادات الشائعة [القهوة والكعك](tag:01-30) بعد الظهر. أما الحفر وقص العشب بالآلة فعليهما الانتظار، كما تقرأ في مقال [أوقات الهدوء](tag:03-15).
+
+## تحدّث عن يومك
+- {Sonntags schlafe ich aus.} أيام الأحد أنام حتى أشبع.
+- {Am Sonntag haben wir einen Ausflug gemacht.} يوم الأحد خرجنا في رحلة.
+- {Ich muss diesen Sonntag leider arbeiten.} للأسف عليّ أن أعمل هذا الأحد.
+
+كلمة {sonntags} بحرف صغير في وسط الجملة وبنهاية {-s} تعني «كل يوم أحد».
+
+quiz: مساء السبت تقول لك شريكتك في السكن: {Wir müssen noch schnell einkaufen, morgen ist alles zu.} ماذا تقصد؟
+- [ ] المتاجر أغلقت قبل قليل.
+- [x] المتاجر ستكون مغلقة غدًا.
+- [ ] المتاجر تفتح غدًا مبكرًا.
+! عبارة {zu sein} في لغة الحياة اليومية تساوي {geschlossen sein}، أي «مغلق». و{morgen} هنا تعني «غدًا».

@@ -1,0 +1,157 @@
+tag: 09-06
+stufe: B1
+slug_de: goethe-zertifikat-b1-vorbereitung
+links: goethe, b1, exams, speaking
+siehe: 06-25, 08-06, 05-18
+vokabeln:
+- das Modul, -e | module | وحدة (من وحدات الامتحان)
+- bestehen, besteht, hat bestanden | to pass | ينجح (في امتحان)
+- wiederholen, wiederholt, hat wiederholt | to repeat | يعيد
+- der Antwortbogen, ¨- | answer sheet | ورقة الإجابة
+- die Vorbereitungszeit, -en | preparation time | وقت التحضير
+- das Stichwort, -e | keyword, note | كلمة مفتاحية، رأس فكرة
+- der Übungssatz, ¨-e | practice set | نموذج تدريبي
+- die Rückmeldung, -en | feedback | تعليق، ملاحظات
+=== en
+titel: How to prepare for the Goethe B1 exam
+seo: Goethe B1 exam preparation: a plan by module
+meta: Four modules, four separate results: how to find your weakest module, use the 15 minutes before speaking and plan six weeks for Goethe B1.
+alt: An empty exam room with rows of desks, sheets of paper and pencils, and a large clock on the wall
+---
+Think of Goethe B1 as four small exams. Reading, listening, writing and speaking are separate modules, each with 100 points, and you need 60 in every one (rules as of September 2025, checked in December 2026). An excellent reading result does not rescue a weak listening result.
+
+## What this means for your plan
+You can take all four modules together or spread them out. A module you fail can be repeated on its own, as often as you like, as far as your test centre offers it. So the first job is not learning, it is measuring.
+
+Do one complete practice set with a clock. Reading and listening have 30 questions each, and 18 correct answers give you 60 points. The lowest of your four results gets half of your study time.
+
+Which tasks belong to each module, and how many minutes they take, is listed on our [Goethe page](page:goethe).
+
+## Six weeks, not one long list
+
+| Week | Main work |
+| 1 | one full practice set, choose your weakest module |
+| 2 and 3 | weakest module every day, a second one twice a week |
+| 4 | speaking aloud, writing against the clock |
+| 5 | second practice set, compare, close the gaps |
+| 6 | third set early in the week, then only light review |
+
+## Reading and listening: keep five minutes back
+In both modules you first mark your answers on the question paper and then copy them. The copying takes about five minutes and belongs to the test time, so 65 minutes of reading are really about 60.
+
+In one reading task you match people with adverts, and for one person nothing may fit. Do not force it. For listening, use the methods in [listening exam strategies](tag:08-06).
+
+## Speaking: 15 minutes that you control
+Before the speaking module you get 15 minutes to prepare, and you may use your notes. Write keywords, never whole sentences.
+
+1. **Plan something together.** {Was hältst du davon, wenn wir …?}
+2. **Give a short talk.** {Ich möchte über das Thema … sprechen. Zuerst …, danach …}
+3. **React.** You comment on your partner's talk and ask a question: {Danke für deinen Vortrag. Ich fand interessant, dass … Eine Frage habe ich noch: …}
+
+Learn frames like these, not finished talks. The topic is new every time, the frame stays.
+
+> Writing has its own guide with a model text: [the B1 writing module](tag:06-25).
+
+Premium on this site contains three practice sets in the format of Goethe B1. They are our own tasks, not original papers. The Goethe-Institut publishes practice material on its website.
+
+quiz: You have 85 points in reading, 70 in writing, 66 in speaking and 55 in listening. What is true?
+- [ ] You have passed everything, because the average is above 60.
+- [x] You have passed three modules and can repeat listening.
+- [ ] You have to repeat all four modules.
+! Each module counts on its own. With 55 points only listening is missing, and there is no average.
+=== de
+titel: Goethe-Zertifikat B1: So bereitest du dich vor
+seo: Goethe B1 Vorbereitung: Plan für alle vier Module
+meta: Vier Module, vier Ergebnisse: Finde dein schwächstes Modul, plane sechs Wochen und nutze die 15 Minuten vor dem Sprechen richtig.
+alt: Ein leerer Prüfungsraum mit vielen Tischen, Papier und Stiften und einer großen Uhr an der Wand
+---
+Das Goethe-Zertifikat B1 besteht aus vier Modulen: Lesen, Hören, Schreiben und Sprechen. Jedes Modul hat 100 Punkte, und du brauchst in jedem Modul 60 Punkte (Regeln vom September 2025, geprüft im Dezember 2026). Ein gutes Ergebnis im Lesen hilft dir also nicht beim Hören.
+
+## Zuerst messen, dann lernen
+Du kannst alle Module zusammen machen oder einzeln. Ein nicht bestandenes Modul darfst du wiederholen, so oft du möchtest, wenn das Prüfungszentrum das anbietet.
+
+Mach zuerst einen ganzen Übungssatz auf Zeit. Beim Lesen und beim Hören gibt es je 30 Aufgaben. Mit 18 richtigen Antworten hast du 60 Punkte. Schreib deine vier Ergebnisse auf. Für das schwächste Modul nimmst du die Hälfte deiner Lernzeit.
+
+Alle Aufgaben und Minuten stehen auf unserer [Goethe-Seite](page:goethe).
+
+## Ein Plan für sechs Wochen
+
+| Woche | Das machst du |
+| 1 | ein ganzer Übungssatz, das schwächste Modul finden |
+| 2 und 3 | jeden Tag das schwächste Modul, zweimal pro Woche ein anderes |
+| 4 | laut sprechen, auf Zeit schreiben |
+| 5 | zweiter Übungssatz, Ergebnisse vergleichen |
+| 6 | dritter Übungssatz am Anfang der Woche, danach nur wiederholen |
+
+## Lesen und Hören: fünf Minuten einplanen
+Du markierst deine Lösungen zuerst auf dem Aufgabenblatt. Dann überträgst du sie auf den Antwortbogen. Das dauert ungefähr fünf Minuten und gehört zur Prüfungszeit. Beim Lesen bleiben dir also etwa 60 von 65 Minuten.
+
+Fürs Hören helfen dir unsere [Hörstrategien](tag:08-06).
+
+## Sprechen: die Vorbereitung nutzen
+Vor dem Sprechen hast du 15 Minuten Zeit. Du darfst dir Notizen machen und sie später benutzen. Schreib nur Stichwörter und keine ganzen Sätze.
+
+1. Zusammen etwas planen: Was hältst du davon, wenn wir …?
+2. Ein Thema präsentieren: Ich möchte über das Thema … sprechen. Zuerst …, danach …
+3. Reagieren und fragen: Danke für deinen Vortrag. Ich fand interessant, dass … Eine Frage habe ich noch: …
+
+Lern solche Satzanfänge und keine fertigen Vorträge. Das Thema ist immer neu, aber die Satzanfänge passen fast immer.
+
+> Für das Schreiben gibt es einen eigenen Text mit Beispiel: [das Modul Schreiben](tag:06-25).
+
+In unserem Premium-Bereich findest du drei Übungssätze im Format von Goethe B1. Das sind eigene Aufgaben und keine Originalprüfungen. Übungsmaterial gibt es auch auf der Website des Goethe-Instituts.
+
+quiz: Du hast 85 Punkte im Lesen, 70 im Schreiben, 66 im Sprechen und 55 im Hören. Was stimmt?
+- [ ] Du hast alles bestanden, weil der Durchschnitt über 60 liegt.
+- [x] Du hast drei Module bestanden und kannst das Hören wiederholen.
+- [ ] Du musst alle vier Module wiederholen.
+! Jedes Modul zählt allein. Nur beim Hören fehlen Punkte. Einen Durchschnitt gibt es nicht.
+=== ar
+titel: الاستعداد لامتحان غوته B1: خطة بحسب الوحدات
+seo: الاستعداد لامتحان غوته B1: خطة من ستة أسابيع
+meta: أربع وحدات وأربع نتائج مستقلة: كيف تكتشف أضعف وحدة لديك، وكيف تستفيد من 15 دقيقة تحضير قبل التحدث، مع خطة من ستة أسابيع لامتحان B1.
+alt: قاعة امتحان فارغة فيها صفوف من الطاولات عليها أوراق وأقلام وساعة كبيرة على الجدار
+---
+تخيّل امتحان {Goethe-Zertifikat B1} أربعة امتحانات صغيرة: القراءة والاستماع والكتابة والتحدث. لكل وحدة 100 نقطة، وتحتاج إلى 60 في كل منها (بحسب لوائح سبتمبر 2025، وقد راجعناها في ديسمبر 2026). فلا تعوّض القراءة الممتازة ضعف الاستماع، وفي المقابل لا تُفسد وحدة واحدة بقية النتائج.
+
+## قِس مستواك قبل أن تدرس
+يمكنك أن تقدّم الوحدات معًا أو متفرقة. وإذا رسبت في وحدة فلك أن تعيدها وحدها أي عدد من المرات، ما دام مركز الامتحان يتيح ذلك.
+
+لذلك ابدأ بنموذج تدريبي كامل مع ساعة. في القراءة 30 سؤالًا وفي الاستماع 30 سؤالًا، و18 إجابة صحيحة تعطيك 60 نقطة. اكتب نتائجك الأربع جنبًا إلى جنب، ثم امنح أضعفها نصف وقت دراستك.
+
+تجد المهام والدقائق كاملة في [صفحة امتحانات غوته](page:goethe).
+
+## ستة أسابيع
+
+| الأسبوع | العمل الأساسي |
+| 1 | نموذج كامل وتحديد أضعف وحدة |
+| 2 و3 | أضعف وحدة كل يوم، ووحدة أخرى مرتين في الأسبوع |
+| 4 | التحدث بصوت مسموع والكتابة مع ساعة |
+| 5 | نموذج ثانٍ ومقارنة النتائج |
+| 6 | نموذج ثالث في أول الأسبوع، ثم مراجعة خفيفة |
+
+إن كنت لا تزال تدرس قواعد B1 فخصص أسابيع أكثر.
+
+## القراءة والاستماع: احسب خمس دقائق للنقل
+تضع إجاباتك أولًا على ورقة الأسئلة ثم تنقلها إلى {Antwortbogen}. يستغرق النقل نحو خمس دقائق، وهي محسوبة من وقت الامتحان. أي إن 65 دقيقة للقراءة تعني في الواقع نحو 60.
+
+وانتبه عند النقل إذا كنت معتادًا على الكتابة من اليمين: تأكد من رقم السؤال قبل كل علامة. وللاستماع طرائق نافعة في مقال [استراتيجيات الاستماع](tag:08-06).
+
+## التحدث: ربع ساعة بين يديك
+قبل وحدة التحدث تحصل على 15 دقيقة للتحضير، ويُسمح لك باستعمال ملاحظاتك. اكتب كلمات مفتاحية لا جملًا كاملة، حتى لا تتحول إلى القراءة من الورقة.
+
+1. تخطيط شيء معًا: {Was hältst du davon, wenn wir …?} ما رأيك في أن …؟
+2. عرض موضوع: {Ich möchte über das Thema … sprechen. Zuerst …, danach …}
+3. التعليق والسؤال: {Danke für deinen Vortrag. Ich fand interessant, dass … Eine Frage habe ich noch: …}
+
+احفظ مثل هذه القوالب ولا تحفظ عروضًا جاهزة، فالموضوع يتغير كل مرة والقالب يبقى.
+
+> لوحدة الكتابة مقال مستقل فيه نص نموذجي: [الكتابة في امتحان B1](tag:06-25).
+
+في القسم المدفوع {Premium} من موقعنا ثلاثة نماذج تدريبية على شكل امتحان غوته B1، وهي من إعدادنا وليست امتحانات أصلية. وينشر معهد غوته أيضًا مواد تدريبية على موقعه.
+
+quiz: حصلت على 85 في القراءة و70 في الكتابة و66 في التحدث و55 في الاستماع. ما الصحيح؟
+- [ ] نجحت في كل شيء لأن المعدل أعلى من 60.
+- [x] نجحت في ثلاث وحدات ويمكنك إعادة الاستماع.
+- [ ] عليك إعادة الوحدات الأربع.
+! كل وحدة تُحسب وحدها ولا يوجد معدل. لم تنقصك النقاط إلا في الاستماع.

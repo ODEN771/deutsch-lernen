@@ -1,0 +1,159 @@
+tag: 02-03
+stufe: A2
+slug_de: modalverben-koennen-muessen-wollen
+links: grammar, a2, exercises
+siehe: 01-11, 01-17, 01-29
+vokabeln:
+- können, kann, hat gekonnt | can, to be able to | يستطيع
+- müssen, muss, hat gemusst | must, to have to | يجب عليه
+- wollen, will, hat gewollt | to want | يريد
+- dürfen, darf, hat gedurft | to be allowed to | يُسمح له
+- sollen, soll, hat gesollt | to be supposed to | ينبغي له، طُلب منه
+- die Pflicht, -en | duty | واجب
+- verboten | forbidden | ممنوع
+=== en
+titel: German modal verbs: können, müssen, wollen and friends
+seo: German modal verbs: können, müssen, wollen, dürfen
+meta: A clear guide to German modal verbs: all forms in one table, the verb at the end, and the trap that turns "don't have to" into "must not".
+alt: A woman stands at a fork in the path and thinks, with light bulbs above her
+---
+{Ich will links gehen, aber ich muss nach rechts.} One small verb tells you whether a step is a wish or a duty. German has six of these modal verbs, and you need them from your first weeks on.
+
+## Six verbs, one table
+
+| Verb | {ich / er / sie} | {du} | Basic meaning |
+| {können} | {kann} | {kannst} | ability, possibility |
+| {müssen} | {muss} | {musst} | necessity |
+| {wollen} | {will} | {willst} | plan, strong wish |
+| {sollen} | {soll} | {sollst} | someone else asks for it |
+| {dürfen} | {darf} | {darfst} | permission |
+| {mögen} | {mag} | {magst} | liking |
+
+Two things make the table easier. {Ich} and {er} always share one form, without -e or -t. And the plural is regular: {wir können, ihr könnt, sie können}.
+
+{Möchten} is a polite form of {mögen}: {Ich möchte einen Tee.} It has its own endings: {ich möchte, du möchtest, er möchte}.
+
+## The second verb waits at the end
+The modal verb takes position two. The main verb stays in the infinitive and goes to the end, without {zu}:
+
+- {Ich muss heute lange arbeiten.}
+- {Wir wollen am Samstag nach Köln fahren.}
+
+In a yes/no question the modal verb moves to the front: {Kannst du mir bitte helfen?} If the direction is clear, the main verb can be dropped: {Ich muss nach Hause.}
+
+## The expensive mistake: must not
+{Müssen} with {nicht} does not mean "must not".
+
+- {Du musst nicht kommen.} You don't have to come. It is your choice.
+- {Du darfst nicht kommen.} You are not allowed to come.
+
+> English "must not" is German {nicht dürfen}. Remember a sign: {Hier darf man nicht rauchen.}
+
+## Will is not "will"
+{Ich will} means "I want", not the English future. {Ich will Kaffee} is correct, but it sounds demanding in a café. Say {Ich möchte einen Kaffee, bitte}.
+
+{Sollen} often passes on somebody's words: {Der Arzt sagt, ich soll viel trinken.} The doctor said it, and you report it.
+
+## Try it with tomorrow
+Write four sentences about tomorrow: one thing you must do, one you can do, one you want to do and one you are not allowed to do. Read them aloud and check the last word: is it an infinitive? If the first part of the sentence is shaky, go back to [the verb in position two](tag:01-11). Verbs such as {aufstehen} stay in one piece after a modal verb, as you can see in [separable verbs](tag:01-29).
+
+quiz: Which verb fits? {Das ist verboten: Du ___ hier nicht parken.}
+- [ ] {musst}
+- [x] {darfst}
+- [ ] {willst}
+! A ban is {nicht dürfen}. {Du musst hier nicht parken} would mean that you don't have to park here.
+=== de
+titel: Modalverben: können, müssen, wollen, sollen, dürfen
+seo: Modalverben im Deutschen: Formen und Beispiele
+meta: Alle Modalverben in einer Tabelle, dazu die richtige Wortstellung und der wichtige Unterschied zwischen „nicht müssen“ und „nicht dürfen“.
+alt: Eine Frau steht an einer Weggabelung und denkt nach, über ihr leuchten Glühbirnen
+---
+Links oder rechts? „Ich will links gehen“ ist ein Wunsch. „Ich muss links gehen“ ist eine Pflicht. Ein kleines Verb ändert den ganzen Satz.
+
+## Die Formen
+
+| Verb | ich / er / sie | du | Bedeutung |
+| können | kann | kannst | Es ist möglich. |
+| müssen | muss | musst | Es ist notwendig. |
+| wollen | will | willst | Das ist mein Plan. |
+| sollen | soll | sollst | Eine andere Person möchte es. |
+| dürfen | darf | darfst | Es ist erlaubt. |
+| mögen | mag | magst | Ich finde es gut. |
+
+Die Formen für ich und er sind gleich: ich kann, er kann. Im Plural ist es leicht: wir können, ihr könnt, sie können.
+
+„Ich möchte“ ist höflich: Ich möchte einen Tee, bitte.
+
+## Der Satz
+Das Modalverb steht auf Position zwei. Das andere Verb steht im Infinitiv am Ende:
+
+- Ich muss heute lange arbeiten.
+- Wir wollen am Samstag nach Köln fahren.
+
+Bei der Ja-Nein-Frage steht das Modalverb am Anfang: Kannst du mir bitte helfen?
+
+## Nicht müssen oder nicht dürfen?
+- Du musst nicht kommen. Du kannst auch zu Hause bleiben.
+- Du darfst nicht kommen. Es ist verboten.
+
+> Denk an ein Schild: Hier darf man nicht rauchen.
+
+## Wann benutzt man sollen?
+Mit sollen sagst du, was eine andere Person möchte: Der Arzt sagt, ich soll viel trinken.
+
+Schreib jetzt vier Sätze über morgen. Was musst du machen? Was kannst du machen? Was willst du machen? Was darfst du nicht machen? Mehr zum Satzbau liest du bei [Verb auf Position zwei](tag:01-11). Andere Regeln findest du auf der Seite [Grammatik](page:grammar).
+
+quiz: Welches Verb passt? Das ist verboten: Du ___ hier nicht parken.
+- [ ] musst
+- [x] darfst
+- [ ] willst
+! Etwas ist verboten: Dann sagt man „nicht dürfen“. „Du musst nicht“ bedeutet: Es ist nicht notwendig.
+=== ar
+titel: الأفعال المساعدة Modalverben: können و müssen و wollen
+seo: أفعال Modalverben بالألمانية: الشرح والتصريف
+meta: جدول تصريف أفعال Modalverben الستة، وموضع الفعل الثاني في الجملة، والفرق المهم بين nicht müssen و nicht dürfen بأمثلة من الحياة اليومية.
+alt: امرأة تقف عند مفترق طريق وتفكر، وفوق رأسها مصابيح مضيئة
+---
+«أريد أن أذهب يسارًا» و«يجب أن أذهب يسارًا» و«يُسمح لي أن أذهب يسارًا»: ثلاث جمل لا يتغير فيها بالألمانية إلا فعل قصير واحد. هذه الأفعال ستة، واسمها {Modalverben}.
+
+## التصريف
+
+| الفعل | {ich / er / sie} | {du} | المعنى |
+| {können} | {kann} | {kannst} | القدرة أو الإمكان |
+| {müssen} | {muss} | {musst} | الضرورة |
+| {wollen} | {will} | {willst} | الإرادة والخطة |
+| {sollen} | {soll} | {sollst} | طلب من شخص آخر |
+| {dürfen} | {darf} | {darfst} | السماح |
+| {mögen} | {mag} | {magst} | الإعجاب |
+
+لاحظ أن صيغة {ich} تطابق دائمًا صيغة {er}. أما الجمع فمنتظم: {wir können, ihr könnt, sie können}. وللطلب المهذب نستخدم {ich möchte}: {Ich möchte einen Tee, bitte.}
+
+## الفعل الثاني في آخر الجملة
+في العربية نقول «يجب أن أعمل اليوم طويلًا»، فيأتي الفعل بعد «أن» مباشرة ويتصرف مع الفاعل. في الألمانية لا توجد «أن» هنا، والفعل الثاني يبقى في صيغة المصدر وينتقل إلى نهاية الجملة:
+
+- {Ich muss heute lange arbeiten.}
+- {Wir wollen am Samstag nach Köln fahren.}
+
+وفي سؤال نعم أو لا يأتي {Modalverb} أولًا: {Kannst du mir bitte helfen?} و{helfen} في الآخر.
+
+كل ما في الجملة من زمان ومكان يقع بين الفعلين.
+
+## فخ النفي
+- {Du musst nicht kommen.} لا يلزمك أن تأتي، والقرار لك.
+- {Du darfst nicht kommen.} لا يجوز لك أن تأتي، فهذا ممنوع.
+
+الفرق في العربية هو الفرق بين «لا يجب أن تأتي» بمعنى لا يلزمك، و«يجب ألا تأتي». فإذا قصدت المنع فاستخدم {nicht dürfen}.
+
+> احفظ لافتة واحدة: {Hier darf man nicht rauchen.} التدخين ممنوع هنا.
+
+## بين {wollen} و{möchten} و{sollen}
+{Ich will Kaffee} جملة صحيحة، لكنها تبدو كأنها أمر. في المقهى قل {Ich möchte einen Kaffee, bitte}. أما {sollen} فتنقل بها طلب غيرك: {Der Arzt sagt, ich soll viel trinken.} الطبيب هو من طلب ذلك.
+
+## تدرّب على يوم الغد
+اكتب أربع جمل عن الغد: شيء يجب أن تفعله، وشيء تستطيعه، وشيء تريده، وشيء لا يُسمح لك به. ثم انظر إلى الكلمة الأخيرة: هل هي مصدر؟ وإن لم تكن واثقًا من موضع الفعل الأول، فراجع [قاعدة الفعل في الموضع الثاني](tag:01-11). وبعدها تعرّف على [الأفعال المنفصلة](tag:01-29).
+
+quiz: أي فعل يناسب الجملة؟ {Das ist verboten: Du ___ hier nicht parken.}
+- [ ] {musst}
+- [x] {darfst}
+- [ ] {willst}
+! المنع يُعبَّر عنه بـ {nicht dürfen}. أما {Du musst nicht} فمعناها أن الأمر غير ضروري.

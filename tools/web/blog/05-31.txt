@@ -1,0 +1,149 @@
+tag: 05-31
+stufe: B2
+slug_de: deutsch-lernen-mit-ki
+links: b2, writing, speaking, courses
+siehe: 02-16, 02-28, 05-25
+vokabeln:
+- die künstliche Intelligenz (KI) | artificial intelligence (AI) | الذكاء الاصطناعي
+- der Fehler, - | mistake | خطأ
+- überprüfen, überprüft, hat überprüft | to check, to verify | يتحقق من
+- die Quelle, -n | source | مصدر
+- der Datenschutz (singular) | data protection | حماية البيانات
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- sich verlassen auf (+ Akk.), verlässt sich, hat sich verlassen | to rely on | يعتمد على
+=== en
+titel: How to use AI tools wisely for learning German
+seo: Learn German with AI: good uses, errors and privacy
+meta: What AI chatbots can do for your German, where they go wrong, how to check an answer and what you should never type in. With prompts to copy.
+alt: Three friends with a laptop and phones, digital networks in the air around them
+---
+Ask a chatbot for the article of a German noun and you get an answer in a second. It sounds equally sure of itself when it is right and when it is wrong. That one fact should shape how you use it.
+
+## Where AI is a good partner
+A language tool on your phone is patient, available at midnight and never bored by your tenth question about {seit} and {vor}. These jobs suit it:
+
+- **Role play:** practise a conversation before the real one.
+- **More examples:** ask for five sentences with a word you have just learned.
+- **Simpler wording:** have a difficult paragraph rewritten at B1.
+- **Second look:** let it comment on a text you wrote yourself.
+
+## Prompts that make you work
+The best prompts leave the thinking to you. Copy these and change the details:
+
+| Goal | Prompt |
+| Conversation | {Wir spielen ein Gespräch beim Arzt. Du bist der Arzt. Stell mir immer nur eine Frage.} |
+| Correction | {Markiere meine Fehler, aber korrigiere sie noch nicht. Gib mir nur einen Hinweis.} |
+| Explanation | {Erkläre den Unterschied zwischen „seit“ und „vor“ auf Niveau B1 mit drei Beispielen.} |
+
+The second one is the most useful. If a tool hands you a perfect text, you learn little. If it only marks the place, you have to find the solution.
+
+## It can be wrong, politely and fluently
+AI chatbots calculate likely text. They can invent rules, sources and quotations, or "correct" a sentence that was fine. So check whatever you want to remember:
+
+1. Look up articles, plurals and verb forms in a dictionary such as Duden or DWDS.
+2. Ask the question again in other words. Two different answers are a warning.
+3. For laws, visas, exams and health, go to the official source.
+
+> Ask {Bist du sicher?} and some tools will change a correct answer. Agreement is not proof. A dictionary is.
+
+## Keep your private life out
+Do not type in names, addresses, passport or insurance numbers, medical reports or passwords, and nothing private about other people. What you enter may be stored and used to develop the system, depending on the provider and the settings. Consumer advice centres in Germany recommend leaving out personal data. Invent a name for your practice letter.
+
+Courses, schools and exams have their own rules. Handing in a machine's text as your own can count as cheating.
+
+For real reactions you still need people: find a [tandem partner](tag:02-16). For writing that is truly yours, try a [tiny diary](tag:02-28). In fairness: the voices in our own lessons are AI voices, too, and in our writing tasks you compare your text with a model solution yourself.
+
+quiz: A chatbot says that {Ich habe gestern nach Berlin gefahren} is correct. You check it. Which sentence is right?
+- [ ] {Ich habe gestern nach Berlin gefahren.}
+- [x] {Ich bin gestern nach Berlin gefahren.}
+- [ ] {Ich bin gestern nach Berlin gefahrt.}
+! Movement from one place to another takes {sein}: {ich bin gefahren}. The participle of {fahren} is {gefahren}.
+=== de
+titel: Deutsch lernen mit KI: nützlich, aber nicht unfehlbar
+seo: Deutsch lernen mit KI: Tipps, Fehler, Datenschutz
+meta: Wobei helfen KI-Chatbots beim Deutschlernen, wann irren sie sich, und welche Daten gehören nicht hinein? Mit Beispielen für gute Anweisungen.
+alt: Drei Freunde mit Laptop und Handys, um sie herum digitale Netze
+---
+Ein Chatbot antwortet in einer Sekunde und klingt dabei immer überzeugt, auch wenn er sich irrt. Wer das weiß, kann künstliche Intelligenz beim Deutschlernen sinnvoll einsetzen.
+
+## Wofür sich KI eignet
+Ein KI-Werkzeug hat Geduld und Zeit. Du kannst damit Gespräche üben, dir zusätzliche Beispielsätze geben lassen oder einen schwierigen Absatz vereinfachen. Es kann auch einen Text kommentieren, den du selbst geschrieben hast.
+
+## Anweisungen, bei denen du selbst denkst
+
+| Ziel | Anweisung |
+| Gespräch | Wir spielen ein Gespräch beim Arzt. Du bist der Arzt. Stell mir immer nur eine Frage. |
+| Korrektur | Markiere meine Fehler, aber korrigiere sie noch nicht. Gib mir nur einen Hinweis. |
+| Erklärung | Erkläre den Unterschied zwischen „seit“ und „vor“ mit drei Beispielen. |
+
+Besonders nützlich ist die zweite Anweisung. Wenn du sofort einen perfekten Text bekommst, lernst du wenig. Wenn du nur einen Hinweis bekommst, musst du die Lösung selbst finden.
+
+## Antworten überprüfen
+Chatbots berechnen, welcher Text wahrscheinlich ist. Deshalb können sie Regeln, Quellen und Zitate erfinden. Manchmal „verbessern“ sie sogar richtige Sätze.
+
+1. Überprüfe Artikel, Plural und Verbformen in einem Wörterbuch, zum Beispiel im Duden oder im DWDS.
+2. Stell die Frage noch einmal mit anderen Worten. Zwei verschiedene Antworten sind ein Warnsignal.
+3. Verlass dich bei Gesetzen, Visum, Prüfung und Gesundheit nur auf offizielle Quellen und Fachleute.
+
+> Die Frage „Bist du sicher?“ reicht nicht. Manche Programme ändern danach auch eine richtige Antwort.
+
+## Private Daten schützen
+Gib keine Namen, Adressen, Ausweisnummern, Arztberichte oder Passwörter ein. Je nach Anbieter und Einstellung können deine Eingaben gespeichert und für die Entwicklung des Systems verwendet werden. Für einen Übungsbrief genügt ein erfundener Name.
+
+In Kursen und Prüfungen gelten eigene Regeln. Wer dort einen fremden Text als seinen eigenen abgibt, kann Probleme bekommen.
+
+Echte Reaktionen bekommst du im Gespräch, zum Beispiel mit einer [Tandempartnerin oder einem Tandempartner](tag:02-16). Auch ein [kurzes Tagebuch](tag:02-28) hilft, denn darin stehen deine eigenen Sätze. Übrigens sind auch die Stimmen in unseren Lektionen KI-Stimmen.
+
+quiz: Ein Chatbot sagt, „Ich habe gestern nach Berlin gefahren“ sei richtig. Du überprüfst das. Welcher Satz stimmt?
+- [ ] Ich habe gestern nach Berlin gefahren.
+- [x] Ich bin gestern nach Berlin gefahren.
+- [ ] Ich bin gestern nach Berlin gefahrt.
+! Bei einer Bewegung von einem Ort zum anderen steht das Perfekt mit „sein“. Das Partizip von „fahren“ heißt „gefahren“.
+=== ar
+titel: تعلم الألمانية بالذكاء الاصطناعي: كيف تستفيد بحذر؟
+seo: تعلم الألمانية بالذكاء الاصطناعي: فوائد وأخطاء
+meta: كيف تستعمل روبوتات المحادثة في تعلم الألمانية؟ مهام تناسبها، وأوامر جاهزة بالألمانية، وطريقة التحقق من الأخطاء، والبيانات التي لا تكتبها.
+alt: ثلاثة أصدقاء معهم حاسوب محمول وهواتف وحولهم في الهواء شبكات رقمية
+---
+يجيبك روبوت المحادثة في ثانية، وبالثقة نفسها سواء أصاب أم أخطأ. تذكّر هذه النقطة كلما سألته عن أداة اسم أو قاعدة نحوية، وستعرف متى تستفيد منه ومتى تتحقق.
+
+## مهام تناسبه
+هو صبور ومتاح في منتصف الليل، ولا يمل من سؤالك العاشر عن الفرق بين {seit} و{vor}. يمكنك أن تطلب منه:
+
+- **تمثيل محادثة** قبل أن تخوضها في الواقع.
+- **أمثلة إضافية** على كلمة تعلمتها للتو.
+- **تبسيط فقرة** صعبة إلى مستوى {B1}.
+- **ملاحظات على نص** كتبته أنت بنفسك.
+
+ويفيدك أيضًا أن تطلب الشرح بالعربية ثم الأمثلة بالألمانية، لكن راجع الترجمة، فقد تبدو سليمة وهي غير دقيقة.
+
+## أوامر تجعلك تفكر
+
+| الهدف | انسخ هذا الأمر |
+| محادثة | {Wir spielen ein Gespräch beim Arzt. Du bist der Arzt. Stell mir immer nur eine Frage.} |
+| تصحيح | {Markiere meine Fehler, aber korrigiere sie noch nicht. Gib mir nur einen Hinweis.} |
+| شرح | {Erkläre den Unterschied zwischen „seit“ und „vor“ auf Niveau B1 mit drei Beispielen.} |
+
+الأمر الثاني هو الأنفع: يطلب من الأداة أن تحدد موضع الخطأ وتعطيك تلميحًا فقط، فتبحث أنت عن الحل. أما النص الجاهز المثالي فلا تتعلم منه إلا القليل.
+
+## يخطئ بلغة سليمة
+تحسب هذه الأنظمة النص الأرجح، ولذلك قد تخترع قاعدة أو مصدرًا أو اقتباسًا، وقد «تصحح» جملة كانت صحيحة. فتحقق مما تريد حفظه:
+
+1. راجع الأداة والجمع وتصريف الفعل في قاموس مثل {Duden} أو {DWDS}.
+2. أعد السؤال بكلمات أخرى، فإن اختلف الجواب فهذه علامة تحذير.
+3. في القوانين والتأشيرات والامتحانات والصحة ارجع إلى الجهة الرسمية أو المختص.
+
+> لا يكفي أن تسأله {Bist du sicher?} أي: هل أنت متأكد؟ فبعض الأدوات يتراجع عندئذ حتى عن جواب صحيح.
+
+## احمِ بياناتك
+لا تكتب أسماء حقيقية ولا عناوين ولا أرقام جواز أو تأمين ولا تقارير طبية ولا كلمات مرور، ولا أسرار غيرك. فقد يُحفظ ما تكتبه ويُستعمل في تطوير النظام، بحسب المزوّد والإعدادات. وتنصح مراكز حماية المستهلك في ألمانيا بعدم إدخال البيانات الشخصية. ويكفي اسم مُختلَق في رسالة التدريب.
+
+وللدورات والامتحانات قواعدها. فتقديم نص كتبته الآلة على أنه نصك قد يُعد غشًا.
+
+ولا غنى عن الناس: لردود حقيقية ابحث عن [شريك لتبادل اللغة](tag:02-16)، ولجمل من صنعك أنت جرّب [يوميات قصيرة](tag:02-28). وللأمانة: الأصوات في دروسنا هي أيضًا أصوات ذكاء اصطناعي، وفي تمارين الكتابة تقارن أنت نصك بالحل النموذجي.
+
+quiz: قال روبوت المحادثة إن {Ich habe gestern nach Berlin gefahren} جملة صحيحة، فتحققت منها. ما الجملة الصحيحة؟
+- [ ] {Ich habe gestern nach Berlin gefahren.}
+- [x] {Ich bin gestern nach Berlin gefahren.}
+- [ ] {Ich bin gestern nach Berlin gefahrt.}
+! الانتقال من مكان إلى آخر يأخذ {sein} في {Perfekt}، واسم المفعول من {fahren} هو {gefahren}.

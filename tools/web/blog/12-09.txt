@@ -1,0 +1,124 @@
+tag: 12-09
+stufe: B1
+slug_de: erzgebirge-weihnachten-holzfiguren
+links: b1, reading, vocabulary
+siehe: 11-26, 07-17, 07-05
+vokabeln:
+- der Bergbau (nur Singular) | mining | التعدين
+- der Bergmann, die Bergleute | miner | عامل منجم
+- der Schwibbogen, ¨- | candle arch | قوس الشموع
+- das Räuchermännchen, - | smoking figure for incense | تمثال البخور الخشبي
+- der Nussknacker, - | nutcracker | كسّارة البندق
+- die Pyramide, -n | here: turning Christmas carousel | هنا: دوّارة الميلاد الخشبية
+- das Holz, ¨-er | wood | خشب
+- drechseln, drechselt, hat gedrechselt | to turn wood on a lathe | يخرط الخشب
+=== en
+titel: The Ore Mountains and their wooden Christmas figures
+seo: Erzgebirge Christmas: Schwibbogen, nutcracker, pyramid
+meta: Why miners stand behind the candle arch, how old the nutcracker and the smoking man are, and what tin mining in Seiffen has to do with wooden toys.
+alt: A lit Christmas market in the snow with wooden stalls, a tall tree and a merry-go-round in front of a church
+---
+A wooden man with a pipe, smoke curling out of his mouth: that is a {Räuchermännchen}, and his home is a former mining region. The {Erzgebirge}, or Ore Mountains, lies on the border between Saxony and the Czech Republic. {Das Erz} is ore, rock that contains metal.
+
+## Almost 800 years underground
+Silver was found near today's Freiberg in 1168. Tin, cobalt and, much later, uranium followed. For almost 800 years mining shaped towns, forests and streams on both sides of the border. In 2019 UNESCO added {Montanregion Erzgebirge/Krušnohoří} to the World Heritage List. It has 22 parts, 17 in Saxony and five in the Czech Republic.
+
+## From tin to toys
+The village of {Seiffen} was first named in a document in 1324. Its people washed tin out of the streams and later dug for it. The tin did not feed them reliably, so many families began to turn wood on a lathe, at first as a second job. In the 18th century wood became more important than tin, and in 1849 mining in Seiffen ended. Buttons and needle boxes came first, then toys. The local toy museum shows how it went on.
+
+## Who is who on the windowsill?
+
+| Figure | What it does | How old? |
+| {die Pyramide} | warm air from candles turns the wheel | took shape around 1800 |
+| {das Räuchermännchen} | an incense cone smokes inside | in wood from about 1850 |
+| {der Nussknacker} | cracks nuts, at least in theory | Seiffen type from about 1870 |
+| {der Schwibbogen} | an arch full of lights | oldest dated one: 1740 |
+
+The metal arch comes from {Johanngeorgenstadt}, where a mining blacksmith made it. According to tradition its shape recalls the miners' lamps, hung in a half circle around the entrance of the mine on the last shift before Christmas. Light meant a great deal to people who worked in the dark.
+
+## Words that explain themselves
+Take the names apart and you can guess them:
+
+- {die Nuss + knacken} (to crack) = {der Nussknacker}
+- {räuchern} (to smoke) + {das Männchen} (little man) = {das Räuchermännchen}
+
+{Schwibbogen} is harder. It is an old building term for an arch that hangs between two walls, and {der Bogen} is the arch. More of these long words are in [compound words](tag:02-26).
+
+Today you see the figures all over Germany, for example at a [Christmas market](tag:11-26). Not every household has them, and not every figure on sale comes from the Ore Mountains. Ask: {Wo wurde das hergestellt?}
+
+quiz: What is it? {Die warme Luft der Kerzen dreht ein Rad mit Flügeln.}
+- [ ] {der Schwibbogen}
+- [x] {die Pyramide}
+- [ ] {das Räuchermännchen}
+! Warm air rises and turns the {Pyramide}. The {Schwibbogen} traditionally stands still, and in the {Räuchermännchen} an incense cone is burning.
+=== de
+titel: Das Erzgebirge und seine Figuren aus Holz
+seo: Erzgebirge: Schwibbogen, Nussknacker und Pyramide
+meta: Warum haben die Lichter und Holzfiguren aus dem Erzgebirge mit dem Bergbau zu tun? Geschichte, Wörter und eine Tabelle mit vier bekannten Figuren.
+alt: Ein beleuchteter Weihnachtsmarkt im Schnee mit Holzbuden, hohem Baum und Karussell vor einer Kirche
+---
+Im Erzgebirge raucht zu Weihnachten sogar ein kleiner Mann aus Holz. Das Gebirge liegt an der Grenze zwischen Sachsen und Tschechien. Sein Name kommt vom Erz: So nennt man Gestein, in dem Metall steckt.
+
+## Fast 800 Jahre Bergbau
+Im Jahr 1168 fand man beim heutigen Freiberg Silber. Später holten die Bergleute auch Zinn, Kobalt und Uran aus der Erde. Seit 2019 gehört die Region zum UNESCO-Welterbe. Von den 22 Teilen liegen 17 in Sachsen und fünf in Tschechien.
+
+## Vom Zinn zum Spielzeug
+In Seiffen lebten die Menschen lange vom Zinn. Aber die Arbeit brachte oft nicht genug Geld. Deshalb begannen viele Familien, Holz zu drechseln. Zuerst machten sie Knöpfe und kleine Dosen, später Spielzeug. 1849 endete der Bergbau in Seiffen, das Holz blieb.
+
+## Vier bekannte Figuren
+
+| Figur | Was macht sie? | Wie alt? |
+| die Pyramide | Warme Luft von Kerzen dreht das Rad. | seit etwa 1800 |
+| das Räuchermännchen | Eine Räucherkerze raucht in der Figur. | aus Holz seit etwa 1850 |
+| der Nussknacker | Er knackt Nüsse. | in Seiffen seit etwa 1870 |
+| der Schwibbogen | Viele Lichter stehen auf einem Bogen. | der älteste mit Jahreszahl: 1740 |
+
+Der Schwibbogen aus Metall kommt aus Johanngeorgenstadt. Man erzählt, dass seine Form an die Lampen der Bergleute erinnert. Sie sollen vor Weihnachten im Halbkreis am Eingang des Bergwerks gehangen haben. Wer im Dunkeln arbeitet, freut sich besonders über Licht.
+
+## Wörter verstehen
+Ein Nussknacker knackt Nüsse. „Räuchern“ heißt: Man macht Rauch, der gut riecht. Und ein „Männchen“ ist ein kleiner Mann. Weitere Beispiele findest du bei den [langen deutschen Wörtern](tag:02-26).
+
+Heute sieht man die Figuren in vielen Regionen, auch auf dem [Weihnachtsmarkt](tag:11-26). Nicht alle kommen wirklich aus dem Erzgebirge. Du kannst fragen: „Wo wurde das hergestellt?“
+
+quiz: Was ist das? Die warme Luft der Kerzen dreht ein Rad mit Flügeln.
+- [ ] der Schwibbogen
+- [x] die Pyramide
+- [ ] das Räuchermännchen
+! Warme Luft steigt nach oben und dreht die Pyramide. Der Schwibbogen steht normalerweise still, und im Räuchermännchen brennt eine Räucherkerze.
+=== ar
+titel: جبال الإرتس وتماثيلها الخشبية في عيد الميلاد
+seo: جبال الإرتس الألمانية: قوس الشموع وكسّارة البندق
+meta: كيف تحوّل عمال مناجم القصدير في ساكسونيا إلى صنّاع ألعاب خشبية؟ قصة قوس الشموع وكسّارة البندق وتمثال البخور والدوّارة الخشبية.
+alt: سوق ميلاد مضاء وسط الثلج فيه أكشاك خشبية وشجرة عالية ودوّامة خيل أمام كنيسة
+---
+البخور مألوف في البيوت العربية، لكن هل رأيت بخورًا يخرج من فم رجل خشبي يدخّن الغليون؟ اسمه {das Räuchermännchen}، وموطنه منطقة مناجم قديمة هي {das Erzgebirge}، على الحدود بين ولاية ساكسونيا والتشيك. وكلمة {das Erz} تعني الخام المعدني.
+
+## نحو 800 عام من التعدين
+عُثر على الفضة قرب مدينة {Freiberg} الحالية عام 1168، ثم استُخرج القصدير والكوبالت، وبعدهما بزمن طويل اليورانيوم. وفي عام 2019 أدرجت اليونسكو المنطقة في قائمة التراث العالمي. ويضم الموقع 22 جزءًا، منها 17 في ساكسونيا وخمسة في التشيك.
+
+## من القصدير إلى الألعاب
+في قرية {Seiffen} عاش الناس من القصدير، لكنه لم يكن رزقًا مضمونًا. فتعلمت عائلات كثيرة خراطة الخشب عملًا ثانيًا، ثم صارت هي العمل الأول خلال القرن الثامن عشر. بدأ الأمر بالأزرار وعلب الإبر ثم جاءت الألعاب. وتوقف التعدين في القرية عام 1849، وبقي الخشب.
+
+## من يقف على حافة النافذة؟
+
+| الاسم | ماذا يفعل؟ | منذ متى؟ |
+| {die Pyramide} | يدير هواء الشموع الدافئ عجلتها | نحو عام 1800 |
+| {das Räuchermännchen} | يحترق في داخله مخروط بخور | خشبيًا منذ نحو 1850 |
+| {der Nussknacker} | يكسر الجوز والبندق | في {Seiffen} منذ نحو 1870 |
+| {der Schwibbogen} | قوس تعلوه الأضواء | أقدم قوس مؤرَّخ: 1740 |
+
+جاء القوس المعدني من بلدة {Johanngeorgenstadt} وصنعه حدّاد مناجم. ويُروى أن شكله يذكّر بمصابيح العمال التي عُلّقت على هيئة نصف دائرة حول مدخل المنجم في آخر نوبة قبل العيد. ومن يعمل في الظلام يعرف قيمة الضوء.
+
+## كلمات تشرح نفسها
+- {die Nuss} (جوزة) مع {knacken} (يكسر) تعطيان {der Nussknacker}.
+- {räuchern} (يبخّر) مع {das Männchen} (رجل صغير) تعطيان {das Räuchermännchen}.
+
+ولأن الكلمة الأخيرة تنتهي بـ{-chen} فهي محايدة، مع أن التمثال رجل. وتجد المزيد في مقال [الكلمات الألمانية الطويلة](tag:02-26).
+
+ترى هذه التماثيل اليوم في مناطق كثيرة، ومنها [أسواق عيد الميلاد](tag:11-26)، لكنها ليست في كل بيت، وليس كل ما يباع مصنوعًا في تلك الجبال. اسأل البائع: {Wo wurde das hergestellt?} أين صُنع هذا؟
+
+quiz: ما هذا؟ {Die warme Luft der Kerzen dreht ein Rad mit Flügeln.}
+- [ ] {der Schwibbogen}
+- [x] {die Pyramide}
+- [ ] {das Räuchermännchen}
+! يصعد الهواء الدافئ فيدير عجلة {die Pyramide}. أما {der Schwibbogen} فثابت في العادة، وفي {das Räuchermännchen} يحترق البخور.

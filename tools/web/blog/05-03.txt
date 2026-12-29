@@ -1,0 +1,162 @@
+tag: 05-03
+stufe: A2
+slug_de: personalpronomen-mich-mir-dich-dir
+links: grammar, a2, exercises
+siehe: 01-23, 03-23, 04-24
+vokabeln:
+- umarmen, umarmt, hat umarmt | to hug | يعانق
+- begrüßen, begrüßt, hat begrüßt | to greet | يحيّي، يرحّب بـ
+- die Hand geben, gibt, hat gegeben | to shake hands | يصافح
+- kennen, kennt, hat gekannt | to know (a person) | يعرف (شخصًا)
+- vermissen, vermisst, hat vermisst | to miss | يشتاق إلى
+- das Pronomen, - | pronoun | ضمير
+=== en
+titel: Mich, mir, dich, dir: German pronouns
+seo: German pronouns: mich or mir, dich or dir?
+meta: German personal pronouns in one table, with a simple test for mich or mir, the trick with ihn for things and the three meanings of sie.
+alt: Two friends hug in front of a school while a student shakes hands with an older man
+---
+The first day after the holidays, in front of the school. Two friends fall into each other's arms, and a student greets his teacher. Tell this scene with names only and it sounds odd: {Lena sieht Mia. Lena umarmt Mia. Lena gibt Mia ein Buch.} Pronouns repair it: {Lena sieht Mia. Sie umarmt sie und gibt ihr ein Buch.}
+
+## The whole family in one table
+
+| Subject | Accusative | Dative |
+| {ich} | {mich} | {mir} |
+| {du} | {dich} | {dir} |
+| {er} | {ihn} | {ihm} |
+| {sie} (she) | {sie} | {ihr} |
+| {es} | {es} | {ihm} |
+| {wir} | {uns} | {uns} |
+| {ihr} (you all) | {euch} | {euch} |
+| {sie} (they) / {Sie} | {sie} / {Sie} | {ihnen} / {Ihnen} |
+
+Look for patterns instead of learning 24 separate words. {Mich} and {dich} rhyme, and so do {mir} and {dir}. {Ihn} ends like {den}, {ihm} like {dem} and {ihr} like {der}. {Uns} and {euch} are the same in both cases.
+
+## Mich or mir? Test it with er
+English has only "me", so the choice feels hard. Replace {ich} by a man and listen: would you say {den Mann} or {dem Mann}?
+
+- {Du kennst den Mann.} So: {Du kennst mich.}
+- {Du hilfst dem Mann.} So: {Du hilfst mir.}
+
+Prepositions work the same way: {für mich, ohne dich}, but {mit mir, bei dir}. If you are not sure which case a verb needs, look at [Akkusativ or Dativ](tag:01-23) and at the list of [dative verbs](tag:03-23).
+
+## Things are not always "it"
+A pronoun follows the gender of the noun, even for objects.
+
+- {Wo ist der Schlüssel? Ich finde ihn nicht.}
+- {Die Tasche ist schön. Woher hast du sie?}
+- {Das Buch ist gut. Ich lese es gerade.}
+
+This is why a German speaker may say "him" about a key.
+
+## One little word, three people
+{Sie} can be "she", "they" or the polite "you". The verb and the capital letter help:
+
+- {Sie kommt.} She is coming.
+- {Sie kommen.} They are coming, or you are coming (formal). In speech, only the situation tells you.
+
+{Ihr} is just as busy. {Ihr kommt} means "you all are coming", and {Ich helfe ihr} means "I help her". It can also show who owns something, but that is a different lesson.
+
+> Write four sentences about one friend: {Ich kenne ihn. Ich mag ihn. Ich helfe ihm. Ich koche mit ihm.} Then change the friend to a woman, to two people and to {du}.
+
+quiz: Mia talks about her teacher: {Herr Vogt ist nett. Ich sehe ___ jeden Tag.}
+- [ ] {er}
+- [ ] {ihm}
+- [x] {ihn}
+! {Sehen} takes the accusative: {Ich sehe den Lehrer}, so {Ich sehe ihn}. {Er} is only for the subject, {ihm} is the dative.
+=== de
+titel: Mich, mir, dich, dir: Personalpronomen
+seo: Mich oder mir? Personalpronomen leicht erklärt
+meta: Mich oder mir, ihn oder ihm? Eine Tabelle, ein einfacher Test und viele kurze Beispiele helfen dir bei den deutschen Personalpronomen.
+alt: Zwei Freundinnen umarmen sich vor einer Schule, ein Student gibt einem älteren Mann die Hand
+---
+Lena sieht Mia. Lena umarmt Mia. Das klingt nicht schön. Besser ist: Lena sieht Mia und umarmt sie. „Sie“ ist ein Pronomen. Es steht für einen Namen oder ein Nomen.
+
+## Alle Formen
+
+| Nominativ | Akkusativ | Dativ |
+| ich | mich | mir |
+| du | dich | dir |
+| er | ihn | ihm |
+| sie | sie | ihr |
+| es | es | ihm |
+| wir | uns | uns |
+| ihr | euch | euch |
+| sie / Sie | sie / Sie | ihnen / Ihnen |
+
+Vergleiche mit dem Artikel: den – ihn, dem – ihm, der – ihr. Die Endung ist gleich.
+
+## Mich oder mir?
+Mach einen Test mit „der Mann“:
+
+- Du kennst den Mann. Also: Du kennst mich.
+- Du hilfst dem Mann. Also: Du hilfst mir.
+
+Auch nach Präpositionen brauchst du die richtige Form: für mich, ohne dich, aber mit mir, bei dir. Viele Verben mit Dativ findest du in [dieser Liste](tag:03-23). Den Unterschied zwischen den Fällen erklärt der Text [Akkusativ oder Dativ](tag:01-23).
+
+## Auch Dinge sind er, sie oder es
+- Wo ist der Schlüssel? Ich finde ihn nicht.
+- Die Tasche ist schön. Woher hast du sie?
+- Das Buch ist gut. Ich lese es gerade.
+
+Der Artikel entscheidet, nicht die Sache.
+
+## Dreimal „sie“
+„Sie kommt“: Hier spricht man über eine Frau. „Sie kommen“: Hier spricht man über mehrere Personen. „Kommen Sie?“ ist die höfliche Frage. Dieses „Sie“ schreibst du immer groß.
+
+> Schreib vier Sätze über einen Freund: Ich kenne ihn. Ich mag ihn. Ich helfe ihm. Ich koche mit ihm. Schreib die Sätze dann auch über eine Freundin.
+
+quiz: Mia spricht über ihren Lehrer: Herr Vogt ist nett. Ich sehe ___ jeden Tag.
+- [ ] er
+- [ ] ihm
+- [x] ihn
+! „Sehen“ braucht den Akkusativ: Ich sehe den Lehrer. Also: Ich sehe ihn.
+=== ar
+titel: mich أم mir؟ الضمائر الشخصية في الألمانية
+seo: الضمائر في الألمانية: الفرق بين mich و mir
+meta: جدول واحد لكل الضمائر الشخصية الألمانية، واختبار سهل للتفريق بين mich و mir، ومقارنة بالضمائر المتصلة في العربية، مع أمثلة قصيرة.
+alt: صديقتان تتعانقان أمام مدرسة، وطالب يصافح رجلًا أكبر سنًا
+---
+في العربية يلتصق الضمير بما قبله ولا يتغير: رأيتُه، ساعدتُه، معه. الهاء نفسها في الحالات الثلاث. أما الألمانية فتستخدم كلمة مستقلة، ولها شكلان بحسب الحالة: {Ich sehe ihn. Ich helfe ihm. Ich gehe mit ihm.}
+
+## الجدول الكامل
+
+| فاعل | {Akkusativ} | {Dativ} |
+| {ich} أنا | {mich} | {mir} |
+| {du} أنتَ، أنتِ | {dich} | {dir} |
+| {er} هو | {ihn} | {ihm} |
+| {sie} هي | {sie} | {ihr} |
+| {es} للمحايد | {es} | {ihm} |
+| {wir} نحن | {uns} | {uns} |
+| {ihr} أنتم، أنتن | {euch} | {euch} |
+| {sie} هم، هن / {Sie} حضرتك | {sie} / {Sie} | {ihnen} / {Ihnen} |
+
+لا تحفظها كلمة كلمة، بل ابحث عن التشابه مع أدوات التعريف: {den} و{ihn}، ثم {dem} و{ihm}، ثم {der} و{ihr}. ولاحظ أن {uns} و{euch} متطابقتان في الحالتين، وأن الألمانية لا تعرف المثنى ولا تفرّق بين أنتَ وأنتِ.
+
+## اختبار سريع: {mich} أم {mir}؟
+ضع كلمة «الرجل» مكان الضمير وانظر إلى الأداة:
+
+- {Du kennst den Mann.} إذن: {Du kennst mich.} أنت تعرفني.
+- {Du hilfst dem Mann.} إذن: {Du hilfst mir.} أنت تساعدني.
+
+وكذلك مع حروف الجر: {für mich} و{ohne dich}، لكن {mit mir} و{bei dir}. وإن لم تعرف الحالة التي يطلبها الفعل فراجع [الفرق بين Akkusativ وDativ](tag:01-23) و[الأفعال التي تأخذ Dativ](tag:03-23).
+
+## الأشياء أيضًا هو وهي
+يتبع الضمير جنس الكلمة الألمانية، لا جنسها في العربية:
+
+- {Wo ist der Schlüssel? Ich finde ihn nicht.} أين المفتاح؟ لا أجده.
+- {Die Tasche ist schön. Woher hast du sie?} الحقيبة جميلة، من أين لك بها؟
+- {Das Buch ist gut. Ich lese es gerade.} الكتاب جيد، وأنا أقرؤه الآن.
+
+الكتاب مذكر عندنا ومحايد عندهم، وهنا يقع الخطأ عادةً.
+
+## كلمة {sie} ومعانيها الثلاثة
+{Sie kommt} تعني «هي تأتي»، و{Sie kommen} تعني «هم يأتون» أو «حضرتك تأتي». في الكتابة يميّز الحرف الكبير داخل الجملة صيغة الاحترام، وفي الكلام يميّزها الموقف.
+
+> اكتب أربع جمل عن صديق: {Ich kenne ihn. Ich mag ihn. Ich helfe ihm. Ich koche mit ihm.} ثم أعد كتابتها عن صديقة، فستصبح {sie} و{ihr}.
+
+quiz: تتحدث ميا عن معلمها: {Herr Vogt ist nett. Ich sehe ___ jeden Tag.}
+- [ ] {er}
+- [ ] {ihm}
+- [x] {ihn}
+! الفعل {sehen} يأخذ {Akkusativ}: {Ich sehe den Lehrer}، إذن {Ich sehe ihn}. أما {er} فللفاعل فقط، و{ihm} في حالة {Dativ}.

@@ -1,0 +1,169 @@
+tag: 09-09
+stufe: B1
+slug_de: adjektivendungen-ohne-artikel
+links: grammar, b1, exercises
+siehe: 03-17, 02-06, 05-10
+vokabeln:
+- frisch | fresh | طازج
+- heiß | hot | ساخن
+- das Brötchen, - | bread roll | خبز صغير
+- die Butter (singular) | butter | زبدة
+- der Käse (singular) | cheese | جبن
+- das Mehl (singular) | flour | طحين
+- das Angebot, -e | offer | عرض
+- die Endung, -en | ending | نهاية الكلمة، لاحقة
+=== en
+titel: German adjective endings without an article
+seo: German adjective endings without an article
+meta: Frisches Brot, heißer Kaffee: with no article, the adjective borrows the ending of der, die, das. One table, one exception and phrases you know.
+alt: A baker with a tray of fresh rolls stands outside his shop, a nurse rides past on a bicycle at sunrise
+---
+{Frische Brötchen! Heißer Kaffee! Warmes Brot!} Signs in a bakery window have no space for articles. The information about gender and case has to go somewhere, so it moves into the adjective. Shop signs, adverts, menus and greetings are full of this pattern.
+
+## The adjective does the article's job
+Take the last sound of the article and put it on the adjective:
+
+- {der Kaffee} becomes {heißer Kaffee}
+- {die Butter} becomes {frische Butter}
+- {das Brot} becomes {warmes Brot}
+- {die Brötchen} becomes {frische Brötchen}
+
+If you know [the endings after der and ein](tag:03-17), {heißer} and {warmes} look familiar: they are the same as in {ein heißer Kaffee} and {ein warmes Brot}.
+
+## The whole table
+
+| | der (Kaffee) | die (Butter) | das (Brot) |
+| nominative | {heißer Kaffee} | {frische Butter} | {warmes Brot} |
+| accusative | {heißen Kaffee} | {frische Butter} | {warmes Brot} |
+| dative | {heißem Kaffee} | {frischer Butter} | {warmem Brot} |
+
+The plural is {frische Brötchen} in the nominative and accusative and {frischen Brötchen} in the dative.
+
+Now compare with the articles: {dem Kaffee, der Butter, dem Brot, den Brötchen}. The letters {-m, -r, -m, -n} are all there. After {mit} you therefore say {mit heißem Kaffee und frischer Butter}.
+
+The genitive is the exception. Masculine and neuter take {-en}, not {-es}, because the noun already shows the case: {trotz starken Regens}. You will read this more often than you say it.
+
+## When is there no article?
+- With things you do not count: {Ich trinke gern kalte Milch.}
+- In the plural, when you mean some or any: {Wir suchen freundliche Mitarbeiter.}
+- After numbers: {zwei frische Brötchen}
+- After {viele, einige, wenige, mehrere}: {viele kleine Bäckereien}
+
+But {alle} works like {die}: {alle kleinen Bäckereien}.
+
+## You have been using it for months
+Many fixed phrases are nothing else than this table:
+
+- {Guten Morgen!} and {Schönen Tag!} are accusative, short for {Ich wünsche dir einen …}
+- {Herzlichen Glückwunsch!} is accusative too.
+- {Mit freundlichen Grüßen} is dative plural after {mit}.
+
+> Not sure? Say the phrase with {der}, {die} or {das} in the right case first. {Mit dem Käse} gives you the {-m} for {mit altem Käse}.
+
+For practice, write the sign for your own imaginary bakery: five products, each with an adjective. Then order them with [the sentences for the bakery](tag:02-06).
+
+quiz: Complete the sentence: {Ich backe das Brot mit ___ Mehl.} ({das Mehl})
+- [ ] {gutes}
+- [ ] {guten}
+- [x] {gutem}
+! {Mit} takes the dative, and the article would be {dem}. Without an article the adjective takes the {-m}: {mit gutem Mehl}.
+=== de
+titel: Adjektivendungen ohne Artikel: heißer Kaffee
+seo: Adjektivendungen ohne Artikel einfach erklärt
+meta: Heißer Kaffee, frische Butter, warmes Brot: Ohne Artikel zeigt das Adjektiv den Kasus. Mit Tabelle, Beispielen aus der Bäckerei und Quiz.
+alt: Ein Bäcker mit einem Blech frischer Brötchen steht vor seinem Laden, eine Pflegerin fährt bei Sonnenaufgang mit dem Rad vorbei
+---
+„Frische Brötchen! Heißer Kaffee! Warmes Brot!“ Auf Schildern steht oft kein Artikel. Trotzdem erkennst du das Genus und den Kasus, denn das Adjektiv übernimmt diese Aufgabe.
+
+## Die Idee
+Das Adjektiv bekommt die Endung vom Artikel:
+
+- der Kaffee: heißer Kaffee
+- die Butter: frische Butter
+- das Brot: warmes Brot
+- die Brötchen (Plural): frische Brötchen
+
+Die [Endungen nach der und ein](tag:03-17) kennst du vielleicht schon. „Ein heißer Kaffee“ und „heißer Kaffee“ haben die gleiche Endung.
+
+## Die Tabelle
+
+| | der (Kaffee) | die (Butter) | das (Brot) |
+| Nominativ | heißer Kaffee | frische Butter | warmes Brot |
+| Akkusativ | heißen Kaffee | frische Butter | warmes Brot |
+| Dativ | heißem Kaffee | frischer Butter | warmem Brot |
+
+Im Plural heißt es „frische Brötchen“, im Dativ „frischen Brötchen“. Vergleiche mit dem Artikel: dem, der, dem, den. Du findest überall den gleichen letzten Buchstaben.
+
+Nur der Genitiv ist anders. Bei maskulinen und neutralen Nomen ist die Endung -en: trotz starken Regens.
+
+## Wann steht kein Artikel?
+- bei Dingen, die man nicht zählt: Ich trinke gern kalte Milch.
+- im Plural, wenn man keine bestimmten Personen oder Dinge meint: Wir suchen freundliche Mitarbeiter.
+- nach Zahlen: zwei frische Brötchen
+- nach viele, einige, wenige und mehrere: viele kleine Bäckereien
+
+Nach „alle“ ist es anders: alle kleinen Bäckereien.
+
+## Das kennst du schon
+- Guten Morgen! Schönen Tag! Herzlichen Glückwunsch! Das ist Akkusativ.
+- Mit freundlichen Grüßen: Das ist Dativ Plural nach „mit“.
+
+> Du bist nicht sicher? Sag es zuerst mit Artikel: mit dem Käse. Dann kennst du die Endung: mit altem Käse.
+
+Schreib ein Schild für deine eigene Bäckerei mit fünf Produkten. Danach kannst du sie [in der Bäckerei](tag:02-06) bestellen.
+
+quiz: Ergänze: Ich backe das Brot mit ___ Mehl. (das Mehl)
+- [ ] gutes
+- [ ] guten
+- [x] gutem
+! Nach „mit“ steht der Dativ. Der Artikel wäre „dem“. Ohne Artikel bekommt das Adjektiv das -m: mit gutem Mehl.
+=== ar
+titel: نهايات الصفات الألمانية من دون أداة تعريف
+seo: نهايات الصفات في الألمانية من دون أداة: شرح وجدول
+meta: عندما تغيب der وdie وdas تأخذ الصفة علامتها: heißer Kaffee وfrische Butter وwarmes Brot. جدول واحد وعبارات تستعملها كل يوم واختبار قصير.
+alt: خباز يحمل صينية خبز طازج أمام متجره، وممرضة تمر على دراجة عند شروق الشمس
+---
+على واجهة المخبز لافتة تقول: {Frische Brötchen! Heißer Kaffee! Warmes Brot!} لا توجد أداة واحدة، ومع ذلك يعرف القارئ جنس كل كلمة وحالتها. فالعلامة لم تختفِ، بل انتقلت إلى آخر الصفة.
+
+## الصفة تحل محل الأداة
+خذ الصوت الأخير من الأداة وضعه في آخر الصفة:
+
+- {der Kaffee} تصبح {heißer Kaffee}: قهوة ساخنة
+- {die Butter} تصبح {frische Butter}: زبدة طازجة
+- {das Brot} تصبح {warmes Brot}: خبز دافئ
+- {die Brötchen} تصبح {frische Brötchen}: خبز صغير طازج (جمع)
+
+وإذا كنت قد قرأت [نهايات الصفات بعد der وein](tag:03-17) فستجد {heißer} و{warmes} مألوفتين، لأنهما كما في {ein heißer Kaffee} و{ein warmes Brot}.
+
+## الجدول كاملًا
+
+| الحالة | مذكر | مؤنث | محايد |
+| {Nominativ} | {heißer Kaffee} | {frische Butter} | {warmes Brot} |
+| {Akkusativ} | {heißen Kaffee} | {frische Butter} | {warmes Brot} |
+| {Dativ} | {heißem Kaffee} | {frischer Butter} | {warmem Brot} |
+
+وفي الجمع {frische Brötchen}، وفي {Dativ} منه {frischen Brötchen}. قارن ذلك بالأدوات {dem, der, dem, den}: الحرف الأخير هو نفسه. لذلك نقول {mit heißem Kaffee und frischer Butter}.
+
+والاستثناء هو {Genitiv}: تأخذ الصفة مع المذكر والمحايد {-en} لأن الاسم نفسه يحمل العلامة، مثل {trotz starken Regens} أي رغم المطر الشديد. وستقرأ هذه الصيغة أكثر مما تقولها.
+
+## متى تغيب الأداة؟
+- مع ما لا يُعدّ: {Ich trinke gern kalte Milch.} أحب شرب الحليب البارد.
+- مع الجمع غير المحدد: {Wir suchen freundliche Mitarbeiter.} نبحث عن موظفين ودودين.
+- بعد الأعداد: {zwei frische Brötchen}
+- بعد {viele, einige, wenige, mehrere}: {viele kleine Bäckereien} مخابز صغيرة كثيرة
+
+أما {alle} فتعمل عمل أداة التعريف: {alle kleinen Bäckereien}. وغياب الأداة هنا قريب من التنكير في العربية: «خبز دافئ» بلا «أل».
+
+## عبارات تعرفها منذ البداية
+- {Guten Morgen!} و{Schönen Tag!} و{Herzlichen Glückwunsch!} كلها في {Akkusativ}، فالمعنى: أتمنى لك صباحًا طيبًا.
+- {Mit freundlichen Grüßen} جمع في {Dativ} بعد {mit}.
+
+> إذا ترددت فقل العبارة أولًا مع الأداة: {mit dem Käse}. حرف {-m} هو ما تحتاج إليه في {mit altem Käse}.
+
+تدرّب بكتابة لافتة لمخبز من خيالك فيها خمسة منتجات مع صفاتها، ثم اطلبها بجمل مقال [في المخبز](tag:02-06).
+
+quiz: أكمل الجملة: {Ich backe das Brot mit ___ Mehl.} ({das Mehl})
+- [ ] {gutes}
+- [ ] {guten}
+- [x] {gutem}
+! بعد {mit} تأتي حالة {Dativ}، والأداة فيها {dem}. وعند غيابها تأخذ الصفة حرف {-m}: {mit gutem Mehl}.

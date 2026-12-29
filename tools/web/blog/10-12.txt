@@ -1,0 +1,151 @@
+tag: 10-12
+stufe: A2
+slug_de: im-fitnessstudio-anmelden
+links: speaking, a2, vocabulary
+siehe: 07-16, 04-28, 06-20
+vokabeln:
+- das Fitnessstudio, -s | gym | نادٍ رياضي (جيم)
+- das Probetraining, -s | trial session | حصة تجريبية
+- die Mitgliedschaft, -en | membership | العضوية
+- der Beitrag, ¨-e | (membership) fee | رسم الاشتراك
+- die Laufzeit, -en | contract term | مدة العقد
+- das Gerät, -e | machine, device | جهاز
+- die Umkleide, -n | changing room | غرفة تبديل الملابس
+- das Schließfach, ¨-er | locker | خزانة بقفل
+=== en
+titel: Joining a gym in German: what to ask and say
+seo: Joining a gym in Germany: German phrases and words
+meta: Book a trial session, ask about fees and contract terms, and share the machines politely: German phrases for the gym, with a short dialogue.
+alt: A woman fills in a form at a table in a sports hall while others do yoga and one person climbs a wall
+---
+{Ich würde gern ein Probetraining machen.} Start with this sentence and you do not have to sign anything yet. Many gyms offer a trial session, and it gives you time to look at the rooms, the people and the small print.
+
+## At the reception desk
+- {Guten Tag! Kann ich hier ein Probetraining machen?}
+- {Ja, gern. Haben Sie schon einmal in einem Fitnessstudio trainiert?}
+- {Ein bisschen. Ich möchte vor allem etwas für den Rücken tun.}
+- {Dann zeige ich Ihnen die Geräte. Passt es Ihnen am Donnerstag um 18 Uhr?}
+- {Ja, das passt gut. Was muss ich mitbringen?}
+- {Saubere Sportschuhe und ein Handtuch, bitte.}
+
+If you have an injury, say so before you begin: {Ich habe Probleme mit dem Knie.} If you are not sure what is good for you, ask a doctor first.
+
+## Questions about the contract
+1. {Was kostet die Mitgliedschaft im Monat?}
+2. {Kommen noch andere Kosten dazu, zum Beispiel eine Anmeldegebühr?}
+3. {Wie lange läuft der Vertrag mindestens?}
+4. {Wie kann ich kündigen?}
+5. {Sind die Kurse im Preis enthalten?}
+
+A first term of up to two years is allowed. After that, a contract signed since March 2022 may only continue without a fixed end, and you can leave with one month's notice at most (as of 2026). Moving to another town is normally not a reason to leave early, so think about how long you will stay. {Kann ich den Vertrag mitnehmen und in Ruhe lesen?} is a perfectly normal question.
+
+This is language help and not legal advice. How to end a contract is explained under [die Kündigung](tag:07-16).
+
+## Between the machines
+
+| You want to … | Say |
+| know if a machine is free | {Ist das Gerät noch frei?} |
+| take turns | {Können wir uns abwechseln?} |
+| get help | {Können Sie mir zeigen, wie das geht?} |
+| find the lockers | {Wo sind die Schließfächer?} |
+
+You put a towel on the seat or bench, and you put the weights back when you have finished. In many gyms people say {du} to each other, sometimes even at the desk. If you are unsure, start with {Sie}.
+
+> {Trainieren} and {üben} are different. You {trainierst} your body, and you {übst} the piano or German grammar.
+
+## A gym is not the only way
+You may prefer yoga, climbing or basketball with others. For this a local sports club, {der Sportverein}, can be a good choice. Our article on [German clubs](tag:04-28) shows how they work. If you want to tell people what you do there, look at [talking about hobbies](tag:06-20).
+
+quiz: You want to know how long you are tied to the contract. What do you ask?
+- [ ] {Wie lange ist das Studio heute geöffnet?}
+- [x] {Wie lange läuft der Vertrag?}
+- [ ] {Wie lange dauert das Probetraining?}
+! {Der Vertrag läuft} means that the contract is valid. The other questions are about opening hours and about the length of the trial session.
+=== de
+titel: Im Fitnessstudio: fragen, anmelden, trainieren
+seo: Im Fitnessstudio anmelden: wichtige Sätze auf Deutsch
+meta: Probetraining, Beitrag, Vertrag: Lerne einfache Sätze für das Fitnessstudio, mit einem Dialog, fünf Fragen zum Vertrag und wichtigen Wörtern.
+alt: Eine Frau füllt an einem Tisch in einer Sporthalle ein Formular aus, andere machen Yoga, eine Person klettert
+---
+„Ich würde gern ein Probetraining machen.“ Mit diesem Satz kannst du anfangen. Du trainierst einmal und siehst das Studio. Einen Vertrag musst du noch nicht unterschreiben.
+
+## Am Empfang
+- Guten Tag! Kann ich hier ein Probetraining machen?
+- Ja, gern. Passt es Ihnen am Donnerstag um 18 Uhr?
+- Ja, das passt gut. Was muss ich mitbringen?
+- Saubere Sportschuhe und ein Handtuch, bitte.
+
+Hast du Schmerzen oder eine Verletzung? Sag es vor dem Training: Ich habe Probleme mit dem Knie.
+
+## Fragen zum Vertrag
+1. Was kostet die Mitgliedschaft im Monat?
+2. Gibt es noch andere Kosten?
+3. Wie lange läuft der Vertrag?
+4. Wie kann ich kündigen?
+5. Sind die Kurse im Preis enthalten?
+
+Der erste Vertrag darf bis zu zwei Jahre dauern (Stand 2026). Unterschreib also nicht zu schnell. Du kannst sagen: Ich möchte den Vertrag zu Hause in Ruhe lesen. Dieser Text ist keine Rechtsberatung. Mehr über das Ende von Verträgen steht im Text über die [Kündigung](tag:07-16).
+
+## Beim Training
+- Ist das Gerät noch frei?
+- Können wir uns abwechseln?
+- Können Sie mir zeigen, wie das geht?
+- Wo sind die Schließfächer?
+
+Leg ein Handtuch auf das Gerät. Bring die Gewichte danach zurück. In vielen Studios sagen die Leute „du“. Bist du nicht sicher? Dann sag zuerst „Sie“.
+
+> Den Körper **trainierst** du. Klavier oder Grammatik **übst** du.
+
+## Sport im Verein
+Du machst lieber mit anderen Sport, zum Beispiel Yoga oder Basketball? Dann passt vielleicht ein Sportverein zu dir. Wie das geht, liest du im Text über [Vereine](tag:04-28).
+
+quiz: Du möchtest wissen, wie viele Monate du Mitglied sein musst. Was fragst du?
+- [ ] Wie lange ist das Studio heute geöffnet?
+- [x] Wie lange läuft der Vertrag?
+- [ ] Wie lange dauert das Probetraining?
+! „Der Vertrag läuft ein Jahr“ heißt: Er ist ein Jahr gültig. In den anderen Fragen geht es um die Öffnungszeiten und das erste Training.
+=== ar
+titel: الاشتراك في نادٍ رياضي في ألمانيا: ماذا تقول؟
+seo: الاشتراك في الجيم في ألمانيا: جمل ألمانية مفيدة
+meta: كيف تطلب حصة تجريبية في الجيم بالألمانية، وتسأل عن الاشتراك ومدة العقد، وتتحدث مع الآخرين بين الأجهزة؟ حوار قصير وجمل جاهزة.
+alt: امرأة تملأ استمارة على طاولة في صالة رياضية، وآخرون يمارسون اليوغا وشخص يتسلق جدارًا
+---
+{Ich würde gern ein Probetraining machen.} أود أن أجرّب حصة تدريب. ابدأ بهذه الجملة، فالحصة التجريبية التي تقدمها أندية كثيرة تتيح لك رؤية المكان قبل أن توقّع أي شيء.
+
+## في الاستقبال
+- {Guten Tag! Kann ich hier ein Probetraining machen?} مرحبًا، هل يمكنني أن أحضر حصة تجريبية؟
+- {Ja, gern. Passt es Ihnen am Donnerstag um 18 Uhr?} نعم بكل سرور. هل يناسبك الخميس في السادسة مساءً؟
+- {Ja, das passt gut. Was muss ich mitbringen?} نعم، يناسبني. ماذا أحضر معي؟
+- {Saubere Sportschuhe und ein Handtuch, bitte.} حذاءً رياضيًا نظيفًا ومنشفة من فضلك.
+
+وإن كانت لديك إصابة فأخبرهم قبل البدء: {Ich habe Probleme mit dem Knie.} لدي مشكلة في الركبة. واستشر طبيبًا إذا لم تكن متأكدًا مما يناسبك.
+
+## أسئلة عن العقد
+1. {Was kostet die Mitgliedschaft im Monat?} كم يكلف الاشتراك شهريًا؟
+2. {Kommen noch andere Kosten dazu?} هل من تكاليف إضافية؟
+3. {Wie lange läuft der Vertrag?} ما مدة العقد؟
+4. {Wie kann ich kündigen?} كيف أُلغي الاشتراك؟
+5. {Sind die Kurse im Preis enthalten?} هل الدورات مشمولة في السعر؟
+
+قد تصل المدة الأولى إلى سنتين. وبعدها لا يجوز أن يستمر العقد الموقّع منذ مارس 2022 إلا لمدة غير محددة، ويمكنك إنهاؤه بمهلة لا تتجاوز شهرًا (حتى عام 2026). والانتقال إلى مدينة أخرى ليس في العادة سببًا للخروج المبكر. لذلك اطلب بهدوء: {Kann ich den Vertrag mitnehmen und in Ruhe lesen?} هل يمكنني أخذ العقد وقراءته على مهل؟
+
+هذه مساعدة لغوية وليست استشارة قانونية، وتفاصيل الإلغاء في مقال [إنهاء العقود](tag:07-16).
+
+## بين الأجهزة
+- {Ist das Gerät noch frei?} هل الجهاز متاح؟
+- {Können wir uns abwechseln?} هل يمكننا أن نتناوب؟
+- {Können Sie mir zeigen, wie das geht?} هل تريني كيف يعمل؟
+- {Wo sind die Schließfächer?} أين الخزائن؟
+
+ضع منشفة على المقعد وأعد الأوزان إلى مكانها. ويتخاطب الناس في أندية كثيرة بصيغة {du}، وإن ترددت فابدأ بـ{Sie}.
+
+> كلمة «يتدرب» في العربية تصلح للرياضة وللغة. أما في الألمانية فالجسم {trainieren}، والبيانو أو القواعد {üben}.
+
+## خيار آخر
+إن كنت تفضل اليوغا أو كرة السلة مع مجموعة فقد يناسبك نادٍ محلي {der Sportverein}. اقرأ كيف تعمل [النوادي والجمعيات في ألمانيا](tag:04-28).
+
+quiz: تريد أن تعرف كم شهرًا يُلزمك العقد. ماذا تسأل؟
+- [ ] {Wie lange ist das Studio heute geöffnet?}
+- [x] {Wie lange läuft der Vertrag?}
+- [ ] {Wie lange dauert das Probetraining?}
+! {Der Vertrag läuft} تعني أن العقد سارٍ. أما السؤالان الآخران فعن ساعات العمل اليوم وعن مدة الحصة التجريبية.

@@ -1,0 +1,127 @@
+tag: 03-08
+stufe: B1
+slug_de: internationaler-frauentag-in-deutschland
+links: b1, reading, vocabulary
+siehe: 01-04, 01-27, 03-13
+vokabeln:
+- der Frauentag, -e | Women's Day | يوم المرأة
+- das Wahlrecht (no plural) | right to vote, suffrage | حق الانتخاب
+- die Gleichberechtigung (no plural) | equal rights | المساواة في الحقوق
+- der Feiertag, -e | public holiday | العطلة الرسمية
+- fordern, fordert, hat gefordert | to demand | يطالب بـ
+- kämpfen (für + Akkusativ) | to fight (for) | يناضل من أجل
+- abstimmen, stimmt ab, hat abgestimmt | to vote (on something) | يصوّت
+- die Abgeordnete, -n | (female) member of parliament | النائبة في البرلمان
+=== en
+titel: International Women's Day in Germany
+seo: International Women's Day in Germany: 8 March explained
+meta: Why is 8 March a public holiday in Berlin but not in Munich? The history from Clara Zetkin to the first women voters, with useful German words.
+alt: Colleagues raise their hands to vote in a workshop
+---
+Monday, 8 March 2027 is a day off in Berlin and in Mecklenburg-Vorpommern. In the other 14 states it is a normal working day (as of 2026). Public holidays are largely a matter for the states, and only these two have put {der Internationale Frauentag} on the list: Berlin since 2019, Mecklenburg-Vorpommern since 2023.
+
+## An idea from 1910
+In August 1910 about 100 delegates from 17 countries met at a socialist women's conference in Copenhagen. The German politicians Clara Zetkin and Käte Duncker proposed a women's day every year. Its main demand was the right to vote, {das Wahlrecht}.
+
+The first Women's Day took place on 19 March 1911, in Germany, Austria, Denmark and Switzerland among others. The date of 8 March was fixed in 1921.
+
+## The first vote
+On 12 November 1918, three days after the end of the monarchy, the new government announced equal voting rights for women and men. On 19 January 1919 women in Germany voted in a national election for the first time, and 37 of them entered the National Assembly.
+
+One of them was Marie Juchacz. On 19 February 1919 she became the first woman to give a speech in the National Assembly. She began with {Meine Herren und Damen!}, and the minutes note laughter in the room.
+
+## Banned, celebrated, rediscovered
+The Nazis banned the day and promoted Mother's Day instead. After the war it took two different paths. In the GDR it was an official celebration organised by the state. In West Germany it got little attention until the new women's movement of the 1970s. The United Nations first marked the day in 1975.
+
+Today there are marches, talks and exhibitions. Some women are given flowers. Others say they would prefer equal pay, and you may hear both opinions at the same table.
+
+## Words for the discussion
+
+| German | English |
+| {für gleiche Rechte kämpfen} | to fight for equal rights |
+| {gleichen Lohn fordern} | to demand equal pay |
+| {das Recht auf Bildung} | the right to education |
+| {über einen Vorschlag abstimmen} | to vote on a proposal |
+
+{Wählen} and {abstimmen} are both "to vote". You {wählen} a person or a party. You {stimmen ab} about a question, for example with raised hands in a meeting.
+
+> A neutral wish is {Alles Gute zum Frauentag!} With colleagues you do not know well, a question works better: {Was bedeutet der Tag für dich?}
+
+Why states decide such things for themselves becomes clearer in our overview of the [16 German states](tag:01-04). Another day that Germany links with its history is [27 January](tag:01-27).
+
+quiz: Complete the sentence: {Viele Frauen kämpften ___ das Wahlrecht.}
+- [ ] {mit}
+- [x] {für}
+- [ ] {auf}
+! {Kämpfen für} plus the accusative names the goal. {Auf} belongs to another expression: {das Recht auf Bildung}.
+=== de
+titel: Der Internationale Frauentag in Deutschland
+seo: Internationaler Frauentag: Geschichte und Feiertag
+meta: Der 8. März ist in Berlin und Mecklenburg-Vorpommern frei. Lies, wie der Frauentag entstand und seit wann Frauen in Deutschland wählen dürfen.
+alt: Kolleginnen und Kollegen heben in einem Workshop die Hand und stimmen ab
+---
+Am Montag, dem 8. März 2027, bleiben in Berlin viele Büros geschlossen. In München wird dagegen ganz normal gearbeitet. Der Internationale Frauentag ist nämlich nur in zwei Bundesländern ein gesetzlicher Feiertag: in Berlin seit 2019 und in Mecklenburg-Vorpommern seit 2023 (Stand 2026).
+
+## Wie alles begann
+Im August 1910 trafen sich in Kopenhagen etwa 100 Delegierte aus 17 Ländern. Die deutschen Politikerinnen Clara Zetkin und Käte Duncker schlugen vor, jedes Jahr einen Frauentag zu feiern. Ihre wichtigste Forderung war das Wahlrecht. Am 19. März 1911 fand der erste Frauentag statt. Seit 1921 ist der 8. März das feste Datum.
+
+## Frauen dürfen wählen
+Am 12. November 1918 verkündete die neue Regierung das gleiche Wahlrecht für Frauen und Männer. Am 19. Januar 1919 wählten Frauen zum ersten Mal die Nationalversammlung, und 37 Frauen wurden Abgeordnete. Eine von ihnen war Marie Juchacz. Am 19. Februar 1919 hielt sie dort als erste Frau eine Rede.
+
+## Verboten, gefeiert, neu entdeckt
+Die Nationalsozialisten verboten den Frauentag. In der DDR war er später eine offizielle Feier. In Westdeutschland wurde er erst durch die Frauenbewegung der 1970er-Jahre wieder bekannter. Heute gibt es Demonstrationen, Vorträge und Ausstellungen. Manche Frauen freuen sich über Blumen, andere wünschen sich lieber gleichen Lohn.
+
+## Wählen oder abstimmen?
+Man wählt eine Person oder eine Partei. Über eine Frage oder einen Vorschlag stimmt man ab, zum Beispiel mit der Hand.
+
+- für gleiche Rechte kämpfen
+- gleichen Lohn fordern
+- das Recht auf Bildung
+
+> Du möchtest mit jemandem über den Tag sprechen? Frag zum Beispiel: Was bedeutet der Frauentag für dich?
+
+Warum nicht jedes Bundesland dieselben Feiertage hat, verstehst du besser mit dem Artikel über die [16 Bundesländer](tag:01-04).
+
+quiz: Ergänze: Viele Frauen kämpften ___ das Wahlrecht.
+- [ ] mit
+- [x] für
+- [ ] auf
+! Man kämpft für ein Ziel. Nach für steht der Akkusativ. Auf passt zu einem anderen Ausdruck: das Recht auf Bildung.
+=== ar
+titel: يوم المرأة العالمي في ألمانيا
+seo: يوم المرأة العالمي في ألمانيا: تاريخه وأين هو عطلة
+meta: لماذا يكون 8 مارس عطلة في برلين ولا يكون عطلة في ميونخ؟ قصة يوم المرأة من كلارا تسيتكين إلى أول انتخابات شاركت فيها النساء، مع كلمات ألمانية مفيدة.
+alt: زملاء وزميلات يرفعون أيديهم للتصويت في ورشة عمل
+---
+اقترحت امرأتان من ألمانيا عام 1910 أن يكون للنساء يوم في كل سنة. واليوم يُعرف 8 مارس في بلدان كثيرة، لكنه في ألمانيا نفسها عطلة رسمية في ولايتين فقط.
+
+## أين يكون عطلة؟
+يوافق 8 مارس 2027 يوم الاثنين. وهو يوم عطلة في برلين منذ عام 2019، وفي مكلنبورغ فوربومرن منذ عام 2023. أما في الولايات الأربع عشرة الأخرى فهو يوم عمل عادي (حتى عام 2026). والسبب أن معظم العطل الرسمية تقررها الولايات، لا الحكومة الاتحادية.
+
+## من كوبنهاغن إلى صندوق الاقتراع
+في أغسطس 1910 اجتمعت في كوبنهاغن نحو 100 مندوبة من 17 بلدًا في مؤتمر اشتراكي. وهناك قدمت السياسيتان الألمانيتان كلارا تسيتكين وكيته دونكر الاقتراح، وكان المطلب الأول هو حق الانتخاب {das Wahlrecht}. أقيم أول يوم للمرأة في 19 مارس 1911، ثم ثُبّت موعد 8 مارس عام 1921.
+
+وفي 12 نوفمبر 1918 أعلنت الحكومة الجديدة حق الانتخاب المتساوي للنساء والرجال. وفي 19 يناير 1919 انتخبت النساء لأول مرة، ودخلت 37 امرأة الجمعية الوطنية. ومنهن ماري يوخاتش، التي ألقت في 19 فبراير 1919 أول خطاب لامرأة في الجمعية الوطنية. وقد بدأته بعبارة {Meine Herren und Damen!}، فسجّل المحضر ضحكًا في القاعة.
+
+## من المنع إلى العودة
+منع النازيون هذا اليوم. وبعد الحرب صار في ألمانيا الشرقية احتفالًا تنظمه الدولة، بينما لم يلقَ في ألمانيا الغربية اهتمامًا كبيرًا حتى سبعينيات القرن العشرين. واليوم تقام فيه مسيرات ومحاضرات ومعارض. بعض النساء يفرحن بالزهور، وأخريات يفضلن أجرًا متساويًا.
+
+## كلمات للنقاش
+
+| بالألمانية | بالعربية |
+| {für gleiche Rechte kämpfen} | يناضل من أجل حقوق متساوية |
+| {gleichen Lohn fordern} | يطالب بأجر متساوٍ |
+| {das Recht auf Bildung} | الحق في التعليم |
+| {über einen Vorschlag abstimmen} | يصوّت على اقتراح |
+
+لاحظ الفرق: {wählen} يعني أن تنتخب شخصًا أو حزبًا، و{abstimmen} يعني أن تصوّت على مسألة، برفع اليد مثلًا. وهو قريب من الفرق بين «ينتخب» و«يصوّت على».
+
+> للتهنئة قل {Alles Gute zum Frauentag!} ولفتح حديث مع زميلة اسألها: {Was bedeutet der Tag für dich?}
+
+ولتفهم لماذا تختلف العطل من ولاية إلى أخرى، اقرأ عن [الولايات الألمانية الست عشرة](tag:01-04).
+
+quiz: أكمل الجملة: {Viele Frauen kämpften ___ das Wahlrecht.}
+- [ ] {mit}
+- [x] {für}
+- [ ] {auf}
+! {kämpfen für} مع {Akkusativ} يعني «يناضل من أجل». أما {auf} فتأتي في تعبير آخر: {das Recht auf Bildung}.

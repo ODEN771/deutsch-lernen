@@ -1,0 +1,246 @@
+links: beginners, ausbildung, grammar, speaking
+=== en
+titel: Learning German as an Arabic speaker
+seo: German for Arabic speakers: typical mistakes and tips
+meta: What is hard and what is easy in German for Arabic speakers: articles, p and b, ü and ö, the verb "sein" and word order, with clear examples.
+alt: People from many countries around a globe with speech bubbles
+---
+If you speak Arabic, some parts of German will feel familiar: gender, cases and numbers like {einundzwanzig}. Other parts need extra practice, above all the articles, a few sounds and the position of the verb. Here are the points that cost Arabic speakers the most time.
+
+## Three genders instead of two
+Arabic has masculine and feminine nouns and one article, "al-". German has three genders and changes the article with the case. The gender is often different from Arabic, so translate the meaning but learn the article new.
+
+| German | Gender in German | Gender in Arabic |
+| {der Tisch} (table) | masculine | feminine |
+| {die Tür} (door) | feminine | masculine |
+| {das Haus} (house) | neuter | masculine |
+| {die Sonne} (sun) | feminine | feminine |
+
+> Learn every noun with its article and plural: {das Haus, die Häuser}. Arabic plurals like "kitāb, kutub" also change inside the word, so the idea is not new to you.
+
+quiz: The Arabic word for door is masculine. What is it in German?
+- [ ] {der Tür}
+- [x] {die Tür}
+- [ ] {das Tür}
+! The gender does not carry over from Arabic. {die Tür} is feminine, and the plural is {die Türen}.
+
+## Sounds that Arabic does not have
+- **p and b:** Standard Arabic has no p. For {p}, let a puff of air out. Hold a piece of paper in front of your mouth: it moves with {Pass} but hardly with {Bass}.
+- **ü:** Say a long “ee” and keep your tongue still, then round your lips: {Tür, müde, fünf}.
+- **ö:** Say the long German {e} as in {See} and round your lips: {schön, hören}.
+- **e and i:** Keep them apart, because they change the meaning: {er} means he, {ihr} means you (plural).
+
+Two sounds are a gift. The {ch} in {Buch} is close to the Arabic khā’, and the clear break before {ein Apfel} is like a hamza.
+
+## Do not forget "sein"
+In the present tense, Arabic needs no word for “is”: “I tired” is a complete sentence. German always needs a verb.
+
+- wrong: {Ich müde.} right: {Ich bin müde.}
+- wrong: {Mein Bruder Arzt.} right: {Mein Bruder ist Arzt.}
+
+For possession, Arabic uses a preposition. German uses the verb {haben}: {Ich habe ein Auto.}
+
+## The place of the verb
+Standard Arabic often begins with the verb. In a German statement, the verb is always the second element, whatever comes first.
+
+| First | Verb | Rest |
+| {Ich} | {lerne} | {heute Deutsch.} |
+| {Heute} | {lerne} | {ich Deutsch.} |
+
+After {weil} and {dass}, the verb goes to the end: {Ich bleibe zu Hause, weil ich krank bin.} You find more rules in the [grammar overview](page:grammar).
+
+quiz: Which sentence is correct?
+- [ ] {Heute ich gehe zum Arzt.}
+- [ ] {Geht heute ich zum Arzt.}
+- [x] {Heute gehe ich zum Arzt.}
+! {Heute} is in first position, so the verb {gehe} comes second and the subject {ich} follows.
+
+## What already helps you
+- **Numbers:** 21 is “one and twenty” in both languages: {einundzwanzig}.
+- **Cases:** The nominative and accusative work much like raf‘ and naṣb. In German you see them mostly on the article: {der Hund} becomes {den Hund}.
+- **Verb endings:** You already know that a verb changes with the person: {ich lerne, du lernst, er lernt}.
+
+quiz: How do you say "I am waiting for the bus"?
+- [ ] {Ich warte den Bus.}
+- [x] {Ich warte auf den Bus.}
+- [ ] {Warte auf den Bus ich.}
+! In Arabic this verb takes a direct object. German uses {warten auf} with the accusative, so learn the verb together with its preposition.
+
+## A practical start
+Spend the first two weeks on letters and sounds before grammar. The page for [complete beginners](page:beginners) shows the steps, and the interface is available in Arabic. Then record yourself with short pairs such as {Pass – Bass} and compare them with the model; the page about [speaking practice](page:speaking) explains how.
+
+## Your country
+Exam places, visa levels and tips for your dialect: [Morocco](page:morocco), [Algeria](page:algeria), [Tunisia](page:tunisia), [Egypt](page:egypt), [Saudi Arabia and the Gulf](page:gulf), [Jordan, Lebanon, Syria and Iraq](page:levant). If you come from Libya, Sudan, Yemen or Mauritania, start with the page about [Ausbildung for Arabs](page:ausbildung) and ask the German mission responsible for you about exams.
+=== de
+titel: Deutsch lernen mit Arabisch als Muttersprache
+seo: Deutsch für Arabischsprachige: Fehler und Tipps
+meta: Artikel, p und b, ü und ö, das Verb sein und die Wortstellung: Das ist für Menschen mit Arabisch als Muttersprache schwer, und so übst du es.
+alt: Menschen aus vielen Ländern stehen mit Sprechblasen um einen Globus
+---
+Du sprichst Arabisch und lernst Deutsch? Einiges kennst du schon, zum Beispiel das Geschlecht der Nomen. Anderes ist neu. Hier sind die wichtigsten Punkte mit Beispielen.
+
+## Drei Artikel lernen
+Im Arabischen gibt es zwei Geschlechter und einen Artikel. Im Deutschen gibt es der, die und das. Das Geschlecht ist oft anders als im Arabischen.
+
+| Deutsch | Im Deutschen | Im Arabischen |
+| der Tisch | maskulin | feminin |
+| die Tür | feminin | maskulin |
+| das Haus | neutral | maskulin |
+| die Sonne | feminin | feminin |
+
+> Lerne ein Nomen immer mit Artikel und Plural: das Haus, die Häuser.
+
+quiz: Das arabische Wort für „Tür“ ist maskulin. Wie heißt es auf Deutsch?
+- [ ] der Tür
+- [x] die Tür
+- [ ] das Tür
+! „Die Tür“ ist feminin. Der Plural heißt „die Türen“.
+
+## Neue Laute üben
+- **p und b:** Im Hocharabischen gibt es kein p. Halte ein Blatt Papier vor den Mund. Bei „Pass“ bewegt es sich. Bei „Bass“ bewegt es sich fast nicht.
+- **ü:** Sag ein langes i und mach die Lippen rund: Tür, müde, fünf.
+- **ö:** Sag ein langes e und mach die Lippen rund: schön, hören.
+
+Das ch in „Buch“ ist leicht für dich. Einen ähnlichen Laut gibt es auch im Arabischen.
+
+## Das Verb „sein“ nicht vergessen
+Im Arabischen sagt man im Präsens kein Wort für „bin“ oder „ist“. Im Deutschen braucht jeder Satz ein Verb.
+
+- falsch: Ich müde. – richtig: Ich bin müde.
+- falsch: Mein Bruder Arzt. – richtig: Mein Bruder ist Arzt.
+
+Für Besitz benutzt du „haben“: Ich habe ein Auto.
+
+## Das Verb steht auf Position 2
+Im Hocharabischen steht das Verb oft am Anfang. Im deutschen Aussagesatz steht es auf Position 2.
+
+| Position 1 | Verb | Rest |
+| Ich | lerne | heute Deutsch. |
+| Heute | lerne | ich Deutsch. |
+
+Nach „weil“ und „dass“ steht das Verb am Ende: Ich bleibe zu Hause, weil ich krank bin. Mehr Regeln findest du bei der [Grammatik](page:grammar).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Heute ich gehe zum Arzt.
+- [ ] Geht heute ich zum Arzt.
+- [x] Heute gehe ich zum Arzt.
+! „Heute“ steht auf Position 1. Dann kommt das Verb „gehe“ und danach „ich“.
+
+## Das kannst du schon
+- **Zahlen:** 21 heißt auch im Arabischen „eins und zwanzig“.
+- **Fälle:** Nominativ und Akkusativ gibt es auch im Hocharabischen. Im Deutschen siehst du sie am Artikel: der Hund, den Hund.
+- **Verben:** Die Endung passt zur Person: ich lerne, du lernst, er lernt.
+
+quiz: Du stehst an der Haltestelle. Welcher Satz ist richtig?
+- [ ] Ich warte den Bus.
+- [x] Ich warte auf den Bus.
+- [ ] Warte auf den Bus ich.
+! Das Verb heißt „warten auf“. Danach steht der Akkusativ. Im Arabischen braucht man hier keine Präposition.
+
+## So fängst du an
+Übe zuerst zwei Wochen Buchstaben und Laute. Die Seite für [Anfänger](page:beginners) zeigt dir den Weg. Die Menüs kannst du auf Arabisch stellen. Nimm dich beim [Sprechen](page:speaking) auf und vergleiche: Pass – Bass.
+
+## Dein Land
+Prüfungsorte und Tipps: [Marokko](page:morocco), [Algerien](page:algeria), [Tunesien](page:tunisia), [Ägypten](page:egypt), [Saudi-Arabien und Golf](page:gulf), [Jordanien, Libanon, Syrien und Irak](page:levant).
+=== ar
+titel: تعلم الألمانية للناطقين بالعربية
+seo: تعلم اللغة الألمانية للعرب: أخطاء شائعة وحلولها
+meta: دليل للناطقين بالعربية: أدوات التعريف der وdie وdas، والفرق بين p وb، ونطق ü وö، وفعل sein، وموضع الفعل، مع أمثلة ومقارنة بالعربية.
+alt: أشخاص من بلدان كثيرة حول كرة أرضية وفوقهم فقاعات كلام
+---
+لغتك العربية تساعدك في الألمانية أكثر مما تظن: أنت تعرف المذكر والمؤنث، والرفع والنصب والجر، وتقول «واحد وعشرون» كما يقول الألمان {einundzwanzig}. لكن بعض النقاط تتعب معظم الناطقين بالعربية، وأهمها أدوات التعريف وأصوات قليلة وموضع الفعل. نشرحها هنا واحدة واحدة مع المقارنة بالعربية.
+
+## ثلاثة أجناس بدل اثنين
+في العربية مذكر ومؤنث وأداة تعريف واحدة هي «الـ». أما الألمانية ففيها مذكر {der} ومؤنث {die} ومحايد {das}. وكثيرًا ما يختلف جنس الكلمة عن العربية، فخذ المعنى من لغتك واحفظ الأداة من جديد.
+
+| الكلمة | في الألمانية | في العربية |
+| {der Tisch} | مذكر | الطاولة: مؤنث |
+| {die Tür} | مؤنث | الباب: مذكر |
+| {das Haus} | محايد | البيت: مذكر |
+| {die Sonne} | مؤنث | الشمس: مؤنث |
+| {der Mond} | مذكر | القمر: مذكر |
+
+وهناك خبر جيد: نهاية الكلمة تكشف الجنس أحيانًا. الكلمات المنتهية بـ {-ung} و{-heit} و{-keit} مؤنثة، مثل {die Wohnung} و{die Freiheit}. وكل ما ينتهي بلاحقة التصغير {-chen} محايد، مثل {das Mädchen}، مع أن المعنى «الفتاة».
+
+> احفظ كل اسم مع أداته وجمعه: {das Haus, die Häuser}. الجمع هنا يشبه جمع التكسير «كتاب، كتب»: يتغير داخل الكلمة ولا تكفيه قاعدة واحدة.
+
+quiz: كلمة «الباب» مذكرة في العربية. ما الصحيح بالألمانية؟
+- [ ] {der Tür}
+- [x] {die Tür}
+- [ ] {das Tür}
+! الجنس لا ينتقل من العربية. {die Tür} مؤنثة، وجمعها {die Türen}.
+
+## أصوات لا توجد في الفصحى
+**الفرق بين p وb.** لا يوجد صوت p في العربية الفصحى، فيُنطق كثيرًا مثل الباء. ضع ورقة أمام فمك وقل {Pass} «جواز سفر»: يجب أن تتحرك الورقة بفعل الهواء. ثم قل {Bass}: لا تكاد تتحرك.
+
+**الحرف ü.** قل «إي» طويلة، وثبّت لسانك في مكانه، ثم ضم شفتيك كأنك تقول «أو»: {Tür, müde, fünf}. الفرق مهم، فكلمة {Bruder} «أخ» مفرد و{Brüder} «إخوة» جمع.
+
+**الحرف ö.** الطريقة نفسها، لكن ابدأ بحرف {e} الطويل كما في {See}، وهو قريب من نطق «بيت» في كثير من اللهجات، ثم ضم شفتيك: {schön, hören}.
+
+**الفرق بين e وi.** انتبه إليهما لأنهما يغيّران المعنى: {er} تعني «هو» و{ihr} تعني «أنتم».
+
+**الحرفان v وw.** حرف {w} يُنطق مثل v الإنجليزية: {Wasser}. وحرف {v} يُنطق فاءً في الكلمات الألمانية الأصل: {Vater, viel}.
+
+وفي المقابل عندك أصوات جاهزة. الصوت {ch} في {Buch} و{acht} قريب من الخاء. وحرف {r} في بداية الكلمة كما في {rot} قريب من الغين عند كثير من الألمان. والوقفة الخفيفة قبل {Apfel} في {ein Apfel} هي همزة تعرفها. لكن {ch} في {ich} أخف من الخاء وأقرب إلى الشين الهامسة، فلا تقلها خاءً.
+
+## لا تنسَ فعل {sein}
+الجملة الاسمية «أنا متعب» كاملة في العربية دون فعل. أما الألمانية فتحتاج دائمًا إلى فعل، ومن هنا يأتي أكثر أخطاء البدايات شيوعًا.
+
+| العربية | خطأ | صواب |
+| أنا متعب. | {Ich müde.} | {Ich bin müde.} |
+| أخي طبيب. | {Mein Bruder Arzt.} | {Mein Bruder ist Arzt.} |
+| نحن في البيت. | {Wir zu Hause.} | {Wir sind zu Hause.} |
+
+احفظ التصريف كاملًا: {ich bin, du bist, er ist, wir sind, ihr seid, sie sind}. ولا تستعمله للملكية، فعبارة «عندي سيارة» تقابلها {Ich habe ein Auto} بالفعل {haben}. ويختلف الأمر أيضًا في العمر: نقول «عمري عشرون سنة»، وبالألمانية {Ich bin zwanzig Jahre alt}.
+
+## موضع الفعل في الجملة
+تبدأ الجملة الفعلية في الفصحى بالفعل: «يتعلم كريم الألمانية». أما في الجملة الخبرية الألمانية فالفعل في الموضع الثاني دائمًا، مهما كان ما قبله.
+
+| الموضع الأول | الفعل | بقية الجملة |
+| {Ich} | {lerne} | {heute Deutsch.} |
+| {Heute} | {lerne} | {ich Deutsch.} |
+| {Am Montag} | {lernt} | {Karim Deutsch.} |
+
+إذا بدأت بالفعل صارت الجملة سؤالًا: {Lernst du Deutsch?} فلا تحتاج الألمانية إلى أداة مثل «هل».
+
+وبعد {weil} «لأن» و{dass} «أنّ» ينتقل الفعل إلى آخر الجملة: {Ich bleibe zu Hause, weil ich krank bin.} وتنقسم بعض الأفعال قسمين: {aufstehen} تصبح {Ich stehe um sieben Uhr auf.} تجد هذه القواعد مرتبة في [صفحة القواعد](page:grammar).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Heute ich gehe zum Arzt.}
+- [ ] {Geht heute ich zum Arzt.}
+- [x] {Heute gehe ich zum Arzt.}
+! {Heute} في الموضع الأول، فيأتي الفعل {gehe} ثانيًا وبعده الفاعل {ich}. عبارة «اليوم أنا ذاهب إلى الطبيب» هي التي تغري بالترتيب الخاطئ.
+
+## الصفة وحروف الجر
+- **الصفة قبل الاسم:** نقول «بيت كبير»، وبالألمانية {ein großes Haus}. وبعد فعل {sein} تبقى الصفة بلا نهاية: {Das Haus ist groß.}
+- **حرف الجر يُحفظ مع الفعل:** «أنتظر الحافلة» بلا حرف جر، لكن {Ich warte auf den Bus}. و«أهتم بالموسيقى» هي {Ich interessiere mich für Musik}.
+- **الحرف الكبير:** كل اسم يبدأ بحرف كبير في أي موضع: {Ich trinke Wasser.} لا يوجد هذا في الخط العربي، فراجعه بعد كل نص تكتبه.
+
+## ما الذي يسهل عليك؟
+- **الأعداد:** {einundzwanzig} هي «واحد وعشرون» بالترتيب نفسه. لكن انتبه عند الكتابة: تسمع الآحاد أولًا وتكتب العشرات أولًا.
+- **الإعراب:** {Nominativ} يشبه الرفع و{Akkusativ} يشبه النصب. في «يرى الرجلُ الكلبَ» تظهر الحالة في آخر الكلمة، وفي {Der Mann sieht den Hund} تظهر في الأداة.
+- **التصريف:** أنت معتاد على فعل يتغير مع الضمير، كما في {ich lerne, du lernst, er lernt}. لكن الضمير يُذكر دائمًا بالألمانية، فلا يكفي أن تقول {lerne} كما نقول «أتعلم».
+
+quiz: كيف تقول «أنتظر الحافلة»؟
+- [ ] {Ich warte den Bus.}
+- [x] {Ich warte auf den Bus.}
+- [ ] {Warte auf den Bus ich.}
+! الفعل هو {warten auf} وبعده {Akkusativ}. احفظ الفعل مع حرف الجر كأنهما كلمة واحدة.
+
+## كيف تبدأ عمليًا؟
+1. خصص الأسبوعين الأولين للحروف والأصوات قبل القواعد. تبيّن لك [صفحة المبتدئين](page:beginners) الخطوات، والواجهة متاحة بالعربية.
+2. تعلم كل يوم عددًا قليلًا من الأسماء مع أدواتها، ولوّن {der} و{die} و{das} بثلاثة ألوان.
+3. سجّل صوتك بأزواج قصيرة مثل {Pass – Bass} و{Bruder – Brüder} وقارنه بالنموذج. تجد الطريقة في [صفحة التحدث](page:speaking).
+4. اكتب ثلاث جمل كل مساء، وابدأ إحداها بـ {Heute} لتتمرن على موضع الفعل.
+
+## اختر بلدك
+لكل منطقة صفحة فيها أماكن الامتحان والمستوى المطلوب للتأشيرة ونصائح تناسب لهجتها:
+
+- [تعلم الألمانية في المغرب](page:morocco)
+- [تعلم الألمانية في الجزائر](page:algeria)
+- [تعلم الألمانية في تونس](page:tunisia)
+- [تعلم الألمانية في مصر](page:egypt)
+- [تعلم الألمانية في السعودية والخليج](page:gulf)
+- [تعلم الألمانية في الأردن ولبنان وسوريا والعراق](page:levant)
+
+وإذا كنت من ليبيا أو السودان أو اليمن أو موريتانيا فابدأ بـ [دليل الأوسبيلدونغ للعرب](page:ausbildung)، واسأل البعثة الألمانية المسؤولة عن بلدك عن مكان الامتحان.

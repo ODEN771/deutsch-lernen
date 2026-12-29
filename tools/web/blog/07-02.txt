@@ -1,0 +1,176 @@
+tag: 07-02
+stufe: A1
+slug_de: packliste-auf-deutsch
+links: vocabulary, a1, beginners
+siehe: 05-27, 01-31, 02-26
+vokabeln:
+- der Koffer, - | suitcase | حقيبة سفر
+- der Rucksack, ¨-e | backpack | حقيبة ظهر
+- die Zahnbürste, -n | toothbrush | فرشاة أسنان
+- das Ladekabel, - | charging cable | كابل شحن
+- die Sonnencreme, -s | sun cream | واقي شمس
+- der Ausweis, -e | identity card | بطاقة هوية
+- einpacken, packt ein, hat eingepackt | to pack | يحزم، يضع في الحقيبة
+- vergessen, vergisst, hat vergessen | to forget | ينسى
+=== en
+titel: A German packing list: words for your suitcase
+seo: German packing list: suitcase words with articles
+meta: A packing list in German with articles: clothes, wash bag, papers and chargers. With the verb einpacken, a memory game and one accusative rule.
+alt: A traveller with two suitcases watches a plane take off through an airport window
+---
+{Ich packe meinen Koffer und nehme mit: ein Buch.} So begins a well-known German memory game. The next player repeats the book and adds something: {ein Buch und eine Sonnenbrille}. After ten rounds you know ten new words. Here is enough material for a few rounds.
+
+## What goes into the suitcase
+
+| {der} | {die} | {das} |
+| {der Pullover} | {die Hose} | {das T-Shirt} |
+| {der Schlafanzug} | {die Unterwäsche} | {das Handtuch} |
+| {der Regenschirm} | {die Sonnenbrille} | {das Buch} |
+| {der Badeanzug} | {die Badehose} | {das Kleid} |
+
+{Die Unterwäsche} means underwear and has no plural. {Die Socken} (socks) and {die Schuhe} (shoes) usually come in the plural, for obvious reasons. More clothes, with sizes and colours, are in [shopping for clothes](tag:01-31).
+
+## The wash bag
+{Der Kulturbeutel} is literally a "culture bag", but it has nothing to do with museums. It holds your toothbrush and soap:
+
+- {die Zahnbürste} and {die Zahnpasta}
+- {das Shampoo} and {die Seife}
+- {die Haarbürste}
+- {die Sonnencreme}
+- {die Medikamente} (plural): medicines
+
+## Small things you miss first
+- {der Ausweis} or {der Reisepass}: ID card or passport
+- {das Ladekabel}: charging cable
+- {die Kopfhörer} (plural): headphones
+- {der Schlüssel}: key
+- {die Fahrkarte}: ticket for the train or bus
+
+Many of these words are made of two parts, and the last part gives the article: {das Kabel}, so {das Ladekabel}. This is how [compound words](tag:02-26) work.
+
+## Two sentences you really use
+The verb {einpacken} splits. {Ein} goes to the end: {Ich packe das Handtuch ein.}
+
+What you pack is in the accusative. Only {der} words change:
+
+- {der Pullover}: {Ich packe den Pullover ein.} / {Ich packe einen Pullover ein.}
+- {die Hose}: {Ich packe die Hose ein.} / {Ich packe eine Hose ein.}
+- {das Buch}: {Ich packe das Buch ein.} / {Ich packe ein Buch ein.}
+
+At the door, somebody may ask: {Hast du alles?} And on the way to the station you may have to say: {Oh nein, ich habe das Ladekabel vergessen!}
+
+> Write your next packing list in German with articles. Tick each word when it is in the suitcase and say it aloud: {Die Zahnbürste ist im Koffer.}
+
+For the trip itself, continue with [German travel phrases](tag:05-27).
+
+quiz: Complete the sentence: {Ich packe ___ Regenschirm ein.}
+- [ ] {ein}
+- [x] {einen}
+- [ ] {eine}
+! It is {der Regenschirm}. You pack it, so it is in the accusative: {einen Regenschirm}.
+=== de
+titel: Packliste: Was kommt in den Koffer?
+seo: Packliste auf Deutsch: Wörter für den Koffer
+meta: Koffer packen auf Deutsch: Kleidung, Kulturbeutel, Ausweis und Ladekabel mit Artikel. Dazu ein Spiel und einfache Sätze mit einpacken.
+alt: Ein Reisender mit zwei Koffern sieht am Flughafen durch das Fenster ein Flugzeug starten
+---
+„Ich packe meinen Koffer und nehme mit: ein Buch.“ So beginnt ein bekanntes Spiel. Die nächste Person sagt: „Ich packe meinen Koffer und nehme mit: ein Buch und eine Sonnenbrille.“ Jede Person sagt ein neues Wort. Hier sind Wörter für das Spiel und für deine Reise.
+
+## Die Kleidung und mehr
+
+| der | die | das |
+| der Pullover | die Hose | das T-Shirt |
+| der Schlafanzug | die Unterwäsche | das Handtuch |
+| der Regenschirm | die Sonnenbrille | das Buch |
+| der Badeanzug | die Badehose | das Kleid |
+
+Die Socken und die Schuhe stehen meistens im Plural.
+
+## Der Kulturbeutel
+Der Kulturbeutel ist eine kleine Tasche für das Bad. Das ist drin:
+
+- die Zahnbürste und die Zahnpasta
+- das Shampoo und die Seife
+- die Haarbürste
+- die Sonnencreme
+
+## Das ist auch wichtig
+- der Ausweis oder der Reisepass
+- das Ladekabel
+- der Schlüssel
+- die Fahrkarte
+- die Medikamente (Plural)
+
+## Sätze mit „einpacken“
+Das Verb hat zwei Teile. „Ein“ steht am Ende: Ich packe das Handtuch ein.
+
+Bei „der“ ändert sich der Artikel:
+
+- der Pullover: Ich packe einen Pullover ein.
+- die Hose: Ich packe eine Hose ein.
+- das Buch: Ich packe ein Buch ein.
+
+Hast du alles? Oder sagst du: „Oh nein, ich habe das Ladekabel vergessen!“
+
+> Schreib deine Packliste auf Deutsch. Sprich jedes Wort laut: Die Zahnbürste ist im Koffer.
+
+Fertig? Dann lies jetzt die [Sätze für die Reise](tag:05-27). Mehr Wörter für Kleidung findest du im Text über [das Einkaufen](tag:01-31).
+
+quiz: Ergänze: Ich packe ___ Regenschirm ein.
+- [ ] ein
+- [x] einen
+- [ ] eine
+! Es heißt „der Regenschirm“. Hier brauchst du den Akkusativ: einen Regenschirm.
+=== ar
+titel: قائمة حقيبة السفر بالألمانية مع أدوات التعريف
+seo: قائمة حقيبة السفر بالألمانية: كلمات للمبتدئين
+meta: كلمات حقيبة السفر بالألمانية مع أداة التعريف: الملابس وأدوات النظافة والوثائق والشاحن، مع لعبة ذاكرة مشهورة وجمل سهلة بالفعل einpacken.
+alt: مسافر معه حقيبتان ينظر من نافذة المطار إلى طائرة تقلع
+---
+{Ich packe meinen Koffer und nehme mit: ein Buch.} أي: أحزم حقيبتي وآخذ معي كتابًا. هكذا تبدأ لعبة ذاكرة معروفة في ألمانيا. يعيد اللاعب التالي ما سمعه ويضيف كلمة: {ein Buch und eine Sonnenbrille}، ومن ينسَ يخسر. إليك كلمات تكفي عدة جولات.
+
+## الملابس وما معها
+
+| {der} | {die} | {das} |
+| {der Pullover} كنزة | {die Hose} بنطال | {das T-Shirt} قميص قطني |
+| {der Schlafanzug} لباس نوم | {die Unterwäsche} ملابس داخلية | {das Handtuch} منشفة |
+| {der Regenschirm} مظلة | {die Sonnenbrille} نظارة شمسية | {das Buch} كتاب |
+| {der Badeanzug} لباس سباحة نسائي | {die Badehose} سروال سباحة | {das Kleid} فستان |
+
+لاحظ أن «البنطال» مذكر في العربية و{die Hose} مؤنثة، فاحفظ كل كلمة مع أداتها.
+
+## حقيبة «الثقافة»
+{Der Kulturbeutel} تعني حرفيًا «كيس الثقافة»، لكنها حقيبة أدوات النظافة لا غير. وفيها:
+
+- {die Zahnbürste} فرشاة الأسنان و{die Zahnpasta} معجون الأسنان
+- {das Shampoo} الشامبو و{die Seife} الصابون
+- {die Haarbürste} فرشاة الشعر
+- {die Sonnencreme} واقي الشمس
+
+## أشياء صغيرة تُنسى كثيرًا
+- {der Ausweis} الهوية، أو {der Reisepass} جواز السفر
+- {das Ladekabel} كابل الشحن
+- {der Schlüssel} المفتاح
+- {die Fahrkarte} تذكرة القطار أو الحافلة
+- {die Medikamente} الأدوية (جمع)
+
+## جملتان ستحتاج إليهما فعلًا
+الفعل {einpacken} ينقسم في الجملة، فيذهب {ein} إلى آخرها: {Ich packe das Handtuch ein.} أضع المنشفة في الحقيبة.
+
+وما تحزمه مفعول به، فيأتي في حالة {Akkusativ}. والمذكر وحده يتغير:
+
+- {der Pullover}: {Ich packe einen Pullover ein.}
+- {die Hose}: {Ich packe eine Hose ein.}
+- {das Buch}: {Ich packe ein Buch ein.}
+
+وإذا تذكرت شيئًا وأنت في الطريق فقل: {Oh nein, ich habe das Ladekabel vergessen!} يا إلهي، نسيت كابل الشحن.
+
+> اكتب قائمتك القادمة بالألمانية، وكلما وضعت شيئًا في الحقيبة قل بصوت مسموع: {Die Zahnbürste ist im Koffer.}
+
+بعد إغلاق الحقيبة انتقل إلى [جمل السفر والمطار](tag:05-27)، ولمزيد من الملابس والمقاسات اقرأ [شراء الملابس](tag:01-31).
+
+quiz: أكمل الجملة: {Ich packe ___ Regenschirm ein.}
+- [ ] {ein}
+- [x] {einen}
+- [ ] {eine}
+! الكلمة مذكرة: {der Regenschirm}. وهي هنا مفعول به، فتصبح الأداة {einen}.

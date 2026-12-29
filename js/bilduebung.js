@@ -12,7 +12,7 @@ export const BILDNAMEN = { bildHotspots: 'Bild entdecken', bildFinden: 'Im Bild 
   bildBeschreiben: 'Bild beschreiben', postkarte: 'Postkarte', formular: 'Formular', comic: 'Comic' };
 
 // Übersetzung eines Wortes in der Sprache der Oberfläche (für Alternativtexte und Hilfen)
-const inUi = (d) => (sprache === 'de' ? d.wort : d[sprache] || d.wort);
+const inUi = (d) => (sprache === 'de' ? d.wort : d[sprache] || (sprache === 'fr' && d.ar) || d.wort);
 const hilfe = (d) => d[hilfeSprache] || d.en || d.ar;
 const dingBild = (d, cls = '') => h('img', { class: 'ding ' + cls, src: `bilder/dinge/${d.id}.webp`, alt: inUi(d), width: 224, height: 224, loading: 'lazy', decoding: 'async', draggable: 'false', 'data-kein-i18n': '' });
 export const figur = (rolle) => {

@@ -5,7 +5,7 @@
 import { h } from './ui.js';
 import { sprache } from './i18n.js';
 
-export const AR = sprache === 'ar';
+export const AR = sprache === 'ar' || sprache === 'fr'; // Französisch: Erklärungen der Lektionen auf Arabisch (eigene gibt es nicht)
 export const stufe = (n) => ({ A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 })[String(n || '').toUpperCase().slice(0, 2)] || 1;
 
 // Deutsche Läufe im arabischen Text finden: alles zwischen zwei arabischen Stellen, mit Pfeilen, Kommas und Punkten darin.

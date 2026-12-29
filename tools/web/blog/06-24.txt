@@ -1,0 +1,135 @@
+tag: 06-24
+stufe: B1
+slug_de: johannistag-in-deutschland
+links: vocabulary, reading, b1
+siehe: 04-12, 04-30, 06-15
+vokabeln:
+- der Johannistag, -e | St John's Day (24 June) | عيد القديس يوحنا (24 يونيو)
+- die Sommersonnenwende, -n | summer solstice | الانقلاب الصيفي
+- das Feuer, - | fire | نار
+- der Brauch, ¨-e | custom | عادة، تقليد
+- die Johannisbeere, -n | currant | كشمش (ثمار صغيرة حمراء أو سوداء)
+- das Glühwürmchen, - | glow-worm, firefly | حشرة مضيئة (سراج الليل)
+- anzünden, zündet an, hat angezündet | to light | يُشعل
+- die Ernte, -n | harvest | حصاد
+=== en
+titel: Johannistag: midsummer in Germany
+seo: Johannistag: how Germany marks midsummer
+meta: 24 June is St John's Day. Read about bonfires, currants and glow-worms, why the date is not the solstice, and where the day is still celebrated.
+alt: A man cooks at a lake at dusk, with a campfire, a tent and a camper van
+---
+Ask people in Germany about 24 June and you may get three different answers: a saint, a bonfire or the last asparagus. All three are right. {Der Johannistag} is not a public holiday anywhere in Germany, yet it has left many traces in the language and in the calendar of farmers and gardeners.
+
+## Whose day is it?
+The day celebrates the birth of John the Baptist, {Johannes der Täufer}. According to the Gospel of Luke he was about six months older than Jesus, so his birthday was placed half a year before Christmas. The night before, from 23 to 24 June, is {die Johannisnacht}.
+
+It lies close to the longest day of the year but is not the same thing. {Die Sommersonnenwende}, the solstice, usually falls on 20 or 21 June in Germany. Many people see older solstice customs behind St John's Day. Today the two are often mixed, and the name depends on the place.
+
+## Fires on the mountains
+The best-known custom is a large bonfire, called {Johannisfeuer} or {Sonnwendfeuer}. You find it above all in Bavaria and the Alps, usually on an evening between 21 and 24 June. People meet, eat, listen to music and stay until the fire has burned down.
+
+You cannot simply light one yourself. Local rules apply, and in dry weather fires are cancelled because the risk of forest fire is too high.
+
+Other places celebrate in their own way. Mainz has a large city festival called {Johannisnacht}, named in honour of another Johannes: Gutenberg, the printer. Many churches hold open-air services, and some parishes choose this time for baptisms at a river or lake.
+
+## A name in the garden
+- {die Johannisbeere}: the currant, because the first ones ripen around this date
+- {das Johanniskraut}: St John's wort, which flowers at about the same time
+- {das Johanniswürmchen}: another name for {das Glühwürmchen}, the glow-worm, which you can see on warm June nights
+
+For farmers the day was a turning point in the year. It is still the traditional end of the [asparagus season](tag:04-12). Rhubarb lovers often stop at the same time.
+
+> In Austria the currant is called {die Ribisel}. On a German menu look for {Johannisbeeren}.
+
+## Talking about a summer evening
+You do not need a festival to use these sentences:
+
+- {Es ist noch hell, obwohl es schon zehn Uhr ist.}
+- {Ab jetzt werden die Tage wieder kürzer.}
+- {Sollen wir am See grillen?}
+
+If you like fires and dancing, compare this day with the [night before 1 May](tag:04-30). The fruit you can buy now is in our list of [fruit and vegetables](tag:06-15).
+
+quiz: {Warum heißt die Johannisbeere so?}
+- [ ] {Weil ein Gärtner namens Johannes sie gezüchtet hat.}
+- [x] {Weil sie ungefähr um den Johannistag reif wird.}
+- [ ] {Weil man sie nur am 24. Juni essen darf.}
+! The first currants ripen around 24 June, so the berry got its name from the day.
+=== de
+titel: Johannistag: Sommerfeuer, Beeren und kurze Nächte
+seo: Johannistag am 24. Juni: Bedeutung und Bräuche
+meta: Was feiert man am 24. Juni? Der Text erklärt den Johannistag, das Johannisfeuer und den Unterschied zur Sommersonnenwende in einfachem Deutsch.
+alt: Ein Mann kocht in der Dämmerung an einem See, neben ihm sind ein Lagerfeuer und ein Zelt
+---
+Ende Juni sind die Nächte in Deutschland sehr kurz. In diese Zeit fällt der Johannistag am 24. Juni. Er ist kein gesetzlicher Feiertag, aber an manchen Orten gibt es an diesen Tagen große Feuer und Feste.
+
+## Woher kommt der Name?
+Der Tag erinnert an die Geburt von Johannes dem Täufer. Nach der Bibel war er ungefähr sechs Monate älter als Jesus. Deshalb liegt sein Tag ein halbes Jahr vor Weihnachten.
+
+Die Sommersonnenwende ist etwas anderes. Sie ist meistens schon am 20. oder 21. Juni. Dann ist der längste Tag des Jahres. Viele Menschen verbinden die beiden Termine miteinander.
+
+## Feuer auf den Bergen
+Vor allem in Bayern und in den Alpen zündet man zwischen dem 21. und dem 24. Juni große Feuer an. Sie heißen Johannisfeuer oder Sonnwendfeuer. Man trifft sich, isst zusammen und hört Musik. Dafür gibt es aber Regeln. Wenn der Wald zu trocken ist, fällt das Feuer aus.
+
+In Mainz heißt ein großes Stadtfest „Johannisnacht“. Es erinnert an einen anderen Johannes: Johannes Gutenberg, der den Buchdruck mit beweglichen Buchstaben in Europa bekannt gemacht hat.
+
+## Der Name im Garten
+- **Die Johannisbeere** wird ungefähr um diese Zeit reif.
+- **Das Johanniskraut** blüht um den 24. Juni.
+- **Das Johanniswürmchen** ist ein anderer Name für das Glühwürmchen.
+
+Traditionell endet an diesem Tag auch die [Spargelzeit](tag:04-12). Danach können sich die Pflanzen erholen.
+
+> In Österreich sagt man „die Ribisel“ statt „die Johannisbeere“.
+
+## Sätze für einen Sommerabend
+- Es ist noch hell, obwohl es schon zehn Uhr ist.
+- Ab jetzt werden die Tage wieder kürzer.
+- Sollen wir am See grillen?
+
+Ein anderes Fest mit Feuer und Musik ist der [Tanz in den Mai](tag:04-30).
+
+quiz: Warum heißt die Johannisbeere so?
+- [ ] Weil ein Gärtner namens Johannes sie gezüchtet hat.
+- [x] Weil sie ungefähr um den Johannistag reif wird.
+- [ ] Weil man sie nur am 24. Juni essen darf.
+! Die ersten Johannisbeeren sind um den 24. Juni reif. Daher kommt der Name.
+=== ar
+titel: Johannistag: عيد منتصف الصيف في ألمانيا
+seo: Johannistag في 24 يونيو: معناه وعاداته في ألمانيا
+meta: ما هو Johannistag؟ نيران على الجبال وثمار تحمل اسم القديس يوحنا ونهاية موسم الهليون، ولماذا لا يطابق هذا اليوم موعد الانقلاب الصيفي.
+alt: رجل يطبخ عند بحيرة وقت الغروب وبجانبه نار مخيم وخيمة وسيارة تخييم
+---
+في أواخر يونيو يتأخر الغروب في ألمانيا حتى إن السماء تبقى مضيئة قرب العاشرة ليلًا. وفي هذه الأيام يقع {der Johannistag}، في 24 يونيو. ليس عطلة رسمية، لكنه ترك أثره في اللغة وفي عادات بعض المناطق.
+
+## من هو Johannes؟
+هو القديس يوحنا المعمدان، {Johannes der Täufer}، ويعرفه المسلمون باسم النبي يحيى عليه السلام. ويحيي المسيحيون في هذا اليوم ذكرى مولده. وبحسب إنجيل لوقا كان يكبر المسيح بنحو ستة أشهر، ولذلك وُضع يومه قبل عيد الميلاد بنصف سنة.
+
+أما أطول أيام السنة، {die Sommersonnenwende}، فيقع في ألمانيا عادة في 20 أو 21 يونيو. الموعدان متقاربان، ويربط كثيرون بينهما، لكنهما ليسا يومًا واحدًا.
+
+## نيران على الجبال
+أشهر العادات إشعال نار كبيرة تسمى {Johannisfeuer} أو {Sonnwendfeuer}. تراها خاصة في بافاريا ومنطقة الألب، في إحدى الأمسيات بين 21 و24 يونيو. يجتمع الناس حولها ويأكلون ويستمعون إلى الموسيقى. ولا يجوز لأي شخص أن يشعلها حيث يشاء، فلها قواعد محلية، وقد تُلغى عند الجفاف خوفًا من حرائق الغابات.
+
+وفي مدينة ماينتس مهرجان كبير اسمه {Johannisnacht}، يحتفي بيوهانس آخر هو يوهانس غوتنبرغ، رائد الطباعة في أوروبا.
+
+## اسم في الحديقة
+- {die Johannisbeere}: الكشمش، لأن أولى ثماره تنضج في هذا الوقت تقريبًا.
+- {das Johanniskraut}: نبتة القديس يوحنا، وتزهر في الفترة نفسها.
+- {das Johanniswürmchen}: اسم آخر للحشرة المضيئة {das Glühwürmchen} التي تُرى في ليالي يونيو الدافئة.
+
+وهو أيضًا اليوم الذي ينتهي فيه تقليديًا [موسم الهليون](tag:04-12)، ليستعيد النبات قوته للعام التالي.
+
+> في النمسا يسمى الكشمش {die Ribisel}. أما في ألمانيا فابحث في القائمة عن {Johannisbeeren}.
+
+## جمل لأمسية صيفية
+- {Es ist noch hell, obwohl es schon zehn Uhr ist.} ما زال الضوء باقيًا مع أن الساعة بلغت العاشرة.
+- {Ab jetzt werden die Tage wieder kürzer.} من الآن تبدأ الأيام تقصر من جديد.
+- {Sollen wir am See grillen?} ما رأيك أن نشوي عند البحيرة؟
+
+وللربيع ليلته الخاصة أيضًا، واقرأ عنها في مقال [Tanz in den Mai](tag:04-30).
+
+quiz: {Warum heißt die Johannisbeere so?}
+- [ ] {Weil ein Gärtner namens Johannes sie gezüchtet hat.}
+- [x] {Weil sie ungefähr um den Johannistag reif wird.}
+- [ ] {Weil man sie nur am 24. Juni essen darf.}
+! تنضج أولى ثمار الكشمش حول 24 يونيو، فأخذت اسمها من هذا اليوم، ولا علاقة للاسم ببستاني أو بمنع.

@@ -1,0 +1,142 @@
+tag: 07-07
+stufe: B1
+slug_de: straussenwirtschaft-im-weindorf
+links: b1, reading, vocabulary
+siehe: 03-07, 04-23, 01-19
+vokabeln:
+- die Straußenwirtschaft, -en | seasonal tavern run by a wine grower | مطعم موسمي يديره مزارع كروم
+- der Winzer, - / die Winzerin, -nen | wine grower | مزارع كروم
+- der Weinberg, -e | vineyard | كرم عنب
+- der Traubensaft, ¨-e | grape juice | عصير عنب
+- der Strauß, ¨-e | bunch (of flowers) | باقة
+- der Besen, - | broom | مكنسة
+- geöffnet | open | مفتوح
+- der Hof, ¨-e | farm, courtyard | مزرعة، فناء
+=== en
+titel: Wine villages and their Straußenwirtschaften
+seo: What is a Straußenwirtschaft? Wine villages in Germany
+meta: Why a bunch of twigs hangs over some farm gates, what a Straußenwirtschaft may serve and for how long, and how to order there with or without wine.
+alt: A waiter hands a coffee to a woman in a village square while two visitors read a map
+---
+You walk through a village between vineyards, and a broom with coloured ribbons hangs over a gate. Nobody has forgotten it there. It means: we are open, come in. Behind the gate is a {Straußenwirtschaft}, a tavern that a family of wine growers runs on its own farm for part of the year.
+
+## No ostriches here
+{Der Strauß} has two meanings: a bunch of flowers and an ostrich. This name comes from the first one. A bunch or wreath at the entrance traditionally showed that the house was open. The plural keeps the two apart: {die Sträuße} are flowers, {die Strauße} are birds.
+
+The name changes with the region. You will also read {Straußwirtschaft}, {Besenwirtschaft} or simply {Besen} in Württemberg, and {Heckenwirtschaft} or {Häckerwirtschaft} in Franconia.
+
+## Small by law
+The growers do not need a normal restaurant licence, but there are limits (as of 2026). Each state sets its own rules:
+
+- In Baden-Württemberg, Bavaria and Rhineland-Palatinate the tavern may open for up to four months a year, in no more than two periods.
+- Baden-Württemberg and Bavaria allow at most 40 seats.
+- The wine must come from the family's own production, and the food has to be simple.
+
+So opening times are short and different at every farm. Check them before you set off: {Haben Sie diese Woche geöffnet?}
+
+## At the table
+Expect bread, cheese, cold meat, perhaps soup or an onion tart. You often share a long table, so ask first: {Ist hier noch frei?}
+
+You do not have to drink wine. Many guests are driving, and others never drink alcohol. Ask what there is:
+
+- {Haben Sie auch Traubensaft?} Do you have grape juice too?
+- {Was haben Sie ohne Alkohol?} What do you have without alcohol?
+- {Ist in der Soße Wein?} Is there wine in the sauce?
+- {Gibt es etwas ohne Fleisch?} Is there anything without meat?
+
+Order as you would elsewhere, with {Ich hätte gern …} More sentences are in [ordering food in a restaurant](tag:01-19).
+
+> {Die Schorle} is juice or wine mixed with sparkling water. {Traubensaftschorle} is without alcohol, {Weinschorle} is not.
+
+## A walk before the meal
+Many wine villages lie along rivers such as the Moselle, the Rhine and the Main, and marked paths lead through the vineyards. The grapes belong to the grower, so look but do not pick. Where these rivers run is explained in [Germany's great rivers](tag:03-07).
+
+quiz: You would like something without alcohol. What do you order?
+- [ ] {eine Weinschorle}
+- [x] {eine Traubensaftschorle}
+- [ ] {einen trockenen Weißwein}
+! {Traubensaft} is grape juice, and mixed with sparkling water it is a {Traubensaftschorle}. {Weinschorle} contains wine.
+=== de
+titel: Was ist eine Straußenwirtschaft?
+seo: Straußenwirtschaft: Bedeutung, Regeln und Sätze
+meta: Ein Besen am Tor, ein Tisch im Hof und einfaches Essen: Lies, was eine Straußenwirtschaft ist und wie du dort mit oder ohne Wein bestellst.
+alt: Ein Kellner gibt einer Frau auf einem Dorfplatz einen Kaffee, zwei Gäste lesen eine Karte
+---
+Du gehst durch ein Dorf zwischen Weinbergen. Über einem Tor hängt ein Besen mit bunten Bändern. Das bedeutet: Wir haben geöffnet. Hinter dem Tor ist eine Straußenwirtschaft. Dort bewirtet eine Winzerfamilie auf ihrem eigenen Hof Gäste, aber nur für einen Teil des Jahres.
+
+## Woher kommt der Name?
+„Der Strauß“ hat zwei Bedeutungen: Blumen, die man zusammenbindet, oder ein großer Vogel. Hier geht es um die Blumen und Zweige. Früher zeigte ein Strauß am Eingang, dass das Haus offen war. Im Plural sieht man den Unterschied: die Sträuße (Blumen), die Strauße (Vögel).
+
+In Württemberg sagt man oft Besenwirtschaft, in Franken Heckenwirtschaft oder Häckerwirtschaft.
+
+## Die Regeln
+Die Winzer brauchen keine normale Erlaubnis für ein Restaurant. Dafür gibt es Grenzen (Stand 2026):
+
+- In Baden-Württemberg, Bayern und Rheinland-Pfalz sind höchstens vier Monate im Jahr erlaubt, verteilt auf höchstens zwei Zeiträume.
+- In Baden-Württemberg und Bayern darf es höchstens 40 Sitzplätze geben.
+- Der Wein kommt aus dem eigenen Betrieb, und das Essen ist einfach.
+
+Frag deshalb vor dem Besuch: „Haben Sie diese Woche geöffnet?“
+
+## Am Tisch
+Es gibt zum Beispiel Brot, Käse, Wurst oder Suppe. Oft sitzen mehrere Gruppen an einem langen Tisch. Frag also: „Ist hier noch frei?“
+
+Du musst keinen Wein trinken. Diese Fragen helfen dir:
+
+- Haben Sie auch Traubensaft?
+- Was haben Sie ohne Alkohol?
+- Ist in der Soße Wein?
+- Gibt es etwas ohne Fleisch?
+
+> Eine Schorle ist Saft oder Wein mit Mineralwasser. Die Traubensaftschorle ist ohne Alkohol, die Weinschorle nicht.
+
+Mehr Sätze zum Bestellen findest du im Text über [das Restaurant](tag:01-19). Viele Weindörfer liegen an Flüssen wie der Mosel oder dem Main. Lies dazu den Text über [deutsche Flüsse](tag:03-07).
+
+quiz: Du möchtest etwas ohne Alkohol. Was bestellst du?
+- [ ] eine Weinschorle
+- [x] eine Traubensaftschorle
+- [ ] einen trockenen Weißwein
+! Traubensaft ist Saft aus Trauben und hat keinen Alkohol. In einer Weinschorle ist Wein.
+=== ar
+titel: قرى الكروم في ألمانيا وما معنى Straußenwirtschaft
+seo: ما هي Straußenwirtschaft؟ قرى الكروم في ألمانيا
+meta: لماذا تُعلَّق مكنسة على باب المزرعة، وماذا يُقدَّم في هذا المطعم الموسمي وكم يُفتح في السنة، وكيف تطلب طعامًا وعصير عنب بلا كحول.
+alt: نادل يقدّم فنجان قهوة لامرأة في ساحة قرية وزائران ينظران في خريطة
+---
+تتمشى في قرية تحيط بها كروم العنب، فترى مكنسة مزينة بأشرطة ملونة معلقة فوق بوابة. لم ينسها أحد هناك، بل هي إعلان: المكان مفتوح. خلف البوابة {eine Straußenwirtschaft}، وهي مطعم بسيط تديره عائلة تزرع الكروم في مزرعتها جزءًا من السنة، وتقدّم فيه نبيذها مع أطعمة ريفية.
+
+## باقة لا نعامة
+لكلمة {der Strauß} معنيان: باقة الزهور والنعامة. والمقصود هنا الباقة، فقد كانت باقة أو إكليل عند المدخل علامة على أن المكان مفتوح. ويكشف الجمع الفرق: {die Sträuße} باقات، و{die Strauße} نعامات.
+
+ويتغير الاسم من منطقة إلى أخرى: {Besenwirtschaft} في فورتمبرغ، من {der Besen} أي المكنسة، و{Heckenwirtschaft} أو {Häckerwirtschaft} في فرانكونيا.
+
+## مكان صغير بحكم القانون
+لا تحتاج هذه المزارع إلى رخصة مطعم عادية، لكن لكل ولاية حدودها (حتى عام 2026):
+
+- في بادن-فورتمبرغ وبافاريا وراينلاند-بفالتس لا تزيد مدة الفتح على أربعة أشهر في السنة، موزعة على فترتين على الأكثر.
+- في بادن-فورتمبرغ وبافاريا لا يزيد عدد المقاعد على 40.
+- النبيذ من إنتاج العائلة نفسها، والطعام بسيط.
+
+لذلك اسأل قبل أن تذهب: {Haben Sie diese Woche geöffnet?} هل تفتحون هذا الأسبوع؟
+
+## إذا كنت لا تشرب الكحول
+يمكنك أن تزور المكان من أجل الطعام والجلسة في الفناء. تجد عادة الخبز والجبن واللحوم الباردة وربما الحساء. وهذه أسئلة مفيدة:
+
+- {Haben Sie auch Traubensaft?} هل لديكم عصير عنب؟
+- {Was haben Sie ohne Alkohol?} ماذا لديكم بلا كحول؟
+- {Ist in der Soße Wein?} هل في الصلصة نبيذ؟
+- {Ist das mit Schweinefleisch?} هل فيه لحم خنزير؟
+- {Gibt es etwas ohne Fleisch?} هل يوجد شيء بلا لحم؟
+
+> {Die Schorle} شراب يُمزج بالماء الغازي. انتبه إلى الجزء الأول من الكلمة: {Traubensaftschorle} من عصير العنب بلا كحول، و{Weinschorle} فيها نبيذ.
+
+وكثيرًا ما يتشارك الضيوف طاولة طويلة، فاسأل قبل الجلوس: {Ist hier noch frei?} هل هذا المكان شاغر؟ ولمزيد من الجمل راجع [طلب الطعام في المطعم](tag:01-19).
+
+## نزهة بين الكروم
+يقع كثير من هذه القرى على أنهار مثل الموزل والراين والماين، وتمر بين الكروم دروب للمشي. العنب ملك للمزارع، فلا تقطفه. وللمزيد عن هذه الأنهار اقرأ [أنهار ألمانيا الكبرى](tag:03-07).
+
+quiz: تريد شرابًا بلا كحول. ماذا تطلب؟
+- [ ] {eine Weinschorle}
+- [x] {eine Traubensaftschorle}
+- [ ] {einen trockenen Weißwein}
+! {Traubensaft} عصير عنب، ومع الماء الغازي يصبح {Traubensaftschorle}. أما {Weinschorle} ففيها نبيذ.

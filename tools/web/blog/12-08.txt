@@ -1,0 +1,158 @@
+tag: 12-08
+stufe: B1
+slug_de: weihnachtsfeier-in-der-firma
+links: work, speaking, b1
+siehe: 02-23, 09-16, 12-17
+vokabeln:
+- die Weihnachtsfeier, -n | Christmas party | حفلة عيد الميلاد
+- die Einladung, -en | invitation | دعوة
+- sich bedanken, bedankt sich, hat sich bedankt | to say thank you | يشكر
+- anbieten, bietet an, hat angeboten | to offer | يعرض، يقدّم
+- anstoßen, stößt an, hat angestoßen | to clink glasses | يقرع الكأس بالكأس
+- sich duzen, duzt sich, hat sich geduzt | to call each other du | يتخاطبان بصيغة du
+- die Absage, -n | saying no to an invitation | اعتذار عن دعوة
+=== en
+titel: At the company Christmas party: what to say in German
+seo: German office Christmas party: phrases and small talk
+meta: Accept the invitation, find a topic, turn down a glass of wine politely and thank the organisers: German phrases for the Christmas party at work.
+alt: Four people congratulate a woman in an office, with a cake, a card, a present and a certificate
+---
+The hardest minute of a {Weihnachtsfeier} is often the first one: a glass in your hand, forty people in the room, and nobody from your own team in sight. Three or four prepared sentences are enough to get past it.
+
+## Before the evening
+Every company does it differently: a dinner, bowling, or cake in the kitchen at three o'clock. So ask a colleague:
+
+- {Was zieht man da an?} What do people wear?
+- {Bringt man etwas mit?} Do you bring anything?
+- {Danke für die Einladung, ich komme gern.}
+- {Ich kann leider nicht kommen, wünsche euch aber viel Spaß!}
+
+You do not have to celebrate Christmas yourself to enjoy an evening with colleagues. If you do not want to go, a short, friendly no is enough. For questions about working hours or pay, ask your manager or the works council, {den Betriebsrat}, if there is one.
+
+## Topics that travel well
+Ask about something you both know, then leave work behind:
+
+- {Wie lange sind Sie schon dabei?} How long have you been with the company?
+- {Haben Sie über die Feiertage etwas vor?}
+- {Hast du das Essen schon probiert?}
+
+Keep complaints about the boss, salaries and gossip for another day, or for never. More openers are in [small talk phrases](tag:01-02).
+
+## When a glass is offered
+You can say no to alcohol without giving a reason. A thank-you and an alternative keep it light:
+
+| Situation | You say |
+| Someone offers wine | {Nein danke, ich bleibe beim Wasser.} |
+| You want something else | {Ich nehme gern einen Saft.} |
+| They ask again | {Wirklich nicht, danke. Aber ich stoße gern mit an!} |
+
+You can clink glasses with juice, too.
+
+## Du on Friday, Sie on Monday?
+Parties are a popular moment for the offer {Wollen wir uns duzen?} Who usually makes it is explained in [du or Sie](tag:02-23). If you are not sure on Monday whether it still counts, ask: {Bleiben wir beim Du?}
+
+Before you leave, find the people who did the work: {Vielen Dank fürs Organisieren, es war ein schöner Abend.} The next day one line is plenty: {Danke noch mal für gestern!}
+
+> You may leave early. {Ich mache mich langsam auf den Weg. Schönen Abend noch!} is friendly and needs no excuse.
+
+quiz: A colleague offers you wine, but you would rather go on drinking water. What do you say?
+- [ ] {Nein danke, ich bleibe im Wasser.}
+- [x] {Nein danke, ich bleibe beim Wasser.}
+- [ ] {Nein danke, ich bleibe am Wasser.}
+! {Bei etwas bleiben} means to stick with something. {Im Wasser} means you are swimming, and {am Wasser} means you are standing on the shore.
+=== de
+titel: Weihnachtsfeier in der Firma: Was sage ich?
+seo: Weihnachtsfeier in der Firma: Sätze und Small Talk
+meta: Zusagen, ins Gespräch kommen, ein Glas Wein höflich ablehnen und danke sagen: nützliche Sätze für die Weihnachtsfeier mit Kolleginnen und Kollegen.
+alt: Vier Personen gratulieren einer Frau im Büro, mit Torte, Karte, Geschenk und Urkunde
+---
+Du kommst in den Raum, und niemand aus deinem Team ist da. Das passiert auf vielen Weihnachtsfeiern. Mit ein paar vorbereiteten Sätzen findest du trotzdem schnell ein Gespräch.
+
+## Vor der Feier
+Manche Firmen laden zum Essen ein, andere treffen sich nachmittags bei Kaffee und Kuchen. Frag deshalb vorher nach:
+
+- Was zieht man da an?
+- Bringt man etwas mit?
+- Danke für die Einladung, ich komme gern.
+- Ich kann leider nicht kommen, wünsche euch aber viel Spaß!
+
+Du musst Weihnachten nicht selbst feiern, um einen netten Abend zu haben. Und wenn du nicht hingehen möchtest, reicht eine kurze, freundliche Absage.
+
+## Gute Themen
+Fang mit etwas an, das ihr beide kennt. Danach könnt ihr über andere Dinge sprechen:
+
+- Wie lange sind Sie schon dabei?
+- Haben Sie über die Feiertage etwas vor?
+- Hast du das Essen schon probiert?
+
+Über Gehalt und Ärger mit dem Chef sprichst du besser an einem anderen Tag. Weitere Ideen findest du bei den [Sätzen für Small Talk](tag:01-02).
+
+## Nein zum Alkohol
+Du brauchst keinen Grund zu nennen. Sag danke und nimm etwas anderes:
+
+| Situation | Du sagst |
+| Jemand bietet dir Wein an. | Nein danke, ich bleibe beim Wasser. |
+| Du möchtest etwas anderes. | Ich nehme gern einen Saft. |
+| Die Person fragt noch einmal. | Wirklich nicht, danke. Aber ich stoße gern mit an! |
+
+## Das Du und der Abschied
+Auf Feiern hört man oft: „Wollen wir uns duzen?“ Bist du am Montag unsicher, ob das noch gilt? Dann frag: „Bleiben wir beim Du?“ Mehr dazu steht im Text über [du oder Sie](tag:02-23).
+
+Bedank dich am Ende bei den Leuten, die alles vorbereitet haben: „Vielen Dank fürs Organisieren, es war ein schöner Abend.“
+
+> Du darfst früh gehen. Sag einfach: „Ich mache mich langsam auf den Weg. Schönen Abend noch!“
+
+quiz: Ein Kollege bietet dir Wein an, aber du möchtest weiter Wasser trinken. Was sagst du?
+- [ ] Nein danke, ich bleibe im Wasser.
+- [x] Nein danke, ich bleibe beim Wasser.
+- [ ] Nein danke, ich bleibe am Wasser.
+! „Bei etwas bleiben“ heißt: nicht wechseln. „Im Wasser“ ist man beim Schwimmen, und „am Wasser“ steht man am Ufer.
+=== ar
+titel: حفلة عيد الميلاد في الشركة: ماذا تقول بالألمانية؟
+seo: حفلة عيد الميلاد في العمل بالألمانية: جمل مفيدة
+meta: كيف تقبل الدعوة أو تعتذر، وتبدأ حديثًا مع زملائك، وترفض الكحول بلطف، وتشكر المنظمين؟ جمل ألمانية جاهزة لحفلة العمل في ديسمبر.
+alt: أربعة أشخاص يهنئون امرأة في مكتب، ومعهم كعكة وبطاقة وهدية وشهادة
+---
+تصل في ديسمبر رسالة من الإدارة عنوانها {Einladung zur Weihnachtsfeier}. قد يخطر لك سؤالان: هل تناسبني وأنا لا أحتفل بعيد الميلاد؟ وماذا أفعل إذا قدّموا لي النبيذ؟ في شركات كثيرة تكون الحفلة عشاءً مع الزملاء قبل كل شيء، ولكل سؤال جملة قصيرة تكفي.
+
+## قبل الحفلة
+تختلف الحفلات من شركة إلى أخرى: عشاء في مطعم، أو قهوة وكعك بعد الظهر. اسأل زميلًا تثق به:
+
+- {Was zieht man da an?} ماذا يلبس الناس عادة؟
+- {Bringt man etwas mit?} هل نُحضر معنا شيئًا؟
+- {Danke für die Einladung, ich komme gern.} شكرًا على الدعوة، يسرّني أن آتي.
+- {Ich kann leider nicht kommen, wünsche euch aber viel Spaß!} للأسف لا أستطيع الحضور، أتمنى لكم وقتًا ممتعًا!
+
+وإن لم ترغب في الذهاب فاعتذار قصير ولطيف يكفي.
+
+## بماذا تبدأ الحديث؟
+ابدأ بشيء يعرفه كلاكما ثم ابتعد عن العمل:
+
+- {Wie lange sind Sie schon dabei?} منذ متى تعمل هنا؟
+- {Haben Sie über die Feiertage etwas vor?} هل لديك خطط لأيام العطلة؟
+- {Hast du das Essen schon probiert?} هل ذقت الطعام؟
+
+واترك الحديث عن الرواتب والشكوى من المدير ليوم آخر. وستجد بدايات أخرى في [جمل الأحاديث القصيرة](tag:01-02).
+
+## حين يُعرض عليك الكحول
+لست مضطرًا إلى ذكر السبب. اشكر واطلب شيئًا آخر:
+
+| الموقف | ما تقوله |
+| يعرض أحدهم نبيذًا | {Nein danke, ich bleibe beim Wasser.} |
+| تريد شرابًا آخر | {Ich nehme gern einen Saft.} |
+| يسألك مرة ثانية | {Wirklich nicht, danke. Aber ich stoße gern mit an!} |
+
+{anstoßen} تعني قرع الكؤوس، ويمكنك أن تشارك بكأس عصير. وللسؤال عن الطعام قل: {Ist da Schweinefleisch drin?}
+
+## بين du وSie
+كثيرًا ما تسمع في الحفلات عرضًا مثل {Wollen wir uns duzen?} أي: هل نتخاطب بصيغة {du}؟ وإن لم تكن متأكدًا في يوم العمل التالي فاسأل: {Bleiben wir beim Du?} ومن يبدأ بهذا العرض؟ الجواب في مقال [du أم Sie](tag:02-23).
+
+وقبل أن تنصرف اشكر من نظّم الحفلة: {Vielen Dank fürs Organisieren, es war ein schöner Abend.}
+
+> يمكنك الانصراف مبكرًا من دون أعذار: {Ich mache mich langsam auf den Weg. Schönen Abend noch!}
+
+quiz: يعرض عليك زميل نبيذًا، لكنك تفضّل الاستمرار في شرب الماء. ماذا تقول؟
+- [ ] {Nein danke, ich bleibe im Wasser.}
+- [x] {Nein danke, ich bleibe beim Wasser.}
+- [ ] {Nein danke, ich bleibe am Wasser.}
+! {bei etwas bleiben} تعني الاستمرار على الشيء نفسه. أما {im Wasser} فتعني أنك داخل الماء، و{am Wasser} أنك على الشاطئ.

@@ -1,0 +1,212 @@
+links: a2, b2, exams, oesd
+=== en
+titel: German B1 course: say what you think and why
+seo: German B1 course online: grammar and exercises
+meta: What you need for German B1: connectors, Konjunktiv II and passive with examples, twelve lesson topics, a forum text and a six-week plan.
+alt: Friends hug at a café table
+---
+At B1 you stop collecting phrases and start building arguments. You can say what you think, give a reason, admit a problem and suggest a solution. That skill helps you in everyday life, at work and in the exam.
+
+## A toolbox of connectors
+
+If you learn only one table at B1, take this one. Each word tells the reader how two ideas belong together.
+
+| You want to show | Use | Example |
+| a contrast | {obwohl} | {Obwohl es regnet, fahre ich mit dem Rad.} |
+| a reason (with a noun) | {wegen} | {Wegen des Streiks fahren heute keine Züge.} |
+| a purpose | {um … zu} | {Ich spare, um den Führerschein zu machen.} |
+| a result | {sodass} | {Der Bus kam zu spät, sodass ich den Anfang verpasst habe.} |
+| a proportion | {je … desto} | {Je mehr ich lese, desto schneller verstehe ich neue Wörter.} |
+
+Use {um … zu} when both parts have the same subject. With two different subjects you need {damit}: {Ich spreche langsam, damit alle mich verstehen.}
+
+quiz: Which word fits? {Ich gebe dir meine Nummer, … du mich anrufen kannst.}
+- [ ] {um}
+- [x] {damit}
+- [ ] {obwohl}
+! The subjects are different ({ich} and {du}), so {um … zu} is impossible. {Damit} shows the purpose.
+
+## Three verb forms that lift your German
+
+**{Konjunktiv II} for wishes and imagined situations:** {Wenn ich mehr Zeit hätte, würde ich im Tierheim helfen.} It also makes requests polite: {Könnten Sie das bitte wiederholen?}
+
+**Passive when the action matters more than the person:** {Die Brücke wird gerade repariert.} You build it with {werden} and a participle.
+
+**{Lassen} when someone else does the work:** {Ich lasse mein Fahrrad reparieren.} The shop repairs it, you pay.
+
+quiz: You take your car to a garage. What do you say?
+- [ ] {Ich repariere mein Auto.}
+- [x] {Ich lasse mein Auto reparieren.}
+- [ ] {Ich lasse mein Auto zu reparieren.}
+! {Lassen} plus infinitive means that someone else does it for you. There is no {zu} after {lassen}.
+
+## The twelve lessons by theme
+
+- **On the move:** {Mobilität und Verkehr} · {Pendeln zwischen zwei Ländern} · {Auswandern und Zurückkommen}
+- **People:** {Beziehungen und Kontakte} · {Kulturen und Missverständnisse} · {Ehrenamt und Freiwilligenarbeit}
+- **Study and work:** {Studieren in Deutschland} · {Der erste Tag im neuen Job}
+- **Society and culture:** {Kultur und Freizeit in der Großstadt} · {Berlin und seine Geschichte} · {Politik und Mitbestimmung} · {Die deutsche Sprache und ich}
+
+Their grammar includes the {Plusquamperfekt}, the {Futur I} and word formation.
+
+## What a B1 opinion looks like
+
+{Meiner Meinung nach sollte der Nahverkehr in der Innenstadt kostenlos sein. Viele Menschen würden dann ihr Auto zu Hause lassen. Allerdings muss jemand die Busse und Bahnen bezahlen. Deshalb finde ich ein günstiges Monatsticket realistischer.}
+
+Four sentences do four jobs: opinion, advantage, objection, conclusion. Try the same pattern with mobile phones at school or working from home.
+
+## Six weeks with a rhythm
+
+1. **Weeks 1 and 2:** Two lessons a week. Write one opinion text every weekend.
+2. **Weeks 3 and 4:** Same pace. Record yourself for two minutes on each topic and listen for verb position.
+3. **Weeks 5 and 6:** Finish the lessons and repeat those with weak test results.
+
+This pace suits people who can study most days. With a full-time job, one lesson a week is a sensible target.
+
+## Exams, free part and next step
+
+All B1 lessons are premium. Premium also has three practice sets each in the format of Goethe-Zertifikat B1, telc Deutsch B1 and [ÖSD Zertifikat B1](page:oesd). The [exam overview](page:exams) explains how they differ.
+
+faq: Is B1 enough for German citizenship?
+As of 2026, B1 is the usual language requirement for naturalisation in Germany. Ask your local office which certificates it accepts.
+
+faq: How do I know that I am ready for B2?
+Write 80 words with an opinion and an objection, without a dictionary. If the text is clear and the verbs are in the right place, look at [B2](page:b2).
+=== de
+titel: Deutsch B1: Meinungen begründen und länger erzählen
+seo: Deutsch B1 Kurs: Grammatik, Themen und Übungen
+meta: Konnektoren, Konjunktiv II und Passiv für B1 mit klaren Beispielen, dazu zwölf Themen, ein Mustertext zur Meinung und ein Sechs-Wochen-Plan.
+alt: Freunde umarmen sich an einem Cafétisch
+---
+Auf B1 sagst du nicht mehr nur, was passiert. Du erklärst auch, warum du etwas gut oder schlecht findest. Das hilft dir im Alltag, bei der Arbeit und in der Prüfung.
+
+## Konnektoren: dein Werkzeug
+
+| Du zeigst | Wort | Beispiel |
+| einen Gegensatz | obwohl | Obwohl es regnet, fahre ich mit dem Rad. |
+| einen Grund | wegen | Wegen des Streiks fahren heute keine Züge. |
+| ein Ziel | um … zu | Ich spare, um den Führerschein zu machen. |
+| eine Folge | sodass | Der Bus kam zu spät, sodass ich den Anfang verpasst habe. |
+| ein Verhältnis | je … desto | Je mehr ich lese, desto schneller verstehe ich neue Wörter. |
+
+„Um … zu“ geht nur, wenn das Subjekt gleich ist. Bei zwei Subjekten nimmst du „damit“: Ich spreche langsam, damit alle mich verstehen.
+
+quiz: Was passt? Ich gebe dir meine Nummer, … du mich anrufen kannst.
+- [ ] um
+- [x] damit
+- [ ] obwohl
+! Die Subjekte sind verschieden (ich und du). Deshalb passt nur „damit“.
+
+## Drei wichtige Verbformen
+
+**Konjunktiv II:** Wenn ich mehr Zeit hätte, würde ich im Tierheim helfen. Er macht auch Bitten höflich: Könnten Sie das bitte wiederholen?
+
+**Passiv:** Die Brücke wird gerade repariert. Wichtig ist die Handlung, nicht die Person.
+
+**Lassen:** Ich lasse mein Fahrrad reparieren. Eine andere Person macht die Arbeit für mich.
+
+quiz: Du bringst dein Auto in die Werkstatt. Was sagst du?
+- [ ] Ich repariere mein Auto.
+- [x] Ich lasse mein Auto reparieren.
+- [ ] Ich lasse mein Auto zu reparieren.
+! „Lassen“ und Infinitiv: Eine andere Person macht es. Nach „lassen“ steht kein „zu“.
+
+## Die zwölf Lektionen nach Themen
+
+- **Unterwegs:** Mobilität und Verkehr · Pendeln zwischen zwei Ländern · Auswandern und Zurückkommen
+- **Menschen:** Beziehungen und Kontakte · Kulturen und Missverständnisse · Ehrenamt und Freiwilligenarbeit
+- **Studium und Beruf:** Studieren in Deutschland · Der erste Tag im neuen Job
+- **Gesellschaft und Kultur:** Kultur und Freizeit in der Großstadt · Berlin und seine Geschichte · Politik und Mitbestimmung · Die deutsche Sprache und ich
+
+## So klingt eine Meinung auf B1
+
+Meiner Meinung nach sollte der Nahverkehr in der Innenstadt kostenlos sein. Viele Menschen würden dann ihr Auto zu Hause lassen. Allerdings muss jemand die Busse und Bahnen bezahlen. Deshalb finde ich ein günstiges Monatsticket realistischer.
+
+Der Text hat vier Schritte: Meinung, Vorteil, Einwand und Schluss. Schreib genauso über Handys in der Schule.
+
+## Ein Plan für sechs Wochen
+
+1. **Woche 1 und 2:** Mach zwei Lektionen pro Woche und schreib am Wochenende eine Meinung.
+2. **Woche 3 und 4:** Sprich zu jedem Thema zwei Minuten und nimm dich auf.
+3. **Woche 5 und 6:** Beende die Lektionen und wiederhole schwache Tests.
+
+Arbeitest du Vollzeit? Dann ist eine Lektion pro Woche realistischer.
+
+## Prüfung und nächster Schritt
+
+Alle B1-Lektionen sind Premium. Dazu gehören auch je drei Übungsprüfungen im Format von Goethe B1, telc B1 und [ÖSD B1](page:oesd). Die Unterschiede zeigt die [Prüfungsübersicht](page:exams).
+
+faq: Reicht B1 für die Einbürgerung in Deutschland?
+Stand 2026 wird für die Einbürgerung in der Regel B1 verlangt. Frag bei deiner Behörde, welche Zertifikate sie akzeptiert.
+
+faq: Wann bin ich bereit für B2?
+Schreib 80 Wörter mit Meinung und Einwand, ohne Wörterbuch. Ist der Text klar? Dann schau dir [B2](page:b2) an.
+=== ar
+titel: دورة ألماني B1: عبّر عن رأيك وعلّله
+seo: دورة ألماني B1: القواعد والموضوعات والتمارين
+meta: أدوات الربط وKonjunktiv II والمبني للمجهول في مستوى B1 بأمثلة واضحة، مع موضوعات الدروس الاثني عشر ونص رأي نموذجي وخطة لستة أسابيع.
+alt: أصدقاء يتعانقون عند طاولة مقهى
+---
+مستوى B1 هو مستوى الرأي والسبب. لم تعد تكتفي بوصف ما حدث، فأنت تقول رأيك وتعلله وتذكر اعتراضًا ثم تقترح حلًا. وهذا ما تحتاجه في الحياة اليومية والعمل والامتحان معًا.
+
+## أدوات الربط: أهم جدول في المستوى
+
+| ما تريد التعبير عنه | الأداة | مثال |
+| التناقض (رغم أن) | {obwohl} | {Obwohl es regnet, fahre ich mit dem Rad.} |
+| السبب مع اسم (بسبب) | {wegen} | {Wegen des Streiks fahren heute keine Züge.} |
+| الغاية (لكي) | {um … zu} | {Ich spare, um den Führerschein zu machen.} |
+| النتيجة (بحيث) | {sodass} | {Der Bus kam zu spät, sodass ich den Anfang verpasst habe.} |
+| التناسب (كلما) | {je … desto} | {Je mehr ich lese, desto schneller verstehe ich neue Wörter.} |
+
+استخدم {um … zu} إذا كان الفاعل واحدًا في الجزأين. وإذا اختلف الفاعل فاستخدم {damit}: {Ich spreche langsam, damit alle mich verstehen.} في العربية تؤدي «لكي» الوظيفتين، ولهذا يكثر الخطأ هنا.
+
+quiz: ما الكلمة المناسبة؟ {Ich gebe dir meine Nummer, … du mich anrufen kannst.}
+- [ ] {um}
+- [x] {damit}
+- [ ] {obwohl}
+! الفاعل مختلف: {ich} ثم {du}. لذلك لا تصح {um … zu}، وتعبر {damit} عن الغاية.
+
+## ثلاث صيغ ترفع مستوى كلامك
+
+**{Konjunktiv II} للتمني والافتراض:** {Wenn ich mehr Zeit hätte, würde ich im Tierheim helfen.} وهي أيضًا صيغة الطلب المهذب: {Könnten Sie das bitte wiederholen?}
+
+**المبني للمجهول حين يهمنا الحدث أكثر من فاعله:** {Die Brücke wird gerade repariert.} ويتكون من {werden} واسم المفعول.
+
+**{lassen} حين يقوم شخص آخر بالعمل:** {Ich lasse mein Fahrrad reparieren.} أي إن المحل يصلح الدراجة لي.
+
+quiz: أخذت سيارتك إلى الورشة. ماذا تقول؟
+- [ ] {Ich repariere mein Auto.}
+- [x] {Ich lasse mein Auto reparieren.}
+- [ ] {Ich lasse mein Auto zu reparieren.}
+! {lassen} مع المصدر تعني أن غيرك ينجز العمل لك، ولا تأتي {zu} بعدها.
+
+## الدروس الاثنا عشر بحسب الموضوع
+
+- **التنقل والهجرة:** {Mobilität und Verkehr} · {Pendeln zwischen zwei Ländern} · {Auswandern und Zurückkommen}
+- **الناس والعلاقات:** {Beziehungen und Kontakte} · {Kulturen und Missverständnisse} · {Ehrenamt und Freiwilligenarbeit}
+- **الدراسة والعمل:** {Studieren in Deutschland} · {Der erste Tag im neuen Job}
+- **المجتمع والثقافة:** {Kultur und Freizeit in der Großstadt} · {Berlin und seine Geschichte} · {Politik und Mitbestimmung} · {Die deutsche Sprache und ich}
+
+## كيف يبدو الرأي بمستوى B1؟
+
+{Meiner Meinung nach sollte der Nahverkehr in der Innenstadt kostenlos sein. Viele Menschen würden dann ihr Auto zu Hause lassen. Allerdings muss jemand die Busse und Bahnen bezahlen. Deshalb finde ich ein günstiges Monatsticket realistischer.}
+
+لكل جملة وظيفة: رأي، ثم فائدة، ثم اعتراض، ثم خلاصة. اكتب بالطريقة نفسها عن الهاتف في المدرسة أو العمل من المنزل.
+
+## خطة لستة أسابيع
+
+1. **الأسبوعان 1 و2:** درسان في الأسبوع ونص رأي في نهايته.
+2. **الأسبوعان 3 و4:** الوتيرة نفسها، مع تسجيل صوتك دقيقتين عن كل موضوع.
+3. **الأسبوعان 5 و6:** أكمل الدروس وراجع ما كانت نتيجة اختباره ضعيفة.
+
+تناسب هذه الوتيرة من يدرس معظم أيام الأسبوع. وإن كنت تعمل بدوام كامل فدرس واحد أسبوعيًا هدف معقول.
+
+## الامتحان والخطوة التالية
+
+دروس B1 كلها ضمن الاشتراك المميز، ومعها ثلاثة نماذج تدريبية لكل من غوته B1 و{telc} B1 و[ÖSD B1](page:oesd). وتشرح [صفحة الامتحانات](page:exams) الفروق بينها.
+
+faq: هل يكفي B1 للحصول على الجنسية الألمانية؟
+حتى عام 2026 يُشترط للتجنس في ألمانيا مستوى B1 عادةً. اسأل الدائرة المختصة في مدينتك عن الشهادات التي تقبلها.
+
+faq: متى أكون جاهزًا لمستوى B2؟
+اكتب 80 كلمة فيها رأي واعتراض من دون قاموس. إن كان النص واضحًا والأفعال في مواقعها فألق نظرة على [B2](page:b2).

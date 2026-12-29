@@ -1,0 +1,162 @@
+tag: 06-02
+stufe: A2
+slug_de: paket-verschicken-bei-der-post
+links: a2, speaking, vocabulary
+siehe: 03-31, 01-08, 02-18
+vokabeln:
+- das Paket, -e | parcel | طرد
+- das Päckchen, - | small packet | طرد صغير
+- der Absender, - | sender | المرسل
+- der Empfänger, - | recipient | المستلم
+- verschicken, verschickt, hat verschickt | to send, to post | يرسل
+- die Sendungsnummer, -n | tracking number | رقم تتبع الشحنة
+- die Briefmarke, -n | stamp | طابع بريدي
+- abholen, holt ab, hat abgeholt | to collect, to pick up | يستلم، يأتي لأخذ الشيء
+=== en
+titel: Sending a parcel in German: what to say at the post office
+seo: At the post office in German: sending a parcel
+meta: Päckchen or Paket, Absender or Empfänger? German sentences for posting a parcel, understanding the clerk, customs forms and collecting a delivery.
+alt: A courier hands over a parcel at a door while three friends compare headphones
+---
+{Guten Tag, ich möchte dieses Paket nach Leipzig schicken.} That one sentence opens the conversation at any post counter. The clerk then asks two or three questions, and they are nearly always the same ones.
+
+Many branches of {die Post} are a counter inside a supermarket, a kiosk or a stationery shop. Look for the yellow sign. Letters and parcels can also be sent with other companies, but the words stay the same.
+
+## Päckchen or Paket?
+This is the question that surprises newcomers. {Das Päckchen} is the little form of {das Paket}, yet at the counter they are two different products.
+
+| | {Päckchen} | {Paket} |
+| Weight (DHL, within Germany, from January 2027) | up to 1 kg | up to 31.5 kg |
+| Tracking number | yes, new in 2027 | yes |
+| Liability if it is lost | up to 20 euros | up to 500 euros |
+
+Until the end of 2026 a {Päckchen} could weigh 2 kg but had no tracking number. If the contents are worth more than 20 euros, ask for a {Paket}. Prices and sizes change, so check them on the company's website.
+
+## The conversation
+- {Möchten Sie das als Päckchen oder als Paket verschicken?}
+- {Als Paket, bitte. Der Inhalt ist wertvoll.} As a parcel, please. The contents are valuable.
+- {Was ist drin?} What is inside?
+- {Eine Kamera und Kleidung.}
+- {Wie lange dauert das ungefähr?} About how long does it take?
+- {Meistens ein bis zwei Tage. Hier ist Ihr Beleg.}
+
+Keep {der Beleg}, the receipt. The tracking number is on it. If numbers at the till are too quick for you, practise with [German prices](tag:01-08).
+
+## Two names on the label
+{Der Absender} is you, the person who sends. {Der Empfänger} is the person who receives. The street comes before the house number, and the postcode before the town: {Gartenstraße 12, 04109 Leipzig}.
+
+For a country outside the EU you also need a customs declaration, {die Zollinhaltserklärung}. In it you state what is in the parcel and what it is worth. Within the EU this form is normally not necessary.
+
+## When a parcel is waiting for you
+Nobody was at home, and there is a card in your letterbox: {Ihre Sendung liegt in der Filiale.} Take the card and your passport or identity card with you.
+
+- {Ich möchte ein Paket abholen.}
+- {Haben Sie die Benachrichtigung und einen Ausweis dabei?}
+
+Perhaps the parcel is next door. Then you ring the bell and say: {Hallo, haben Sie vielleicht ein Paket für mich angenommen?} It is also a good start for [a chat with your neighbours](tag:04-19).
+
+> For letters you only need one line: {Eine Briefmarke für diesen Brief, bitte.}
+
+quiz: You are sending a present and want to follow its journey online. What do you say?
+- [ ] {Ich möchte ein Paket abholen.}
+- [x] {Ich brauche bitte eine Sendungsnummer.}
+- [ ] {Eine Briefmarke für diesen Brief, bitte.}
+! With the {Sendungsnummer} you can track the parcel. {Abholen} means to collect something that is already waiting for you.
+=== de
+titel: Bei der Post: Ein Paket verschicken
+seo: Paket verschicken: Wörter und Sätze für die Post
+meta: Päckchen oder Paket? Wer ist der Absender? Einfache Sätze für die Postfiliale: ein Paket verschicken, Fragen verstehen und ein Paket abholen.
+alt: Ein Bote übergibt ein Paket an der Tür, drei Freunde vergleichen Kopfhörer
+---
+„Guten Tag, ich möchte dieses Paket nach Leipzig schicken.“ So beginnst du am Schalter. Viele Postfilialen sind heute in einem Supermarkt oder in einem Kiosk. Achte auf das gelbe Schild.
+
+## Päckchen oder Paket?
+Ein Päckchen ist klein und leicht. Aber es gibt noch einen Unterschied: Geht ein Paket verloren, zahlt DHL mehr Geld.
+
+| | Päckchen | Paket |
+| Gewicht (DHL, in Deutschland, ab Januar 2027) | bis 1 kg | bis 31,5 kg |
+| Sendungsnummer | ja, neu seit 2027 | ja |
+| Haftung bei Verlust | bis 20 Euro | bis 500 Euro |
+
+Ist der Inhalt mehr als 20 Euro wert? Dann nimm lieber ein Paket. Die aktuellen Preise findest du im Internet.
+
+## Das Gespräch
+- Möchten Sie das als Päckchen oder als Paket verschicken?
+- Als Paket, bitte. Der Inhalt ist wertvoll.
+- Was ist drin?
+- Eine Kamera und Kleidung.
+- Wie lange dauert das ungefähr?
+- Meistens ein bis zwei Tage. Hier ist Ihr Beleg.
+
+Wirf den Beleg nicht weg. Dort steht die Sendungsnummer.
+
+## Die Adresse
+Du schickst das Paket: Du bist der Absender. Eine andere Person bekommt es: Sie ist der Empfänger. Zuerst kommt die Straße, dann die Hausnummer. Danach kommen Postleitzahl und Ort: Gartenstraße 12, 04109 Leipzig.
+
+Schickst du ein Paket in ein Land außerhalb der EU? Dann brauchst du auch eine Zollinhaltserklärung. Dort schreibst du: Was ist im Paket, und wie viel ist es wert?
+
+## Ein Paket abholen
+Du warst nicht zu Hause, und im Briefkasten liegt eine Karte. Dein Paket ist in der Filiale. Nimm die Karte und deinen Ausweis mit.
+
+- Ich möchte ein Paket abholen.
+- Haben Sie die Benachrichtigung und einen Ausweis dabei?
+
+Vielleicht ist dein Paket auch nebenan. Frag [deine Nachbarn](tag:04-19): „Haben Sie vielleicht ein Paket für mich angenommen?“
+
+> Für einen Brief sagst du: „Eine Briefmarke für diesen Brief, bitte.“
+
+quiz: Du verschickst ein Geschenk. Du möchtest online sehen, wo es ist. Was sagst du?
+- [ ] Ich möchte ein Paket abholen.
+- [x] Ich brauche bitte eine Sendungsnummer.
+- [ ] Eine Briefmarke für diesen Brief, bitte.
+! Mit der Sendungsnummer kannst du das Paket online verfolgen. „Abholen“ sagst du, wenn ein Paket schon auf dich wartet.
+=== ar
+titel: كيف ترسل طردًا بالألمانية؟ جمل لمكتب البريد
+seo: في مكتب البريد بالألمانية: إرسال طرد واستلامه
+meta: ما الفرق بين Päckchen وPaket؟ ومن هو Absender؟ جمل ألمانية جاهزة لإرسال طرد من مكتب البريد وملء بيانات الجمارك واستلام طرد ينتظرك.
+alt: ساعٍ يسلّم طردًا عند باب بينما يقارن ثلاثة أصدقاء بين سماعات رأس
+---
+{Guten Tag, ich möchte dieses Paket nach Leipzig schicken.} مرحبًا، أود إرسال هذا الطرد إلى لايبزيغ. قل هذه الجملة عند الشباك، وستسمع بعدها سؤالين أو ثلاثة تتكرر كل مرة.
+
+لا تبحث دائمًا عن مبنى كبير: كثير من فروع البريد {die Post} مجرد شباك داخل سوبرماركت أو كشك. ابحث عن اللافتة الصفراء.
+
+## {Päckchen} أم {Paket}؟
+{Das Päckchen} تصغير {das Paket}، كما تقول العربية «كُتيّب» من «كتاب». لكنهما عند الشباك خدمتان مختلفتان:
+
+| | {Päckchen} | {Paket} |
+| الوزن (DHL داخل ألمانيا، ابتداءً من يناير 2027) | حتى 1 كغ | حتى 31.5 كغ |
+| رقم التتبع | نعم، جديد في 2027 | نعم |
+| تعويض عند الضياع | حتى 20 يورو | حتى 500 يورو |
+
+حتى نهاية 2026 كان وزن {Päckchen} يصل إلى 2 كغ لكن بلا رقم تتبع. وإذا كانت قيمة المحتوى أكثر من 20 يورو فاطلب {Paket}. أما الأسعار والمقاسات فتتغير، فراجعها على موقع الشركة.
+
+## الحوار
+- {Möchten Sie das als Päckchen oder als Paket verschicken?} هل ترسله طردًا صغيرًا أم طردًا عاديًا؟
+- {Als Paket, bitte. Der Inhalt ist wertvoll.} طردًا عاديًا من فضلك، فالمحتوى ثمين.
+- {Was ist drin?} ماذا بداخله؟
+- {Eine Kamera und Kleidung.} كاميرا وملابس.
+- {Wie lange dauert das ungefähr?} كم يستغرق ذلك تقريبًا؟
+- {Meistens ein bis zwei Tage. Hier ist Ihr Beleg.} غالبًا يومًا أو يومين. تفضل الإيصال.
+
+احتفظ بالإيصال {der Beleg}، فعليه رقم التتبع.
+
+## كيف تكتب العنوان؟
+أنت {der Absender} أي المرسل، ومن يصله الطرد {der Empfänger} أي المستلم. يأتي اسم الشارع قبل رقم البيت، والرمز البريدي قبل المدينة: {Gartenstraße 12, 04109 Leipzig}.
+
+وإذا أرسلت طردًا إلى أهلك في بلد خارج الاتحاد الأوروبي، فستحتاج أيضًا إلى تصريح جمركي اسمه {die Zollinhaltserklärung}، تذكر فيه محتوى الطرد وقيمته. وتحقق قبل ذلك مما يسمح البلد المستقبِل بإدخاله.
+
+## طرد ينتظرك
+لم يكن أحد في البيت، فوجدت بطاقة في صندوق البريد. خذها معك إلى الفرع مع جواز السفر أو الهوية:
+
+- {Ich möchte ein Paket abholen.} أريد استلام طرد.
+- {Haben Sie die Benachrichtigung und einen Ausweis dabei?} هل معك الإشعار وإثبات الهوية؟
+
+وقد يكون الطرد عند الجيران، فاسألهم: {Haben Sie vielleicht ein Paket für mich angenommen?} وهي فرصة طيبة [للحديث مع الجيران](tag:04-19).
+
+> للرسائل تكفيك جملة قصيرة: {Eine Briefmarke für diesen Brief, bitte.} طابع لهذه الرسالة من فضلك.
+
+quiz: ترسل هدية وتريد أن تتابع مسارها عبر الإنترنت. ماذا تقول؟
+- [ ] {Ich möchte ein Paket abholen.}
+- [x] {Ich brauche bitte eine Sendungsnummer.}
+- [ ] {Eine Briefmarke für diesen Brief, bitte.}
+! بواسطة {Sendungsnummer} تتابع الطرد. أما {abholen} فتعني استلام شيء ينتظرك.

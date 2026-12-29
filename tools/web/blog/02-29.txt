@@ -1,0 +1,130 @@
+tag: 02-29
+stufe: B1
+slug_de: 29-februar-schaltjahr-geburtstag
+links: b1, reading, vocabulary
+siehe: 01-01, 12-31, 03-01
+vokabeln:
+- das Schaltjahr, -e | leap year | سنة كبيسة
+- der Schalttag, -e | leap day | اليوم الكبيس
+- der Geburtstag, -e | birthday | عيد ميلاد
+- volljährig | of full legal age | بالغ سن الرشد القانوني
+- nachträglich | belated | متأخر (للتهنئة)
+- reinfeiern, feiert rein, hat reingefeiert | to celebrate into one's birthday | يحتفل حتى منتصف الليل ليبدأ يوم ميلاده
+- der Maibaum, ¨-e | maypole, decorated May tree | شجرة مايو المزينة
+=== en
+titel: 29 February: Schaltjahr and leap-day birthdays
+seo: 29 February in Germany: Schaltjahr and birthdays
+meta: When do people born on 29 February turn 18 in Germany? The Schaltjahr rule, the law on birthdays, and a May custom that turns around in leap years.
+alt: Friends celebrate a birthday with a cake, a present and balloons
+---
+Someone born on 29 February 2008 turned 18 in 2026, a year without a 29 February. So when exactly were they allowed to sign their first contract alone? German law has a precise answer, and German birthday customs make the question even more interesting.
+
+## {Schaltjahr}: the year with a day pushed in
+A leap year is {das Schaltjahr}, and the extra day is {der Schalttag}. Today {schalten} mostly means to switch, but here it keeps an older sense: to insert something.
+
+The rule has three steps:
+
+1. Years divisible by 4 are leap years: 2024, 2028, 2032.
+2. Full centuries are not: 1900 was a normal year, and 2100 will be one.
+3. Centuries divisible by 400 are leap years after all, for example 2000.
+
+The next 29 February after 2024 falls in 2028, on a Tuesday.
+
+## A rare birthday
+In 2020, about 1,700 babies were born in Germany on 29 February. An average February day that year had just over 2,000 births, according to the Federal Statistical Office.
+
+In a normal year they have to choose. Some celebrate on 28 February, others on 1 March. Many people in Germany do not like birthday wishes before the day itself, because that is said to bring bad luck. For them, 1 March is the safer date. Another solution is {reinfeiern}: you start the party on the evening of the 28th and raise your glasses at midnight.
+
+## When are they 18?
+The German Civil Code ({BGB}, sections 187 and 188) counts the day of birth as a full day of life. A year of life therefore ends when the day before the birthday ends. For someone born on 29 February, that is the end of 28 February.
+
+So this person is {volljährig}, of full legal age, from the first moment of 1 March. An 18th birthday can never fall on 29 February itself, since 18 years after a leap year is never another one.
+
+> Useful wishes: {Alles Gute zum Geburtstag!} On a later day you say {Alles Gute nachträglich!}
+
+## A custom that changes sides
+In parts of the Rhineland, young men traditionally place a decorated birch tree, {der Maibaum}, outside the home of the person they love on the night before 1 May. In leap years, women do it. Today some couples no longer wait for the right year.
+
+You may also hear the old rhyme {Schaltjahr gleich Kaltjahr}, which claims that leap years are cold. It is a saying, not a forecast. For another date full of wishes, read about [New Year in Germany](tag:01-01), or continue with [the start of spring](tag:03-01).
+
+quiz: Which year has a 29 February?
+- [ ] {zweitausendsechsundzwanzig}
+- [x] {zweitausendachtundzwanzig}
+- [ ] {zweitausendeinhundert}
+! 2028 is divisible by 4. 2026 is not, and 2100 is a full century that cannot be divided by 400.
+=== de
+titel: Der 29. Februar: Schaltjahr und Geburtstag
+seo: 29. Februar: Schaltjahr, Geburtstag und Recht
+meta: Wann wird man 18, wenn man am 29. Februar geboren ist? Die Regel für das Schaltjahr, das Gesetz und ein Brauch, der sich im Schaltjahr ändert.
+alt: Freunde feiern Geburtstag mit Kuchen, Geschenk und Luftballons
+---
+Wer am 29. Februar 2008 geboren ist, wurde im Jahr 2026 volljährig. 2026 hatte der Februar aber nur 28 Tage. Wann genau war diese Person 18? Das deutsche Recht hat eine klare Antwort.
+
+## Wann ist ein Schaltjahr?
+Ein Schaltjahr hat 366 Tage. Der zusätzliche Tag heißt Schalttag.
+
+1. Kann man die Jahreszahl durch 4 teilen, ist es ein Schaltjahr: 2024, 2028, 2032.
+2. Volle Jahrhunderte sind normalerweise keine Schaltjahre: 1900 war keins, und 2100 wird auch keins.
+3. Kann man das Jahrhundert durch 400 teilen, ist es doch ein Schaltjahr, zum Beispiel 2000.
+
+Nach 2024 gibt es den nächsten 29. Februar im Jahr 2028. Er ist ein Dienstag.
+
+## Ein seltener Geburtstag
+Am 29. Februar 2020 kamen in Deutschland rund 1.700 Babys zur Welt. An einem durchschnittlichen Februartag waren es in jenem Jahr etwas mehr als 2.000. Das meldet das Statistische Bundesamt.
+
+In normalen Jahren feiern manche am 28. Februar, andere am 1. März. Viele Menschen in Deutschland möchten vor dem Geburtstag keine Glückwünsche hören, denn das soll Unglück bringen. Manche feiern deshalb rein: Die Party beginnt am 28. Februar, und um Mitternacht stoßen alle an.
+
+## Ab wann ist man 18?
+Im Bürgerlichen Gesetzbuch (§§ 187 und 188 BGB) zählt der Tag der Geburt als ganzer Tag mit. Ein Lebensjahr endet deshalb am Ende des Tages vor dem Geburtstag. Bei einem Geburtstag am 29. Februar ist das der 28. Februar. Volljährig ist man also mit dem Beginn des 1. März.
+
+> Am Geburtstag sagst du: „Alles Gute zum Geburtstag!“ Später sagst du: „Alles Gute nachträglich!“
+
+## Der Maibaum im Schaltjahr
+In Teilen des Rheinlands stellen junge Männer in der Nacht zum 1. Mai traditionell einen Maibaum vor das Haus der Person, die sie lieben. Das ist eine geschmückte Birke. Im Schaltjahr machen das die Frauen.
+
+Ein alter Spruch heißt „Schaltjahr gleich Kaltjahr“. Eine Wettervorhersage ist das nicht. Mehr über Glückwünsche liest du im Artikel über [Neujahr in Deutschland](tag:01-01), und bald kommt auch der [Frühling](tag:03-01).
+
+quiz: Welches Jahr hat einen 29. Februar?
+- [ ] zweitausendsechsundzwanzig
+- [x] zweitausendachtundzwanzig
+- [ ] zweitausendeinhundert
+! 2028 kann man durch 4 teilen. Bei 2026 geht das nicht. 2100 ist ein volles Jahrhundert, das man nicht durch 400 teilen kann.
+=== ar
+titel: 29 فبراير: السنة الكبيسة وأعياد الميلاد في ألمانيا
+seo: السنة الكبيسة Schaltjahr ومواليد 29 فبراير في ألمانيا
+meta: متى يبلغ مواليد 29 فبراير سن الثامنة عشرة في ألمانيا؟ قاعدة السنة الكبيسة، وما يقوله القانون الألماني، وعادة من عادات مايو تنقلب فيها الأدوار.
+alt: أصدقاء يحتفلون بعيد ميلاد مع كعكة وهدية وبالونات
+---
+من وُلد في 29 فبراير 2008 أتم الثامنة عشرة عام 2026، ولم يكن في ذلك العام يوم 29 فبراير. فمتى صار بالغًا في نظر القانون الألماني؟ الجواب دقيق، ومن حوله عادات طريفة وكلمات تستحق أن تعرفها.
+
+## ما هي السنة الكبيسة؟
+تسمى السنة الكبيسة {das Schaltjahr}، واليوم الزائد {der Schalttag}. الفعل {schalten} يعني اليوم غالبًا تشغيل جهاز أو تبديل وضعه، لكنه هنا يحمل معنى أقدم هو الإدخال والإضافة. وفي التقويم الهجري سنوات كبيسة أيضًا، يُضاف فيها يوم إلى شهر ذي الحجة في الحساب الاصطلاحي.
+
+وللتقويم الميلادي ثلاث خطوات:
+
+1. السنة التي تقبل القسمة على 4 كبيسة: 2024 و2028 و2032.
+2. سنوات المئات الكاملة ليست كبيسة عادة: 1900 لم تكن كذلك، ولن تكون 2100.
+3. فإن قبلت سنة المئات القسمة على 400 فهي كبيسة، مثل عام 2000.
+
+بعد عام 2024 يأتي 29 فبراير التالي في عام 2028، ويوافق يوم ثلاثاء.
+
+## عيد ميلاد نادر
+وُلد في ألمانيا يوم 29 فبراير 2020 نحو 1700 طفل، بينما زاد متوسط المواليد في أيام فبراير من العام نفسه قليلًا على 2000 طفل في اليوم، بحسب مكتب الإحصاء الاتحادي.
+
+في السنوات العادية يحتفل بعضهم في 28 فبراير وبعضهم في 1 مارس. وهنا نصيحة مفيدة: لا تهنئ أحدًا قبل يوم ميلاده، فكثيرون في ألمانيا لا يحبون ذلك، إذ يقال إنه يجلب الحظ السيئ. ومن الحلول الشائعة {reinfeiern}، أي أن تبدأ الحفلة مساء 28 فبراير وتستمر إلى منتصف الليل.
+
+## متى يبلغ الثامنة عشرة؟
+يحسب القانون المدني الألماني ({BGB}، المادتان 187 و188) يوم الولادة يومًا كاملًا من العمر. لذلك تكتمل سنة العمر بنهاية اليوم السابق ليوم الميلاد، وهو هنا 28 فبراير. والنتيجة أن الشخص يصبح {volljährig}، أي بالغًا سن الرشد القانوني، مع بداية يوم 1 مارس.
+
+> للتهنئة في اليوم نفسه: {Alles Gute zum Geburtstag!} وإذا تأخرت: {Alles Gute nachträglich!}
+
+## عادة تنقلب فيها الأدوار
+في أجزاء من منطقة الراين يضع الشبان تقليديًا، في الليلة التي تسبق 1 مايو، شجرة بتولا مزينة تسمى {der Maibaum} أمام بيت من يحبون. وفي السنة الكبيسة تتولى النساء ذلك.
+
+وهناك قول قديم مسجوع: {Schaltjahr gleich Kaltjahr}، أي أن السنة الكبيسة سنة باردة، لكنه قول شعبي لا نشرة جوية. ولمزيد من التهاني اقرأ عن [رأس السنة في ألمانيا](tag:01-01)، أو تابع مع [بداية الربيع](tag:03-01).
+
+quiz: أي سنة فيها يوم 29 فبراير؟
+- [ ] {zweitausendsechsundzwanzig}
+- [x] {zweitausendachtundzwanzig}
+- [ ] {zweitausendeinhundert}
+! سنة 2028 تقبل القسمة على 4. أما 2026 فلا تقبلها، و2100 من سنوات المئات التي لا تقبل القسمة على 400.

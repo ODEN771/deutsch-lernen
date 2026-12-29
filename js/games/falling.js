@@ -2,7 +2,7 @@
 import { h, clear, btn, shuffle, pick, nomenForm, bar, ar } from '../ui.js';
 import { store } from '../storage.js';
 import { ton } from '../audio.js';
-import { endeKarte, leiste } from './common.js';
+import { endeKarte, leiste, pausierbar } from './common.js';
 
 function aufgabe(w, pool) {
   const hilfe = store.s.profile.hilfssprache, arten = [];
@@ -16,7 +16,7 @@ function aufgabe(w, pool) {
 export const falling = {
   regeln: ['Oben steht eine Aufgabe: eine arabische Bedeutung, ein Artikel mit Lücke oder ein Lückensatz.', 'Zwei Wörter fallen. Tippe das richtige an, bevor es unten ankommt (Tastatur: ← und →).', 'Mit jeder Runde fallen die Wörter schneller.', 'Falsch getippt oder zu spät: Neustart. Gewonnen hast du, wenn alle Wörter geschafft sind.'],
   start(buehne, ctx) {
-    const ws = ctx.woerter; let liste = [], i = 0, raf = 0, aktiv = false, tasten = null;
+    const ws = ctx.woerter; let liste = [], i = 0, raf = 0, aktiv = false, tasten = null, takt = null;
     if (ws.length < 3) { buehne.append(h('p', { class: 'karte-box' }, 'Zu wenige Wörter für dieses Spiel.')); return; }
     const stumm = h('button', { type: 'button', class: 'chip', 'aria-pressed': String(!store.s.profile.ton), onclick: () => { store.s.profile.ton = !store.s.profile.ton; store.save(); stumm.textContent = store.s.profile.ton ? '🔊 Ton an' : '🔇 Ton aus'; stumm.setAttribute('aria-pressed', String(!store.s.profile.ton)); } }, store.s.profile.ton ? '🔊 Ton an' : '🔇 Ton aus');
     const neustart = () => { liste = shuffle(ws); i = 0; runde(); };
@@ -28,11 +28,12 @@ export const falling = {
       const mk = (wort, richtig, seite) => h('button', { type: 'button', class: 'fall-wort ' + seite, lang: 'de', onclick: () => (richtig ? treffer() : verloren(`„${wort.wort}“ war falsch.`)) }, wort.wort);
       const bL = mk(links ? w : a.falsch, links, 'links'), bR = mk(links ? a.falsch : w, !links, 'rechts');
       feld.append(bL, bR, h('div', { class: 'fall-boden', 'aria-hidden': 'true' }));
-      clear(buehne).append(leiste(`Wort ${i + 1} von ${liste.length}`, `Tempo ${(1 + i * 0.06).toFixed(1)}×`, stumm), bar(i / liste.length, 'Fortschritt'), h('div', { class: 'karte-box aufgabe' }, h('p', { class: 'klein' }, a.art), h('p', {}, a.text)), feld);
-      const dauer = Math.max(2600, 7000 / (1 + i * 0.06)); let startZeit = null; aktiv = true;
+      clear(spielfeld).append(leiste(`Wort ${i + 1} von ${liste.length}`, `Tempo ${(1 + i * 0.06).toFixed(1)}×`, stumm, pause.knopf), bar(i / liste.length, 'Fortschritt'), h('div', { class: 'karte-box aufgabe' }, h('p', { class: 'klein' }, a.art), h('p', {}, a.text)), feld); if (!spielfeld.isConnected) clear(buehne).append(spielfeld);
+      const dauer = Math.max(2600, 7000 / (1 + i * 0.06)); let gefallen = 0, letzte = null; aktiv = true;
       const tick = (t) => {
-        if (!aktiv) return; startZeit ??= t;
-        const anteil = (t - startZeit) / dauer, y = anteil * (feld.clientHeight - 56);
+        if (!aktiv || pause.aktiv()) return;
+        if (letzte != null) gefallen += Math.min(100, t - letzte); letzte = t; // nach einem Ruckler fällt nichts sprunghaft
+        const anteil = gefallen / dauer, y = anteil * (feld.clientHeight - 56);
         bL.style.transform = bR.style.transform = `translateY(${y}px)`;
         if (anteil >= 1) return verloren('Zu spät! Das Wort ist unten angekommen.');
         raf = requestAnimationFrame(tick);
@@ -45,11 +46,13 @@ export const falling = {
         const b = Math.max(store.spiel(ctx.key)?.punkte || 0, i); if (!store.spiel(ctx.key)?.fertig) store.setSpiel(ctx.key, { punkte: b, text: `${b} Wörter in Folge` });
         nochmal.focus();
       };
-      tasten = (e) => { if (e.key === 'ArrowLeft') bL.click(); if (e.key === 'ArrowRight') bR.click(); };
-      raf = requestAnimationFrame(tick);
+      tasten = (e) => { if (!aktiv || e.repeat || pause.aktiv() || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return; e.preventDefault(); (e.key === 'ArrowLeft' ? bL : bR).click(); };
+      takt = { halt: () => { cancelAnimationFrame(raf); letzte = null; }, los: () => { if (aktiv) raf = requestAnimationFrame(tick); } };
+      takt.los();
     };
+    const spielfeld = h('div', { class: 'fall-spiel' }), pause = pausierbar(spielfeld, { anhalten: () => takt?.halt(), weiter: () => takt?.los() });
     const beiTaste = (e) => tasten?.(e); document.addEventListener('keydown', beiTaste);
     neustart();
-    return () => { aktiv = false; cancelAnimationFrame(raf); document.removeEventListener('keydown', beiTaste); };
+    return () => { aktiv = false; pause.ende(); cancelAnimationFrame(raf); document.removeEventListener('keydown', beiTaste); };
   },
 };

@@ -1,0 +1,157 @@
+tag: 04-16
+stufe: B1
+slug_de: praeteritum-wann-benutzt-man-es
+links: grammar, b1, reading, exercises
+siehe: 02-21, 02-03, 03-24
+vokabeln:
+- das Präteritum (singular) | simple past | الماضي البسيط
+- die Vergangenheit (singular) | past | الماضي
+- vorlesen, liest vor, hat vorgelesen | to read aloud | يقرأ بصوت مسموع
+- erzählen, erzählt, hat erzählt | to tell (a story) | يحكي
+- damals | back then | آنذاك
+- plötzlich | suddenly | فجأة
+- die Endung, -en | ending | لاحقة، نهاية الكلمة
+=== en
+titel: Präteritum: when Germans really use it
+seo: Präteritum: when to use the German simple past
+meta: War, hatte, konnte in conversation, ging and kam in stories: when the German Präteritum is natural, how to build it and which forms to learn first.
+alt: An older man reads from a book to an audience in a library
+---
+{Es war einmal ein König, der hatte drei Töchter.} Open a German story and you are in the {Präteritum} from the first verb. Ask the same storyteller about the weekend, and you will probably hear {Ich bin zu Hause geblieben}, which is the {Perfekt}. Both speak about the past. The situation makes the difference.
+
+## In conversation: a small group of verbs
+When people talk, they mostly use the {Perfekt}. A few very common verbs are the exception, because their {Präteritum} is short and practical:
+
+- {sein:} {Ich war gestern krank.}
+- {haben:} {Wir hatten keine Zeit.}
+- modal verbs: {Sie konnte nicht kommen. Ich musste arbeiten.}
+- {es gibt:} {Es gab nur noch Suppe.}
+
+With these you can already sound natural. {Ich bin krank gewesen} is correct too, but {Ich war krank} is shorter.
+
+There is a regional side as well. In the south, in Austria and in Switzerland, the {Perfekt} is used even more in speech. In the north you will hear forms like {ich ging} or {sie kam} more often.
+
+## In writing: stories, reports, biographies
+Novels, fairy tales, news reports and biographies prefer the {Präteritum}: {Der Zug hielt, und eine Frau stieg aus.} You need to **recognise** these forms early and can take your time to **use** them.
+
+## Two ways to build it
+
+| | {ich, er, sie, es} | {du} | {wir, sie, Sie} |
+| regular: {machen} | {machte} | {machtest} | {machten} |
+| modal: {können} | {konnte} | {konntest} | {konnten} |
+| irregular: {gehen} | {ging} | {gingst} | {gingen} |
+| {sein} | {war} | {warst} | {waren} |
+
+Regular verbs add {-te}. Irregular verbs change the stem vowel and have no ending after {ich} and {er}. In both groups the {ich} form and the {er} form are the same, so never write {er gingt} or {er machtet}.
+
+Learn irregular verbs in small sound groups:
+
+- {finden – fand, trinken – trank, singen – sang}
+- {schreiben – schrieb, bleiben – blieb, steigen – stieg}
+- {geben – gab, lesen – las, sehen – sah}
+
+> Reading helps more than lists. Take one page of a simple story and underline every verb in the past. Then say the infinitive.
+
+## Which one should I choose?
+Talking or writing to a friend: {Perfekt}, plus {war}, {hatte} and the modal verbs. Telling a story in writing: {Präteritum}. Mixing is normal within these limits: {Ich war müde und bin früh ins Bett gegangen.}
+
+How the {Perfekt} picks its helper verb is explained in [haben or sein](tag:02-21). The present-tense forms of können, müssen and the others are in [modal verbs](tag:02-03).
+
+quiz: A story continues: {Der alte Mann ___ das Buch und begann zu lesen.}
+- [ ] {öffnet}
+- [x] {öffnete}
+- [ ] {geöffnet}
+! {Begann} shows that the story is told in the {Präteritum}, so you need {öffnete}. {Geöffnet} would need a helper verb: {hat geöffnet}.
+=== de
+titel: Präteritum: Wann benutzt man es wirklich?
+seo: Präteritum oder Perfekt? Gebrauch und Bildung
+meta: Ich war, ich hatte, es gab: Diese Formen brauchst du beim Sprechen. Andere liest du vor allem in Büchern. Mit Tabelle und Beispielen.
+alt: Ein älterer Mann liest in einer Bibliothek vor Publikum aus einem Buch vor
+---
+„Es war einmal ein König, der hatte drei Töchter.“ So beginnen Märchen. Beim Kaffee sagt aber derselbe Erzähler: „Ich bin am Wochenende zu Hause geblieben.“ Beides ist Vergangenheit. Wann passt welche Form?
+
+## Beim Sprechen
+Im Gespräch benutzt man meistens das Perfekt. Einige häufige Verben stehen aber oft im Präteritum:
+
+- sein: Ich war gestern krank.
+- haben: Wir hatten keine Zeit.
+- Modalverben: Sie konnte nicht kommen.
+- es gibt: Es gab nur noch Suppe.
+
+In Süddeutschland, Österreich und der Schweiz hört man das Perfekt noch häufiger. Im Norden hört man öfter Formen wie „ich ging“ oder „sie kam“.
+
+## Beim Schreiben
+In Romanen, Märchen, Zeitungsberichten und Biografien steht oft das Präteritum: Der Zug hielt, und eine Frau stieg aus. Diese Formen solltest du zuerst verstehen. Benutzen kannst du sie später.
+
+## So bildest du die Formen
+
+| | ich, er, sie, es | du | wir, sie, Sie |
+| machen | machte | machtest | machten |
+| können | konnte | konntest | konnten |
+| gehen | ging | gingst | gingen |
+| sein | war | warst | waren |
+
+Regelmäßige Verben bekommen -te. Bei unregelmäßigen Verben ändert sich der Vokal. Die Form für „ich“ und „er“ ist immer gleich.
+
+Lerne unregelmäßige Verben in kleinen Gruppen:
+
+- finden – fand, trinken – trank, singen – sang
+- schreiben – schrieb, bleiben – blieb, steigen – stieg
+- geben – gab, lesen – las, sehen – sah
+
+> Nimm eine Seite aus einer einfachen Geschichte. Markiere alle Verben in der Vergangenheit und nenne den Infinitiv.
+
+Du darfst auch mischen: Ich war müde und bin früh ins Bett gegangen. Wann das Perfekt „haben“ oder „sein“ braucht, liest du [in diesem Text](tag:02-21).
+
+quiz: Eine Geschichte geht weiter: Der alte Mann ___ das Buch und begann zu lesen.
+- [ ] öffnet
+- [x] öffnete
+- [ ] geöffnet
+! „Begann“ steht im Präteritum. Deshalb passt „öffnete“. „Geöffnet“ braucht ein Hilfsverb: hat geöffnet.
+=== ar
+titel: الماضي البسيط Präteritum: متى يستعمله الألمان فعلًا؟
+seo: شرح Präteritum: متى نستعمل الماضي البسيط بالألمانية
+meta: متى نقول ich war ومتى نقول ich bin gewesen؟ استعمال Präteritum في الحديث والكتابة وطريقة تكوينه، مع جدول وأفعال شاذة مرتبة في مجموعات.
+alt: رجل متقدم في السن يقرأ من كتاب أمام جمهور في مكتبة
+---
+{Es war einmal ein König, der hatte drei Töchter.} «كان يا ما كان، كان هناك ملك له ثلاث بنات». هكذا تبدأ الحكايات الألمانية، بصيغة {Präteritum}. في العربية يكفينا الفعل الماضي للحكاية وللحديث اليومي معًا، أما الألمانية فتوزع المهمة على صيغتين.
+
+## في الحديث: أفعال قليلة فقط
+في الكلام اليومي يستعمل الناس {Perfekt} في الغالب، مثل {Ich habe gearbeitet}. وتُستثنى أفعال كثيرة الاستعمال لأن ماضيها البسيط قصير:
+
+- {sein}: {Ich war gestern krank.} كنت مريضًا أمس.
+- {haben}: {Wir hatten keine Zeit.} لم يكن لدينا وقت.
+- الأفعال المساعدة مثل {können}: {Sie konnte nicht kommen.} لم تستطع الحضور.
+- {es gibt}: {Es gab nur noch Suppe.} لم يبقَ إلا الحساء.
+
+لاحظ أن {war} تشبه «كان» في وظيفتها، ولذلك ستحتاج إليها منذ البداية. وفي جنوب ألمانيا والنمسا وسويسرا يغلب {Perfekt} في الكلام أكثر، بينما تسمع في الشمال صيغًا مثل {ich ging} أكثر مما تسمعها في الجنوب.
+
+## في الكتابة: القصص والأخبار
+تفضّل الروايات والحكايات والأخبار والسير الذاتية صيغة {Präteritum}: {Der Zug hielt, und eine Frau stieg aus.} توقف القطار ونزلت امرأة. تعلّم أولًا أن تفهم هذه الصيغ عند القراءة، أما استعمالها فيأتي لاحقًا.
+
+## كيف نكوّنه؟
+
+| الفعل | {ich, er, sie, es} | {du} | {wir, sie, Sie} |
+| {machen} | {machte} | {machtest} | {machten} |
+| {können} | {konnte} | {konntest} | {konnten} |
+| {gehen} | {ging} | {gingst} | {gingen} |
+| {sein} | {war} | {warst} | {waren} |
+
+الأفعال المنتظمة تأخذ {-te}. والأفعال الشاذة تغيّر حرف العلة في وسطها، كما تتغير الحركات في العربية بين «يقول» و«قال». وصيغة {ich} تساوي صيغة {er} دائمًا، فلا تضف {-t} إلى الثانية.
+
+احفظ الأفعال الشاذة في مجموعات متشابهة الصوت:
+
+- {finden – fand, trinken – trank, singen – sang}
+- {schreiben – schrieb, bleiben – blieb, steigen – stieg}
+- {geben – gab, lesen – las, sehen – sah}
+
+> خذ صفحة من قصة سهلة، وضع خطًا تحت كل فعل ماضٍ، ثم اذكر المصدر.
+
+## أيهما أختار؟
+في الحديث وفي رسالة إلى صديق: {Perfekt} مع {war} و{hatte} والأفعال المساعدة. وفي القصة المكتوبة: {Präteritum}. والجمع بينهما طبيعي: {Ich war müde und bin früh ins Bett gegangen.} وللتفريق بين الفعلين المساعدين في {Perfekt} اقرأ [haben أم sein](tag:02-21).
+
+quiz: أكمل القصة: {Der alte Mann ___ das Buch und begann zu lesen.}
+- [ ] {öffnet}
+- [x] {öffnete}
+- [ ] {geöffnet}
+! الفعل {begann} يدل على أن القصة تُروى بصيغة {Präteritum}، فنختار {öffnete}. أما {geöffnet} فيحتاج إلى فعل مساعد: {hat geöffnet}.

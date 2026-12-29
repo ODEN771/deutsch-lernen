@@ -1,0 +1,210 @@
+links: b1, exams, speaking, vocabulary, ausbildung
+=== en
+titel: German for work: levels, phrases and applications
+seo: German for work in Germany: which level do you need?
+meta: Which German level fits which job, what to say on your first day and the words you need for an application, with examples and a short quiz.
+alt: Colleagues welcome a new team member in an office
+---
+How much German you need at work depends on how much you talk, write and explain. For many jobs with customers, B1 is a useful goal, while office work with reports is easier with B2. Every employer decides this on their own, so read the job advert carefully.
+
+## Which level for which kind of work?
+This table is a rough guide, not a rule.
+
+| Level | What you can do at work | Typical tasks |
+| A2 | understand short, clear instructions | simple tasks with a fixed routine |
+| B1 | talk to colleagues and customers about familiar things | shop, restaurant, workshop, warehouse |
+| B2 | explain problems, write longer e-mails, take part in meetings | office, technology, care |
+| C1 | negotiate, present, write precise texts | management, law, teaching |
+
+In some companies the working language is English. German still helps you with colleagues, contracts and daily life.
+
+## Regulated professions
+For some professions you need official permission, and the language level is part of it. As of 2026:
+
+- **Doctors** need general German at B2 and pass a test of medical language at the level of C1.
+- **Nurses** usually need B2 for full recognition. The details depend on the federal state, and in some cases B1 is accepted.
+
+Ask the recognition authority of your federal state which certificate it accepts. Deutsch Step by Step has lessons up to C1, but [exam simulations](page:exams) only for A1, A2 and B1.
+
+## Your first day
+Introduce yourself in one or two sentences, then ask. Nobody expects you to know everything.
+
+- {Guten Morgen, ich bin Karim. Heute ist mein erster Tag.} (Good morning, I am Karim. Today is my first day.)
+- {Ich arbeite ab heute im Lager.} (From today I work in the warehouse.)
+- {Wo finde ich den Pausenraum?} (Where is the break room?)
+- {Können Sie mir das bitte noch einmal zeigen?} (Could you show me that again, please?)
+- {Habe ich das richtig verstanden?} (Did I understand that correctly?)
+
+> Wait to hear whether people say {du} or {Sie}. In many teams {du} is normal, in others it is not. If you are unsure, start with {Sie}.
+
+quiz: A colleague explains a machine too quickly. What do you say?
+- [ ] {Das ist mir egal.}
+- [x] {Können Sie mir das bitte noch einmal langsam erklären?}
+- [ ] {Sie müssen langsam sprechen!}
+! The question with {können} and {bitte} is polite. {Das ist mir egal} means “I don't care”.
+
+## Words for your application
+| German | English |
+| {die Stellenanzeige} | job advert |
+| {die Bewerbung} | application |
+| {der Lebenslauf} | CV |
+| {das Anschreiben} | cover letter |
+| {das Zeugnis} | certificate, reference |
+| {das Vorstellungsgespräch} | job interview |
+| {die Probezeit} | trial period |
+
+A cover letter often starts with {Sehr geehrte Damen und Herren,} if you do not know a name. A good first sentence is {hiermit bewerbe ich mich um die Stelle als Koch}. End with {Mit freundlichen Grüßen} and no comma after it.
+
+## In the job interview
+Prepare three answers and say them aloud: who you are, what you have done, and why you want this job.
+
+- {Ich habe drei Jahre als Elektriker gearbeitet.}
+- {Ich arbeite gern im Team.}
+- {Wann könnte ich anfangen?}
+
+You learn to talk about jobs and plans step by step in the [B1 course](page:b1). Recording your answers helps too; see [speaking practice](page:speaking).
+
+quiz: Complete the sentence: {Ich bewerbe mich ___ die Stelle als Verkäuferin.}
+- [x] {um}
+- [ ] {für}
+- [ ] {an}
+! The standard phrase is {sich bewerben um} with the accusative: {um die Stelle}. When you name the company, use {bei}: {Ich bewerbe mich bei der Firma Klein.}
+=== de
+titel: Deutsch für die Arbeit in Deutschland
+seo: Deutsch für den Beruf: Niveau, Sätze, Bewerbung
+meta: Welches Deutschniveau passt zu welcher Arbeit? Mit Sätzen für den ersten Tag, Wörtern für die Bewerbung und kleinen Übungen mit Lösung.
+alt: Kollegen begrüßen eine neue Person im Team in einem Büro
+---
+Wie viel Deutsch brauchst du bei der Arbeit? Das hängt von deinen Aufgaben ab. Sprichst du viel mit Kunden? Dann ist B1 ein gutes Ziel. Im Büro hilft oft B2. Jede Firma entscheidet selbst. Lies deshalb die Stellenanzeige genau.
+
+## Welches Niveau für welche Arbeit?
+Die Tabelle ist nur eine Hilfe, keine feste Regel.
+
+| Niveau | Das kannst du bei der Arbeit | Beispiele |
+| A2 | kurze, klare Anweisungen verstehen | einfache Aufgaben |
+| B1 | mit Kollegen und Kunden sprechen | Laden, Restaurant, Werkstatt, Lager |
+| B2 | Probleme erklären, längere E-Mails schreiben | Büro, Technik, Pflege |
+| C1 | verhandeln und präsentieren | Leitung, Recht, Unterricht |
+
+In manchen Firmen spricht man Englisch. Deutsch hilft dir trotzdem im Team und im Alltag.
+
+## Berufe mit besonderen Regeln
+Für einige Berufe brauchst du eine offizielle Erlaubnis. Dann ist auch das Sprachniveau wichtig. Stand 2026:
+
+- **Ärztinnen und Ärzte** brauchen B2 und eine Prüfung in medizinischer Fachsprache auf dem Niveau C1.
+- **Pflegefachkräfte** brauchen für die volle Anerkennung meist B2. Die Regeln sind je nach Bundesland verschieden, manchmal reicht B1.
+
+Frag die Behörde in deinem Bundesland. Bei uns gibt es Lektionen bis C1. [Prüfungssimulationen](page:exams) gibt es nur für A1, A2 und B1.
+
+## Dein erster Tag
+Stell dich kurz vor und stell Fragen.
+
+- Guten Morgen, ich bin Karim. Heute ist mein erster Tag.
+- Ich arbeite ab heute im Lager.
+- Wo finde ich den Pausenraum?
+- Können Sie mir das bitte noch einmal zeigen?
+- Habe ich das richtig verstanden?
+
+> Sagen die Kollegen du oder Sie? Hör zuerst zu. Bist du nicht sicher, dann sag Sie.
+
+quiz: Ein Kollege erklärt eine Maschine zu schnell. Was sagst du?
+- [ ] Das ist mir egal.
+- [x] Können Sie mir das bitte noch einmal langsam erklären?
+- [ ] Sie müssen langsam sprechen!
+! Mit „können“ und „bitte“ ist die Frage höflich. „Das ist mir egal“ klingt unfreundlich.
+
+## Wörter für die Bewerbung
+| Wort | Bedeutung |
+| die Stellenanzeige | Hier sucht eine Firma neue Mitarbeiter. |
+| der Lebenslauf | Hier stehen deine Schule, Ausbildung und Arbeit. |
+| das Anschreiben | In diesem Brief sagst du, warum du die Stelle möchtest. |
+| das Zeugnis | Dieses Papier zeigt deine Noten oder deine Arbeit. |
+| das Vorstellungsgespräch | Die Firma und du lernen sich kennen. |
+| die Probezeit | die erste Zeit in der neuen Arbeit |
+
+Du kennst keinen Namen? Dann schreib „Sehr geehrte Damen und Herren,“. Am Ende steht „Mit freundlichen Grüßen“, ohne Komma.
+
+## Im Vorstellungsgespräch
+Übe drei Antworten laut: Wer bist du? Was hast du gemacht? Warum möchtest du die Stelle?
+
+- Ich habe drei Jahre als Elektriker gearbeitet.
+- Ich arbeite gern im Team.
+- Wann könnte ich anfangen?
+
+Im [B1-Kurs](page:b1) lernst du, über Arbeit und Pläne zu sprechen. Nimm deine Antworten auch auf. Tipps dazu gibt es beim [Sprechen](page:speaking).
+
+quiz: Ergänze: Ich bewerbe mich ___ die Stelle als Verkäuferin.
+- [x] um
+- [ ] für
+- [ ] an
+! Es heißt „sich bewerben um“ mit Akkusativ. Vor dem Namen der Firma steht „bei“: Ich bewerbe mich bei der Firma Klein.
+=== ar
+titel: الألمانية للعمل في ألمانيا: المستوى والعبارات
+seo: اللغة الألمانية للعمل: أي مستوى تحتاج؟
+meta: أي مستوى ألماني يناسب كل نوع من العمل؟ مع عبارات لليوم الأول ومفردات طلب التوظيف والمقابلة، وشروط اللغة للأطباء والممرضين.
+alt: زملاء يرحبون بعضو جديد في الفريق داخل مكتب
+---
+يتوقف المستوى الذي تحتاج إليه على مقدار ما تتحدث وتكتب وتشرح في عملك. في كثير من الأعمال التي فيها زبائن يكون B1 هدفًا مفيدًا، أما العمل المكتبي الذي يتطلب تقارير فيسهل مع B2. كل صاحب عمل يقرر بنفسه، فاقرأ إعلان الوظيفة بعناية.
+
+## أي مستوى لأي عمل؟
+هذا الجدول للاسترشاد وليس قاعدة ثابتة.
+
+| المستوى | ما تستطيعه في العمل | أمثلة |
+| A2 | فهم تعليمات قصيرة وواضحة | مهام بسيطة متكررة |
+| B1 | الحديث مع الزملاء والزبائن في أمور مألوفة | متجر، مطعم، ورشة، مستودع |
+| B2 | شرح المشكلات وكتابة رسائل أطول والمشاركة في الاجتماعات | مكتب، تقنية، تمريض |
+| C1 | التفاوض والعرض وكتابة نصوص دقيقة | إدارة، قانون، تعليم |
+
+لغة العمل في بعض الشركات هي الإنجليزية. ومع ذلك تفيدك الألمانية مع الزملاء وفي العقود والحياة اليومية.
+
+## المهن التي تحتاج إلى ترخيص
+بعض المهن لا تُمارس إلا بإذن رسمي، ومستوى اللغة جزء من شروطه. حتى عام 2026:
+
+- **الأطباء:** ألمانية عامة بمستوى B2، مع اجتياز امتحان في اللغة الطبية بمستوى C1.
+- **الممرضون والممرضات:** يُطلب عادةً B2 للاعتراف الكامل. تختلف التفاصيل بحسب الولاية، ويُقبل B1 في بعض الحالات.
+
+اسأل جهة الاعتراف في ولايتك عن الشهادات التي تقبلها. لدى Deutsch Step by Step دروس حتى C1، لكن [محاكاة الامتحانات](page:exams) متوفرة لمستويات A1 وA2 وB1 فقط.
+
+## يومك الأول في العمل
+عرّف بنفسك بجملة أو جملتين ثم اسأل. لا أحد يتوقع أن تعرف كل شيء.
+
+- {Guten Morgen, ich bin Karim. Heute ist mein erster Tag.} صباح الخير، أنا كريم. اليوم يومي الأول.
+- {Ich arbeite ab heute im Lager.} أعمل ابتداءً من اليوم في المستودع.
+- {Wo finde ich den Pausenraum?} أين أجد غرفة الاستراحة؟
+- {Können Sie mir das bitte noch einmal zeigen?} هل يمكنك أن تريني ذلك مرة أخرى من فضلك؟
+- {Habe ich das richtig verstanden?} هل فهمت ذلك بشكل صحيح؟
+
+> استمع أولًا: هل يخاطب الزملاء بعضهم بـ {du} أم بـ {Sie}؟ في فرق كثيرة تكون {du} عادية، وفي أخرى لا. إن لم تكن متأكدًا فابدأ بـ {Sie}، وهي تشبه مخاطبة المفرد بـ «حضرتك».
+
+quiz: يشرح لك زميل آلة بسرعة كبيرة. ماذا تقول؟
+- [ ] {Das ist mir egal.}
+- [x] {Können Sie mir das bitte noch einmal langsam erklären?}
+- [ ] {Sie müssen langsam sprechen!}
+! السؤال بـ {können} و{bitte} مهذب. أما {Das ist mir egal} فمعناها «لا يهمني».
+
+## مفردات طلب التوظيف
+| الألمانية | المعنى |
+| {die Stellenanzeige} | إعلان الوظيفة |
+| {die Bewerbung} | طلب التوظيف |
+| {der Lebenslauf} | السيرة الذاتية |
+| {das Anschreiben} | رسالة التقديم |
+| {das Zeugnis} | الشهادة أو شهادة الخبرة |
+| {das Vorstellungsgespräch} | مقابلة العمل |
+| {die Probezeit} | فترة التجربة |
+
+إن لم تعرف اسم الشخص فابدأ الرسالة بعبارة {Sehr geehrte Damen und Herren,}. ومن الجمل الأولى المناسبة {hiermit bewerbe ich mich um die Stelle als Koch}. واختم بعبارة {Mit freundlichen Grüßen} دون فاصلة بعدها.
+
+## في مقابلة العمل
+حضّر ثلاث إجابات وقلها بصوت مسموع: من أنت، وماذا عملت، ولماذا تريد هذه الوظيفة.
+
+- {Ich habe drei Jahre als Elektriker gearbeitet.} عملت كهربائيًا ثلاث سنوات.
+- {Ich arbeite gern im Team.} أحب العمل ضمن فريق.
+- {Wann könnte ich anfangen?} متى يمكنني أن أبدأ؟
+
+تتعلم الحديث عن العمل والخطط خطوة خطوة في [دورة B1](page:b1). ويفيدك أيضًا أن تسجل إجاباتك، وتجد الطريقة في [صفحة التحدث](page:speaking).
+
+quiz: أكمل الجملة: {Ich bewerbe mich ___ die Stelle als Verkäuferin.}
+- [x] {um}
+- [ ] {für}
+- [ ] {an}
+! التعبير هو {sich bewerben um} مع {Akkusativ}، ويقابله بالعربية «يتقدم إلى وظيفة». وقبل اسم الشركة نستعمل {bei}: {Ich bewerbe mich bei der Firma Klein.}

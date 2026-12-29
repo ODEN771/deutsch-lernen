@@ -1,0 +1,156 @@
+tag: 08-04
+stufe: B1
+slug_de: handwerker-beauftragen-auf-deutsch
+links: speaking, b1, vocabulary
+siehe: 06-14, 02-18, 05-26
+vokabeln:
+- der Handwerker, - / die Handwerkerin, -nen | tradesperson | حِرفي / حِرفية
+- der Kostenvoranschlag, ¨-e | cost estimate | تقدير التكلفة مسبقًا
+- die Anfahrt, -en | travel to the customer, call-out | الوصول إلى مكان العمل (وأجرته)
+- der Festpreis, -e | fixed price | سعر ثابت
+- reparieren, repariert, hat repariert | to repair | يصلح
+- tropfen, tropft, hat getropft | to drip | يقطر
+- die Rechnung, -en | invoice, bill | فاتورة
+- das Ersatzteil, -e | spare part | قطعة غيار
+=== en
+titel: Asking a tradesperson for help in German
+seo: Calling a tradesperson in German: phrases and prices
+meta: Describe a dripping tap, agree a time and ask about the price before work starts: German phrases for tradespeople, with the word Kostenvoranschlag explained.
+alt: People of different ages repair a toaster, a lamp and a bicycle together in a repair café
+---
+{Der Wasserhahn tropft.} Three words, and the plumber knows where to start. You do not need technical German to get something repaired. You need a clear description, a time and one question about money before anybody opens a toolbox.
+
+Do you rent your flat? Then speak to your landlord first and do not order the repair yourself. How to do that is explained in [writing to your landlord](tag:06-14).
+
+## Say what is wrong
+Name the thing and what it does or does not do:
+
+- {Die Waschmaschine pumpt nicht ab.} The washing machine does not drain.
+- {Das Licht im Flur flackert.} The light in the hall flickers.
+- {Die Tür klemmt.} The door sticks.
+- {Der Toaster geht nicht mehr an.} The toaster no longer switches on.
+
+Then add since when: {seit gestern, seit drei Tagen}. If you know the make and model, have them ready.
+
+## Ask about the price beforehand
+{Der Kostenvoranschlag} is an estimate of the cost before the work begins. These questions are normal, and nobody will think you are rude:
+
+1. {Was wird das ungefähr kosten?}
+2. {Können Sie mir bitte einen schriftlichen Kostenvoranschlag machen?}
+3. {Ist der Kostenvoranschlag kostenlos?}
+4. {Kommen die Kosten für die Anfahrt noch dazu?}
+5. {Bitte rufen Sie mich an, bevor es teurer wird.}
+
+In Germany a tradesperson may charge for the estimate only if you agreed on that before, says the consumer advice centre {Verbraucherzentrale} (as of 2026). An estimate is not automatically a final price. If the cost rises by more than about 15 to 20 percent, the firm must tell you at once. If you want certainty, ask for a fixed price: {Können wir einen Festpreis vereinbaren?}
+
+## Agree on a time
+{Wann können Sie vorbeikommen?} is the key question. You may hear {zwischen acht und zwölf}, so ask: {Können Sie bitte kurz anrufen, bevor Sie kommen?}
+
+When the work is done, look at it together and ask for {eine Rechnung}, with the hours and materials listed.
+
+## The other way: a repair café
+In a {Reparaturcafé}, volunteers help you to mend small things such as lamps or toasters. You sit beside them, so it is also an hour of real conversation. Useful sentences: {Können Sie mir zeigen, wie das geht?} and {Brauche ich ein Ersatzteil?}
+
+> Do not open electrical devices or work on the wiring if you are not trained. {Das lasse ich lieber vom Elektriker machen} is a sensible sentence.
+
+This text helps with the language and is not legal advice. If you are nervous about the call, prepare it with our tips for [phone calls in German](tag:02-18).
+
+quiz: You want to know the price before the work begins. What do you ask for?
+- [ ] {um eine Mahnung}
+- [x] {um einen Kostenvoranschlag}
+- [ ] {um eine Quittung}
+! {Der Kostenvoranschlag} comes before the work. {Die Quittung} confirms that you have paid, and {die Mahnung} arrives when you have not paid.
+=== de
+titel: Mit Handwerkern sprechen: Problem, Termin und Preis
+seo: Handwerker rufen: Sätze, Termin, Kostenvoranschlag
+meta: Der Wasserhahn tropft? So beschreibst du das Problem, vereinbarst einen Termin und fragst vor der Arbeit nach dem Preis. Mit wichtigen Sätzen.
+alt: Menschen reparieren zusammen einen Toaster, eine Lampe und ein Fahrrad in einem Reparaturcafé
+---
+„Der Wasserhahn tropft.“ Mit diesem kurzen Satz kann eine Handwerkerin schon arbeiten. Wichtig sind drei Dinge: das Problem, der Termin und der Preis.
+
+Du wohnst zur Miete? Dann sprich zuerst mit der Vermieterin oder dem Vermieter. Hilfe dafür gibt der Text [an den Vermieter schreiben](tag:06-14).
+
+## Das Problem beschreiben
+- Die Waschmaschine pumpt nicht ab.
+- Das Licht im Flur flackert.
+- Die Tür klemmt.
+- Der Toaster geht nicht mehr an.
+
+Sag auch, seit wann es das Problem gibt: seit gestern, seit drei Tagen.
+
+## Vorher nach dem Preis fragen
+Ein Kostenvoranschlag zeigt dir, was die Arbeit ungefähr kosten wird. Diese Fragen sind ganz normal:
+
+1. Was wird das ungefähr kosten?
+2. Können Sie mir bitte einen schriftlichen Kostenvoranschlag machen?
+3. Ist der Kostenvoranschlag kostenlos?
+4. Kommen die Kosten für die Anfahrt noch dazu?
+5. Bitte rufen Sie mich an, bevor es teurer wird.
+
+In Deutschland kostet ein Kostenvoranschlag nur dann Geld, wenn ihr das vorher vereinbart habt. Das schreibt die Verbraucherzentrale (Stand 2026). Der Endpreis kann höher sein. Wird es aber mehr als etwa 15 bis 20 Prozent teurer, muss die Firma dir das sofort sagen. Mehr Sicherheit gibt dir ein Festpreis: „Können wir einen Festpreis vereinbaren?“
+
+## Einen Termin vereinbaren
+Frag: „Wann können Sie vorbeikommen?“ Vielleicht hörst du: „Zwischen acht und zwölf.“ Dann bitte um einen Anruf: „Können Sie kurz anrufen, bevor Sie kommen?“
+
+Seht euch die Arbeit am Ende gemeinsam an. Bitte auch um eine Rechnung.
+
+## Im Reparaturcafé
+Hier helfen Freiwillige beim Reparieren von kleinen Dingen, zum Beispiel Lampen oder Toastern. Du kannst dabei viel Deutsch sprechen: „Können Sie mir zeigen, wie das geht?“
+
+> Öffne keine elektrischen Geräte, wenn du das nicht gelernt hast.
+
+Dieser Text hilft dir bei der Sprache. Er ist keine Rechtsberatung. Für den Anruf kannst du mit dem Text [Telefonieren auf Deutsch](tag:02-18) üben.
+
+quiz: Du möchtest den Preis vor der Arbeit wissen. Worum bittest du?
+- [ ] um eine Mahnung
+- [x] um einen Kostenvoranschlag
+- [ ] um eine Quittung
+! Den Kostenvoranschlag bekommst du vor der Arbeit. Eine Quittung bekommst du, wenn du bezahlt hast. Eine Mahnung kommt, wenn du nicht bezahlt hast.
+=== ar
+titel: كيف تتفق مع حِرفي بالألمانية على العمل والسعر؟
+seo: التحدث مع الحرفيين بالألمانية: جمل للإصلاح والسعر
+meta: صف العطل بجملة قصيرة، واتفق على الموعد، واسأل عن السعر قبل بدء العمل: جمل ألمانية جاهزة مع شرح معنى Kostenvoranschlag وFestpreis.
+alt: أشخاص من أعمار مختلفة يصلحون معًا محمصة خبز ومصباحًا ودراجة في مقهى للإصلاح
+---
+صنبور يقطر طوال الليل، ورقم هاتف سبّاك أمامك. ماذا تقول؟ {Der Wasserhahn tropft.} ثلاث كلمات تكفي للبداية. وبعدها تحتاج إلى أمرين: موعد، وسؤال واضح عن السعر قبل أن يبدأ العمل.
+
+إن كنت مستأجرًا فتحدث مع المالك أولًا ولا تطلب الإصلاح بنفسك. تجد نموذجًا في مقال [الكتابة إلى المالك](tag:06-14).
+
+## صف العطل
+اذكر الشيء وما يفعله أو لا يفعله:
+
+- {Die Waschmaschine pumpt nicht ab.} الغسالة لا تصرّف الماء.
+- {Das Licht im Flur flackert.} ضوء الممر يرتجف.
+- {Die Tür klemmt.} الباب يعلق.
+- {Der Toaster geht nicht mehr an.} محمصة الخبز لم تعد تعمل.
+
+ثم أضف منذ متى: {seit gestern} منذ أمس، {seit drei Tagen} منذ ثلاثة أيام.
+
+## اسأل عن السعر مسبقًا
+{Der Kostenvoranschlag} تقدير للتكلفة يُعطى لك قبل العمل. وهذه الأسئلة عادية ولا حرج فيها:
+
+1. {Was wird das ungefähr kosten?} كم سيكلف ذلك تقريبًا؟
+2. {Können Sie mir bitte einen schriftlichen Kostenvoranschlag machen?} هل يمكنك أن تعطيني تقديرًا مكتوبًا للتكلفة؟
+3. {Ist der Kostenvoranschlag kostenlos?} هل هذا التقدير مجاني؟
+4. {Kommen die Kosten für die Anfahrt noch dazu?} هل تُضاف أجرة الطريق؟
+5. {Bitte rufen Sie mich an, bevor es teurer wird.} اتصل بي من فضلك قبل أن ترتفع التكلفة.
+
+في ألمانيا لا يحق للحرفي أن يطلب أجرًا عن التقدير إلا إذا اتفقتما على ذلك مسبقًا، كما تذكر جمعية حماية المستهلك {Verbraucherzentrale} (حتى عام 2026). والتقدير ليس سعرًا نهائيًا بالضرورة، لكن على الشركة أن تخبرك فورًا إذا زادت التكلفة على نحو 15 إلى 20 في المئة. ولمزيد من الاطمئنان اطلب سعرًا ثابتًا: {Können wir einen Festpreis vereinbaren?}
+
+## اتفق على الموعد
+{Wann können Sie vorbeikommen?} متى يمكنك أن تأتي؟ قد يكون الجواب مدة لا ساعة محددة: {zwischen acht und zwölf}. فاطلب مكالمة قصيرة: {Können Sie bitte kurz anrufen, bevor Sie kommen?}
+
+وبعد الانتهاء افحصا العمل معًا، واطلب فاتورة مفصلة: {Ich hätte gern eine Rechnung.}
+
+## خيار آخر: مقهى الإصلاح
+في {Reparaturcafé} يساعدك متطوعون على إصلاح أشياء صغيرة كالمصابيح ومحمصات الخبز. تجلس بجانبهم وتتحدث، فتتدرب على اللغة أيضًا: {Können Sie mir zeigen, wie das geht?} هل تريني كيف يتم ذلك؟
+
+> لا تفتح الأجهزة الكهربائية ولا تلمس الأسلاك إن لم تكن مؤهلًا لذلك.
+
+هذا المقال يساعدك في اللغة وليس استشارة قانونية. وإن كانت المكالمة تقلقك فاستعد لها بمقال [المكالمات الهاتفية بالألمانية](tag:02-18).
+
+quiz: تريد أن تعرف السعر قبل بدء العمل. ماذا تطلب؟
+- [ ] {eine Mahnung}
+- [x] {einen Kostenvoranschlag}
+- [ ] {eine Quittung}
+! {Der Kostenvoranschlag} يأتي قبل العمل. أما {die Quittung} فإيصال بعد الدفع، و{die Mahnung} تذكير يصلك إذا لم تدفع.

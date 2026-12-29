@@ -1,0 +1,155 @@
+tag: 02-28
+stufe: A2
+slug_de: tagebuch-auf-deutsch-schreiben
+links: writing, a2, grammar
+siehe: 02-21, 01-15, 01-09
+vokabeln:
+- das Tagebuch, ¨-er | diary | دفتر يوميات
+- der Satz, ¨-e | sentence | جملة
+- der Eintrag, ¨-e | entry | تدوينة
+- der Füller, - | fountain pen | قلم حبر
+- schreiben, schreibt, hat geschrieben | to write | يكتب
+- erleben, erlebt, hat erlebt | to experience | يعيش (تجربة)
+- müde | tired | متعب
+=== en
+titel: Keep a tiny German diary
+seo: Keep a German diary: three sentences a day
+meta: Three sentences a day are enough to practise German writing. Get a simple pattern, seven prompts for the week and a quick way to find mistakes.
+alt: A hand writes a page with a fountain pen
+---
+Three sentences. That is the whole task, and it takes about five minutes. A tiny diary works because the topic is always ready: your own day, with the words you really need.
+
+## A pattern for every evening
+Write one sentence for each question:
+
+1. **What happened?** {Heute habe ich lange gearbeitet.}
+2. **How was it?** {Es war anstrengend, aber mein Chef war zufrieden.}
+3. **What comes tomorrow?** {Morgen treffe ich meine Schwester.}
+
+You have now used the {Perfekt}, the past of {sein} and the present tense for a plan. If you hesitate between {ich habe} and {ich bin}, the rule is in [Perfekt with haben or sein](tag:02-21).
+
+## Seven prompts for seven days
+Without a prompt, many diaries say the same thing every day. These questions bring new words:
+
+- {Montag: Was hast du gegessen?}
+- {Dienstag: Mit wem hast du gesprochen?}
+- {Mittwoch: Was hat dich geärgert?}
+- {Donnerstag: Was hast du gekauft?}
+- {Freitag: Worüber hast du gelacht?}
+- {Samstag: Wo bist du gewesen?}
+- {Sonntag: Was war diese Woche schön?}
+
+## A real entry, with its mistakes
+Here is a first version: {Heute ich bin mit dem Bus gefahren. Der Bus war spät. Ich war müde.}
+
+And the better one: {Heute bin ich mit dem Bus gefahren. Der Bus hatte Verspätung, und ich war müde.}
+
+What changed? After {heute} the verb must come second. {Verspätung haben} is the usual expression when a bus is late. And {und} joins two short sentences.
+
+## Correct less, but correct well
+Do not hunt for every mistake. On Sunday, read the week's entries and check one point only. This week it might be the verb in second position, next week the capital letters of nouns.
+
+A missing word should not stop you. Write it in your own language, finish the sentence and look the word up afterwards. These gaps are your most personal vocabulary list.
+
+> Read yesterday's three sentences aloud before you write today's. That is a small speaking exercise for free.
+
+If you share the text with a tandem partner or use a correction tool, ask for the reason behind each change. Copying a perfect sentence teaches less than understanding one error.
+
+## Paper or phone?
+Both are fine. Handwriting slows you down, which gives you time to think about endings. On the phone, your diary is always with you, but switch off automatic corrections so that you make the decisions yourself. For longer texts such as emails, continue on our [writing page](page:writing).
+
+quiz: Which diary sentence has the correct word order?
+- [ ] {Heute ich habe viel gelernt.}
+- [x] {Heute habe ich viel gelernt.}
+- [ ] {Heute habe viel ich gelernt.}
+! {Heute} takes position one, so the verb {habe} follows directly. The subject {ich} comes after it, and the participle stands at the end.
+=== de
+titel: Ein kleines Tagebuch auf Deutsch
+seo: Tagebuch auf Deutsch schreiben: drei Sätze am Tag
+meta: Mit drei Sätzen am Tag übst du Schreiben auf Deutsch. Hier findest du ein einfaches Muster, sieben Fragen und Tipps zum Korrigieren.
+alt: Eine Hand schreibt mit einem Füller eine Seite
+---
+Schreib heute Abend drei Sätze. Mehr brauchst du nicht. Das Thema ist einfach: dein Tag. So lernst du die Wörter, die du wirklich brauchst.
+
+## Drei Fragen, drei Sätze
+1. **Was ist passiert?** Heute habe ich lange gearbeitet.
+2. **Wie war es?** Es war anstrengend, aber mein Chef war zufrieden.
+3. **Was kommt morgen?** Morgen treffe ich meine Schwester.
+
+Heißt es „ich habe“ oder „ich bin“? Das liest du im Artikel [Perfekt mit haben oder sein](tag:02-21).
+
+## Eine Frage für jeden Tag
+- Montag: Was hast du gegessen?
+- Dienstag: Mit wem hast du gesprochen?
+- Mittwoch: Was hat dich geärgert?
+- Donnerstag: Was hast du gekauft?
+- Freitag: Worüber hast du gelacht?
+- Samstag: Wo bist du gewesen?
+- Sonntag: Was war diese Woche schön?
+
+## Ein Beispiel
+So ist es noch nicht richtig: „Heute ich bin mit dem Bus gefahren. Der Bus war spät.“
+
+So ist es besser: „Heute bin ich mit dem Bus gefahren. Der Bus hatte Verspätung, und ich war müde.“
+
+Nach „heute“ kommt sofort das Verb. Und bei Bus und Bahn sagt man: Der Bus hat Verspätung.
+
+## Such nicht alle Fehler
+Lies am Sonntag deine Sätze von der ganzen Woche. Kontrolliere nur einen Punkt, zum Beispiel: Steht das Verb auf Position zwei? In der nächsten Woche nimmst du einen anderen Punkt.
+
+Fehlt dir ein Wort? Schreib es in deiner Sprache und such es später. So bekommst du deine eigene Wortliste.
+
+> Lies jeden Abend zuerst die Sätze von gestern laut vor. Dann übst du auch das Sprechen.
+
+Papier oder Handy? Beides ist gut. Mit der Hand schreibst du langsamer und hast mehr Zeit zum Denken. Längere Texte übst du auf der Seite [Schreiben](page:writing).
+
+quiz: In welchem Satz ist die Wortstellung richtig?
+- [ ] Heute ich habe viel gelernt.
+- [x] Heute habe ich viel gelernt.
+- [ ] Heute habe viel ich gelernt.
+! „Heute“ steht auf Position eins. Dann kommt das Verb „habe“ und danach „ich“. Das Partizip steht am Ende.
+=== ar
+titel: اكتب يومياتك بالألمانية في ثلاث جمل
+seo: كتابة اليوميات بالألمانية: ثلاث جمل كل يوم
+meta: ثلاث جمل كل مساء تكفي لتتدرب على الكتابة بالألمانية. إليك نموذجًا بسيطًا، وسؤالًا لكل يوم من أيام الأسبوع، وطريقة سهلة لتصحيح أخطائك.
+alt: يد تكتب صفحة بقلم حبر
+---
+أصعب ما في الكتابة بلغة جديدة هو سؤال «عمّ أكتب؟». دفتر اليوميات يجيب عنه كل مساء: اكتب عن يومك، ثلاث جمل فقط، في نحو خمس دقائق. وستتعلم بذلك الكلمات التي تحتاج إليها حياتك أنت.
+
+## ثلاثة أسئلة وثلاث جمل
+1. **ماذا حدث؟** {Heute habe ich lange gearbeitet.} عملت اليوم طويلًا.
+2. **كيف كان؟** {Es war anstrengend, aber mein Chef war zufrieden.} كان متعبًا، لكن مديري كان راضيًا.
+3. **ماذا ينتظرك غدًا؟** {Morgen treffe ich meine Schwester.} سألتقي أختي غدًا.
+
+لاحظ الجملة الثالثة: لا توجد فيها سين ولا «سوف»، فالمضارع مع كلمة {morgen} يكفي للمستقبل. وإذا احترت في الجملة الأولى بين {ich habe} و{ich bin} فاقرأ [متى نستخدم haben ومتى sein](tag:02-21).
+
+## سؤال لكل يوم
+- {Montag: Was hast du gegessen?} ماذا أكلت؟
+- {Dienstag: Mit wem hast du gesprochen?} مع من تحدثت؟
+- {Mittwoch: Was hat dich geärgert?} ما الذي أزعجك؟
+- {Donnerstag: Was hast du gekauft?} ماذا اشتريت؟
+- {Freitag: Worüber hast du gelacht?} مِمَّ ضحكت؟
+- {Samstag: Wo bist du gewesen?} أين كنت؟
+- {Sonntag: Was war diese Woche schön?} ما أجمل ما في هذا الأسبوع؟
+
+## مثال قبل التصحيح وبعده
+الصيغة الأولى: {Heute ich bin mit dem Bus gefahren. Der Bus war spät.}
+
+والصيغة الأفضل: {Heute bin ich mit dem Bus gefahren. Der Bus hatte Verspätung, und ich war müde.}
+
+في العربية يصح أن تقول «اليوم أنا ركبت الحافلة»، أما في الألمانية فبعد {heute} يأتي الفعل مباشرة. وعن تأخر الحافلة يُقال {Der Bus hat Verspätung}، أي حرفيًا «عندها تأخير».
+
+## صحّح نقطة واحدة في الأسبوع
+لا تطارد كل الأخطاء. اقرأ يوم الأحد ما كتبته في الأسبوع وراجع نقطة واحدة: موقع الفعل مثلًا، وفي الأسبوع التالي الحرف الكبير في أول الأسماء، وهو أمر لا وجود له في الكتابة العربية ويسهل نسيانه.
+
+وإذا نقصتك كلمة فاكتبها بالعربية وأكمل الجملة، ثم ابحث عنها بعد ذلك. ومن هذه الفراغات تتكون قائمة مفرداتك الشخصية.
+
+> قبل أن تكتب جمل اليوم، اقرأ جمل الأمس بصوت مسموع، فتتدرب على النطق أيضًا.
+
+الورق والهاتف كلاهما مناسب. لكن الكتابة باليد أبطأ، وتمنحك وقتًا للتفكير في النهايات. وعندما تصبح مستعدًا لنصوص أطول فانتقل إلى صفحة [الكتابة](page:writing).
+
+quiz: أي جملة ترتيب كلماتها صحيح؟
+- [ ] {Heute ich habe viel gelernt.}
+- [x] {Heute habe ich viel gelernt.}
+- [ ] {Heute habe viel ich gelernt.}
+! تحتل {heute} الموقع الأول، فيأتي الفعل {habe} بعدها مباشرة، ثم الفاعل {ich}، ويبقى اسم المفعول في آخر الجملة.

@@ -1,0 +1,166 @@
+tag: 07-14
+stufe: A2
+slug_de: links-rechts-geradeaus-woerter-fuer-den-weg
+links: vocabulary, a2, listening
+siehe: 01-25, 03-10, 05-07
+vokabeln:
+- links | (on the) left | يسارًا، على اليسار
+- rechts | (on the) right | يمينًا، على اليمين
+- gegenüber | opposite | مقابل
+- die Ecke, -n | corner | زاوية
+- der Kreisverkehr, -e | roundabout | دوّار
+- vorbei an (+ Dativ) | past | مرورًا بـ
+- entlang | along | على طول
+- das Ziel, -e | destination | وجهة
+=== en
+titel: Links, rechts, geradeaus: words for finding your way
+seo: Left, right and straight on: German direction words
+meta: Is it links, nach links or auf der linken Seite? Learn German direction words for turns, landmarks and routes, with a walk through an old town.
+alt: Two people stand with a map in an old town and one of them points the way
+---
+{Biegen Sie an der nächsten Kreuzung rechts ab.} Your phone can say this in German if you change its language, and then every walk becomes a listening exercise. These are the words it will use, and a few that only people use.
+
+## Left as a direction, left as a place
+English "left" covers two ideas. German often separates them:
+
+- **Where to?** {Gehen Sie nach links.} Go left.
+- **Where?** {Die Post ist links. Sie ist auf der linken Seite.} The post office is on the left.
+
+It works the same way with {rechts}, {oben} (up, upstairs) and {unten} (down, downstairs): {Ich gehe nach oben. Ich bin oben.} With the verb {abbiegen}, the {nach} is optional: {links abbiegen} and {nach links abbiegen} are both correct. {Geradeaus} never takes {nach}.
+
+## Landmarks beat street names
+People rarely describe a route in metres. They use things you can see.
+
+| German | English |
+| {an der Ampel} | at the traffic lights |
+| {im Kreisverkehr} | at the roundabout |
+| {um die Ecke} | round the corner |
+| {gegenüber vom Rathaus} | opposite the town hall |
+| {neben der Bäckerei} | next to the bakery |
+| {am Ende der Straße} | at the end of the street |
+
+{Gleich um die Ecke} is a popular answer. It means "very close", even if there is no corner.
+
+## Along, past, across, as far as
+Four little words describe the movement itself:
+
+- {Gehen Sie den Fluss entlang.} Walk along the river. {Entlang} comes after the noun, which is in the accusative.
+- {Gehen Sie an der Kirche vorbei.} Walk past the church. The dative goes in the middle, {vorbei} at the end.
+- {Gehen Sie über den Platz.} Walk across the square.
+- {Gehen Sie bis zum Brunnen.} Walk as far as the fountain.
+
+## A walk through the old town
+Follow this route with your finger on the table:
+
+{Sie stehen vor dem Bahnhof. Gehen Sie geradeaus bis zur Ampel und dann nach rechts. Gehen Sie an der Apotheke vorbei. Am Ende der Straße sehen Sie einen Turm. Das Museum ist gegenüber.}
+
+Where are you now? Opposite the tower. If you got there, you understood the whole text.
+
+> {Links} and {rechts} are easy to confuse under stress. Repeat the word and point: {Also hier nach links?}
+
+To ask the question in the first place, use the phrases in [asking for directions](tag:01-25). If {an der Ampel} and {an die Ampel} still look the same to you, read about [two-way prepositions](tag:03-10).
+
+quiz: Which sentence is correct?
+- [ ] {Gehen Sie vorbei die Kirche.}
+- [ ] {Gehen Sie an die Kirche vorbei.}
+- [x] {Gehen Sie an der Kirche vorbei.}
+! {An … vorbei} always takes the dative: {an der Kirche}. The noun stands between the two parts.
+=== de
+titel: Links, rechts, geradeaus: Wörter für den Weg
+seo: Links, rechts, geradeaus: Wegbeschreibung A2
+meta: Heißt es links oder nach links? Lerne Wörter für den Weg: Ampel, Ecke, Kreisverkehr, gegenüber, entlang und vorbei, mit einem kleinen Spaziergang.
+alt: Zwei Personen stehen mit einem Stadtplan in einer Altstadt, eine zeigt den Weg
+---
+„Biegen Sie an der nächsten Kreuzung rechts ab.“ Das sagt dein Handy, wenn die Karten-App auf Deutsch ist. Stell die Sprache um, dann übst du bei jedem Spaziergang.
+
+## Links oder nach links?
+- Wohin? Gehen Sie nach links.
+- Wo? Die Post ist links. Sie ist auf der linken Seite.
+
+So ist es auch bei anderen Wörtern: Ich gehe nach oben. Ich bin oben. Bei „abbiegen“ geht beides: links abbiegen oder nach links abbiegen. Vor „geradeaus“ steht nie „nach“.
+
+## Orte, die du sehen kannst
+- an der Ampel
+- im Kreisverkehr
+- um die Ecke
+- gegenüber vom Rathaus
+- neben der Bäckerei
+- am Ende der Straße
+
+„Gleich um die Ecke“ heißt oft nur: Es ist sehr nah.
+
+## Vier kleine Wörter
+
+| Wort | Beispiel |
+| entlang | Gehen Sie den Fluss entlang. |
+| vorbei | Gehen Sie an der Kirche vorbei. |
+| über | Gehen Sie über den Platz. |
+| bis zu | Gehen Sie bis zum Brunnen. |
+
+„Entlang“ steht nach dem Nomen. Bei „an … vorbei“ steht das Nomen in der Mitte, und es steht im Dativ.
+
+## Ein Spaziergang
+Lies den Text und zeig den Weg mit dem Finger auf dem Tisch:
+
+Sie stehen vor dem Bahnhof. Gehen Sie geradeaus bis zur Ampel und dann nach rechts. Gehen Sie an der Apotheke vorbei. Am Ende der Straße sehen Sie einen Turm. Das Museum ist gegenüber.
+
+> Wiederhole die Richtung und zeig mit der Hand: „Also hier nach links?“
+
+Die passenden Fragen findest du im Artikel [Nach dem Weg fragen](tag:01-25). Zu „an der“ und „an die“ gibt es einen Text über [Wechselpräpositionen](tag:03-10).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Gehen Sie vorbei die Kirche.
+- [ ] Gehen Sie an die Kirche vorbei.
+- [x] Gehen Sie an der Kirche vorbei.
+! Bei „an … vorbei“ steht immer der Dativ: an der Kirche. Das Nomen steht in der Mitte.
+=== ar
+titel: يمين، يسار، إلى الأمام: كلمات الطريق بالألمانية
+seo: كلمات الاتجاهات بالألمانية: links وrechts وgeradeaus
+meta: متى تقول links ومتى nach links؟ كلمات ألمانية لوصف الطريق: الإشارة والدوّار والزاوية وgegenüber وentlang وvorbei، مع جولة قصيرة في بلدة قديمة.
+alt: شخصان يحملان خريطة في بلدة قديمة وأحدهما يشير إلى الطريق
+---
+{Biegen Sie an der nächsten Kreuzung rechts ab.} أي: انعطف يمينًا عند التقاطع القادم. غيّر لغة تطبيق الخرائط في هاتفك إلى الألمانية، فتصبح كل نزهة تمرينًا على الاستماع. وهذه هي الكلمات التي ستسمعها.
+
+## «يسارًا» و«على اليسار»
+تفرّق العربية بين الحركة والمكان: «اتجه يسارًا» و«البريد على اليسار». والألمانية تفعل الشيء نفسه:
+
+- **إلى أين؟** {Gehen Sie nach links.} اتجه يسارًا.
+- **أين؟** {Die Post ist links. Sie ist auf der linken Seite.} البريد على اليسار.
+
+وعلى هذا النحو: {Ich gehe nach oben} أصعد إلى فوق، و{Ich bin oben} أنا فوق. ومع الفعل {abbiegen} يصح الوجهان: {links abbiegen} و{nach links abbiegen}. أما {geradeaus} فلا تسبقها {nach} أبدًا.
+
+## معالم تراها بعينك
+يصف الناس الطريق غالبًا بما يُرى لا بالأمتار:
+
+| الألمانية | العربية |
+| {an der Ampel} | عند إشارة المرور |
+| {im Kreisverkehr} | في الدوّار |
+| {um die Ecke} | خلف الزاوية |
+| {gegenüber vom Rathaus} | مقابل مبنى البلدية |
+| {neben der Bäckerei} | بجانب المخبز |
+| {am Ende der Straße} | في آخر الشارع |
+
+وكثيرًا ما تسمع {gleich um die Ecke}، ومعناها «قريب جدًا» حتى لو لم تكن هناك زاوية.
+
+## أربع كلمات تصف الحركة
+- {Gehen Sie den Fluss entlang.} سر على طول النهر. تأتي {entlang} بعد الاسم، والاسم في حالة {Akkusativ}.
+- {Gehen Sie an der Kirche vorbei.} مرّ بالكنيسة. الاسم في الوسط في حالة {Dativ}، و{vorbei} في الآخر.
+- {Gehen Sie über den Platz.} اعبر الساحة.
+- {Gehen Sie bis zum Brunnen.} سر حتى النافورة.
+
+## جولة في البلدة القديمة
+اقرأ وتتبّع الطريق بإصبعك على الطاولة:
+
+{Sie stehen vor dem Bahnhof. Gehen Sie geradeaus bis zur Ampel und dann nach rechts. Gehen Sie an der Apotheke vorbei. Am Ende der Straße sehen Sie einen Turm. Das Museum ist gegenüber.}
+
+تبدأ أمام محطة القطار، وتمشي حتى الإشارة ثم يمينًا، وتمر بالصيدلية، وترى برجًا في آخر الشارع. والمتحف مقابل البرج.
+
+> عند الشك كرّر الاتجاه وأشر بيدك: {Also hier nach links?} إذن من هنا يسارًا؟
+
+لتطرح السؤال نفسه استعن بمقال [السؤال عن الطريق](tag:01-25). وإن التبس عليك الفرق بين {an der Ampel} و{an die Ampel} فاقرأ عن [حروف الجر ذات الحالتين](tag:03-10).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Gehen Sie vorbei die Kirche.}
+- [ ] {Gehen Sie an die Kirche vorbei.}
+- [x] {Gehen Sie an der Kirche vorbei.}
+! التركيب {an … vorbei} يأخذ دائمًا حالة {Dativ}: {an der Kirche}، ويقع الاسم بين الجزأين.

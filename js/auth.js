@@ -149,7 +149,7 @@ async function verknuepfen(v, u) {
 }
 const anbieterObjekt = (v, id) => {
   if (id === 'google.com') { const p = new v.A.GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' }); return p; }
-  const p = new v.A.OAuthProvider('apple.com'); p.addScope('email'); p.addScope('name'); p.setCustomParameters({ locale: { de: 'de_DE', en: 'en_US', ar: 'ar_SA' }[sprache] || 'en_US' }); return p;
+  const p = new v.A.OAuthProvider('apple.com'); p.addScope('email'); p.addScope('name'); p.setCustomParameters({ locale: { de: 'de_DE', en: 'en_US', ar: 'ar_SA', fr: 'fr_FR' }[sprache] || 'en_US' }); return p;
 };
 async function mailSenden(v, u) {
   const d = await bestaetigungsMail(u);

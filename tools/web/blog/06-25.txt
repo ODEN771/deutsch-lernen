@@ -1,0 +1,142 @@
+tag: 06-25
+stufe: B1
+slug_de: goethe-b1-schreiben-tipps
+links: goethe, writing, b1
+siehe: 04-11, 05-18, 05-20
+vokabeln:
+- die Aufgabe, -n | task | مهمة، تمرين
+- die Meinung, -en | opinion | رأي
+- begründen, begründet, hat begründet | to give reasons for | يعلّل، يبرر
+- die Anrede, -n | greeting, form of address | المخاطبة في بداية الرسالة
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- sich entschuldigen, entschuldigt sich, hat sich entschuldigt | to apologise | يعتذر
+- der Antwortbogen, ¨- | answer sheet | ورقة الإجابة
+- überprüfen, überprüft, hat überprüft | to check | يراجع، يتحقق
+=== en
+titel: How to pass the Goethe B1 writing module
+seo: Goethe B1 writing module: tasks, time and model text
+meta: Three tasks in 60 minutes: how the writing module of the Goethe-Zertifikat B1 works, how to plan your time, and an own model text to learn from.
+alt: A woman writes a text by hand, an hourglass stands on the table beside her
+---
+Sixty minutes, three texts, about 200 words in total. The writing module of the Goethe-Zertifikat B1 is less about brilliant German than about answering exactly what is asked.
+
+## What you have to write
+
+| Task | Text | Length | Suggested time |
+| 1 | personal email to a friend | about 80 words | 20 minutes |
+| 2 | your opinion in an online discussion | about 80 words | 25 minutes |
+| 3 | short formal email | about 40 words | 15 minutes |
+
+You may start with any task. Dictionaries and phones are not allowed. The module has 100 points and you pass with 60 (as of 2026). This describes the Goethe exam. telc Deutsch B1 is different: there you write one email in 30 minutes.
+
+## What the examiners look at
+The official model test names four criteria: {Erfüllung}, {Kohärenz}, {Wortschatz} and {Strukturen}. In plain words: task, connection, vocabulary, grammar.
+
+The first one decides. If a text misses the topic or has less than half the required words, that task gets no points at all. So write something about every bullet point.
+
+## A model for task 2
+This is our own example, not an exam text. The question: should phones be forbidden in restaurants?
+
+{Ich finde, dass man im Restaurant kein Handy braucht. Wenn ich mit Freunden esse, möchte ich mit ihnen reden. Letzte Woche saß am Nebentisch eine Familie, und alle haben nur auf ihr Handy geschaut. Das fand ich traurig. Andererseits kann ein Handy auch praktisch sein, zum Beispiel wenn man auf einen wichtigen Anruf wartet. Dann sollte man aber kurz nach draußen gehen. Meiner Meinung nach brauchen wir kein Verbot. Es wäre aber schön, wenn das Handy beim Essen in der Tasche bliebe.}
+
+Look at the skeleton: opinion, reason, example, other side, conclusion. More linking words are in our article on [useful connectors](tag:05-20).
+
+## Your hour, minute by minute
+1. Underline the points in the task and note one idea for each.
+2. Write directly on the answer sheet, or leave enough time to copy. Only the answer sheet is marked.
+3. Check {du} and {Sie}. Task 1 needs {du}, task 3 normally needs {Sie}.
+4. Use the last three minutes for verbs: position, ending, tense.
+
+> Count the words of one normal line in your handwriting. In the exam you then only count lines.
+
+Greetings and closings for tasks 1 and 3 are explained in [how to write a German email](tag:04-11). For the day itself, read our [exam day tips](tag:05-18).
+
+quiz: {Aufgabe 3: Sie schreiben Ihrer Kursleiterin, Frau Sommer, dass Sie morgen nicht kommen können.} Which beginning fits?
+- [ ] {Hi Susi, ich komm morgen nicht.}
+- [x] {Sehr geehrte Frau Sommer, leider kann ich morgen nicht zum Kurs kommen.}
+- [ ] {Sehr geehrte Frau Sommer, du musst morgen ohne mich anfangen.}
+! The email is formal, so the greeting and the {Sie} form must match. The third option mixes {Sehr geehrte} with {du}.
+=== de
+titel: Goethe-Zertifikat B1: So schaffst du das Modul Schreiben
+seo: Goethe B1 Schreiben: Aufgaben, Zeit und Beispieltext
+meta: Drei Aufgaben in 60 Minuten: Erfahre, was du im Modul Schreiben machen musst, was bewertet wird und wie ein eigener Beispieltext aussieht.
+alt: Eine Frau schreibt einen Text mit der Hand, neben ihr steht eine Sanduhr
+---
+Im Modul Schreiben hast du 60 Minuten Zeit für drei Texte. Zusammen sind das ungefähr 200 Wörter. Du brauchst keine perfekten Sätze. Wichtig ist, dass du genau auf die Aufgabe antwortest.
+
+## Die drei Aufgaben
+
+| Aufgabe | Text | Länge | Zeit |
+| 1 | persönliche E-Mail | circa 80 Wörter | 20 Minuten |
+| 2 | Meinung in einer Online-Diskussion | circa 80 Wörter | 25 Minuten |
+| 3 | kurze formelle E-Mail | circa 40 Wörter | 15 Minuten |
+
+Du kannst mit jeder Aufgabe beginnen. Wörterbuch und Handy sind nicht erlaubt. Es gibt höchstens 100 Punkte, und mit 60 Punkten hast du bestanden (Stand 2026). Bei telc Deutsch B1 ist es anders: Dort schreibst du nur eine E-Mail in 30 Minuten.
+
+## Was wird bewertet?
+Im offiziellen Modellsatz stehen vier Kriterien: Erfüllung, Kohärenz, Wortschatz und Strukturen. Das erste ist besonders wichtig. Wenn du das Thema verfehlst oder weniger als die Hälfte der Wörter schreibst, bekommst du für diese Aufgabe null Punkte. Schreib deshalb zu jedem Punkt etwas.
+
+## Ein Beispiel für Aufgabe 2
+Dieser Text ist von uns und kommt nicht aus einer Prüfung. Das Thema: Soll man Handys im Restaurant verbieten?
+
+Ich finde, dass man im Restaurant kein Handy braucht. Wenn ich mit Freunden esse, möchte ich mit ihnen reden. Letzte Woche saß am Nebentisch eine Familie, und alle haben nur auf ihr Handy geschaut. Das fand ich traurig. Andererseits kann ein Handy auch praktisch sein, zum Beispiel wenn man auf einen wichtigen Anruf wartet. Dann sollte man aber kurz nach draußen gehen. Meiner Meinung nach brauchen wir kein Verbot. Es wäre aber schön, wenn das Handy beim Essen in der Tasche bliebe.
+
+Der Aufbau ist einfach: Meinung, Grund, Beispiel, andere Seite, Schluss. Gute [Verbindungswörter](tag:05-20) helfen dir dabei.
+
+## So nutzt du die Zeit
+1. Markiere alle Punkte in der Aufgabe.
+2. Notiere zu jedem Punkt eine Idee.
+3. Schreib auf den Antwortbogen. Nur dieser Text zählt.
+4. Kontrolliere am Ende die Verben und „du“ oder „Sie“.
+
+> Zähl zu Hause, wie viele Wörter in eine Zeile deiner Handschrift passen. In der Prüfung zählst du dann nur die Zeilen.
+
+Anrede und Gruß findest du im Text über [E-Mails auf Deutsch](tag:04-11).
+
+quiz: Aufgabe 3: Sie schreiben Ihrer Kursleiterin, Frau Sommer, dass Sie morgen nicht kommen können. Welcher Anfang passt?
+- [ ] Hi Susi, ich komm morgen nicht.
+- [x] Sehr geehrte Frau Sommer, leider kann ich morgen nicht zum Kurs kommen.
+- [ ] Sehr geehrte Frau Sommer, du musst morgen ohne mich anfangen.
+! Die E-Mail ist formell. Zu „Sehr geehrte Frau Sommer“ passt nur „Sie“ und nicht „du“.
+=== ar
+titel: كيف تنجح في قسم الكتابة في امتحان غوته B1؟
+seo: الكتابة في امتحان غوته B1: المهام والوقت ونموذج
+meta: ثلاث مهام في 60 دقيقة: شكل قسم الكتابة في امتحان Goethe-Zertifikat B1، ومعايير التصحيح، ونص نموذجي من إعدادنا مع خطة للوقت.
+alt: امرأة تكتب نصًا بخط يدها وبجانبها ساعة رملية على الطاولة
+---
+ستون دقيقة وثلاثة نصوص ونحو 200 كلمة: هذا هو قسم الكتابة في {Goethe-Zertifikat B1}. لا ينتظر منك المصححون لغة أدبية، بل إجابة دقيقة عن المطلوب.
+
+## ماذا ستكتب؟
+
+| المهمة | النص | الطول | الوقت المقترح |
+| 1 | رسالة شخصية إلى صديق | نحو 80 كلمة | 20 دقيقة |
+| 2 | رأيك في نقاش على الإنترنت | نحو 80 كلمة | 25 دقيقة |
+| 3 | رسالة رسمية قصيرة | نحو 40 كلمة | 15 دقيقة |
+
+يمكنك أن تبدأ بأي مهمة، ولا يُسمح بالقاموس ولا بالهاتف. للقسم 100 نقطة، وتنجح فيه ابتداءً من 60 نقطة (حتى عام 2026). هذا الوصف لامتحان غوته وحده. أما في {telc Deutsch B1} فتكتب رسالة واحدة في 30 دقيقة.
+
+## على ماذا يُصحَّح النص؟
+يذكر النموذج الرسمي أربعة معايير: {Erfüllung} أي تنفيذ المهمة، و{Kohärenz} أي ترابط النص، و{Wortschatz} أي المفردات، و{Strukturen} أي القواعد. والأول حاسم: إذا خرجت عن الموضوع أو كتبت أقل من نصف الكلمات المطلوبة فلن تحصل على أي نقطة في تلك المهمة. لذلك اكتب شيئًا عن كل نقطة مطلوبة، ولو جملة واحدة.
+
+## نموذج للمهمة الثانية
+هذا النص من إعدادنا وليس من امتحان. السؤال: هل ينبغي منع الهواتف في المطاعم؟
+
+{Ich finde, dass man im Restaurant kein Handy braucht. Wenn ich mit Freunden esse, möchte ich mit ihnen reden. Letzte Woche saß am Nebentisch eine Familie, und alle haben nur auf ihr Handy geschaut. Das fand ich traurig. Andererseits kann ein Handy auch praktisch sein, zum Beispiel wenn man auf einen wichtigen Anruf wartet. Dann sollte man aber kurz nach draußen gehen. Meiner Meinung nach brauchen wir kein Verbot. Es wäre aber schön, wenn das Handy beim Essen in der Tasche bliebe.}
+
+لاحظ البناء: رأي، ثم سبب، ثم مثال، ثم وجهة النظر الأخرى، ثم خاتمة. يصلح هذا الهيكل لمعظم الموضوعات. ابدأ برأيك مباشرة بلا مقدمة طويلة، فعدد الكلمات محدود. وستساعدك [أدوات الربط](tag:05-20) على وصل الجمل.
+
+## خطة الوقت
+1. ضع خطًا تحت النقاط المطلوبة واكتب فكرة لكل منها.
+2. اكتب على ورقة الإجابة مباشرة، أو اترك وقتًا كافيًا للنقل، فالمصحح لا يقرأ غيرها.
+3. راجع {du} و{Sie}: الأولى للمهمة 1، والثانية عادة للمهمة 3.
+4. خصص آخر ثلاث دقائق للأفعال: موقعها ونهايتها وزمنها.
+
+> احسب في البيت كم كلمة ألمانية تكتب في السطر الواحد بخط يدك. عندها يكفيك في الامتحان أن تعد الأسطر.
+
+صيغ التحية والختام مشروحة في مقال [كتابة الرسائل بالألمانية](tag:04-11)، ونصائح اليوم نفسه في مقال [يوم الامتحان](tag:05-18).
+
+quiz: {Aufgabe 3: Sie schreiben Ihrer Kursleiterin, Frau Sommer, dass Sie morgen nicht kommen können.} أي بداية هي المناسبة؟
+- [ ] {Hi Susi, ich komm morgen nicht.}
+- [x] {Sehr geehrte Frau Sommer, leider kann ich morgen nicht zum Kurs kommen.}
+- [ ] {Sehr geehrte Frau Sommer, du musst morgen ohne mich anfangen.}
+! الرسالة رسمية، فيجب أن تتفق التحية مع صيغة {Sie}. والخيار الثالث يخلط بين {Sehr geehrte} و{du}.

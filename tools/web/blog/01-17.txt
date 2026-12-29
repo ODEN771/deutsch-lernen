@@ -1,0 +1,175 @@
+tag: 01-17
+stufe: A1
+slug_de: praesens-endungen-und-vokalwechsel
+links: grammar, a1, exercises
+siehe: 01-11, 01-29, 01-09
+vokabeln:
+- wohnen | to live, to reside | يسكن
+- fahren | to drive, to go | يقود، يسافر
+- sprechen | to speak | يتحدث
+- lesen | to read | يقرأ
+- essen | to eat | يأكل
+- schlafen | to sleep | ينام
+- heißen | to be called | يُدعى (اسمه)
+- die Endung, -en | ending | نهاية الكلمة
+=== en
+titel: German present tense: endings and vowel changes
+seo: German present tense: endings and vowel changes (table)
+meta: One table of endings covers most German verbs. Add the vowel change in fahren, sprechen and lesen, and you can talk about today and tomorrow.
+alt: A woman builds an arch of bricks with a spirit level.
+---
+Take {wohnen}, remove {-en}, and you have the stem {wohn-}. Everything in the German present tense is built on that stem, like bricks on a base.
+
+## The endings
+
+| Person | Ending | {wohnen} |
+| {ich} | {-e} | {wohne} |
+| {du} | {-st} | {wohnst} |
+| {er, sie, es} | {-t} | {wohnt} |
+| {wir} | {-en} | {wohnen} |
+| {ihr} | {-t} | {wohnt} |
+| {sie, Sie} | {-en} | {wohnen} |
+
+Two shortcuts: {wir} and {sie/Sie} look exactly like the dictionary form of almost every verb. And {er} and {ihr} share the ending {-t}, at least with regular verbs.
+
+In fast speech the {-e} of {ich} often disappears: {Ich hab keine Zeit.} Write the full form.
+
+## Two small repairs for the tongue
+
+Try to say "arbeitst". It is a mess, so German puts in an {e} after a stem in {-t} or {-d}: {du arbeitest}, {er arbeitet}, {sie findet}.
+
+If the stem ends in {-s}, {-ß}, {-z} or {-x}, {du} adds only {-t}: {du heißt}, {du tanzt}, {du reist}.
+
+## The vowel that moves
+
+Some common verbs change their vowel, but only with {du} and {er/sie/es}. There are three patterns:
+
+- **a → ä:** {ich fahre, du fährst, er fährt}. Also {schlafen}, {tragen}, {waschen}.
+- **e → i:** {ich spreche, du sprichst, sie spricht}. Also {essen}, {geben}, {helfen}, {nehmen}.
+- **e → ie:** {ich lese, du liest, er liest}. Also {sehen}, {empfehlen}.
+
+{Nehmen} changes a little more: {du nimmst, er nimmt}. You cannot see from the infinitive whether a verb does this. {Leben} stays regular ({er lebt}), while {geben} changes ({er gibt}).
+
+> Learn the {er} form together with the verb: {fahren, er fährt}. If you know that one, you also know the {du} form.
+
+## One tense, three jobs
+
+The present tense describes what happens now, what happens regularly and what is planned:
+
+- {Ich lese gerade.} I am reading right now.
+- {Ich lese jeden Abend.} I read every evening.
+- {Morgen fahre ich nach Bonn.} Tomorrow I'm going to Bonn.
+
+In the last sentence a time word such as {morgen} is enough to show the future.
+
+{Sein}, {haben} and {werden} have their own forms, and modal verbs such as {können} do too. Learn them separately. If you wonder why {fahre} stands before {ich} above, read about [the verb in second place](tag:01-11). Then test the endings with some [exercises](page:exercises).
+
+quiz: Which form fits? {Mein Bruder … gern Auto.}
+- [ ] {fahrt}
+- [x] {fährt}
+- [ ] {fährst}
+! {Mein Bruder} is {er}. The ending is {-t}, and {fahren} changes a to ä: {er fährt}.
+=== de
+titel: Präsens: Endungen und Vokalwechsel
+seo: Präsens im Deutschen: Endungen und Vokalwechsel
+meta: Ich wohne, du wohnst, er wohnt: Hier siehst du alle Endungen im Präsens in einer Tabelle und lernst, wann aus fahren fährt und aus lesen liest wird.
+alt: Eine Frau baut mit einer Wasserwaage einen Bogen aus Ziegeln.
+---
+Nimm das Verb „wohnen“ und streich „-en“. Jetzt hast du den Stamm: wohn-. An den Stamm kommt die Endung.
+
+## Die Endungen
+
+| Person | Endung | wohnen |
+| ich | -e | wohne |
+| du | -st | wohnst |
+| er, sie, es | -t | wohnt |
+| wir | -en | wohnen |
+| ihr | -t | wohnt |
+| sie, Sie | -en | wohnen |
+
+„Wir“ und „sie“ sind leicht: Die Form ist fast immer wie im Wörterbuch.
+
+## Kleine Hilfen beim Sprechen
+
+Endet der Stamm auf -t oder -d? Dann kommt ein „e“ dazu: du arbeit**e**st, er arbeit**e**t, sie find**e**t.
+
+Endet der Stamm auf -s, -ß oder -z? Dann hat „du“ nur ein -t: du heißt, du tanzt, du reist.
+
+## Der Vokal ändert sich
+
+Bei einigen Verben ist der Vokal bei „du“ und „er/sie/es“ anders:
+
+- **a → ä:** ich fahre, du fährst, er fährt (auch: schlafen, tragen)
+- **e → i:** ich spreche, du sprichst, sie spricht (auch: essen, geben, helfen)
+- **e → ie:** ich lese, du liest, er liest (auch: sehen)
+
+Bei „wir“, „ihr“ und „sie“ bleibt der Vokal gleich: wir fahren, ihr fahrt, sie fahren.
+
+> Lern immer zwei Formen: fahren, er fährt. Dann kennst du auch „du fährst“.
+
+## Wann benutzt du das Präsens?
+
+- jetzt: Ich lese gerade.
+- immer wieder: Ich lese jeden Abend.
+- in der Zukunft: Morgen fahre ich nach Bonn.
+
+Warum steht „fahre“ hier vor „ich“? Das erklärt der Text über [das Verb auf Position 2](tag:01-11). Danach kannst du die Endungen mit [Übungen](page:exercises) trainieren.
+
+quiz: Welche Form passt? Mein Bruder … gern Auto.
+- [ ] fahrt
+- [x] fährt
+- [ ] fährst
+! „Mein Bruder“ ist „er“. Die Endung ist -t, und aus a wird ä: er fährt.
+=== ar
+titel: المضارع في الألمانية: نهايات الأفعال وتغيّر الحرف
+seo: تصريف الفعل المضارع في الألمانية: جدول وأمثلة
+meta: جدول واحد يكفي لتصريف معظم الأفعال الألمانية في المضارع. تعلّم النهايات، ومتى تتغير حروف العلة في fahren وsprechen وlesen، مع أمثلة واختبار.
+alt: امرأة تبني قوساً من الطوب مستعينة بميزان ماء.
+---
+في العربية يتغير أول الفعل المضارع: أسكن، تسكن، يسكن. في الألمانية يبقى الأول ثابتاً ويتغير الآخر: {ich wohne}، {du wohnst}، {er wohnt}. احذف {-en} من المصدر {wohnen} يبقَ الجذع {wohn-}، ثم أضف النهاية المناسبة.
+
+## جدول النهايات
+
+| الضمير | النهاية | {wohnen} |
+| {ich} | {-e} | {wohne} |
+| {du} | {-st} | {wohnst} |
+| {er, sie, es} | {-t} | {wohnt} |
+| {wir} | {-en} | {wohnen} |
+| {ihr} | {-t} | {wohnt} |
+| {sie, Sie} | {-en} | {wohnen} |
+
+لاحظ أمرين. لا يوجد مثنى، ولا فرق في الفعل بين المذكر والمؤنث: {er wohnt} و{sie wohnt}. ولا يمكنك حذف الضمير كما نفعل حين نقول «أسكن في برلين»، بل يجب أن تقول {Ich wohne in Berlin}.
+
+## تعديلان لتسهيل النطق
+
+إذا انتهى الجذع بـ {-t} أو {-d} أضفنا {e} قبل النهاية: {du arbeitest}، {er arbeitet}، {sie findet}.
+
+وإذا انتهى بـ {-s} أو {-ß} أو {-z} أخذ الضمير {du} نهاية {-t} فقط: {du heißt}، {du tanzt}، {du reist}.
+
+## أفعال يتغير فيها حرف العلة
+
+يحدث التغير مع {du} ومع {er/sie/es} فقط:
+
+- **a تصبح ä:** {ich fahre, du fährst, er fährt}، ومثله {schlafen} و{tragen}
+- **e تصبح i:** {ich spreche, du sprichst, sie spricht}، ومثله {essen} و{geben} و{helfen}
+- **e تصبح ie:** {ich lese, du liest, er liest}، ومثله {sehen}
+
+لا يخبرك المصدر بذلك، فالفعل {leben} منتظم ({er lebt}) أما {geben} فيتغير ({er gibt}).
+
+> احفظ الفعل مع صيغة {er}: {fahren, er fährt}. منها تعرف صيغة {du} أيضاً.
+
+## زمن واحد لثلاثة معانٍ
+
+- الآن: {Ich lese gerade.} أنا أقرأ الآن.
+- عادة: {Ich lese jeden Abend.} أقرأ كل مساء.
+- خطة قادمة: {Morgen fahre ich nach Bonn.} سأسافر غداً إلى بون.
+
+في المثال الأخير تكفي كلمة {morgen} للدلالة على المستقبل، فلا تحتاج إلى مقابل للسين أو «سوف». أما {sein} و{haben} والأفعال المساعدة مثل {können} فلها صيغ خاصة تُحفظ وحدها.
+
+ولماذا جاء {fahre} قبل {ich}؟ الجواب في مقال [الفعل في الموضع الثاني](tag:01-11). ثم ثبّت النهايات مع [التمارين](page:exercises).
+
+quiz: ما الصيغة المناسبة؟ {Mein Bruder … gern Auto.}
+- [ ] {fahrt}
+- [x] {fährt}
+- [ ] {fährst}
+! {Mein Bruder} تقابل الضمير {er}، فالنهاية {-t}، ويتغير الحرف a إلى ä: {er fährt}.

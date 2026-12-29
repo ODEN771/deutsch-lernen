@@ -1,0 +1,141 @@
+tag: 11-21
+stufe: A2
+slug_de: woerter-aus-dem-arabischen-und-franzoesischen
+links: vocabulary, arabic, a2
+siehe: 02-20, 02-26, 09-26
+vokabeln:
+- der Zucker (nur Singular) | sugar | سكر
+- der Koffer, - | suitcase | حقيبة سفر
+- die Matratze, -n | mattress | فرشة، مرتبة
+- die Ziffer, -n | digit, numeral | رقم (من 0 إلى 9)
+- das Büro, -s | office | مكتب
+- die Möbel (Plural) | furniture | أثاث
+- der Friseur, -e | hairdresser | حلاق، مصفف شعر
+- das Fremdwort, ¨-er | foreign word | كلمة أجنبية
+=== en
+titel: Zucker, Büro, Matratze: Arabic and French words in German
+seo: German words from Arabic and French: Zucker to Büro
+meta: Zucker, Sofa and Ziffer go back to Arabic, Büro and Möbel to French. See how these words travelled into German and why Koffer is a surprise.
+alt: A stone bridge joins a house with a red-tiled roof and a house with a dome and a palm tree
+---
+{Kaffee mit Zucker auf dem Sofa}: three nouns, and all three lead back to Arabic. No Arabic speaker brought them directly to Berlin. They travelled with traders, scholars and fashions, usually through other languages, and changed their sound on the way.
+
+## From Arabic, with stops on the way
+
+| German | Arabic origin | Route |
+| {der Zucker} | {sukkar} | from India, through Arabic and Italian |
+| {der Kaffee} | {qahwa} | through Turkish and French |
+| {das Sofa} | {ṣuffa}, a bench or stone ledge | through French |
+| {die Matratze} | {maṭraḥ}, something to sleep on | through Italian |
+| {das Magazin} | {maḫzan}, a storehouse | through Italian and French |
+| {der Alkohol} | {al-kuḥl}, a fine cosmetic powder | through Spanish and medieval Latin |
+
+{Alkohol} has the strangest career. The powder became a word for any fine essence, then for the "essence of wine", and finally for what is in the bottle. Its first two letters are still the Arabic article.
+
+{Die Ziffer} is a digit from 0 to 9. It comes from {ṣifr}, the Arabic word for "empty" and "zero". English "zero" has the same origin.
+
+## From French, with new spelling
+In the 17th and 18th centuries French was the language of fashion and of many courts, and German borrowed freely. {Das Büro} comes from {bureau}; the German spelling only appeared after 1920. {Die Möbel} comes from {meuble} and once meant movable property, which is what furniture is.
+
+Some words have two correct spellings: {das Portemonnaie} or {das Portmonee}, {der Friseur} or {der Frisör}.
+
+> A gender shortcut: French words in {-age} are masculine in French and feminine in German: {die Garage, die Etage, die Massage}.
+
+## Not quite what they seem
+**{Der Koffer}** is often said to be Arabic. The dictionary DWDS gives another path: Greek {kóphinos}, a basket, then Latin, then French {coffre}.
+
+**{Der Friseur}** looks purely French, but Paris says {coiffeur}. German built its own word from the verb {frisieren}.
+
+So a familiar sound is a good clue, not proof. The same is true of [false friends](tag:02-20).
+
+## Use it for learning
+If you speak Arabic, French or Italian, you have a head start with these words. Three things still need attention: the article, the plural and the stress. In many French words the stress comes late: {Friseur, Etage} (e-TA-ge), {Balkon}.
+
+Collect five objects at home and look up where their names come from. A short story sticks better than a bare translation. German has many other sources too, and it also builds [long words of its own](tag:02-26).
+
+quiz: Which of these words goes back to Arabic?
+- [ ] {das Büro}
+- [x] {die Matratze}
+- [ ] {die Möbel}
+! {Matratze} comes from Arabic {maṭraḥ} through Italian. {Büro} and {Möbel} were borrowed from French.
+=== de
+titel: Zucker, Büro, Matratze: Woher kommen diese Wörter?
+seo: Deutsche Wörter aus dem Arabischen und Französischen
+meta: Zucker und Sofa kommen aus dem Arabischen, Büro und Möbel aus dem Französischen. Lies, wie die Wörter ins Deutsche gekommen sind.
+alt: Eine Steinbrücke verbindet ein Haus mit rotem Ziegeldach und ein Haus mit Kuppel und Palme
+---
+Du sitzt auf dem Sofa und trinkst Kaffee mit Zucker. „Sofa“, „Kaffee“ und „Zucker“ klingen heute deutsch. Aber alle drei Wörter kommen aus dem Arabischen.
+
+## Eine lange Reise
+Die Wörter sind nicht direkt nach Deutschland gekommen. Händler und Gelehrte haben sie mitgebracht, oft über andere Sprachen.
+
+| Wort | Arabisch | Der Weg |
+| der Zucker | sukkar | aus Indien, dann über Arabisch und Italienisch |
+| der Kaffee | qahwa | über Türkisch und Französisch |
+| das Sofa | ṣuffa (eine Bank aus Stein) | über Französisch |
+| die Matratze | maṭraḥ (etwas zum Schlafen) | über Italienisch |
+
+Eine Ziffer ist ein Zeichen von 0 bis 9. Das Wort kommt von ṣifr. Das heißt auf Arabisch „leer“ oder „null“.
+
+## Wörter aus dem Französischen
+Früher war Französisch in Europa sehr modern. Deshalb hat das Deutsche viele Wörter übernommen: das Büro, die Möbel, das Restaurant, der Balkon.
+
+Manche Wörter kann man auf zwei Arten schreiben. „Der Friseur“ und „der Frisör“ sind beide richtig.
+
+> Wörter mit der Endung -age sind im Deutschen feminin: die Garage, die Etage, die Massage.
+
+## Vorsicht beim Koffer
+Viele denken, dass „Koffer“ ein arabisches Wort ist. Das Wörterbuch DWDS erklärt es anders. Das Wort kommt aus dem Griechischen und dann über Latein und Französisch ins Deutsche. Am Anfang war es ein Korb.
+
+Auch „Friseur“ ist besonders. Es sieht französisch aus, aber in Frankreich sagt man „coiffeur“.
+
+## So lernst du damit
+Sprichst du Arabisch oder Französisch? Dann kennst du viele Wörter schon ein bisschen. Lern trotzdem immer den Artikel und den Plural dazu. Manchmal klingt ein Wort bekannt, aber es bedeutet etwas anderes. Beispiele findest du bei den [falschen Freunden](tag:02-20).
+
+quiz: Welches Wort kommt aus dem Arabischen?
+- [ ] das Büro
+- [x] die Matratze
+- [ ] die Möbel
+! „Matratze“ kommt von maṭraḥ. „Büro“ und „Möbel“ kommen aus dem Französischen.
+=== ar
+titel: كلمات عربية وفرنسية تعيش في اللغة الألمانية
+seo: كلمات ألمانية من أصل عربي وفرنسي: من Zucker إلى Büro
+meta: السكر والقهوة والصُّفّة والصفر: كلمات عربية وصلت إلى الألمانية عبر لغات أخرى. تعرّف على رحلتها، وعلى حقيقة أصل كلمة Koffer.
+alt: جسر حجري يصل بين بيت بسقف من القرميد الأحمر وبيت بقبة ونخلة
+---
+حين تقول {Zucker} و{Kaffee} و{Sofa} فأنت تنطق كلمات تعرفها منذ طفولتك: سكر وقهوة وصُفّة. لم تنتقل هذه الكلمات من العربية إلى الألمانية مباشرة، بل حملها التجار والعلماء عبر لغات أخرى، فتغيّر لفظها في الطريق.
+
+## من العربية إلى الألمانية
+
+| الكلمة الألمانية | الأصل العربي | الطريق |
+| {der Zucker} | سُكَّر | من الهند، ثم العربية فالإيطالية |
+| {der Kaffee} | قهوة | عبر التركية والفرنسية |
+| {das Sofa} | صُفّة | عبر الفرنسية |
+| {die Matratze} | مَطرَح | عبر الإيطالية |
+| {das Magazin} | مَخزَن | عبر الإيطالية والفرنسية |
+| {der Alkohol} | الكُحل | عبر الإسبانية ولاتينية العصور الوسطى |
+
+أغربها رحلة {Alkohol}: بدأت بمسحوق الكحل الناعم، ثم أُطلقت على كل خلاصة نقية، ثم على «خلاصة النبيذ». وما زالت «أل» التعريف ظاهرة في أولها.
+
+أما {die Ziffer} فهي الرقم المفرد من 0 إلى 9، وأصلها «صِفر». والكلمة الإنجليزية zero من الأصل نفسه. وتذكّر أن {das Magazin} تعني اليوم في الغالب مجلة، لا مخزنًا.
+
+## من الفرنسية إلى الألمانية
+في القرنين السابع عشر والثامن عشر كانت الفرنسية لغة الأناقة وكثير من القصور، فأخذت الألمانية منها الكثير: {das Büro} من {bureau}، و{die Möbel} من {meuble} التي كانت تعني المال المنقول. وهذا قريب مما نجده في العربية بين «النقل» و«المنقولات».
+
+> قاعدة تريحك في الجنس: الكلمات المنتهية بـ {-age} مذكرة في الفرنسية ومؤنثة في الألمانية: {die Garage, die Etage, die Massage}.
+
+## كلمات تخدعك
+يشيع أن {der Koffer} من «القُفّة» العربية. غير أن قاموس DWDS يذكر طريقًا آخر: من اليونانية {kóphinos} بمعنى سلة، إلى اللاتينية، ثم إلى الفرنسية {coffre}.
+
+و{der Friseur} تبدو فرنسية خالصة، لكن الفرنسيين يقولون {coiffeur}. صاغت الألمانية كلمتها من الفعل {frisieren}، ويجوز كتابتها {Frisör} أيضًا.
+
+## كيف تستفيد من ذلك؟
+معرفة الأصل تعينك على حفظ المعنى، لكنها لا تكشف الجنس ولا الجمع. السكر مذكر في اللغتين: {der Zucker}، أما القهوة فمؤنثة عندنا ومذكرة في الألمانية: {der Kaffee}. احفظ الأداة مع كل كلمة.
+
+ابحث عن أصل خمسة أشياء في بيتك، فالحكاية الصغيرة تبقى في الذاكرة. ولمزيد من الكلمات المتشابهة التي تضلل المتعلم اقرأ [الأصدقاء المزيفون](tag:02-20)، وعن مساعدات المنصة للناطقين بالعربية اقرأ [هذه الصفحة](page:arabic).
+
+quiz: أي كلمة من هذه الكلمات ترجع إلى العربية؟
+- [ ] {das Büro}
+- [x] {die Matratze}
+- [ ] {die Möbel}
+! {Matratze} من «مَطرَح» عبر الإيطالية. أما {Büro} و{Möbel} فمن الفرنسية.

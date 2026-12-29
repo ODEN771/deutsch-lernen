@@ -1,0 +1,193 @@
+links: exams, a1, b1, speaking
+=== en
+titel: ÖSD Zertifikat A1, A2 and B1: format and tips
+seo: ÖSD Zertifikat A1, A2, B1: exam format and points
+meta: ÖSD exam A1, A2 and B1 explained: all parts with minutes, tasks and minimum points, Austrian words to know and a short practice quiz.
+alt: A woman presents pictures to two examiners
+---
+The ÖSD exam comes from Austria, and its texts may include Austrian standard German. At A1 and A2 you need half of all points, plus a minimum in the written and the oral part. At B1 you need 60 of 100 points in each of the four modules. Details were checked in December 2026.
+
+## ÖSD Zertifikat A1
+| Section | Time | Tasks |
+| Reading | 25 min | match situations and ads, three short texts, match texts and topics |
+| Listening | 10 min | match five short texts, complete notes, five short interviews |
+| Writing | 20 min | a form with ten details, a reply e-mail of about 30 words |
+| Speaking | 10 min | introduce yourself, describe a photo, a role play |
+
+The exam has 100 points: 75 written and 25 oral. You pass from 50 points, with at least 38 in the written part and 12 in the oral part. You also need a minimum in each written section: 6 in reading, 6 in listening, 4 in writing. You speak alone with the examiners after 10 minutes of preparation.
+
+## ÖSD Zertifikat A2
+| Section | Time | Tasks |
+| Reading | 30 min | five short texts with ten headings, a longer text |
+| Listening | 15 min | two texts with the same content, complete notes, an interview with five people |
+| Writing | 30 min | a personal reply e-mail with four questions, about 50 words |
+| Speaking | 10 min | introduce yourself and answer questions, solve a task together |
+
+The exam has 90 points: 70 written and 20 oral. You pass from 45 points, with at least 35 written and 10 oral. The minimum per section is 5 in reading, 6 in listening and 3 in writing. Speaking takes place alone or in pairs, after 10 minutes of preparation.
+
+## ÖSD Zertifikat B1
+| Module | Time | Tasks |
+| Reading | 65 min | blog or e-mail, two press texts, ads, opinions, house rules or instructions |
+| Listening | 40 min | five short texts, a talk, a conversation, a radio discussion |
+| Writing | 60 min | personal e-mail (80 words), forum opinion (80 words), formal message (40 words) |
+| Speaking | 15 min | plan together, give a short presentation, react and ask a question |
+
+This exam was developed together with the Goethe-Institut and has the same structure as the [Goethe-Zertifikat B1](page:goethe). Each module is passed on its own from 60 points. There is no overall grade.
+
+## Tips for each part
+- **Reading:** At A2 there are more headings than texts. Cross out the ones that clearly do not fit.
+- **Listening:** Notes are played twice. Write key words the first time and check spelling and numbers the second time.
+- **Writing:** Answer every question in the e-mail you receive. One missing answer costs more than one wrong ending.
+- **Speaking:** Use the preparation time for key words, not full sentences. For the picture, say who, where and what: {Auf dem Foto sehe ich …}
+
+| Austria | Germany | English |
+| {der Jänner} | {der Januar} | January |
+| {heuer} | {dieses Jahr} | this year |
+| {die Matura} | {das Abitur} | school-leaving exam |
+
+> You may write standard German from Germany, Austria or Switzerland. You only need to understand the common Austrian words.
+
+quiz: You read: {Heuer findet das Fest im Juli statt.} What does {heuer} mean?
+- [ ] today
+- [x] this year
+- [ ] every year
+! {heuer} means {dieses Jahr}. It is common in Austria and also in Bavaria.
+
+quiz: You describe a photo in the exam. Which sentence is correct?
+- [ ] {Auf dem Foto ich sehe eine Familie.}
+- [x] {Auf dem Foto sehe ich eine Familie.}
+- [ ] {Auf dem Foto sehe eine Familie ich.}
+! The verb is in second position. {Auf dem Foto} counts as one element, so {sehe} follows, and then {ich}.
+
+## Practise in the exam format
+Here you find three practice sets each for ÖSD A1, A2 and B1, as part of Premium. They follow the exam closely, with small changes: some picture tasks use words instead. There are no simulations for B2, C1 or C2.
+
+Deutsch Step by Step is independent and not affiliated with ÖSD. All tasks are our own, not original exam papers. For more confidence before the oral part, see [how to practise speaking alone](page:speaking).
+=== de
+titel: ÖSD Zertifikat A1, A2 und B1: Aufbau und Tipps
+seo: ÖSD Prüfung A1, A2, B1: Aufbau, Zeit und Punkte
+meta: Die ÖSD-Prüfungen A1, A2 und B1 einfach erklärt: Teile, Minuten und Mindestpunkte, österreichische Wörter, Tipps und kleine Übungen.
+alt: Eine Frau zeigt zwei Prüfenden Bilder
+---
+Das ÖSD kommt aus Österreich. In den Texten stehen manchmal österreichische Wörter. Für A1 und A2 brauchst du die Hälfte der Punkte. Bei B1 brauchst du 60 von 100 Punkten in jedem Modul. Die Angaben sind vom Dezember 2026.
+
+## ÖSD Zertifikat A1
+| Teil | Zeit | Aufgaben |
+| Lesen | 25 Min. | Situationen und Anzeigen, kurze Texte, Texte und Themen |
+| Hören | 10 Min. | Texte zuordnen, Notizen ergänzen, fünf Interviews |
+| Schreiben | 20 Min. | Formular mit zehn Angaben, E-Mail mit ca. 30 Wörtern |
+| Sprechen | 10 Min. | sich vorstellen, ein Foto beschreiben, Rollenspiel |
+
+Es gibt 100 Punkte. Du brauchst 50: mindestens 38 schriftlich und 12 mündlich. Dazu kommen Mindestpunkte: Lesen 6, Hören 6, Schreiben 4. Du sprichst allein und hast vorher 10 Minuten Vorbereitung.
+
+## ÖSD Zertifikat A2
+| Teil | Zeit | Aufgaben |
+| Lesen | 30 Min. | fünf Texte und zehn Überschriften, ein längerer Text |
+| Hören | 15 Min. | zwei Texte, Notizen ergänzen, Interview mit fünf Personen |
+| Schreiben | 30 Min. | Antwort-E-Mail, vier Fragen, ca. 50 Wörter |
+| Sprechen | 10 Min. | sich vorstellen, gemeinsam eine Aufgabe lösen |
+
+Es gibt 90 Punkte. Du brauchst 45: mindestens 35 schriftlich und 10 mündlich. Die Mindestpunkte sind: Lesen 5, Hören 6, Schreiben 3. Du sprichst allein oder zu zweit.
+
+## ÖSD Zertifikat B1
+| Modul | Zeit | Aufgaben |
+| Lesen | 65 Min. | Blog, Pressetexte, Anzeigen, Kommentare, Hausordnung oder Anleitung |
+| Hören | 40 Min. | kurze Texte, Vortrag, Gespräch, Radiodiskussion |
+| Schreiben | 60 Min. | E-Mail (80 Wörter), Meinung (80 Wörter), formelle Nachricht (40 Wörter) |
+| Sprechen | 15 Min. | gemeinsam planen, ein Thema präsentieren, reagieren und fragen |
+
+Das ÖSD und das Goethe-Institut haben diese Prüfung zusammen entwickelt. Der Aufbau ist gleich wie beim [Goethe-Zertifikat B1](page:goethe).
+
+## Tipps und österreichische Wörter
+- **Lesen:** Bei A2 gibt es mehr Überschriften als Texte. Streiche falsche Überschriften durch.
+- **Hören:** Die Notizen hörst du zweimal. Prüfe beim zweiten Mal die Zahlen.
+- **Schreiben:** Antworte auf jede Frage in der E-Mail.
+- **Sprechen:** Schreib in der Vorbereitung nur Stichwörter.
+
+| Österreich | Deutschland |
+| der Jänner | der Januar |
+| heuer | dieses Jahr |
+| die Matura | das Abitur |
+
+> Du musst diese Wörter verstehen. Du musst sie nicht selbst benutzen.
+
+quiz: Du liest: „Heuer findet das Fest im Juli statt.“ Was bedeutet „heuer“?
+- [ ] heute
+- [x] dieses Jahr
+- [ ] jedes Jahr
+! „Heuer“ bedeutet „dieses Jahr“. Man sagt es in Österreich und auch in Bayern.
+
+quiz: Du beschreibst in der Prüfung ein Foto. Welcher Satz ist richtig?
+- [ ] Auf dem Foto ich sehe eine Familie.
+- [x] Auf dem Foto sehe ich eine Familie.
+- [ ] Auf dem Foto sehe eine Familie ich.
+! Das Verb steht auf Position 2. „Auf dem Foto“ ist Position 1.
+
+## Hier üben
+Bei uns gibt es je drei Übungssätze für ÖSD A1, A2 und B1. Sie gehören zu Premium. Einige Bildaufgaben haben hier Wörter statt Bilder. Für B2, C1 und C2 gibt es keine Simulationen.
+
+Deutsch Step by Step ist unabhängig und gehört nicht zum ÖSD. Alle Aufgaben sind eigene Aufgaben. Für den mündlichen Teil hilft dir die Seite [Sprechen üben](page:speaking).
+=== ar
+titel: امتحان ÖSD للمستويات A1 وA2 وB1: الأقسام والنصائح
+seo: امتحان ÖSD النمساوي A1 وA2 وB1: الأقسام والنقاط
+meta: شرح امتحان ÖSD للمستويات A1 وA2 وB1: الدقائق والمهام والحد الأدنى من النقاط، وكلمات نمساوية مفيدة، ونصائح وأسئلة تدريبية قصيرة.
+alt: امرأة تعرض صورًا على ممتحنَين
+---
+امتحان ÖSD نمساوي الأصل، وقد تظهر في نصوصه كلمات من الألمانية النمساوية. في A1 وA2 تحتاج إلى نصف النقاط مع حد أدنى في الكتابي والشفهي. وفي B1 تحتاج إلى 60 من 100 نقطة في كل وحدة من الوحدات الأربع. المعلومات مراجَعة في ديسمبر 2026.
+
+## امتحان ÖSD A1
+| القسم | الوقت | المهام |
+| القراءة | 25 دقيقة | مطابقة حالات وإعلانات، ثلاثة نصوص قصيرة، مطابقة نصوص ومواضيع |
+| الاستماع | 10 دقائق | مطابقة خمسة نصوص، إكمال ملاحظات، خمس مقابلات قصيرة |
+| الكتابة | 20 دقيقة | استمارة بعشر معلومات، رد على بريد من نحو 30 كلمة |
+| التحدث | 10 دقائق | تقديم النفس، وصف صورة، تمثيل أدوار |
+
+المجموع 100 نقطة: 75 كتابية و25 شفهية. تنجح ابتداءً من 50 نقطة، منها 38 على الأقل في الكتابي و12 في الشفهي. وهناك حد أدنى لكل قسم كتابي: 6 في القراءة و6 في الاستماع و4 في الكتابة. تتحدث وحدك أمام الممتحنين بعد 10 دقائق من التحضير.
+
+## امتحان ÖSD A2
+| القسم | الوقت | المهام |
+| القراءة | 30 دقيقة | خمسة نصوص قصيرة وعشرة عناوين، نص أطول |
+| الاستماع | 15 دقيقة | نصان بالمضمون نفسه، إكمال ملاحظات، مقابلة مع خمسة أشخاص |
+| الكتابة | 30 دقيقة | رد شخصي على بريد فيه أربعة أسئلة، نحو 50 كلمة |
+| التحدث | 10 دقائق | تقديم النفس مع أسئلة، حل مهمة معًا |
+
+المجموع 90 نقطة: 70 كتابية و20 شفهية. تنجح ابتداءً من 45 نقطة، منها 35 كتابية و10 شفهية على الأقل. والحد الأدنى 5 في القراءة و6 في الاستماع و3 في الكتابة. يجري التحدث فرديًا أو مع شريك بعد 10 دقائق من التحضير.
+
+## امتحان ÖSD B1
+| الوحدة | الوقت | المهام |
+| القراءة | 65 دقيقة | مدونة أو بريد، نصان صحفيان، إعلانات، آراء قراء، نظام سكن أو تعليمات |
+| الاستماع | 40 دقيقة | خمسة نصوص قصيرة، محاضرة، محادثة، نقاش إذاعي |
+| الكتابة | 60 دقيقة | بريد شخصي (80 كلمة)، رأي في منتدى (80 كلمة)، رسالة رسمية (40 كلمة) |
+| التحدث | 15 دقيقة | التخطيط معًا، عرض موضوع، التعليق وطرح سؤال |
+
+طُوِّر هذا الامتحان بالاشتراك مع Goethe-Institut، وبنيته هي بنية [امتحان Goethe B1](page:goethe) نفسها. تنجح في كل وحدة على حدة ابتداءً من 60 نقطة، ولا توجد علامة إجمالية.
+
+## نصائح لكل قسم وكلمات نمساوية
+- **القراءة:** في A2 عدد العناوين أكبر من عدد النصوص، فاشطب ما لا يناسب بوضوح.
+- **الاستماع:** تسمع الملاحظات مرتين. دوّن الكلمات المهمة أولًا، ثم تحقق من الإملاء والأرقام.
+- **الكتابة:** أجب عن كل سؤال في البريد الذي تتلقاه. الجواب الناقص أسوأ من خطأ في نهاية كلمة.
+- **التحدث:** دوّن في وقت التحضير كلمات مفتاحية لا جملًا كاملة. وعند وصف الصورة قل من وأين وماذا: {Auf dem Foto sehe ich …}
+
+| النمسا | ألمانيا | المعنى |
+| {der Jänner} | {der Januar} | يناير |
+| {heuer} | {dieses Jahr} | هذا العام |
+| {die Matura} | {das Abitur} | الشهادة الثانوية |
+
+> يكفي أن تفهم الكلمات النمساوية الشائعة، ولست مضطرًا إلى استعمالها.
+
+quiz: قرأت: {Heuer findet das Fest im Juli statt.} ما معنى {heuer}؟
+- [ ] اليوم
+- [x] هذا العام
+- [ ] كل عام
+! {heuer} تعني {dieses Jahr}، وهي شائعة في النمسا وفي بافاريا أيضًا. انتبه إلى أنها تشبه {heute} «اليوم» في الشكل فقط.
+
+quiz: تصف صورة في الامتحان. أي جملة صحيحة؟
+- [ ] {Auf dem Foto ich sehe eine Familie.}
+- [x] {Auf dem Foto sehe ich eine Familie.}
+- [ ] {Auf dem Foto sehe eine Familie ich.}
+! الفعل في الموضع الثاني. تُحسب {Auf dem Foto} عنصرًا واحدًا، فيأتي بعدها {sehe} ثم {ich}.
+
+## تدرّب بصيغة الامتحان
+تجد هنا ثلاث مجموعات تدريبية لكل من ÖSD A1 وA2 وB1 ضمن Premium. وهي قريبة من الامتحان مع تعديلات صغيرة، فبعض مهام الصور تستعمل كلمات بدل الصور. لا توجد محاكاة لمستويات B2 وC1 وC2.
+
+منصة Deutsch Step by Step مستقلة ولا تتبع ÖSD، والمهام من إعدادنا وليست أوراق امتحان أصلية. وللاستعداد للقسم الشفهي اقرأ [كيف تتدرب على التحدث](page:speaking).

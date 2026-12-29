@@ -12,6 +12,7 @@ export function lokalisiere(o) {
 }
 const cache = new Map();
 import { ladeJson } from './tresor.js';
+import { mitStimmen } from './sprechplan.js';
 const json = ladeJson;
 
 export async function ladeIndex() { return (index ||= await json('content/index.json')); }
@@ -24,7 +25,7 @@ export async function ladeLektion(id) {
   if (cache.has(id)) return cache.get(id);
   const info = lektionInfo(id);
   if (!info?.datei) return null;
-  const l = lokalisiere(await json('content/' + info.datei));
+  const l = mitStimmen(lokalisiere(await json('content/' + info.datei)));
   // IDs ergänzen, damit Fortschritt und Fehlerheft stabil bleiben
   l.wortschatz.forEach((w) => { w.id = `${l.id}:${w.wort}`; w.lektion = l.id; w.niveau = l.niveau; });
   const tag = (list, bereich, thema) => (list || []).forEach((ex, i) => { ex.id ||= `${l.id}:${bereich}:${thema || ''}:${i}`; ex.bereich ||= bereich; ex.thema ||= thema || bereich; ex.lektion = l.id; });

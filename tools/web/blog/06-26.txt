@@ -1,0 +1,157 @@
+tag: 06-26
+stufe: A2
+slug_de: sim-karte-kaufen-auf-deutsch
+links: speaking, a2, vocabulary
+siehe: 02-12, 02-18, 07-16
+vokabeln:
+- die SIM-Karte, -n | SIM card | شريحة الهاتف
+- der Vertrag, ¨-e | contract | عقد
+- das Guthaben, - | credit, balance | رصيد
+- aufladen, lädt auf, hat aufgeladen | to top up, to charge | يشحن
+- das Datenvolumen, - | data allowance | حجم البيانات
+- freischalten, schaltet frei, hat freigeschaltet | to activate | يفعّل
+- der Ausweis, -e | identity document | وثيقة هوية
+- die Laufzeit, -en | contract period | مدة العقد
+=== en
+titel: Buying a SIM card in German
+seo: Buy a SIM card in Germany: phrases and ID check
+meta: Prepaid or contract, which documents you need for the identity check and what to ask before you pay: useful German sentences for the phone shop.
+alt: A man spells the name Karim for an employee at a counter
+---
+{K – A – R – I – M.} In a phone shop you will probably spell your name before you make your first call, because a German SIM card has to be registered to a real person. Bring your passport, and practise the [alphabet on the phone](tag:02-18) if your name is long.
+
+## Prepaid or contract?
+{Prepaid} means that you pay first and then use the credit, {das Guthaben}. There is usually no long commitment, which is handy for the first weeks. With {ein Vertrag} you pay every month.
+
+- {Ich brauche eine Prepaid-Karte mit Internet.}
+- {Ich möchte keinen Vertrag mit langer Laufzeit.}
+- {Gibt es die Karte auch als eSIM?}
+
+## Why they ask for your passport
+By law, a prepaid card may only be activated after your identity has been checked (as of 2026). The provider records your name, address and date of birth. Accepted documents include a passport, an identity card, a residence permit and the proof of arrival for asylum seekers, {der Ankunftsnachweis}.
+
+Depending on the provider, the check takes place in the shop, at the post office, online with the electronic ID or in a video call. Supermarkets sell cards too, but there you normally do the check yourself afterwards. If you do not have a fixed address yet, ask first:
+
+- {Welche Dokumente brauchen Sie?}
+- {Ich bin noch im Hotel. Welche Adresse soll ich angeben?}
+
+> Do not buy a card that somebody has "already activated" for you. It is registered to another person.
+
+## Questions before you pay
+1. {Wie viel Datenvolumen ist dabei?}
+2. {Was kostet das im Monat, oder sind es vier Wochen?} Many prepaid packages run for four weeks, not for a calendar month.
+3. {Kann ich die Karte auch in anderen EU-Ländern benutzen?}
+4. {Wie kann ich das Guthaben aufladen?}
+5. {Funktioniert die Karte in meinem Handy?}
+
+If you do choose a contract, the first period may not be longer than 24 months. The provider must also offer you one with twelve months at most, and has to give you a short summary, {die Vertragszusammenfassung}, before you agree (as of 2026). Take it home and read it. How to end a contract is explained in [die Kündigung](tag:07-16).
+
+## A short conversation
+- {Guten Tag, ich hätte gern eine Prepaid-Karte.}
+- {Gern. Haben Sie einen Ausweis dabei?}
+- {Ja, hier ist mein Reisepass.}
+- {Danke. Die Karte ist in ein paar Stunden freigeschaltet.}
+- {Und wo finde ich die PIN?}
+- {Die steht hier auf der Karte.}
+
+This page helps with the language and is not legal advice.
+
+quiz: {Der Verkäufer fragt: „Haben Sie einen Ausweis dabei?“} What do you answer?
+- [ ] {Ja, ich habe noch Guthaben.}
+- [x] {Ja, hier ist mein Reisepass.}
+- [ ] {Nein, ich möchte keine eSIM.}
+! {Der Ausweis} is a document that shows who you are. A passport is accepted. {Das Guthaben} is the money on your card.
+=== de
+titel: Eine SIM-Karte kaufen: Sätze für den Handyladen
+seo: SIM-Karte kaufen auf Deutsch: Sätze und Ausweis
+meta: Prepaid oder Vertrag? Lerne einfache Sätze für den Handyladen und erfahre, warum du deinen Ausweis zeigen musst und was du vorher fragen solltest.
+alt: Ein Mann buchstabiert an einem Schalter den Namen Karim
+---
+Du möchtest eine deutsche Handynummer? Dann nimm deinen Reisepass mit. Im Laden musst du oft auch deinen Namen buchstabieren. Das kannst du mit dem Text über [Telefongespräche](tag:02-18) üben.
+
+## Prepaid oder Vertrag?
+Bei Prepaid bezahlst du zuerst und telefonierst dann. Das Geld auf der Karte heißt Guthaben. Bei einem Vertrag bezahlst du jeden Monat.
+
+- Ich brauche eine Prepaid-Karte mit Internet.
+- Ich möchte keinen Vertrag mit langer Laufzeit.
+- Gibt es die Karte auch als eSIM?
+
+## Warum brauchst du einen Ausweis?
+Das steht im Gesetz: Der Anbieter muss deine Identität prüfen. Erst danach darf er die Prepaid-Karte freischalten (Stand 2026). Du kannst zum Beispiel einen Reisepass, einen Personalausweis oder einen Aufenthaltstitel zeigen. Auch ein Ankunftsnachweis ist möglich.
+
+Die Prüfung ist im Laden, bei der Post oder online. Das ist nicht bei jedem Anbieter gleich. Frag deshalb:
+
+- Welche Dokumente brauchen Sie?
+- Ich bin noch im Hotel. Welche Adresse soll ich angeben?
+
+> Kauf keine Karte, die schon auf eine andere Person registriert ist.
+
+## Fragen vor dem Bezahlen
+1. Wie viel Datenvolumen ist dabei?
+2. Was kostet das im Monat, oder sind es vier Wochen?
+3. Kann ich die Karte auch in anderen EU-Ländern benutzen?
+4. Wie kann ich das Guthaben aufladen?
+
+Möchtest du lieber einen Vertrag? Am Anfang darf er höchstens 24 Monate dauern. Der Anbieter muss dir auch einen Vertrag mit höchstens zwölf Monaten anbieten. Vorher bekommst du eine kurze Vertragszusammenfassung (Stand 2026). Lies sie in Ruhe. Wie du einen Vertrag beendest, steht im Text über die [Kündigung](tag:07-16).
+
+## Ein Gespräch im Laden
+- Guten Tag, ich hätte gern eine Prepaid-Karte.
+- Gern. Haben Sie einen Ausweis dabei?
+- Ja, hier ist mein Reisepass.
+- Danke. Die Karte ist in ein paar Stunden freigeschaltet.
+- Und wo finde ich die PIN?
+- Die steht hier auf der Karte.
+
+Dieser Text hilft dir bei der Sprache. Er ist keine Rechtsberatung.
+
+quiz: Der Verkäufer fragt: „Haben Sie einen Ausweis dabei?“ Was antwortest du?
+- [ ] Ja, ich habe noch Guthaben.
+- [x] Ja, hier ist mein Reisepass.
+- [ ] Nein, ich möchte keine eSIM.
+! Ein Ausweis zeigt, wer du bist. Ein Reisepass ist auch möglich. Guthaben ist das Geld auf deiner Karte.
+=== ar
+titel: شراء شريحة هاتف في ألمانيا: ماذا تقول في المتجر؟
+seo: شراء شريحة هاتف في ألمانيا: جمل والوثائق المطلوبة
+meta: شريحة مسبقة الدفع أم عقد؟ الوثائق المطلوبة للتحقق من الهوية، وأسئلة تطرحها قبل الدفع، وحوار قصير بالألمانية في متجر الهواتف.
+alt: رجل يتهجى اسم Karim أمام موظفة عند الشباك
+---
+{K – A – R – I – M.} الأغلب أنك ستتهجى اسمك في متجر الهواتف قبل أن تجري أول مكالمة، فالشريحة في ألمانيا تُسجَّل باسم شخص حقيقي. اكتب اسمك كما هو في جواز السفر تمامًا، لأن للاسم العربي أكثر من كتابة بالحروف اللاتينية.
+
+## مسبقة الدفع أم عقد؟
+في {Prepaid} تدفع أولًا ثم تستعمل الرصيد {das Guthaben}، ومن دون التزام طويل في العادة، وهذا مناسب للأسابيع الأولى. أما في العقد {der Vertrag} فتدفع كل شهر.
+
+- {Ich brauche eine Prepaid-Karte mit Internet.} أحتاج إلى شريحة مسبقة الدفع مع إنترنت.
+- {Ich möchte keinen Vertrag mit langer Laufzeit.} لا أريد عقدًا طويل المدة.
+- {Gibt es die Karte auch als eSIM?} هل تتوفر أيضًا شريحة إلكترونية؟
+
+## لماذا يطلبون جواز سفرك؟
+يفرض القانون التحقق من هوية المشتري قبل تفعيل الشريحة مسبقة الدفع (حتى عام 2026). وتسجل الشركة الاسم والعنوان وتاريخ الميلاد. ومن الوثائق المقبولة جواز السفر والهوية وتصريح الإقامة، وكذلك إثبات الوصول لطالبي اللجوء {der Ankunftsnachweis}.
+
+ويجري التحقق بحسب الشركة في المتجر، أو في مكتب البريد، أو عبر الإنترنت بالهوية الإلكترونية، أو بمكالمة فيديو. فإن اشتريت الشريحة من سوبرماركت أجريت التحقق بنفسك بعد ذلك في العادة. وإن لم يكن لديك عنوان ثابت بعد فاسأل أولًا:
+
+- {Welche Dokumente brauchen Sie?} ما الوثائق التي تحتاجون إليها؟
+- {Ich bin noch im Hotel. Welche Adresse soll ich angeben?} ما زلت في الفندق، فأي عنوان أذكر؟
+
+> لا تشترِ شريحة «مفعّلة» من شخص لا تعرفه، فهي مسجلة باسم غيرك.
+
+## أسئلة قبل الدفع
+1. {Wie viel Datenvolumen ist dabei?} كم حجم البيانات المشمول؟
+2. {Was kostet das im Monat, oder sind es vier Wochen?} كم التكلفة شهريًا، أم أن المدة أربعة أسابيع؟ فكثير من الباقات تنتهي بعد أربعة أسابيع لا بعد شهر.
+3. {Kann ich die Karte auch in anderen EU-Ländern benutzen?} هل أستطيع استعمالها في دول الاتحاد الأوروبي الأخرى؟
+4. {Wie kann ich das Guthaben aufladen?} كيف أشحن الرصيد؟
+
+وإن فضّلت العقد فلا يجوز أن تزيد مدته الأولى على 24 شهرًا، وعلى الشركة أن تعرض عليك أيضًا عقدًا لا يتجاوز اثني عشر شهرًا، وأن تعطيك قبل الموافقة ملخصًا قصيرًا اسمه {die Vertragszusammenfassung} (حتى عام 2026). خذه معك واقرأه على مهل. أما إنهاء العقد فموضوع مقال [Kündigung](tag:07-16).
+
+## حوار قصير
+- {Guten Tag, ich hätte gern eine Prepaid-Karte.} مرحبًا، أود شريحة مسبقة الدفع.
+- {Gern. Haben Sie einen Ausweis dabei?} بكل سرور. هل معك وثيقة هوية؟
+- {Ja, hier ist mein Reisepass.} نعم، هذا جواز سفري.
+- {Danke. Die Karte ist in ein paar Stunden freigeschaltet.} شكرًا. ستُفعَّل الشريحة خلال ساعات.
+
+هذا المقال يساعدك في اللغة وليس استشارة قانونية.
+
+quiz: {Der Verkäufer fragt: „Haben Sie einen Ausweis dabei?“} بماذا تجيب؟
+- [ ] {Ja, ich habe noch Guthaben.}
+- [x] {Ja, hier ist mein Reisepass.}
+- [ ] {Nein, ich möchte keine eSIM.}
+! {der Ausweis} وثيقة تثبت من أنت، وجواز السفر مقبول. أما {das Guthaben} فهو الرصيد الموجود على الشريحة.

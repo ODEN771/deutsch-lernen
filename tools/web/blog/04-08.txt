@@ -1,0 +1,112 @@
+tag: 04-08
+stufe: B1
+slug_de: schwarzwald-fakten-berge-uhren-torte
+links: b1, reading, vocabulary
+siehe: 03-07, 04-22, 01-30
+vokabeln:
+- der Schwarzwald (Singular) | the Black Forest | الغابة السوداء
+- das Mittelgebirge, - | low mountain range | سلسلة جبال متوسطة الارتفاع
+- der Gipfel, - | summit, peak | قمة
+- die Tanne, -n | fir tree | شجرة التنوب
+- die Quelle, -n | spring, source | منبع، مصدر
+- die Kuckucksuhr, -en | cuckoo clock | ساعة الوقواق
+- die Tracht, -en | traditional costume | زي تقليدي
+- wandern, wandert, ist gewandert | to hike | يتنزه سيرًا في الطبيعة
+=== en
+titel: The Black Forest: more than cake
+seo: Black Forest facts: mountains, clocks, hats and cake
+meta: How high the Black Forest is, where the Danube begins, who really wears the Bollenhut and why nobody can say for sure who invented the famous cake.
+alt: A hiker stands on a rocky path above wooded hills
+---
+The famous cake may have been invented in a café in Bad Godesberg, which is now part of Bonn. Another trail leads to Tübingen, and neither town lies in {der Schwarzwald}. The forest itself has other things to offer, starting with its mountains.
+
+## Mountains, trees and two streams
+The Black Forest lies in the south-west, in the state of Baden-Württemberg, and runs about 150 kilometres from north to south. Its highest summit, {der Feldberg}, reaches 1,493 metres. That makes the Black Forest the highest {Mittelgebirge} in Germany. The word means a mountain range that is lower than high mountains like the Alps.
+
+Why black? From a distance the dense forest looks dark. A document from the year 868 already has the name {Svarzwald}. The original forest was a mix, mainly of beech, oak and fir. Many of the spruces you see now were planted later.
+
+Two streams from here, the Breg and the Brigach, join at Donaueschingen and become the Danube. There is a rhyme about it: {Brigach und Breg bringen die Donau zuweg.} More about it is in our article on [German rivers](tag:03-07).
+
+In the north there has been a national park since 2014. At the beginning of 2026 it grew to more than 11,000 hectares, and its two separate parts were joined.
+
+## A bird in a railway house
+Farm families and craftsmen here made wooden clocks from the late 17th century. Who built the first cuckoo clock is not certain. The shape that everyone knows has a clearer story: in 1850 the architect Friedrich Eisenlohr took part in a competition of the clockmaking school in Furtwangen. His model was the small house of a railway guard.
+
+## A hat from three villages
+{Der Bollenhut}, the white straw hat with thick woollen balls, appears in adverts for the whole region. In fact it belongs to the costume of only three neighbouring places: Gutach, Kirnbach and Reichenbach. Unmarried women wear it with red balls, married women with black ones.
+
+## And the cake?
+{Die Schwarzwälder Kirschtorte} needs chocolate sponge, cream, sour cherries and {Kirschwasser}, a clear cherry spirit. So the usual version contains alcohol. If you avoid it, ask: {Ist da Alkohol drin?} It goes well with the German habit of [Kaffee und Kuchen](tag:01-30).
+
+> {Schwarzwälder} is an adjective made from a place name. It has a capital letter and never changes its ending: {ein Stück Schwarzwälder Kirschtorte}, {mit Schwarzwälder Schinken}.
+
+quiz: Complete the sentence: {Kommst du am Samstag mit ___ Schwarzwald?}
+- [ ] {nach}
+- [ ] {im}
+- [x] {in den}
+! The question is {Wohin?}, so {in} takes the accusative: {in den Schwarzwald}. {Im Schwarzwald} answers {Wo?}, and {nach} is for places without an article.
+=== de
+titel: Der Schwarzwald: Berge, Uhren und eine Torte
+seo: Schwarzwald: Fakten über Berge, Uhren und Torte
+meta: Wie hoch ist der Feldberg, wo beginnt die Donau, wer trägt den Bollenhut und woher kommt die Kirschtorte? Fakten über den Schwarzwald auf Niveau B1.
+alt: Ein Wanderer steht auf einem felsigen Weg über bewaldeten Hügeln
+---
+Die Schwarzwälder Kirschtorte kommt vielleicht gar nicht aus dem Schwarzwald. Eine Spur führt nach Bad Godesberg, heute ein Teil von Bonn, eine andere nach Tübingen. Sicher ist es nicht. Der Schwarzwald hat aber noch viel mehr zu bieten.
+
+## Berge und Flüsse
+Der Schwarzwald liegt im Südwesten, in Baden-Württemberg. Er ist von Norden nach Süden ungefähr 150 Kilometer lang. Sein höchster Gipfel, der Feldberg, ist 1.493 Meter hoch. Damit ist der Schwarzwald das höchste Mittelgebirge in Deutschland.
+
+Warum heißt er so? Aus der Ferne sieht der dichte Wald dunkel aus. Schon in einer Urkunde aus dem Jahr 868 steht der Name „Svarzwald“.
+
+Zwei kleine Flüsse, die Brigach und die Breg, kommen aus dem Schwarzwald. In Donaueschingen fließen sie zusammen und werden zur Donau. Mehr darüber liest du im Text über [deutsche Flüsse](tag:03-07).
+
+Im Norden gibt es seit 2014 einen Nationalpark. Anfang 2026 ist er auf mehr als 11.000 Hektar gewachsen.
+
+## Die Kuckucksuhr
+Seit dem späten 17. Jahrhundert baute man im Schwarzwald Uhren aus Holz. Wer die erste Kuckucksuhr gebaut hat, weiß man nicht genau. Die bekannte Form mit dem kleinen Haus geht auf den Architekten Friedrich Eisenlohr zurück. Sein Vorbild war 1850 das Haus eines Bahnwärters.
+
+## Der Bollenhut
+Den weißen Hut mit den dicken Bollen aus Wolle sieht man in der Werbung für die ganze Region. Er gehört aber nur zur Tracht von drei Orten: Gutach, Kirnbach und Reichenbach. Ledige Frauen tragen rote Bollen, verheiratete Frauen schwarze.
+
+> In der Torte ist meistens Kirschwasser, also Alkohol. Frag einfach: „Ist da Alkohol drin?“
+
+„Schwarzwälder“ schreibt man groß, und die Endung bleibt immer gleich: ein Stück Schwarzwälder Kirschtorte. Die Torte passt gut zu [Kaffee und Kuchen](tag:01-30).
+
+quiz: Ergänze: Kommst du am Samstag mit ___ Schwarzwald?
+- [ ] nach
+- [ ] im
+- [x] in den
+! Die Frage ist „Wohin?“. Deshalb steht nach „in“ der Akkusativ: in den Schwarzwald. „Im Schwarzwald“ antwortet auf die Frage „Wo?“.
+=== ar
+titel: الغابة السوداء: جبال وساعات وقبعة وكعكة
+seo: الغابة السوداء في ألمانيا: حقائق ومعلومات
+meta: كم يبلغ ارتفاع أعلى قمة في الغابة السوداء، وأين يبدأ نهر الدانوب، ومن يلبس قبعة Bollenhut، ولماذا لا يُعرف مخترع كعكة الكرز الشهيرة؟
+alt: متنزه يقف على درب صخري فوق تلال تغطيها الغابات
+---
+يعرف كثيرون {der Schwarzwald} من اسم كعكة، والطريف أن الكعكة ربما لم تولد فيه. تقود إحدى الروايات إلى مقهى في باد غودسبرغ، وهي اليوم جزء من مدينة بون، وتقود أخرى إلى توبنغن، وكلتاهما خارج الغابة السوداء. فلنبدأ إذن بما هو مؤكد.
+
+## جبال وأشجار ومنبع نهر
+تقع الغابة السوداء في جنوب غرب ألمانيا، في ولاية بادن فورتمبيرغ، وتمتد نحو 150 كيلومترًا من الشمال إلى الجنوب. أعلى قممها {der Feldberg}، وارتفاعها 1493 مترًا، وبذلك تكون أعلى {Mittelgebirge} في ألمانيا، أي سلسلة جبال أقل ارتفاعًا من الجبال العالية كالألب.
+
+أما الاسم فمرتبط بمنظر الغابة الكثيفة التي تبدو داكنة من بعيد، وقد ورد {Svarzwald} في وثيقة من عام 868.
+
+ومن هذه الجبال ينبع جدولان، {Breg} و{Brigach}، يلتقيان في مدينة {Donaueschingen} فيبدأ نهر الدانوب. للمزيد اقرأ عن [أنهار ألمانيا](tag:03-07).
+
+وفي الشمال حديقة وطنية منذ عام 2014، اتسعت في بداية 2026 إلى أكثر من 11000 هكتار واتصل جزآها المنفصلان.
+
+## طائر في بيت صغير
+صنع أهل المنطقة ساعات خشبية منذ أواخر القرن السابع عشر. ولا يُعرف على وجه اليقين من صنع أول ساعة وقواق، {die Kuckucksuhr}. أما شكلها المشهور فيعود إلى المعماري فريدريش آيزنلور، الذي استوحاه عام 1850 من بيت حارس السكة الحديدية.
+
+## قبعة من ثلاث قرى
+{Der Bollenhut} قبعة بيضاء من القش عليها كرات كبيرة من الصوف، وتظهر في إعلانات المنطقة كلها. لكنها في الحقيقة جزء من زي ثلاثة أماكن متجاورة فقط: {Gutach} و{Kirnbach} و{Reichenbach}. الكرات حمراء لغير المتزوجات وسوداء للمتزوجات.
+
+## ماذا في الكعكة؟
+تتكون {die Schwarzwälder Kirschtorte} من كعك الشوكولاتة والقشدة والكرز الحامض و{Kirschwasser}، وهو مشروب كحولي من الكرز. فالوصفة المعتادة فيها كحول. إن كنت تتجنبه فاسأل: {Ist da Alkohol drin?} هل فيها كحول؟ وستعرف متى تُقدَّم في مقال [القهوة والكعك بعد الظهر](tag:01-30).
+
+> {Schwarzwälder} صفة مشتقة من اسم مكان، تُكتب بحرف كبير ولا تتغير نهايتها أبدًا: {ein Stück Schwarzwälder Kirschtorte}.
+
+quiz: أكمل الجملة: {Kommst du am Samstag mit ___ Schwarzwald?}
+- [ ] {nach}
+- [ ] {im}
+- [x] {in den}
+! السؤال هنا {Wohin?} أي «إلى أين؟»، لذلك تأخذ {in} حالة {Akkusativ}: {in den Schwarzwald}. أما {im Schwarzwald} فجواب {Wo?}، و{nach} للأماكن التي لا أداة لها.

@@ -1,0 +1,169 @@
+tag: 06-05
+stufe: B2
+slug_de: energiewende-einfach-erklaert
+links: b2, reading, vocabulary
+siehe: 03-13, 02-17, 05-29
+vokabeln:
+- die Energiewende (Sg.) | energy transition | التحول في قطاع الطاقة
+- der Strom (Sg.) | electricity | الكهرباء
+- erneuerbar | renewable | متجدد
+- der Anteil, -e (an + Dat.) | share (of) | نسبة، حصة (من)
+- die Windkraft (Sg.) | wind power | طاقة الرياح
+- das Kraftwerk, -e | power station | محطة توليد الكهرباء
+- der Ausstieg, -e (aus + Dat.) | phase-out, exit (from) | التخلي عن، الخروج من
+- erzeugen, erzeugt, hat erzeugt | to generate, to produce | يولّد، ينتج
+=== en
+titel: Energiewende: Germany's energy transition in plain words
+seo: Energiewende explained: Germany's energy transition
+meta: What the Energiewende is, where German electricity came from in 2025, which targets apply and how to read percentages in a German news text.
+alt: A man and a woman in high-visibility vests look at a machine in front of a factory, green hills behind them
+---
+{Die Wende} is a turn: you change direction. {Die Energiewende} is the change from coal, oil, gas and nuclear power to renewable sources such as wind and sun. The word is so common in German news that some English-language papers print it untranslated.
+
+## Where the electricity came from in 2025
+According to provisional figures from the Federal Statistical Office, 58.6 per cent of the electricity generated in Germany and fed into the grid in 2025 came from renewable sources.
+
+| Source | Share 2025 |
+| {die Windkraft} | 30.0 % |
+| {die Kohle} | 22.1 % |
+| {das Erdgas} | 16.1 % |
+| {die Photovoltaik} | 16.0 % |
+| {das Biogas} | 6.2 % |
+| {die Wasserkraft} | 3.6 % |
+
+You will meet other numbers too. The Federal Environment Agency gives 55.1 per cent for the same year, because it compares renewable electricity with the electricity that was used. Neither figure is wrong; they measure different things.
+
+Electricity is only one part of energy. In heating, renewables reached 19.2 per cent in 2025, in transport 8.0 per cent.
+
+## Dates and targets
+- On 15 April 2023 the last three German nuclear power stations were switched off: {der Atomausstieg}.
+- By 2030, 80 per cent of the electricity used is to come from renewables.
+- By 2038 at the latest, coal-fired power is to end: {der Kohleausstieg}.
+- By 2045 Germany aims to be climate-neutral.
+
+These are legal or political targets as of 2026, and they can be changed.
+
+## What people discuss
+Supporters point to the climate and to less dependence on imported fuel. Critics worry about costs, about supply on dark days without wind, or about turbines close to their homes. Others want the change to go faster. For a discussion you need sentences that give a view and leave room for another one:
+
+- {Einerseits brauchen wir mehr Windräder, andererseits verändern sie die Landschaft.}
+- {Ein Argument dafür ist der Klimaschutz.}
+- {Ein Argument dagegen sind die hohen Kosten.}
+
+## Reading the numbers in German
+German uses a comma for decimals: {58,6 Prozent}. News texts often round, and two small words matter:
+
+- {gut die Hälfte}: slightly more than half
+- {knapp die Hälfte}: slightly less than half
+- {rund ein Drittel}: about a third
+
+{Der Anteil} takes {an} and the dative: {der Anteil der Windkraft an der Stromerzeugung}.
+
+> {Der Strom} means electricity, but also a large river. The context tells you which one flows.
+
+Who decides what in energy policy is easier to follow once you know [how Bund and Länder share power](tag:03-13). For more practice with factual texts, see our [reading page](page:reading).
+
+quiz: A newspaper writes: {Gut die Hälfte des Stroms kam aus erneuerbaren Quellen.} How much was it?
+- [ ] {genau 50 Prozent}
+- [x] {etwas mehr als 50 Prozent}
+- [ ] {etwas weniger als 50 Prozent}
+! Before a quantity, {gut} means "a little more than". For "a little less than", German uses {knapp}.
+=== de
+titel: Energiewende: Woher kommt der Strom?
+seo: Energiewende einfach erklärt: Zahlen und Ziele
+meta: Was bedeutet Energiewende, woher kam der deutsche Strom 2025 und welche Ziele gelten? Mit Zahlen, Redemitteln und einem Quiz auf Niveau B2.
+alt: Ein Mann und eine Frau mit Warnwesten sehen sich vor einer Fabrik eine Maschine an, dahinter grüne Hügel
+---
+Eine Wende ist ein Richtungswechsel. Mit dem Wort Energiewende ist der Umstieg von Kohle, Öl, Gas und Atomkraft auf erneuerbare Quellen wie Wind und Sonne gemeint.
+
+## Der Strom im Jahr 2025
+Nach vorläufigen Zahlen des Statistischen Bundesamtes kamen 58,6 Prozent des Stroms, der 2025 in Deutschland erzeugt und ins Netz eingespeist wurde, aus erneuerbaren Quellen.
+
+| Energieträger | Anteil 2025 |
+| Windkraft | 30,0 % |
+| Kohle | 22,1 % |
+| Erdgas | 16,1 % |
+| Photovoltaik | 16,0 % |
+| Biogas | 6,2 % |
+| Wasserkraft | 3,6 % |
+
+Das Umweltbundesamt nennt für dasselbe Jahr 55,1 Prozent. Es vergleicht die erneuerbare Strommenge nämlich mit dem Verbrauch. Beide Werte sind richtig, sie messen nur Unterschiedliches. Beim Heizen lag der Anteil der Erneuerbaren 2025 bei 19,2 Prozent, im Verkehr bei 8,0 Prozent.
+
+## Daten und Ziele
+- Am 15. April 2023 gingen die letzten drei deutschen Atomkraftwerke vom Netz.
+- Bis 2030 sollen 80 Prozent des verbrauchten Stroms aus erneuerbaren Quellen kommen.
+- Spätestens 2038 soll der Kohleausstieg abgeschlossen sein.
+- Bis 2045 will Deutschland klimaneutral werden.
+
+Das ist der Stand 2026. Politische Ziele können sich ändern.
+
+## Worüber diskutiert wird
+Befürworter nennen den Klimaschutz und die geringere Abhängigkeit von Importen. Kritiker sorgen sich um die Kosten, um die Versorgung an dunklen Tagen ohne Wind oder um Windräder in der Nähe ihrer Häuser. Anderen geht der Umbau zu langsam. In einer Diskussion helfen dir diese Sätze:
+
+- Einerseits brauchen wir mehr Windräder, andererseits verändern sie die Landschaft.
+- Ein Argument dafür ist der Klimaschutz.
+- Ein Argument dagegen sind die hohen Kosten.
+
+> „Gut die Hälfte“ ist etwas mehr als die Hälfte, „knapp die Hälfte“ etwas weniger.
+
+Achte auch auf die Präposition: der Anteil der Windkraft **an der** Stromerzeugung. Wie Bund und Länder sich die Aufgaben teilen, liest du im Text über den [Föderalismus](tag:03-13).
+
+quiz: In der Zeitung steht: „Gut die Hälfte des Stroms kam aus erneuerbaren Quellen.“ Wie viel war das?
+- [ ] genau 50 Prozent
+- [x] etwas mehr als 50 Prozent
+- [ ] etwas weniger als 50 Prozent
+! Vor einer Mengenangabe bedeutet „gut“ so viel wie „etwas mehr als“. Das Gegenteil ist „knapp“.
+=== ar
+titel: ما هي Energiewende؟ تحوّل الطاقة في ألمانيا
+seo: التحول في الطاقة في ألمانيا Energiewende بالأرقام
+meta: ما معنى Energiewende؟ من أين جاءت كهرباء ألمانيا عام 2025، وما أهداف 2030 و2045، وكيف تقرأ النسب المئوية في خبر ألماني؟
+alt: رجل وامرأة بسترتين عاكستين ينظران إلى آلة أمام مصنع، وخلفهما تلال خضراء
+---
+كلمة {die Wende} تعني تغيير الاتجاه، و{die Energiewende} هي انتقال ألمانيا من الفحم والنفط والغاز والطاقة النووية إلى مصادر متجددة كالرياح والشمس. تتكرر الكلمة في الأخبار، ومن يفهمها مع عشر كلمات حولها يتابع نصف النقاش.
+
+## من أين جاءت الكهرباء عام 2025؟
+بحسب أرقام أولية من المكتب الاتحادي للإحصاء، جاء 58.6 في المئة من الكهرباء التي وُلّدت في ألمانيا وضُخّت في الشبكة عام 2025 من مصادر متجددة.
+
+| المصدر | النسبة عام 2025 |
+| {die Windkraft} الرياح | 30.0 % |
+| {die Kohle} الفحم | 22.1 % |
+| {das Erdgas} الغاز الطبيعي | 16.1 % |
+| {die Photovoltaik} الطاقة الشمسية | 16.0 % |
+| {das Biogas} الغاز الحيوي | 6.2 % |
+| {die Wasserkraft} الطاقة المائية | 3.6 % |
+
+وقد تقرأ رقمًا آخر: 55.1 في المئة للعام نفسه، وهو رقم الوكالة الاتحادية للبيئة. فهي تقارن الكهرباء المتجددة بالكهرباء المستهلكة، لا بالمولّدة. الرقمان صحيحان، لكنهما يقيسان شيئين مختلفين.
+
+والكهرباء جزء من الطاقة فقط: بلغت حصة المصادر المتجددة 19.2 في المئة في التدفئة و8.0 في المئة في النقل عام 2025.
+
+## تواريخ وأهداف
+- في 15 أبريل 2023 أُطفئت آخر ثلاث محطات نووية: {der Atomausstieg}.
+- بحلول 2030 يُراد أن يأتي 80 في المئة من الكهرباء المستهلكة من مصادر متجددة.
+- في موعد أقصاه 2038 ينتهي توليد الكهرباء من الفحم: {der Kohleausstieg}.
+- بحلول 2045 تريد ألمانيا بلوغ الحياد المناخي.
+
+هذه هي الأهداف حتى عام 2026، وقد تتغير.
+
+## فيمَ يختلف الناس؟
+يشير المؤيدون إلى حماية المناخ وتقليل الاعتماد على الوقود المستورد. ويقلق المنتقدون من التكلفة، أو من نقص الكهرباء في أيام مظلمة بلا رياح، أو من توربينات قريبة من بيوتهم. ويرى آخرون أن التحول بطيء. وللمشاركة في النقاش:
+
+- {Einerseits brauchen wir mehr Windräder, andererseits verändern sie die Landschaft.} من جهة نحتاج إلى مزيد من توربينات الرياح، ومن جهة أخرى فهي تغيّر المشهد الطبيعي.
+- {Ein Argument dafür ist der Klimaschutz.} من الحجج المؤيدة حماية المناخ.
+- {Ein Argument dagegen sind die hohen Kosten.} من الحجج المعارضة التكلفة العالية.
+
+## كيف تقرأ الأرقام؟
+تستعمل الألمانية الفاصلة للكسور العشرية: {58,6 Prozent}. وانتبه إلى كلمات التقريب:
+
+- {gut die Hälfte}: أكثر من النصف بقليل
+- {knapp die Hälfte}: أقل من النصف بقليل
+- {rund ein Drittel}: نحو الثلث
+
+> {Der Strom} تعني الكهرباء، وتعني أيضًا النهر الكبير، كما تقول العربية «تيار» للماء والكهرباء معًا.
+
+ولفهم من يقرر ماذا، اقرأ مقال [الاتحاد والولايات في ألمانيا](tag:03-13).
+
+quiz: كتبت صحيفة: {Gut die Hälfte des Stroms kam aus erneuerbaren Quellen.} كم كانت النسبة؟
+- [ ] {genau 50 Prozent}
+- [x] {etwas mehr als 50 Prozent}
+- [ ] {etwas weniger als 50 Prozent}
+! قبل الكميات تعني {gut} «أكثر بقليل من»، وعكسها {knapp} أي «أقل بقليل من».

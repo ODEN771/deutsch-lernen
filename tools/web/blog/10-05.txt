@@ -1,0 +1,171 @@
+tag: 10-05
+stufe: B1
+slug_de: wenn-ich-zeit-haette-wuensche-konjunktiv-2
+links: grammar, b1, exercises
+siehe: 05-24, 06-22, 02-03
+vokabeln:
+- der Wunsch, ¨-e | wish | أمنية
+- der Traum, ¨-e | dream | حلم
+- die Bedingung, -en | condition | شرط
+- die Wirklichkeit | reality | الواقع
+- sich etwas wünschen, wünscht sich, hat sich gewünscht | to wish for something | يتمنى شيئًا
+- träumen von, träumt, hat geträumt | to dream of | يحلم بـ
+- auswandern, wandert aus, ist ausgewandert | to emigrate | يهاجر
+=== en
+titel: Wenn ich Zeit hätte: German wishes and dreams
+seo: Wenn ich Zeit hätte: Konjunktiv II for wishes
+meta: Learn to talk about unreal conditions, wishes and regrets in German with wenn, hätte, wäre and würde, including the comma and the verb order.
+alt: A woman stands thinking in front of a signpost where the path divides, light bulbs above her
+---
+{Wenn ich Zeit hätte, würde ich Klavier lernen.} The sentence tells you two things. The speaker dreams of playing the piano, and the speaker has no time. German marks such unreal situations with the {Konjunktiv II}, the same forms you may know from [polite requests](tag:05-24).
+
+## Real or unreal?
+- {Wenn ich Zeit habe, komme ich.} It is possible. Perhaps I will come.
+- {Wenn ich Zeit hätte, würde ich kommen.} I have no time, so I am not coming.
+
+Only the verb forms changed. {Wenn} stays, and so does the word order.
+
+## Building the sentence
+The {wenn} clause sends its verb to the end. Then comes a comma, and the second part begins with its verb:
+
+{Wenn ich mehr Geld **hätte**, **würde** ich eine Weltreise machen.}
+
+You can turn it round: {Ich würde eine Weltreise machen, wenn ich mehr Geld hätte.}
+
+Which form do you need?
+
+| Verb | Form | Example |
+| {haben} | {hätte} | {Wenn wir einen Garten hätten, …} |
+| {sein} | {wäre} | {Wenn ich du wäre, …} |
+| {können} | {könnte} | {…, könnte ich länger schlafen.} |
+| {wissen} | {wüsste} | {Wenn ich das wüsste!} |
+| most others | {würde} + infinitive | {…, würde ich auswandern.} |
+
+A frequent slip is {wenn ich hatte}. Without the two dots it is the simple past, and the dream turns into a memory.
+
+## Wishes in one breath
+You can leave out the second half completely. Then the sentence needs a small word, {nur} or {doch}:
+
+- {Wenn ich nur mehr Zeit hätte!} If only I had more time!
+- {Wenn es doch schon Freitag wäre!} If only it were Friday already!
+
+Another common pattern is {Ich wünschte}: {Ich wünschte, du wärst hier.} I wish you were here.
+
+## Looking back
+For something that can no longer be changed, use {hätte} or {wäre} with the past participle:
+
+- {Wenn ich früher aufgestanden wäre, hätte ich den Zug erreicht.} If I had got up earlier, I would have caught the train.
+
+The choice between {hätte} and {wäre} follows the {Perfekt}: {ich bin aufgestanden} gives {ich wäre aufgestanden}.
+
+> Finish these three sentences about yourself: {Wenn ich einen Tag frei hätte, … Wenn ich in einer anderen Stadt wohnen würde, … Wenn ich Bürgermeister oder Bürgermeisterin wäre, …}
+
+If you are not sure whether to begin with {wenn} at all, compare [wenn and als](tag:06-22).
+
+quiz: You are not rich. Which sentence is correct?
+- [ ] {Wenn ich reich war, würde ich ein Haus am Meer kaufen.}
+- [ ] {Wenn ich reich wäre, ich würde ein Haus am Meer kaufen.}
+- [x] {Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.}
+! An unreal condition needs {wäre}, not {war}. After the {wenn} clause the verb comes first: {würde ich}.
+=== de
+titel: Wenn ich Zeit hätte: Wünsche und Träume ausdrücken
+seo: Wenn ich Zeit hätte: Konjunktiv II bei Wünschen
+meta: So sprichst du über Wünsche und Träume: Sätze mit wenn, hätte, wäre und würde. Mit Tabelle, Beispielen und Tipps zur Wortstellung.
+alt: Eine Frau steht nachdenklich vor einem Wegweiser, der Weg teilt sich, über ihr sind Glühbirnen
+---
+„Wenn ich Zeit hätte, würde ich Klavier lernen.“ Wer das sagt, hat keine Zeit. Er oder sie träumt nur davon. Für solche Situationen brauchst du den Konjunktiv II. Du kennst ihn vielleicht schon von [höflichen Fragen](tag:05-24).
+
+## Möglich oder nicht?
+- Wenn ich Zeit habe, komme ich. (Das ist möglich.)
+- Wenn ich Zeit hätte, würde ich kommen. (Ich habe aber keine Zeit.)
+
+## So baust du den Satz
+Im Satz mit „wenn“ steht das Verb am Ende. Nach dem Komma kommt sofort das zweite Verb:
+
+Wenn ich mehr Geld **hätte**, **würde** ich eine Weltreise machen.
+
+Es geht auch andersherum: Ich würde eine Weltreise machen, wenn ich mehr Geld hätte.
+
+| Verb | Form | Beispiel |
+| haben | hätte | Wenn wir einen Garten hätten, … |
+| sein | wäre | Wenn ich du wäre, … |
+| können | könnte | …, könnte ich länger schlafen. |
+| wissen | wüsste | Wenn ich das wüsste! |
+| viele andere | würde + Infinitiv | …, würde ich auswandern. |
+
+Achte auf die Punkte: „hatte“ ist Vergangenheit, „hätte“ ist ein Wunsch.
+
+## Kurze Wünsche
+Ein Wunsch kann auch nur aus dem Wenn-Satz bestehen. Dann brauchst du „nur“ oder „doch“:
+
+- Wenn ich nur mehr Zeit hätte!
+- Wenn es doch schon Freitag wäre!
+
+Oder du sagst: Ich wünschte, du wärst hier.
+
+## Zu spät
+Manches kann man nicht mehr ändern. Dann nimmst du „hätte“ oder „wäre“ und das Partizip II: Wenn ich früher aufgestanden wäre, hätte ich den Zug erreicht.
+
+> Schreib drei Sätze über dich: Wenn ich einen Tag frei hätte, … Wenn ich in einer anderen Stadt wohnen würde, … Wenn ich fliegen könnte, …
+
+„Wenn“ oder „als“? Den Unterschied erklärt [dieser Text](tag:06-22).
+
+quiz: Du bist nicht reich. Welcher Satz ist richtig?
+- [ ] Wenn ich reich war, würde ich ein Haus am Meer kaufen.
+- [ ] Wenn ich reich wäre, ich würde ein Haus am Meer kaufen.
+- [x] Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.
+! Für den Traum brauchst du „wäre“ und nicht „war“. Nach dem Wenn-Satz steht das Verb an erster Stelle: „würde ich“.
+=== ar
+titel: لو كان عندي وقت: الأمنيات والأحلام بالألمانية
+seo: جملة لو بالألمانية: Wenn ich Zeit hätte
+meta: كيف تعبّر عن «لو» و«ليت» بالألمانية؟ شرح Konjunktiv II مع hätte وwäre وwürde، وترتيب الفعل بعد wenn، وأمثلة للأمنيات والندم.
+alt: امرأة تفكر أمام لوحة إرشاد عند مفترق طرق، وفوقها مصابيح مضيئة
+---
+{Wenn ich Zeit hätte, würde ich Klavier lernen.} لو كان عندي وقت لتعلمت البيانو. تفهم من «لو» أن المتكلم لا يملك الوقت. والألمانية تقول الشيء نفسه، لكنها تضع المعنى في صيغة الفعل لا في أداة الشرط.
+
+## إذا أم لو؟
+نفرّق في العربية بين «إذا» و«لو». أما الألمانية فتستعمل {wenn} للاثنتين، والفعل هو الذي يفرّق:
+
+- {Wenn ich Zeit habe, komme ich.} إذا كان عندي وقت فسآتي. (ممكن)
+- {Wenn ich Zeit hätte, würde ich kommen.} لو كان عندي وقت لأتيت. (لكن لا وقت عندي)
+
+الصيغة الثانية هي {Konjunktiv II}، وربما عرفتها من [الطلب المهذب](tag:05-24).
+
+## بناء الجملة
+يذهب الفعل في جملة {wenn} إلى آخرها، ثم تأتي الفاصلة، ثم يبدأ الجزء الثاني بفعله مباشرة:
+
+{Wenn ich mehr Geld **hätte**, **würde** ich eine Weltreise machen.}
+
+| الفعل | الصيغة | مثال |
+| {haben} | {hätte} | {Wenn wir einen Garten hätten, …} |
+| {sein} | {wäre} | {Wenn ich du wäre, …} |
+| {können} | {könnte} | {…, könnte ich länger schlafen.} |
+| {wissen} | {wüsste} | {Wenn ich das wüsste!} |
+| معظم الأفعال | {würde} مع المصدر | {…, würde ich auswandern.} |
+
+انتبه إلى النقطتين: {hatte} ماضٍ حقيقي، و{hätte} أمنية.
+
+## «ليت» بالألمانية
+يمكنك أن تكتفي بجملة {wenn} وحدها، وتضيف إليها {nur} أو {doch}:
+
+- {Wenn ich nur mehr Zeit hätte!} ليت عندي وقتًا أكثر!
+- {Wenn es doch schon Freitag wäre!} ليت اليوم يوم الجمعة!
+
+ومن الصيغ الشائعة أيضًا: {Ich wünschte, du wärst hier.} ليتك هنا.
+
+## الندم على ما فات
+لما لا يمكن تغييره استعمل {hätte} أو {wäre} مع {Partizip II}:
+
+{Wenn ich früher aufgestanden wäre, hätte ich den Zug erreicht.} لو استيقظت أبكر للحقت بالقطار.
+
+والاختيار بينهما يتبع {Perfekt}: نقول {ich bin aufgestanden}، ولذلك {ich wäre aufgestanden}.
+
+> أكمل عن نفسك: {Wenn ich einen Tag frei hätte, …} ثم {Wenn ich fliegen könnte, …}
+
+وإذا التبس عليك الفرق بين {wenn} و{als} فاقرأ [هذه المقارنة](tag:06-22).
+
+quiz: أنت لست غنيًا. أي جملة صحيحة؟
+- [ ] {Wenn ich reich war, würde ich ein Haus am Meer kaufen.}
+- [ ] {Wenn ich reich wäre, ich würde ein Haus am Meer kaufen.}
+- [x] {Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.}
+! الشرط غير الواقعي يحتاج إلى {wäre} لا {war}. وبعد جملة {wenn} يأتي الفعل قبل الفاعل: {würde ich}.

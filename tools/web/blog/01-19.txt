@@ -1,0 +1,167 @@
+tag: 01-19
+stufe: A1
+slug_de: im-restaurant-auf-deutsch-bestellen
+links: a1, speaking, vocabulary
+siehe: 01-08, 01-30, 01-23
+vokabeln:
+- die Speisekarte, -n | menu | قائمة الطعام
+- bestellen | to order | يطلب
+- die Rechnung, -en | bill | الحساب، الفاتورة
+- das Trinkgeld, -er | tip | البقشيش
+- die Vorspeise, -n | starter | المقبّلات
+- das Hauptgericht, -e | main course | الطبق الرئيسي
+- der Nachtisch, -e | dessert | الحلوى
+- getrennt | separate(ly) | كلٌّ على حدة
+=== en
+titel: How to order food in a German restaurant
+seo: How to order food in German: phrases from table to tip
+meta: From asking for a table to paying the bill: the German restaurant phrases you need, what the waiter will ask and how tipping usually works.
+alt: Two guests eat in a restaurant while a waiter serves.
+---
+{Ich hätte gern die Tomatensuppe, bitte.} With this one pattern you can order everything on the menu. The rest of the evening follows a script, and here it is, scene by scene.
+
+## Scene 1: at the door
+
+{Guten Abend. Haben Sie einen Tisch für zwei Personen?}
+A table with a sign saying {Reserviert} is taken. In many cafés and simple places you choose a free table yourself. In a full pub or beer garden you may even ask strangers: {Ist hier noch frei?}
+
+## Scene 2: the order
+
+The waiter comes and asks {Möchten Sie schon bestellen?} or {Was darf es sein?} Drinks usually come first.
+
+- {Ich nehme einen Apfelsaft.} I'll have an apple juice.
+- {Ich hätte gern eine Pizza.} I'd like a pizza.
+- {Für mich das Schnitzel, bitte.} The schnitzel for me, please.
+
+Masculine words change after these verbs, because the food is the object: {der Salat} becomes {einen Salat}, {der Fisch} becomes {den Fisch}. Feminine and neuter words stay as they are. More on this in [accusative or dative](tag:01-23).
+
+If you ask for {Wasser}, you will probably be asked {Mit oder ohne Kohlensäure?}, sparkling or still. It normally comes in a bottle and costs money. You can ask for {Leitungswasser} (tap water), but not every restaurant serves it, and some charge for it.
+
+## Scene 3: special wishes
+
+- {Ich esse kein Fleisch.} I don't eat meat.
+- {Ist da Schweinefleisch drin?} Is there pork in it?
+- {Ich bin gegen Nüsse allergisch.} I am allergic to nuts.
+- {Was empfehlen Sie?} What do you recommend?
+
+> The {Menü} is a set meal with several courses at one price. The list you read is {die Speisekarte}: {Können wir bitte die Speisekarte haben?}
+
+## Scene 4: paying
+
+The bill normally does not come until you ask: {Wir möchten bitte zahlen} or {Die Rechnung, bitte.} Then you hear the classic question {Zusammen oder getrennt?} With {getrennt}, everyone pays for their own food, and this is perfectly normal among friends.
+
+Service staff are paid a wage, and a tip is voluntary. Many guests round up or add around five to ten per cent. You say the total while paying. The bill is 27.50 euros and you hand over a fifty: {Dreißig, bitte.} You get 20 euros back. If you have the exact amount including the tip, say {Stimmt so}, keep the change.
+
+Not every place takes cards. Ask before you order: {Kann man hier mit Karte zahlen?}
+
+## Rehearse it once
+
+Read the four scenes aloud and play both parts. Then replace the dishes with ones you like. If the prices are still too fast for you, go through [German numbers and prices](tag:01-08) first. For more everyday situations, look at [level A1](page:a1).
+
+quiz: Which sentence is correct?
+- [ ] {Ich nehme ein Salat.}
+- [x] {Ich nehme einen Salat.}
+- [ ] {Ich nehme eine Salat.}
+! It is {der Salat}, masculine. After {nehmen} you need the accusative, so {ein} becomes {einen}.
+=== de
+titel: Im Restaurant bestellen: Sätze von der Tür bis zur Rechnung
+seo: Im Restaurant bestellen: wichtige Sätze auf Deutsch
+meta: Einen Tisch finden, Essen bestellen, nach Allergien fragen und bezahlen: einfache Sätze für das Restaurant, mit Tipps zu Trinkgeld und Wasser.
+alt: Zwei Gäste essen in einem Restaurant, ein Kellner bedient sie.
+---
+„Ich hätte gern …, bitte.“ Mit diesem Satz kannst du alles bestellen. Er ist höflich und leicht.
+
+## Du kommst an
+
+- Guten Abend. Haben Sie einen Tisch für zwei Personen?
+- Ist hier noch frei?
+
+Steht auf dem Tisch „Reserviert“? Dann nimm einen anderen Tisch.
+
+## Du bestellst
+
+Der Kellner fragt: „Möchten Sie schon bestellen?“ Du antwortest:
+
+- Ich nehme **einen** Apfelsaft.
+- Ich hätte gern **eine** Pizza.
+- Für mich **das** Schnitzel, bitte.
+
+Achtung bei „der“: der Salat, aber: Ich nehme **einen** Salat. Das ist Akkusativ.
+
+Beim Wasser hörst du oft: „Mit oder ohne Kohlensäure?“ Mit Kohlensäure hat das Wasser kleine Blasen. Wasser im Restaurant kostet meistens Geld.
+
+## Du hast eine Frage
+
+- Ich esse kein Fleisch.
+- Ist da Schweinefleisch drin?
+- Ich bin gegen Nüsse allergisch.
+- Was empfehlen Sie?
+
+> Die Speisekarte ist die Liste mit dem Essen. Ein Menü hat mehrere Gänge und einen festen Preis.
+
+## Du bezahlst
+
+Du sagst: „Wir möchten bitte zahlen.“ Dann fragt der Kellner: „Zusammen oder getrennt?“ Getrennt heißt: Jede Person bezahlt ihr Essen selbst.
+
+Das Trinkgeld ist freiwillig. Viele Gäste geben etwa fünf bis zehn Prozent. Die Rechnung ist 27,50 Euro? Gib einen Fünfzig-Euro-Schein und sag: „Dreißig, bitte.“ Dann bekommst du 20 Euro zurück.
+
+Nicht überall kannst du mit Karte bezahlen. Frag vorher: „Kann man hier mit Karte zahlen?“
+
+Die Preise sind zu schnell für dich? Üb zuerst [Zahlen und Preise](tag:01-08). Mehr Situationen aus dem Alltag gibt es im [Kurs A1](page:a1).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich nehme ein Salat.
+- [x] Ich nehme einen Salat.
+- [ ] Ich nehme eine Salat.
+! Es heißt „der Salat“. Nach „nehmen“ steht der Akkusativ: einen Salat.
+=== ar
+titel: كيف تطلب الطعام في مطعم ألماني؟
+seo: طلب الطعام بالألمانية: جمل المطعم من الباب إلى الحساب
+meta: جمل جاهزة لحجز طاولة وطلب الطعام والسؤال عن لحم الخنزير والكحول ودفع الحساب في ألمانيا، مع شرح البقشيش وسؤال Zusammen oder getrennt.
+alt: ضيفان يأكلان في مطعم والنادل يقدّم الطعام.
+---
+احفظ تركيباً واحداً قبل أن تدخل: {Ich hätte gern …, bitte.} ضع بعده اسم أي طبق فتحصل على طلب مهذّب. وما تبقّى من الأمسية يسير على نمط يتكرر في كل مطعم تقريباً.
+
+## عند الدخول
+
+- {Haben Sie einen Tisch für zwei Personen?} هل لديكم طاولة لشخصين؟
+- {Ist hier noch frei?} هل هذا المكان متاح؟
+
+إذا رأيت على الطاولة كلمة {Reserviert} فهي محجوزة.
+
+## الطلب
+
+يسأل النادل: {Möchten Sie schon bestellen?} أي: هل تودّون الطلب الآن؟ وتُطلب المشروبات أولاً في العادة.
+
+- {Ich nehme einen Apfelsaft.} سآخذ عصير تفاح.
+- {Ich hätte gern eine Pizza.} أودّ بيتزا.
+- {Für mich den Fisch, bitte.} السمك لي من فضلك.
+
+الطبق هنا مفعول به، لذلك تتغير أداة المذكر وحدها: {der Fisch} تصبح {den Fisch}، و{ein Salat} تصبح {einen Salat}. ويبقى المؤنث والمحايد كما هما.
+
+وإذا طلبت الماء فستُسأل غالباً: {Mit oder ohne Kohlensäure?} أي ماء غازي أم عادي؟ والماء في المطاعم مدفوع الثمن عادةً.
+
+## السؤال عن المكونات
+
+- {Ist da Schweinefleisch drin?} هل فيه لحم خنزير؟
+- {Ist da Alkohol drin?} هل فيه كحول؟
+- {Ich esse kein Fleisch.} لا آكل اللحم.
+- {Ich bin gegen Nüsse allergisch.} لديّ حساسية من المكسرات.
+
+> كلمة {Menü} لا تعني قائمة الطعام، بل وجبة من عدة أطباق بسعر واحد. قائمة الطعام اسمها {die Speisekarte}.
+
+## الحساب والبقشيش
+
+لا يأتي الحساب عادةً إلا إذا طلبته: {Wir möchten bitte zahlen.} وستسمع السؤال الشهير {Zusammen oder getrennt?} أي معاً أم كلٌّ على حدة؟ من المألوف بين الأصدقاء أن يدفع كل شخص عن نفسه، وليس في ذلك بخل. وإن أردت أن تدعو صديقك فقل له: {Ich lade dich ein.}
+
+البقشيش {das Trinkgeld} اختياري، ويضيف كثير من الضيوف نحو 5 إلى 10 بالمئة. ولا يُترك غالباً على الطاولة، بل تقول المبلغ الكامل عند الدفع. فإذا كان الحساب 27,50 يورو وأعطيت ورقة خمسين فقل {Dreißig, bitte}، فيعيد لك النادل 20 يورو.
+
+بعض المطاعم لا تقبل البطاقات، فاسأل مسبقاً: {Kann man hier mit Karte zahlen?}
+
+مثّل الدورين بصوت عالٍ مرة واحدة قبل زيارتك. وإذا كانت الأسعار سريعة عليك فراجع [الأعداد والأسعار](tag:01-08)، ثم تابع المواقف اليومية في [مستوى A1](page:a1).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich nehme ein Salat.}
+- [x] {Ich nehme einen Salat.}
+- [ ] {Ich nehme eine Salat.}
+! الكلمة مذكّرة: {der Salat}. وبعد {nehmen} نحتاج إلى حالة النصب {Akkusativ}، فتصبح {ein} على شكل {einen}.

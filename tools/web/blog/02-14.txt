@@ -1,0 +1,139 @@
+tag: 02-14
+stufe: A2
+slug_de: liebe-auf-deutsch-worte-zum-valentinstag
+links: a2, vocabulary, writing
+siehe: 01-26, 01-23, 03-02
+vokabeln:
+- die Liebe (usually singular) | love | الحب
+- der Schatz, ¨-e | darling; treasure | حبيبي، حبيبتي؛ كنز
+- verliebt sein (in + Akkusativ) | to be in love (with) | يكون واقعًا في الحب
+- sich verlieben, verliebt sich, hat sich verliebt | to fall in love | يقع في الحب
+- lieb haben, hat lieb, hat lieb gehabt | to be very fond of | يعزّ شخصًا ويحبه
+- vermissen, vermisst, hat vermisst | to miss somebody | يشتاق إلى
+- die Karte, -n | card | بطاقة
+=== en
+titel: German words of love for Valentine's Day
+seo: German words of love: from ich mag dich to Schatz
+meta: Ich mag dich, ich hab dich lieb, ich liebe dich: what each one really says, which pet names are common and how to write a short Valentine card.
+alt: A man and a woman write a card with a heart at a table with tea
+---
+{Ich hab dich lieb} and {Ich liebe dich} both come out as "I love you" in many translations. In German there is a clear step between them, and it is worth knowing before you write the card.
+
+## From liking to loving
+
+| German | What it says | Who says it |
+| {Ich mag dich.} | I like you. | friends, people getting to know each other |
+| {Ich hab dich lieb.} | You are dear to me. | family, close friends, couples too |
+| {Ich liebe dich.} | I love you. | mostly couples |
+
+English uses "love" for pizza, films and holidays. In German, {lieben} for things exists, but it sounds strong. For everyday likes, say {Ich mag Pizza} or {Ich tanze gern}.
+
+## Falling in love, being in love
+{Ich habe mich in dich verliebt} describes the moment it happened. {Ich bin in dich verliebt} describes how you feel now. Both need {in} with the accusative: {in dich, in ihn, in sie}. You are in love "into" somebody.
+
+If you are together, you can say {Wir sind zusammen}. When you are apart, say {Ich vermisse dich} or the softer {Du fehlst mir}. The second one turns the sentence round: "you are missing to me".
+
+## Pet names
+{Schatz} is a classic. It literally means "treasure" and works for a man or a woman, always with the masculine article {der}. You will also hear {Liebling}, {Süße} for a woman, {Süßer} for a man, and small animals: {Maus} (mouse), {Bärchen} (little bear), {Hase} (hare). The endings {-chen} and {-lein} make things small and tender.
+
+> Wait before you copy a pet name. Couples choose their own, and {Schatz} to a colleague or a stranger sounds wrong.
+
+## A card in four lines
+{Valentinstag} is on 14 February. It is not a public holiday, and nobody has to celebrate it. Some couples give flowers, others ignore the day. A short card is enough:
+
+- {Mein lieber Jonas,} (to a man) or {Meine liebe Mia,} (to a woman)
+- {ich bin so froh, dass es dich gibt.} I am so glad you exist.
+- {Alles Liebe zum Valentinstag!} Much love on Valentine's Day!
+- {Deine Lena} or {Dein Karim}
+
+The last line changes with the writer: a woman signs {Deine}, a man {Dein}. After the greeting comes a comma, so the next line starts with a small letter.
+
+Why {dich} here and {dir} there? The article on [accusative or dative](tag:01-23) explains it. Words for the rest of the household are in our list of [family words](tag:01-26).
+
+quiz: Complete the sentence: {Ich bin in ___ verliebt.}
+- [ ] {dir}
+- [x] {dich}
+- [ ] {du}
+! {Verliebt sein in} takes the accusative: {in dich}. {Dir} is dative and {du} is nominative.
+=== de
+titel: Ich liebe dich oder ich hab dich lieb? Worte der Liebe
+seo: Liebe auf Deutsch: Worte zum Valentinstag
+meta: Wann sagt man „Ich mag dich“, wann „Ich hab dich lieb“ und wann „Ich liebe dich“? Mit Kosenamen und einer kleinen Karte zum Valentinstag.
+alt: Ein Mann und eine Frau schreiben am Tisch bei einer Tasse Tee eine Karte mit einem Herz
+---
+Am 14. Februar ist Valentinstag. Manche Paare schenken sich Blumen, andere feiern den Tag nicht. Eine kleine Karte passt immer. Aber welcher Satz ist der richtige?
+
+## Mögen, lieb haben, lieben
+- **Ich mag dich.** Das sagst du zu Freunden oder zu einer Person, die du gerade kennenlernst.
+- **Ich hab dich lieb.** Das sagst du in der Familie, zu guten Freunden oder zum Partner.
+- **Ich liebe dich.** Dieser Satz ist sehr stark. Man sagt ihn meistens in einer Partnerschaft.
+
+Für Essen und Hobbys passt „mögen“ oder „gern“ besser: Ich mag Pizza. Ich tanze gern.
+
+## Verliebt
+Ich habe mich in dich verliebt. Dieser Satz sagt, was passiert ist. Ich bin in dich verliebt. Dieser Satz sagt, wie es jetzt ist. Nach „in“ steht hier der Akkusativ: in dich, in ihn, in sie.
+
+Ist die Person nicht da? Dann sagst du: Ich vermisse dich. Oder: Du fehlst mir.
+
+## Kosenamen
+Viele Paare sagen „Schatz“ oder „Liebling“. Auch kleine Tiere sind beliebt: Maus, Hase oder Bärchen. „Schatz“ passt für Männer und Frauen.
+
+> Kosenamen sind privat. Zu Kollegen sagt man nicht „Schatz“.
+
+## Eine Karte in vier Zeilen
+- Meine liebe Mia,
+- ich bin so froh, dass es dich gibt.
+- Alles Liebe zum Valentinstag!
+- Dein Karim
+
+Eine Frau schreibt am Ende „Deine“, ein Mann schreibt „Dein“. An einen Mann schreibst du zum Beispiel „Mein lieber Jonas“.
+
+Warum heißt es „dich“ und nicht „dir“? Das erklärt der Artikel [Akkusativ oder Dativ](tag:01-23). Weitere Wörter findest du bei [Familie auf Deutsch](tag:01-26).
+
+quiz: Ergänze: Ich bin in ___ verliebt.
+- [ ] dir
+- [x] dich
+- [ ] du
+! Nach „verliebt in“ steht der Akkusativ: in dich.
+=== ar
+titel: كيف تعبّر عن الحب بالألمانية؟ كلمات لعيد الحب
+seo: كلمات الحب بالألمانية: من Ich mag dich إلى Schatz
+meta: ما الفرق بين Ich liebe dich و Ich hab dich lieb؟ تعلّم درجات الحب بالألمانية وأسماء الدلع الشائعة، واكتب بطاقة قصيرة لعيد الحب من أربعة أسطر.
+alt: رجل وامرأة يكتبان بطاقة عليها قلب على طاولة فيها شاي
+---
+كلمة «أحبك» في العربية تصلح للأم وللصديق وللحبيب، والسياق يحدد المقصود. أما الألمانية فتوزع المعنى على ثلاث جمل، ومن الأفضل أن تعرف الفرق بينها قبل أن ترسل الرسالة.
+
+## ثلاث درجات
+
+| الجملة | المعنى | لمن تُقال؟ |
+| {Ich mag dich.} | أنت تعجبني، أستلطفك | للأصدقاء ولمن تتعرف عليه |
+| {Ich hab dich lieb.} | أنت عزيز عليّ | للعائلة والأصدقاء المقربين والشريك |
+| {Ich liebe dich.} | أحبك | للشريك غالبًا |
+
+وللطعام والهوايات يناسب {mögen} أو {gern} أكثر من {lieben}: {Ich mag Pizza. Ich tanze gern.}
+
+## الوقوع في الحب
+{Ich habe mich in dich verliebt} تعني «وقعتُ في حبك»، و{Ich bin in dich verliebt} تصف شعورك الآن. يأتي بعد {in} هنا {Akkusativ}: {in dich, in ihn, in sie}.
+
+وللاشتياق جملتان: {Ich vermisse dich} و{Du fehlst mir}. الثانية قريبة في بنائها من قولنا «تنقصني»: الشخص الغائب هو الفاعل، والمشتاق في حالة {Dativ}.
+
+## أسماء الدلع
+أشهرها {Schatz}، ومعناها الحرفي «كنز»، وتُقال للرجل والمرأة مع أن الكلمة مذكرة. وستسمع أيضًا {Liebling}، وأسماء حيوانات صغيرة مثل {Maus} (فأرة) و{Hase} (أرنب بري) و{Bärchen} (دب صغير). قد تبدو «فأرة» غريبة في العربية، لكنها لطيفة في الألمانية.
+
+> «حبيبي» قد تُقال في العربية لصديق أو حتى لبائع. أما {Schatz} فلا تُقال لزميل أو لشخص غريب، بل للشريك أو للأطفال في العائلة.
+
+## بطاقة من أربعة أسطر
+يوافق {Valentinstag} يوم 14 فبراير، وهو ليس عطلة رسمية. بعض الأزواج يتبادلون الزهور، وبعضهم لا يهتم بهذا اليوم. تكفي بطاقة كهذه:
+
+- {Meine liebe Mia,} للمرأة، أو {Mein lieber Jonas,} للرجل
+- {ich bin so froh, dass es dich gibt.} أنا سعيد جدًا بوجودك.
+- {Alles Liebe zum Valentinstag!} كل الحب في عيد الحب!
+- {Dein Karim} إذا كان الكاتب رجلًا، أو {Deine Lena} إذا كانت امرأة
+
+لاحظ أن {Dein} و{Deine} في التوقيع تتبعان جنس الكاتب، لا جنس من يستلم البطاقة. ولمعرفة متى نقول {dich} ومتى {dir} اقرأ [الفرق بين Akkusativ و Dativ](tag:01-23)، وتجد [كلمات العائلة](tag:01-26) في مقال آخر.
+
+quiz: أكمل الجملة: {Ich bin in ___ verliebt.}
+- [ ] {dir}
+- [x] {dich}
+- [ ] {du}
+! بعد {verliebt in} يأتي {Akkusativ}، فنقول {in dich}. أما {dir} فهي {Dativ}، و{du} هي {Nominativ}.

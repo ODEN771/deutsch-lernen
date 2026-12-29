@@ -1,0 +1,155 @@
+tag: 06-22
+stufe: A2
+slug_de: wenn-oder-als
+links: grammar, a2, exercises
+siehe: 04-10, 04-16, 07-27
+vokabeln:
+- der Bahnsteig, -e | platform | رصيف القطار
+- der Koffer, - | suitcase | حقيبة سفر
+- aussteigen, steigt aus, ist ausgestiegen | to get off | ينزل (من القطار)
+- begrüßen, begrüßt, hat begrüßt | to greet, to welcome | يستقبل، يحيّي
+- einmal | once | مرة واحدة
+- jedes Mal | every time | كل مرة
+- die Kindheit (kein Plural) | childhood | الطفولة
+=== en
+titel: Wenn or als? How to choose in one second
+seo: Wenn or als? The difference with simple examples
+meta: One time in the past needs als, everything else needs wenn. Learn the German rule with clear examples, immer wenn, wann and a short quiz.
+alt: Men with suitcases get off an old train and are welcomed on the platform
+---
+{Als die Männer aus dem Zug stiegen, wartete schon jemand auf sie.} The picture shows one arrival, long ago. One time, in the past: that is the whole job of {als}. For nearly everything else about "when" and "if", German takes {wenn}.
+
+## The rule in a small table
+
+| | Once | More than once |
+| Past | {als} | {wenn} |
+| Present or future | {wenn} | {wenn} |
+
+Only one box out of four says {als}. So ask yourself two questions: is it in the past, and did it happen only once? If both answers are yes, take {als}.
+
+- {Als ich in Köln ankam, regnete es.} One arrival.
+- {Wenn ich in Köln war, regnete es oft.} Several visits.
+- {Wenn ich in Köln ankomme, rufe ich dich an.} Still to come.
+
+## A long time can also be "once"
+Childhood lasted many years, but you only had one. The same is true of a period in your life or an age:
+
+- {Als ich ein Kind war, hatten wir keinen Computer.}
+- {Als ich in Berlin wohnte, fuhr ich immer mit dem Rad.}
+
+{Wenn ich ein Kind war} is a typical mistake, because the word "when" sounds so similar.
+
+## Immer wenn, and what about wann?
+If something was repeated, you can make it clearer with {immer wenn} or {jedes Mal, wenn}:
+
+- {Immer wenn meine Oma kam, brachte sie Kuchen mit.}
+
+{Wenn} has a second meaning as well: "if". {Wenn es morgen regnet, bleiben wir zu Hause.} The situation usually tells you which one is meant.
+
+{Wann} asks for a point in time. It belongs to questions, also to questions inside a longer sentence:
+
+- {Wann kommt der Zug an?}
+- {Ich weiß nicht, wann der Zug ankommt.}
+
+> If you can say "at what time" in English, you need {wann}.
+
+## Where the verb goes
+After {wenn} and {als} the conjugated verb stands at the end, just as it does [after weil and dass](tag:04-10). If this part comes first, the main verb follows straight after the comma: {Als der Zug kam, stand ich auf.} In stories {als} often appears with the [Präteritum](tag:04-16), but in conversation the Perfekt is fine too: {Als ich gestern nach Hause gekommen bin, war niemand da.}
+
+Try it with your own life. Write three sentences with {als} (your first day at school, your first flight, your last move) and three with {immer wenn}.
+
+quiz: {___ ich zehn Jahre alt war, sind wir nach Hamburg gezogen.}
+- [ ] {Wenn}
+- [x] {Als}
+- [ ] {Wann}
+! You were ten only once, and it is in the past, so you need {als}. {Wann} would ask for the time.
+=== de
+titel: Wenn oder als? Zwei Fragen helfen dir
+seo: Wenn oder als: Unterschied einfach erklärt
+meta: Einmal in der Vergangenheit: als. Sonst: wenn. Lerne die Regel mit kurzen Beispielen und sieh, wann du „immer wenn“ und „wann“ brauchst.
+alt: Männer mit Koffern steigen aus einem alten Zug und werden am Bahnsteig begrüßt
+---
+Als der Zug ankam, stiegen die Männer aus. Das passierte nur einmal, und es war früher. Deshalb steht hier „als“. In den meisten anderen Sätzen brauchst du „wenn“.
+
+## Die Regel
+
+| | einmal | mehrmals |
+| früher | als | wenn |
+| jetzt oder später | wenn | wenn |
+
+Stell dir zwei Fragen: War es früher? War es nur einmal? Zweimal ja bedeutet „als“.
+
+- Als ich in Köln ankam, regnete es. (ein Mal)
+- Wenn ich in Köln war, regnete es oft. (viele Male)
+- Wenn ich in Köln ankomme, rufe ich dich an. (später)
+
+## Auch eine lange Zeit ist „einmal“
+Deine Kindheit war lang, aber du hattest nur eine. Darum sagst du:
+
+- Als ich ein Kind war, hatten wir keinen Computer.
+- Als ich in Berlin wohnte, fuhr ich immer mit dem Rad.
+
+## Immer wenn und wann
+Etwas ist oft passiert? Dann kannst du „immer wenn“ sagen: Immer wenn meine Oma kam, brachte sie Kuchen mit.
+
+„Wenn“ kann auch eine Bedingung zeigen: Wenn es morgen regnet, bleiben wir zu Hause.
+
+Mit „wann“ fragst du nach der Zeit: Wann kommt der Zug an? Das geht auch in einem längeren Satz: Ich weiß nicht, wann der Zug ankommt.
+
+> „Wann“ gehört zu einer Frage. Die Antwort ist zum Beispiel: um acht Uhr.
+
+## Wo steht das Verb?
+Nach „wenn“ und „als“ steht das Verb am Ende, genau wie [nach weil und dass](tag:04-10). In Geschichten kommt „als“ oft mit dem [Präteritum](tag:04-16). Beim Sprechen geht auch das Perfekt: Als ich gestern nach Hause gekommen bin, war niemand da.
+
+Schreib jetzt drei Sätze mit „als“ über dein Leben: dein erster Schultag, dein erster Flug, dein letzter Umzug.
+
+quiz: ___ ich zehn Jahre alt war, sind wir nach Hamburg gezogen.
+- [ ] Wenn
+- [x] Als
+- [ ] Wann
+! Du warst nur einmal zehn Jahre alt, und das war früher. Deshalb brauchst du „als“.
+=== ar
+titel: wenn أم als؟ سؤالان يحسمان الاختيار
+seo: الفرق بين wenn وals في الألمانية مع أمثلة
+meta: حدث مرة واحدة في الماضي: als. وما عدا ذلك: wenn. شرح القاعدة بمقارنة مع «لمّا» و«كلما» و«متى» في العربية، مع أمثلة واختبار قصير.
+alt: رجال يحملون حقائب ينزلون من قطار قديم ويستقبلهم أشخاص على الرصيف
+---
+«لمّا وصل القطار نزل الرجال»، و«كلما وصل قطار نزل منه رجال». تعرف الفرق فورًا: الأولى مرة واحدة مضت، والثانية تتكرر. وعلى هذا الفرق نفسه يقوم الاختيار بين {als} و{wenn}.
+
+## القاعدة في جدول صغير
+
+| الزمن | مرة واحدة | أكثر من مرة |
+| الماضي | {als} | {wenn} |
+| الحاضر أو المستقبل | {wenn} | {wenn} |
+
+اسأل نفسك: هل حدث ذلك في الماضي؟ وهل حدث مرة واحدة؟ إذا كان الجواب نعم في الحالتين فاختر {als}، وإلا فاختر {wenn}.
+
+- {Als ich in Köln ankam, regnete es.} لمّا وصلت إلى كولونيا كانت تمطر.
+- {Wenn ich in Köln war, regnete es oft.} في زياراتي لكولونيا كانت تمطر كثيرًا.
+- {Wenn ich in Köln ankomme, rufe ich dich an.} عندما أصل إلى كولونيا سأتصل بك.
+
+الفخ هنا كلمة «عندما»، فهي تصلح في العربية للماضي والمستقبل معًا. لا تترجمها مباشرة، بل انظر إلى الزمن أولًا.
+
+## مدة طويلة قد تكون «مرة واحدة»
+دامت طفولتك سنوات، لكنها طفولة واحدة. لذلك تأخذ {als}:
+
+- {Als ich ein Kind war, hatten wir keinen Computer.} عندما كنت طفلًا لم يكن لدينا حاسوب.
+- {Als ich in Berlin wohnte, fuhr ich immer mit dem Rad.} عندما كنت أسكن في برلين كنت أتنقل دائمًا بالدراجة.
+
+## كلما وإذا ومتى
+- **كلما** هي {immer wenn}: {Immer wenn meine Oma kam, brachte sie Kuchen mit.} كلما جاءت جدتي أحضرت معها كعكًا.
+- **إذا** هي {wenn} أيضًا: {Wenn es morgen regnet, bleiben wir zu Hause.} إذا أمطرت غدًا بقينا في البيت.
+- **متى** هي {wann}، وتأتي في السؤال: {Wann kommt der Zug an?} وكذلك في السؤال داخل جملة أطول: {Ich weiß nicht, wann der Zug ankommt.} لا أعرف متى يصل القطار.
+
+> إذا استطعت أن تقول بالعربية «متى» فاستعمل {wann}، ولا تستعمل {wenn} مهما تشابه اللفظان.
+
+## أين يقف الفعل؟
+بعد {wenn} و{als} ينتقل الفعل المصرَّف إلى آخر الجملة، كما يحدث [بعد weil وdass](tag:04-10). وتأتي {als} في القصص غالبًا مع [الماضي البسيط](tag:04-16)، أما في الحديث فيصح {Perfekt} أيضًا: {Als ich gestern nach Hause gekommen bin, war niemand da.}
+
+جرّب الآن: اكتب ثلاث جمل بـ{als} عن أول يوم لك في المدرسة وأول رحلة بالطائرة وآخر مرة انتقلت فيها إلى بيت جديد.
+
+quiz: {___ ich zehn Jahre alt war, sind wir nach Hamburg gezogen.}
+- [ ] {Wenn}
+- [x] {Als}
+- [ ] {Wann}
+! بلغت العاشرة مرة واحدة، وكان ذلك في الماضي، فالصحيح {als}. أما {wann} فتسأل عن الوقت.

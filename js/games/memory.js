@@ -13,7 +13,7 @@ export const memory = {
     const woerter = [...sample(mitBild, 8), ...sample(ohne, 8)].slice(0, 8); let timer = null;
     if (woerter.length < 4) { buehne.append(h('p', { class: 'karte-box' }, 'Zu wenige Wörter für dieses Spiel.')); return; }
     const karten = shuffle(woerter.flatMap((w, i) => [{ i, w, art: 'wort' }, { i, w, art: bild(w.wort) ? 'bild' : 'sinn' }]));
-    let offen = [], gefunden = 0, zuege = 0, sperre = false;
+    let offen = [], gefunden = 0, zuege = 0, sperre = null;
     const stand = h('span', {}), feld = h('div', { class: 'memory-feld', role: 'group', 'aria-label': 'Memory-Karten' });
     const zeigeStand = () => { stand.textContent = `Züge: ${zuege} · Paare: ${gefunden} von ${woerter.length}`; };
     const inhalt = (k) => (k.art === 'wort' ? h('span', { lang: 'de', class: 'memory-wort' }, k.w.artikel ? k.w.artikel + ' ' : '', k.w.wort)
@@ -21,14 +21,14 @@ export const memory = {
     const knoepfe = karten.map((k, nr) => h('button', { type: 'button', class: 'memory-karte', 'aria-label': `Karte ${nr + 1}, verdeckt`, onclick: () => dreh(nr) }, h('span', { class: 'memory-rueck', 'aria-hidden': 'true' }, 'D')));
     const zu = (nr) => { const b = knoepfe[nr]; b.classList.remove('offen'); clear(b).append(h('span', { class: 'memory-rueck', 'aria-hidden': 'true' }, 'D')); b.setAttribute('aria-label', `Karte ${nr + 1}, verdeckt`); };
     const dreh = (nr) => {
-      const b = knoepfe[nr]; if (sperre || b.classList.contains('offen')) return;
+      const b = knoepfe[nr]; if (sperre) { sperre(); if (b.classList.contains('offen')) return; } else if (b.classList.contains('offen')) return;
       b.classList.add('offen'); b.removeAttribute('aria-label'); clear(b).append(inhalt(karten[nr])); offen.push(nr);
       if (offen.length < 2) return;
       zuege++; const [a, c] = offen; offen = [];
       if (karten[a].i === karten[c].i) {
         gefunden++; [a, c].forEach((x) => { knoepfe[x].classList.add('paar'); knoepfe[x].disabled = true; }); ton('gut'); store.addXP(3); store.srsAdd([karten[a].w.id].filter(Boolean)); speak((karten[a].w.artikel ? karten[a].w.artikel + ' ' : '') + karten[a].w.wort);
         if (gefunden === woerter.length) timer = setTimeout(fertig, 900);
-      } else { sperre = true; ton('klick'); timer = setTimeout(() => { zu(a); zu(c); sperre = false; }, 1100); }
+      } else { ton('klick'); sperre = () => { clearTimeout(timer); sperre = null; zu(a); zu(c); }; timer = setTimeout(() => sperre?.(), 1100); } // nächster Tipp dreht das Paar sofort zurück
       zeigeStand();
     };
     const fertig = () => {

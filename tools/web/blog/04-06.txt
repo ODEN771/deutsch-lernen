@@ -1,0 +1,146 @@
+tag: 04-06
+stufe: B1
+slug_de: karteikarten-lernen-mit-abstand-wiederholen
+links: vocabulary, exercises, b1
+siehe: 01-03, 01-15, 01-28
+vokabeln:
+- die Wiederholung, -en | repetition, review | مراجعة، تكرار
+- der Abstand, ¨-e | gap, interval | فاصل، مسافة
+- die Karteikarte, -n | flashcard, index card | بطاقة تعليمية
+- der Karteikasten, ¨- | card box | صندوق البطاقات
+- das Fach, ¨-er | compartment; school subject | خانة؛ مادة دراسية
+- behalten, behält, hat behalten | to keep, to remember | يحتفظ بـ، يتذكّر
+- der Versuch, -e | attempt; experiment | محاولة؛ تجربة
+=== en
+titel: Spaced repetition: why flashcards work
+seo: Spaced repetition for German: what research says
+meta: What studies on spaced repetition show, where their limits are, and how to run a flashcard box with five compartments for your German words.
+alt: A wooden box of index cards with four picture cards in front of it
+---
+Imagine you have one hour for twenty German words. You can use it all on Sunday, or spread it as ten minutes on six days. The time is the same. If you want to know the words next month, the second plan is usually the better bet.
+
+## What the studies show
+Psychologists call this the spacing effect, and it has been tested many times. A review of research on foreign languages from 2022 combined 48 experiments. Spreading practice out helped people learn, and when the test came later, longer gaps did better than short ones.
+
+How long should a gap be? In a large study from 2008, more than 1,350 people learned a set of facts, reviewed them once and were tested up to a year later. The best gap depended on the date of the test:
+
+- test after one week: a gap of roughly one to three days
+- test after one year: a gap of roughly three to five weeks
+
+So there is no magic number. If you want to remember something for longer, you can wait longer before you review it.
+
+## What they do not show
+Many apps make each gap longer than the last. That is practical, because known words take up less and less of your time. But in the 2022 review, growing gaps were not clearly better than equal ones. The gap itself matters more than the perfect formula.
+
+These are averages from experiments. They do not promise a result for you. A card also trains only what is on it. You may know {die Gelegenheit} on paper and still miss it in fast speech.
+
+## A box with five compartments
+The best-known paper version comes from Sebastian Leitner, who described it in a German book in the early 1970s. One compartment of such a box is called {das Fach}. The days below are an example, not a rule:
+
+| {Fach} | Review |
+| 1 | every day |
+| 2 | every 3 days |
+| 3 | once a week |
+| 4 | every 2 weeks |
+| 5 | once a month |
+
+New cards start in {Fach 1}. If you know the answer, the card moves one compartment on. If not, it goes back to {Fach 1}. Difficult words therefore come up often, easy ones rarely.
+
+## Three ways to keep it going
+1. Add fewer new cards when the pile grows. Reviews come first.
+2. Say the answer before you turn the card. What belongs on a good card is explained in our [vocabulary method](tag:01-03).
+3. Use the word away from the card, in a message or in a [short daily routine](tag:01-15).
+
+> After a break, do not try to catch up in one evening. Take 20 cards a day until the pile is normal again.
+
+Deutsch Step by Step has flashcards with spaced repetition as part of Premium. A shoebox and paper follow the same principle.
+
+quiz: {Eine Karte liegt in Fach 3. Du weißt die Antwort nicht. Wohin kommt die Karte?}
+- [ ] {in Fach 4}
+- [x] {in Fach 1}
+- [ ] {Sie bleibt in Fach 3.}
+! In this system a card you do not know goes back to the first compartment, so you see it again the next day.
+=== de
+titel: Mit Abstand wiederholen: Darum helfen Karteikarten
+seo: Karteikarten richtig nutzen: Lernen mit Abstand
+meta: Warum bleibt ein Wort besser im Kopf, wenn du zwischen den Wiederholungen wartest? Was Studien zeigen und wie ein Karteikasten funktioniert.
+alt: Ein Holzkasten mit Karteikarten, davor liegen vier Bildkarten
+---
+Du hast eine Stunde Zeit für zwanzig neue Wörter. Lernst du sie am Sonntag in einer Stunde oder an sechs Tagen jeweils zehn Minuten? Wenn du die Wörter in einem Monat noch kennen willst, ist der zweite Plan meistens besser.
+
+## Was die Forschung zeigt
+Eine Übersicht aus dem Jahr 2022 hat 48 Experimente zum Sprachenlernen verglichen. Das Ergebnis: Pausen zwischen den Wiederholungen helfen. Wenn der Test später kam, waren längere Abstände besser als kurze.
+
+In einer großen Studie von 2008 lernten mehr als 1.350 Menschen Fakten und wiederholten sie einmal. Der beste Abstand hing vom Termin des Tests ab. Für einen Test nach einer Woche waren es ungefähr ein bis drei Tage, für einen Test nach einem Jahr ungefähr drei bis fünf Wochen.
+
+Das sind aber Durchschnittswerte. Sie sind kein Versprechen, und einen perfekten Abstand für alle gibt es nicht. Die Abstände müssen auch nicht unbedingt immer länger werden: In der Übersicht von 2022 waren gleiche Abstände ungefähr genauso gut. Längere Abstände sparen aber Zeit.
+
+## Ein Kasten mit fünf Fächern
+Sebastian Leitner hat diese Methode Anfang der 1970er-Jahre in einem Buch beschrieben. Die Tage in der Tabelle sind nur ein Beispiel:
+
+| Fach | Wiederholung |
+| 1 | jeden Tag |
+| 2 | alle 3 Tage |
+| 3 | einmal pro Woche |
+| 4 | alle 2 Wochen |
+| 5 | einmal im Monat |
+
+Neue Karten kommen in Fach 1. Weißt du die Antwort, wandert die Karte ein Fach weiter. Weißt du sie nicht, kommt sie zurück in Fach 1. So siehst du schwierige Wörter oft und leichte selten.
+
+## So bleibst du dabei
+1. Wenn der Stapel wächst, nimm weniger neue Karten.
+2. Sag die Antwort laut, bevor du die Karte umdrehst.
+3. Benutze das Wort auch ohne Karte, zum Beispiel in einer Nachricht.
+
+> Nach einer Pause musst du nicht alles an einem Abend nachholen. Zwanzig Karten pro Tag reichen.
+
+Was auf eine gute Karte gehört, liest du im Text über [schnelleres Wörterlernen](tag:01-03). Und so findest du [jeden Tag 15 Minuten](tag:01-15).
+
+quiz: Eine Karte liegt in Fach 3. Du weißt die Antwort nicht. Wohin kommt die Karte?
+- [ ] in Fach 4
+- [x] in Fach 1
+- [ ] Sie bleibt in Fach 3.
+! Bei dieser Methode kommt eine Karte, die du nicht weißt, zurück in das erste Fach. Am nächsten Tag siehst du sie wieder.
+=== ar
+titel: المراجعة على فترات: لماذا تنجح البطاقات التعليمية؟
+seo: التكرار المتباعد لحفظ الكلمات الألمانية
+meta: ماذا تقول الدراسات فعلًا عن المراجعة المتباعدة، وما حدودها، وكيف تستعمل صندوق بطاقات من خمس خانات لحفظ الكلمات الألمانية دون أن تتراكم عليك.
+alt: صندوق خشبي فيه بطاقات وأمامه أربع بطاقات مصوّرة
+---
+لديك ساعة واحدة لعشرين كلمة جديدة. هل تقضيها كلها يوم الأحد، أم توزعها عشر دقائق على ستة أيام؟ الوقت واحد، لكن الخطة الثانية هي الأفضل في الغالب إذا أردت أن تتذكر الكلمات بعد شهر.
+
+## ماذا وجد الباحثون؟
+يسمي علماء النفس ذلك «أثر المباعدة»، وقد اختُبر مرات كثيرة. جمعت مراجعة علمية نُشرت عام 2022 نتائج 48 تجربة في تعلم اللغات الأجنبية، فوجدت أن توزيع التدريب يفيد، وأن الفواصل الأطول كانت أفضل من القصيرة حين تأخر موعد الاختبار.
+
+وفي دراسة كبيرة من عام 2008 تعلم أكثر من 1350 شخصًا مجموعة من المعلومات وراجعوها مرة واحدة، ثم اختُبروا بعد مدد تصل إلى سنة. وتبيّن أن الفاصل الأفضل يتوقف على موعد الاختبار:
+
+- اختبار بعد أسبوع: فاصل من يوم إلى ثلاثة أيام تقريبًا
+- اختبار بعد سنة: فاصل من ثلاثة إلى خمسة أسابيع تقريبًا
+
+## وما الذي لم تثبته الدراسات؟
+لا يوجد رقم سحري يناسب الجميع. وتزيد تطبيقات كثيرة الفاصل في كل مرة، وهذا عملي لأنه يوفر وقتك، لكن مراجعة 2022 لم تجد الفواصل المتزايدة أفضل بوضوح من الفواصل المتساوية. ثم إن هذه متوسطات من تجارب، وليست وعدًا بنتيجة. والبطاقة لا تدرّبك إلا على ما كُتب فيها، فقد تعرف الكلمة على الورق ولا تلتقطها في حديث سريع.
+
+## صندوق من خمس خانات
+وصف {Sebastian Leitner} هذه الطريقة في كتاب ألماني في أوائل السبعينيات. اسم الخانة {das Fach}، وهي الكلمة نفسها التي تعني «مادة دراسية». والأيام هنا مثال لا قاعدة:
+
+| {Fach} | المراجعة |
+| 1 | كل يوم |
+| 2 | كل 3 أيام |
+| 3 | مرة في الأسبوع |
+| 4 | كل أسبوعين |
+| 5 | مرة في الشهر |
+
+تبدأ كل بطاقة جديدة في الخانة الأولى. إذا عرفت الجواب انتقلت إلى الخانة التالية، وإذا لم تعرفه عادت إلى الأولى. وهكذا ترى الكلمات الصعبة كثيرًا والسهلة نادرًا.
+
+## كيف تستمر؟
+1. إذا كبرت الكومة فقلّل البطاقات الجديدة، فالمراجعة أولًا.
+2. انطق الجواب قبل أن تقلب البطاقة. أما ما يُكتب على البطاقة الجيدة فتجده في [طريقة حفظ المفردات](tag:01-03).
+3. استعمل الكلمة بعيدًا عن البطاقة، في رسالة مثلًا أو ضمن [روتين يومي من 15 دقيقة](tag:01-15).
+
+> بعد انقطاع لا تحاول تعويض كل شيء في أمسية واحدة. عشرون بطاقة في اليوم تكفي حتى تعود الكومة إلى حجمها المعتاد.
+
+quiz: {Eine Karte liegt in Fach 3. Du weißt die Antwort nicht. Wohin kommt die Karte?}
+- [ ] {in Fach 4}
+- [x] {in Fach 1}
+- [ ] {Sie bleibt in Fach 3.}
+! في هذه الطريقة تعود البطاقة التي لا تعرف جوابها إلى الخانة الأولى، فتراها من جديد في اليوم التالي.

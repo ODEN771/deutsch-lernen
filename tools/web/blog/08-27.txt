@@ -1,0 +1,156 @@
+tag: 08-27
+stufe: B1
+slug_de: plusquamperfekt-einfach-erklaert
+links: grammar, b1, writing
+siehe: 02-21, 04-16, 08-03
+vokabeln:
+- die Vergangenheit (meist Singular) | past | الماضي
+- nachdem | after (conjunction) | بعد أن
+- bevor | before (conjunction) | قبل أن
+- ablegen, legt ab, hat abgelegt | to set sail | تُبحر (السفينة)
+- sich verabschieden, verabschiedet sich, hat sich verabschiedet | to say goodbye | يودّع
+- der Koffer, - | suitcase | حقيبة سفر
+- winken, winkt, hat gewinkt | to wave | يلوّح
+=== en
+titel: Plusquamperfekt: the past before the past
+seo: German Plusquamperfekt: how to form and use it
+meta: How to build the German past perfect with hatte or war, when you need it after nachdem and when a simple past is enough. With examples and a quiz.
+alt: People on the quay wave white cloths while travellers with suitcases board a steamship
+---
+{Als das Schiff ablegte, hatten sich alle schon verabschiedet.} Two things happened in the past, and one was finished before the other began. German marks the earlier one with the {Plusquamperfekt}. English does the same with "had said goodbye".
+
+## You already have the parts
+If you can build the Perfekt, change one word. Put {haben} or {sein} into the simple past and keep the participle:
+
+| Perfekt | Plusquamperfekt |
+| {Ich habe gepackt.} | {Ich hatte gepackt.} |
+| {Sie ist gekommen.} | {Sie war gekommen.} |
+| {Wir haben gewartet.} | {Wir hatten gewartet.} |
+
+The choice between {hatte} and {war} follows the same rule as [haben or sein in the Perfekt](tag:02-21). If the participle itself is the problem, go back to [how to build it](tag:08-03).
+
+## When you need it
+Imagine a harbour long ago. The story moves along in the simple past:
+
+{Die Reisenden gingen an Bord. Die Freunde winkten. Das Schiff legte ab.}
+
+Everything is in order, so no {Plusquamperfekt} is necessary. Now jump back to something earlier:
+
+{Die Reisenden gingen an Bord. Viele hatten ihr Haus verkauft und waren tagelang unterwegs gewesen.}
+
+The jump back is the signal. Once the reader knows where you are, you can return to the simple past.
+
+## Nachdem and bevor
+{Nachdem} (after) needs two different tenses, because one action is over first:
+
+- past: {Nachdem wir gegessen hatten, gingen wir spazieren.}
+- present: {Nachdem wir gegessen haben, gehen wir spazieren.}
+
+{Bevor} (before) already shows the order, so both verbs may be in the same tense: {Bevor das Schiff ablegte, umarmten sie sich.}
+
+As in other subordinate clauses, the conjugated verb goes to the end: {… nachdem er angekommen war}. And {nachdem} is only for clauses. Before a noun, use {nach} with the dative: {nach dem Essen}.
+
+> Do not use the {Plusquamperfekt} just because something happened a very long time ago. For a single event in 1900, the simple past is right: {Das Schiff fuhr 1900 nach New York.}
+
+## A short exercise
+Join the sentences with {nachdem}: {Sie packte den Koffer. Sie fuhr zum Hafen.}
+
+One answer: {Nachdem sie den Koffer gepackt hatte, fuhr sie zum Hafen.} Notice the comma and the two verbs that meet there. Now write three sentences about your own last journey.
+
+quiz: Complete the sentence: {Als wir am Bahnhof ankamen, ___ der Zug schon abgefahren.}
+- [x] {war}
+- [ ] {hatte}
+- [ ] {ist}
+! {Abfahren} is a verb of movement and takes {sein}. The train left before we arrived, so you need {war}, not {ist}.
+=== de
+titel: Das Plusquamperfekt: Was war vorher?
+seo: Plusquamperfekt: Bildung, Gebrauch und Beispiele
+meta: Hatte gepackt, war gekommen: So bildest du das Plusquamperfekt, so benutzt du es mit „nachdem“, und in diesen Fällen brauchst du es nicht.
+alt: Menschen am Hafen winken mit weißen Tüchern, Reisende mit Koffern gehen auf ein Dampfschiff
+---
+Als das Schiff ablegte, hatten sich alle schon verabschiedet. Was passierte zuerst? Der Abschied. Das zeigt dir das Plusquamperfekt. Man nennt es auch die Vorvergangenheit.
+
+## So bildest du es
+Du kennst schon das Perfekt. Setz „haben“ oder „sein“ ins Präteritum, das Partizip bleibt gleich:
+
+| Perfekt | Plusquamperfekt |
+| Ich habe gepackt. | Ich hatte gepackt. |
+| Sie ist gekommen. | Sie war gekommen. |
+| Wir haben gewartet. | Wir hatten gewartet. |
+
+Ob du „hatte“ oder „war“ brauchst, entscheidet die gleiche Regel wie [beim Perfekt](tag:02-21). Hast du Probleme mit den Partizipien? Dann wiederhole zuerst [ihre Bildung](tag:08-03).
+
+## Wann brauchst du es?
+Eine Geschichte läuft im Präteritum von Schritt zu Schritt: Die Reisenden gingen an Bord. Die Freunde winkten. Das Schiff legte ab.
+
+Du gehst in der Zeit noch einmal zurück? Dann kommt das Plusquamperfekt: Viele hatten vorher ihr Haus verkauft und waren tagelang unterwegs gewesen.
+
+## „Nachdem“ und „bevor“
+Bei „nachdem“ stehen zwei verschiedene Zeiten:
+
+- Nachdem wir gegessen hatten, gingen wir spazieren.
+- Nachdem wir gegessen haben, gehen wir spazieren.
+
+Bei „bevor“ ist die Reihenfolge schon klar. Deshalb können beide Verben in der gleichen Zeit stehen: Bevor das Schiff ablegte, umarmten sie sich.
+
+> Etwas ist sehr lange her? Das allein ist kein Grund für das Plusquamperfekt. Richtig ist: Das Schiff fuhr 1900 nach New York.
+
+## Übung
+Verbinde mit „nachdem“: Sie packte den Koffer. Sie fuhr zum Hafen.
+
+Lösung: Nachdem sie den Koffer gepackt hatte, fuhr sie zum Hafen.
+
+quiz: Ergänze: Als wir am Bahnhof ankamen, ___ der Zug schon abgefahren.
+- [x] war
+- [ ] hatte
+- [ ] ist
+! „Abfahren“ bildet das Perfekt mit „sein“. Der Zug fuhr ab, bevor wir ankamen. Deshalb steht hier „war“.
+=== ar
+titel: زمن Plusquamperfekt: ما حدث قبل الماضي
+seo: شرح Plusquamperfekt: الماضي الأسبق في الألمانية
+meta: كيف تصوغ زمن Plusquamperfekt الألماني مع hatte أو war، ومتى تحتاج إليه بعد nachdem، ولماذا يشبه «كان قد فعل» في العربية؟ مع أمثلة وتمرين.
+alt: أشخاص على رصيف الميناء يلوّحون بمناديل بيضاء ومسافرون بحقائبهم يصعدون إلى باخرة
+---
+{Als das Schiff ablegte, hatten sich alle schon verabschiedet.} حين أبحرت السفينة كان الجميع قد تودّعوا. عبارة «كان قد» هي مفتاح هذا الدرس: ما تقوله العربية بـ«كان قد ودّع» تقوله الألمانية بزمن {Plusquamperfekt}.
+
+## كيف تصوغه؟
+إن كنت تعرف {Perfekt} فغيّر كلمة واحدة. ضع {haben} أو {sein} في الماضي البسيط واترك اسم المفعول كما هو:
+
+| {Perfekt} | {Plusquamperfekt} |
+| {Ich habe gepackt.} | {Ich hatte gepackt.} |
+| {Sie ist gekommen.} | {Sie war gekommen.} |
+| {Wir haben gewartet.} | {Wir hatten gewartet.} |
+
+والعربية تستعمل «كان» مع كل الأفعال، أما الألمانية فتختار بين {hatte} و{war} بالقاعدة نفسها التي تعرفها من [haben وsein في Perfekt](tag:02-21). وإذا كانت المشكلة في اسم المفعول فراجع [طريقة صياغته](tag:08-03).
+
+## متى تحتاج إليه؟
+تخيل ميناءً قديمًا. تسير القصة خطوة بعد خطوة بالماضي البسيط:
+
+{Die Reisenden gingen an Bord. Die Freunde winkten. Das Schiff legte ab.}
+
+الترتيب واضح ولا حاجة إلى زمن آخر. فإذا رجعت إلى ما هو أسبق قلت:
+
+{Viele hatten ihr Haus verkauft und waren tagelang unterwegs gewesen.} كان كثيرون قد باعوا بيوتهم وقضوا أيامًا في الطريق.
+
+## {nachdem} و{bevor}
+بعد {nachdem} أي «بعد أن» تحتاج إلى زمنين مختلفين:
+
+- في الماضي: {Nachdem wir gegessen hatten, gingen wir spazieren.} بعد أن أكلنا ذهبنا نتمشى.
+- في الحاضر: {Nachdem wir gegessen haben, gehen wir spazieren.} بعد أن نأكل نذهب نتمشى.
+
+أما {bevor} أي «قبل أن» فتوضح الترتيب بنفسها، ويمكن أن يكون الفعلان في زمن واحد: {Bevor das Schiff ablegte, umarmten sie sich.}
+
+وتذكّر أن الفعل المصرّف يأتي في آخر الجملة الفرعية. وقبل الاسم نستعمل {nach} لا {nachdem}: {nach dem Essen} بعد الطعام.
+
+> قِدم الحدث وحده ليس سببًا لهذا الزمن. عن حدث واحد في عام 1900 نقول: {Das Schiff fuhr 1900 nach New York.}
+
+## تمرين قصير
+اربط الجملتين بـ{nachdem}: {Sie packte den Koffer. Sie fuhr zum Hafen.}
+
+الحل: {Nachdem sie den Koffer gepackt hatte, fuhr sie zum Hafen.} انتبه إلى الفاصلة وإلى الفعلين اللذين يلتقيان عندها.
+
+quiz: أكمل الجملة: {Als wir am Bahnhof ankamen, ___ der Zug schon abgefahren.}
+- [x] {war}
+- [ ] {hatte}
+- [ ] {ist}
+! {abfahren} فعل حركة ويأخذ {sein}. وقد غادر القطار قبل وصولنا، لذلك نحتاج إلى {war} لا {ist}.

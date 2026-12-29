@@ -1,0 +1,176 @@
+tag: 06-20
+stufe: A2
+slug_de: ueber-hobbys-sprechen
+links: speaking, a2, vocabulary
+siehe: 04-28, 05-05, 04-05
+vokabeln:
+- die Freizeit | free time | وقت الفراغ
+- das Hobby, -s | hobby | هواية
+- das Brettspiel, -e | board game | لعبة لوحية
+- sich interessieren für, interessiert sich, hat sich interessiert | to be interested in | يهتم بـ
+- basteln, bastelt, hat gebastelt | to make things by hand | يصنع أشياء يدوية
+- wandern, wandert, ist gewandert | to hike | يتنزه سيرًا في الطبيعة
+- ab und zu | now and then | بين حين وآخر
+=== en
+titel: How to talk about hobbies in German
+seo: Hobbies in German: phrases for real conversations
+meta: Talk about your free time in German: gern with a verb, sich interessieren für, how often you do something and questions that keep the chat alive.
+alt: Three friends laugh over a board game with coloured pieces, dice and cards
+---
+{Was machst du in deiner Freizeit?} It is one of the first questions in every course and at many parties. A list like {lesen, schwimmen, kochen} answers it, and then the conversation is over. One more sentence keeps it going.
+
+## Say it with gern
+The most natural way to talk about hobbies is a verb plus {gern}. The little word goes after the verb:
+
+- {Ich koche gern.}
+- {Ich spiele gern Brettspiele.}
+- {Am Wochenende wandern wir gern.}
+
+You do not need {Mein Hobby ist …}. It is correct, but in conversation it can sound like a form. For things you like even more, use {lieber} and {am liebsten}, explained in [comparing in German](tag:04-05).
+
+## Which verb goes with it?
+
+| Verb | Goes with |
+| {spielen} | {Fußball, Karten, Schach, Gitarre, Klavier} |
+| {machen} | {Musik, Sport, Yoga, Fotos} |
+| {gehen} | {schwimmen, joggen, tanzen, ins Kino} |
+| {fahren} | {Rad, Ski, Skateboard} |
+
+After {spielen} there is no article: {Ich spiele Gitarre}, {ich spiele Schach}.
+
+For topics rather than activities, use {sich interessieren für} with the accusative: {Ich interessiere mich für alte Autos.}
+
+## How often, how long, with whom
+These small additions turn a list into a story:
+
+- {jeden Samstag, zweimal in der Woche, ab und zu}
+- {seit drei Jahren, seit einem Monat} (since, with the present tense)
+- {allein, mit Freunden, im Verein}
+
+Put them together: {Ich spiele seit einem Jahr Schach. Wir treffen uns jeden Donnerstag im Café.} Note {seit}: English says "I have been playing", German uses the present, {ich spiele}.
+
+{Im Verein} means in a club. How that works is described in [German clubs](tag:04-28).
+
+## Give the question back
+A conversation needs two people. Try one of these:
+
+- {Und du? Was machst du gern?}
+- {Wie bist du dazu gekommen?} How did you get into it?
+- {Ist das schwer zu lernen?}
+- {Hast du Lust, mal mitzukommen?} Would you like to come along some time?
+
+And if you hear something you do not know, say {Das kenne ich nicht. Wie geht das?} People usually enjoy explaining their hobby.
+
+> No hobby? That is an answer too: {Im Moment habe ich wenig Zeit. Am liebsten schlafe ich aus.}
+
+Board games are a friendly place to practise. The same sentences come back every round: {Du bist dran} (it's your turn), {Ich muss aussetzen} (I miss a turn), {Noch eine Runde?} (Another round?). For the next step, see [how to invite someone](tag:05-05).
+
+quiz: How do you say that you like playing chess?
+- [x] {Ich spiele gern Schach.}
+- [ ] {Ich gern spiele Schach.}
+- [ ] {Ich spiele gern das Schach.}
+! The verb is in second place and {gern} follows it. Games stand without an article after {spielen}.
+=== de
+titel: Über Hobbys sprechen: einfache Sätze
+seo: Über Hobbys sprechen: Sätze für A2 mit Beispielen
+meta: Was machst du gern in deiner Freizeit? Lerne einfache Sätze mit gern, die richtigen Verben und gute Fragen für ein echtes Gespräch.
+alt: Drei Freunde lachen bei einem Brettspiel mit bunten Figuren, Würfeln und Karten
+---
+„Was machst du in deiner Freizeit?“ Diese Frage hörst du oft. Antworte nicht nur mit einem Wort. Sag noch einen Satz mehr, dann geht das Gespräch weiter.
+
+## Sätze mit „gern“
+„Gern“ steht nach dem Verb:
+
+- Ich koche gern.
+- Ich spiele gern Brettspiele.
+- Am Wochenende wandern wir gern.
+
+## Welches Verb passt?
+
+| Verb | Beispiele |
+| spielen | Fußball, Karten, Schach, Gitarre |
+| machen | Musik, Sport, Yoga, Fotos |
+| gehen | schwimmen, joggen, tanzen, ins Kino |
+| fahren | Rad, Ski, Skateboard |
+
+Nach „spielen“ steht hier kein Artikel: Ich spiele Gitarre.
+
+Du kannst auch über Themen sprechen: Ich interessiere mich für alte Autos.
+
+## Wie oft und mit wem?
+- jeden Samstag, zweimal in der Woche, ab und zu
+- seit drei Jahren, seit einem Monat
+- allein, mit Freunden, im Verein
+
+Ein Beispiel: Ich spiele seit einem Jahr Schach. Wir treffen uns jeden Donnerstag im Café.
+
+Was ist ein Verein? Das liest du im Text über [Vereine](tag:04-28).
+
+## Stell auch eine Frage
+- Und du? Was machst du gern?
+- Wie bist du dazu gekommen?
+- Ist das schwer zu lernen?
+- Hast du Lust, mal mitzukommen?
+
+Du kennst das Hobby nicht? Dann sag: „Das kenne ich nicht. Wie geht das?“
+
+> Du hast kein Hobby? Du kannst sagen: Im Moment habe ich wenig Zeit. Am liebsten schlafe ich aus.
+
+Beim Brettspiel kannst du gut Deutsch üben. Viele Sätze kommen immer wieder: „Du bist dran.“ „Noch eine Runde?“ Und so kannst du Freunde zum Spielen [einladen](tag:05-05).
+
+quiz: Du magst Schach. Welcher Satz ist richtig?
+- [x] Ich spiele gern Schach.
+- [ ] Ich gern spiele Schach.
+- [ ] Ich spiele gern das Schach.
+! Das Verb steht auf Position 2, danach kommt „gern“. Bei Spielen steht nach „spielen“ kein Artikel.
+=== ar
+titel: كيف تتحدث عن هواياتك بالألمانية؟
+seo: التحدث عن الهوايات بالألمانية: جمل وأسئلة
+meta: تحدث عن وقت فراغك بالألمانية: كلمة gern مع الفعل، والفعل المناسب لكل هواية، وكم مرة تمارسها، وأسئلة تجعل الحديث يستمر.
+alt: ثلاثة أصدقاء يضحكون حول لعبة لوحية فيها قطع ملونة ونرد وبطاقات
+---
+{Was machst du in deiner Freizeit?} أي: ماذا تفعل في وقت فراغك؟ إذا أجبت بكلمات منفردة مثل «قراءة، سباحة، طبخ» انتهى الحديث سريعًا. جملة إضافية واحدة تكفي ليستمر.
+
+## كلمة gern بدل فعل «أحب»
+نقول في العربية «أحب الطبخ» بفعل ومصدر. أما الألمانية فتقول «أطبخ» ثم تضيف كلمة صغيرة بعد الفعل، هي {gern}:
+
+- {Ich koche gern.} أحب الطبخ.
+- {Ich spiele gern Brettspiele.} أحب الألعاب اللوحية.
+- {Am Wochenende wandern wir gern.} نحب التنزه في الطبيعة في عطلة نهاية الأسبوع.
+
+وللتفضيل استعمل {lieber} و{am liebsten}، وتجد شرحهما في مقال [المقارنة](tag:04-05).
+
+## أي فعل يناسب الهواية؟
+
+| الفعل | يأتي مع |
+| {spielen} | {Fußball, Karten, Schach, Gitarre, Klavier} |
+| {machen} | {Musik, Sport, Yoga, Fotos} |
+| {gehen} | {schwimmen, joggen, tanzen, ins Kino} |
+| {fahren} | {Rad, Ski, Skateboard} |
+
+العربية «تعزف» على الغيتار و«تلعب» الشطرنج، والألمانية تكتفي بـ{spielen} للاثنين، ومن دون أداة تعريف: {Ich spiele Gitarre. Ich spiele Schach.}
+
+وإذا كان الحديث عن موضوع يهمك فقل: {Ich interessiere mich für alte Autos.} أي: أهتم بالسيارات القديمة. ويأتي بعد {für} حالة {Akkusativ}.
+
+## كم مرة؟ ومنذ متى؟ ومع من؟
+- {jeden Samstag} كل سبت، {zweimal in der Woche} مرتين في الأسبوع، {ab und zu} بين حين وآخر
+- {seit drei Jahren} منذ ثلاث سنوات
+- {allein} وحدي، {mit Freunden} مع الأصدقاء، {im Verein} في نادٍ
+
+اجمعها في جملتين: {Ich spiele seit einem Jahr Schach. Wir treffen uns jeden Donnerstag im Café.} ومع {seit} يأتي الفعل في الحاضر، تمامًا كما تقول «ألعب الشطرنج منذ سنة». وعن الانضمام إلى {Verein} اقرأ مقال [الأندية الألمانية](tag:04-28).
+
+## أعد السؤال إلى صاحبك
+- {Und du? Was machst du gern?} وأنت؟ ماذا تحب أن تفعل؟
+- {Wie bist du dazu gekommen?} كيف بدأت هذه الهواية؟
+- {Ist das schwer zu lernen?} هل تعلمها صعب؟
+- {Hast du Lust, mal mitzukommen?} هل ترغب في أن تأتي معي مرة؟
+
+> ليست لديك هواية؟ هذا جواب أيضًا: {Im Moment habe ich wenig Zeit. Am liebsten schlafe ich aus.} أي: وقتي قليل حاليًا، وأحب شيء إليّ أن أنام حتى أشبع.
+
+والألعاب اللوحية فرصة جيدة للتدرب، لأن الجمل نفسها تتكرر في كل دور: {Du bist dran} (دورك)، {Noch eine Runde?} (جولة أخرى؟). والخطوة التالية هي [دعوة صديق](tag:05-05).
+
+quiz: كيف تقول إنك تحب لعب الشطرنج؟
+- [x] {Ich spiele gern Schach.}
+- [ ] {Ich gern spiele Schach.}
+- [ ] {Ich spiele gern das Schach.}
+! يأتي الفعل في الموقع الثاني وبعده {gern}. ولا تأخذ أسماء الألعاب أداة تعريف بعد {spielen}.

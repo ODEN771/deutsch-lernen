@@ -1,0 +1,158 @@
+links: faq, pricing, about
+=== en
+titel: Contact and help
+seo: Help with your account, password and subscription
+meta: Change the language or design, reset your password, cancel your subscription or update your payment. Plus: what to include when you write.
+alt: A man telephones next to a large keypad and a receptionist takes notes
+---
+Most problems with the account, the password or a payment can be solved here in a few steps. The last section lists the details that make a message easy to answer.
+
+## Change the language or the design
+Open {Mein Profil} (your profile) in the learning area. Under “Interface language” you choose English, German, Arabic or French. The menus then appear in this language. In French, only the free lessons are explained in French; the other explanations are in Arabic.
+
+The design is on the same page. You can also change it at any time with the palette symbol at the top. The profile also has settings for the reading speed and your daily goal.
+
+## Reset your password
+1. Open the sign-in page and choose “Forgot password?”.
+2. Enter the e-mail address of your account.
+3. Choose “Send reset link” and open the e-mail.
+4. Follow the link and enter a new password with at least 8 characters.
+
+If no e-mail arrives, look in your spam folder and check the spelling of the address. Do you remember your password and only want a new one? You can change it in your profile under “My account”. If you signed up with Google or Apple, sign in with the same button again.
+
+## Cancel or change your payment
+1. Sign in and open the Premium page.
+2. Choose “Manage / cancel subscription”. This opens the customer portal of Stripe.
+3. There you can cancel the subscription or change your card.
+
+After you cancel, you keep access until the end of the paid period. More about plans and renewal is on the [price page](page:pricing).
+
+> Use the same e-mail address in the portal that you used for the payment. Otherwise Stripe cannot find your subscription.
+
+## If your progress is missing
+Check first whether you are signed in, and with which address. Progress that you made as a guest is stored only on that device and in that browser. With an account it is synchronised between your devices.
+
+## Write to us
+Many general questions are already answered in the [FAQ](page:faq).
+
+[[KONTAKT]]
+
+Please include in your message:
+
+- what you wanted to do and what happened instead
+- the page or lesson, for example “A2, lesson 3, listening”
+- your device and browser, for example “Android phone, Chrome”
+- the exact text of the error message, or a screenshot
+- for account questions, the e-mail address of your account
+
+Never send your password or your full card number. Nobody needs them to help you.
+
+quiz: You want to ask for help politely in German. Which sentence is correct?
+- [ ] {Können Sie mich bitte helfen?}
+- [x] {Können Sie mir bitte helfen?}
+- [ ] {Können Sie mir bitte hilfst?}
+! {helfen} takes the dative, so you say {mir}, not {mich}. After {können} the second verb stays in the infinitive at the end.
+=== de
+titel: Kontakt und Hilfe
+seo: Hilfe zu Konto, Passwort und Abo
+meta: Sprache oder Design ändern, Passwort zurücksetzen, Abo kündigen, Karte ändern: So geht es Schritt für Schritt. Und das gehört in deine Nachricht.
+alt: Ein Mann telefoniert neben einem großen Tastenfeld, eine Frau macht Notizen
+---
+Viele Probleme kannst du hier selbst lösen. Es dauert nur wenige Schritte. Unten steht, was in eine Nachricht gehört.
+
+## Sprache oder Design ändern
+Öffne im Lernbereich „Mein Profil“. Bei „Sprache der Oberfläche“ wählst du Deutsch, Englisch, Arabisch oder Französisch. Auf der gleichen Seite findest du auch das Design. Du kannst es auch oben mit dem Paletten-Symbol ändern.
+
+## Passwort zurücksetzen
+1. Öffne die Seite zum Anmelden und wähle „Passwort vergessen?“.
+2. Schreib deine E-Mail-Adresse.
+3. Wähle „Link zum Zurücksetzen senden“ und öffne die E-Mail.
+4. Öffne den Link und schreib ein neues Passwort. Es braucht mindestens 8 Zeichen.
+
+Du bekommst keine E-Mail? Schau in den Spam-Ordner. Prüfe auch die Adresse. Hast du dein Konto mit Google oder Apple gemacht? Dann melde dich wieder mit dem gleichen Knopf an.
+
+## Abo kündigen oder Zahlung ändern
+1. Melde dich an und öffne die Premium-Seite.
+2. Wähle „Abo verwalten / kündigen“. Dann öffnet sich das Kundenportal von Stripe.
+3. Dort kannst du das Abo kündigen oder deine Karte ändern.
+
+Nach der Kündigung hast du Zugang bis zum Ende der bezahlten Zeit. Mehr dazu steht bei den [Preisen](page:pricing).
+
+> Nimm im Portal die E-Mail-Adresse, mit der du bezahlt hast.
+
+## Dein Lernstand fehlt?
+Prüfe zuerst: Bist du angemeldet? Ist es die richtige E-Mail-Adresse? Als Gast ist dein Lernstand nur auf einem Gerät und in einem Browser. Mit Konto ist er auf allen deinen Geräten gleich.
+
+## Schreib uns
+Viele Antworten stehen schon bei den [häufigen Fragen](page:faq).
+
+[[KONTAKT]]
+
+Das gehört in deine Nachricht:
+
+- Was wolltest du machen? Was ist passiert?
+- Welche Seite oder Lektion war es? Zum Beispiel: „A2, Lektion 3, Hören“.
+- Welches Gerät und welchen Browser hast du?
+- Was steht in der Fehlermeldung? Ein Bildschirmfoto ist auch gut.
+- Bei Fragen zum Konto: Wie ist die E-Mail-Adresse von deinem Konto?
+
+Schick nie dein Passwort und nie deine ganze Kartennummer.
+
+quiz: Du bittest höflich um Hilfe. Welcher Satz ist richtig?
+- [ ] Können Sie mich bitte helfen?
+- [x] Können Sie mir bitte helfen?
+- [ ] Können Sie mir bitte hilfst?
+! Nach „helfen“ steht der Dativ: „mir“. Mit „können“ steht das zweite Verb im Infinitiv am Ende.
+=== ar
+titel: المساعدة والتواصل
+seo: مساعدة في الحساب وكلمة المرور والاشتراك
+meta: غيّر لغة الواجهة أو التصميم، وأعد تعيين كلمة المرور، وألغِ الاشتراك أو عدّل الدفع بخطوات واضحة، واعرف ما تكتبه في رسالتك إلينا.
+alt: رجل يتحدث في الهاتف بجانب لوحة أرقام كبيرة وموظفة استقبال تدوّن ملاحظات
+---
+معظم مشكلات الحساب وكلمة المرور والدفع تُحل هنا بخطوات قليلة. وفي القسم الأخير قائمة بالمعلومات التي تسهّل الرد على رسالتك.
+
+## تغيير اللغة أو التصميم
+افتح ملفك الشخصي في قسم التعلم. تحت «لغة الواجهة» تختار العربية أو الفرنسية أو الألمانية أو الإنجليزية، فتظهر القوائم والشروح والترجمات بهذه اللغة.
+
+تجد التصميم في الصفحة نفسها، ويمكنك تغييره في أي وقت من رمز لوحة الألوان في الأعلى. وفي الملف الشخصي أيضًا سرعة القراءة الصوتية وهدفك اليومي.
+
+## إعادة تعيين كلمة المرور
+1. افتح صفحة تسجيل الدخول واختر «نسيت كلمة المرور؟».
+2. اكتب البريد الإلكتروني لحسابك.
+3. اختر «أرسل رابط إعادة التعيين» ثم افتح الرسالة.
+4. اتبع الرابط واكتب كلمة مرور جديدة من 8 أحرف على الأقل.
+
+إن لم تصلك الرسالة فابحث في مجلد الرسائل غير المرغوبة وتأكد من كتابة العنوان. وإن كنت تعرف كلمتك الحالية وتريد تغييرها فقط، فافعل ذلك في الملف الشخصي تحت «حسابي». أما إن سجلت عبر Google أو Apple فادخل بالزر نفسه.
+
+## إلغاء الاشتراك أو تعديل الدفع
+1. سجّل الدخول وافتح صفحة Premium.
+2. اختر «إدارة الاشتراك / إلغاؤه»، فتفتح بوابة عملاء Stripe.
+3. هناك تلغي الاشتراك أو تغيّر بطاقتك.
+
+بعد الإلغاء يبقى المحتوى متاحًا حتى نهاية المدة المدفوعة. وتجد تفاصيل الخطط والتجديد في [صفحة الأسعار](page:pricing).
+
+> استعمل في البوابة البريد الإلكتروني نفسه الذي دفعت به، وإلا فلن يجد Stripe اشتراكك.
+
+## إن اختفى تقدمك
+تأكد أولًا من أنك مسجّل الدخول وبالعنوان الصحيح. التقدم الذي أحرزته ضيفًا محفوظ على ذلك الجهاز وفي ذلك المتصفح فقط، أما مع الحساب فيتزامن بين أجهزتك.
+
+## راسلنا
+كثير من الأسئلة العامة مجاب عنه في [الأسئلة الشائعة](page:faq).
+
+[[KONTAKT]]
+
+اذكر في رسالتك من فضلك:
+
+- ما الذي أردت فعله وما الذي حدث بدلًا منه
+- الصفحة أو الدرس، مثل «A2، الدرس 3، الاستماع»
+- جهازك ومتصفحك، مثل «هاتف أندرويد، Chrome»
+- نص رسالة الخطأ كما ظهر، أو لقطة شاشة
+- البريد الإلكتروني للحساب إن كان السؤال عن الحساب
+
+لا ترسل كلمة المرور ولا رقم البطاقة كاملًا أبدًا، فلا أحد يحتاج إليهما لمساعدتك.
+
+quiz: تريد أن تطلب المساعدة بأدب. أي جملة صحيحة؟
+- [ ] {Können Sie mich bitte helfen?}
+- [x] {Können Sie mir bitte helfen?}
+- [ ] {Können Sie mir bitte hilfst?}
+! الفعل {helfen} يأخذ حالة {Dativ}، فنقول {mir} لا {mich}، بخلاف العربية حيث نقول «ساعدني» بمفعول به مباشر. وبعد {können} يبقى الفعل الثاني في المصدر آخر الجملة.

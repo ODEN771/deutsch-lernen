@@ -1,0 +1,142 @@
+tag: 01-31
+stufe: A2
+slug_de: kleidung-kaufen-auf-deutsch
+links: speaking, a2, vocabulary
+siehe: 01-08, 01-20, 01-23
+vokabeln:
+- die Größe, -n | size | المقاس
+- die Umkleidekabine, -n | changing room | غرفة القياس
+- anprobieren, probiert an, hat anprobiert | to try on | يجرّب الملابس
+- passen, passt, hat gepasst (+ Dativ) | to fit | يناسب في المقاس
+- stehen, steht, hat gestanden (+ Dativ) | to suit | يليق بـ
+- umtauschen, tauscht um, hat umgetauscht | to exchange | يستبدل
+- eng / weit | tight / loose | ضيق / واسع
+=== en
+titel: How to shop for clothes in German
+seo: Shopping for clothes in German: phrases and sizes
+meta: Ask for a size, find the changing room, say that a jacket is too tight and understand passen, stehen and gefallen: German for the clothes shop.
+alt: Two friends try on scarves and jackets in a clothes shop
+---
+"Can I help you?" In a German clothes shop you hear {Kann ich Ihnen helfen?} or {Suchen Sie etwas Bestimmtes?} If you only want to look around, one friendly sentence is enough: {Danke, ich schaue mich nur um.}
+
+## Ask for what you want
+Name the item, then the detail:
+
+- {Ich suche eine warme Jacke.} I am looking for a warm jacket.
+- {Haben Sie die Hose auch in Schwarz?} Do you have the trousers in black too?
+- {Haben Sie das Hemd eine Nummer größer?} Do you have the shirt one size bigger?
+- {Wo sind die Umkleidekabinen?} Where are the changing rooms?
+- {Kann ich den Mantel anprobieren?} Can I try the coat on?
+
+{Die Hose} is singular in German: one pair of trousers is {eine Hose}, two pairs are {zwei Hosen}. The same goes for {die Jeans} and {die Brille}.
+
+> Clothing sizes differ between countries and even between brands. Ask {Welche Größe brauche ich?} and try the item on.
+
+## Three verbs that learners mix up
+{Passen}, {stehen} and {gefallen} all take the dative person: {mir, dir, Ihnen}.
+
+| Verb | It is about | Example |
+| {passen} | size | {Die Schuhe passen mir nicht.} |
+| {stehen} | how it looks on you | {Die Farbe steht dir gut.} |
+| {gefallen} | your taste | {Der Schal gefällt mir.} |
+
+So a coat can please you and fit you, yet not suit you: {Der Mantel gefällt mir und er passt, aber er steht mir nicht.}
+
+## In front of the mirror
+Now you need adjectives. {Zu} before an adjective means "too": {zu eng} (tight), {zu weit} (loose), {zu lang} (long), {zu kurz} (short), {zu teuer} (expensive). Say {Die Ärmel sind zu lang} and the assistant knows what to bring.
+
+A friend may ask {Wie findest du das Kleid?} An honest and kind answer: {Es ist schön, aber das blaue steht dir besser.}
+
+## Paying and changing your mind
+When you have decided, say {Ich nehme die Jacke.} At the till, ask one more thing: {Kann ich das umtauschen?} Many shops exchange clothes within a certain time if you have the receipt. For an item without faults bought in a shop this is a voluntary offer, not a general legal right, so ask before you pay. If something is damaged, the law gives you more protection.
+
+For the big signs: {reduziert} means reduced, {der Schlussverkauf} is the end-of-season sale, and {vom Umtausch ausgeschlossen} means no exchange. If prices are still difficult to catch, practise with [German numbers and prices](tag:01-08); the dative behind {mir} and {dir} is explained in [Akkusativ or Dativ](tag:01-23).
+
+quiz: The jacket is the right size. What do you say?
+- [x] {Die Jacke passt mir.}
+- [ ] {Die Jacke steht mir.}
+- [ ] {Die Jacke passt mich.}
+! {Passen} is about size and takes the dative {mir}. {Stehen} would mean that the jacket looks good on you.
+=== de
+titel: Kleidung kaufen: Sätze für das Geschäft
+seo: Kleidung kaufen auf Deutsch: Sätze und Wörter
+meta: Welche Größe? Kann ich das anprobieren? Übe Sätze für das Kleidungsgeschäft und lerne den Unterschied: passen, stehen, gefallen.
+alt: Zwei Freundinnen probieren in einem Geschäft Schals und Jacken an
+---
+Im Kleidungsgeschäft fragt oft jemand: „Kann ich Ihnen helfen?“ Möchtest du nur schauen? Dann sag: „Danke, ich schaue mich nur um.“
+
+## Fragen im Geschäft
+- Ich suche eine warme Jacke.
+- Haben Sie die Hose auch in Schwarz?
+- Haben Sie das Hemd eine Nummer größer?
+- Wo sind die Umkleidekabinen?
+- Kann ich den Mantel anprobieren?
+
+„Die Hose“ ist Singular. Du kaufst eine Hose oder zwei Hosen.
+
+## Passen, stehen, gefallen
+
+| Verb | Thema | Beispiel |
+| passen | die Größe | Die Schuhe passen mir nicht. |
+| stehen | das Aussehen | Die Farbe steht dir gut. |
+| gefallen | der Geschmack | Der Schal gefällt mir. |
+
+Nach diesen Verben steht die Person im Dativ: mir, dir, Ihnen. Mehr dazu liest du im Artikel [Akkusativ oder Dativ?](tag:01-23)
+
+## Vor dem Spiegel
+Was stimmt nicht? Die Hose ist zu eng. Der Pullover ist zu weit. Die Ärmel sind zu lang. Der Rock ist zu kurz. Die Schuhe sind zu teuer.
+
+Eine Freundin fragt: „Wie findest du das Kleid?“ Du kannst sagen: „Es ist schön, aber das blaue steht dir besser.“
+
+## Bezahlen und umtauschen
+Du sagst: „Ich nehme die Jacke.“ Frag vor dem Bezahlen: „Kann ich das umtauschen?“ Viele Geschäfte tauschen Kleidung um, wenn du den Kassenbon hast. Hat die Kleidung keinen Fehler, müssen sie das aber normalerweise nicht.
+
+> „Reduziert“ heißt: Der Preis ist jetzt niedriger. „Vom Umtausch ausgeschlossen“ heißt: Du kannst das nicht umtauschen.
+
+quiz: Die Jacke hat die richtige Größe. Was sagst du?
+- [x] Die Jacke passt mir.
+- [ ] Die Jacke steht mir.
+- [ ] Die Jacke passt mich.
+! Bei der Größe sagt man „passen“, und die Person steht im Dativ: mir. „Die Jacke steht mir“ heißt: Ich sehe darin gut aus.
+=== ar
+titel: كيف تشتري الملابس بالألمانية؟
+seo: شراء الملابس بالألمانية: جمل ومفردات للمتجر
+meta: اسأل عن المقاس وغرفة القياس، وقل إن السترة ضيقة، وافهم الفرق بين passen و stehen و gefallen: كل ما تحتاجه من الألمانية في متجر الملابس.
+alt: صديقتان تجربان أوشحة وسترات في متجر ملابس
+---
+تدخل متجر الملابس فيسألك الموظف: {Kann ich Ihnen helfen?} هل يمكنني مساعدتك؟ إن كنت تريد التفرج فقط، فجملة لطيفة واحدة تكفي: {Danke, ich schaue mich nur um.}
+
+## اطلب ما تريد
+- {Ich suche eine warme Jacke.} أبحث عن سترة دافئة.
+- {Haben Sie die Hose auch in Schwarz?} هل لديكم هذا البنطلون بالأسود أيضًا؟
+- {Haben Sie das Hemd eine Nummer größer?} هل لديكم القميص بمقاس أكبر؟
+- {Wo sind die Umkleidekabinen?} أين غرف القياس؟
+- {Kann ich den Mantel anprobieren?} هل يمكنني تجربة المعطف؟
+
+> تختلف المقاسات بين البلدان وحتى بين الماركات. اسأل {Welche Größe brauche ich?} ثم جرّب القطعة.
+
+## ثلاثة أفعال يخلط بينها المتعلمون
+قد تكفيك في العربية كلمة «يناسبني» للمقاس وللشكل معًا. أما الألمانية فتفرّق بينهما بوضوح:
+
+| الفعل | عمّ يتحدث؟ | مثال |
+| {passen} | المقاس | {Die Schuhe passen mir nicht.} |
+| {stehen} | الشكل عليك | {Die Farbe steht dir gut.} |
+| {gefallen} | ذوقك | {Der Schal gefällt mir.} |
+
+يأتي الشخص مع هذه الأفعال في حالة {Dativ}: {mir, dir, Ihnen}. ولمراجعة هذه الحالة اقرأ [الفرق بين Akkusativ و Dativ](tag:01-23).
+
+## أمام المرآة
+ضع {zu} قبل الصفة لتقول إن الشيء زائد عن الحد: {zu eng} ضيق جدًا، {zu weit} واسع جدًا، {zu lang} طويل جدًا، {zu kurz} قصير جدًا، {zu teuer} غالٍ جدًا. مثال: {Die Ärmel sind zu lang.} الأكمام أطول من اللازم.
+
+وإذا سألتك صديقة {Wie findest du das Kleid?} ما رأيك في الفستان؟ فيمكنك أن تجيب بصدق ولطف: {Es ist schön, aber das blaue steht dir besser.} إنه جميل، لكن الأزرق يليق بك أكثر.
+
+## الدفع والاستبدال
+عندما تقرر قل: {Ich nehme die Jacke.} سآخذ السترة. واسأل قبل الدفع: {Kann ich das umtauschen?} هل يمكنني استبدالها؟ تسمح متاجر كثيرة بذلك خلال مدة معينة مع الإيصال، لكنه عرض اختياري إذا اشتريت القطعة من المتجر مباشرة ولم يكن فيها عيب. أما إذا كانت معيبة فالقانون يحميك أكثر.
+
+وعلى اللافتات ستقرأ {reduziert} أي مخفّض، و{vom Umtausch ausgeschlossen} أي لا يُستبدل. وإذا كان سماع الأسعار صعبًا عليك فتدرّب على [الأرقام والأسعار](tag:01-08).
+
+quiz: مقاس السترة مناسب لك تمامًا. ماذا تقول؟
+- [x] {Die Jacke passt mir.}
+- [ ] {Die Jacke steht mir.}
+- [ ] {Die Jacke passt mich.}
+! {passen} للمقاس، ويأتي بعده {Dativ} أي {mir}. أما {Die Jacke steht mir} فتعني أن شكلها جميل عليّ.

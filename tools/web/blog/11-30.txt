@@ -1,0 +1,136 @@
+tag: 11-30
+stufe: A2
+slug_de: adventskranz-geschichte-und-bedeutung
+links: a2, vocabulary, reading
+siehe: 11-26, 11-27, 06-16
+vokabeln:
+- der Adventskranz, ¨-e | Advent wreath | إكليل الأدفنت (بأربع شموع)
+- der Advent (meist Singular) | Advent, the weeks before Christmas | الأسابيع السابقة لعيد الميلاد
+- der Zweig, -e | branch, twig | غصن صغير
+- die Tanne, -n | fir tree | شجرة تنوب
+- das Rad, ¨-er | wheel | عجلة
+- anzünden, zündet an, hat angezündet | to light | يُشعل
+- brennen, brennt, hat gebrannt | to burn | يشتعل
+- das Streichholz, ¨-er | match | عود ثقاب
+=== en
+titel: The Adventskranz: why Germans light four candles
+seo: Adventskranz: history and meaning of the Advent wreath
+meta: Four candles, four Sundays: how the German Advent wreath works, why it began in Hamburg in 1839 as a wooden wheel, and which words you need.
+alt: Grandparents, parents and two children sit together at a long table and share a meal
+---
+On the first Sunday one candle burns, on the second two, on the third three. When all four are alight, Christmas is only days away. {Der Adventskranz} is a calendar you can read in the dark.
+
+## How it works
+A typical wreath is made of fir branches, with four candles on top. It lies on the table in many homes, and you also see it in schools, offices and churches. On each of the four Sundays before Christmas one more candle is lit, often at breakfast or over coffee in the afternoon.
+
+The dates move every year. The fourth Sunday is always the last one before 25 December, so the first Sunday of Advent falls between 27 November and 3 December. In 2027 it is 28 November, in 2028 it is 3 December.
+
+## A wheel in Hamburg
+The first wreath looked different. In 1833 the Protestant theologian Johann Hinrich Wichern founded {das Rauhe Haus} near Hamburg, a home for children from very poor families. The children kept asking when Christmas would come. In 1839 Wichern put candles on a wooden wheel, one for every day of Advent, and each day another one was lit.
+
+You may read that he used big white candles for the Sundays and small red ones for the other days. Wreaths of this kind exist today, but historians have found no proof that the original had two colours or sizes.
+
+A wheel with more than twenty candles is too large for most living rooms, and so the small version with four became popular. Fir green was added around 1860. For a long time the custom was mainly Protestant. According to church sources, a wreath hung in a Catholic church in Cologne for the first time in 1925.
+
+## Words around the wreath
+
+| German | English |
+| {eine Kerze anzünden} | to light a candle |
+| {die Kerze brennt} | the candle is burning |
+| {die Kerze auspusten} | to blow out the candle |
+| {am ersten Advent} | on the first Sunday of Advent |
+
+Count the Sundays with ordinal numbers: {der erste, der zweite, der dritte, der vierte Advent}. They follow the same pattern as [dates](tag:06-16).
+
+If you are invited on one of these Sundays, a friendly wish is {Einen schönen ersten Advent!} A few biscuits are a welcome small gift.
+
+> Dry branches catch fire easily. Never leave burning candles alone: {Lass die Kerzen nicht allein brennen.}
+
+If you would rather be out among people, go to the [Christmas market](tag:11-26). More words for the season are in our [vocabulary for beginners](tag:11-27).
+
+quiz: It is {der dritte Advent}. How many candles are burning on the wreath?
+- [ ] {zwei}
+- [x] {drei}
+- [ ] {vier}
+! One more candle is lit every Sunday. On the third Sunday, {am dritten Advent}, there are three.
+=== de
+titel: Der Adventskranz und seine vier Kerzen
+seo: Adventskranz: Geschichte und Bedeutung einfach erklärt
+meta: Warum hat der Adventskranz vier Kerzen? Lies in einfachem Deutsch, wie der Kranz 1839 in Hamburg begann und welche Wörter dazu gehören.
+alt: Großeltern, Eltern und zwei Kinder sitzen zusammen an einem langen Tisch und essen
+---
+Am ersten Sonntag brennt eine Kerze, am zweiten brennen zwei. Wenn alle vier Kerzen brennen, ist bald Weihnachten. So zeigt der Adventskranz die Zeit.
+
+## So funktioniert er
+Ein Adventskranz ist meistens aus Tannenzweigen. Auf dem Kranz stehen vier Kerzen. Du siehst ihn in vielen Wohnungen, aber auch in Schulen, Büros und Kirchen. An den vier Sonntagen vor Weihnachten zündet man jedes Mal eine Kerze mehr an.
+
+Das Datum ist jedes Jahr anders. 2027 ist der erste Advent am 28. November, 2028 am 3. Dezember.
+
+## Ein Rad in Hamburg
+Der erste Kranz war viel größer. Johann Hinrich Wichern war ein evangelischer Theologe. 1833 gründete er bei Hamburg das „Rauhe Haus“. Dort lebten Kinder aus sehr armen Familien. Die Kinder fragten immer wieder: „Wann ist endlich Weihnachten?“
+
+1839 hatte Wichern eine Idee. Er stellte Kerzen auf ein Rad aus Holz, für jeden Tag im Advent eine. Jeden Tag durfte eine Kerze mehr brennen.
+
+So ein Rad ist für die meisten Wohnzimmer zu groß. Deshalb hat der Kranz heute nur vier Kerzen, eine für jeden Sonntag. Die grünen Zweige kamen um 1860 dazu.
+
+## Wichtige Wörter
+
+| Ausdruck | Beispiel |
+| anzünden | Ich zünde die erste Kerze an. |
+| brennen | Heute brennen zwei Kerzen. |
+| auspusten | Am Abend pusten wir die Kerzen aus. |
+
+Bei den Sonntagen zählst du so: der erste, der zweite, der dritte und der vierte Advent. Das ist wie beim [Datum](tag:06-16).
+
+Bist du an einem Adventssonntag eingeladen? Dann kannst du sagen: „Einen schönen ersten Advent!“
+
+> Trockene Zweige brennen schnell. Lass die Kerzen nie allein brennen.
+
+Lies auch, was du auf dem [Weihnachtsmarkt](tag:11-26) sagen kannst.
+
+quiz: Heute ist der dritte Advent. Wie viele Kerzen brennen auf dem Kranz?
+- [ ] zwei
+- [x] drei
+- [ ] vier
+! Jeden Sonntag brennt eine Kerze mehr. Am dritten Advent sind es drei.
+=== ar
+titel: إكليل Adventskranz: قصة الشموع الأربع في ألمانيا
+seo: ما هو Adventskranz؟ قصة إكليل الشموع الأربع في ألمانيا
+meta: أربع شموع لأربعة آحاد: كيف يُستعمل إكليل Adventskranz في ألمانيا، وكيف بدأ عام 1839 في هامبورغ بعجلة خشبية، وما الكلمات التي تحتاجها.
+alt: جدّان ووالدان وطفلان يجلسون إلى طاولة طويلة ويتشاركون الطعام
+---
+قد ترى في مكتب زميلك أو مدرسة أطفالك إكليلًا أخضر عليه أربع شموع، واحدة منها فقط مشتعلة. ليس الأمر سهوًا. في الأحد الأول تُضاء شمعة، وفي الثاني شمعتان، وحين تضيء الأربع يكون عيد الميلاد قد اقترب.
+
+## كيف يُستعمل؟
+اسمه {der Adventskranz}، من {der Advent} أي الأسابيع التي تسبق عيد الميلاد، و{der Kranz} أي الإكليل. يُصنع عادة من أغصان التنوب، وتجده في بيوت كثيرة وفي المدارس والمكاتب والكنائس. وفي كل أحد من الآحاد الأربعة قبل العيد تُضاء شمعة إضافية، غالبًا عند الفطور أو مع قهوة العصر.
+
+يتغير التاريخ كل عام: يوافق الأحد الأول 28 نوفمبر في 2027، و3 ديسمبر في 2028.
+
+## البداية: عجلة خشبية في هامبورغ
+أسس اللاهوتي البروتستانتي Johann Hinrich Wichern عام 1833 قرب هامبورغ دارًا لأطفال من عائلات شديدة الفقر اسمها {das Rauhe Haus}. وكان الأطفال لا يكفّون عن السؤال: متى يأتي العيد؟ فوضع في عام 1839 شموعًا على عجلة خشبية، شمعة لكل يوم من أيام الانتظار، وصار الأطفال يرون بأعينهم كم بقي.
+
+يُروى أن الشموع كانت كبيرة بيضاء لأيام الأحد وصغيرة حمراء لسائر الأيام، لكن المؤرخين لم يجدوا دليلًا على ذلك في الإكليل الأول.
+
+عجلة بأكثر من عشرين شمعة لا تتسع لها معظم غرف الجلوس، فانتشرت النسخة الصغيرة بأربع شموع. وأضيفت الأغصان الخضراء نحو عام 1860. وظلت العادة بروتستانتية في الغالب زمنًا طويلًا، ثم وصلت إلى الكنائس الكاثوليكية في القرن العشرين.
+
+## كلمات حول الإكليل
+
+| بالألمانية | بالعربية |
+| {eine Kerze anzünden} | يُشعل شمعة |
+| {die Kerze brennt} | الشمعة مشتعلة |
+| {die Kerze auspusten} | يطفئ الشمعة بالنفخ |
+| {am ersten Advent} | في الأحد الأول من Advent |
+
+تُعدّ الآحاد بالأعداد الترتيبية: {der erste, der zweite, der dritte, der vierte Advent}، كما في [كتابة التاريخ](tag:06-16).
+
+وإذا دُعيت في أحد هذه الآحاد فقل: {Einen schönen ersten Advent!} ويسرّ المضيفَ أن تحضر معك قليلًا من البسكويت.
+
+> الأغصان الجافة سريعة الاشتعال، فلا تترك الشموع بلا مراقبة: {Lass die Kerzen nicht allein brennen.}
+
+وإن أردت أن ترى الأجواء خارج البيت فاقرأ عن [أسواق عيد الميلاد](tag:11-26)، ولمزيد من الكلمات اقرأ [مفردات العيد للمبتدئين](tag:11-27).
+
+quiz: اليوم هو {der dritte Advent}. كم شمعة تضيء على الإكليل؟
+- [ ] {zwei}
+- [x] {drei}
+- [ ] {vier}
+! تُضاف شمعة كل أحد، وفي الأحد الثالث {am dritten Advent} تكون ثلاث شموع.

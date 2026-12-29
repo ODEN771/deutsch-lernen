@@ -21,9 +21,11 @@ export function konfetti(dauer = 1800) {
 }
 
 // Warteschlange: mehrere Meldungen erscheinen nacheinander
-const schlange = []; let offen = false;
+const schlange = []; let offen = false, halt = false;
+// Während eines Spiels warten Meldungen (neue Stufe, Abzeichen), damit kein Fenster das Spiel verdeckt
+export function feierHalt(an) { halt = an; if (!an && !offen && schlange.length) setTimeout(() => { if (!halt && !offen) naechste(); }, 900); }
 function naechste() {
-  const m = schlange.shift(); if (!m) { offen = false; return; }
+  const m = halt ? null : schlange.shift(); if (!m) { offen = false; return; }
   offen = true; const vorher = document.activeElement;
   const zu = () => { el.remove(); document.removeEventListener('keydown', taste); try { vorher?.focus?.({ preventScroll: true }); } catch { /* egal */ } naechste(); };
   const taste = (e) => { if (e.key === 'Escape') zu(); };
@@ -33,7 +35,7 @@ function naechste() {
   document.body.append(el); document.addEventListener('keydown', taste); ok.focus({ preventScroll: true });
   if (m.konfetti !== false) konfetti(); ton(m.ton || 'sieg');
 }
-export function feier(m) { schlange.push(m); if (!offen) naechste(); }
+export function feier(m) { schlange.push(m); if (!offen && !halt) naechste(); }
 
 // Einmal beim Start aufrufen: verbindet die Ereignisse aus storage.js mit den Meldungen
 export function starteFeiern() {

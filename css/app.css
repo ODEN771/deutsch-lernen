@@ -1123,8 +1123,8 @@ div.ar-text p{max-width:48rem;margin-left:auto}
   .memory-feld{grid-template-columns:repeat(8,1fr);max-width:none}.memory-karte{min-height:0}
   .stack-raster{width:min(300px,calc((100dvh - 24px)*.78))}
   .kreis-feld{width:calc(100dvh - 24px)}
-  .spiel:has(>.fall-feld){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px 14px;align-content:start}
-  .spiel>.fall-feld{grid-column:2;grid-row:1/span 6;height:calc(100dvh - 24px)}
+  .fall-spiel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px 14px;align-content:start}
+  .fall-spiel>.fall-feld{grid-column:2;grid-row:1/span 6;height:calc(100dvh - 24px)}
 }
 @media(max-height:500px) and (min-width:700px) and (max-width:1000px){.kopf{margin-left:var(--rail)}.menu-offen .kopf{z-index:20}}
 
@@ -1134,3 +1134,60 @@ div.ar-text p{max-width:48rem;margin-left:auto}
 /* Grundkurs: Anhören-Knöpfe fingergroß; Zahlenleiste auf dem Tablet in einer Reihe */
 @media(max-width:1199.98px),(pointer:coarse){.gl-ton{width:44px;height:44px}}
 @media(min-width:700px){.lp-zahlen{grid-template-columns:repeat(5,1fr)}.lp-zahlen div:nth-child(n){border-top:0}.lp-zahlen div:nth-child(4){border-left:1px solid var(--rand)}}
+
+/* ---- Hörleiste (Player für Hörtexte, Dialoge und Lesetexte) ---- */
+.hoerleiste{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.hl-play{flex:none;width:46px;height:46px;border:0;border-radius:50%;background:var(--akzent);color:#fff;display:grid;place-items:center;cursor:pointer;font-size:1.1rem}
+.hl-play svg{width:22px;height:22px;margin:0}.hl-play:disabled,.hl-knopf:disabled{opacity:.45;cursor:not-allowed}
+.hl-name{font-weight:600}
+.hl-mitte{flex:1 1 220px;display:flex;align-items:center;gap:10px;min-width:0}
+.hl-balken{--hl:0%;flex:1;min-width:0;width:100%;height:28px;margin:0;padding:0;border:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.hl-balken:disabled{cursor:default}
+.hl-balken::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--akzent) var(--hl),rgba(127,127,127,.35) var(--hl))}
+.hl-balken::-moz-range-track{height:6px;border-radius:3px;background:rgba(127,127,127,.35)}.hl-balken::-moz-range-progress{height:6px;border-radius:3px;background:var(--akzent)}
+.hl-balken::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:-5px;border-radius:50%;background:var(--akzent)}
+.hl-balken::-moz-range-thumb{width:16px;height:16px;border:0;border-radius:50%;background:var(--akzent)}
+.hl-zeit{flex:none;font-variant-numeric:tabular-nums;font-size:.88rem}
+.hl-knoepfe{display:flex;align-items:center;gap:8px}
+.hl-knopf{min-width:44px;height:44px;border:1px solid currentColor;border-radius:12px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:.85rem;display:inline-grid;place-items:center;padding:0 8px}
+.hl-knopf svg{margin:0}.hl-tempo{display:inline-flex;align-items:center;gap:6px;margin:0}
+.hl-play:focus-visible,.hl-knopf:focus-visible,.hl-balken:focus-visible{outline:3px solid var(--gold,currentColor);outline-offset:2px}
+.hl-jetzt{background:var(--akzent-hell);border-radius:10px;box-shadow:0 0 0 6px var(--akzent-hell)}
+.hl-info:empty{display:none}
+html[dir=rtl] .hl-mitte{direction:ltr}
+@media(max-width:560px){.hl-name{flex:1}.hl-mitte{flex-basis:100%}.hl-knoepfe{width:100%;justify-content:space-between}}
+
+/* ===== v64: Spiele – Pause, Laden, Ende, Rückmeldung ===== */
+.spiel-pause{position:fixed;z-index:35;top:50%;left:50%;transform:translate(-50%,-50%);width:min(340px,calc(100vw - 40px));box-shadow:var(--schatten-hoch);display:grid;justify-items:center;gap:6px;padding:34px 20px;border:1px solid var(--rand);border-radius:18px;background:var(--flaeche);text-align:center}.spiel-pause h2,.spiel-pause p{margin:0}.spiel-pause .btn{margin-top:12px}[inert]{opacity:.35;filter:blur(3px)}
+.spiel-laden{display:grid;place-items:center;gap:10px;min-height:260px;color:var(--leise)}.spiel-laden-bild{font-size:3rem;line-height:1}
+.spiel-ende{padding-block:34px}.rekord{display:inline-block;margin:0 auto 6px;padding:7px 16px;border-radius:10px;background:var(--gold-hell);color:var(--text);font-weight:700}.spiel-ende .knopfreihe{justify-content:center}
+.spiel-leiste [role=timer]{font-variant-numeric:tabular-nums}.knapp{color:var(--schlecht)}
+.artikel-knopf:disabled{cursor:default}.artikel-knopf:active:not(:disabled),.buchstabe:active,.fall-wort:active,.rennen-bank .karte:active{scale:.95}
+.kreis-linie{opacity:.9}.kreis-feld.wackel{animation:none}
+@media(prefers-reduced-motion:no-preference){
+  .spiel-laden-bild{animation:sp-huepf .7s ease-in-out infinite alternate}@keyframes sp-huepf{to{transform:translateY(-10px)}}
+  .memory-karte>*{animation:sp-dreh .24s ease-out}@keyframes sp-dreh{from{transform:rotateY(90deg)}to{transform:none}}
+  .memory-karte.paar{animation:sp-treffer .35s ease-out}@keyframes sp-treffer{40%{scale:1.07}}
+  .spiel-ende>*{animation:sp-auf .4s ease-out backwards}.spiel-ende>:nth-child(2){animation-delay:.08s}.spiel-ende>:nth-child(n+3){animation-delay:.16s}@keyframes sp-auf{from{opacity:0;transform:translateY(12px)}}
+  .rennen-bank .ist-falsch,.kreis-feld.wackel{animation:sp-wackel .35s}@keyframes sp-wackel{25%{transform:translateX(-6px)}60%{transform:translateX(5px)}}
+  .fall-wort{will-change:transform}
+}
+/* ===== v64: Design – ein gemeinsames Dunkel ohne Schwarz, weicher Wechsel, bessere Lesbarkeit ===== */
+[data-modus=dark]{--bg:#0f1513;--flaeche:#17201d;--text:#e9eeeb;--leise:#a7b3ad;--rand:#2b3833;color-scheme:dark}
+[data-theme=mitternacht]{--bg:#0c1222;--flaeche:#141d33;--rand:#283557;--leise:#a3aec8}
+.thema-wechsel *{transition:background-color .22s,border-color .22s,color .22s!important}
+:root{--flaeche2:var(--bg);--hintergrund:var(--bg);--linie:var(--rand)}[data-theme=smaragd]{--leise:#55605a}
+.ue-klein{color:color-mix(in srgb,currentColor 80%,transparent)}.lp-klein{opacity:.9}
+:root{--gold-text:#80601c}[data-theme=marine]{--gold-text:#8d5423}[data-theme=sand]{--gold-text:#96451f}[data-modus=dark]{--gold-text:var(--gold)}
+.ue-klein{color:color-mix(in srgb,currentColor 90%,transparent)}
+.nummer,.kachel .nummer,.tb-text .nummer,.kultur-karte .nummer{color:var(--gold-text)}.bildreihe .nummer{color:var(--akzent-text)}
+.kachel.gesperrt,.karte-box.todo,.gl-kachel.gesperrt,.ki-zeile:not(.an){opacity:.9}.gl-nr{color:var(--akzent-text)}.gl-kachel.fertig .gl-nr{background:#1f7a30;color:#fff}.gl-kachel.gesperrt .gl-nr{background:#75653a;color:#fff}.gl-gratis{color:#0f4f2b}.ki-stimme .erfolg{color:var(--gut)}
+.gl-meta,.ki-art,.klein.ki-art,.ki-zeile .klein{opacity:1;color:var(--leise)}
+
+/* v64: feste helle Kästen im Dunkelmodus */
+.gl-schritt-nr{color:var(--akzent-text)}
+[data-modus=dark] .gl-tippbox,[data-modus=dark] .gl-gratis,[data-modus=dark] .gl-ton:hover,[data-modus=dark] .gl-karte.umgedreht,[data-modus=dark] .gl-zeile.rechts>div{background:var(--akzent-hell);border-color:var(--rand);color:var(--text)}
+[data-modus=dark] .gl-premium{background:color-mix(in srgb,var(--gold) 18%,var(--flaeche));border-color:color-mix(in srgb,var(--gold) 45%,var(--flaeche));color:var(--gold-text,var(--gold))}
+[data-modus=dark] .auth-erfolg{background:var(--gut-bg);color:var(--text)}
+.dok-ticket,.dok-zettel,.dok-karte,.postkarte{color:#1b1f1d}
+.toast{pointer-events:none}

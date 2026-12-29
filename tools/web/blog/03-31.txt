@@ -1,0 +1,137 @@
+tag: 03-31
+stufe: B1
+slug_de: umtausch-reklamation-widerruf
+links: b1, vocabulary, speaking
+siehe: 01-31, 01-20, 03-19
+vokabeln:
+- umtauschen, tauscht um, hat umgetauscht | to exchange | يستبدل
+- reklamieren, reklamiert, hat reklamiert | to complain about (a faulty product) | يقدم شكوى بسبب عيب
+- der Kassenbon, -s | receipt | إيصال الشراء
+- die Gewährleistung (usually singular) | statutory warranty | الضمان القانوني
+- die Garantie, -n | (voluntary) guarantee | الضمان التجاري الطوعي
+- der Widerruf, -e | withdrawal from a contract | العدول عن الشراء
+- der Gutschein, -e | voucher | قسيمة شراء
+- kaputt | broken | معطّل
+=== en
+titel: How to return something in a German shop
+seo: Returns in Germany: Umtausch, warranty and online orders
+meta: Wrong colour, broken machine or online order? Learn which rights you have in Germany as of 2026 and what to say in German at the service desk.
+alt: A woman returns a broken coffee machine in a shop
+---
+A coffee machine that leaks and a jumper in the wrong green are two different cases in Germany. For the first, the law is on your side. For the second, you often depend on the shop.
+
+## Three situations, three words
+
+| Situation | German word | Your position |
+| no fault, bought in a shop | {der Umtausch} | only if the shop offers it |
+| no fault, bought online | {der Widerruf} | normally 14 days |
+| faulty item | {die Reklamation} | statutory rights, normally for two years |
+
+**In a shop** there is no general legal right to return a faultless item. Many shops do it anyway, as a goodwill gesture called {die Kulanz}. They make the rules: a time limit, the receipt, or a voucher in place of money. Ask before you pay.
+
+**Online** you can normally withdraw within 14 days of receiving the goods, without giving a reason. Tell the seller clearly; just sending the parcel back is not enough. Since June 2026 online shops must also offer a withdrawal button. There are exceptions, for example custom-made or perishable goods. You may have to pay for the return.
+
+## {Gewährleistung} is not {Garantie}
+{Die Gewährleistung} is the law. For new goods it lasts two years, and the seller is responsible, not the manufacturer. If a fault appears in the first twelve months, the seller has to prove that the item was fine when you got it. You can normally choose between repair and replacement. For purchases since 31 July 2026, choosing the repair extends the period once by twelve months.
+
+{Die Garantie} is a voluntary extra promise, often from the manufacturer, with its own conditions. For used goods other rules can apply.
+
+> Keep the receipt or take a photo of it, because till paper fades. If it is lost, a bank statement or a witness can also prove the purchase of a faulty item.
+
+## At the service desk
+- {Ich möchte diese Kaffeemaschine reklamieren. Sie ist undicht.} I would like to complain about this coffee machine. It leaks.
+- {Ich habe sie vor drei Wochen hier gekauft. Ich hätte gern ein neues Gerät.} I bought it here three weeks ago. I would like a new one.
+- {Kann ich den Pullover umtauschen? Ich habe den Kassenbon dabei.} Can I exchange the jumper? I have the receipt with me.
+- {Bekomme ich das Geld zurück oder einen Gutschein?} Do I get my money back or a voucher?
+
+You may hear {Wenden Sie sich bitte an den Hersteller.} (Please contact the manufacturer.) A calm answer: {Ich möchte die Gewährleistung in Anspruch nehmen. Dafür sind Sie als Verkäufer zuständig.}
+
+This is general information as of 2026, not legal advice. For a real dispute, {die Verbraucherzentrale}, the consumer advice centre, can help. For the purchase itself, see [how to shop for clothes](tag:01-31).
+
+quiz: Your new coffee machine does not work. Which sentence fits?
+- [ ] {Ich möchte die Kaffeemaschine beschweren.}
+- [x] {Ich möchte die Kaffeemaschine reklamieren.}
+- [ ] {Ich möchte die Kaffeemaschine entschuldigen.}
+! You use {reklamieren} for a faulty product. "To complain" is {sich beschweren über}, and {entschuldigen} means to excuse.
+=== de
+titel: Umtausch, Reklamation, Widerruf: Was ist was?
+seo: Umtausch, Reklamation oder Widerruf? Deine Rechte
+meta: Falsche Farbe, kaputtes Gerät oder Online-Kauf: Was gilt in Deutschland, und was sagst du im Geschäft? Einfach erklärt, Stand 2026.
+alt: Eine Frau bringt eine kaputte Kaffeemaschine ins Geschäft zurück
+---
+Die neue Kaffeemaschine ist undicht. Der grüne Pullover gefällt dir zu Hause nicht mehr. Beides möchtest du zurückgeben, aber es gelten verschiedene Regeln.
+
+## Drei Situationen
+
+| Situation | Wort | Was gilt? |
+| Ware in Ordnung, im Geschäft gekauft | der Umtausch | nur wenn das Geschäft es anbietet |
+| Ware in Ordnung, online gekauft | der Widerruf | normalerweise 14 Tage |
+| Ware mit Fehler | die Reklamation | gesetzliche Rechte, normalerweise zwei Jahre |
+
+Im Geschäft gibt es kein allgemeines Recht auf Umtausch. Viele Geschäfte machen es freiwillig. Das nennt man Kulanz. Frag am besten vor dem Bezahlen.
+
+Einen Online-Kauf kannst du normalerweise 14 Tage lang widerrufen. Die Frist beginnt, wenn du die Ware bekommst. Du brauchst keinen Grund, aber du musst dem Verkäufer den Widerruf klar mitteilen. Es reicht nicht, nur das Paket zurückzuschicken. Seit Juni 2026 müssen Online-Shops auch einen Widerrufsbutton anbieten. Es gibt Ausnahmen, zum Beispiel für frische Lebensmittel oder für Ware, die extra für dich gemacht wurde. Manchmal bezahlst du die Rücksendung selbst.
+
+## Gewährleistung und Garantie
+Die Gewährleistung steht im Gesetz. Sie gilt bei neuer Ware zwei Jahre, und der Verkäufer ist verantwortlich. In den ersten zwölf Monaten muss er beweisen, dass die Ware bei der Übergabe in Ordnung war. Du kannst normalerweise zwischen Reparatur und neuer Ware wählen. Bei Käufen seit dem 31. Juli 2026 gilt: Wählst du die Reparatur, wird die Frist einmal um zwölf Monate länger.
+
+Die Garantie ist freiwillig. Sie kommt oft vom Hersteller und hat eigene Bedingungen. Für gebrauchte Ware können andere Regeln gelten.
+
+> Fotografiere den Kassenbon. Ist er weg, kann bei einem Fehler auch ein Kontoauszug den Kauf beweisen.
+
+## Im Geschäft
+- Ich möchte diese Kaffeemaschine reklamieren. Sie ist undicht.
+- Ich habe sie vor drei Wochen hier gekauft.
+- Ich hätte gern ein neues Gerät.
+- Kann ich den Pullover umtauschen? Ich habe den Kassenbon dabei.
+- Bekomme ich das Geld zurück oder einen Gutschein?
+
+Das sind allgemeine Informationen (Stand 2026), keine Rechtsberatung. Bei Streit hilft die Verbraucherzentrale. Sätze für den Einkauf findest du unter [Kleidung kaufen](tag:01-31).
+
+quiz: Deine neue Kaffeemaschine funktioniert nicht. Welcher Satz passt?
+- [ ] Ich möchte die Kaffeemaschine beschweren.
+- [x] Ich möchte die Kaffeemaschine reklamieren.
+- [ ] Ich möchte die Kaffeemaschine entschuldigen.
+! Ware mit einem Fehler reklamiert man. Man beschwert sich über etwas, und man entschuldigt sich für etwas.
+=== ar
+titel: كيف تعيد سلعة إلى متجر في ألمانيا؟
+seo: إرجاع المشتريات في ألمانيا: الاستبدال والضمان
+meta: هل يحق لك إرجاع ما اشتريته في ألمانيا؟ الفرق بين المتجر والشراء عبر الإنترنت، وبين Gewährleistung و Garantie حتى عام 2026، مع جمل جاهزة.
+alt: امرأة تعيد آلة قهوة معطلة إلى المتجر
+---
+قبل أن تذهب إلى المتجر، اسأل نفسك: هل السلعة معيبة، أم أنها لم تعد تعجبك؟ في الحالة الأولى يقف القانون إلى جانبك، وفي الثانية يتوقف الأمر على مكان الشراء وسياسة البائع.
+
+## ثلاث حالات وثلاث كلمات
+
+| الحالة | الكلمة الألمانية | حقك |
+| سلعة سليمة من متجر | {der Umtausch} | فقط إذا عرض المتجر ذلك |
+| سلعة سليمة عبر الإنترنت | {der Widerruf} | 14 يومًا عادة |
+| سلعة فيها عيب | {die Reklamation} | حقوق قانونية لمدة سنتين عادة |
+
+**في المتجر** لا يوجد حق قانوني عام في إعادة سلعة سليمة. كثير من المتاجر تقبل ذلك طوعًا، ويسمى هذا {die Kulanz}، وهي التي تضع الشروط: مدة محددة أو إبراز الإيصال أو قسيمة شراء بدل النقود. لذلك اسأل قبل الدفع.
+
+**عبر الإنترنت** يمكنك عادة العدول عن الشراء خلال 14 يومًا من استلام السلعة ومن دون ذكر سبب. لكن عليك أن تبلغ البائع بوضوح، فإعادة الطرد وحدها لا تكفي. ومنذ يونيو 2026 يجب على المتاجر الإلكترونية أن توفر زرًا للعدول عن الشراء. وهناك استثناءات، مثل السلع المصنوعة حسب الطلب أو السريعة التلف، وقد تتحمل أنت تكلفة الإرجاع.
+
+## {Gewährleistung} غير {Garantie}
+قد نترجم الكلمتين إلى «ضمان»، لكنهما مختلفتان. {die Gewährleistung} ضمان يفرضه القانون، ومدته سنتان للسلع الجديدة، والمسؤول عنه البائع لا الشركة المصنعة. وإذا ظهر العيب خلال أول اثني عشر شهرًا، فعلى البائع أن يثبت أن السلعة كانت سليمة عند تسليمها. ولك عادة أن تختار بين الإصلاح والاستبدال. وفي المشتريات منذ 31 يوليو 2026 تُمدد المدة مرة واحدة اثني عشر شهرًا إذا اخترت الإصلاح.
+
+أما {die Garantie} فوعد إضافي طوعي، كثيرًا ما تقدمه الشركة المصنعة بشروطها. وقد تختلف القواعد للسلع المستعملة.
+
+> صوّر الإيصال لأن حبره يبهت. وإذا ضاع، فقد يكفي كشف الحساب البنكي أو شاهد لإثبات شراء السلعة المعيبة.
+
+## ماذا تقول؟
+- {Ich möchte diese Kaffeemaschine reklamieren. Sie ist undicht.} أريد تقديم شكوى بشأن آلة القهوة هذه، فهي تسرّب الماء.
+- {Ich habe sie vor drei Wochen hier gekauft.} اشتريتها من هنا قبل ثلاثة أسابيع.
+- {Ich hätte gern ein neues Gerät.} أود الحصول على جهاز جديد.
+- {Kann ich den Pullover umtauschen? Ich habe den Kassenbon dabei.} هل يمكنني استبدال السترة؟ الإيصال معي.
+- {Bekomme ich das Geld zurück oder einen Gutschein?} هل أسترد النقود أم أحصل على قسيمة؟
+
+وإذا أحالك البائع إلى الشركة المصنعة فقل بهدوء: {Ich möchte die Gewährleistung in Anspruch nehmen. Dafür sind Sie als Verkäufer zuständig.}
+
+هذه معلومات عامة حتى عام 2026 وليست استشارة قانونية. وعند الخلاف يمكنك اللجوء إلى مركز حماية المستهلك {die Verbraucherzentrale}. أما جمل الشراء نفسها فتجدها في مقال [شراء الملابس بالألمانية](tag:01-31).
+
+quiz: آلة القهوة الجديدة لا تعمل. أي جملة مناسبة؟
+- [ ] {Ich möchte die Kaffeemaschine beschweren.}
+- [x] {Ich möchte die Kaffeemaschine reklamieren.}
+- [ ] {Ich möchte die Kaffeemaschine entschuldigen.}
+! نستخدم {reklamieren} مع السلعة المعيبة. أما الشكوى عمومًا فهي {sich beschweren über}، و{entschuldigen} تعني يعذر.

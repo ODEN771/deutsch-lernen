@@ -1,0 +1,151 @@
+tag: 04-18
+stufe: B1
+slug_de: tischmanieren-guten-appetit-und-prost
+links: speaking, b1, vocabulary
+siehe: 01-19, 03-05, 01-30
+vokabeln:
+- der Gastgeber, - / die Gastgeberin, -nen | host | مضيف / مضيفة
+- anstoßen, stößt an, hat angestoßen | to clink glasses | يقرع الكؤوس
+- das Besteck, -e | cutlery | أدوات المائدة
+- satt | full (after eating) | شبعان
+- reichen, reicht, hat gereicht | to pass (something) | يناول
+- probieren, probiert, hat probiert | to try, to taste | يتذوق، يجرّب
+- schmecken, schmeckt, hat geschmeckt | to taste (good) | يكون طيب المذاق
+=== en
+titel: German table manners: Guten Appetit and Prost
+seo: German table manners: Guten Appetit, Prost and more
+meta: When to start eating, what to answer to Guten Appetit, how a toast works without alcohol and how to say no to a second helping in friendly German.
+alt: A man stands and raises his glass at a long, full dinner table
+---
+The food is on the table, it smells wonderful, and nobody is eating. They are waiting for two words. As soon as someone says {Guten Appetit!}, often the person who cooked, the meal can begin.
+
+Table manners differ from family to family and from region to region. What follows is a common pattern, not a law. When in doubt, look at your host.
+
+## The first minute
+Wait until everyone has something on the plate, or until the host invites you to start: {Fangt ruhig an!} The usual reply to {Guten Appetit!} is {Danke, gleichfalls!} or {Danke, ebenfalls!}, "the same to you".
+
+At work around noon you may hear {Mahlzeit!} in some companies. It is a greeting for lunchtime, and you simply answer {Mahlzeit!} Some people find it old-fashioned, so listen first to what your colleagues say.
+
+## Raising a glass
+{Prost!} is the everyday word and fits a relaxed evening. {Zum Wohl!} sounds a little more elegant. For a special occasion, say what you are drinking to: {Auf euch!} or {Auf das Brautpaar!}
+
+Many people wait with the first sip until everybody has a drink, and look at each other briefly while the glasses touch. You do not need alcohol for any of this. Juice or water is fine, and one sentence is enough: {Für mich bitte etwas ohne Alkohol.} You do not owe anyone a reason.
+
+## Hands, knife and fork
+- Knife in one hand, fork in the other, for most main dishes.
+- Hands stay visible, with the wrists at the edge of the table. Elbows stay off it while you eat.
+- Knife and fork side by side on the plate mean "I have finished". Crossed or apart, they mean "I am taking a break".
+- Bread is eaten with the fingers.
+
+These are the classic etiquette rules. At a kitchen table with friends, much of this is looser.
+
+## Sentences for the table
+
+| You want to | You say |
+| ask for something | {Könntest du mir bitte das Salz reichen?} |
+| praise the food | {Das schmeckt wirklich gut!} |
+| try a little | {Ich probiere gern ein kleines Stück.} |
+| have more | {Darf ich noch etwas nehmen?} |
+| stop | {Nein, danke, ich bin satt. Es war sehr lecker.} |
+| explain what you do not eat | {Ich esse kein Schweinefleisch.} |
+
+One thing surprises guests from places where a host offers three times. In Germany a {Nein, danke} is often accepted at once. So if you would like more, say yes the first time.
+
+> Say {Ich bin satt}, not {Ich bin voll}. {Voll} describes a full glass and, in casual German, a drunk person.
+
+Ordering and paying are covered in [at a German restaurant](tag:01-19). If the invitation is for the afternoon, read about [Kaffee und Kuchen](tag:01-30).
+
+quiz: Your neighbour at the table says {Guten Appetit!} What do you answer?
+- [ ] {Bitte schön!}
+- [x] {Danke, gleichfalls!}
+- [ ] {Gute Besserung!}
+! {Gleichfalls} returns the wish. {Bitte schön} answers a thank-you, and {Gute Besserung} is for someone who is ill.
+=== de
+titel: Guten Appetit und Prost: Was sagt man am Tisch?
+seo: Tischmanieren in Deutschland: Sätze und Regeln
+meta: Wann fängt man an zu essen? Was antwortet man auf „Guten Appetit“? Und wie sagt man höflich Nein? Tipps und Sätze für die Einladung zum Essen.
+alt: Ein Mann steht an einem langen, vollen Esstisch und hebt sein Glas
+---
+Das Essen steht auf dem Tisch, aber niemand isst. Alle warten auf zwei Wörter: „Guten Appetit!“ Oft sagt sie die Person, die gekocht hat.
+
+In jeder Familie ist es etwas anders. Die folgenden Regeln sind verbreitet, aber kein Gesetz. Schau im Zweifel, was deine Gastgeber machen.
+
+## Der Anfang
+Warte, bis alle etwas auf dem Teller haben. Auf „Guten Appetit!“ antwortest du: „Danke, gleichfalls!“ oder „Danke, ebenfalls!“
+
+In manchen Firmen sagt man mittags „Mahlzeit!“. Das ist ein Gruß. Du kannst mit „Mahlzeit!“ antworten.
+
+## Anstoßen
+„Prost!“ passt zu einem lockeren Abend, „Zum Wohl!“ klingt etwas eleganter. Viele warten mit dem ersten Schluck, bis alle ein Getränk haben, und sehen sich beim Anstoßen kurz an. Mit Saft oder Wasser geht das genauso. Sag einfach: „Für mich bitte etwas ohne Alkohol.“
+
+## Hände und Besteck
+- Die Hände sind auf dem Tisch, die Ellbogen beim Essen nicht.
+- Messer und Gabel liegen nebeneinander auf dem Teller: Ich bin fertig.
+- Messer und Gabel liegen getrennt oder gekreuzt: Ich mache eine Pause.
+
+Das sind klassische Regeln. Bei Freunden in der Küche ist vieles lockerer.
+
+## Sätze für den Tisch
+- Könntest du mir bitte das Salz reichen?
+- Das schmeckt wirklich gut!
+- Darf ich noch etwas nehmen?
+- Nein, danke, ich bin satt. Es war sehr lecker.
+- Ich esse kein Schweinefleisch.
+
+Ein „Nein, danke“ wird oft sofort akzeptiert. Wenn du noch etwas möchtest, sag also gleich Ja.
+
+> Sag „Ich bin satt“, nicht „Ich bin voll“. „Voll“ bedeutet umgangssprachlich auch „betrunken“.
+
+Wie du im Lokal bestellst, liest du im Text über das [Restaurant](tag:01-19).
+
+quiz: Am Tisch sagt jemand zu dir: „Guten Appetit!“ Was antwortest du?
+- [ ] Bitte schön!
+- [x] Danke, gleichfalls!
+- [ ] Gute Besserung!
+! „Gleichfalls“ gibt den Wunsch zurück. „Gute Besserung“ sagt man zu einer kranken Person.
+=== ar
+titel: آداب المائدة في ألمانيا: ماذا تقول ومتى تبدأ الأكل؟
+seo: آداب المائدة في ألمانيا: Guten Appetit وعبارات أخرى
+meta: ماذا ترد على Guten Appetit؟ وكيف تشارك في رفع الكؤوس من دون كحول؟ وكيف تعتذر بلطف عن طبق ثانٍ؟ عبارات ألمانية لدعوة إلى الطعام.
+alt: رجل واقف يرفع كأسه عند مائدة طويلة عامرة بالطعام
+---
+الطعام على المائدة ولا أحد يأكل. الجميع ينتظر كلمتين: {Guten Appetit!} وغالبًا يقولهما من أعدّ الطعام، ثم يبدأ الأكل. هي قريبة من قولنا «بالهناء والشفاء»، لكنها تُقال قبل الأكل.
+
+تختلف العادات من بيت إلى بيت ومن منطقة إلى أخرى. ما يلي شائع لكنه ليس قانونًا، فإذا ترددت فانظر إلى ما يفعله مضيفك.
+
+## الدقيقة الأولى
+انتظر حتى يكون في كل طبق طعام، أو حتى يقول المضيف: {Fangt ruhig an!} أي تفضلوا وابدؤوا. والرد على {Guten Appetit!} هو {Danke, gleichfalls!} أي شكرًا، ولك أيضًا.
+
+وفي بعض أماكن العمل تسمع ظهرًا {Mahlzeit!}، وهي تحية وقت الغداء، والرد عليها بالكلمة نفسها.
+
+## رفع الكؤوس من دون كحول
+{Prost!} كلمة الأمسيات العادية، و{Zum Wohl!} أكثر أناقة. ينتظر كثيرون حتى يصبح لدى الجميع شراب، وينظر بعضهم إلى بعض لحظةَ تلامس الكؤوس. يمكنك أن تشارك بالعصير أو الماء، ويكفي أن تقول: {Für mich bitte etwas ohne Alkohol.} ولست مطالبًا بذكر السبب.
+
+## اليدان والسكين والشوكة
+- تبقى اليدان ظاهرتين فوق المائدة، ولا يوضع المرفقان عليها أثناء الأكل.
+- السكين والشوكة متجاورتان على الطبق: انتهيت.
+- السكين والشوكة متباعدتان أو متقاطعتان: أتوقف قليلًا.
+- يؤكل الخبز باليد.
+
+هذه هي القواعد التقليدية، أما بين الأصدقاء فالأمر أبسط.
+
+## عبارات مفيدة
+
+| تريد أن | تقول |
+| تطلب شيئًا | {Könntest du mir bitte das Salz reichen?} |
+| تمدح الطعام | {Das schmeckt wirklich gut!} |
+| تأخذ المزيد | {Darf ich noch etwas nehmen?} |
+| تكتفي | {Nein, danke, ich bin satt. Es war sehr lecker.} |
+| توضّح ما لا تأكله | {Ich esse kein Schweinefleisch.} |
+
+وهنا فرق يفاجئ كثيرًا من الضيوف العرب: قد لا يكرر المضيف عرضه، لأن {Nein, danke} تُقبل غالبًا من المرة الأولى. وليس هذا بخلًا، فهو يأخذ كلامك كما قلته. فإذا أردت المزيد فقل نعم فورًا: {Ja, gern!}
+
+> قل {Ich bin satt} ولا تقل {Ich bin voll}، فكلمة {voll} قد تعني في الكلام العامي «سكران».
+
+أما الطلب والدفع خارج البيت فتجدهما في مقال [المطعم الألماني](tag:01-19).
+
+quiz: يقول لك جارك على المائدة: {Guten Appetit!} بماذا ترد؟
+- [ ] {Bitte schön!}
+- [x] {Danke, gleichfalls!}
+- [ ] {Gute Besserung!}
+! {gleichfalls} ترد الأمنية إلى صاحبها. أما {Bitte schön} فرد على الشكر، و{Gute Besserung} تُقال للمريض.

@@ -1,0 +1,153 @@
+tag: 02-20
+stufe: A2
+slug_de: falsche-freunde-deutsch-englisch
+links: vocabulary, a2, exercises
+siehe: 01-09, 01-16, 01-03
+vokabeln:
+- das Gift, -e | poison | سم
+- bekommen, bekommt, hat bekommen | to get, receive | يحصل على
+- der Chef, -s / die Chefin, -nen | boss | المدير، المديرة
+- aktuell | current, up to date | حالي، راهن
+- eventuell | possibly, perhaps | ربما
+- brav | well-behaved | مهذب، مطيع
+- sensibel | sensitive | حساس
+=== en
+titel: Ten German false friends for English speakers
+seo: German false friends: 10 words that trick you
+meta: Gift is poison, bekommen is not become and the Chef may never cook. Ten German false friends for English speakers, with the word you really need.
+alt: A woman corrects her notebook and smiles
+---
+{Ich bekomme ein Steak} is a normal thing to say in a restaurant. It means "I am getting a steak", and the waiter will not worry about your future. False friends look like English words and mean something else. These ten turn up early and often.
+
+## The ten at a glance
+
+| German | It means | The English lookalike in German |
+| {das Gift} | poison | gift = {das Geschenk} |
+| {bekommen} | to get, receive | become = {werden} |
+| {der Chef} | boss | chef = {der Koch} |
+| {also} | so, therefore | also = {auch} |
+| {wer} | who | where = {wo} |
+| {aktuell} | current | actually = {eigentlich} |
+| {eventuell} | possibly | eventually = {schließlich} |
+| {brav} | well-behaved | brave = {mutig} |
+| {sensibel} | sensitive | sensible = {vernünftig} |
+| {das Gymnasium} | academic secondary school | gym = {das Fitnessstudio} |
+
+## The ones that cause real trouble
+**{Eventuell}** is the most dangerous in everyday life, because the wrong meaning still makes sense. {Ich komme eventuell} is a "maybe". If you hear "eventually", you will wait all evening for someone who never promised to come.
+
+**{Aktuell}** does the same in the office. {Die aktuelle Liste} is the latest list, not the "actual" one.
+
+**{Also}** opens many sentences: {Also, fangen wir an!} (So, let's start!) It does not add anything. To add something you need {auch}: {Ich komme auch.}
+
+**{Bekommen}** is worth a drill, since you use it daily. {Ich bekomme einen Brief} is about getting something. {Ich werde Ärztin} is about becoming something.
+
+## Two that are about people
+A {brav} child goes to bed without a fight, and a dog can be {brav} too. Said to an adult, the word can sound ironic. {Sensibel} describes someone who feels things deeply. If you want to praise a sensible decision, say {Das ist vernünftig}.
+
+And the {Chef} is anyone in charge, whether in a bank or a garage. Only {der Chefkoch}, the head chef, spends the day in the kitchen.
+
+> Learn a false friend inside a short, slightly silly sentence that only works with the German meaning: {Vorsicht, das ist Gift! Das ist kein Geschenk.}
+
+## Friends you can trust
+Most lookalikes are honest. {Haus, Hand, Finger, Winter, Garten, Wasser} mean what you think they mean, because German and English are related. So guess freely when you read, and check when the sentence sounds odd.
+
+If a word tricks you twice, put it on its own list. The method in [memorising vocabulary faster](tag:01-03) works well for pairs like {bekommen} and {werden}. More traps of this kind are in [five beginner mistakes](tag:01-09).
+
+quiz: Your colleague says: {Ich komme eventuell mit.} What does it mean?
+- [ ] She will come along later, for sure.
+- [x] She may come along.
+- [ ] She is not coming.
+! {Eventuell} means "possibly". For "in the end" German uses {schließlich} or {am Ende}.
+=== de
+titel: Falsche Freunde: zehn Wörter zwischen Deutsch und Englisch
+seo: Falsche Freunde: Deutsch und Englisch im Vergleich
+meta: Gift, bekommen, Chef: Diese zehn deutschen Wörter sehen englisch aus, haben aber eine andere Bedeutung. Mit Tabelle, Beispielen und Quiz.
+alt: Eine Frau verbessert etwas in ihrem Heft und lächelt
+---
+Auf Englisch ist „a gift“ etwas Schönes. Auf Deutsch ist Gift gefährlich. Solche Wörter heißen „falsche Freunde“: Sie sehen gleich oder ähnlich aus, bedeuten aber etwas anderes.
+
+## Zehn falsche Freunde
+
+| Deutsches Wort | Bedeutung | Englisches Wort |
+| das Gift | Es macht krank oder tötet. | gift = das Geschenk |
+| bekommen | Man gibt dir etwas. | become = werden |
+| der Chef | Er leitet eine Firma. | chef = der Koch |
+| also | deshalb, nun | also = auch |
+| wer | Man fragt nach einer Person. | where = wo |
+| aktuell | von heute, neu | actually = eigentlich |
+| eventuell | vielleicht | eventually = schließlich |
+| brav | Das Kind macht, was es soll. | brave = mutig |
+| sensibel | Man fühlt sehr stark. | sensible = vernünftig |
+| das Gymnasium | eine Schule | gym = das Fitnessstudio |
+
+## Beispiele
+- Ich bekomme einen Brief. Meine Schwester wird Ärztin.
+- Ich komme eventuell. Ich weiß es noch nicht.
+- Hast du die aktuelle Liste? Nein, meine Liste ist alt.
+- Also, fangen wir an! Kommst du auch?
+- Der Hund ist brav. Die Feuerwehrfrau ist mutig.
+
+Pass besonders bei „eventuell“ auf. Das Wort bedeutet nur „vielleicht“. Die Person hat dir nichts versprochen.
+
+> Lerne die Wörter in einem kurzen Satz: Vorsicht, das ist Gift! Das ist kein Geschenk.
+
+## Gute Freunde
+Viele Wörter sind in beiden Sprachen ähnlich und haben die gleiche Bedeutung: Haus, Hand, Finger, Winter, Garten, Wasser. Diese Wörter lernst du schnell.
+
+Für die schwierigen Paare schreibst du am besten eine eigene Liste. Wie du neue Wörter gut wiederholst, liest du im Artikel [Wörter schneller lernen](tag:01-03). Weitere Fallen findest du bei den [fünf typischen Fehlern](tag:01-09).
+
+quiz: Deine Kollegin sagt: Ich komme eventuell mit. Was bedeutet das?
+- [ ] Sie kommt sicher, aber später.
+- [x] Sie kommt vielleicht mit.
+- [ ] Sie kommt nicht mit.
+! „Eventuell“ bedeutet „vielleicht“. Es ist noch nicht sicher.
+=== ar
+titel: عشر كلمات ألمانية تخدعك إذا كنت تعرف الإنجليزية
+seo: الأصدقاء المزيفون: كلمات ألمانية تشبه الإنجليزية
+meta: كلمة Gift تعني السم لا الهدية، و Chef ليس الطباخ. عشر كلمات ألمانية تشبه الإنجليزية وتختلف عنها في المعنى، مع الكلمة الصحيحة لكل معنى.
+alt: امرأة تصحح دفترها وتبتسم
+---
+معظم المتعلمين العرب يعرفون الإنجليزية قبل الألمانية، وهذا يساعدهم كثيرًا، إلى أن يقرؤوا كلمة {Gift} على زجاجة ويظنوها هدية. معناها بالألمانية «سم». تسمى هذه الكلمات {falsche Freunde}، أي «الأصدقاء المزيفين».
+
+## الكلمات العشر
+
+| الألمانية | معناها | شبيهتها الإنجليزية ومقابلها الألماني |
+| {das Gift} | سم | gift (هدية) = {das Geschenk} |
+| {bekommen} | يحصل على | become (يصبح) = {werden} |
+| {der Chef} | المدير | chef (طاهٍ) = {der Koch} |
+| {also} | إذن | also (أيضًا) = {auch} |
+| {wer} | مَن؟ | where (أين) = {wo} |
+| {aktuell} | حالي | actually (في الواقع) = {eigentlich} |
+| {eventuell} | ربما | eventually (في النهاية) = {schließlich} |
+| {brav} | مهذب، مطيع | brave (شجاع) = {mutig} |
+| {sensibel} | حساس | sensible (عاقل) = {vernünftig} |
+| {das Gymnasium} | مدرسة ثانوية أكاديمية | gym (نادٍ رياضي) = {das Fitnessstudio} |
+
+## الأخطر في الحياة اليومية
+كلمة {eventuell} خادعة، لأن المعنى الخاطئ يبدو معقولًا أيضًا. إذا قال لك أحد {Ich komme eventuell} فهو يقول «ربما آتي»، ولم يعدك بشيء.
+
+و{also} لا تضيف شيئًا، بل تفتتح الكلام: {Also, fangen wir an!} أي «إذن، لنبدأ!». أما «أيضًا» فهي {auch}: {Ich komme auch.}
+
+وتدرّب على الفرق بين {bekommen} و{werden}، فأنت تحتاج إليهما كل يوم:
+
+- {Ich bekomme einen Brief.} أستلم رسالة.
+- {Ich werde Ärztin.} سأصبح طبيبة.
+
+## حين تساعدك العربية
+للعربية هنا فائدة: فكر في معنى الكلمة الألمانية بالعربية مباشرة، ولا تمر بالإنجليزية. اكتب في دفترك «{brav} = مطيع»، ولا تكتب «brave» بجانبها أصلًا.
+
+وكلمة {Chef} قد تعرفها من «الشيف» في المطاعم وبرامج الطبخ. في الألمانية هي لكل مدير، في البنك وفي ورشة السيارات. أما رئيس الطهاة فهو {der Chefkoch}.
+
+> ضع الكلمة في جملة قصيرة لا تقبل إلا معناها الألماني: {Vorsicht, das ist Gift! Das ist kein Geschenk.}
+
+## كلمات يمكنك الوثوق بها
+الألمانية والإنجليزية لغتان قريبتان، ولذلك فمعظم الكلمات المتشابهة صادقة: {Haus, Hand, Finger, Winter, Garten, Wasser}. خمّن عندما تقرأ، وتحقق عندما تبدو الجملة غريبة.
+
+ولمراجعة هذه الأزواج استخدم الطريقة المشروحة في [حفظ المفردات بسرعة أكبر](tag:01-03)، وتجد أخطاء أخرى من هذا النوع في [خمسة أخطاء شائعة للمبتدئين](tag:01-09).
+
+quiz: تقول زميلتك: {Ich komme eventuell mit.} ماذا تقصد؟
+- [ ] ستأتي معكم بالتأكيد، لكن لاحقًا.
+- [x] ربما تأتي معكم.
+- [ ] لن تأتي معكم.
+! كلمة {eventuell} تعني «ربما». أما «في النهاية» فهي {schließlich} أو {am Ende}.

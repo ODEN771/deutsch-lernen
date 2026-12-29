@@ -1,0 +1,137 @@
+tag: 11-01
+stufe: B1
+slug_de: allerheiligen-stiller-feiertag
+links: reading, vocabulary, b1
+siehe: 10-31, 11-06, 11-11
+vokabeln:
+- der Friedhof, ¨-e | cemetery | مقبرة
+- das Grab, ¨-er | grave | قبر
+- die Kerze, -n | candle | شمعة
+- der Verstorbene, -n | the deceased (m.) | المتوفى
+- trauern, trauert, hat getrauert | to mourn | يحزن (على فقيد)
+- das Beileid (nur Singular) | condolences | تعزية
+- gedenken, gedenkt, hat gedacht (+ Genitiv) | to commemorate | يحيي ذكرى
+- still | quiet | هادئ، ساكن
+=== en
+titel: Allerheiligen: a quiet day on 1 November
+seo: Allerheiligen: what happens in Germany on 1 November
+meta: On 1 November many families in Catholic regions visit their graves. What Allerheiligen means, where it is a holiday, what is not allowed and what to say.
+alt: A person with a backpack stands where a forest path divides in two
+---
+In the late afternoon of 1 November, small red lights burn in many cemeteries in the south and west of Germany. Families have brought candles, flowers and branches. {Allerheiligen}, All Saints' Day, is a holiday without parties and without a special greeting.
+
+## Two days, two meanings
+The Catholic Church remembers all its saints on 1 November. The day after, 2 November, is {Allerseelen}, All Souls' Day, when Catholics pray for their dead. Because only the first is a public holiday, many families go to the cemetery on that day.
+
+Protestants have a different date: {Totensonntag} or {Ewigkeitssonntag}, the last Sunday before Advent. And people who do not belong to any church also visit graves in November. It is a month of remembering for many.
+
+## At the cemetery
+In Catholic areas a priest often blesses the graves in the afternoon, {die Gräbersegnung}. Relatives stand by their family grave. Many light {ein Grablicht}, a candle in a red or white container that can burn for a long time.
+
+You may walk through a cemetery as a visitor. Speak softly, stay on the paths and do not photograph people who are mourning.
+
+## Where the day is free, and quiet
+1 November is a public holiday in five states: Baden-Württemberg, Bavaria, North Rhine-Westphalia, Rhineland-Palatinate and Saarland (as of 2026). Most shops are closed.
+
+It is also {ein stiller Feiertag}, a "quiet holiday". The law limits public entertainment, and the hours differ. In Bavaria the protection begins at 2 a.m. and lasts until midnight. In North Rhine-Westphalia the limits apply from 5 a.m. to 6 p.m. Private life at home continues as usual, within the normal rules on noise.
+
+## What can you say?
+There is no "Happy Allerheiligen". If a colleague tells you about a visit to a grave, a short, sincere sentence is enough:
+
+| Situation | Sentence |
+| someone remembers a relative | {Ich denke an dich.} |
+| someone tells you about a person | {Erzähl mir von ihr, wenn du magst.} |
+| a recent death, to a friend | {Es tut mir sehr leid.} |
+| a recent death, formal | {Mein herzliches Beileid.} |
+
+{Beileid} belongs to a recent death, not to a grave that a family has visited for twenty years. German has gentle words for dying too: {Sie ist vor zwei Jahren gestorben} is neutral, {Sie ist verstorben} more formal.
+
+> If you do not know what to say, say exactly that: {Ich weiß nicht, was ich sagen soll.} It is honest, and people understand it.
+
+The evening before, 31 October, has a very different mood in some streets. You can read about it in [Reformation Day and Halloween](tag:10-31).
+
+quiz: A colleague says: {Heute besuche ich das Grab meiner Mutter.} Which reply fits?
+- [ ] {Viel Spaß!}
+- [x] {Ich denke an dich.}
+- [ ] {Herzlichen Glückwunsch!}
+! {Ich denke an dich} is warm and quiet. {Viel Spaß} wishes fun and {Herzlichen Glückwunsch} is for happy events, so both would hurt here.
+=== de
+titel: Allerheiligen: ein stiller Feiertag
+seo: Allerheiligen am 1. November: Bedeutung und Regeln
+meta: Was bedeutet Allerheiligen, in welchen fünf Bundesländern ist der 1. November frei und was sagt man zu Menschen, die ein Grab besuchen?
+alt: Ein Mensch mit Rucksack steht in einem Wald an der Stelle, wo sich der Weg teilt
+---
+Am Nachmittag des 1. November brennen auf vielen Friedhöfen kleine rote Lichter. Familien besuchen die Gräber ihrer Verwandten und bringen Blumen und Kerzen mit. Allerheiligen ist ein Feiertag, aber kein Fest.
+
+## Allerheiligen und Allerseelen
+Am 1. November erinnert die katholische Kirche an alle Heiligen. Am 2. November, an Allerseelen, beten Katholiken für die Verstorbenen. Weil nur der 1. November frei ist, gehen viele Familien schon an diesem Tag zum Friedhof.
+
+Evangelische Christen erinnern am Totensonntag an ihre Toten. Das ist der letzte Sonntag vor dem Advent.
+
+## Auf dem Friedhof
+In katholischen Gegenden segnet oft ein Priester die Gräber. Viele Menschen zünden ein Grablicht an. Auch Besucher dürfen auf den Friedhof gehen. Sprich leise und fotografiere keine trauernden Menschen.
+
+## Wo ist frei, und was ist verboten?
+Der 1. November ist in fünf Ländern ein Feiertag: in Baden-Württemberg, Bayern, Nordrhein-Westfalen, Rheinland-Pfalz und im Saarland (Stand 2026). Die meisten Geschäfte sind dort geschlossen.
+
+Der Tag ist auch ein „stiller Feiertag“. Das heißt: Öffentliche Partys und Tanzveranstaltungen sind nur begrenzt erlaubt. Die Zeiten sind verschieden. In Bayern gilt die Regel von 2 Uhr nachts bis Mitternacht, in Nordrhein-Westfalen von 5 bis 18 Uhr.
+
+## Was kann man sagen?
+Einen Gruß wie „Frohe Weihnachten“ gibt es für diesen Tag nicht. Ein kurzer, ehrlicher Satz reicht:
+
+- Ich denke an dich.
+- Erzähl mir von ihr, wenn du magst.
+- Es tut mir sehr leid.
+
+„Mein herzliches Beileid“ sagt man, wenn jemand vor kurzer Zeit gestorben ist.
+
+> Du weißt nicht, was du sagen sollst? Dann sag genau das: „Ich weiß nicht, was ich sagen soll.“
+
+Über den Abend davor liest du im Artikel zum [31. Oktober](tag:10-31).
+
+quiz: Eine Kollegin sagt: „Heute besuche ich das Grab meiner Mutter.“ Welche Antwort passt?
+- [ ] Viel Spaß!
+- [x] Ich denke an dich.
+- [ ] Herzlichen Glückwunsch!
+! „Ich denke an dich“ ist freundlich und ruhig. Die anderen Sätze passen nur zu fröhlichen Anlässen.
+=== ar
+titel: عيد جميع القديسين: يوم هادئ في الأول من نوفمبر
+seo: عيد جميع القديسين Allerheiligen في ألمانيا
+meta: لماذا تزور العائلات المقابر في الأول من نوفمبر، وفي أي خمس ولايات يكون عطلة، وما معنى «العطلة الهادئة»، وماذا تقول لمن فقد عزيزًا بالألمانية؟
+alt: شخص يحمل حقيبة ظهر يقف في غابة عند مفترق طريقين
+---
+في بلدان عربية كثيرة تزور العائلات قبور أحبائها في أيام العيد. وفي المناطق الكاثوليكية من ألمانيا يوم لهذه الزيارة، هو الأول من نوفمبر. تضيء الشموع الحمراء الصغيرة المقابر عند الغروب، ويحضر الناس الزهور. اسم اليوم {Allerheiligen}، عيد جميع القديسين، وهو عطلة بلا احتفالات.
+
+## يومان متتاليان
+تحيي الكنيسة الكاثوليكية في 1 نوفمبر ذكرى قديسيها جميعًا. وفي 2 نوفمبر يأتي يوم {Allerseelen} الذي يصلي فيه الكاثوليك من أجل موتاهم. ولأن اليوم الأول وحده عطلة رسمية، تذهب عائلات كثيرة إلى المقبرة فيه.
+
+أما البروتستانت فيتذكرون موتاهم في {Totensonntag}، وهو آخر أحد قبل فترة {Advent}.
+
+## في المقبرة
+في المناطق الكاثوليكية كثيرًا ما يبارك كاهن القبور بعد الظهر، ويقف الأهل عند قبر عائلتهم. ويشعل كثيرون {ein Grablicht}، وهي شمعة في وعاء أحمر أو أبيض تبقى مضيئة وقتًا طويلًا. يمكنك دخول المقبرة زائرًا، فاخفض صوتك ولا تصوّر الحزانى.
+
+## عطلة «هادئة»
+اليوم عطلة رسمية في خمس ولايات: بادن-فورتمبيرغ وبافاريا وشمال الراين-وستفاليا وراينلاند-بفالتس وسارلاند (حتى عام 2026)، ومعظم المتاجر فيها مغلقة.
+
+وهو أيضًا {ein stiller Feiertag}، أي عطلة يحدّ فيها القانون من الحفلات العامة والرقص. وتختلف الساعات: في بافاريا من الثانية ليلًا حتى منتصف الليل التالي، وفي شمال الراين-وستفاليا من الخامسة صباحًا حتى السادسة مساءً.
+
+## ماذا تقول؟
+لا توجد تهنئة بهذا اليوم. وإذا حدثك زميل عن زيارة قبر، فجملة قصيرة صادقة تكفي:
+
+| الموقف | الجملة |
+| شخص يتذكر قريبًا له | {Ich denke an dich.} أنا أفكر فيك. |
+| شخص يحدثك عن فقيدته | {Erzähl mir von ihr, wenn du magst.} حدثني عنها إن أحببت. |
+| وفاة قريبة العهد، لصديق | {Es tut mir sehr leid.} أنا آسف جدًا. |
+| وفاة قريبة العهد، رسميًا | {Mein herzliches Beileid.} خالص التعازي. |
+
+عبارة {Beileid} للتعزية بعد الوفاة بوقت قصير، ولا تقال لمن يزور قبرًا منذ سنوات. والعربية غنية بعبارات المواساة ذات الطابع الديني، أما الألمانية اليومية فتكتفي غالبًا بكلمات قليلة، ولا يعني ذلك برودًا.
+
+> إن لم تجد الكلمات فقل ذلك كما هو: {Ich weiß nicht, was ich sagen soll.} لا أعرف ماذا أقول. إنها جملة صادقة ومفهومة.
+
+أما الليلة السابقة فأجواؤها مختلفة، وتقرأ عنها في مقال [31 أكتوبر](tag:10-31).
+
+quiz: تقول زميلتك: {Heute besuche ich das Grab meiner Mutter.} أي رد مناسب؟
+- [ ] {Viel Spaß!}
+- [x] {Ich denke an dich.}
+- [ ] {Herzlichen Glückwunsch!}
+! الزميلة ستزور قبر أمها. {Ich denke an dich} جملة دافئة وهادئة، أما الأخريان فمعناهما «استمتعي» و«مبروك»، وهما للمناسبات السعيدة.

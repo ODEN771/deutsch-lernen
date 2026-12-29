@@ -1,0 +1,129 @@
+tag: 08-23
+stufe: B1
+slug_de: brueder-grimm-maerchen-und-woerterbuch
+links: reading, b1, vocabulary
+siehe: 08-25, 04-22, 09-12
+vokabeln:
+- das Märchen, - | fairy tale | حكاية خرافية
+- das Wörterbuch, ¨-er | dictionary | قاموس
+- sammeln, sammelt, hat gesammelt | to collect | يجمع
+- der Band, ¨-e | volume (of a book) | مجلد
+- die Verfassung, -en | constitution | دستور
+- entlassen, entlässt, hat entlassen | to dismiss | يفصل من العمل
+- veröffentlichen, veröffentlicht, hat veröffentlicht | to publish | ينشر
+=== en
+titel: The Brothers Grimm: fairy tales and a dictionary
+seo: The Brothers Grimm: life, fairy tales, dictionary
+meta: Jacob and Wilhelm Grimm did more than fairy tales. How they collected stories, why they lost their jobs in 1837 and why their dictionary took so long.
+alt: A narrow cobbled lane between old half-timbered houses at dusk, with a lit shop window
+---
+When Jacob Grimm died in 1863, the big dictionary he had started with his brother had only got as far as the letter F. The last article he worked on was {Frucht} (fruit). The world remembers the brothers for Snow White, but they were above all scholars of language.
+
+## Two brothers from Hanau
+Jacob was born in Hanau, east of Frankfurt, in 1785, and Wilhelm in 1786. For many years they lived in Kassel and worked in the library there. They shared a home for most of their lives, even after Wilhelm married.
+
+## Where the tales came from
+The first volume of the {Kinder- und Hausmärchen} appeared in December 1812, the second in 1815. The popular picture shows two men walking from village to village. In reality many tales came from young, educated women they knew in Kassel, and others from books. An important storyteller for the second volume was Dorothea Viehmann, an innkeeper's daughter from a village near Kassel.
+
+The first edition had notes for scholars and was not really a children's book. Wilhelm went on polishing the language from edition to edition. The brothers' own copies, with their handwritten notes, joined UNESCO's Memory of the World register in 2005. The museum {GRIMMWELT} in Kassel tells their story.
+
+## Fired for a protest
+In 1837 both were working at the university in Göttingen when the new King of Hanover cancelled the constitution. Seven professors protested in writing, Jacob and Wilhelm among them. All seven lost their posts, and Jacob had to leave the country, which then meant the Kingdom of Hanover. They are known as {die Göttinger Sieben}.
+
+## A dictionary finished by others
+Without a job, the brothers accepted a publisher's offer in 1838: a dictionary of the German language. They thought big and were too optimistic about the time.
+
+| Year | Step |
+| 1838 | work begins |
+| 1854 | the first volume is complete |
+| 1859 | Wilhelm dies; he wrote the letter D |
+| 1863 | Jacob dies while working on F |
+| 1961 | the last part appears |
+
+Generations of researchers carried on, in the end from both German states together. The finished work fills 32 volumes, and you can search it online free of charge. It is a historical dictionary. For homework, a [modern learner's dictionary](tag:09-12) is the better choice.
+
+> The brothers wrote most German nouns with small letters in their dictionary. Please do not copy that in an exam.
+
+If you want to read a tale yourself, start with [these tips for learning with fairy tales](tag:08-25). And if you wonder why so many of them play among trees, the article on [Germans and the forest](tag:04-22) has an answer.
+
+quiz: Complete the sentence: {Die Brüder Grimm ___ Märchen und schrieben ein Wörterbuch.}
+- [x] {sammelten}
+- [ ] {sammelte}
+- [ ] {gesammelt}
+! {Die Brüder} is plural, so the simple past ends in {-ten}. {Gesammelt} is the participle and would need {haben}.
+=== de
+titel: Die Brüder Grimm: Märchen, Mut und ein Wörterbuch
+seo: Brüder Grimm: Leben, Märchen und Wörterbuch
+meta: Wer waren Jacob und Wilhelm Grimm? Woher ihre Märchen kamen, warum sie 1837 ihre Arbeit verloren und warum ihr Wörterbuch erst 1961 fertig war.
+alt: Eine enge Gasse mit Kopfsteinpflaster zwischen alten Fachwerkhäusern in der Dämmerung
+---
+Als Jacob Grimm 1863 starb, war sein großes Wörterbuch erst beim Buchstaben F. Er arbeitete gerade am Wort „Frucht“. Viele kennen die Brüder Grimm nur wegen der Märchen. Sie waren aber vor allem Sprachforscher.
+
+## Zwei Brüder aus Hanau
+Jacob wurde 1785 in Hanau geboren, Wilhelm 1786. Lange lebten sie in Kassel und arbeiteten dort in der Bibliothek. Sie wohnten fast ihr ganzes Leben zusammen.
+
+## Woher kamen die Märchen?
+Der erste Band der „Kinder- und Hausmärchen“ erschien im Dezember 1812, der zweite 1815. Die Brüder wanderten nicht von Dorf zu Dorf, wie viele denken. Viele Märchen erzählten ihnen junge, gebildete Frauen aus Kassel. Andere fanden sie in Büchern. Für den zweiten Band war Dorothea Viehmann wichtig, die Tochter eines Gastwirts.
+
+Wilhelm hat die Texte später immer wieder verändert. Seit 2005 gehören die eigenen Exemplare der Brüder mit ihren Notizen zum Weltdokumentenerbe der UNESCO.
+
+## Protest gegen den König
+1837 arbeiteten beide an der Universität Göttingen. Der neue König von Hannover schaffte die Verfassung ab. Sieben Professoren protestierten schriftlich dagegen, auch Jacob und Wilhelm. Alle sieben wurden entlassen. Man nennt sie „die Göttinger Sieben“.
+
+## Ein Wörterbuch für Generationen
+
+| Jahr | Was passierte? |
+| 1838 | Die Arbeit am Wörterbuch beginnt. |
+| 1854 | Der erste Band ist fertig. |
+| 1859 | Wilhelm stirbt. Er hat den Buchstaben D bearbeitet. |
+| 1863 | Jacob stirbt bei der Arbeit am Buchstaben F. |
+| 1961 | Der letzte Teil erscheint. |
+
+Das ganze Werk hat 32 Bände. Du kannst kostenlos im Internet darin suchen. Für den Deutschkurs passt aber [ein modernes Wörterbuch](tag:09-12) besser.
+
+> Möchtest du selbst ein Märchen lesen? Hier findest du [Tipps zum Lernen mit Märchen](tag:08-25).
+
+quiz: Ergänze: Die Brüder Grimm ___ Märchen und schrieben ein Wörterbuch.
+- [x] sammelten
+- [ ] sammelte
+- [ ] gesammelt
+! „Die Brüder“ ist Plural. Deshalb endet das Präteritum auf -ten. „Gesammelt“ ist das Partizip und braucht „haben“.
+=== ar
+titel: الأخوان غريم: حكايات وقاموس وموقف شجاع
+seo: الأخوان غريم: حياتهما وحكاياتهما وقاموسهما
+meta: من هما ياكوب وفيلهلم غريم؟ من أين جاءت حكاياتهما، ولماذا فقدا عملهما عام 1837، وكيف استغرق قاموسهما للغة الألمانية أكثر من 120 عامًا؟
+alt: زقاق ضيق مرصوف بالحجارة بين بيوت قديمة ذات هياكل خشبية ساعة الغروب
+---
+حين توفي ياكوب غريم عام 1863 كان قاموسه الكبير قد وصل إلى حرف F فقط، وكانت آخر كلمة يعمل عليها {Frucht} أي ثمرة. يعرف العالم الأخوين غريم بحكاية بياض الثلج وليلى والذئب، لكنهما كانا قبل كل شيء عالمَي لغة.
+
+## أخوان من مدينة هاناو
+وُلد ياكوب ({Jacob}) عام 1785 في {Hanau} قرب فرانكفورت، وفيلهلم ({Wilhelm}) عام 1786. عاشا سنوات طويلة في مدينة {Kassel} وعملا في مكتبتها، وتقاسما السكن معظم حياتهما.
+
+## من أين جاءت الحكايات؟
+صدر المجلد الأول من {Kinder- und Hausmärchen}، أي «حكايات الأطفال والبيت»، في ديسمبر 1812، والثاني عام 1815. الصورة الشائعة أنهما تجولا بين القرى ليستمعا إلى الفلاحين. والواقع أن كثيرًا من الحكايات روته لهما شابات متعلمات من معارفهما في كاسل، وأخذا بعضها من الكتب. ومن أهم الراويات في المجلد الثاني {Dorothea Viehmann}، وهي ابنة صاحب نُزل.
+
+يشبه ذلك ما نعرفه في العربية عن الحكايات الشفوية: لا مؤلف واحدًا لها، ومن يدوّنها يترك أثره فيها. فقد ظل فيلهلم ينقّح لغتها طبعة بعد طبعة. ونسخ الأخوين الشخصية، وعليها ملاحظات بخط اليد، مسجلة منذ عام 2005 في برنامج اليونسكو «ذاكرة العالم».
+
+## فصل من العمل بسبب احتجاج
+في عام 1837 كان الأخوان يعملان في جامعة {Göttingen} حين ألغى ملك هانوفر الجديد الدستور. احتج سبعة أساتذة كتابةً، ومنهم ياكوب وفيلهلم، ففُصلوا جميعًا. ويُعرفون باسم {die Göttinger Sieben}، أي «سبعة غوتينغن».
+
+## قاموس أكمله آخرون
+
+| العام | ما حدث |
+| 1838 | بداية العمل |
+| 1854 | اكتمال المجلد الأول |
+| 1859 | وفاة فيلهلم بعد أن كتب حرف D |
+| 1863 | وفاة ياكوب وهو يعمل على حرف F |
+| 1961 | صدور الجزء الأخير |
+
+واصلت أجيال من الباحثين العمل حتى بلغ القاموس 32 مجلدًا، ويمكنك البحث فيه مجانًا على الإنترنت. لكنه قاموس تاريخي، أما لدراستك فالأنسب [قاموس حديث للمتعلمين](tag:09-12).
+
+> كلمة {das Märchen} محايدة، وجمعها مثل مفردها: {ein Märchen, zwei Märchen}. وكل اسم ينتهي بلاحقة التصغير {-chen} محايد.
+
+إن أردت أن تقرأ حكاية بنفسك فابدأ [بنصائح التعلم من الحكايات](tag:08-25).
+
+quiz: أكمل الجملة: {Die Brüder Grimm ___ Märchen und schrieben ein Wörterbuch.}
+- [x] {sammelten}
+- [ ] {sammelte}
+- [ ] {gesammelt}
+! {Die Brüder} جمع، لذلك ينتهي الفعل في الماضي البسيط بـ{-ten}. أما {gesammelt} فاسم مفعول ويحتاج إلى {haben}.

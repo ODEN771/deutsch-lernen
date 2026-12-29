@@ -1,0 +1,186 @@
+links: beginners, a2, goethe, grammar
+=== en
+titel: German A1 course: first conversations in eight lessons
+seo: German A1 course online: lessons and exercises
+meta: See what German A1 includes: verb endings, articles, modal verbs, all eight lesson topics, a sample text and exercises with explanations.
+alt: A man with a coffee waves at a railway station
+---
+At A1 you learn to manage short, predictable situations: meeting someone, ordering food, asking for the time. The A1 course has eight lessons. It is easier if you already know the letters and numbers. If not, begin with the [ten free lessons for beginners](page:beginners).
+
+## What you can do after A1
+
+- introduce yourself and ask others about name, origin and job
+- shop, order in a restaurant and ask what something costs
+- make an appointment with day and time
+- describe your room, your clothes and your family
+- say in simple words what you did at the weekend
+
+People still need to speak slowly with you, and that is normal at this level.
+
+## Four grammar points that carry A1
+
+**The verb has an ending for each person.** Take {wohnen}: {ich wohne}, {du wohnst}, {er wohnt}, {wir wohnen}. The ending belongs to the subject, so {ich wohnen} is wrong.
+
+**The verb stands in position two.** You can begin with the time, but the verb does not move: {Heute koche ich Suppe.} In English you would say “Today I cook”. In German the subject goes behind the verb.
+
+**Only the masculine article changes in the accusative.** {Der Kaffee ist heiß.} But: {Ich nehme den Kaffee.} Feminine, neuter and plural stay the same: {die Suppe}, {das Brot}, {die Äpfel}.
+
+**Modal verbs send the second verb to the end.** {Ich muss morgen früh aufstehen.} {Kannst du mir bitte helfen?} Everything else stands between the two verbs.
+
+quiz: What is correct?
+- [ ] {Am Montag ich habe einen Termin.}
+- [x] {Am Montag habe ich einen Termin.}
+- [ ] {Am Montag habe ich ein Termin.}
+! The verb is in position two, so {habe} follows {am Montag}. {Termin} is masculine, and the accusative is {einen}.
+
+## The eight lessons
+
+| Lesson | Title | Topics |
+| 1 | {Ich und die anderen} | Greetings, origin, languages, letters and numbers |
+| 2 | {Menschen und Dinge} | Technology then and now, family, in a restaurant |
+| 3 | {Studentenleben} | Times and appointments, supermarket, weekend |
+| 4 | {Wirtschaft trifft Kultur} | Living and working in the city, modal verbs, dates |
+| 5 | {Spiel und Spaß} | Hobbies, university sport, talking about the past |
+| 6 | {Endlich ein Zimmer} | Finding a room, furniture, shared flats |
+| 7 | {Kleider machen Freunde} | Clothes, colours, materials, making suggestions |
+| 8 | {Grüezi in der Schweiz} | Sights in Bern, a party, directions, art |
+
+## How A1 German looks
+
+{Hallo, ich heiße Samira. Ich bin 29 Jahre alt und komme aus Tunesien. Jetzt wohne ich in Leipzig. Ich arbeite in einer Apotheke. Am Samstag kaufe ich auf dem Markt ein, und am Abend koche ich mit meinem Bruder.}
+
+Look at {kaufe … ein}. The verb is {einkaufen}, and its first part goes to the end of the clause. Now write the same text about yourself. Change every fact and keep the structure.
+
+quiz: Complete the sentence: {Ich … am Samstag auf dem Markt ….}
+- [ ] {einkaufe … –}
+- [x] {kaufe … ein}
+- [ ] {ein … kaufe}
+! {Einkaufen} is separable. The verb form stands in position two and {ein} stands at the end.
+
+## How to study, and what it costs
+
+Do one part of a lesson per day instead of a whole lesson at once. Say every new noun with its article, and say your answer aloud before you choose an option. One lesson brings roughly 56 to 114 words, so plan days for revision only.
+
+All eight A1 lessons are premium, and so are the exam simulations. There are three practice sets each in the format of [Goethe-Zertifikat A1](page:goethe), telc and ÖSD. They are our own tasks, not original papers. When you can write the text above without help, move on to [A2](page:a2).
+=== de
+titel: Deutsch A1: Kurs mit acht Lektionen und Übungen
+seo: Deutsch A1 Kurs online mit Übungen
+meta: Was lernst du in A1? Verben, Artikel und Modalverben mit einfachen Beispielen, alle acht Themen im Kurs, ein Beispieltext und zwei Übungen.
+alt: Ein Mann mit einem Kaffee winkt an einem Bahnhof
+---
+In A1 lernst du kurze Gespräche. Du sagst deinen Namen, du bestellst Essen und du fragst nach der Uhrzeit. Der Kurs hat acht Lektionen. Kennst du die Buchstaben noch nicht? Dann beginne mit den [zehn kostenlosen Lektionen](page:beginners).
+
+## Das kannst du nach A1
+
+- dich vorstellen und andere Personen fragen
+- einkaufen und im Restaurant bestellen
+- einen Termin machen
+- dein Zimmer und deine Familie beschreiben
+- einfach vom Wochenende erzählen
+
+## Vier Regeln für A1
+
+**Das Verb hat eine Endung.** Ich wohne, du wohnst, er wohnt, wir wohnen.
+
+**Das Verb steht auf Position 2.** Ich koche heute Suppe. Heute koche ich Suppe.
+
+**Der Akkusativ ändert nur maskuline Artikel.** Der Kaffee ist heiß. Ich nehme den Kaffee. Bei die, das und Plural bleibt der Artikel gleich.
+
+**Mit Modalverb steht das zweite Verb am Ende.** Ich muss morgen früh aufstehen. Kannst du mir bitte helfen?
+
+quiz: Was ist richtig?
+- [ ] Am Montag ich habe einen Termin.
+- [x] Am Montag habe ich einen Termin.
+- [ ] Am Montag habe ich ein Termin.
+! Das Verb steht auf Position 2. „Termin“ ist maskulin, im Akkusativ heißt es „einen Termin“.
+
+## Die acht Lektionen
+
+| Lektion | Titel | Themen |
+| 1 | Ich und die anderen | Begrüßung, Herkunft, Sprachen, Zahlen |
+| 2 | Menschen und Dinge | Technik, Familie, Restaurant |
+| 3 | Studentenleben | Uhrzeit, Supermarkt, Wochenende |
+| 4 | Wirtschaft trifft Kultur | Stadt, Arbeit, Modalverben, Datum |
+| 5 | Spiel und Spaß | Hobbys, Sport, Vergangenes |
+| 6 | Endlich ein Zimmer | Zimmersuche, Möbel, Wohngemeinschaft |
+| 7 | Kleider machen Freunde | Kleidung, Farben, Vorschläge |
+| 8 | Grüezi in der Schweiz | Bern, eine Party, Wege, Kunst |
+
+## Ein Text auf A1
+
+Hallo, ich heiße Samira. Ich bin 29 Jahre alt und komme aus Tunesien. Jetzt wohne ich in Leipzig. Ich arbeite in einer Apotheke. Am Samstag kaufe ich auf dem Markt ein, und am Abend koche ich mit meinem Bruder.
+
+Schreib jetzt einen Text über dich. Nimm die gleichen Sätze und ändere die Informationen.
+
+quiz: Ergänze: Ich … am Samstag auf dem Markt ….
+- [ ] einkaufe … –
+- [x] kaufe … ein
+- [ ] ein … kaufe
+! „Einkaufen“ ist trennbar. „Kaufe“ steht auf Position 2, „ein“ steht am Ende.
+
+## So lernst du gut
+
+Mach jeden Tag einen kleinen Teil. Lerne neue Wörter mit Artikel und sprich laut. Plane auch Tage nur für die Wiederholung.
+
+Alle A1-Lektionen sind Premium. Premium hat auch je drei Übungsprüfungen im Format von [Goethe A1](page:goethe), telc A1 und ÖSD A1. Das sind eigene Aufgaben, keine Originalprüfungen. Danach geht es weiter mit [A2](page:a2).
+=== ar
+titel: دورة ألماني A1: أول محادثاتك في ثمانية دروس
+seo: دورة ألماني A1 أونلاين: دروس وتمارين
+meta: ماذا تتعلم في مستوى A1؟ تصريف الأفعال وأدوات التعريف وترتيب الجملة مع أمثلة، وموضوعات الدروس الثمانية ونص نموذجي وتمرينان.
+alt: رجل يحمل قهوة ويلوّح بيده في محطة قطار
+---
+في مستوى A1 تتعلم التصرف في مواقف قصيرة ومتوقعة، كالتعارف وطلب الطعام والسؤال عن الوقت. تتكون الدورة من ثمانية دروس وتكون أسهل إن كنت تعرف الحروف والأرقام. إن لم تكن تعرفها فابدأ [بالدروس العشرة المجانية](page:beginners).
+
+## ما الذي تستطيعه بعد A1؟
+
+- تعرّف بنفسك وتسأل الآخرين عن الاسم والبلد والعمل
+- تتسوق وتطلب في المطعم وتسأل عن السعر
+- تحدد موعدًا باليوم والساعة
+- تصف غرفتك وملابسك وعائلتك
+- تحكي بكلمات بسيطة ماذا فعلت في عطلة نهاية الأسبوع
+
+## أربع قواعد يقوم عليها المستوى
+
+**للفعل نهاية تتغير مع الشخص:** {ich wohne} و{du wohnst} و{er wohnt} و{wir wohnen}. في العربية تستطيع حذف الضمير فتقول «أسكن في القاهرة»، أما في الألمانية فلا بد من ذكره: {Ich wohne in Kairo.}
+
+**الفعل في الموقع الثاني:** قد تبدأ الجملة بالزمن، لكن الفعل يبقى في مكانه ويأتي الفاعل بعده: {Heute koche ich Suppe.}
+
+**في حالة النصب تتغير أداة المذكر وحدها:** {Der Kaffee ist heiß.} ثم {Ich nehme den Kaffee.} أما المؤنث والمحايد والجمع فتبقى كما هي: {die Suppe} و{das Brot} و{die Äpfel}.
+
+**مع الأفعال المساعدة ({Modalverben}) يذهب الفعل الثاني إلى النهاية:** {Ich muss morgen früh aufstehen.} و{Kannst du mir bitte helfen?}
+
+quiz: ما الجملة الصحيحة؟
+- [ ] {Am Montag ich habe einen Termin.}
+- [x] {Am Montag habe ich einen Termin.}
+- [ ] {Am Montag habe ich ein Termin.}
+! يقع الفعل في الموقع الثاني بعد {am Montag}. وكلمة {Termin} مذكرة، فنقول في حالة النصب {einen Termin}.
+
+## الدروس الثمانية
+
+| الدرس | العنوان | الموضوعات |
+| 1 | {Ich und die anderen} | التحية والبلد واللغات والحروف والأرقام |
+| 2 | {Menschen und Dinge} | التقنية قديمًا واليوم، العائلة، المطعم |
+| 3 | {Studentenleben} | الوقت والمواعيد، السوبرماركت، عطلة الأسبوع |
+| 4 | {Wirtschaft trifft Kultur} | الحياة والعمل في المدينة، الأفعال المساعدة، التاريخ |
+| 5 | {Spiel und Spaß} | الهوايات، الرياضة الجامعية، الحديث عن الماضي |
+| 6 | {Endlich ein Zimmer} | البحث عن غرفة، الأثاث، السكن المشترك |
+| 7 | {Kleider machen Freunde} | الملابس والألوان والخامات، تقديم الاقتراحات |
+| 8 | {Grüezi in der Schweiz} | معالم برن، حفلة، وصف الطريق، الفن |
+
+## نص نموذجي بمستوى A1
+
+{Hallo, ich heiße Samira. Ich bin 29 Jahre alt und komme aus Tunesien. Jetzt wohne ich in Leipzig. Ich arbeite in einer Apotheke. Am Samstag kaufe ich auf dem Markt ein, und am Abend koche ich mit meinem Bruder.}
+
+لاحظ {kaufe … ein}. أصل الفعل {einkaufen}، وينفصل جزؤه الأول ليقف في آخر الجملة. اكتب الآن النص نفسه عن نفسك: غيّر المعلومات واحتفظ بالتركيب.
+
+quiz: أكمل الجملة: {Ich … am Samstag auf dem Markt ….}
+- [ ] {einkaufe … –}
+- [x] {kaufe … ein}
+- [ ] {ein … kaufe}
+! {Einkaufen} فعل منفصل. يقف الفعل المصرَّف في الموقع الثاني وتقف {ein} في النهاية.
+
+## كيف تدرس، وما المجاني؟
+
+أنجز كل يوم جزءًا من الدرس بدل درس كامل دفعة واحدة. انطق كل اسم جديد مع أداته، وخصص أيامًا للمراجعة فقط، ففي الدرس الواحد بين 56 و114 كلمة تقريبًا.
+
+دروس A1 كلها ضمن الاشتراك المميز، وكذلك محاكاة الامتحانات: ثلاثة نماذج تدريبية لكل من [امتحان غوته A1](page:goethe) و{telc} و{ÖSD}. وهي أسئلة من إعدادنا وليست أوراق امتحان أصلية. وعندما تكتب نصًا كالنص السابق من دون مساعدة، انتقل إلى [مستوى A2](page:a2).

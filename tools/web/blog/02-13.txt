@@ -1,0 +1,131 @@
+tag: 02-13
+stufe: B1
+slug_de: koelner-dom-bauzeit-und-fakten
+links: b1, reading, vocabulary
+siehe: 01-04, 02-11, 03-07
+vokabeln:
+- der Dom, -e | cathedral | الكاتدرائية
+- der Turm, ¨-e | tower | البرج
+- bauen, baut, hat gebaut | to build | يبني
+- die Baustelle, -n | building site | موقع البناء
+- der Grundstein, -e | foundation stone | حجر الأساس
+- das Weltkulturerbe (singular) | World Heritage | التراث الثقافي العالمي
+- vollenden, vollendet, hat vollendet | to complete | يُتم، يُنجز
+=== en
+titel: Cologne Cathedral: 632 years of building
+seo: Cologne Cathedral facts: history, height, building
+meta: Begun in 1248, finished in 1880: why Cologne Cathedral took 632 years, what stood there during the long break and what visitors should know today.
+alt: A desk with old books and two Gothic towers outside the window
+---
+In 1248 a stone was laid in Cologne, and in 1880 the building was finished. Between these two dates lie 632 years, and for around 300 of them almost nothing happened. The best story of {der Kölner Dom} is the story of a pause.
+
+## A church for famous relics
+In 1164 the archbishop brought relics from Milan to Cologne. They were believed to be the bones of the Three Wise Men, and pilgrims came to see them. The old cathedral no longer seemed grand enough.
+
+On the new one, work moved fast at first. The choir, the eastern part of the church, was consecrated in 1322. Then the builders turned to the south tower.
+
+## The crane that stayed for centuries
+Around 1520 the work stopped. Money was short, and Gothic architecture had gone out of fashion. The south tower stood at 58 metres, about a third of its present height, with a wooden crane on top. For generations that crane was part of the city's skyline.
+
+In the 19th century interest in the Middle Ages returned. In 1842 the Prussian king Friedrich Wilhelm IV laid a second foundation stone. The builders could follow a medieval drawing of the west front, about four metres high, which has survived to this day.
+
+## The numbers
+
+| Fact | Figure |
+| Building time | 1248–1880 |
+| Height | just over 157 metres |
+| Steps to the viewing platform | 533 |
+| Height of the platform | about 97 metres |
+| World Heritage Site | since 1996 |
+
+When it was finished, it was the tallest building in the world. The two towers look like twins, but the south tower is a few centimetres taller. In it hangs {die Petersglocke}, a bell of about 24 tonnes. People in Cologne call it {der Dicke Pitter}, "Fat Peter".
+
+## If you visit
+The cathedral stands right next to the main station. Since July 2026 tourists pay to go in: 12 euros for adults, with reductions for some groups (as of 2026). People who come to a service or to pray pay nothing. The tower climb has no lift, so wear good shoes.
+
+> {Dom} is masculine, {Kirche} is feminine: {der Kölner Dom}, but {die alte Kirche}. City names used as adjectives end in {-er}, take a capital and never change: {im Kölner Dom, am Kölner Hauptbahnhof}.
+
+Stone wears away, so repair work goes on all the time. A cathedral like this is {eine ewige Baustelle}, an eternal building site. If you are planning a trip, find Cologne's state in [the 16 German states](tag:01-04) and check [when carnival takes over the city](tag:02-11).
+
+quiz: Which phrase is correct?
+- [ ] {Wir treffen uns vor dem kölnen Dom.}
+- [x] {Wir treffen uns vor dem Kölner Dom.}
+- [ ] {Wir treffen uns vor der Kölner Dom.}
+! {Dom} is masculine, so {vor} with the dative gives {vor dem}. {Kölner} has a capital letter and always keeps its form.
+=== de
+titel: Der Kölner Dom: 632 Jahre bis zum letzten Stein
+seo: Kölner Dom: Bauzeit, Höhe und Geschichte
+meta: Warum hat der Bau des Kölner Doms 632 Jahre gedauert? Lies über den alten Kran, die lange Pause und die wichtigsten Zahlen für deinen Besuch.
+alt: Ein Schreibtisch mit alten Büchern, vor dem Fenster stehen zwei gotische Türme
+---
+Jahrhundertelang stand in Köln ein Kran auf einem halben Turm. Der Bau des Doms hatte 1248 begonnen, aber erst 1880 war die Kirche fertig. Dazwischen lagen 632 Jahre und eine sehr lange Pause.
+
+## Der Anfang
+1164 kamen berühmte Reliquien nach Köln. Man glaubte, dass es die Knochen der Heiligen Drei Könige sind. Viele Pilger wollten sie sehen, und die Stadt brauchte eine größere Kirche. 1322 wurde der Chor geweiht, also der östliche Teil des Doms.
+
+## Die lange Pause
+Um 1520 hörten die Arbeiten auf. Es fehlte Geld, und der gotische Stil war nicht mehr modern. Der Südturm war erst 58 Meter hoch. Oben stand ein Kran aus Holz, und er blieb dort jahrhundertelang stehen.
+
+Erst 1842 ging es richtig weiter. Der preußische König Friedrich Wilhelm IV. legte einen neuen Grundstein. Die Bauleute benutzten dabei auch einen Plan aus dem Mittelalter.
+
+## Der Dom in Zahlen
+
+| Was? | Zahl |
+| Bauzeit | 1248–1880 |
+| Höhe | etwas mehr als 157 Meter |
+| Stufen bis zur Aussichtsplattform | 533 |
+| Weltkulturerbe | seit 1996 |
+
+1880 war der Dom das höchste Gebäude der Welt. Im Südturm hängt die Petersglocke. Sie wiegt ungefähr 24 Tonnen, und die Kölner nennen sie den „Dicken Pitter“.
+
+## Dein Besuch
+Der Dom steht direkt neben dem Hauptbahnhof. Seit Juli 2026 bezahlen Touristen Eintritt: 12 Euro für Erwachsene (Stand 2026). Für einige Gruppen ist es billiger. Wer beten oder einen Gottesdienst besuchen möchte, bezahlt nichts.
+
+> Man schreibt „Kölner“ immer groß, und die Form ändert sich nicht: der Kölner Dom, im Kölner Dom, neben dem Kölner Dom.
+
+In welchem Bundesland liegt Köln? Das findest du im Artikel über die [16 Bundesländer](tag:01-04).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Wir treffen uns vor dem kölnen Dom.
+- [x] Wir treffen uns vor dem Kölner Dom.
+- [ ] Wir treffen uns vor der Kölner Dom.
+! „Dom“ ist maskulin, deshalb heißt es „vor dem“. „Kölner“ schreibt man groß, und es bleibt immer gleich.
+=== ar
+titel: كاتدرائية كولونيا: 632 عامًا من البناء
+seo: كاتدرائية كولونيا Kölner Dom: التاريخ والارتفاع
+meta: بدأ بناؤها عام 1248 ولم ينتهِ إلا عام 1880. تعرّف على سبب التوقف الطويل، وقصة الرافعة الخشبية، وأهم الأرقام والمعلومات قبل زيارتك.
+alt: مكتب عليه كتب قديمة، ومن النافذة يظهر برجان قوطيان
+---
+ظلت رافعة خشبية قائمة فوق برج غير مكتمل في كولونيا مئات السنين، حتى صارت جزءًا من منظر المدينة. كان ذلك برج كاتدرائية {der Kölner Dom}، التي بدأ بناؤها عام 1248 واكتمل عام 1880، أي بعد 632 عامًا.
+
+## لماذا أرادت المدينة كنيسة بهذا الحجم؟
+في عام 1164 نقل رئيس الأساقفة من ميلانو إلى كولونيا رفاتًا كان الناس يعتقدون أنه رفات المجوس الثلاثة الذين زاروا المسيح في طفولته بحسب التقليد المسيحي. توافد الحجاج لرؤيته، ولم تعد الكنيسة القديمة تليق بهذه المكانة. تقدم العمل سريعًا في البداية، ودُشّن الجزء الشرقي من الكنيسة عام 1322.
+
+## توقفٌ دام نحو 300 عام
+توقف العمل نحو عام 1520، فقد قلّ المال، ولم يعد الطراز القوطي رائجًا. كان ارتفاع البرج الجنوبي حينها 58 مترًا، أي نحو ثلث ارتفاعه الحالي.
+
+وفي القرن التاسع عشر عاد الاهتمام بالعصور الوسطى، فوضع الملك البروسي فريدريش فيلهلم الرابع حجر أساس جديدًا عام 1842. واستعان البناؤون برسم للواجهة الغربية من العصور الوسطى، يبلغ ارتفاعه نحو أربعة أمتار، وما زال محفوظًا.
+
+## الكاتدرائية بالأرقام
+
+| المعلومة | الرقم |
+| مدة البناء | 1248–1880 |
+| الارتفاع | أكثر بقليل من 157 مترًا |
+| عدد الدرجات إلى منصة المشاهدة | 533 |
+| ارتفاع المنصة | نحو 97 مترًا |
+| على قائمة التراث العالمي | منذ عام 1996 |
+
+كانت عند اكتمالها أعلى مبنى في العالم. وفي البرج الجنوبي جرس يزن نحو 24 طنًا، اسمه {die Petersglocke}، ويسميه أهل كولونيا {der Dicke Pitter}، أي «بيتر السمين».
+
+## قبل أن تزورها
+تقع الكاتدرائية بجوار محطة القطار الرئيسية مباشرة. ومنذ يوليو 2026 يدفع السياح رسم دخول قدره 12 يورو للبالغين، مع تخفيض لبعض الفئات (حتى عام 2026). أما من يأتي للصلاة أو لحضور القداس فلا يدفع. ولا يوجد مصعد إلى منصة البرج.
+
+> عندما ننسب شيئًا إلى مدينة في العربية نقول «كولوني» و«كولونية» حسب الجنس. أما في الألمانية فتكفي النهاية {-er}، وتبقى ثابتة مع كل جنس وكل حالة: {der Kölner Dom, im Kölner Dom, die Kölner Altstadt}.
+
+ولتعرف في أي ولاية تقع كولونيا، اقرأ [الولايات الألمانية الست عشرة](tag:01-04)، ثم انظر [متى يحل الكرنفال على المدينة](tag:02-11).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Wir treffen uns vor dem kölnen Dom.}
+- [x] {Wir treffen uns vor dem Kölner Dom.}
+- [ ] {Wir treffen uns vor der Kölner Dom.}
+! كلمة {Dom} مذكرة، فنقول {vor dem} في حالة {Dativ}. وتُكتب {Kölner} بحرف كبير وتبقى على صورتها دائمًا.

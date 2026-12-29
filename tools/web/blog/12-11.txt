@@ -1,0 +1,157 @@
+tag: 12-11
+stufe: A2
+slug_de: dieser-jeder-welcher-artikelwoerter
+links: grammar, a2, exercises
+siehe: 10-23, 01-05, 03-03
+vokabeln:
+- dieser, diese, dieses | this | هذا، هذه
+- jeder, jede, jedes | every, each | كل (مع المفرد)
+- welcher, welche, welches | which | أيّ، أيّة
+- mancher, manche, manches | some, many a | بعض
+- alle (Plural) | all | كل، جميع
+- der Stift, -e | pen, pencil | قلم
+- das Heft, -e | exercise book | دفتر
+- die Schere, -n | scissors | مقص
+=== en
+titel: Dieser, jeder, welcher: German article words
+seo: Dieser, jeder, welcher, mancher: endings and table
+meta: If you know der, die, das, you already know the endings of dieser, jeder, welcher and mancher. One table, clear examples and the difference to alle.
+alt: A smiling woman holds up a pencil at a desk with an exercise book, a ruler, a rubber and scissors, a blackboard behind her
+---
+{Welcher Stift gehört dir? – Dieser Stift.} {Welcher} and {dieser} both end in {-er}, and so does {der}. That is the whole secret of this group of words: they copy the endings of {der, die, das}.
+
+## One table for four words
+Look at the last letters: {der – dieser, den – diesen, dem – diesem}.
+
+| | masculine | feminine | neuter | plural |
+| nominative | {dieser Stift} | {diese Schere} | {dieses Heft} | {diese Bücher} |
+| accusative | {diesen Stift} | {diese Schere} | {dieses Heft} | {diese Bücher} |
+| dative | {diesem Stift} | {dieser Schere} | {diesem Heft} | {diesen Büchern} |
+
+Replace {dies-} with {welch-}, {jed-} or {manch-} and the ending stays: {welchen Stift, jedem Heft, manche Bücher}. Two small changes against the article: {die} becomes {-e}, and {das} becomes {-es}.
+
+These words stand in the place of the article. So it is {dieser Stift}, never {der dieser Stift}.
+
+## What each word does
+- **{Dieser}** points at something: {Diese Schere ist neu.}
+- **{Welcher}** asks you to choose from a known group: {Welches Heft nimmst du, das rote oder das blaue?}
+- **{Jeder}** looks at every single one: {Jedes Kind bekommt einen Stift.}
+- **{Mancher}** means some, but not all. You mostly meet it in the plural: {Manche Wörter vergesse ich sofort.}
+
+## Jeder has no plural
+{Jeder} is only used in the singular. For the plural, German takes {alle}:
+
+- {Jeder Schüler hat ein Heft.} One by one, verb in the singular.
+- {Alle Schüler haben ein Heft.} The whole group, verb in the plural.
+
+## You use them with time every day
+Without a preposition, these time phrases are in the accusative. Only the masculine shows it:
+
+- {jeden Tag, jeden Morgen, diesen Monat}
+- {diese Woche, jede Nacht}
+- {dieses Jahr, jedes Wochenende}
+
+So it is {Ich lerne jeden Tag}, with {-en}. With {an} you need the dative: {an diesem Tag}.
+
+> {Dieses} and {jedes} work for neuter words only. If you are guessing, check the gender first with [der, die, das](tag:01-05).
+
+An adjective after these words takes the same endings as after {der}: {dieser rote Stift, mit diesem roten Stift}. The full list is in [adjective endings after der, die, das](tag:10-23). More words that start a question are in [question words](tag:03-03).
+
+Now hold up the things on your desk, one after the other, and ask yourself: {Welcher? Welche? Welches?}
+
+quiz: Complete the sentence: {Ich trinke ___ Morgen einen Tee.}
+- [ ] {jeder}
+- [x] {jeden}
+- [ ] {jedes}
+! {Der Morgen} is masculine, and a time phrase without a preposition is in the accusative: {den Morgen, jeden Morgen}.
+=== de
+titel: Dieser, jeder, welcher: Wörter wie „der“
+seo: Dieser, jeder, welcher, mancher: Endungen einfach
+meta: Dieser Stift, jede Schere, welches Heft? Lerne die Endungen mit einer Tabelle und erfahre, warum es „jeden Tag“ heißt und wann du „alle“ brauchst.
+alt: Eine lächelnde Frau hält am Tisch einen Bleistift hoch, vor ihr liegen Heft, Lineal, Radiergummi und Schere, hinter ihr hängt eine Tafel
+---
+„Welcher Stift gehört dir?“ „Dieser Stift!“ Hörst du das -er? Es ist das gleiche -er wie bei „der Stift“. Die Wörter dieser, welcher, jeder und mancher haben fast die gleichen Endungen wie der, die, das.
+
+## Die Tabelle
+
+| | maskulin | feminin | neutral | Plural |
+| Nominativ | dieser Stift | diese Schere | dieses Heft | diese Bücher |
+| Akkusativ | diesen Stift | diese Schere | dieses Heft | diese Bücher |
+| Dativ | diesem Stift | dieser Schere | diesem Heft | diesen Büchern |
+
+Mit welch-, jed- und manch- geht es genauso: welchen Stift, jedem Heft, manche Bücher. Diese Wörter stehen am Platz vom Artikel. Man sagt also nicht „der dieser Stift“.
+
+## Was bedeuten die Wörter?
+- **Dieser** zeigt auf etwas: Diese Schere ist neu.
+- **Welcher** fragt nach einer Auswahl: Welches Heft nimmst du, das rote oder das blaue?
+- **Jeder** meint alle, aber einzeln: Jedes Kind bekommt einen Stift.
+- **Mancher** meint einige, aber nicht alle: Manche Wörter vergesse ich sofort.
+
+## Jeder oder alle?
+„Jeder“ gibt es nur im Singular. Im Plural sagt man „alle“.
+
+- Jeder Schüler **hat** ein Heft.
+- Alle Schüler **haben** ein Heft.
+
+## Zeit: jeden Tag
+Zeitangaben ohne Präposition stehen im Akkusativ. Das sieht man nur beim Maskulinum:
+
+- der Tag: jeden Tag
+- die Woche: diese Woche
+- das Jahr: dieses Jahr
+
+> Du bist nicht sicher? Such zuerst den Artikel. Dabei hilft dir der Text über [der, die, das](tag:01-05).
+
+Auch das Adjektiv bekommt die gleiche Endung wie nach „der“: dieser rote Stift. Mehr dazu liest du bei den [Adjektivendungen](tag:10-23).
+
+quiz: Ergänze: Ich trinke ___ Morgen einen Tee.
+- [ ] jeder
+- [x] jeden
+- [ ] jedes
+! „Der Morgen“ ist maskulin. Die Zeitangabe steht im Akkusativ: den Morgen, jeden Morgen.
+=== ar
+titel: كلمات مثل der: كيف تستعمل dieser وjeder وwelcher؟
+seo: dieser وjeder وwelcher: النهايات مع جدول وأمثلة
+meta: إذا عرفت der وdie وdas فقد عرفت نهايات dieser وjeder وwelcher وmancher. جدول واحد وأمثلة يومية والفرق بين jeder وalle.
+alt: امرأة مبتسمة ترفع قلم رصاص وهي جالسة إلى مكتب عليه دفتر ومسطرة وممحاة ومقص، وخلفها سبورة
+---
+في العربية نقول «هذا القلم»، فنجمع اسم الإشارة وأداة التعريف. أما الألمانية فتكتفي بواحد منهما: {der Stift} أو {dieser Stift}، ولا تقول أبدًا {der dieser Stift}. فكلمات مثل {dieser} و{welcher} و{jeder} و{mancher} تحل محل الأداة وتأخذ نهايتها.
+
+## جدول واحد لأربع كلمات
+قارن الحروف الأخيرة: {der – dieser} و{den – diesen} و{dem – diesem}.
+
+| | مذكر | مؤنث | محايد | جمع |
+| {Nominativ} | {dieser Stift} | {diese Schere} | {dieses Heft} | {diese Bücher} |
+| {Akkusativ} | {diesen Stift} | {diese Schere} | {dieses Heft} | {diese Bücher} |
+| {Dativ} | {diesem Stift} | {dieser Schere} | {diesem Heft} | {diesen Büchern} |
+
+ضع {welch-} أو {jed-} أو {manch-} مكان {dies-} وتبقى النهاية كما هي: {welchen Stift, jedem Heft, manche Bücher}.
+
+## وظيفة كل كلمة
+- {dieser} للإشارة: {Diese Schere ist neu.} هذا المقص جديد.
+- {welcher} للسؤال عن اختيار من مجموعة معروفة: {Welches Heft nimmst du, das rote oder das blaue?} أي دفتر تأخذ، الأحمر أم الأزرق؟
+- {jeder} لكل فرد على حدة: {Jedes Kind bekommt einen Stift.} يحصل كل طفل على قلم.
+- {mancher} للبعض، وأكثر ما تراها في الجمع: {Manche Wörter vergesse ich sofort.} بعض الكلمات أنساها فورًا.
+
+## jeder أم alle؟
+كلمة «كل» العربية تأتي مع المفرد والجمع: «كل طالب» و«كل الطلاب». والألمانية تستعمل لذلك كلمتين:
+
+- {Jeder Schüler hat ein Heft.} كل طالب لديه دفتر، والفعل مفرد.
+- {Alle Schüler haben ein Heft.} كل الطلاب لديهم دفاتر، والفعل جمع.
+
+## مع الوقت: jeden Tag
+تأتي عبارات الزمن من دون حرف جر في حالة {Akkusativ}، ولا يظهر ذلك إلا في المذكر:
+
+- {der Tag}: {jeden Tag} كل يوم
+- {die Woche}: {diese Woche} هذا الأسبوع
+- {das Jahr}: {dieses Jahr} هذه السنة
+
+> إذا ترددت في النهاية فابحث أولًا عن جنس الاسم. راجع مقال [der وdie وdas](tag:01-05).
+
+والصفة بعد هذه الكلمات تأخذ النهاية نفسها التي تأخذها بعد {der}، مثل {dieser rote Stift}. والتفاصيل في مقال [نهايات الصفات](tag:10-23).
+
+quiz: أكمل الجملة: {Ich trinke ___ Morgen einen Tee.}
+- [ ] {jeder}
+- [x] {jeden}
+- [ ] {jedes}
+! {der Morgen} مذكر، وعبارة الزمن من دون حرف جر تأتي في {Akkusativ}: {den Morgen} ثم {jeden Morgen}.

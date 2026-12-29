@@ -1,0 +1,153 @@
+tag: 07-03
+stufe: B1
+slug_de: um-zu-oder-damit
+links: grammar, b1, writing, exercises
+siehe: 04-10, 05-20, 07-21
+vokabeln:
+- das Ziel, -e | goal, aim | هدف
+- der Zweck, -e | purpose | غرض، غاية
+- damit | so that | لكي
+- der Wecker, - | alarm clock | منبه
+- sich entspannen, entspannt sich, hat sich entspannt | to relax | يسترخي
+- aufwachen, wacht auf, ist aufgewacht | to wake up | يستيقظ
+- leise | quiet, quietly | بهدوء، خافت
+=== en
+titel: Um … zu or damit? Saying why you do something
+seo: Um … zu or damit? German purpose clauses explained
+meta: Both um … zu and damit express a purpose. One question tells you which to use: who does the second action? With word order, examples and a quiz.
+alt: A woman does yoga on a balcony as the sun rises over the city
+---
+It is five in the morning, and a woman is doing yoga on her balcony. {Wozu steht sie so früh auf?} For what purpose? {Sie steht früh auf, um Ruhe zu haben.} And why is there no music? {Sie macht keine Musik an, damit die Nachbarn schlafen können.} Two purposes, two constructions. Who does what makes the difference.
+
+## The one question to ask
+Look at the second action. Is it the same person?
+
+- **Same person:** {um … zu}. {Sie steht früh auf, um Yoga zu machen.} She gets up, she does yoga.
+- **Another person or thing:** {damit}. {Sie ist leise, damit ihr Sohn nicht aufwacht.} She is quiet, her son sleeps.
+
+With {um … zu} you do not say the subject again, because it is already clear. That is why the construction cannot work with two different people.
+
+## Where the words go
+{Um} opens the clause, and {zu} plus infinitive closes it:
+
+- {Ich lerne Deutsch, um in Köln zu studieren.}
+- {Ich stelle den Wecker, um pünktlich aufzustehen.}
+- {Er spart, um sich ein Fahrrad kaufen zu können.}
+
+In a [separable verb](tag:01-29), {zu} slips into the middle: {aufzustehen, einzukaufen, mitzukommen}.
+
+After {damit} you need a full clause with a subject, and the conjugated verb goes to the end, as it does after [weil and dass](tag:04-10): {Ich schreibe es auf, damit du es nicht vergisst.}
+
+There is always a comma before {um} and before {damit}.
+
+## Is damit wrong with the same person?
+No. Both sentences are correct:
+
+- {Ich beeile mich, um den Zug zu bekommen.}
+- {Ich beeile mich, damit ich den Zug bekomme.}
+
+The first is shorter and usually sounds smoother. So {damit} always works, while {um … zu} needs the same subject. When you are unsure in an exam, {damit} is the safe choice.
+
+## Two traps
+1. **No {wollen} or {möchten} after {um}.** The purpose already contains the wish. Not {um Deutsch lernen zu wollen}, but {um Deutsch zu lernen}.
+2. **Not {für … zu}.** English "for" and "in order to" tempt many learners. With a verb, German takes {um … zu}. With a noun made from a verb, {zum} is short and useful: {Zum Entspannen höre ich Musik.}
+
+> Two question words help: {Warum?} asks for a reason and likes {weil}. {Wozu?} asks for a purpose and likes {um … zu} or {damit}.
+
+Now finish this sentence twice: {Ich lerne Deutsch, um …} and {Ich lerne Deutsch, damit …} In the second one, let another person do something.
+
+quiz: Which sentence is correct?
+- [ ] {Ich spreche langsam, um meine Oma mich zu verstehen.}
+- [x] {Ich spreche langsam, damit meine Oma mich versteht.}
+- [ ] {Ich spreche langsam, damit meine Oma mich zu verstehen.}
+! I speak, but Grandma understands: two different subjects, so you need {damit}. The conjugated verb {versteht} stands at the end, without {zu}.
+=== de
+titel: Um … zu oder damit? So nennst du ein Ziel
+seo: Um … zu oder damit: der Unterschied mit Beispielen
+meta: Wann passt „um … zu“ und wann „damit“? Eine Frage hilft dir: Wer macht die zweite Handlung? Mit Beispielen, zwei Fallen und einem Quiz.
+alt: Eine Frau macht Yoga auf einem Balkon, während über der Stadt die Sonne aufgeht
+---
+Es ist fünf Uhr morgens, und eine Frau macht Yoga auf dem Balkon. Wozu steht sie so früh auf? Sie steht früh auf, um Ruhe zu haben. Und warum hört sie keine Musik? Sie macht keine Musik an, damit die Nachbarn schlafen können.
+
+## Eine Frage genügt
+Frag dich: Wer macht die zweite Handlung?
+
+- **Dieselbe Person:** Sie steht früh auf, um Yoga zu machen.
+- **Eine andere Person:** Sie ist leise, damit ihr Sohn nicht aufwacht.
+
+Bei „um … zu“ nennst du das Subjekt nicht noch einmal. Deshalb geht diese Form nur, wenn das Subjekt in beiden Teilen gleich ist.
+
+## Die Wortstellung
+„Zu“ und der Infinitiv stehen am Ende:
+
+- Ich lerne Deutsch, um in Köln zu studieren.
+- Ich stelle den Wecker, um pünktlich aufzustehen.
+
+Bei [trennbaren Verben](tag:01-29) steht „zu“ in der Mitte: aufzustehen, einzukaufen.
+
+„Damit“ leitet einen Nebensatz ein. Das konjugierte Verb steht am Ende, genau wie nach [weil und dass](tag:04-10): Ich schreibe es auf, damit du es nicht vergisst.
+
+## Ist „damit“ auch bei derselben Person richtig?
+Ja. Beide Sätze sind korrekt:
+
+- Ich beeile mich, um den Zug zu bekommen.
+- Ich beeile mich, damit ich den Zug bekomme.
+
+Der erste Satz ist kürzer und klingt meistens besser. Wenn du unsicher bist, nimm „damit“.
+
+## Zwei Fallen
+1. Nach „um“ stehen „wollen“ und „möchten“ nicht. Richtig ist: Ich mache einen Kurs, um Deutsch zu lernen.
+2. „Für … zu“ gibt es hier nicht. Du kannst aber „zum“ mit einem Nomen benutzen: Zum Entspannen höre ich Musik.
+
+> „Warum?“ fragt nach dem Grund: weil. „Wozu?“ fragt nach dem Ziel: um … zu oder damit.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich spreche langsam, um meine Oma mich zu verstehen.
+- [x] Ich spreche langsam, damit meine Oma mich versteht.
+- [ ] Ich spreche langsam, damit meine Oma mich zu verstehen.
+! Ich spreche, aber Oma versteht. Das sind zwei Subjekte, also brauchst du „damit“. Das Verb „versteht“ steht am Ende, ohne „zu“.
+=== ar
+titel: um … zu أم damit؟ التعبير عن الغاية بالألمانية
+seo: الفرق بين um … zu وdamit في الألمانية مع أمثلة
+meta: كيف تقول «لكي» بالألمانية؟ سؤال واحد يكفي للاختيار بين um … zu وdamit: من يقوم بالفعل الثاني؟ مع ترتيب الكلمات وخطأين شائعين.
+alt: امرأة تمارس اليوغا على شرفة عند شروق الشمس فوق المدينة
+---
+«استيقظتُ باكرًا لأدرس» و«خفضتُ صوتي لينام أخي». في العربية تكفي اللام أو «كي» في الجملتين. أما الألمانية فتسألك أولًا: هل الفاعل نفسه في الفعلين؟
+
+## سؤال واحد يحسم الأمر
+- **الفاعل واحد:** {um … zu}. {Sie steht früh auf, um Yoga zu machen.} تستيقظ باكرًا لتمارس اليوغا. هي تستيقظ وهي تمارس.
+- **الفاعل مختلف:** {damit}. {Sie ist leise, damit ihr Sohn nicht aufwacht.} تلتزم الهدوء كي لا يستيقظ ابنها.
+
+مع {um … zu} لا يُذكر الفاعل ثانية لأنه معروف من الجملة الأولى، ولهذا لا يصلح التركيب مع شخصين مختلفين.
+
+## أين تقف الكلمات؟
+يفتح {um} الجملة، ويختمها {zu} مع المصدر:
+
+- {Ich lerne Deutsch, um in Köln zu studieren.} أتعلم الألمانية لأدرس في كولونيا.
+- {Ich stelle den Wecker, um pünktlich aufzustehen.} أضبط المنبه لأستيقظ في الموعد.
+
+في المثال الثاني دخل {zu} بين جزأي [الفعل المنفصل](tag:01-29): {aufzustehen}.
+
+أما {damit} فتليها جملة كاملة لها فاعل، ويذهب الفعل المصرّف إلى آخرها كما يحدث بعد [weil وdass](tag:04-10): {Ich schreibe es auf, damit du es nicht vergisst.} أكتبه كي لا تنساه.
+
+ولا تنسَ الفاصلة قبل {um} وقبل {damit}.
+
+## وهل damit خطأ إذا كان الفاعل واحدًا؟
+لا، فالجملتان صحيحتان:
+
+- {Ich beeile mich, um den Zug zu bekommen.}
+- {Ich beeile mich, damit ich den Zug bekomme.}
+
+كلتاهما تعني: أسرع لألحق بالقطار. والأولى أقصر وأسلس في الغالب. فإذا ترددت في الامتحان فاختر {damit}، لأنها تصلح في الحالتين.
+
+## خطآن شائعان
+1. لا تضع {wollen} أو {möchten} بعد {um}، فمعنى الرغبة موجود أصلًا. قل {um Deutsch zu lernen} فقط.
+2. لا تترجم اللام بكلمة {für} قبل الفعل. قل {um … zu}، أو استعمل {zum} مع اسم مأخوذ من الفعل: {Zum Entspannen höre ich Musik.} أستمع إلى الموسيقى للاسترخاء.
+
+> {Warum?} تسأل عن السبب وجوابها {weil}، و{Wozu?} تسأل عن الغاية وجوابها {um … zu} أو {damit}.
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich spreche langsam, um meine Oma mich zu verstehen.}
+- [x] {Ich spreche langsam, damit meine Oma mich versteht.}
+- [ ] {Ich spreche langsam, damit meine Oma mich zu verstehen.}
+! أنا أتكلم وجدتي تفهم، فالفاعلان مختلفان ونحتاج إلى {damit}. والفعل المصرّف {versteht} يقف في آخر الجملة من دون {zu}.

@@ -1,0 +1,145 @@
+tag: 09-20
+stufe: A2
+slug_de: weltkindertag-feiertag-in-thueringen
+links: a2, reading, speaking
+siehe: 06-01, 05-28, 07-06
+vokabeln:
+- der Weltkindertag, -e | World Children's Day | يوم الطفل العالمي
+- freihaben, hat frei, hat freigehabt | to have the day off | يكون في عطلة
+- arbeiten, arbeitet, hat gearbeitet | to work | يعمل
+- der Arbeitsort, -e | place of work | مكان العمل
+- geschlossen | closed | مغلق
+- der Luftballon, -s | balloon | بالون
+- das Recht, -e (auf + Akk.) | right (to) | حق (في)
+=== en
+titel: Weltkindertag: the day Thuringia stays at home
+seo: Weltkindertag in Thuringia: the holiday on 20 September
+meta: On 20 September Thuringia has a public holiday that no other German state has. What is closed, who gets the day off, and German to use with children.
+alt: A woman and a small boy count number blocks from one to five, with colourful balloons between them
+---
+Mia works in Erfurt, Jonas works in Leipzig, one state further east. On 20 September Mia sleeps late and Jonas goes to work. The border between their two states is also the border of a public holiday.
+
+## A holiday made for children
+{Der Weltkindertag} is marked in many German towns, but only {Thüringen} has turned it into a public holiday (as of 2026). The state parliament decided this in 2019. It wanted to recognise children as people with their own needs and rights. It became the state's eleventh public holiday.
+
+Why Germany has a second children's day on 1 June is a different story. You will find it in [June or September?](tag:06-01)
+
+## What it means in practice
+- Schools and public offices in Thuringia are closed, and so are most shops, as on a Sunday. Do your shopping the day before.
+- What counts is normally the place where you work, not the place where you live. If you live in Thuringia and work in Saxony, it is an ordinary working day for you.
+- In 2026 the date fell on a Sunday, and there was no extra day off. In 2027 it is a Monday, in 2028 a Wednesday.
+
+The rules for your own job are in your contract, so ask at work if you are not sure: {Haben wir am 20. September frei?}
+
+## Every year a motto
+Across Germany, UNICEF and the organisation {Deutsches Kinderhilfswerk} choose a motto. In 2026 it was {Starke Kinder, starke Zukunft!} Towns organise festivals around the date, often on the nearest weekend, so check your town's website.
+
+The day is about more than balloons. {Kinder haben ein Recht auf Bildung.} {Kinder haben ein Recht auf Spiel und Freizeit.} The pattern is {ein Recht auf} plus accusative.
+
+## German for a day with children
+In our picture a woman and a boy are counting. You can do the same with anything on the table:
+
+- {Wie viele Luftballons siehst du?} How many balloons can you see?
+- {Welche Farbe hat dieser Ballon?} What colour is this balloon?
+- {Zähl mal bis fünf!} Count to five!
+- {Jetzt bist du dran.} Now it's your turn.
+
+How a family can learn together is described in [German with children](tag:07-06).
+
+> {Ich habe frei} means I don't have to work. {Ich bin frei} means I am free, in the sense of independent. For a day off, use {haben}.
+
+quiz: Lena lives in Thuringia, but her office is in Bavaria. What is normally true on 20 September, if it is a Monday?
+- [ ] {Sie hat frei, denn sie wohnt in Thüringen.}
+- [x] {Sie muss arbeiten, denn ihr Büro ist in Bayern.}
+- [ ] {Sie hat frei, denn ganz Deutschland hat frei.}
+! The place of work decides. The 20th of September is a public holiday only in Thuringia, not in Bavaria.
+=== de
+titel: Weltkindertag: Thüringen hat frei
+seo: Weltkindertag in Thüringen: Feiertag am 20. September
+meta: Am 20. September ist nur in Thüringen Feiertag. Hier liest du, was geschlossen ist, wer frei hat und welche Sätze du mit Kindern benutzen kannst.
+alt: Eine Frau und ein kleiner Junge zählen Würfel von eins bis fünf, zwischen ihnen sind bunte Luftballons
+---
+Mia arbeitet in Erfurt, Jonas arbeitet in Leipzig. Am 20. September schläft Mia lange, aber Jonas geht zur Arbeit. Warum? Mia arbeitet in Thüringen, und dort ist der Weltkindertag ein Feiertag.
+
+## Ein Feiertag für Kinder
+Den Weltkindertag feiert man in vielen deutschen Städten. Aber nur in Thüringen ist er ein gesetzlicher Feiertag (Stand 2026). Das Parlament in Thüringen hat das 2019 beschlossen. Der Tag soll zeigen: Kinder sind wichtig und haben eigene Rechte.
+
+In Deutschland gibt es noch einen Kindertag, und zwar am 1. Juni. Den Grund findest du im Artikel [Juni oder September?](tag:06-01)
+
+## Was bedeutet das im Alltag?
+- Schulen und Ämter in Thüringen sind geschlossen, die meisten Geschäfte auch. Kauf also am Tag vorher ein.
+- Wichtig ist normalerweise der Arbeitsort, nicht der Wohnort. Du wohnst in Thüringen und arbeitest in Sachsen? Dann ist es für dich ein normaler Arbeitstag.
+- 2026 war der 20. September ein Sonntag. Einen anderen freien Tag gab es dafür nicht. 2027 ist er ein Montag, 2028 ein Mittwoch.
+
+Bist du nicht sicher? Dann frag bei der Arbeit: „Haben wir am 20. September frei?“
+
+## Jedes Jahr ein Motto
+UNICEF und das Deutsche Kinderhilfswerk wählen für den Tag ein Motto. 2026 war es „Starke Kinder, starke Zukunft!“. Viele Städte machen ein Fest, oft am Wochenende.
+
+Es geht auch um Rechte. Man sagt „ein Recht auf“ + Akkusativ:
+
+- Kinder haben ein Recht auf Bildung.
+- Kinder haben ein Recht auf Spiel und Freizeit.
+
+## Deutsch mit Kindern
+Auf dem Bild zählen eine Frau und ein Junge. Das kannst du auch:
+
+- Wie viele Luftballons siehst du?
+- Welche Farbe hat dieser Ballon?
+- Zähl mal bis fünf!
+- Jetzt bist du dran.
+
+Mehr Ideen stehen im Artikel [Deutsch lernen mit Kindern](tag:07-06).
+
+> Ein freier Tag? Dann sagst du: „Ich habe frei.“ Sag nicht: „Ich bin frei.“
+
+quiz: Lena wohnt in Thüringen, aber ihr Büro ist in Bayern. Der 20. September ist ein Montag. Was ist normalerweise richtig?
+- [ ] Sie hat frei, denn sie wohnt in Thüringen.
+- [x] Sie muss arbeiten, denn ihr Büro ist in Bayern.
+- [ ] Sie hat frei, denn ganz Deutschland hat frei.
+! Der Arbeitsort ist wichtig. Der 20. September ist nur in Thüringen ein Feiertag, nicht in Bayern.
+=== ar
+titel: يوم الطفل العالمي: عطلة في ولاية ألمانية واحدة
+seo: عطلة 20 سبتمبر في تورينغن: Weltkindertag
+meta: العشرون من سبتمبر عطلة رسمية في ولاية تورينغن وحدها. اعرف ما الذي يُغلق ومن لا يعمل في هذا اليوم، وتعلّم جملًا ألمانية بسيطة للحديث مع الأطفال.
+alt: امرأة وطفل صغير يعدّان مكعبات عليها أرقام من واحد إلى خمسة، وبينهما بالونات ملونة
+---
+{Mia} تعمل في مدينة إرفورت، و{Jonas} يعمل في لايبزيغ. في العشرين من سبتمبر تنام هي حتى وقت متأخر، ويذهب هو إلى عمله. فإرفورت في ولاية تورينغن ولايبزيغ في ولاية ساكسونيا المجاورة، والعطل الرسمية في ألمانيا تختلف من ولاية إلى أخرى.
+
+## عطلة من أجل الأطفال
+تحتفل مدن ألمانية كثيرة بيوم الطفل العالمي {der Weltkindertag}، غير أن تورينغن {Thüringen} هي الوحيدة التي جعلته عطلة رسمية (حتى عام 2026). أقرّ برلمان الولاية ذلك عام 2019، وأراد به أن يعترف بالأطفال بوصفهم أشخاصًا لهم حاجاتهم وحقوقهم.
+
+وفي ألمانيا يوم آخر للطفل في الأول من يونيو، وقصة اليومين في مقال [يونيو أم سبتمبر؟](tag:06-01)
+
+## ماذا يعني ذلك عمليًا؟
+- المدارس والدوائر الحكومية في تورينغن مغلقة، ومعظم المتاجر كذلك كما في يوم الأحد، فاشترِ حاجاتك في اليوم السابق.
+- العبرة عادة بمكان العمل لا بمكان السكن. من يسكن في تورينغن ويعمل في ساكسونيا فهذا عنده يوم عمل عادي.
+- وافق التاريخ في عام 2026 يوم أحد، ولم يكن هناك يوم بديل. وهو في عام 2027 يوم اثنين، وفي عام 2028 يوم أربعاء.
+
+وإذا لم تكن متأكدًا فاسأل في عملك: {Haben wir am 20. September frei?} هل لدينا عطلة في العشرين من سبتمبر؟
+
+## شعار لكل سنة
+تختار {UNICEF} ومنظمة {Deutsches Kinderhilfswerk} شعارًا لهذا اليوم في ألمانيا كلها، وكان في عام 2026: {Starke Kinder, starke Zukunft!} أي: أطفال أقوياء، مستقبل قوي. وتقيم مدن كثيرة احتفالات في عطلة نهاية الأسبوع القريبة.
+
+والحديث فيه عن الحقوق أيضًا. نقول بالعربية «الحق في»، وبالألمانية {ein Recht auf} مع {Akkusativ}:
+
+- {Kinder haben ein Recht auf Bildung.} للأطفال حق في التعليم.
+- {Kinder haben ein Recht auf Spiel und Freizeit.} للأطفال حق في اللعب ووقت الفراغ.
+
+## ألمانية بسيطة مع الأطفال
+في الصورة امرأة وطفل يعدّان. جرّب ذلك بأي شيء على الطاولة:
+
+- {Wie viele Luftballons siehst du?} كم بالونًا ترى؟
+- {Welche Farbe hat dieser Ballon?} ما لون هذا البالون؟
+- {Zähl mal bis fünf!} عُدّ إلى خمسة!
+- {Jetzt bist du dran.} الآن دورك.
+
+وتجد أفكارًا أخرى في مقال [تعلّم الألمانية مع أطفالك](tag:07-06).
+
+> عن يوم العطلة قل {Ich habe frei} بالفعل {haben}. أما {Ich bin frei} فمعناها «أنا حر»، ولا تُستعمل ليوم الإجازة.
+
+quiz: تسكن {Lena} في تورينغن، لكن مكتبها في بافاريا، والعشرون من سبتمبر يوم اثنين. ما الصحيح عادة؟
+- [ ] {Sie hat frei, denn sie wohnt in Thüringen.}
+- [x] {Sie muss arbeiten, denn ihr Büro ist in Bayern.}
+- [ ] {Sie hat frei, denn ganz Deutschland hat frei.}
+! العبرة بمكان العمل، والعشرون من سبتمبر عطلة رسمية في تورينغن وحدها لا في بافاريا.

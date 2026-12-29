@@ -1,0 +1,167 @@
+tag: 12-05
+stufe: A2
+slug_de: dativ-und-akkusativ-reihenfolge
+links: grammar, a2, exercises
+siehe: 01-23, 05-03, 09-28
+vokabeln:
+- der Geldbeutel, - | wallet, purse | محفظة نقود
+- verlieren, verliert, hat verloren | to lose | يفقد، يُضيع
+- zurückgeben, gibt zurück, hat zurückgegeben | to give back | يعيد، يُرجع
+- zeigen, zeigt, hat gezeigt | to show | يُري
+- schicken, schickt, hat geschickt | to send | يرسل
+- erklären, erklärt, hat erklärt | to explain | يشرح
+- die Reihenfolge, -n | order, sequence | ترتيب
+=== en
+titel: Ich gebe dir das Buch: which object comes first?
+seo: German dative and accusative order: a simple rule
+meta: Ich gebe es dir or ich gebe dir es? One table shows the order of dative and accusative objects in German, with nouns, pronouns and examples.
+alt: In an autumn park a woman hands an older man a brown wallet, with a dog beside him
+---
+An older man has lost his wallet in the park, and a woman has found it. {Sie gibt dem Mann den Geldbeutel.} The sentence has two objects: a person who receives and a thing that changes hands. If you replace one of them with a pronoun, the order may change.
+
+## Two nouns: the person first
+With two nouns, the usual order is dative before accusative, so person before thing:
+
+- {Sie gibt dem Mann den Geldbeutel.}
+- {Ich zeige meiner Kollegin das Foto.}
+- {Er schickt seinen Eltern ein Paket.}
+
+If the two cases themselves are still unclear, read [Akkusativ or Dativ](tag:01-23) first.
+
+## Pronouns move to the left
+Now {der Geldbeutel} becomes {ihn}, and {dem Mann} becomes {ihm}. Look at the four possible sentences:
+
+| Objects | Order | Example |
+| two nouns | dative + accusative | {Sie gibt dem Mann den Geldbeutel.} |
+| the person is a pronoun | pronoun + noun | {Sie gibt ihm den Geldbeutel.} |
+| the thing is a pronoun | pronoun + noun | {Sie gibt ihn dem Mann.} |
+| two pronouns | accusative + dative | {Sie gibt ihn ihm.} |
+
+You need only two rules for all four lines:
+
+1. One pronoun and one noun: the pronoun comes first, whatever its case.
+2. Two pronouns: accusative first, then dative. {Ich gebe es dir.}
+
+English does something similar: you say "I give him the wallet", but "I give it to him".
+
+## In longer sentences
+A second verb goes to the end, and the objects keep their order:
+
+- {Kannst du mir das Salz geben? Kannst du es mir geben?}
+- {Ich habe dir den Link geschickt. Ich habe ihn dir geschickt.}
+- {Hat sie es Ihnen erklärt?}
+
+The pronoun must match the gender of the noun. A link is {der Link}, so it becomes {ihn}, not {es}. The full list is in [our table of pronouns](tag:05-03).
+
+> One word breaks the pattern. When {das} points at something, it usually follows the dative: {Gib mir das! Ich zeige dir das.} With {es} it is the other way round: {Ich zeige es dir.}
+
+## How to make it automatic
+Learn one short chain and say it aloud: {es mir, es dir, es ihm, es ihr, es uns, es euch, es Ihnen.} Then answer questions with it: {Zeigst du mir das Foto? Ja, ich zeige es dir. Schickst du uns die Adresse? Ja, ich schicke sie euch.}
+
+With two nouns you will sometimes hear the other order, because a speaker wants to stress the person: {Ich gebe das Buch dem Lehrer, nicht dem Schüler.} You can understand it now and use it later.
+
+quiz: Complete the answer: {Hast du Omar das Foto gezeigt? Ja, ich habe ___ gezeigt.}
+- [ ] {ihm es}
+- [x] {es ihm}
+- [ ] {ihn ihm}
+! With two pronouns the accusative comes first: {es ihm}. {Das Foto} is neuter, so {ihn} would be wrong.
+=== de
+titel: Ich gebe es dir: Dativ und Akkusativ richtig ordnen
+seo: Dativ und Akkusativ im Satz: die Reihenfolge
+meta: Heißt es „Ich gebe dir es“ oder „Ich gebe es dir“? Eine Tabelle und zwei Regeln für Sätze mit Dativ und Akkusativ, mit vielen Beispielen.
+alt: Eine Frau gibt einem älteren Mann in einem herbstlichen Park einen Geldbeutel, neben ihm ist ein Hund
+---
+Ein Mann hat im Park seinen Geldbeutel verloren. Eine Frau hat ihn gefunden. „Sie gibt dem Mann den Geldbeutel.“ In diesem Satz gibt es zwei Objekte: eine Person im Dativ und eine Sache im Akkusativ. Was kommt zuerst?
+
+## Zwei Nomen: zuerst die Person
+- Sie gibt dem Mann den Geldbeutel.
+- Ich zeige meiner Kollegin das Foto.
+- Er schickt seinen Eltern ein Paket.
+
+Normalerweise steht der Dativ vor dem Akkusativ. Die beiden Fälle erklärt der Text [Akkusativ oder Dativ](tag:01-23).
+
+## Mit Pronomen ist es anders
+
+| Objekte | Reihenfolge | Beispiel |
+| zwei Nomen | Dativ + Akkusativ | Sie gibt dem Mann den Geldbeutel. |
+| Person = Pronomen | Pronomen + Nomen | Sie gibt ihm den Geldbeutel. |
+| Sache = Pronomen | Pronomen + Nomen | Sie gibt ihn dem Mann. |
+| zwei Pronomen | Akkusativ + Dativ | Sie gibt ihn ihm. |
+
+Du brauchst nur zwei Regeln:
+
+1. Ein Pronomen und ein Nomen: Das Pronomen kommt zuerst.
+2. Zwei Pronomen: Der Akkusativ kommt zuerst. Ich gebe es dir.
+
+## Sätze mit zwei Verben
+Das zweite Verb steht am Ende. Die Objekte bleiben in dieser Reihenfolge:
+
+- Kannst du mir das Salz geben? Kannst du es mir geben?
+- Ich habe dir den Link geschickt. Ich habe ihn dir geschickt.
+
+Es heißt „der Link“, also sagst du „ihn“. Alle Formen findest du in der [Tabelle mit den Pronomen](tag:05-03).
+
+> Bei „das“ ist es meistens anders: Gib mir das! Ich zeige dir das. Aber mit „es“: Ich zeige es dir.
+
+## So kannst du üben
+Sprich laut: es mir, es dir, es ihm, es ihr, es uns, es euch, es Ihnen. Dann antworte auf Fragen:
+
+- Zeigst du mir das Foto? – Ja, ich zeige es dir.
+- Schickst du uns die Adresse? – Ja, ich schicke sie euch.
+
+quiz: Ergänze die Antwort: Hast du Omar das Foto gezeigt? – Ja, ich habe ___ gezeigt.
+- [ ] ihm es
+- [x] es ihm
+- [ ] ihn ihm
+! Bei zwei Pronomen steht der Akkusativ zuerst: es ihm. „Das Foto“ ist neutral, deshalb passt „ihn“ nicht.
+=== ar
+titel: مفعولان في جملة واحدة: ترتيب Dativ وAkkusativ
+seo: ترتيب Dativ وAkkusativ في الجملة الألمانية: قاعدة وجدول
+meta: هل نقول Ich gebe es dir أم Ich gebe dir es؟ جدول واحد وقاعدتان لترتيب المفعولين في الألمانية، مع مقارنة بالعربية وأمثلة من الحياة اليومية.
+alt: امرأة تعيد محفظة بنية إلى رجل مسن في حديقة خريفية، وإلى جانبه كلب
+---
+«أعطت المرأةُ الرجلَ المحفظةَ» جملة فيها مفعولان: شخص يأخذ وشيء يُعطى. والألمانية تبدأ بالترتيب نفسه: {Sie gibt dem Mann den Geldbeutel.} الشخص في {Dativ} ثم الشيء في {Akkusativ}. لكن انظر ماذا يحدث حين نضع الضمائر مكان الأسماء.
+
+## اسمان: الشخص أولًا
+- {Ich zeige meiner Kollegin das Foto.} أُري زميلتي الصورة.
+- {Er schickt seinen Eltern ein Paket.} يرسل إلى والديه طردًا.
+
+هذا هو الترتيب المعتاد. وإن لم تكن الحالتان واضحتين لك بعد، فابدأ بمقال [الفرق بين Akkusativ وDativ](tag:01-23).
+
+## الضمير يتقدم
+كلمة {der Geldbeutel} تصير {ihn}، و{dem Mann} تصير {ihm}:
+
+| المفعولان | الترتيب | المثال |
+| اسمان | {Dativ + Akkusativ} | {Sie gibt dem Mann den Geldbeutel.} |
+| الشخص ضمير | الضمير ثم الاسم | {Sie gibt ihm den Geldbeutel.} |
+| الشيء ضمير | الضمير ثم الاسم | {Sie gibt ihn dem Mann.} |
+| ضميران | {Akkusativ + Dativ} | {Sie gibt ihn ihm.} |
+
+كل الجدول في قاعدتين:
+
+1. ضمير واسم: الضمير أولًا مهما كانت حالته.
+2. ضميران: {Akkusativ} أولًا ثم {Dativ}، مثل {Ich gebe es dir.}
+
+وهنا تختلف اللغتان. نقول بالعربية «أعطيتُه إياه»، فنذكر الشخص ثم الشيء. أما الألمانية فتقدّم الشيء: {Ich gebe es ihm}. ولهذا يقع كثير من المتعلمين في خطأ {Ich gebe ihm es}.
+
+## في الجمل الأطول
+يذهب الفعل الثاني إلى آخر الجملة، ويبقى ترتيب المفعولين كما هو:
+
+- {Kannst du mir das Salz geben? Kannst du es mir geben?} هل يمكنك أن تعطيني الملح؟ هل يمكنك أن تعطيني إياه؟
+- {Ich habe dir den Link geschickt. Ich habe ihn dir geschickt.} أرسلت إليك الرابط. أرسلته إليك.
+
+واختر الضمير حسب جنس الاسم في الألمانية: {der Link} مذكر، فضميره {ihn} لا {es}. وتجد الصيغ كلها في [جدول الضمائر](tag:05-03).
+
+> كلمة {das} حين تشير بها إلى شيء تأتي عادة بعد {Dativ}: {Gib mir das! Ich zeige dir das.} أما {es} فتأتي قبله: {Ich zeige es dir.}
+
+## حتى تصير القاعدة عادة
+كرّر هذه السلسلة بصوت مسموع: {es mir, es dir, es ihm, es ihr, es uns, es euch, es Ihnen}. ثم أجب عن أسئلة قصيرة:
+
+- {Zeigst du mir das Foto? Ja, ich zeige es dir.} هل تريني الصورة؟ نعم، سأريك إياها.
+- {Schickst du uns die Adresse? Ja, ich schicke sie euch.} هل ترسل إلينا العنوان؟ نعم، سأرسله إليكم.
+
+quiz: أكمل الجواب: {Hast du Omar das Foto gezeigt? Ja, ich habe ___ gezeigt.}
+- [ ] {ihm es}
+- [x] {es ihm}
+- [ ] {ihn ihm}
+! مع ضميرين يأتي {Akkusativ} أولًا: {es ihm}. وكلمة {das Foto} محايدة، فلا يصح معها {ihn}.

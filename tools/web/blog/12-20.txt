@@ -1,0 +1,149 @@
+tag: 12-20
+stufe: B1
+slug_de: raclette-und-fondue-an-festtagen
+links: speaking, b1, vocabulary
+siehe: 05-14, 04-18, 12-31
+vokabeln:
+- das Raclette, -s | raclette (dish or table grill) | راكليت (طبق أو جهاز شواء للمائدة)
+- das Fondue, -s | fondue | فوندو
+- das Pfännchen, - | small pan | مقلاة صغيرة
+- schmelzen, schmilzt, ist geschmolzen | to melt | يذوب
+- die Zutat, -en | ingredient | مكوّن
+- die Brühe, -n | broth | مرق
+- der Spieß, -e | skewer | سيخ
+- reichen, reicht, hat gereicht | to pass; to be enough | يناول؛ يكفي
+=== en
+titel: Raclette, fondue and other festive meals
+seo: German raclette and fondue: words and table phrases
+meta: Why many families in Germany melt cheese at the table in December, which article Raclette and Fondue take, and what to ask about pork or wine.
+alt: A man stands at a long dinner table and raises his glass while the others clap
+---
+Raclette is a meal for people who would rather talk than cook. The grill stands in the middle of the table, everyone fills a small pan, and nobody finishes before the others. Many households in Germany serve it on Christmas Eve or New Year's Eve. Others have potato salad with sausages, goose, fish or something quite different.
+
+## Two dishes from the mountains
+Both dishes are associated with Switzerland. In the canton of Valais, melting cheese by the fire and scraping it onto a plate was described as early as 1574. The French verb {racler} means "to scrape".
+
+In Swiss tradition half a wheel of cheese is heated and scraped off over potatoes. In Germany you will usually see an electric table grill. Slices of cheese go into {das Pfännchen}, the little pan, often with vegetables, mushrooms or meat.
+
+For {das Käsefondue} you dip bread into melted cheese. For {das Fleischfondue} you cook small pieces of meat in hot oil or broth.
+
+## Which article?
+
+| Word | Meaning |
+| {das Raclette} (also {die Raclette}) | the dish, or the grill |
+| {der Raclette} | the cheese itself, also {der Raclettekäse} |
+| {das Fondue} (also {die Fondue}) | the dish |
+
+The dictionaries accept both forms for the dishes, and {das} comes first in Duden. Use {das} and you are safe: {Wir machen heute Raclette.} In this sentence you need no article at all.
+
+## At the table
+- {Reichst du mir bitte die Kartoffeln?} Could you pass me the potatoes, please?
+- {Wem gehört dieses Pfännchen?} Whose pan is this?
+- {Ist mein Käse schon geschmolzen?} Has my cheese melted yet?
+- {Ist da noch Platz für mich?} Is there still room for me?
+- {Vorsicht, das ist heiß!} Careful, that's hot!
+
+> Raw meat, especially poultry, needs its own plate and its own fork. The Federal Institute for Risk Assessment repeats this advice for raclette and fondue.
+
+## Good questions before you eat
+Everyone fills their own pan, so a mixed group is easy to feed. A few things are still hidden:
+
+- {Ist in der Wurst Schweinefleisch?}
+- {Ist im Käsefondue Wein?} The classic recipe contains white wine and kirsch, a cherry spirit.
+- {Können wir einen Teil vom Grill ohne Fleisch lassen?}
+- {Ist der Käse vegetarisch?} Many cheeses are made with rennet, {das Lab}, from calves' stomachs, and the label does not always say so.
+
+It is kind to tell the host a few days before. More sentences about allergies and diets are in [this article](tag:05-14). For toasts and forks, see [table manners](tag:04-18), and for the evening itself, [Silvester](tag:12-31).
+
+quiz: You avoid alcohol, and there is cheese fondue. Which question helps you?
+- [ ] {Reicht das Brot für alle?}
+- [ ] {Ist das Fondue schon heiß?}
+- [x] {Ist im Fondue Wein?}
+! Classic cheese fondue is made with white wine. The other two questions ask whether there is enough bread and whether the fondue is hot.
+=== de
+titel: Raclette und Fondue: Essen an den Festtagen
+seo: Raclette und Fondue: Artikel, Wörter und Sätze
+meta: Heißt es der oder das Raclette? Woher kommt das Gericht, und was fragst du ohne Schweinefleisch oder Alkohol? Wörter und Sätze für den Festtisch.
+alt: Ein Mann steht an einem langen gedeckten Tisch und hebt sein Glas, die anderen klatschen
+---
+Beim Raclette steht der Grill mitten auf dem Tisch. Jeder füllt sein eigenes Pfännchen, und dazwischen hat man viel Zeit zum Reden. Deshalb gibt es Raclette in Deutschland oft an Heiligabend oder Silvester. Andere Familien essen Kartoffelsalat mit Würstchen, Gans, Fisch oder etwas ganz anderes.
+
+## Woher kommen die Gerichte?
+Raclette und Fondue verbindet man vor allem mit der Schweiz. Im Kanton Wallis wurde schon 1574 beschrieben, wie man Käse am Feuer schmilzt. Das französische Wort „racler“ bedeutet schaben. In der Schweiz schabt man den weichen Käse traditionell von einem halben Käselaib auf den Teller. In Deutschland benutzt man meist einen elektrischen Tischgrill.
+
+Beim Käsefondue taucht man Brot in geschmolzenen Käse. Beim Fleischfondue gart man kleine Fleischstücke in heißem Öl oder in Brühe.
+
+## Der, die oder das?
+- **das Raclette** (auch: die Raclette): das Gericht oder das Gerät
+- **der Raclette**: der Käse
+- **das Fondue** (auch: die Fondue): das Gericht
+
+Oft brauchst du gar keinen Artikel: Wir machen heute Raclette.
+
+## Sätze für den Tisch
+- Reichst du mir bitte die Kartoffeln?
+- Wem gehört dieses Pfännchen?
+- Ist da noch Platz für mich?
+- Vorsicht, das ist heiß!
+
+> Rohes Fleisch, besonders Geflügel, braucht einen eigenen Teller und eine eigene Gabel.
+
+## Vorher fragen
+- Ist in der Wurst Schweinefleisch?
+- Ist im Käsefondue Wein? (Im klassischen Rezept sind Weißwein und Kirschwasser.)
+- Können wir einen Teil vom Grill ohne Fleisch lassen?
+- Ist der Käse vegetarisch? (Viele Käsesorten werden mit Lab aus Kälbermägen gemacht.)
+
+Sag am besten schon ein paar Tage vorher Bescheid. Mehr Sätze findest du im Text über [Allergien und Ernährung](tag:05-14). Was an diesem Abend sonst noch passiert, liest du bei [Silvester](tag:12-31).
+
+quiz: Du trinkst und isst nichts mit Alkohol. Es gibt Käsefondue. Welche Frage hilft dir?
+- [ ] Reicht das Brot für alle?
+- [ ] Ist das Fondue schon heiß?
+- [x] Ist im Fondue Wein?
+! Klassisches Käsefondue macht man mit Weißwein. Die anderen Fragen betreffen das Brot und die Temperatur.
+=== ar
+titel: الراكليت والفوندو: مائدة الأعياد في ألمانيا
+seo: الراكليت والفوندو في ألمانيا: كلمات وجمل للمائدة
+meta: لماذا يذيب كثيرون الجبن على المائدة في أواخر ديسمبر؟ وماذا تسأل إن كنت لا تأكل لحم الخنزير أو تتجنب الكحول؟ كلمات وجمل ألمانية جاهزة.
+alt: رجل يقف عند مائدة عشاء طويلة ويرفع كأسه بينما يصفق الآخرون
+---
+جهاز صغير في وسط الطاولة، وأطباق من الخضار والجبن حوله، وكل ضيف يعدّ لقمته بنفسه على مهل: هذا هو {Raclette}. تقدّمه أسر كثيرة في ألمانيا ليلة عيد الميلاد أو ليلة رأس السنة. وتفضّل أسر أخرى سلطة البطاطس مع النقانق أو الإوز أو السمك أو شيئًا مختلفًا تمامًا.
+
+## من أين جاء الطبقان؟
+يرتبط الطبقان بسويسرا خاصة. ففي كانتون فاليه وُصفت إذابة الجبن قرب النار منذ عام 1574. والاسم من الفعل الفرنسي {racler} أي «كشط»، لأن الجبن الذائب يُكشط عن القالب فوق البطاطس. أما في ألمانيا فالمألوف جهاز كهربائي توضع فيه شرائح الجبن داخل مقلاة صغيرة اسمها {das Pfännchen}.
+
+وفي {das Käsefondue} تغمس الخبز في الجبن الذائب، وفي {das Fleischfondue} تطهو قطع اللحم الصغيرة في زيت ساخن أو مرق.
+
+## أداة التعريف
+
+| الكلمة | المعنى |
+| {das Raclette} (وأيضًا {die Raclette}) | الطبق أو الجهاز |
+| {der Raclette} | الجبن نفسه، ويسمى أيضًا {der Raclettekäse} |
+| {das Fondue} (وأيضًا {die Fondue}) | الطبق |
+
+الصيغتان صحيحتان للطبقين، ويذكر قاموس {Duden} صيغة {das} أولًا، فاعتمدها. وفي جملة مثل {Wir machen heute Raclette} لا تحتاج إلى أداة أصلًا.
+
+## جمل حول المائدة
+
+- {Reichst du mir bitte die Kartoffeln?} هل تناولني البطاطس من فضلك؟
+- {Wem gehört dieses Pfännchen?} لمن هذه المقلاة؟
+- {Ist da noch Platz für mich?} هل بقي مكان لي؟
+- {Vorsicht, das ist heiß!} انتبه، هذا ساخن!
+
+> خصّص للحم النيء، والدجاج خاصة، صحنًا وشوكة منفصلين. هذه نصيحة المعهد الألماني لتقييم المخاطر عند إعداد الراكليت والفوندو.
+
+## ماذا تسأل قبل أن تأكل؟
+الراكليت مناسب لمجموعة تختلف عاداتها في الطعام، لأن كل شخص يملأ مقلاته بنفسه. لكن بعض المكونات لا يظهر للعين:
+
+- {Ist in der Wurst Schweinefleisch?} هل في النقانق لحم خنزير؟
+- {Ist im Käsefondue Wein?} هل في فوندو الجبن نبيذ؟ الوصفة التقليدية فيها نبيذ أبيض وشراب كرز كحولي.
+- {Können wir einen Teil vom Grill ohne Fleisch lassen?} هل نترك جزءًا من الشواية بلا لحم؟
+- {Ist der Käse vegetarisch?} هل الجبن نباتي؟ فكثير من الأجبان يُصنع بمنفحة من معدة العجول، وهي {das Lab}، ولا يُذكر ذلك دائمًا على العبوة.
+
+أخبر المضيف قبل الموعد بأيام، فذلك أسهل على الطرفين. وستجد جملًا أخرى في مقال [الحساسية وأنظمة الطعام](tag:05-14)، وعن السهرة نفسها اقرأ [ليلة رأس السنة](tag:12-31).
+
+quiz: أنت تتجنب الكحول، وعلى المائدة فوندو بالجبن. أي سؤال يفيدك؟
+- [ ] {Reicht das Brot für alle?}
+- [ ] {Ist das Fondue schon heiß?}
+- [x] {Ist im Fondue Wein?}
+! يُعدّ فوندو الجبن التقليدي بالنبيذ الأبيض. أما السؤالان الآخران فعن كفاية الخبز وعن الحرارة.

@@ -1,0 +1,141 @@
+tag: 07-18
+stufe: B1
+slug_de: deutsch-fuer-den-beruf-welches-niveau
+links: work, b1, b2, speaking
+siehe: 05-02, 03-25, 01-22
+vokabeln:
+- der Beruf, -e | profession, occupation | مهنة
+- das Sprachniveau, -s | language level | المستوى اللغوي
+- die Anerkennung | recognition (of qualifications) | معادلة، اعتراف
+- der Nachweis, -e | proof, evidence | إثبات
+- die Fachsprache, -n | technical language | لغة الاختصاص
+- der Berufssprachkurs, -e | vocational language course | دورة لغة مهنية
+- verhandlungssicher | fluent in a business context | متمكّن من التفاوض (باللغة)
+=== en
+titel: German for work: what level do you need?
+seo: German for work: which level do you need?
+meta: Is B1 enough for a job in Germany? It depends on the profession and the state. What applies in health care, what job ads mean and how to prepare.
+alt: Learners sit at a table while a teacher shows symbols for different careers on a board
+---
+There is no single level for working in Germany. For most professions, recognition of a foreign qualification does not require a certain level of German. For some, above all in health care, it does. The employer may ask for more, and the job itself decides what you really use.
+
+## Where a level is fixed
+A regulated profession, {ein reglementierter Beruf}, is one you may only practise with a state licence. Medicine and nursing are examples. The authority in the {Bundesland} decides, so details differ. These are the requirements in Baden-Württemberg (as of 2026):
+
+| Profession | Level asked for |
+| nursing | general German B2 or B2 {Pflege} |
+| medicine, dentistry, pharmacy | general German B2 and technical language C1 |
+| speech therapy | C2 |
+
+For doctors, the technical part is usually tested in a separate exam, {die Fachsprachprüfung}. To find the rule for your profession and place, use the {Anerkennungs-Finder} on the official website {anerkennung-in-deutschland.de}. Visa rules are a separate question and have their own language requirements.
+
+## Where nothing is fixed
+In all other professions, read the job advertisement closely. The wording is vague, and companies use it differently:
+
+- {Grundkenntnisse in Deutsch}: basic German
+- {gute Deutschkenntnisse in Wort und Schrift}: good spoken and written German
+- {verhandlungssicheres Deutsch}: you can negotiate and argue with confidence
+
+If you are unsure, ask: {Welches Sprachniveau brauche ich für diese Stelle?}
+
+## Test the job, not the label
+Write down five situations from a normal working day. For a warehouse this may be safety instructions, a shift plan and a short talk with the team. In an office it may be e-mails, phone calls and minutes of a meeting.
+
+Then mark what you can already do. {Ich kann eine Anweisung verstehen. Ich kann am Telefon einen Termin verschieben.} The gaps are your study plan. This is more useful than the question "Am I B1 or B2?"
+
+## Ways to prepare
+{Berufssprachkurse} are vocational German courses supported by the state. As a rule you can join after an integration course or with B1. The employment agency or the {Jobcenter} can tell you more.
+
+On your own, collect words from real texts in your field: manuals, forms, adverts. For the first days, start with our [phrases for a new job](tag:05-02), and check the [documents for an application](tag:03-25).
+
+> A certificate opens the door only where one is demanded. Always ask which certificates are accepted before you book an exam.
+
+No level guarantees a job, a licence or a visa. This is general information, not legal advice.
+
+quiz: A job advert says: {Sie sprechen verhandlungssicher Deutsch.} What does the company expect?
+- [ ] {Man kann einfache Wörter verstehen.}
+- [x] {Man kann auch schwierige Gespräche sicher führen.}
+- [ ] {Man spricht nur mit Kollegen aus dem eigenen Land.}
+! {Verhandeln} is to negotiate, {sicher} here means confident. You should be able to manage demanding conversations.
+=== de
+titel: Deutsch für den Beruf: Welches Niveau brauchst du?
+seo: Deutsch für den Beruf: Welches Niveau?
+meta: B1, B2 oder C1? Welches Deutschniveau du für die Arbeit brauchst, hängt vom Beruf und vom Bundesland ab. Mit Beispielen aus der Pflege und Medizin.
+alt: Lernende sitzen an einem Tisch, ein Lehrer zeigt an der Tafel Symbole für verschiedene Berufe
+---
+Ein festes Niveau für alle Berufe gibt es nicht. Bei den meisten Berufen verlangt man für die Anerkennung keine bestimmten Deutschkenntnisse. In den Gesundheitsberufen ist das anders. Außerdem kann jeder Arbeitgeber eigene Wünsche haben.
+
+## Berufe mit festen Regeln
+In einem reglementierten Beruf darf man nur mit einer staatlichen Erlaubnis arbeiten. Die Behörde im Bundesland entscheidet. In Baden-Württemberg gilt zum Beispiel (Stand 2026):
+
+| Beruf | Niveau |
+| Pflege | B2 oder B2 Pflege |
+| Medizin, Zahnmedizin, Pharmazie | B2 und Fachsprache C1 |
+| Logopädie | C2 |
+
+Welche Regel gilt für deinen Beruf und deinen Ort? Das zeigt dir der Anerkennungs-Finder auf der Seite anerkennung-in-deutschland.de. Für das Visum gibt es eigene Regeln.
+
+## Was steht in der Anzeige?
+- Grundkenntnisse in Deutsch: Du kannst einfache Sätze verstehen und sagen.
+- gute Deutschkenntnisse in Wort und Schrift: Du kannst gut sprechen und schreiben.
+- verhandlungssicheres Deutsch: Du kannst auch schwierige Gespräche führen.
+
+Diese Wörter sind nicht genau definiert. Frag deshalb nach: „Welches Sprachniveau brauche ich für diese Stelle?“
+
+## Was brauchst du wirklich?
+Schreib fünf Situationen aus einem normalen Arbeitstag auf. Was kannst du schon? Zum Beispiel: Ich kann eine Anweisung verstehen. Ich kann am Telefon einen Termin verschieben. Was noch fehlt, ist dein Lernplan.
+
+## So bereitest du dich vor
+Der Staat fördert Berufssprachkurse. In der Regel kannst du nach dem Integrationskurs oder mit B1 teilnehmen. Frag bei der Arbeitsagentur oder beim Jobcenter. Für den Anfang helfen dir auch unsere [Sätze für die erste Arbeitswoche](tag:05-02) und der Text über die [Bewerbungsunterlagen](tag:03-25).
+
+> Frag immer zuerst, welche Zertifikate akzeptiert werden. Melde dich erst danach zu einer Prüfung an.
+
+Kein Niveau ist eine Garantie für eine Stelle, eine Anerkennung oder ein Visum. Dieser Text ist keine Rechtsberatung.
+
+quiz: In einer Anzeige steht: „Sie sprechen verhandlungssicher Deutsch.“ Was erwartet die Firma?
+- [ ] Man kann einfache Wörter verstehen.
+- [x] Man kann auch schwierige Gespräche sicher führen.
+- [ ] Man spricht nur mit Kollegen aus dem eigenen Land.
+! „Verhandeln“ heißt: Man spricht über Preise, Verträge oder Lösungen, bis alle zustimmen. Dafür braucht man sehr gutes Deutsch.
+=== ar
+titel: الألمانية للعمل: أي مستوى تحتاج؟
+seo: مستوى الألمانية المطلوب للعمل في ألمانيا
+meta: هل يكفي B1 للعمل في ألمانيا؟ الجواب يتوقف على المهنة والولاية. تعرّف على شروط المهن الصحية ومعنى عبارات إعلانات الوظائف وكيف تستعد.
+alt: متعلمون حول طاولة ومعلم يشير إلى رموز لمهن مختلفة على لوح
+---
+«ما المستوى الذي أحتاج إليه للعمل؟» لا يوجد جواب واحد. ففي معظم المهن لا يُشترط مستوى لغوي معين لمعادلة الشهادة، أما في مهن أخرى، ولا سيما الصحية، فالمستوى شرط. وقد يطلب صاحب العمل أكثر من ذلك.
+
+## مهن لها مستوى محدد
+المهنة المنظَّمة {ein reglementierter Beruf} هي التي لا تُمارَس إلا بترخيص من الدولة، كالطب والتمريض. والقرار بيد السلطة المختصة في كل ولاية، ولذلك تختلف التفاصيل. هذه شروط ولاية {Baden-Württemberg} مثالًا (حتى عام 2026):
+
+| المهنة | المستوى المطلوب |
+| التمريض | {B2} عام أو {B2 Pflege} |
+| الطب وطب الأسنان والصيدلة | {B2} عام و{C1} في لغة الاختصاص |
+| علاج النطق | {C2} |
+
+ويخضع الأطباء عادة لامتحان خاص بلغة الاختصاص اسمه {die Fachsprachprüfung}. ولمعرفة ما يسري على مهنتك ومكانك استعمل أداة {Anerkennungs-Finder} في الموقع الرسمي {anerkennung-in-deutschland.de}. أما التأشيرة فمسألة منفصلة لها شروطها اللغوية.
+
+## ماذا تعني عبارات الإعلان؟
+في المهن الأخرى اقرأ إعلان الوظيفة بعناية، فالعبارات فضفاضة وتستعملها الشركات بطرق مختلفة:
+
+- {Grundkenntnisse in Deutsch}: معرفة أساسية
+- {gute Deutschkenntnisse in Wort und Schrift}: ألمانية جيدة كلامًا وكتابة
+- {verhandlungssicheres Deutsch}: قدرة على التفاوض والنقاش بثقة
+
+وإذا لم يتضح لك المطلوب فاسأل: {Welches Sprachniveau brauche ich für diese Stelle?}
+
+## انظر إلى العمل نفسه
+اكتب خمسة مواقف من يوم عمل عادي. قد تكون في المستودع تعليمات السلامة وجدول الورديات وحديثًا قصيرًا مع الفريق، وفي المكتب رسائل ومكالمات ومحضر اجتماع. ثم حدّد ما تستطيعه الآن: {Ich kann eine Anweisung verstehen.} أستطيع فهم تعليمات. {Ich kann am Telefon einen Termin verschieben.} أستطيع تأجيل موعد بالهاتف. وما ينقصك هو خطة دراستك.
+
+## كيف تستعد؟
+تدعم الدولة دورات لغة مهنية تسمى {Berufssprachkurse}، ويمكن الالتحاق بها عادة بعد دورة الاندماج أو بمستوى {B1}. اسأل عنها في وكالة العمل {Arbeitsagentur} أو في {Jobcenter}. وللأيام الأولى ابدأ من [عبارات أسبوع العمل الأول](tag:05-02)، وراجع [وثائق التقديم على وظيفة](tag:03-25).
+
+> قبل أن تحجز امتحانًا اسأل الجهة المعنية عن الشهادات التي تقبلها.
+
+لا يضمن أي مستوى وظيفة أو ترخيصًا أو تأشيرة. وهذه معلومات عامة وليست استشارة قانونية.
+
+quiz: ورد في إعلان: {Sie sprechen verhandlungssicher Deutsch.} ماذا تتوقع الشركة؟
+- [ ] {Man kann einfache Wörter verstehen.}
+- [x] {Man kann auch schwierige Gespräche sicher führen.}
+- [ ] {Man spricht nur mit Kollegen aus dem eigenen Land.}
+! {verhandeln} تعني يتفاوض، و{sicher} هنا بمعنى واثق. المطلوب إذن أن تدير حوارات صعبة بثقة.

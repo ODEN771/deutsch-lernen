@@ -1,0 +1,137 @@
+tag: 09-01
+stufe: B2
+slug_de: antikriegstag-1-september-1939
+links: reading, b2, vocabulary
+siehe: 05-08, 01-27, 08-13
+vokabeln:
+- der Überfall, ¨-e | attack, invasion | هجوم مباغت، غزو
+- der Krieg, -e | war | حرب
+- das Opfer, - | victim | ضحية
+- die Besatzung, -en | occupation | احتلال
+- die Schuld (singular) | guilt | ذنب، مسؤولية عن الجرم
+- die Verantwortung, -en | responsibility | مسؤولية
+- gedenken (+ Genitiv), gedenkt, hat gedacht | to commemorate | يحيي ذكرى
+- der Frieden (singular) | peace | سلام
+=== en
+titel: 1 September: Germany's Anti-War Day
+seo: 1 September 1939 and Germany's Anti-War Day
+meta: On 1 September 1939 Germany invaded Poland and began the Second World War in Europe. What happened, who suffered and how the day is remembered.
+alt: In a museum an older man explains a model of a church to a visitor, with old photographs and candles around them
+---
+On 1 September 1939 Germany invaded Poland without a declaration of war. The Second World War in Europe began with this attack. In Germany the date is now called {Antikriegstag}, Anti-War Day.
+
+## The first hours
+Before dawn, German aircraft bombed the small Polish town of Wieluń. Hundreds of people died, many of them in their sleep. At about the same time, at 4:45, the German warship Schleswig-Holstein opened fire on the Polish position on the Westerplatte near Danzig, today Gdańsk.
+
+Hitler presented the attack as self-defence. He pointed to a supposed Polish raid on the radio station in Gleiwitz. The SS had staged that raid itself.
+
+A week earlier, Germany and the Soviet Union had signed a pact. A secret protocol divided Poland between them. On 3 September Britain and France declared war on Germany, and on 17 September Soviet troops marched into eastern Poland.
+
+## What it meant for Poland
+The German occupation was a rule of terror, with forced labour, expulsion and mass murder. Between five and six million Polish citizens lost their lives in the war, around three million of them Jews. In occupied Poland, Germany built camps whose purpose was murder. Across the world, the war cost about 60 million lives.
+
+On 1 September 2019, eighty years later, Federal President Frank-Walter Steinmeier spoke in Warsaw. He said: {Ich bitte um Vergebung für Deutschlands historische Schuld.} I ask for forgiveness for Germany's historical guilt.
+
+## Two names for one date
+The day of remembrance has a divided history of its own. In West Germany, protests under the words {Nie wieder Krieg} took place on 1 September 1957, a year after conscription had been introduced. The trade unions have kept the date ever since, and the federation of trade unions, the DGB, still calls for events every year.
+
+In the GDR, 1 September was {Weltfriedenstag}, World Peace Day, and part of state politics. The United Nations marks its International Day of Peace on another date, 21 September.
+
+{Der Antikriegstag} is not a public holiday. In many towns people lay wreaths, listen to speeches or visit exhibitions.
+
+## Choosing the right words
+German has a precise vocabulary for this subject.
+
+- {der Überfall auf Polen}: the invasion of Poland. {Überfall} says clearly who attacked.
+- {Deutschland überfiel Polen.} A simple past form from written German.
+- {Wir gedenken der Opfer.} We remember the victims. The verb takes the genitive.
+
+> {Der Krieg brach aus} is grammatically correct, but it sounds as if war came by itself. {Deutschland begann den Krieg} names who was responsible.
+
+How the war ended is told in [8 May 1945](tag:05-08). The victims of National Socialism are remembered on [27 January](tag:01-27).
+
+quiz: Which sentence says who started the war?
+- [ ] {1939 brach der Krieg aus.}
+- [x] {1939 überfiel Deutschland Polen.}
+- [ ] {1939 kam es zum Krieg.}
+! Only the second sentence has {Deutschland} as the subject of the action. The other two do not name anyone.
+=== de
+titel: 1. September: Der Antikriegstag in Deutschland
+seo: Antikriegstag: Was geschah am 1. September 1939?
+meta: Am 1. September 1939 überfiel Deutschland Polen. Lies, was geschah, wie viele Menschen starben und warum das Datum heute Antikriegstag heißt.
+alt: In einem Museum erklärt ein älterer Mann einem Besucher das Modell einer Kirche, an der Wand hängen alte Fotos
+---
+Am 1. September 1939 überfiel Deutschland Polen, ohne den Krieg zu erklären. Mit diesem Angriff begann der Zweite Weltkrieg in Europa. Heute heißt das Datum in Deutschland Antikriegstag.
+
+## Die ersten Stunden
+Vor Sonnenaufgang bombardierten deutsche Flugzeuge die polnische Kleinstadt Wieluń. Hunderte Menschen starben, viele von ihnen im Schlaf. Etwa zur gleichen Zeit, um 4:45 Uhr, beschoss das deutsche Kriegsschiff „Schleswig-Holstein“ die polnische Stellung auf der Westerplatte bei Danzig.
+
+Hitler behauptete, Deutschland verteidige sich nur. Als Grund nannte er einen angeblichen polnischen Angriff auf den Radiosender in Gleiwitz. Diesen Angriff hatte die SS selbst inszeniert.
+
+Eine Woche vorher hatten Deutschland und die Sowjetunion einen Pakt geschlossen und Polen in einem geheimen Zusatzprotokoll unter sich aufgeteilt. Am 3. September erklärten Großbritannien und Frankreich Deutschland den Krieg. Am 17. September marschierten sowjetische Truppen in Ostpolen ein.
+
+## Die Folgen für Polen
+Die deutsche Besatzung bedeutete Terror, Zwangsarbeit, Vertreibung und Massenmord. Zwischen fünf und sechs Millionen polnische Staatsbürger verloren im Krieg ihr Leben, darunter rund drei Millionen Juden. Weltweit starben etwa 60 Millionen Menschen.
+
+Am 1. September 2019 sagte Bundespräsident Frank-Walter Steinmeier in Warschau: „Ich bitte um Vergebung für Deutschlands historische Schuld.“
+
+## Ein Datum, zwei Namen
+In Westdeutschland gab es am 1. September 1957 Proteste unter dem Motto „Nie wieder Krieg“. Ein Jahr vorher war die Wehrpflicht eingeführt worden. Seitdem begehen die Gewerkschaften diesen Tag, und der DGB ruft jedes Jahr zu Veranstaltungen auf.
+
+In der DDR hieß der 1. September Weltfriedenstag und gehörte zur Politik des Staates. Der Internationale Friedenstag der Vereinten Nationen ist an einem anderen Datum, am 21. September.
+
+Der Antikriegstag ist kein gesetzlicher Feiertag. In vielen Städten legen Menschen Kränze nieder, hören Reden oder besuchen Ausstellungen.
+
+## Die richtigen Worte
+- der Überfall auf Polen: Das Wort sagt deutlich, wer angegriffen hat.
+- Wir gedenken der Opfer: Nach „gedenken“ steht der Genitiv.
+
+> „Der Krieg brach aus“ klingt so, als wäre er von selbst gekommen. „Deutschland begann den Krieg“ nennt den Verantwortlichen.
+
+Über das Ende des Krieges liest du im Text zum [8. Mai 1945](tag:05-08). An die Opfer des Nationalsozialismus erinnert der [27. Januar](tag:01-27).
+
+quiz: Welcher Satz sagt, wer den Krieg begonnen hat?
+- [ ] 1939 brach der Krieg aus.
+- [x] 1939 überfiel Deutschland Polen.
+- [ ] 1939 kam es zum Krieg.
+! Nur im zweiten Satz ist „Deutschland“ das Subjekt und handelt. Die anderen Sätze nennen niemanden.
+=== ar
+titel: الأول من سبتمبر: يوم مناهضة الحرب في ألمانيا
+seo: 1 سبتمبر 1939 ويوم مناهضة الحرب في ألمانيا
+meta: في 1 سبتمبر 1939 غزت ألمانيا بولندا فبدأت الحرب العالمية الثانية في أوروبا. ماذا حدث، ومن كان الضحايا، وكيف تُحيا الذكرى في ألمانيا؟
+alt: رجل مسنّ يشرح لزائر في متحف مجسمًا لكنيسة، وعلى الجدار صور قديمة
+---
+في الأول من سبتمبر 1939 غزت ألمانيا بولندا من دون إعلان حرب، وبهذا الهجوم بدأت الحرب العالمية الثانية في أوروبا. ويُعرف هذا التاريخ في ألمانيا باسم {Antikriegstag}، أي يوم مناهضة الحرب.
+
+## الساعات الأولى
+قبل شروق الشمس قصفت طائرات ألمانية بلدة فيلون ({Wieluń}) البولندية الصغيرة، فقُتل مئات الناس، وكثير منهم نيام. وفي الوقت نفسه تقريبًا، عند الساعة 4:45، فتحت السفينة الحربية الألمانية «شليسفيغ هولشتاين» النار على الموقع البولندي في فيستربلاته قرب دانتسيغ، وهي اليوم مدينة غدانسك.
+
+زعم هتلر أن ألمانيا تدافع عن نفسها، واحتج بهجوم بولندي مزعوم على محطة الإذاعة في غلايفيتس. والحقيقة أن قوات الأمن الخاصة النازية ({SS}) هي التي دبّرت ذلك الهجوم.
+
+وقبل ذلك بأسبوع كانت ألمانيا والاتحاد السوفييتي قد وقّعا معاهدة، وتقاسما بولندا في ملحق سري. وفي 3 سبتمبر أعلنت بريطانيا وفرنسا الحرب على ألمانيا، وفي 17 سبتمبر دخلت القوات السوفييتية شرق بولندا.
+
+## ما عاشته بولندا
+كان الاحتلال الألماني حكمًا قائمًا على الإرهاب والعمل القسري والتهجير والقتل الجماعي. وفقد ما بين خمسة وستة ملايين مواطن بولندي حياتهم في الحرب، منهم نحو ثلاثة ملايين يهودي. وبلغ عدد القتلى في العالم نحو 60 مليون إنسان.
+
+وفي 1 سبتمبر 2019 قال الرئيس الاتحادي فرانك-فالتر شتاينماير في وارسو: {Ich bitte um Vergebung für Deutschlands historische Schuld.} أي: أطلب المغفرة عن ذنب ألمانيا التاريخي.
+
+## تاريخ واحد واسمان
+في ألمانيا الغربية خرجت في 1 سبتمبر 1957 احتجاجات تحت شعار {Nie wieder Krieg}، أي «لا حرب بعد اليوم»، بعد عام من إقرار التجنيد الإلزامي. ومنذ ذلك الحين تحيي النقابات هذا اليوم، ويدعو اتحادها {DGB} كل عام إلى فعاليات.
+
+أما في ألمانيا الشرقية فكان اسمه {Weltfriedenstag}، أي يوم السلام العالمي، وكان جزءًا من سياسة الدولة. وللأمم المتحدة يوم دولي للسلام في تاريخ آخر هو 21 سبتمبر.
+
+وليس {Antikriegstag} عطلة رسمية. وفي مدن كثيرة توضع أكاليل الزهور وتُلقى الكلمات وتُزار المعارض.
+
+## كلمات دقيقة
+- {der Überfall auf Polen}: غزو بولندا. الكلمة تبيّن بوضوح من هو المعتدي.
+- {Wir gedenken der Opfer.} نحيي ذكرى الضحايا. يأتي بعد الفعل {Genitiv}.
+
+> عبارة {Der Krieg brach aus} تقابل «اندلعت الحرب»، وكأنها جاءت وحدها. أما {Deutschland begann den Krieg} فتسمّي المسؤول عنها.
+
+تقرأ عن نهاية الحرب في مقال [8 مايو 1945](tag:05-08)، وعن ذكرى ضحايا النازية في مقال [27 يناير](tag:01-27).
+
+quiz: أي جملة تذكر من بدأ الحرب؟
+- [ ] {1939 brach der Krieg aus.}
+- [x] {1939 überfiel Deutschland Polen.}
+- [ ] {1939 kam es zum Krieg.}
+! في الجملة الثانية وحدها تأتي {Deutschland} فاعلًا للفعل. أما الجملتان الأخريان فلا تسمّيان أحدًا.

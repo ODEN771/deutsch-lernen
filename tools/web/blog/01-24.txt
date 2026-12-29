@@ -1,0 +1,142 @@
+tag: 01-24
+stufe: A2
+slug_de: pfand-in-deutschland-einfach-erklaert
+links: vocabulary, a2, beginners
+siehe: 01-20, 01-08, 01-10
+vokabeln:
+- das Pfand (usually singular) | deposit | مبلغ التأمين
+- die Pfandflasche, -n | deposit bottle | زجاجة عليها تأمين
+- der Pfandautomat, -en | reverse vending machine | آلة إرجاع الزجاجات
+- der Pfandbon, -s | deposit voucher | قسيمة استرداد التأمين
+- zurückgeben, gibt zurück, hat zurückgegeben | to return, give back | يُعيد، يُرجع
+- der Kasten, ¨- | crate | صندوق زجاجات
+- leer | empty | فارغ
+=== en
+titel: Pfand: why Germans return their bottles
+seo: Pfand in Germany: how the bottle deposit works
+meta: 8, 15 or 25 cents? See which bottles and cans carry a Pfand in Germany, how the return machine works and what to say when it refuses a bottle.
+alt: A man puts a bottle into a reverse vending machine in a supermarket
+---
+Your water cost 59 cents on the shelf, but the till says 84. Nobody made a mistake. The extra 25 cents are {das Pfand}, a deposit you get back when you return the empty bottle.
+
+## Two systems, three common amounts
+Germany has two kinds of deposit container. {Einweg} is used once and then recycled. {Mehrweg} is washed and filled again. The label often tells you which one you are holding.
+
+| Container | Usual deposit (as of 2026) |
+| Single-use plastic bottle or can ({Einweg}) | 25 cents |
+| Refillable beer bottle ({Mehrweg}) | mostly 8 cents |
+| Other refillable bottles, such as water or juice | mostly 15 cents |
+
+The 25 cents are fixed by law. The amounts for refillable bottles are set by the drinks industry, so they can differ. The crate, {der Kasten}, has its own deposit.
+
+Since 2024 milk drinks in single-use plastic bottles have a deposit too. Wine and spirits in glass bottles normally have none, and neither do drinks cartons. Empty wine bottles go into the glass container.
+
+## At the machine, step by step
+1. Do not crush the bottle. The machine must read the barcode.
+2. Put it in with the bottom first, or as the picture shows.
+3. Press the button at the end. You get {der Pfandbon}, a voucher.
+4. Show the voucher at the till. The money is taken off your bill or paid out in cash.
+
+Shops that sell drinks in single-use containers must take back containers of the same material, even if you bought yours somewhere else. Very small shops may limit this to the brands they sell. For refillable bottles there is no such general duty.
+
+## When the machine says no
+A refused bottle is often a refillable one the shop does not stock, or its label is damaged. Ask a member of staff:
+
+- {Der Automat nimmt die Flasche nicht an.} The machine does not accept the bottle.
+- {Ist da Pfand drauf?} Is there a deposit on it?
+- {Kann ich die Flaschen hier zurückgeben?} Can I return the bottles here?
+
+> In many cities people place empty bottles next to a bin, not in it. Someone who collects them can then take the deposit without reaching into the rubbish.
+
+## A small word with a wider use
+{Pfand} also appears away from bottles. At a Christmas market you often pay {Pfand} for the mug, and some cafés lend cups the same way. The idea is always the same: bring it back, get your money back. For the rest of the shop, see these [20 supermarket words](tag:01-20), and if the amounts at the till are too fast, try [numbers and prices](tag:01-08).
+
+quiz: You return four single-use plastic bottles. How much is on your {Pfandbon}?
+- [ ] {32 Cent}
+- [ ] {60 Cent}
+- [x] {1 Euro}
+! Single-use bottles carry 25 cents each, and four times 25 cents is one euro. In German you say {vier Einwegflaschen, ein Euro Pfand}.
+=== de
+titel: Pfand: Warum bringt man leere Flaschen zurück?
+seo: Pfand in Deutschland: 8, 15 oder 25 Cent?
+meta: Welche Flaschen haben Pfand und wie viel bekommst du zurück? Einweg, Mehrweg und der Pfandautomat in einfachem Deutsch erklärt.
+alt: Ein Mann steckt im Supermarkt eine Flasche in den Pfandautomaten
+---
+Das Wasser kostet 59 Cent. An der Kasse bezahlst du aber 84 Cent. Die 25 Cent extra sind das Pfand. Du bekommst sie zurück, wenn du die leere Flasche zurückgibst.
+
+## Einweg und Mehrweg
+Eine Einwegflasche benutzt man nur einmal. Dann wird sie recycelt. Eine Mehrwegflasche wird gewaschen und wieder gefüllt.
+
+| Flasche oder Dose | Pfand (Stand 2026) |
+| Einweg: Plastikflasche, Dose | 25 Cent |
+| Mehrweg: Bierflasche | meistens 8 Cent |
+| Mehrweg: Wasser, Saft | meistens 15 Cent |
+
+Auch der Kasten kostet Pfand. Seit 2024 gibt es auch Pfand auf Milchgetränke in Einwegflaschen aus Plastik. Weinflaschen haben normalerweise kein Pfand.
+
+## Am Pfandautomaten
+1. Mach die Flasche nicht kaputt. Der Automat muss den Strichcode lesen.
+2. Steck die Flasche in den Automaten.
+3. Drück am Ende auf den Knopf. Du bekommst einen Pfandbon.
+4. Gib den Bon an der Kasse ab. Du bekommst dein Geld oder bezahlst weniger.
+
+## Der Automat nimmt die Flasche nicht
+Manchmal verkauft das Geschäft diese Mehrwegflasche nicht. Dann fragst du:
+
+- Der Automat nimmt die Flasche nicht an. Was kann ich machen?
+- Ist da Pfand drauf?
+- Kann ich die Flaschen hier zurückgeben?
+
+> In vielen Städten stellen Leute leere Flaschen neben den Mülleimer. So können andere sie leicht mitnehmen und das Pfand bekommen.
+
+Pfand gibt es nicht nur im Supermarkt. Auf dem Weihnachtsmarkt bezahlst du oft Pfand für die Tasse. Noch mehr Wörter zum Einkaufen findest du bei den [20 Wörtern für den Supermarkt](tag:01-20).
+
+quiz: Du gibst vier Einwegflaschen aus Plastik zurück. Wie viel Geld bekommst du?
+- [ ] 32 Cent
+- [ ] 60 Cent
+- [x] 1 Euro
+! Eine Einwegflasche hat 25 Cent Pfand. Vier mal 25 Cent sind ein Euro.
+=== ar
+titel: ما هو Pfand؟ ولماذا يعيد الناس الزجاجات في ألمانيا؟
+seo: نظام Pfand في ألمانيا: كيف تسترد ثمن الزجاجات
+meta: كم تسترد: 8 أو 15 أو 25 سنتًا؟ تعرّف على الزجاجات والعلب التي تدفع عنها Pfand في ألمانيا، وكيف تستخدم آلة الإرجاع، وماذا تقول إذا رفضت زجاجتك.
+alt: رجل يضع زجاجة في آلة إرجاع الزجاجات في السوبرماركت
+---
+سعر الماء على الرف 59 سنتًا، لكنك تدفع 84 سنتًا عند الصندوق. ليس في الأمر خطأ: الفرق هو {das Pfand}، مبلغ تأمين قدره 25 سنتًا تسترده عندما تعيد الزجاجة فارغة.
+
+## نوعان من الزجاجات
+النوع الأول {Einweg}، ويُستخدم مرة واحدة ثم يُعاد تدويره. والثاني {Mehrweg}، ويُغسل ويُملأ من جديد. وغالبًا ما تجد النوع مكتوبًا على الملصق.
+
+| العبوة | المبلغ المعتاد (حتى عام 2026) |
+| زجاجة بلاستيكية أو علبة من نوع {Einweg} | 25 سنتًا |
+| زجاجة بيرة من نوع {Mehrweg} | 8 سنتات غالبًا |
+| زجاجة ماء أو عصير من نوع {Mehrweg} | 15 سنتًا غالبًا |
+
+مبلغ 25 سنتًا يحدده القانون. أما مبالغ {Mehrweg} فيحددها قطاع المشروبات، ولذلك قد تختلف. وللصندوق {der Kasten} تأمين خاص به.
+
+منذ عام 2024 يشمل النظام أيضًا مشروبات الحليب في زجاجات بلاستيكية تُستخدم مرة واحدة. أما الكرتون وزجاجات النبيذ فلا تأمين عليها عادة.
+
+## خطوات الإرجاع
+1. لا تضغط الزجاجة، فالآلة تحتاج إلى قراءة الرمز الشريطي.
+2. ضعها في الآلة كما تبين الصورة.
+3. اضغط الزر في النهاية وخذ القسيمة {der Pfandbon}.
+4. قدّم القسيمة عند الصندوق، فيُخصم المبلغ من فاتورتك أو تأخذه نقدًا.
+
+يمكنك إرجاع عبوات {Einweg} حتى لو اشتريتها من متجر آخر، ما دام المتجر يبيع عبوات من المادة نفسها. وللمتاجر الصغيرة جدًا بعض الاستثناءات.
+
+## إذا رفضت الآلة الزجاجة
+قد يكون الملصق تالفًا، أو قد تكون الزجاجة من نوع لا يبيعه المتجر. اسأل أحد الموظفين:
+
+- {Der Automat nimmt die Flasche nicht an.} الآلة لا تقبل الزجاجة.
+- {Ist da Pfand drauf?} هل عليها تأمين؟
+- {Kann ich die Flaschen hier zurückgeben?} هل يمكنني إرجاع الزجاجات هنا؟
+
+> في مدن كثيرة يضع الناس الزجاجات الفارغة بجانب سلة المهملات لا داخلها، حتى يأخذها من يجمعها من دون أن يمد يده في القمامة.
+
+وستقابل الكلمة خارج السوبرماركت أيضًا، فكثيرًا ما تدفع {Pfand} عن الكوب في أسواق عيد الميلاد. ولبقية كلمات التسوق اقرأ [مفردات السوبرماركت](tag:01-20).
+
+quiz: أعدت أربع زجاجات بلاستيكية من نوع {Einweg}. كم المبلغ على القسيمة؟
+- [ ] {32 Cent}
+- [ ] {60 Cent}
+- [x] {1 Euro}
+! على كل زجاجة {Einweg} مبلغ 25 سنتًا، وأربع زجاجات تساوي يورو واحدًا.

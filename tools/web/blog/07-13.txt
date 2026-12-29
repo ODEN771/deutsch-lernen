@@ -1,0 +1,117 @@
+tag: 07-13
+stufe: A2
+slug_de: spaghettieis-und-italienische-eisdielen
+links: a2, speaking, vocabulary
+siehe: 01-19, 01-30, 06-15
+vokabeln:
+- das Eis | ice cream | مثلجات، بوظة
+- die Eisdiele, -n | ice cream parlour | محل مثلجات
+- die Kugel, -n | scoop | كرة (من المثلجات)
+- die Waffel, -n | cone, wafer | بسكويت المثلجات
+- der Becher, - | cup, tub, sundae | كوب
+- die Sahne | (whipped) cream | قشدة مخفوقة
+- die Erdbeersoße, -n | strawberry sauce | صلصة الفراولة
+=== en
+titel: Spaghettieis and the Italian ice cream parlours
+seo: Spaghettieis: the story of a German ice cream
+meta: Why does German ice cream look like pasta? The story of Spaghettieis from Mannheim in 1969, the ice makers from the Dolomites and how to order.
+alt: A waitress carries drinks across a café terrace where guests sit at tables
+---
+A plate of spaghetti with tomato sauce and cheese arrives, and it is cold. The pasta is vanilla ice cream, the sauce is strawberry and the cheese is white chocolate. {Das Spaghettieis} is on the menu of countless ice cream parlours in Germany, and it was not invented in Italy.
+
+## Mannheim, spring 1969
+Dario Fontanella was 17 and worked in his father's ice cream parlour in Mannheim. He wanted to make an Italian flag from pistachio, lemon and strawberry ice cream, and he pushed it through a press for {Spätzle}, a kind of south German noodle. What came out was not a flag. It looked like noodles, and that gave him the idea.
+
+By his account this was on 6 April 1969. He also remembers that some children cried at first, because they had wanted ice cream and not pasta. He never registered a patent. A few others have claimed the idea too, but Fontanella is the one most often named.
+
+The whipped cream is hidden under the "pasta". Guests had asked for cream, and on top it spoiled the picture.
+
+## From two valleys in the Dolomites
+The Fontanella family came from the Val di Zoldo, a mountain valley in northern Italy. That is no coincidence. Most of the first Italian ice makers in Germany came from there and from the neighbouring Cadore area.
+
+Work in the valleys had become scarce in the 19th century, so people went abroad to earn money. Many sold roasted chestnuts and later ice cream, and returned home for the winter. In the 1950s the business in Germany began to boom. Many parlours were named after places back home, so you still see signs like {Dolomiti}, {Cortina} or {Venezia}. Some still close for part of the winter.
+
+## How to order
+At the counter you need three pieces of information: how many scoops, which flavours, cone or cup.
+
+- {Zwei Kugeln, bitte: Schokolade und Zitrone.}
+- {In der Waffel oder im Becher? – In der Waffel, bitte.}
+- {Mit Sahne? – Nein, danke, ohne Sahne.}
+- {Was kostet eine Kugel?}
+
+If you sit down, you order from the menu, as in a [restaurant](tag:01-19): {Ich hätte gern ein Spaghettieis.}
+
+> {Das Eis} means both ice cream and frozen water. In the sense of ice cream it has no special plural: {ein Eis, zwei Eis}.
+
+## Small words for the summer
+{Die Eisdiele} is the everyday name for the shop, {das Eiscafé} usually has tables. {Der Eisbecher} is a sundae in a glass. For fruit flavours, use our list of [fruit and vegetables](tag:06-15).
+
+quiz: You want to walk along the river with your ice cream and eat everything, with nothing left to throw away. What do you say?
+- [ ] {Zwei Kugeln im Becher, bitte.}
+- [x] {Zwei Kugeln in der Waffel, bitte.}
+- [ ] {Einen großen Eisbecher am Tisch, bitte.}
+! You can eat {die Waffel}. {Der Becher} is a cup, and {ein Eisbecher am Tisch} means that you sit down.
+=== de
+titel: Spaghettieis und die italienischen Eisdielen
+seo: Spaghettieis: Geschichte aus Mannheim
+meta: Es sieht aus wie Nudeln, aber es ist kalt und süß. Lies die Geschichte vom Spaghettieis und lerne, wie du in der Eisdiele zwei Kugeln bestellst.
+alt: Eine Kellnerin trägt Getränke über die Terrasse eines Cafés, Gäste sitzen an Tischen
+---
+Auf dem Teller liegen Spaghetti mit Tomatensoße und Käse. Aber alles ist kalt und süß. Die Nudeln sind Vanilleeis, die Soße ist aus Erdbeeren und der Käse ist weiße Schokolade. Das ist ein Spaghettieis.
+
+## Eine Idee aus Mannheim
+Im Jahr 1969 war Dario Fontanella 17 Jahre alt. Sein Vater hatte eine Eisdiele in Mannheim. Dario wollte aus Eis eine italienische Fahne machen. Er drückte das Eis durch eine Presse für Spätzle. Das Ergebnis war keine Fahne. Es sah aus wie Nudeln. So hatte er die Idee.
+
+Fontanella erzählt: Am Anfang haben manche Kinder geweint. Sie wollten Eis und keine Nudeln. Ein Patent gibt es nicht, und auch andere sagen, dass die Idee von ihnen ist. Aber meistens nennt man Fontanella.
+
+## Aus den Bergen nach Deutschland
+Die Familie Fontanella kam aus dem Val di Zoldo. Das ist ein Tal in den Dolomiten, im Norden von Italien. Von dort und aus dem Cadore kamen die meisten der ersten italienischen Eismacher in Deutschland. In den Tälern gab es wenig Arbeit. Im Winter fuhren viele wieder nach Hause. Seit den 1950er-Jahren wurden die Eisdielen in Deutschland sehr beliebt. Viele heißen „Dolomiti“, „Cortina“ oder „Venezia“.
+
+## So bestellst du
+- Zwei Kugeln, bitte: Schokolade und Zitrone.
+- In der Waffel oder im Becher? – In der Waffel, bitte.
+- Mit Sahne? – Nein, danke, ohne Sahne.
+- Was kostet eine Kugel?
+
+Du sitzt am Tisch? Dann bestellst du wie im [Restaurant](tag:01-19): Ich hätte gern ein Spaghettieis. Namen für Fruchtsorten findest du in der Liste mit [Obst und Gemüse](tag:06-15).
+
+> Man sagt: ein Eis, zwei Eis. Das Wort hat keinen besonderen Plural.
+
+quiz: Du möchtest am Fluss spazieren gehen und alles essen. Du willst nichts wegwerfen. Was bestellst du?
+- [ ] Zwei Kugeln im Becher, bitte.
+- [x] Zwei Kugeln in der Waffel, bitte.
+- [ ] Einen großen Eisbecher am Tisch, bitte.
+! Die Waffel kannst du essen, den Becher nicht. Bei einem Eisbecher am Tisch bleibst du sitzen.
+=== ar
+titel: حكاية Spaghettieis ومحلات المثلجات الإيطالية في ألمانيا
+seo: Spaghettieis: مثلجات ألمانية على شكل معكرونة
+meta: طبق يشبه المعكرونة لكنه بارد وحلو. اقرأ كيف وُلد Spaghettieis في مانهايم عام 1969، ومن أين جاء صانعو المثلجات الإيطاليون، وكيف تطلب بالألمانية.
+alt: نادلة تحمل مشروبات في شرفة مقهى يجلس فيها الضيوف
+---
+يصل إليك طبق معكرونة بصلصة الطماطم والجبن، فتكتشف أنه بارد وحلو. المعكرونة مثلجات بالفانيلا، والصلصة من الفراولة، والجبن شوكولاتة بيضاء. هذا هو {das Spaghettieis}، وستجده في عدد كبير من محلات المثلجات في ألمانيا. والطريف أنه لم يولد في إيطاليا.
+
+## مانهايم، ربيع 1969
+كان داريو فونتانيلا في السابعة عشرة، يعمل في محل والده في مدينة مانهايم. أراد أن يصنع علم إيطاليا من مثلجات الفستق والليمون والفراولة، فضغطها في أداة تُصنع بها {Spätzle}، وهي عجينة مسلوقة معروفة في جنوب ألمانيا. لم يظهر العلم، بل خيوط تشبه المعكرونة، ومنها جاءت الفكرة.
+
+يروي فونتانيلا أن ذلك كان في 6 أبريل 1969، وأن بعض الأطفال بكوا في البداية لأنهم أرادوا مثلجات لا معكرونة. لم يسجل براءة اختراع، وهناك من نسب الفكرة إلى نفسه أيضًا، لكن اسمه هو الأكثر ذكرًا. أما القشدة المخفوقة فمخبأة تحت «المعكرونة» كي لا تفسد الشكل.
+
+## من واديين في جبال الدولوميت
+تنحدر العائلة من وادي زولدو {Val di Zoldo} في شمال إيطاليا. ومن هذا الوادي ومن منطقة كادوري المجاورة جاء معظم صانعي المثلجات الإيطاليين الأوائل في ألمانيا. قلّ العمل في الجبال في القرن التاسع عشر، فسافر الناس طلبًا للرزق، وباعوا الكستناء المشوية ثم المثلجات، وكان كثير منهم يعودون إلى بيوتهم في الشتاء. ومنذ خمسينيات القرن العشرين ازدهرت هذه المحلات. لذلك تقرأ على واجهاتها أسماء مثل {Dolomiti} و{Cortina} و{Venezia}.
+
+## كيف تطلب؟
+حدّد ثلاثة أشياء: عدد الكرات، والنكهة، وهل تريدها في البسكويت أم في الكوب.
+
+- {Zwei Kugeln, bitte: Schokolade und Zitrone.} كرتان من فضلك: شوكولاتة وليمون.
+- {In der Waffel oder im Becher?} في البسكويت أم في الكوب؟
+- {Mit Sahne? – Nein, danke, ohne Sahne.} مع القشدة؟ لا شكرًا، بدونها.
+- {Was kostet eine Kugel?} كم سعر الكرة الواحدة؟
+
+وإذا جلست إلى الطاولة فاطلب كما تفعل في [المطعم](tag:01-19): {Ich hätte gern ein Spaghettieis.} ولأسماء نكهات الفواكه راجع قائمة [الفواكه والخضار](tag:06-15).
+
+> كلمة {das Eis} تعني المثلجات والجليد معًا، ولا تتغير عند العدّ: {ein Eis, zwei Eis}.
+
+quiz: تريد أن تتمشى على ضفة النهر وتأكل كل شيء فلا يبقى ما ترميه. ماذا تقول؟
+- [ ] {Zwei Kugeln im Becher, bitte.}
+- [x] {Zwei Kugeln in der Waffel, bitte.}
+- [ ] {Einen großen Eisbecher am Tisch, bitte.}
+! {die Waffel} بسكويت يؤكل، و{der Becher} كوب لا يؤكل. أما {ein Eisbecher am Tisch} فيعني أنك ستجلس.

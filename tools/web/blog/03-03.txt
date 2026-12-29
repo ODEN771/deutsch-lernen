@@ -1,0 +1,161 @@
+tag: 03-03
+stufe: A1
+slug_de: w-fragen-deutsche-fragewoerter
+links: grammar, a1, exercises
+siehe: 01-25, 01-11, 01-07
+vokabeln:
+- die Frage, -n | question | السؤال
+- die Antwort, -en | answer | الجواب
+- fragen, fragt, hat gefragt | to ask | يسأل
+- das Fragewort, ¨-er | question word | أداة الاستفهام
+- der Fluss, ¨-e | river | النهر
+- die Brücke, -n | bridge | الجسر
+- warum | why | لماذا
+=== en
+titel: German question words: wer, wie, was and more
+seo: German question words: wer, was, wo, wie and more
+meta: Wer means who and wo means where. Learn the German W-questions with a clear table, wo, woher and wohin side by side, and simple word order.
+alt: Travellers ask a man for the way, and he points across a river
+---
+{Wer} looks like "where" but means "who". {Wo} looks like "who" but means "where". Get these two straight and the rest of the German question words are quite friendly.
+
+## The basic set
+Almost all of them begin with W, so German calls these questions {W-Fragen}.
+
+| German | English | Example |
+| {wer?} | who | {Wer ist das?} |
+| {was?} | what | {Was machst du?} |
+| {wo?} | where | {Wo ist die Brücke?} |
+| {wann?} | when | {Wann kommt der Bus?} |
+| {wie?} | how | {Wie geht es dir?} |
+| {warum?} | why | {Warum lernst du Deutsch?} |
+
+{Wie} also appears where English uses "what": {Wie heißt du?} (What is your name?), {Wie ist Ihre Adresse?} (What is your address?).
+
+## Three questions about place
+Two travellers stand at a river and ask a man for help. German gives them three different words for "where":
+
+- {Wo ist das Hotel?} Where is the hotel? This asks for a position.
+- {Wohin fahren Sie?} Where are you going? This asks for a direction.
+- {Woher kommen Sie?} Where do you come from? This asks for an origin.
+
+The answers follow the same logic: {in Köln}, {nach Köln}, {aus Köln}. For the full conversation in the street, see [how to ask for directions](tag:01-25).
+
+## How much, how many, how long
+{Wie} combines with other words, just like "how":
+
+- {Wie viel kostet das?} How much is that?
+- {Wie viele Kinder haben Sie?} How many children do you have?
+- {Wie lange dauert der Film?} How long is the film?
+- {Wie alt ist dein Sohn?} How old is your son?
+
+{Welcher}, {welche} and {welches} mean "which" and follow the gender of the noun: {der Bus, welcher Bus?} {die Linie, welche Linie?} {das Buch, welches Buch?}
+
+## Where does the verb go?
+The question word comes first and the verb comes second. There is no "do" or "does".
+
+**{Wo wohnst du?}** Where do you live?
+
+If the answer is yes or no, there is no question word at all. The verb opens the sentence: {Wohnst du in Berlin?} The same rule of position two is behind [normal German sentences](tag:01-11).
+
+> {Wer} changes with the case. You ask {Wen besuchst du?} (accusative) and {Wem hilfst du?} (dative). At the start, {wer} is enough.
+
+quiz: You want to know what country someone comes from. What do you ask?
+- [ ] {Wo kommst du?}
+- [ ] {Wohin kommst du?}
+- [x] {Woher kommst du?}
+! {Woher} asks for the origin, and the answer starts with {aus}: {Ich komme aus Syrien.} {Wo} asks for a position and {wohin} for a direction.
+=== de
+titel: W-Fragen: wer, wie, was, wo und mehr
+seo: W-Fragen auf Deutsch: Fragewörter für A1
+meta: Wer, was, wo, wann, wie und warum: Hier lernst du die deutschen Fragewörter mit einfachen Beispielen und den Unterschied zwischen wo, woher und wohin.
+alt: Reisende fragen einen Mann nach dem Weg, er zeigt über einen Fluss
+---
+Wo ist die Brücke? Wie weit ist es? Wer kann uns helfen? Auf einer Reise brauchst du viele Fragen. Die meisten Fragewörter beginnen mit W. Deshalb heißen diese Fragen W-Fragen.
+
+## Die wichtigsten Fragewörter
+
+| Frage | Antwort |
+| Wer ist das? | Das ist Lena. |
+| Was machst du? | Ich lerne. |
+| Wo wohnst du? | In Köln. |
+| Wann kommt der Bus? | Um acht Uhr. |
+| Wie heißt du? | Ich heiße Omar. |
+| Warum lernst du Deutsch? | Meine Freunde sprechen Deutsch. |
+
+## Wo, wohin und woher
+- Wo bist du? Ich bin in Köln.
+- Wohin fährst du? Ich fahre nach Köln.
+- Woher kommst du? Ich komme aus Köln.
+
+Wo fragt nach dem Ort. Wohin fragt nach dem Ziel. Woher fragt nach der Herkunft.
+
+## Fragen mit wie
+- Wie viel kostet das?
+- Wie viele Kinder haben Sie?
+- Wie lange dauert der Film?
+- Wie alt ist dein Sohn?
+
+Auch „welcher, welche, welches“ sind Fragewörter: Welcher Bus fährt zum Bahnhof? Welche Linie ist das? Welches Buch liest du?
+
+## Wo steht das Verb?
+Das Fragewort steht auf Position 1. Das Verb steht auf Position 2: Wo wohnst du?
+
+Ist die Antwort ja oder nein? Dann brauchst du kein Fragewort. Das Verb steht am Anfang: Wohnst du in Berlin? Mehr dazu steht im Artikel [Das Verb auf Position zwei](tag:01-11).
+
+> Frag heute drei Personen etwas. Beginne jede Frage mit einem anderen Fragewort.
+
+Du suchst einen Ort in der Stadt? Dann hilft dir der Artikel [Nach dem Weg fragen](tag:01-25).
+
+quiz: Du möchtest wissen: Aus welchem Land kommt eine Person? Was fragst du?
+- [ ] Wo kommst du?
+- [ ] Wohin kommst du?
+- [x] Woher kommst du?
+! Woher fragt nach der Herkunft. Die Antwort beginnt mit aus: Ich komme aus Syrien.
+=== ar
+titel: أدوات الاستفهام بالألمانية: wer و wie و was وغيرها
+seo: أدوات الاستفهام بالألمانية W-Fragen مع أمثلة
+meta: من، ماذا، أين، متى، كيف، لماذا: تعلّم أدوات الاستفهام بالألمانية مع أمثلة بسيطة، والفرق بين wo و wohin و woher، وكيف تسأل من دون «هل».
+alt: مسافرون يسألون رجلًا عن الطريق، وهو يشير إلى الضفة الأخرى من النهر
+---
+كلمة «هل» لا مقابل لها في الألمانية. فإن كان الجواب نعم أو لا، يكفي أن تضع الفعل في أول الجملة: {Wohnst du in Berlin?} هل تسكن في برلين؟ أما بقية الأسئلة فتبدأ بأداة استفهام، ومعظمها يبدأ بحرف W، ولذلك تسمى {W-Fragen}.
+
+## الأدوات الأساسية
+
+| بالألمانية | بالعربية | مثال |
+| {wer?} | مَن؟ | {Wer ist das?} |
+| {was?} | ما؟ ماذا؟ | {Was machst du?} |
+| {wo?} | أين؟ | {Wo ist die Brücke?} |
+| {wann?} | متى؟ | {Wann kommt der Bus?} |
+| {wie?} | كيف؟ | {Wie geht es dir?} |
+| {warum?} | لماذا؟ | {Warum lernst du Deutsch?} |
+
+انتبه إن كنت تعرف الإنجليزية: {wer} تشبه where لكنها تعني «مَن»، و{wo} تشبه who لكنها تعني «أين». ولا تترجم «ما اسمك؟» حرفيًا، فالألمانية تسأل بـ «كيف»: {Wie heißt du?}
+
+## أين، إلى أين، من أين
+هنا تتفق اللغتان، فالعربية تفرّق بين الثلاثة أيضًا:
+
+- {Wo ist das Hotel?} أين الفندق؟ والجواب مثلًا: {in Köln}
+- {Wohin fahren Sie?} إلى أين تذهب؟ والجواب: {nach Köln}
+- {Woher kommen Sie?} من أين أنت؟ والجواب: {aus Köln}
+
+والفرق أن الألمانية تجمع المعنى في كلمة واحدة بدل حرف جر و«أين». وستجد حوارًا كاملًا في مقال [السؤال عن الطريق](tag:01-25).
+
+## أسئلة تبدأ بـ wie
+- {Wie viel kostet das?} بكم هذا؟
+- {Wie viele Kinder haben Sie?} كم طفلًا لديك؟
+- {Wie lange dauert der Film?} كم مدة الفيلم؟
+- {Wie alt ist dein Sohn?} كم عمر ابنك؟
+
+أما «أي» فلها ثلاث صيغ تتبع جنس الاسم: {welcher Bus} و{welche Linie} و{welches Buch}.
+
+## موقع الفعل
+الأداة أولًا ثم الفعل مباشرة ثم الفاعل: {Wo wohnst du?} والقاعدة نفسها، أي الفعل في الموقع الثاني، تحكم [ترتيب الجملة الألمانية](tag:01-11) كلها.
+
+> تتغير {wer} بحسب الحالة: {Wen besuchst du?} من تزور؟ و{Wem hilfst du?} من تساعد؟ في البداية تكفيك {wer}.
+
+quiz: تريد أن تعرف من أي بلد جاء شخص ما. ماذا تسأل؟
+- [ ] {Wo kommst du?}
+- [ ] {Wohin kommst du?}
+- [x] {Woher kommst du?}
+! {Woher} تعني «من أين»، ويبدأ الجواب بـ {aus}: {Ich komme aus Syrien.} أما {wo} فللمكان و{wohin} للاتجاه.

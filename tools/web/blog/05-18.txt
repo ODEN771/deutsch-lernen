@@ -1,0 +1,149 @@
+tag: 05-18
+stufe: A2
+slug_de: tipps-fuer-den-tag-der-deutschpruefung
+links: exams, goethe, telc, oesd
+siehe: 03-11, 04-25, 03-30
+vokabeln:
+- die Prüfung, -en | exam | امتحان
+- der Ausweis, -e | identity card | بطاقة هوية
+- gültig | valid | ساري المفعول
+- die Aufsicht, -en | supervision; person who supervises the exam | المراقبة؛ المراقب
+- der Antwortbogen, ¨- | answer sheet | ورقة الإجابات
+- ausschalten, schaltet aus, hat ausgeschaltet | to switch off | يطفئ (جهازًا)
+- unterschreiben, unterschreibt, hat unterschrieben | to sign | يوقّع
+- aufgeregt | nervous, excited | متوتر
+=== en
+titel: What to do on the day of your German exam
+seo: German exam day tips: before, during and after
+meta: A calm plan for your German exam day: ID, phone, time and the instructions you will hear, what to do if something goes wrong and how to finish well.
+alt: A man shows his ID card at the registration desk of an exam
+---
+You cannot learn much new German on the morning of an exam, but you can avoid losing time and nerves. The invitation from your exam centre is the most important text of the day. Read it once more the evening before: rules differ, for example about pens.
+
+## Before you leave home
+- **ID:** Take the original of a valid official document with a photo. Ask in advance if you are not sure which document your centre accepts.
+- **Invitation:** Take it with you on paper, and check the address and the room.
+- **Time:** Plan your route so that one missed train is not a problem.
+
+If you like, read a familiar text aloud for five minutes to warm up your voice.
+
+## Phones and watches
+Switch your phone off, not to silent, and hand it in or put it away as you are told. At the Goethe-Institut, phones and smartwatches are not allowed in the preparation room or the exam room, and neither are dictionaries (rules as of 2026). Anyone who has one there can be excluded. Other providers have their own lists.
+
+## What the supervisor says
+
+| You hear | You do |
+| {Schreiben Sie Ihren Namen auf den Antwortbogen.} | write your name on the answer sheet |
+| {Bitte unterschreiben Sie hier.} | sign here |
+| {Sie haben noch fünf Minuten.} | copy your last answers now |
+| {Bitte legen Sie die Stifte hin.} | stop writing |
+
+You may ask about the procedure, not about the content: {Entschuldigung, wohin schreibe ich die Antworten?} Or: {Darf ich bitte zur Toilette gehen?}
+
+## During the exam
+Read each task first, even if you know the format. In the listening part, read the questions in advance but mark an answer only after you have heard the text. If one question is too hard, leave it and go on. Then come back and choose an answer. Keep time for the answer sheet.
+
+In the speaking part you can ask for a repetition: {Können Sie das bitte wiederholen?} One mistake does not decide the exam, so finish your sentence and go on.
+
+> If you feel nervous, breathe out slowly and look only at the next task, not at the whole paper.
+
+## If something goes wrong
+Are you late? Call the centre at once. Are you ill? Contact it straight away and ask whether you need a medical certificate, {ein ärztliches Attest}. If the audio is hard to hear, say so immediately, not after the exam.
+
+Afterwards, ask when and how you get the result. The formats are on our pages for [Goethe](page:goethe), [telc](page:telc) and [ÖSD](page:oesd). If your exam is still weeks away, start with [the A1 study plan](tag:03-11).
+
+quiz: The supervisor says: {Bitte schalten Sie Ihre Handys aus und legen Sie Ihre Taschen nach vorne.} What do you do?
+- [ ] Put the phone on silent and keep the bag under the table.
+- [x] Switch the phone off and put the bag at the front.
+- [ ] Leave the room with your phone and your bag.
+! {Ausschalten} means to switch off completely. {Nach vorne} means to the front of the room.
+=== de
+titel: Der Tag der Deutschprüfung: ein ruhiger Plan
+seo: Prüfungstag Deutsch: Tipps vor und in der Prüfung
+meta: Ausweis, Handy, Zeit und wichtige Sätze: Dieser Plan hilft dir am Tag deiner Deutschprüfung, auch wenn du krank bist oder der Zug nicht kommt.
+alt: Ein Mann zeigt bei der Anmeldung zur Prüfung seinen Ausweis
+---
+Am Morgen vor der Prüfung lernst du nicht mehr viel. Aber du kannst Stress vermeiden. Lies am Abend vorher noch einmal die Einladung von deinem Prüfungszentrum. Die Regeln sind nicht überall gleich.
+
+## Bevor du losgehst
+- **Ausweis:** Nimm das Original mit. Der Ausweis muss gültig sein und ein Foto haben.
+- **Einladung:** Nimm sie auf Papier mit. Prüf die Adresse und den Raum.
+- **Stifte:** Lies, welche Stifte erlaubt sind.
+- **Zeit:** Fahr früh los. Dann ist ein verpasster Zug kein Problem.
+
+## Handy und Uhr
+Schalte dein Handy ganz aus und gib es ab, wenn man es dir sagt. Beim Goethe-Institut sind Handys, Smartwatches und Wörterbücher im Prüfungsraum verboten, auch im Vorbereitungsraum (Stand 2026). Wer so etwas dabeihat, kann von der Prüfung ausgeschlossen werden. Bei anderen Prüfungen gibt es eigene Regeln.
+
+## Das sagt die Aufsicht
+
+| Satz | Das machst du |
+| Schreiben Sie Ihren Namen auf den Antwortbogen. | Du schreibst deinen Namen auf das Blatt. |
+| Bitte unterschreiben Sie hier. | Du schreibst deine Unterschrift. |
+| Sie haben noch fünf Minuten. | Du überträgst jetzt die letzten Antworten. |
+| Bitte legen Sie die Stifte hin. | Du hörst auf zu schreiben. |
+
+Du darfst auch fragen: „Entschuldigung, wohin schreibe ich die Antworten?“ Oder: „Darf ich bitte zur Toilette gehen?“
+
+## In der Prüfung
+Lies jede Aufgabe genau. Beim Hören liest du zuerst die Fragen. Kreuz die Antwort aber erst an, wenn du den Text gehört hast. Ist eine Frage zu schwer? Dann mach weiter und komm später zurück.
+
+Beim Sprechen kannst du sagen: „Können Sie das bitte wiederholen?“ Du hast einen Fehler gemacht? Sprich ruhig weiter.
+
+> Bist du aufgeregt? Atme langsam aus und schau nur auf die nächste Aufgabe.
+
+## Wenn es ein Problem gibt
+Du kommst zu spät oder bist krank? Ruf sofort im Prüfungszentrum an. Frag, ob du ein ärztliches Attest brauchst. Hörst du den Text schlecht? Sag es sofort und nicht erst nach der Prüfung.
+
+Alle Teile der Prüfungen findest du auf den Seiten zu [Goethe](page:goethe), [telc](page:telc) und [ÖSD](page:oesd). Hast du noch ein paar Wochen Zeit? Dann hilft dir der [Plan für die A1-Prüfung](tag:03-11).
+
+quiz: Die Aufsicht sagt: „Bitte schalten Sie Ihre Handys aus und legen Sie Ihre Taschen nach vorne.“ Was machst du?
+- [ ] Ich stelle das Handy leise und behalte die Tasche am Tisch.
+- [x] Ich mache das Handy ganz aus und bringe die Tasche nach vorne.
+- [ ] Ich gehe mit dem Handy und der Tasche aus dem Raum.
+! „Ausschalten“ heißt: Das Handy ist ganz aus. „Leise stellen“ ist nicht genug.
+=== ar
+titel: يوم امتحان الألمانية: خطة هادئة من الصباح إلى النهاية
+seo: نصائح ليوم امتحان اللغة الألمانية خطوة بخطوة
+meta: ماذا تحضر معك إلى امتحان الألمانية، وماذا يقول المراقب، وكيف تستعمل وقتك، وماذا تفعل إذا تأخرت أو مرضت؟ خطة هادئة ليوم الامتحان.
+alt: رجل يُظهر بطاقة هويته عند مكتب التسجيل للامتحان
+---
+لن تتعلم الكثير في صباح الامتحان، لكنك تستطيع أن توفّر على نفسك التوتر وضياع الوقت. أهم نص في هذا اليوم هو الدعوة التي أرسلها مركز الامتحان. اقرأها مرة أخرى في المساء السابق، لأن التعليمات تختلف من مركز إلى آخر.
+
+## قبل أن تخرج من البيت
+- **الهوية:** خذ الأصل لا الصورة، وثيقة رسمية سارية عليها صورتك. وإن شككت في نوع الوثيقة فاسأل المركز قبل أيام.
+- **الدعوة:** خذها مطبوعة، وتأكد من العنوان ورقم القاعة.
+- **الأقلام:** اقرأ أي أنواع مسموحة.
+- **الوقت:** خطط لطريقك بحيث لا يضرّك أن يفوتك قطار واحد.
+
+وإذا أردت فاقرأ نصًا ألمانيًا تعرفه بصوت عالٍ خمس دقائق، حتى يعتاد لسانك اللغة.
+
+## الهاتف والساعة
+أطفئ هاتفك تمامًا، ولا تكتفِ بالوضع الصامت. في امتحانات معهد غوته يُمنع إدخال الهاتف والساعة الذكية والقاموس إلى قاعة الامتحان وقاعة التحضير (حتى عام 2026)، ومن وُجد معه شيء منها قد يُستبعد من الامتحان. وللجهات الأخرى قوائمها الخاصة.
+
+## جمل المراقب
+
+| تسمع | ماذا تفعل |
+| {Schreiben Sie Ihren Namen auf den Antwortbogen.} | تكتب اسمك على ورقة الإجابات |
+| {Bitte unterschreiben Sie hier.} | توقّع هنا |
+| {Sie haben noch fünf Minuten.} | تنقل إجاباتك الأخيرة الآن |
+| {Bitte legen Sie die Stifte hin.} | تتوقف عن الكتابة |
+
+يمكنك أن تسأل عن سير الامتحان لا عن مضمون الأسئلة: {Entschuldigung, wohin schreibe ich die Antworten?} أي: أين أكتب الإجابات؟
+
+## أثناء الامتحان
+اقرأ كل مهمة حتى لو كنت تعرف شكلها. في الاستماع اقرأ الأسئلة أولًا، ولا تضع العلامة إلا بعد أن تسمع النص. وإذا صعب عليك سؤال فاتركه وتابع، ثم عد إليه واختر إجابة. واحتفظ بالدقائق الأخيرة لورقة الإجابات. وتذكّر أن الكتابة هنا من اليسار إلى اليمين، فراجع أن العلامة في الخانة التي تقصدها.
+
+وفي المحادثة يحق لك أن تقول: {Können Sie das bitte wiederholen?} وإذا أخطأت فأكمل جملتك بهدوء، فخطأ واحد لا يحسم الامتحان.
+
+> إذا توترت فأخرج نفسك ببطء، وانظر إلى المهمة التالية وحدها.
+
+## إذا حدث طارئ
+إذا تأخرت فاتصل بالمركز فورًا. وإذا مرضت فأخبره حالًا واسأل هل تحتاج إلى تقرير طبي {ein ärztliches Attest}. وإذا كان الصوت غير واضح فقل ذلك في اللحظة نفسها، لا بعد انتهاء الامتحان.
+
+تجد أجزاء الامتحانات في صفحات [غوته](page:goethe) و[telc](page:telc) و[ÖSD](page:oesd). وإن بقيت أمامك أسابيع فابدأ بـ[خطة التحضير لامتحان A1](tag:03-11).
+
+quiz: يقول المراقب: {Bitte schalten Sie Ihre Handys aus und legen Sie Ihre Taschen nach vorne.} ماذا تفعل؟
+- [ ] أضع الهاتف على الصامت وأبقي الحقيبة تحت الطاولة.
+- [x] أطفئ الهاتف وأضع الحقيبة في مقدمة القاعة.
+- [ ] أخرج من القاعة مع الهاتف والحقيبة.
+! {Ausschalten} تعني الإطفاء التام، و{nach vorne} تعني إلى الأمام، أي مقدمة القاعة.

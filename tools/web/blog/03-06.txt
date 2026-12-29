@@ -1,0 +1,182 @@
+tag: 03-06
+stufe: A1
+slug_de: ueber-die-familie-sprechen
+links: speaking, a1, beginners
+siehe: 01-26, 01-07, 03-29
+vokabeln:
+- das Foto, -s | photo | الصورة
+- verheiratet | married | متزوج
+- ledig | single, unmarried | أعزب
+- der Beruf, -e | profession, job | المهنة
+- jung | young | صغير السن، شاب
+- zusammen | together | معًا
+- sein, seine | his | ـه (ضمير الملكية للمذكر)
+- ihr, ihre | her, their | ـها، ـهم (ضمير الملكية)
+=== en
+titel: How to talk about your family in German
+seo: Talk about your family in German: easy sentences
+meta: Show a family photo and say who is who in German: das ist and das sind, mein and meine, sein and ihr, a model dialogue and friendly questions.
+alt: A man shows friends a family photo on his phone
+---
+You take out your phone, find a photo and say: {Das ist meine Familie.} The conversation has started. You now need three things: a way to point at people, the right word for "my", and a few questions to ask back.
+
+## Point at one person or several
+Use {das ist} for one person and {das sind} for two or more.
+
+- {Das ist mein Vater.} This is my father.
+- {Das sind meine Eltern.} These are my parents.
+
+{Das} does not change here, even for women or for a group. If you still need the names for relatives, start with the [German family words](tag:01-26).
+
+## Mein or meine? Sein or ihr?
+The ending follows the person you are talking about, not you.
+
+| Owner | {Bruder} (m.) | {Schwester} (f.) | {Eltern} (pl.) |
+| my | {mein Bruder} | {meine Schwester} | {meine Eltern} |
+| your | {dein Bruder} | {deine Schwester} | {deine Eltern} |
+| his | {sein Bruder} | {seine Schwester} | {seine Eltern} |
+| her | {ihr Bruder} | {ihre Schwester} | {ihre Eltern} |
+
+So look twice: the owner chooses the word ({sein} or {ihr}), and the relative chooses the ending (nothing or {-e}). Omar's sister is {seine Schwester}. Lena's brother is {ihr Bruder}.
+
+## A photo and four friends
+A: {Wer ist das?}
+
+B: {Das ist meine Schwester. Sie heißt Salma.}
+
+A: {Und der Mann hier? Ist das ihr Mann?}
+
+B: {Nein, das ist mein Bruder. Er ist 25 und studiert in Bonn.}
+
+A: {Wohnen deine Eltern auch in Deutschland?}
+
+B: {Nein, sie wohnen in Tunis. Wir telefonieren jeden Sonntag.}
+
+Every answer gives a little more than was asked: a name, an age, a place. That makes it easy for the others to continue.
+
+## Good questions, and a way out
+- {Hast du Geschwister?} Do you have brothers or sisters?
+- {Wie alt sind deine Kinder?} How old are your children?
+- {Was macht dein Bruder beruflich?} What does your brother do for a living?
+
+With people you address as {Sie}, "your" becomes {Ihr} with a capital letter: {Wie heißt Ihre Tochter?}
+
+> Family is not an easy topic for everyone. You can say {Darüber spreche ich nicht so gern}. If someone tells you sad news, {Das tut mir leid} is the right answer.
+
+Now choose a real photo and speak for one minute. Begin with yourself, as in [introducing yourself](tag:01-07), then go from person to person.
+
+quiz: You show a photo of Omar and his sister. What do you say?
+- [ ] {Das ist Omar und das ist sein Schwester.}
+- [x] {Das ist Omar und das ist seine Schwester.}
+- [ ] {Das ist Omar und das sind seine Schwester.}
+! Omar is the owner, so the word is {sein-}. {Schwester} is feminine and adds {-e}. For one person you say {das ist}.
+=== de
+titel: Über die Familie sprechen: einfache Sätze
+seo: Meine Familie auf Deutsch vorstellen: Sätze für A1
+meta: Du zeigst ein Familienfoto und sprichst Deutsch: Das ist mein Bruder, das sind meine Eltern. Mit Tabelle, Dialog und Fragen für das Niveau A1.
+alt: Ein Mann zeigt Freunden ein Familienfoto auf seinem Handy
+---
+Hast du ein Familienfoto auf dem Handy? Dann hast du schon ein Thema. Zeig das Foto und sag: Das ist meine Familie.
+
+## Das ist oder das sind?
+Eine Person: Das ist mein Vater.
+
+Zwei oder mehr Personen: Das sind meine Eltern.
+
+## Mein, dein, sein, ihr
+
+| | Bruder | Schwester | Eltern |
+| ich | mein Bruder | meine Schwester | meine Eltern |
+| du | dein Bruder | deine Schwester | deine Eltern |
+| er | sein Bruder | seine Schwester | seine Eltern |
+| sie | ihr Bruder | ihre Schwester | ihre Eltern |
+
+Omar hat eine Schwester. Das ist seine Schwester. Lena hat einen Bruder. Das ist ihr Bruder.
+
+## Ein Gespräch über ein Foto
+A: Wer ist das?
+
+B: Das ist meine Schwester. Sie heißt Salma.
+
+A: Und der Mann hier? Ist das ihr Mann?
+
+B: Nein, das ist mein Bruder. Er ist 25 und studiert in Bonn.
+
+A: Wohnen deine Eltern auch in Deutschland?
+
+B: Nein, sie wohnen in Tunis. Wir telefonieren jeden Sonntag.
+
+## Fragen an andere
+- Hast du Geschwister?
+- Wie alt sind deine Kinder?
+- Was macht dein Bruder beruflich?
+- Wie heißt Ihre Tochter? (So fragst du mit „Sie“.)
+
+> Möchtest du nicht über die Familie sprechen? Dann sag: Darüber spreche ich nicht so gern.
+
+Jetzt du: Nimm ein Foto und sprich eine Minute. Fehlen dir Wörter? Hier findest du [Wörter für die Familie](tag:01-26). Und so kannst du [dich vorstellen](tag:01-07).
+
+quiz: Auf dem Foto sind Omar und seine Schwester. Was sagst du?
+- [ ] Das ist Omar und das ist sein Schwester.
+- [x] Das ist Omar und das ist seine Schwester.
+- [ ] Das ist Omar und das sind seine Schwester.
+! „Schwester“ ist feminin, deshalb heißt es seine. Es ist nur eine Person, deshalb sagst du „das ist“.
+=== ar
+titel: كيف تتحدث عن عائلتك بالألمانية؟
+seo: التحدث عن العائلة بالألمانية: جمل وحوار للمبتدئين
+meta: اعرض صورة عائلتك وقل من فيها بالألمانية: الفرق بين das ist و das sind، وضمائر الملكية mein و sein و ihr، مع حوار قصير وأسئلة لطيفة للمبتدئين.
+alt: رجل يعرض على أصدقائه صورة عائلية في هاتفه
+---
+في العربية تكفي ياء صغيرة: أخي، أختي، والداي. أما في الألمانية فالملكية كلمة مستقلة تأتي قبل الاسم وتتغير نهايتها معه: {mein Bruder} لكن {meine Schwester}. إن أتقنت هذه النقطة، استطعت أن تعرض صورة عائلتك وتتحدث عنها بثقة.
+
+## شخص واحد أم أكثر؟
+للشخص الواحد قل {das ist}، ولشخصين فأكثر {das sind}:
+
+- {Das ist mein Vater.} هذا أبي.
+- {Das ist meine Mutter.} هذه أمي.
+- {Das sind meine Eltern.} هذان والداي.
+
+لاحظ أن {das} تقابل «هذا» و«هذه» و«هؤلاء» معًا ولا تتغير.
+
+## سؤالان لاختيار الضمير
+اسأل أولًا: من صاحب العلاقة؟ ثم اسأل: ما جنس القريب؟
+
+| | {Bruder} مذكر | {Schwester} مؤنث | {Eltern} جمع |
+| ـي | {mein Bruder} | {meine Schwester} | {meine Eltern} |
+| ـك | {dein Bruder} | {deine Schwester} | {deine Eltern} |
+| ـه | {sein Bruder} | {seine Schwester} | {seine Eltern} |
+| ـها | {ihr Bruder} | {ihre Schwester} | {ihre Eltern} |
+
+الخطوة الأولى تعرفها من العربية: «أخته» إن كان الحديث عن عمر، و«أخوها» إن كان عن لينا. والجديد هو الخطوة الثانية، أي إضافة {-e} مع المؤنث والجمع: {seine Schwester} أخته، {ihr Bruder} أخوها.
+
+## حوار حول صورة
+A: {Wer ist das?}
+
+B: {Das ist meine Schwester. Sie heißt Salma.}
+
+A: {Und der Mann hier? Ist das ihr Mann?}
+
+B: {Nein, das ist mein Bruder. Er ist 25 und studiert in Bonn.}
+
+A: {Wohnen deine Eltern auch in Deutschland?}
+
+B: {Nein, sie wohnen in Tunis. Wir telefonieren jeden Sonntag.}
+
+في كل جواب معلومة إضافية: اسم أو عمر أو مدينة. وهذا ما يجعل الحديث يستمر.
+
+## أسئلة تطرحها أنت
+- {Hast du Geschwister?} هل لديك إخوة أو أخوات؟
+- {Wie alt sind deine Kinder?} كم عمر أطفالك؟
+- {Was macht dein Bruder beruflich?} ما مهنة أخيك؟
+
+ومع من تخاطبه بصيغة الاحترام استخدم {Ihr} بحرف كبير: {Wie heißt Ihre Tochter?}
+
+> إن لم ترغب في الحديث عن عائلتك، فقل بلطف: {Darüber spreche ich nicht so gern.} وإن سمعت خبرًا حزينًا، فقل: {Das tut mir leid.}
+
+تنقصك أسماء الأقارب؟ ابدأ بمقال [كلمات العائلة](tag:01-26)، ثم اربط هذه الجمل بطريقة [التعريف بنفسك](tag:01-07).
+
+quiz: في الصورة عمر وأخته. ماذا تقول؟
+- [ ] {Das ist Omar und das ist sein Schwester.}
+- [x] {Das ist Omar und das ist seine Schwester.}
+- [ ] {Das ist Omar und das sind seine Schwester.}
+! صاحب العلاقة هو عمر، فالضمير {sein}. و{Schwester} مؤنثة، فنضيف {-e}. وهي شخص واحد، فنقول {das ist}.

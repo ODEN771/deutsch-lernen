@@ -1,0 +1,135 @@
+tag: 01-21
+stufe: A2
+slug_de: hoerverstehen-deutsch-verbessern
+links: listening, exercises, a2
+siehe: 01-15, 01-03, 01-29
+vokabeln:
+- das Hörverstehen (no plural) | listening comprehension | فهم المسموع
+- der Kopfhörer, - | headphones | سماعة الرأس
+- die Aufnahme, -n | recording | تسجيل صوتي
+- die Geschwindigkeit, -en | speed | السرعة
+- das Diktat, -e | dictation | إملاء
+- verstehen, versteht, hat verstanden | to understand | يفهم
+- wiederholen, wiederholt, hat wiederholt | to repeat | يكرر
+=== en
+titel: How to improve your German listening skills
+seo: Improve your German listening skills: a clear method
+meta: You know the words but miss them in speech? Train German listening with one short recording, three rounds and a list of the sounds that vanish.
+alt: A man with headphones listens on a tram with his eyes closed
+---
+You read {Haben wir noch Milch?} and understand it at once. Then someone says it, and you hear something like {hamwa noch Milch}. The problem is not your vocabulary. Your ear knows the written form and has never met the spoken one.
+
+## What disappears when Germans speak
+Many endings shrink in relaxed speech. This is normal in most regions and does not mean that someone speaks badly.
+
+| Written | Often sounds like |
+| {ich habe} | {ich hab} |
+| {haben wir} | {hamwa} |
+| {ein Kaffee} | {'n Kaffee} |
+| {Hast du es?} | {Haste's?} |
+
+You do not have to speak like this. You only have to recognise it.
+
+## One minute, three rounds
+Take a recording of about one minute with a written text. Half an hour of radio in the background will teach you far less.
+
+1. **Listen without the text.** Answer two questions only: who is speaking, and what do they want?
+2. **Listen again and write down what you catch.** Single words are fine. Leave gaps.
+3. **Read the text while you listen.** Mark every word you know on paper but did not hear.
+
+The words you marked in round three are your real homework. Play those sentences again until the sound and the spelling fit together.
+
+## Is the recording too hard?
+If you understand almost nothing in round one, change the material, not your effort. A good text has a few unknown words, not twenty. Slowing the audio down is a fair first step, but finish at normal speed. In our lessons you can set the speed between 0.75 and 1.5, and Premium also has a separate dictation tool. How a lesson trains the ear is described on the [German listening page](page:listening).
+
+> Listen for the end of the sentence. German often puts important information there: {Ich rufe dich morgen an.} Without the last word you miss that it is a phone call.
+
+## Five minutes with one sentence
+Dictation feels old-fashioned, yet it shows exactly what you did not hear. Choose one sentence. Listen, write, listen again, correct. Then say it aloud at the same pace. Do this on most days, for example as part of a [15-minute routine](tag:01-15), and change to a new speaker every week, so that you get used to more than one voice.
+
+quiz: Someone says {Hamwa noch Brot?} What is the written form?
+- [ ] {Haben Sie noch Brot?}
+- [x] {Haben wir noch Brot?}
+- [ ] {Hat er noch Brot?}
+! In casual speech {haben wir} is often pulled together to {hamwa}. The speaker asks if there is any bread left at home.
+=== de
+titel: Hörverstehen: So verstehst du mehr
+seo: Hörverstehen Deutsch verbessern: Übung in 3 Runden
+meta: Du kennst die Wörter, aber du verstehst sie nicht beim Hören? Diese Übung mit einer kurzen Aufnahme und drei Runden trainiert dein Ohr.
+alt: Ein Mann hört in der Straßenbahn mit geschlossenen Augen über Kopfhörer zu
+---
+Auf dem Papier ist der Satz leicht: „Haben wir noch Milch?“ Im Alltag klingt er oft wie „Hamwa noch Milch?“. Du kennst also die Wörter, aber dein Ohr kennt sie noch nicht.
+
+## So klingt Deutsch im Alltag
+
+| Geschrieben | Oft gesprochen |
+| ich habe | ich hab |
+| haben wir | hamwa |
+| ein Kaffee | 'n Kaffee |
+| Hast du es? | Haste's? |
+
+Du musst nicht so sprechen. Du sollst es nur erkennen.
+
+## Drei Runden mit einer Minute
+Nimm eine kurze Aufnahme mit Text. Eine Minute ist genug.
+
+1. **Hör ohne Text.** Wer spricht? Was möchte die Person?
+2. **Hör noch einmal und schreib Wörter auf.** Lücken sind kein Problem.
+3. **Hör und lies mit.** Markiere alle Wörter, die du kennst, aber nicht gehört hast.
+
+Diese markierten Wörter sind wichtig. Hör die Sätze mit diesen Wörtern noch einmal.
+
+## Zu schwer oder zu schnell?
+Du verstehst fast nichts? Dann such einen leichteren Text. Du kannst auch langsamer hören, aber die letzte Runde ist immer normal schnell. In unseren Lektionen stellst du das Tempo selbst ein. Mehr dazu steht auf der Seite [Hören](page:listening).
+
+> Achte auf das Ende vom Satz: „Ich rufe dich morgen **an**.“ Das letzte Wort ist oft wichtig.
+
+## Ein Satz als Diktat
+Wähle einen Satz. Hör ihn, schreib ihn auf und korrigiere ihn. Sprich ihn dann laut nach. Das dauert fünf Minuten und passt gut in deine [tägliche Routine](tag:01-15).
+
+quiz: Jemand sagt: „Hamwa noch Brot?“ Wie schreibt man das?
+- [ ] Haben Sie noch Brot?
+- [x] Haben wir noch Brot?
+- [ ] Hat er noch Brot?
+! Beim schnellen Sprechen wird aus „haben wir“ oft „hamwa“.
+=== ar
+titel: كيف تحسّن فهمك للألمانية المسموعة؟
+seo: تحسين الاستماع بالألمانية: طريقة من ثلاث جولات
+meta: تعرف الكلمات مكتوبة ولا تلتقطها عند السماع؟ إليك طريقة عملية لتدريب أذنك على الألمانية بتسجيل مدته دقيقة واحدة وثلاث جولات من الاستماع.
+alt: رجل يضع سماعات ويستمع في الترام مغمض العينين
+---
+تقرأ {Haben wir noch Milch?} فتفهمها فورًا، ثم يقولها أحدهم فتسمع شيئًا يشبه {hamwa noch Milch}. مفرداتك ليست هي المشكلة. عينك تعرف الجملة، لكن أذنك لم تتعرف عليها بعد.
+
+## ماذا يختفي في الكلام السريع؟
+كما تختلف العربية المكتوبة عن كلام الناس في الشارع، تقصر كلمات ألمانية كثيرة في الحديث اليومي. وهذا أمر عادي في معظم المناطق.
+
+| المكتوب | ما قد تسمعه |
+| {ich habe} | {ich hab} |
+| {haben wir} | {hamwa} |
+| {ein Kaffee} | {'n Kaffee} |
+| {Hast du es?} | {Haste's?} |
+
+لست مضطرًا إلى الكلام بهذه الطريقة، يكفي أن تتعرف عليها.
+
+## دقيقة واحدة وثلاث جولات
+اختر تسجيلًا مدته دقيقة تقريبًا ومعه نص مكتوب. فائدته أكبر بكثير من نصف ساعة من الراديو في الخلفية.
+
+1. **استمع من دون النص.** أجب عن سؤالين فقط: من يتكلم؟ وماذا يريد؟
+2. **استمع مرة ثانية واكتب ما تلتقطه.** تكفي كلمات متفرقة، واترك الفراغات كما هي.
+3. **استمع وأنت تقرأ النص.** ضع علامة على كل كلمة تعرفها ولم تسمعها.
+
+الكلمات التي وضعت عليها علامة هي واجبك الحقيقي. أعد سماع جملها حتى يتطابق الصوت مع الكتابة في ذهنك.
+
+## إذا كان التسجيل صعبًا
+إن لم تفهم شيئًا تقريبًا في الجولة الأولى، فاختر مادة أسهل. ويمكنك إبطاء الصوت في البداية، على أن تكون الجولة الأخيرة بالسرعة العادية. في دروسنا تضبط السرعة بين 0.75 و1.5، وتجد التفاصيل في صفحة [الاستماع بالألمانية](page:listening).
+
+> انتبه إلى آخر الجملة. في {Ich rufe dich morgen an.} لا تعرف أن الحديث عن مكالمة هاتفية إلا مع الكلمة الأخيرة.
+
+## خمس دقائق من الإملاء
+اختر جملة واحدة. استمع إليها واكتبها، ثم استمع ثانية وصحّح، ثم قلها بصوت عالٍ وبالسرعة نفسها. الإملاء يكشف لك بدقة ما لم تسمعه. اجعله جزءًا من [روتينك اليومي](tag:01-15)، وغيّر المتحدث كل أسبوع حتى لا تعتاد أذنك على صوت واحد.
+
+quiz: يقول أحدهم: {Hamwa noch Brot?} فما الصيغة المكتوبة؟
+- [ ] {Haben Sie noch Brot?}
+- [x] {Haben wir noch Brot?}
+- [ ] {Hat er noch Brot?}
+! في الكلام السريع تندمج {haben wir} غالبًا فتُسمع {hamwa}. والمتكلم يسأل إن كان قد بقي خبز في البيت.

@@ -1,0 +1,170 @@
+tag: 04-24
+stufe: A2
+slug_de: reflexive-verben-einfach-erklaert
+links: grammar, a2, exercises
+siehe: 01-23, 01-29, 05-03
+vokabeln:
+- sich waschen, wäscht sich, hat sich gewaschen | to wash (oneself) | يغتسل
+- sich anziehen, zieht sich an, hat sich angezogen | to get dressed | يلبس ثيابه
+- sich beeilen, beeilt sich, hat sich beeilt | to hurry | يسرع
+- sich erinnern (an + Akk.) | to remember | يتذكر
+- sich treffen, trifft sich, hat sich getroffen | to meet | يلتقي
+- sich ausruhen, ruht sich aus, hat sich ausgeruht | to rest | يستريح
+- der Spiegel, - | mirror | مرآة
+=== en
+titel: German reflexive verbs: sich freuen, sich waschen
+seo: German reflexive verbs: sich, mich or mir?
+meta: Learn when German needs sich, mich or mir: one small table, where the pronoun goes in the sentence, and why you say Ich wasche mir die Hände.
+alt: A woman looks at herself in the mirror of a clothes shop
+---
+In front of the mirror, the person who looks and the person who is seen are the same: {Sie sieht sich im Spiegel an.} That little word {sich} sends the action back to the subject. German uses it far more often than English uses "herself" or "myself".
+
+## Only one new word
+You already know most of the forms, because they are the normal accusative pronouns. Only {sich} is new.
+
+| Person | Example |
+| {ich} | {Ich ziehe **mich** an.} |
+| {du} | {Du ziehst **dich** an.} |
+| {er, sie, es} | {Sie zieht **sich** an.} |
+| {wir} | {Wir ziehen **uns** an.} |
+| {ihr} | {Ihr zieht **euch** an.} |
+| {sie, Sie} | {Ziehen Sie **sich** an?} |
+
+In a dictionary you find these verbs with {sich}: {sich anziehen, sich waschen}. The formal {sich} always has a small {s}.
+
+## Two kinds of verbs
+With some verbs you have a choice. {Ich wasche das Auto} is about a car, {ich wasche mich} is about me.
+
+Other verbs need the pronoun for a certain meaning, and English gives you no hint:
+
+- {Ich beeile mich.} I'm hurrying.
+- {Wir treffen uns um acht.} We're meeting at eight.
+- {Erinnerst du dich an Omar?} Do you remember Omar?
+- {Ich freue mich.} I'm glad.
+
+Learn the small word after the verb too, as in {sich erinnern an}. For {sich freuen auf} and {sich freuen über}, see our [words for feelings](tag:03-02).
+
+## When mich becomes mir
+Compare these two:
+
+- {Ich wasche mich.}
+- {Ich wasche mir die Hände.}
+
+In the second sentence there is already an accusative object, {die Hände}. So the person moves to the dative: {mir, dir}. All other forms stay the same: {Er wäscht sich die Hände.} German also says {die Hände}, not {meine Hände}, since {mir} shows whose hands they are.
+
+> Brushing teeth, combing hair, washing hands: if you name a body part, use {mir} and {dir}. {Ich putze mir die Zähne.}
+
+## Where does it stand?
+Put the pronoun straight after the conjugated verb: {Ich ziehe mich schnell an.} If the subject comes after the verb, a subject pronoun goes first: {Heute ziehe ich mich warm an.} In the {Perfekt} these verbs take {haben}: {Ich habe mich beeilt.}
+
+If {mich} and {mir} still feel random, go back to [accusative and dative](tag:01-23). All the pronouns together are in [mich, mir, dich, dir](tag:05-03).
+
+quiz: Complete the sentence: {Ich putze ___ die Zähne.}
+- [ ] {mich}
+- [x] {mir}
+- [ ] {sich}
+! {Die Zähne} is already the accusative object, so the person is in the dative: {mir}. {Sich} does not go with {ich}.
+=== de
+titel: Reflexive Verben: sich freuen, sich waschen
+seo: Reflexive Verben: mich, mir oder sich?
+meta: Ich wasche mich, aber ich wasche mir die Hände: So benutzt du reflexive Verben richtig. Mit Tabelle, Beispielen und einer kleinen Übung.
+alt: Eine Frau sieht sich im Spiegel in einem Kleidergeschäft an
+---
+Eine Frau steht vor dem Spiegel. Wen sieht sie? Sie sieht sich. Das Wort „sich“ zeigt: Es geht um die gleiche Person.
+
+## Die Formen
+
+| Person | Beispiel |
+| ich | Ich ziehe **mich** an. |
+| du | Du ziehst **dich** an. |
+| er, sie, es | Sie zieht **sich** an. |
+| wir | Wir ziehen **uns** an. |
+| ihr | Ihr zieht **euch** an. |
+| sie, Sie | Ziehen Sie **sich** an? |
+
+Fast alle Formen kennst du schon. Neu ist nur „sich“. Man schreibt es immer klein, auch bei „Sie“.
+
+## Mit oder ohne „sich“?
+Manche Verben gehen mit und ohne Reflexivpronomen:
+
+- Ich wasche das Auto.
+- Ich wasche mich.
+
+Andere Verben brauchen in dieser Bedeutung das Pronomen. Lerne sie zusammen mit „sich“:
+
+- sich beeilen: Ich beeile mich.
+- sich erinnern: Erinnerst du dich an Omar?
+- sich ausruhen: Am Sonntag ruhen wir uns aus.
+
+## Mich oder mir?
+- Ich wasche **mich**.
+- Ich wasche **mir** die Hände.
+
+Im zweiten Satz gibt es schon ein Akkusativobjekt: die Hände. Deshalb steht die Person im Dativ. Nur „mir“ und „dir“ sehen anders aus. Die anderen Formen bleiben gleich: Er wäscht sich die Hände.
+
+> Nennst du einen Körperteil? Dann sag „mir“ oder „dir“: Ich putze mir die Zähne. Kämmst du dir die Haare?
+
+## Die Position im Satz
+Das Pronomen steht meistens direkt nach dem Verb: Ich ziehe mich schnell an. Beginnt der Satz mit einem anderen Wort, kommt zuerst „ich“: Heute ziehe ich mich warm an.
+
+Im Perfekt benutzt du „haben“: Ich habe mich beeilt.
+
+Brauchst du noch Hilfe? Dann lies den Text über [Akkusativ und Dativ](tag:01-23). Alle Pronomen findest du im Artikel [mich, mir, dich, dir](tag:05-03).
+
+quiz: Ergänze: Ich putze ___ die Zähne.
+- [ ] mich
+- [x] mir
+- [ ] sich
+! „Die Zähne“ ist schon das Akkusativobjekt. Deshalb brauchst du den Dativ: mir. „Sich“ passt nicht zu „ich“.
+=== ar
+titel: الأفعال الانعكاسية في الألمانية: sich freuen وsich waschen
+seo: الأفعال الانعكاسية في الألمانية: متى mich ومتى mir؟
+meta: شرح بسيط للأفعال الانعكاسية في الألمانية بمقارنة مع «غسل» و«اغتسل»: جدول صغير، ومكان الضمير في الجملة، والفرق بين mich وmir مع تمرين.
+alt: امرأة تنظر إلى نفسها في مرآة متجر ملابس
+---
+في العربية تكفي زيادة حرفين لتقول إن الفعل عاد على صاحبه: «غسلَ يديه» و«اغتسلَ». أما الألمانية فتبقي الفعل كما هو وتضيف ضميرًا صغيرًا: {waschen} ثم {sich waschen}. هذا كل ما في «الأفعال الانعكاسية».
+
+## الضمائر: كلمة جديدة واحدة فقط
+الصيغ هي ضمائر {Akkusativ} التي تعرفها، والجديد هو {sich} وحدها:
+
+| الضمير | المثال |
+| {ich} | {Ich ziehe **mich** an.} |
+| {du} | {Du ziehst **dich** an.} |
+| {er, sie, es} | {Sie zieht **sich** an.} |
+| {wir} | {Wir ziehen **uns** an.} |
+| {ihr} | {Ihr zieht **euch** an.} |
+| {sie, Sie} | {Ziehen Sie **sich** an?} |
+
+تُكتب {sich} بحرف صغير دائمًا، حتى مع صيغة الاحترام {Sie}.
+
+## أفعال لا تستغني عن الضمير
+بعض الأفعال يأتي بالضمير ودونه: {Ich wasche das Auto} أغسل السيارة، و{Ich wasche mich} أغتسل.
+
+وبعضها يحتاج إلى الضمير بهذا المعنى تحديدًا، مع أن مقابله العربي قد لا يوحي بذلك:
+
+- {Ich beeile mich.} أسرع.
+- {Erinnerst du dich an Omar?} هل تتذكر عمر؟
+- {Am Sonntag ruhen wir uns aus.} نستريح يوم الأحد.
+
+احفظ الفعل مع {sich} ومع حرف الجر إن وُجد، مثل {sich erinnern an}. أما {sich freuen} مع {auf} و{über} فستجده في مقال [كلمات المشاعر](tag:03-02).
+
+## متى تصبح mich كلمة mir؟
+قارن بين الجملتين:
+
+- {Ich wasche mich.} أغتسل.
+- {Ich wasche mir die Hände.} أغسل يديّ.
+
+في الجملة الثانية مفعول به مباشر هو {die Hände}، فينتقل الضمير إلى {Dativ}: {mir} و{dir}. وبقية الصيغ لا تتغير: {Er wäscht sich die Hände.} ولاحظ أن الألماني يقول «أغسل لي اليدين» لا «أغسل يديّ»، أي {die Hände} لا {meine Hände}.
+
+> إذا ذكرت جزءًا من الجسم فاستعمل {mir} أو {dir}: {Ich putze mir die Zähne.} أنظف أسناني.
+
+## أين يقف الضمير؟
+يأتي عادة بعد الفعل المصرّف مباشرة: {Ich ziehe mich schnell an.} وإذا بدأت الجملة بكلمة أخرى فضمير الفاعل يسبقه: {Heute ziehe ich mich warm an.} وفي الماضي {Perfekt} تستعمل {haben} دائمًا مع هذه الأفعال: {Ich habe mich beeilt.}
+
+إن كان الفرق بين الحالتين غير واضح لك فابدأ بمقال [Akkusativ وDativ](tag:01-23)، ثم انتقل إلى [ضمائر mich وmir](tag:05-03).
+
+quiz: أكمل الجملة: {Ich putze ___ die Zähne.}
+- [ ] {mich}
+- [x] {mir}
+- [ ] {sich}
+! {Die Zähne} هي المفعول المباشر، فيكون الشخص في {Dativ}: {mir}. و{sich} لا تأتي مع {ich}.

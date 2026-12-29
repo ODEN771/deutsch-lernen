@@ -1,0 +1,151 @@
+tag: 03-09
+stufe: B1
+slug_de: deutsch-im-buero-woerter
+links: work, b1, vocabulary
+siehe: 01-18, 02-18, 02-23
+vokabeln:
+- die Besprechung, -en | meeting | الاجتماع
+- die Frist, -en | deadline | المهلة، الموعد النهائي
+- der Anhang, ¨-e | attachment | المرفق
+- der Vorgesetzte, -n / die Vorgesetzte, -n | superior, line manager | الرئيس المباشر، الرئيسة المباشرة
+- erledigen, erledigt, hat erledigt | to get done, deal with | ينجز
+- weiterleiten, leitet weiter, hat weitergeleitet | to forward | يعيد التوجيه، يحوّل
+- verschieben, verschiebt, hat verschoben | to postpone, move | يؤجل
+- Bescheid geben, gibt Bescheid, hat Bescheid gegeben (+ Dativ) | to let someone know | يُعلم، يخبر
+=== en
+titel: German office vocabulary for your first weeks
+seo: German office vocabulary: words, e-mails, meetings
+meta: From Besprechung to Bescheid geben: German office vocabulary for your desk, e-mails and meetings, with polite sentences and the trap behind der Chef.
+alt: A woman works at a desk in an office, and an older colleague brings her coffee
+---
+{Können Sie mir bis Freitag Bescheid geben?} If you understand this sentence, you can survive a good part of a German working day. Somebody wants an answer from you, and Friday is the limit.
+
+## On and around your desk
+{Der Schreibtisch} is the desk, {der Bildschirm} the screen and {der Drucker} the printer. The printer deserves its own sentence: {Der Drucker funktioniert nicht.} Ask {Wen kann ich fragen?} (Whom can I ask?) and you will meet half the office.
+
+People have names too. {Der Kollege} and {die Kollegin} are colleagues. {Der Chef} or {die Chefin} is the boss, not a cook; the cook is {der Koch}. In written German you often read {der Vorgesetzte} or {die Vorgesetzte}.
+
+## Verbs that move work along
+Nouns name the things, but these verbs get the job done:
+
+- {eine Aufgabe erledigen}: to complete a task
+- {eine E-Mail weiterleiten}: to forward an e-mail
+- {einen Termin verschieben}: to move an appointment
+- {jemandem Bescheid geben}: to let somebody know
+
+{Weiterleiten} is separable: {Ich leite Ihnen die E-Mail weiter.}
+
+## Short e-mails that sound right
+
+| You want to … | Write |
+| send a file | {Im Anhang finden Sie das Protokoll.} |
+| ask for a reply | {Könnten Sie mir bis Mittwoch antworten?} |
+| move a meeting | {Können wir die Besprechung auf Montag verschieben?} |
+| confirm | {Vielen Dank, das passt gut.} |
+
+Mind the small word {bis}. {Bis Mittwoch} is a limit, "by Wednesday". The noun for such a limit is {die Frist}.
+
+## In the meeting
+Offices use {die Besprechung} and {das Meeting} side by side. {Die Sitzung} sounds more formal. Three sentences help you to take part without a long speech:
+
+- {Darf ich kurz etwas ergänzen?} May I add something briefly?
+- {Das habe ich nicht ganz verstanden.} I did not quite understand that.
+- {Wer übernimmt das?} Who will take care of that?
+
+> When a colleague asks {Möchtest du auch einen Kaffee?}, five minutes in the kitchen may teach you more office German than a word list. The question also shows that you two are on {du} terms.
+
+Whether you say {du} or {Sie} differs from company to company, so listen first or read [how people choose](tag:02-23). And when the work is done, one more word is waiting: [Feierabend](tag:01-18).
+
+quiz: Your colleague needs the report on Friday at the latest. What does she write?
+- [ ] {Bitte schicken Sie mir den Bericht seit Freitag.}
+- [x] {Bitte schicken Sie mir den Bericht bis Freitag.}
+- [ ] {Bitte schicken Sie mir den Bericht von Freitag an.}
+! {Bis Freitag} sets the limit. {Seit} is for something that began in the past, and {von … an} means "from … onwards".
+=== de
+titel: Deutsch im Büro: Wörter für die ersten Wochen
+seo: Deutsch im Büro: Wörter für E-Mails und Meetings
+meta: Besprechung, Frist, Anhang: Die wichtigsten Wörter und Sätze für das Büro, für kurze E-Mails und für deine erste Besprechung auf Deutsch.
+alt: Eine Frau arbeitet im Büro am Schreibtisch, ein älterer Kollege bringt ihr Kaffee
+---
+„Der Drucker funktioniert nicht.“ Dieser Satz ist in vielen Büros ein guter Anfang für ein Gespräch. Danach kommt meistens die Frage: Wen kann ich fragen? So lernst du schnell deine Kolleginnen und Kollegen kennen.
+
+## Menschen und Dinge
+Auf dem Schreibtisch stehen ein Bildschirm und vielleicht ein Telefon. Neben dir sitzt eine Kollegin oder ein Kollege. Der Chef oder die Chefin leitet das Team. In offiziellen Texten liest du oft „der Vorgesetzte“ oder „die Vorgesetzte“.
+
+## Verben für die Arbeit
+- eine Aufgabe erledigen: Ich erledige das heute noch.
+- eine E-Mail weiterleiten: Ich leite Ihnen die E-Mail weiter.
+- einen Termin verschieben: Können wir den Termin verschieben?
+- jemandem Bescheid geben: Ich gebe Ihnen morgen Bescheid.
+
+## Sätze für kurze E-Mails
+
+| Situation | Satz |
+| Datei schicken | Im Anhang finden Sie das Protokoll. |
+| Antwort brauchen | Könnten Sie mir bis Mittwoch antworten? |
+| Termin ändern | Können wir die Besprechung auf Montag verschieben? |
+| Bestätigen | Vielen Dank, das passt gut. |
+
+„Bis Mittwoch“ bedeutet: am Mittwoch oder früher. So eine Grenze nennt man Frist.
+
+## In der Besprechung
+Viele sagen Besprechung oder Meeting. „Sitzung“ klingt offizieller. Mit diesen Sätzen kannst du mitreden:
+
+- Darf ich kurz etwas ergänzen?
+- Das habe ich nicht ganz verstanden.
+- Wer übernimmt das?
+
+> Fragt dich jemand: „Möchtest du auch einen Kaffee?“ Dann geh mit. In der Kaffeeküche lernst du viele Wörter, die in keiner E-Mail stehen.
+
+Ob man sich duzt oder siezt, ist in jeder Firma anders. Hilfe findest du im Artikel [Du oder Sie?](tag:02-23) Und nach der Arbeit wünschst du allen einen schönen [Feierabend](tag:01-18).
+
+quiz: Eine Kollegin braucht den Bericht spätestens am Freitag. Was schreibt sie?
+- [ ] Bitte schicken Sie mir den Bericht seit Freitag.
+- [x] Bitte schicken Sie mir den Bericht bis Freitag.
+- [ ] Bitte schicken Sie mir den Bericht von Freitag an.
+! „Bis Freitag“ nennt die Frist. „Seit“ benutzt man für etwas, was in der Vergangenheit begonnen hat. „Von … an“ nennt den Anfang.
+=== ar
+titel: مفردات المكتب بالألمانية لأسابيعك الأولى في العمل
+seo: مفردات المكتب بالألمانية: البريد والاجتماعات
+meta: من Besprechung إلى Bescheid geben: أهم كلمات العمل المكتبي بالألمانية، مع جمل مهذبة للبريد الإلكتروني والاجتماعات، وشرح معنى bis مع المواعيد.
+alt: امرأة تعمل على مكتبها، وزميل أكبر سنًا يحضر لها القهوة
+---
+في يومك الأول قد يقول لك أحدهم: {Geben Sie mir bitte Bescheid.} ستعرف {geben} «يعطي»، لكن ما الذي يريدك أن تعطيه؟ لا شيء ملموسًا، فالتعبير يعني «أخبرني من فضلك». ولغة المكاتب مليئة بمثل هذه التعبيرات الجاهزة.
+
+## الأشخاص والأشياء
+{Der Schreibtisch} هو المكتب الذي تجلس إليه، و{das Büro} هو الغرفة أو مقر العمل، مع أن العربية تستخدم كلمة «مكتب» للاثنين. و{der Bildschirm} الشاشة، و{der Drucker} الطابعة.
+
+{Der Kollege} هو الزميل، و{die Kollegin} الزميلة. و{der Chef} هو المدير لا الطباخ، فالطباخ {der Koch}. وفي النصوص الرسمية تقرأ {der Vorgesetzte} أو {die Vorgesetzte}.
+
+## أفعال تحتاج إليها كل يوم
+- {eine Aufgabe erledigen} ينجز مهمة
+- {eine E-Mail weiterleiten} يعيد توجيه رسالة: {Ich leite Ihnen die E-Mail weiter.}
+- {einen Termin verschieben} يؤجل موعدًا أو يغيّره
+- {jemandem Bescheid geben} يخبر شخصًا
+
+## جمل لبريد قصير ومهذب
+
+| ما تريده | ما تكتبه |
+| إرسال ملف | {Im Anhang finden Sie das Protokoll.} |
+| طلب رد | {Könnten Sie mir bis Mittwoch antworten?} |
+| تغيير موعد | {Können wir die Besprechung auf Montag verschieben?} |
+| التأكيد | {Vielen Dank, das passt gut.} |
+
+انتبه إلى {bis}: تعني هنا «في موعد أقصاه». فإن طُلب منك شيء {bis Mittwoch}، فسلّمه يوم الأربعاء على الأكثر. واسم هذه المهلة {die Frist}.
+
+## في الاجتماع
+ستسمع {die Besprechung} و{das Meeting} بالمعنى نفسه، أما {die Sitzung} فأكثر رسمية. ولست بحاجة إلى خطاب طويل لتشارك:
+
+- {Darf ich kurz etwas ergänzen?} هل يمكنني إضافة شيء بإيجاز؟
+- {Das habe ich nicht ganz verstanden.} لم أفهم هذا تمامًا.
+- {Wer übernimmt das?} من يتولى هذا؟
+
+> إذا سألك زميل {Möchtest du auch einen Kaffee?} فاقبل الدعوة إن استطعت. حديث المطبخ يعلّمك كلمات لا تجدها في الرسائل، واستخدامه {du} يعني أنه يخاطبك من دون رسميات.
+
+ويختلف استخدام {du} و{Sie} من شركة إلى أخرى، وقد شرحناه في مقال [متى تقول du ومتى تقول Sie](tag:02-23). وعند انتهاء العمل تأتي كلمة محبوبة هي [Feierabend](tag:01-18).
+
+quiz: تحتاج زميلتك إلى التقرير يوم الجمعة على أبعد تقدير. ماذا تكتب لك؟
+- [ ] {Bitte schicken Sie mir den Bericht seit Freitag.}
+- [x] {Bitte schicken Sie mir den Bericht bis Freitag.}
+- [ ] {Bitte schicken Sie mir den Bericht von Freitag an.}
+! {bis Freitag} تحدد آخر موعد. أما {seit} فلشيء بدأ في الماضي، و{von … an} تعني «ابتداءً من».

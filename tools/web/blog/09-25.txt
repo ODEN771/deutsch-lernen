@@ -1,0 +1,178 @@
+tag: 09-25
+stufe: B1
+slug_de: notizen-machen-auf-deutsch
+links: listening, writing, b1
+siehe: 01-21, 02-10, 02-28
+vokabeln:
+- die Notiz, -en | note | ملاحظة مكتوبة
+- mitschreiben, schreibt mit, hat mitgeschrieben | to take notes while listening | يدوّن أثناء الاستماع
+- die Abkürzung, -en | abbreviation | اختصار
+- das Stichwort, -e | keyword, brief note | كلمة مفتاحية، رأس قلم
+- die Vorlesung, -en | lecture | محاضرة
+- zusammenfassen, fasst zusammen, hat zusammengefasst | to summarise | يلخّص
+- weglassen, lässt weg, hat weggelassen | to leave out | يحذف، يستغني عن
+=== en
+titel: Taking notes in German without losing the thread
+seo: How to take notes in German: abbreviations and tips
+meta: Take notes in German while you listen: what to leave out, the abbreviations Germans really use, the signal words to wait for and what to do afterwards.
+alt: Students with notebooks and laptops sit in a large lecture hall, a speaker stands beside a blank screen
+---
+While you are still writing the second half of a sentence, the speaker is already two sentences ahead. This happens in your own language too. In German the cure is the same: write less, and choose what you write.
+
+## Cut the sentence down
+You hear:
+
+{Die Prüfung findet nicht am Montag, sondern erst am Donnerstag um neun Uhr in Raum 204 statt.}
+
+You write:
+
+{Prüfung: Do, 9 Uhr, R. 204 (nicht Mo!)}
+
+Articles, endings and helping verbs are gone. What stays is what you cannot guess: names, numbers, days, and small words that turn the meaning around, such as {nicht}, {erst} or {ohne}.
+
+## Abbreviations that Germans use
+
+| Short | Long | Meaning |
+| {z. B.} | {zum Beispiel} | for example |
+| {d. h.} | {das heißt} | that is |
+| {usw.} | {und so weiter} | and so on |
+| {bzw.} | {beziehungsweise} | or rather, respectively |
+| {ggf.} | {gegebenenfalls} | if necessary |
+| {ca.} | {circa} | about |
+
+The days have two letters: {Mo, Di, Mi, Do, Fr, Sa, So}. Arrows and signs save even more time: → for a result, + for an advantage, ? for something you want to check.
+
+## Wait for the signal
+Speakers announce what matters. When you hear one of these, pick up the pen:
+
+- {Wichtig ist vor allem …}
+- {Erstens … zweitens … drittens …}
+- {Der Unterschied zwischen … und … ist …}
+- {Zusammenfassend kann man sagen …}
+
+If you miss something, leave a gap and keep listening. Fill it later with a question: {Was war noch mal der zweite Punkt?}
+
+> Which language should you write in? The one that is faster at that moment. A mix is fine, but keep key terms in German, because you will need them in German.
+
+## Five minutes afterwards
+Notes grow cold quickly. Soon after the lecture, the meeting or the phone call, do three things.
+
+1. Fill the gaps while you still remember.
+2. Underline three keywords.
+3. Say or write one full sentence for each: {Die Prüfung ist erst am Donnerstag.}
+
+The third step is the real language practice. You turn fragments back into grammar, with verbs in the right place.
+
+Practise with something short: a voice message or one minute of a podcast. Write down no more than ten words, then retell the content. The method in [our listening tips](tag:01-21) gives you the rounds for this. Some exams need the skill as well. In telc Deutsch A2, for instance, you complete telephone notes. And if you enjoy writing by hand, [a tiny German diary](tag:02-28) keeps the pen moving.
+
+quiz: Your colleague's note says: {Fr 14 Uhr Treffen, ggf. online.} What do you know?
+- [ ] The meeting is certainly online.
+- [x] The meeting may take place online if necessary.
+- [ ] The meeting is never online.
+! {Ggf.} stands for {gegebenenfalls}: if necessary, if the case arises. The note leaves both options open.
+=== de
+titel: Notizen machen auf Deutsch: weniger schreiben, mehr verstehen
+seo: Notizen machen auf Deutsch: Tipps und Abkürzungen
+meta: So schreibst du beim Hören schneller mit: Was lässt du weg, welche Abkürzungen helfen und was machst du nach der Vorlesung mit deinen Notizen?
+alt: Studierende sitzen mit Heften und Laptops in einem großen Hörsaal, vorne steht ein Mann neben einer leeren Leinwand
+---
+Du schreibst noch den ersten Satz auf, aber die Sprecherin ist schon beim dritten. Das passiert auch in der Muttersprache. Schreib deshalb weniger und wähle besser aus.
+
+## Mach den Satz kurz
+Du hörst: „Die Prüfung findet nicht am Montag, sondern erst am Donnerstag um neun Uhr in Raum 204 statt.“
+
+Du schreibst: Prüfung: Do, 9 Uhr, R. 204 (nicht Mo!)
+
+Artikel und viele Verben kannst du weglassen. Wichtig sind Namen, Zahlen und Tage. Auch kleine Wörter wie „nicht“, „erst“ oder „ohne“ musst du notieren, denn sie ändern den Sinn.
+
+## Nützliche Abkürzungen
+
+| kurz | lang |
+| z. B. | zum Beispiel |
+| d. h. | das heißt |
+| usw. | und so weiter |
+| bzw. | beziehungsweise |
+| ggf. | gegebenenfalls (wenn es nötig ist) |
+| ca. | circa |
+
+Auch Zeichen helfen: ein Pfeil für ein Ergebnis, ein Plus für einen Vorteil, ein Fragezeichen für etwas, das du noch prüfen willst.
+
+## Achte auf Signale
+Bei diesen Sätzen kommt meistens etwas Wichtiges:
+
+- Wichtig ist vor allem …
+- Erstens … zweitens … drittens …
+- Der Unterschied zwischen … und … ist …
+- Zusammenfassend kann man sagen …
+
+Hast du etwas nicht verstanden? Lass eine Lücke und hör weiter zu. Später kannst du fragen: „Was war noch mal der zweite Punkt?“
+
+> Du darfst Sprachen mischen. Schreib aber die wichtigen Fachwörter auf Deutsch.
+
+## Fünf Minuten danach
+1. Fülle die Lücken, solange du dich noch erinnerst.
+2. Unterstreiche drei Stichworte.
+3. Bilde zu jedem Stichwort einen ganzen Satz.
+
+Der dritte Schritt ist die beste Übung, denn jetzt brauchst du wieder die ganze Grammatik. Beginne mit einer Minute aus einem Podcast. Mehr Ideen findest du in den [Tipps zum Hören](tag:01-21). Oder du schreibst jeden Tag drei Sätze in ein [kleines Tagebuch](tag:02-28).
+
+quiz: Auf einem Zettel steht: „Fr 14 Uhr Treffen, ggf. online.“ Was weißt du?
+- [ ] Das Treffen ist sicher online.
+- [x] Das Treffen ist vielleicht online, wenn es nötig ist.
+- [ ] Das Treffen ist nie online.
+! „Ggf.“ heißt „gegebenenfalls“. Das bedeutet: wenn es nötig ist oder wenn es passt.
+=== ar
+titel: تدوين الملاحظات بالألمانية من دون أن يفوتك الكلام
+seo: تدوين الملاحظات بالألمانية: اختصارات ونصائح
+meta: كيف تكتب ملاحظاتك بالألمانية وأنت تستمع؟ ما الذي تحذفه، وأي الاختصارات يستعملها الألمان، وأي العبارات تنبهك إلى المهم، وماذا تفعل بعدها.
+alt: طلاب معهم دفاتر وحواسيب محمولة في قاعة محاضرات كبيرة، ومتحدث يقف قرب شاشة فارغة
+---
+ما زلت تكتب نصف الجملة الأولى، والمحاضر انتقل إلى الثالثة. يحدث هذا حتى في لغتنا الأم، والعلاج واحد: اكتب أقل، واختر ما تكتبه.
+
+## اختصر الجملة
+تسمع:
+
+{Die Prüfung findet nicht am Montag, sondern erst am Donnerstag um neun Uhr in Raum 204 statt.}
+
+أي: الامتحان ليس يوم الاثنين بل يوم الخميس في التاسعة في القاعة 204. فتكتب:
+
+{Prüfung: Do, 9 Uhr, R. 204 (nicht Mo!)}
+
+احذف أدوات التعريف والنهايات وكثيرًا من الأفعال. واحتفظ بما لا يمكن تخمينه: الأسماء والأرقام والأيام، والكلمات الصغيرة التي تقلب المعنى مثل {nicht} و{erst} و{ohne}.
+
+## اختصارات شائعة فعلًا
+
+| الاختصار | الأصل | المعنى |
+| {z. B.} | {zum Beispiel} | مثلًا |
+| {d. h.} | {das heißt} | أي |
+| {usw.} | {und so weiter} | وهكذا، إلخ |
+| {bzw.} | {beziehungsweise} | أو بالأحرى، على التوالي |
+| {ggf.} | {gegebenenfalls} | عند الاقتضاء |
+| {ca.} | {circa} | نحو، تقريبًا |
+
+وللأيام حرفان: {Mo, Di, Mi, Do, Fr, Sa, So}. واستعن بالرموز، كإشارة + للميزة وعلامة ؟ لما تريد التحقق منه.
+
+## انتظر الإشارة
+ينبّه المتحدثون عادة إلى ما هو مهم. أمسك القلم حين تسمع:
+
+- {Wichtig ist vor allem …} الأهم هو
+- {Erstens … zweitens … drittens …} أولًا، ثانيًا، ثالثًا
+- {Der Unterschied zwischen … und … ist …} الفرق بين كذا وكذا هو
+- {Zusammenfassend kann man sagen …} خلاصة القول
+
+وإن فاتك شيء فاترك فراغًا وواصل الاستماع، ثم اسأل لاحقًا: {Was war noch mal der zweite Punkt?} ماذا كانت النقطة الثانية؟
+
+> الخلط بين العربية والألمانية في السطر نفسه يربك العين بسبب اختلاف اتجاه الكتابة. اكتب المصطلحات الألمانية في عمود على اليسار، وشرحك العربي في عمود على اليمين.
+
+## خمس دقائق بعد الاستماع
+1. املأ الفراغات ما دمت تتذكر.
+2. ضع خطًا تحت ثلاث كلمات مفتاحية.
+3. كوّن من كل كلمة جملة كاملة: {Die Prüfung ist erst am Donnerstag.}
+
+الخطوة الثالثة هي التمرين اللغوي الحقيقي، لأنك تعيد بناء الجملة بقواعدها كاملة. ابدأ بمقطع مدته دقيقة واحدة، واكتب عشر كلمات على الأكثر ثم احكِ المضمون. وتفيدك هنا [نصائح الاستماع](tag:01-21). وتحتاج بعض الامتحانات إلى هذه المهارة، ففي {telc Deutsch A2} مثلًا تُكمل ملاحظات هاتفية. وإن أحببت الكتابة اليومية فجرّب [دفتر يوميات صغيرًا بالألمانية](tag:02-28).
+
+quiz: كتب زميلك: {Fr 14 Uhr Treffen, ggf. online.} ماذا تفهم؟
+- [ ] الاجتماع عبر الإنترنت بالتأكيد.
+- [x] قد يكون الاجتماع عبر الإنترنت إذا اقتضى الأمر.
+- [ ] لن يكون الاجتماع عبر الإنترنت أبدًا.
+! الاختصار {ggf.} أصله {gegebenenfalls}، أي عند الاقتضاء. فالملاحظة تترك الاحتمالين مفتوحين.

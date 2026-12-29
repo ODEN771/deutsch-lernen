@@ -1,0 +1,150 @@
+tag: 07-15
+stufe: B1
+slug_de: untrennbare-vorsilben-be-ver-ent-zer
+links: grammar, b1, exercises
+siehe: 01-29, 02-21, 04-16
+vokabeln:
+- die Vorsilbe, -n | prefix | بادئة
+- untrennbar | inseparable | غير منفصل
+- verstehen, versteht, hat verstanden | to understand | يفهم
+- bestehen, besteht, hat bestanden | to pass (an exam) | ينجح (في امتحان)
+- entstehen, entsteht, ist entstanden | to come into being | ينشأ
+- zerbrechen, zerbricht, ist zerbrochen | to break into pieces | ينكسر
+- die Bedeutung, -en | meaning | معنى
+=== en
+titel: Verstehen, bestehen, entstehen: inseparable prefixes
+seo: German inseparable prefixes: be-, ver-, ent-, zer-
+meta: Eight German prefixes never leave their verb. Learn be-, emp-, ent-, er-, ge-, miss-, ver- and zer-, what they hint at and why the ge- disappears.
+alt: Three people talk over a jigsaw puzzle on a table, coloured notes on the glass behind them
+---
+{Stehen} is "to stand". Add two or three letters and the standing is over: {verstehen} is to understand, {bestehen} is to pass an exam, {entstehen} is to come into being, {gestehen} is to confess. The small piece at the front changes the whole picture, as in a jigsaw puzzle.
+
+## Eight pieces that stay in place
+{be-, emp-, ent-, er-, ge-, miss-, ver-, zer-}
+
+These prefixes never separate from their verb: {Ich verstehe die Frage.} The stress normally falls on the verb and not on the prefix: {ver-STE-hen}. That is how you can hear the difference from [separable verbs](tag:01-29) such as {AUF-stehen}.
+
+## No ge- in the participle
+The {Partizip II} of most verbs begins with {ge-}: {gestanden, gekauft}. After an inseparable prefix, this {ge-} disappears:
+
+| Infinitive | {Perfekt} |
+| {verstehen} | {Ich habe alles verstanden.} |
+| {besuchen} | {Wir haben Oma besucht.} |
+| {empfehlen} | {Sie hat mir das Buch empfohlen.} |
+| {entstehen} | {Hier ist ein Park entstanden.} |
+
+The ending is the same as in the basic verb: {gestanden, verstanden}. With {ge-} verbs the participle can look like the infinitive or the present: {gefallen} becomes {Es hat mir gefallen}, {gehören} becomes {Es hat mir gehört}.
+
+## What the prefixes hint at
+A prefix gives a hint, not a rule. Some hints are quite reliable.
+
+- **zer-**: into pieces. {Das Glas ist zerbrochen. Er hat den Brief zerrissen.}
+- **miss-**: badly or wrongly. {Ich habe dich missverstanden.}
+- **ent-**: often away or out. {entfernen} (remove), {entdecken} (discover, literally "uncover")
+- **ver-**: sometimes a mistake, often with {sich}. {Ich habe mich verlaufen.} I got lost. {Ich habe die Suppe versalzen.} But {verkaufen} is simply "to sell".
+- **er-**: often a result. {erreichen} (reach), {erfinden} (invent)
+- **be-**: often gives the verb a direct object. {Ich antworte auf die Frage. Ich beantworte die Frage.}
+
+{Emp-} occurs in only a few verbs. Learn three: {empfehlen} (recommend), {empfangen} (receive), {empfinden} (feel).
+
+## Learn them in sentences
+Lists of {-stehen} verbs mix easily in the memory. Give each verb its own scene: {Ich verstehe dich nicht. Ich habe die Prüfung bestanden. Wie ist die Stadt entstanden?} Then add the auxiliary verb. Most take {haben}, but {entstehen} takes {sein}, because something changes. The rule behind it is in [haben or sein](tag:02-21).
+
+> When you meet a new verb, first look for the basic verb. {Verschreiben, beschreiben, unterschreiben} all bend like {schreiben}.
+
+quiz: Complete the sentence: {Gestern habe ich die Prüfung ___.}
+- [ ] {gebestanden}
+- [x] {bestanden}
+- [ ] {bestehen}
+! {Be-} is inseparable, so there is no {ge-}. The participle follows {stehen, gestanden}: {bestanden}.
+=== de
+titel: Verstehen, bestehen, entstehen: untrennbare Vorsilben
+seo: Untrennbare Vorsilben: be-, ver-, ent-, zer-
+meta: Acht Vorsilben bleiben immer am Verb. Lerne be-, emp-, ent-, er-, ge-, miss-, ver- und zer-, ihre Bedeutung und das Partizip ohne ge-.
+alt: Drei Personen sprechen an einem Tisch mit einem Puzzle, hinter ihnen hängen bunte Zettel an der Glaswand
+---
+„Stehen“ kennst du. Aber was passiert mit einer Vorsilbe? Wer etwas versteht, weiß, was es bedeutet. Wer eine Prüfung besteht, hat Erfolg. Und wenn etwas entsteht, ist es neu. Ein kleines Teil ändert die ganze Bedeutung.
+
+## Acht Vorsilben
+be-, emp-, ent-, er-, ge-, miss-, ver-, zer-
+
+Diese Vorsilben trennt man nie vom Verb: Ich verstehe die Frage. Die Betonung liegt normalerweise auf dem Verb und nicht auf der Vorsilbe. Bei [trennbaren Verben](tag:01-29) wie „aufstehen“ ist es umgekehrt.
+
+## Das Partizip hat kein ge-
+
+| Infinitiv | Perfekt |
+| verstehen | Ich habe alles verstanden. |
+| besuchen | Wir haben Oma besucht. |
+| empfehlen | Sie hat mir das Buch empfohlen. |
+| entstehen | Hier ist ein Park entstanden. |
+
+Das Ende bleibt wie beim einfachen Verb: gestanden, verstanden. Bei Verben mit ge- musst du aufpassen: „gefallen“ heißt auch im Partizip „gefallen“.
+
+## Was bedeuten die Vorsilben?
+Eine Vorsilbe gibt dir einen Tipp, aber keine feste Regel.
+
+- zer-: in kleine Teile. Das Glas ist zerbrochen.
+- miss-: schlecht oder falsch. Ich habe dich missverstanden.
+- ent-: oft weg. Bitte entfernen Sie den Aufkleber.
+- ver-: manchmal ein Fehler. Ich habe mich verlaufen.
+- er-: oft ein Ergebnis. Wir haben das Ziel erreicht.
+- be-: oft mit Akkusativ. Ich beantworte die Frage.
+
+Mit emp- gibt es nur wenige Verben. Wichtig sind „empfehlen“, „empfangen“ und „empfinden“.
+
+## So lernst du sie
+Lerne jedes Verb in einem eigenen Satz und mit dem Hilfsverb. Die meisten Verben bilden das Perfekt mit „haben“, aber „entstehen“ braucht „sein“. Warum das so ist, liest du im Artikel über [haben oder sein](tag:02-21).
+
+> Such in einem neuen Verb zuerst das einfache Verb. „Beschreiben“ und „verschreiben“ haben die gleichen Formen wie „schreiben“.
+
+quiz: Ergänze: Gestern habe ich die Prüfung ___.
+- [ ] gebestanden
+- [x] bestanden
+- [ ] bestehen
+! Die Vorsilbe be- ist untrennbar, deshalb gibt es kein ge-. Es heißt: stehen, gestanden – bestehen, bestanden.
+=== ar
+titel: البادئات غير المنفصلة: verstehen وbestehen وentstehen
+seo: البادئات غير المنفصلة في الألمانية: be- وver- وzer-
+meta: ثماني بادئات ألمانية لا تنفصل عن الفعل أبدًا. تعرّف على معانيها التقريبية، ولماذا تختفي ge- في Perfekt، مع أمثلة من عائلة stehen.
+alt: ثلاثة أشخاص يتحدثون حول أحجية على طاولة وخلفهم أوراق ملونة على الزجاج
+---
+تعرف أن الفعل «خرج» يصبح «أخرج» و«استخرج» و«تخرّج»، فيتغير المعنى مع كل زيادة ويبقى الأصل ظاهرًا. تفعل الألمانية شيئًا قريبًا من ذلك. من {stehen} (يقف) تأتي {verstehen} (يفهم) و{bestehen} (ينجح في امتحان) و{entstehen} (ينشأ) و{gestehen} (يعترف).
+
+## ثماني بادئات ثابتة
+{be-, emp-, ent-, er-, ge-, miss-, ver-, zer-}
+
+لا تنفصل هذه البادئات عن الفعل أبدًا: {Ich verstehe die Frage.} ويقع النبر عادة على الفعل لا على البادئة. وبهذا تميزها بالأذن من [الأفعال المنفصلة](tag:01-29) مثل {aufstehen}، حيث يقع النبر على {auf}.
+
+## أين ذهبت {ge-}؟
+يبدأ {Partizip II} في معظم الأفعال بالمقطع {ge-}، مثل {gestanden}. لكنه يختفي بعد البادئة غير المنفصلة:
+
+| المصدر | {Perfekt} |
+| {verstehen} يفهم | {Ich habe alles verstanden.} |
+| {besuchen} يزور | {Wir haben Oma besucht.} |
+| {empfehlen} يوصي بـ | {Sie hat mir das Buch empfohlen.} |
+| {entstehen} ينشأ | {Hier ist ein Park entstanden.} |
+
+أما آخر الكلمة فيبقى كما في الفعل الأصلي: {gestanden, verstanden}. وانتبه إلى أفعال مثل {gefallen}، فشكلها في {Partizip II} هو شكل المصدر نفسه: {Es hat mir gefallen.} أعجبني.
+
+## ماذا توحي به البادئة؟
+البادئة تلميح لا قاعدة، ومع ذلك فبعض التلميحات مفيدة:
+
+- **zer-** التحول إلى قطع: {Das Glas ist zerbrochen.} انكسر الكأس.
+- **miss-** السوء أو الخطأ: {Ich habe dich missverstanden.} أسأت فهمك.
+- **ent-** الإبعاد أو الكشف غالبًا: {entfernen} يزيل، {entdecken} يكتشف.
+- **ver-** الخطأ أحيانًا: {Ich habe mich verlaufen.} ضللت الطريق. لكن {verkaufen} تعني «يبيع» فقط.
+- **er-** الوصول إلى نتيجة غالبًا: {erreichen} يصل إلى، {erfinden} يخترع.
+- **be-** تجعل الفعل متعديًا بنفسه في كثير من الأحيان: {Ich antworte auf die Frage} تصبح {Ich beantworte die Frage}.
+
+ولا توجد {emp-} إلا في أفعال قليلة، أهمها {empfehlen} و{empfangen} (يستقبل) و{empfinden} (يشعر بـ).
+
+## احفظها في جمل
+لا تحفظ عائلة {stehen} في قائمة واحدة، فستختلط عليك. أعطِ كل فعل مشهدًا: {Ich verstehe dich nicht. Ich habe die Prüfung bestanden. Wie ist die Stadt entstanden?} ومعظم هذه الأفعال يأخذ {haben}، أما {entstehen} فيأخذ {sein} لأنه يدل على تحول. والتفصيل في مقال [haben أم sein](tag:02-21).
+
+> عندما ترى فعلًا جديدًا ابحث أولًا عن الفعل الأصلي داخله. فتصريف {beschreiben} و{verschreiben} هو تصريف {schreiben}.
+
+quiz: أكمل الجملة: {Gestern habe ich die Prüfung ___.}
+- [ ] {gebestanden}
+- [x] {bestanden}
+- [ ] {bestehen}
+! البادئة {be-} غير منفصلة، فلا تأتي {ge-}. والصيغة على نمط {stehen, gestanden}، أي {bestanden}.

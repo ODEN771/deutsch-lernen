@@ -1,0 +1,162 @@
+tag: 04-19
+stufe: A2
+slug_de: mit-nachbarn-ins-gespraech-kommen
+links: speaking, a2, listening
+siehe: 01-02, 03-15, 02-23
+vokabeln:
+- der Nachbar, -n / die Nachbarin, -nen | neighbour | جار / جارة
+- einziehen, zieht ein, ist eingezogen | to move in | ينتقل إلى مسكن
+- das Paket, -e | parcel | طرد
+- annehmen, nimmt an, hat angenommen | to accept, to take in | يستلم، يقبل
+- der Gefallen, - | favour | معروف، خدمة
+- gießen, gießt, hat gegossen | to water (plants) | يسقي
+- der Stock (Plural: Stockwerke) | floor, storey | طابق
+- klingeln, klingelt, hat geklingelt | to ring the bell | يقرع الجرس
+=== en
+titel: How to talk to your neighbours in German
+seo: Talking to neighbours in German: useful sentences
+meta: Say hello as the new neighbour, collect a parcel from the second floor, ask someone to water your plants: German sentences for real moments at home.
+alt: Neighbours of all ages chat around a bench in front of a block of flats
+---
+With neighbours you rarely have to look for a topic. The topic rings at the door: a parcel, a key, two eggs that are missing for the cake. Three situations come up again and again, and each needs only a few sentences.
+
+## "I'm new here"
+In many buildings it is the new person who says hello first. Ring the bell in the early evening or use the first meeting on the stairs:
+
+- {Guten Tag, ich bin Samir Haddad. Ich bin letzte Woche in den dritten Stock eingezogen.}
+- {Freut mich! Ich bin Frau Wolf aus dem ersten Stock.}
+- {Wenn etwas ist, klingeln Sie einfach.}
+
+Floors are counted from above the ground floor. {Der erste Stock} is one flight of stairs up, which is the second floor in American English. The ground floor is {das Erdgeschoss}.
+
+## The parcel
+You come home and find a note: {Ihr Paket ist bei Kaya, 2. Stock.} A neighbour took it in for you. Now you need two sentences:
+
+- {Guten Abend, Sie haben ein Paket für mich angenommen.}
+- {Vielen Dank! Das ist sehr nett von Ihnen.}
+
+If the parcel is with you, it goes the other way round: {Ich habe ein Paket für Sie.}
+
+## Ask a favour, offer one
+You are going away for a week and the tomatoes on the balcony are thirsty.
+
+- **Samir:** {Frau Wolf, darf ich Sie um einen Gefallen bitten?}
+- **Frau Wolf:** {Ja, natürlich. Worum geht es?}
+- **Samir:** {Ich bin nächste Woche nicht da. Könnten Sie vielleicht meine Blumen gießen?}
+- **Frau Wolf:** {Gern. Geben Sie mir einfach den Schlüssel.}
+- **Samir:** {Vielen Dank! Kann ich Ihnen auch mal helfen?}
+
+The last line matters. Favours between neighbours go back and forth, and a small one is easy to offer: {Ich gehe einkaufen. Brauchen Sie etwas?}
+
+## On the bench
+Sometimes there is no reason at all, only sunshine and a free seat. {Ist hier noch frei?} opens the door. Good questions for the first ten minutes are about the house and the area:
+
+- {Wohnen Sie schon lange hier?}
+- {Wissen Sie, wo man hier gut Brot kaufen kann?}
+- {Gibt es in der Nähe einen Spielplatz?}
+
+They are easy to answer, and you learn something useful. If someone keeps the chat short, do not take it personally. Not everyone wants to talk after work.
+
+> Start with {Sie} when you meet adults. In some buildings everybody says {du}, and then a neighbour will usually offer it to you.
+
+For short reactions that keep a chat going, see [five phrases for small talk](tag:01-02). When the music next door is too loud, you need [different sentences](tag:03-15).
+
+quiz: You find a note: {Ihr Paket ist bei Kaya, 2. Stock.} You ring there. What do you say?
+- [ ] {Ich habe ein Paket für Sie angenommen.}
+- [x] {Sie haben ein Paket für mich angenommen.}
+- [ ] {Könnten Sie morgen ein Paket für mich annehmen?}
+! The parcel is already with the Kayas and it is for you: {Sie haben … für mich}. The first sentence turns the roles round, and the third asks about tomorrow.
+=== de
+titel: Mit Nachbarn ins Gespräch kommen
+seo: Mit Nachbarn sprechen: einfache Sätze auf Deutsch
+meta: Neu im Haus? Mit diesen Sätzen stellst du dich vor, holst ein Paket ab und bittest um Hilfe. Einfache Dialoge für das Treppenhaus.
+alt: Nachbarn in jedem Alter unterhalten sich an einer Bank vor einem Wohnhaus
+---
+Ein Paket, ein Schlüssel oder zwei Eier für den Kuchen: Mit Nachbarn gibt es oft einen kleinen Grund zum Reden. Diese Sätze kannst du sofort benutzen.
+
+## Neu im Haus
+- Guten Tag, ich bin Samir Haddad. Ich bin letzte Woche in den dritten Stock eingezogen.
+- Freut mich! Ich bin Frau Wolf aus dem ersten Stock.
+- Wenn etwas ist, klingeln Sie einfach.
+
+Ganz unten ist das Erdgeschoss. Darüber ist der erste Stock.
+
+## Das Paket
+An deiner Tür ist ein Zettel: „Ihr Paket ist bei Kaya, 2. Stock.“ Du gehst zu Familie Kaya und sagst:
+
+- Guten Abend, Sie haben ein Paket für mich angenommen.
+- Vielen Dank! Das ist sehr nett von Ihnen.
+
+## Um einen Gefallen bitten
+- **Samir:** Frau Wolf, darf ich Sie um einen Gefallen bitten?
+- **Frau Wolf:** Ja, natürlich. Worum geht es?
+- **Samir:** Ich bin nächste Woche nicht da. Könnten Sie vielleicht meine Blumen gießen?
+- **Frau Wolf:** Gern. Geben Sie mir einfach den Schlüssel.
+- **Samir:** Vielen Dank! Kann ich Ihnen auch mal helfen?
+
+Du kannst auch selbst Hilfe anbieten: Ich gehe einkaufen. Brauchen Sie etwas?
+
+## Auf der Bank vor dem Haus
+- Ist hier noch frei?
+- Wohnen Sie schon lange hier?
+- Wissen Sie, wo man hier gut Brot kaufen kann?
+
+Manche Nachbarn reden gern, andere haben wenig Zeit. Das ist nicht böse gemeint.
+
+> Sag am Anfang „Sie“ zu Erwachsenen. In manchen Häusern sagen alle „du“. Dann bietet es dir meistens jemand an.
+
+Mehr kurze Antworten findest du bei den [fünf Sätzen für Small Talk](tag:01-02).
+
+quiz: Du findest einen Zettel: „Ihr Paket ist bei Kaya, 2. Stock.“ Du klingelst dort. Was sagst du?
+- [ ] Ich habe ein Paket für Sie angenommen.
+- [x] Sie haben ein Paket für mich angenommen.
+- [ ] Könnten Sie morgen ein Paket für mich annehmen?
+! Das Paket ist schon bei Familie Kaya, und es ist für dich.
+=== ar
+titel: كيف تتحدث مع جيرانك بالألمانية؟
+seo: التحدث مع الجيران بالألمانية: جمل لمواقف يومية
+meta: كيف تعرّف بنفسك جارًا جديدًا، وتستلم طردك من شقة أخرى، وتطلب من جارتك أن تسقي نباتاتك؟ جمل ألمانية قصيرة لمواقف حقيقية في المبنى.
+alt: جيران من أعمار مختلفة يتحدثون حول مقعد أمام مبنى سكني
+---
+يقول المثل العربي: «الجار قبل الدار». وفي المبنى الألماني قد يبدأ التعارف بطرد بريدي أو بمفتاح أو ببيضتين تنقصان الكعكة. إليك ثلاثة مواقف متكررة، ولكل موقف جمل قليلة.
+
+## أنا جديد هنا
+في مبانٍ كثيرة يبادر الساكن الجديد بالتحية، فلا تنتظر أن يطرق الجيران بابك أولًا:
+
+- {Guten Tag, ich bin Samir Haddad. Ich bin letzte Woche in den dritten Stock eingezogen.} مرحبًا، أنا سمير حداد، انتقلت الأسبوع الماضي إلى الطابق الثالث.
+- {Freut mich! Ich bin Frau Wolf aus dem ersten Stock.} تشرفنا، أنا السيدة فولف من الطابق الأول.
+- {Wenn etwas ist, klingeln Sie einfach.} إذا احتجت إلى شيء فاقرع الجرس.
+
+الطابق الأرضي هو {das Erdgeschoss}، وفوقه {der erste Stock}.
+
+## الطرد عند الجيران
+تجد على بابك ورقة: {Ihr Paket ist bei Kaya, 2. Stock.} أي إن الجيران استلموا طردك. اذهب إليهم وقل:
+
+- {Guten Abend, Sie haben ein Paket für mich angenommen.} مساء الخير، لقد استلمتم طردًا لي.
+- {Vielen Dank! Das ist sehr nett von Ihnen.} شكرًا جزيلًا، هذا لطف منكم.
+
+## طلب معروف
+- **سمير:** {Frau Wolf, darf ich Sie um einen Gefallen bitten?} هل لي أن أطلب منك معروفًا؟
+- **السيدة فولف:** {Ja, natürlich. Worum geht es?} طبعًا، ما الأمر؟
+- **سمير:** {Ich bin nächste Woche nicht da. Könnten Sie vielleicht meine Blumen gießen?} لن أكون هنا الأسبوع القادم. هل يمكنك أن تسقي أزهاري؟
+- **السيدة فولف:** {Gern. Geben Sie mir einfach den Schlüssel.} بكل سرور، أعطني المفتاح فقط.
+- **سمير:** {Vielen Dank! Kann ich Ihnen auch mal helfen?} شكرًا جزيلًا! هل يمكنني أن أساعدك أنا أيضًا في وقت ما؟
+
+والمبادرة أجمل من الطلب: {Ich gehe einkaufen. Brauchen Sie etwas?} أنا ذاهب للتسوق، هل تحتاج إلى شيء؟
+
+## على المقعد أمام المبنى
+- {Ist hier noch frei?} هل هذا المكان شاغر؟
+- {Wohnen Sie schon lange hier?} هل تسكن هنا منذ مدة طويلة؟
+- {Wissen Sie, wo man hier gut Brot kaufen kann?} هل تعرف أين يُباع هنا خبز جيد؟
+
+إذا كان رد الجار قصيرًا فلا تأخذ الأمر على نفسك، فبعض الناس يفضّلون الهدوء بعد العمل.
+
+> ابدأ مع البالغين بصيغة {Sie}. في بعض المباني يستعمل الجميع {du}، وعندها يعرضها عليك أحد الجيران عادةً.
+
+ولردود قصيرة تُبقي الحديث مستمرًا اقرأ [خمس عبارات للأحاديث الخفيفة](tag:01-02). أما الضوضاء ومواعيد الهدوء فلها [مقال آخر](tag:03-15).
+
+quiz: وجدت ورقة: {Ihr Paket ist bei Kaya, 2. Stock.} قرعت جرسهم، فماذا تقول؟
+- [ ] {Ich habe ein Paket für Sie angenommen.}
+- [x] {Sie haben ein Paket für mich angenommen.}
+- [ ] {Könnten Sie morgen ein Paket für mich annehmen?}
+! الطرد عند عائلة كايا وهو لك، فنقول {Sie haben … für mich}. الجملة الأولى تعكس الأدوار، والثالثة طلب ليوم غد.

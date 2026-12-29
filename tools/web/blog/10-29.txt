@@ -1,0 +1,171 @@
+tag: 10-29
+stufe: B1
+slug_de: satzklammer-einfach-erklaert
+links: grammar, b1, exercises
+siehe: 01-11, 01-29, 09-28
+vokabeln:
+- die Satzklammer, -n | sentence bracket | القوس الجملي (طرفا الفعل)
+- das Verb, -en | verb | فعل
+- der Hauptsatz, ¨-e | main clause | جملة رئيسية
+- der Nebensatz, ¨-e | subordinate clause | جملة فرعية
+- der Bogen, ¨- | arch | قوس
+- die Mitte (meist Singular) | middle | وسط
+- öffnen, öffnet, hat geöffnet | to open | يفتح
+- schließen, schließt, hat geschlossen | to close | يغلق
+=== en
+titel: The German sentence bracket: how the Satzklammer works
+seo: Satzklammer: the German sentence bracket explained
+meta: German splits the verb and puts the rest of the sentence in between. See the five typical brackets, what goes in the middle and what may stand outside.
+alt: A woman in a yellow helmet builds a small brick arch, with a spirit level lying in front of it
+---
+An arch stands because it has two pillars. Many German sentences are built the same way: one part of the verb stands near the beginning, the other at the end, and the information hangs between them. The name for this is {die Satzklammer}, the sentence bracket.
+
+{Ich **habe** gestern mit meiner Schwester lange **telefoniert**.}
+
+## Five brackets, one plan
+In a main clause the left pillar is the conjugated verb. The right pillar can be five different things:
+
+| Left | Middle | Right |
+| {Ich habe} | {den Schlüssel} | {gefunden.} (participle) |
+| {Wir müssen} | {morgen früh} | {aufstehen.} (infinitive) |
+| {Der Zug kommt} | {um acht} | {an.} (prefix) |
+| {Das Haus wird} | {im Sommer} | {gebaut.} (passive) |
+| {Sie wird} | {bestimmt} | {anrufen.} (future) |
+
+You may know some of these as separate rules, such as [separable verbs](tag:01-29). They are one rule. Once you see the frame, you no longer need five.
+
+Sometimes the right pillar has two stones: {Das Paket muss heute noch **abgeholt werden**.}
+
+## When the bracket begins with weil
+In a subordinate clause the pillars change. Now the connecting word opens the bracket, and all verb parts close it together:
+
+- {…, **weil** ich gestern mit meiner Schwester lange **telefoniert habe**.}
+- {…, **dass** wir morgen früh **aufstehen müssen**.}
+
+The conjugated verb goes to the very end. Compare {ich habe … telefoniert} with {weil ich … telefoniert habe}.
+
+## What may stand outside
+Nearly everything belongs inside. Two things usually come after the right pillar:
+
+1. **A comparison with als or wie:** {Sie hat besser gespielt als ihr Bruder.}
+2. **A whole clause:** {Er hat mir gesagt, dass er später kommt.}
+
+In conversation you also hear {Ich habe angerufen bei der Firma}. People add things they have forgotten. In writing, keep the detail inside: {Ich habe bei der Firma angerufen.}
+
+How to arrange several details in the middle is a separate topic, explained in [Te-ka-mo-lo](tag:09-28).
+
+## Build it in three steps
+1. Say the two pillars first: {Ich habe … gekauft.}
+2. Add one stone: {Ich habe ein Fahrrad gekauft.}
+3. Add another: {Ich habe gestern ein Fahrrad gekauft.}
+
+Speaking this way feels slow for a week or two. Then you begin to hear the end of the sentence before you get there.
+
+> When listening, do not decide too early. {Ich habe den Brief …} can end with {geschrieben}, {gelesen}, {verloren} or {vergessen}. The meaning arrives last.
+
+quiz: Which sentence is correct?
+- [ ] {Wir haben gegessen gestern Abend eine Pizza.}
+- [x] {Wir haben gestern Abend eine Pizza gegessen.}
+- [ ] {Wir gestern Abend haben eine Pizza gegessen.}
+! {Haben} is the left pillar in position two, {gegessen} the right pillar at the end. Time and object stand in between.
+=== de
+titel: Die Satzklammer: Das Verb hat zwei Teile
+seo: Satzklammer einfach erklärt mit Beispielen
+meta: Was gehört in die Mitte, was steht am Ende? Die deutsche Satzklammer mit Tabelle, Nebensätzen und einer Übung in drei Schritten.
+alt: Eine Frau mit gelbem Helm baut einen kleinen Bogen aus Ziegelsteinen, davor liegt eine Wasserwaage
+---
+Ein Bogen braucht zwei Pfeiler. Auch viele deutsche Sätze haben zwei Pfeiler: Ein Teil vom Verb steht am Anfang auf Position 2, der andere Teil steht am Ende. Das nennt man Satzklammer.
+
+Ich **habe** gestern mit meiner Schwester lange **telefoniert**.
+
+## Fünf Klammern, eine Regel
+
+| Links | Mitte | Rechts |
+| Ich habe | den Schlüssel | gefunden. |
+| Wir müssen | morgen früh | aufstehen. |
+| Der Zug kommt | um acht | an. |
+| Das Haus wird | im Sommer | gebaut. |
+| Sie wird | bestimmt | anrufen. |
+
+Im Hauptsatz steht links das konjugierte Verb. Rechts steht ein Partizip, ein Infinitiv oder eine Vorsilbe. Die Vorsilbe kennst du von den [trennbaren Verben](tag:01-29).
+
+Manchmal stehen rechts zwei Wörter: Das Paket muss heute noch **abgeholt werden**.
+
+## Die Klammer im Nebensatz
+Im Nebensatz beginnt die Klammer mit Wörtern wie „weil“ oder „dass“. Alle Teile vom Verb stehen dann am Ende:
+
+- …, **weil** ich gestern mit meiner Schwester lange **telefoniert habe**.
+- …, **dass** wir morgen früh **aufstehen müssen**.
+
+## Was steht nach der Klammer?
+Fast alles gehört in die Mitte. Nach der Klammer stehen meistens nur:
+
+1. Vergleiche mit „als“ oder „wie“: Sie hat besser gespielt als ihr Bruder.
+2. Nebensätze: Er hat mir gesagt, dass er später kommt.
+
+Viele Informationen in der Mitte? Dann hilft dir [Te-ka-mo-lo](tag:09-28).
+
+## Übung in drei Schritten
+1. Sag zuerst die zwei Pfeiler: Ich habe … gekauft.
+2. Füge eine Information hinzu: Ich habe ein Fahrrad gekauft.
+3. Füge noch eine hinzu: Ich habe gestern ein Fahrrad gekauft.
+
+> Warte beim Hören auf das Ende. „Ich habe den Brief …“ kann mit „geschrieben“, „gelesen“ oder „verloren“ enden.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Wir haben gegessen gestern Abend eine Pizza.
+- [x] Wir haben gestern Abend eine Pizza gegessen.
+- [ ] Wir gestern Abend haben eine Pizza gegessen.
+! „Haben“ steht auf Position 2, „gegessen“ steht am Ende. Die anderen Informationen stehen dazwischen.
+=== ar
+titel: القوس الجملي في الألمانية: لماذا ينقسم الفعل إلى جزأين؟
+seo: شرح Satzklammer: القوس الجملي في الألمانية
+meta: جزء من الفعل في الموقع الثاني وجزء في آخر الجملة وبينهما كل شيء: شرح Satzklammer بجدول واضح وأمثلة وتمرين من ثلاث خطوات.
+alt: امرأة ترتدي خوذة صفراء تبني قوسًا صغيرًا من الطوب وأمامه ميزان ماء
+---
+في العربية نقول «اتصلتُ أمس بأختي» فيأتي الفعل كاملًا في أول الجملة ونعرف الخبر فورًا. أما الألمانية فتقسم الفعل المركّب إلى جزأين وتضع بقية الكلام بينهما، كقوس يقوم على عمودين:
+
+{Ich **habe** gestern mit meiner Schwester lange **telefoniert**.}
+
+واسم هذا البناء {die Satzklammer}، أي القوس الجملي.
+
+## خمسة أقواس وقاعدة واحدة
+في الجملة الرئيسية يكون العمود الأول هو الفعل المصرّف، والعمود الأخير واحدًا من خمسة:
+
+| البداية | الوسط | النهاية |
+| {Ich habe} | {den Schlüssel} | {gefunden.} (تصريف ثالث) |
+| {Wir müssen} | {morgen früh} | {aufstehen.} (مصدر) |
+| {Der Zug kommt} | {um acht} | {an.} (سابقة منفصلة) |
+| {Das Haus wird} | {im Sommer} | {gebaut.} (مبني للمجهول) |
+| {Sie wird} | {bestimmt} | {anrufen.} (مستقبل) |
+
+ربما تعلمت بعضها قواعد متفرقة، مثل [الأفعال المنفصلة](tag:01-29)، وهي في الحقيقة قاعدة واحدة. وقد يحمل الطرف الأخير كلمتين: {Das Paket muss heute noch **abgeholt werden**.} يجب استلام الطرد اليوم.
+
+## القوس في الجملة الفرعية
+بعد {weil} و{dass} تتغير الأعمدة. أداة الربط تفتح القوس، وأجزاء الفعل كلها تغلقه معًا، والمصرّف منها هو الأخير:
+
+- {…, **weil** ich gestern mit meiner Schwester lange **telefoniert habe**.}
+- {…, **dass** wir morgen früh **aufstehen müssen**.}
+
+## ما الذي يبقى خارج القوس؟
+كل شيء تقريبًا يدخل في الوسط، إلا أمرين يأتيان عادة بعد النهاية:
+
+1. المقارنة مع {als} أو {wie}: {Sie hat besser gespielt als ihr Bruder.} لعبت أفضل من أخيها.
+2. جملة فرعية كاملة: {Er hat mir gesagt, dass er später kommt.} قال لي إنه سيأتي لاحقًا.
+
+وإن اجتمعت في الوسط معلومات عدة، فترتيبها في مقال [Te-ka-mo-lo](tag:09-28).
+
+## تمرين من ثلاث خطوات
+1. انطق العمودين أولًا: {Ich habe … gekauft.}
+2. أضف معلومة: {Ich habe ein Fahrrad gekauft.} اشتريت دراجة.
+3. أضف أخرى: {Ich habe gestern ein Fahrrad gekauft.}
+
+سيبدو الأمر بطيئًا في البداية، ثم تعتاد أن تفكر في نهاية الجملة قبل أن تصل إليها.
+
+> عند الاستماع لا تتعجل الفهم. فجملة {Ich habe den Brief …} قد تنتهي بـ{geschrieben} أي كتبتها، أو {gelesen} أي قرأتها، أو {verloren} أي أضعتها. المعنى يأتي في الآخر.
+
+quiz: أي جملة صحيحة؟
+- [ ] {Wir haben gegessen gestern Abend eine Pizza.}
+- [x] {Wir haben gestern Abend eine Pizza gegessen.}
+- [ ] {Wir gestern Abend haben eine Pizza gegessen.}
+! {haben} في الموقع الثاني و{gegessen} في آخر الجملة، وبينهما الزمن والمفعول به.

@@ -1,0 +1,178 @@
+tag: 06-09
+stufe: A1
+slug_de: schule-und-kurs-woerter
+links: a1, beginners, vocabulary, exercises
+siehe: 01-16, 03-03, 02-27
+vokabeln:
+- die Tafel, -n | board, blackboard | سبورة
+- das Heft, -e | exercise book | دفتر
+- der Stift, -e | pen, pencil | قلم
+- die Hausaufgabe, -n | homework | واجب منزلي
+- der Lehrer, - / die Lehrerin, -nen | teacher | معلم / معلمة
+- der Schüler, - / die Schülerin, -nen | (school) pupil | تلميذ / تلميذة
+- ankreuzen, kreuzt an, hat angekreuzt | to tick, to mark with a cross | يضع علامة أمام الجواب
+- wiederholen, wiederholt, hat wiederholt | to repeat | يعيد، يكرر
+=== en
+titel: German school and classroom words
+seo: German classroom vocabulary: school words for A1
+meta: Tafel, Heft, ankreuzen: the German words you need on the first day of a course, the instructions in exercises, and why a Schüler is not a Student.
+alt: Two learners at a blackboard with pennants that show the letters A to E
+---
+A, B, C, D, E: on the first day of a German course the letters are easy and the instructions are hard. {Schlagen Sie bitte das Buch auf.} Everybody opens a book, so you open yours too. After this list you will know why.
+
+## Things in the room
+
+| {der} | {die} | {das} |
+| {der Stift} (pen) | {die Tafel} (board) | {das Buch} (book) |
+| {der Tisch} (table) | {die Tasche} (bag) | {das Heft} (exercise book) |
+| {der Stuhl} (chair) | {die Schere} (scissors) | {das Wörterbuch} (dictionary) |
+
+Notice {die Schere}: English scissors are plural, the German pair is one thing. To ask for something, use {ein} or {einen}: {Hast du einen Stift für mich?}
+
+## What people say in class
+The teacher:
+
+- {Hören Sie bitte zu.} Please listen.
+- {Schlagen Sie das Buch auf, Seite zwölf.} Open the book, page twelve.
+- {Arbeiten Sie zu zweit.} Work in pairs.
+- {Lesen Sie den Text laut.} Read the text aloud.
+
+And you:
+
+- {Wie heißt das auf Deutsch?} What is that called in German?
+- {Wie schreibt man das?} How do you spell that?
+- {Können Sie das bitte wiederholen?} Could you repeat that, please?
+- {Ich habe eine Frage.} I have a question.
+- {Ich bin fertig.} I've finished.
+
+In a class with {du}, the teacher's sentences are shorter: {Hör zu! Schlag das Buch auf!} How this form works is explained in our article on [the imperative](tag:02-27).
+
+## What the exercise says
+These verbs stand above nearly every task, in course books and in exams:
+
+- {ankreuzen}: put a cross at the right answer. {Kreuzen Sie an.}
+- {ergänzen}: fill in what is missing.
+- {verbinden}: connect two parts.
+- {unterstreichen}: draw a line under a word.
+- {ausfüllen}: fill in a form.
+
+## Schüler or Student?
+Here German is stricter than English. {Der Schüler} and {die Schülerin} go to school. {Der Student} and {die Studentin} study at a university. In a language course you are {der Teilnehmer} or {die Teilnehmerin}, a participant. How school itself is organised is another subject: see [the German school system](tag:01-16).
+
+> Put small notes on things at home: {der Tisch, die Tasche, das Heft}. Always with the article.
+
+If you are still working on the letters, the three alphabet lessons in our [beginners' course](page:beginners) are free and need no account.
+
+quiz: {Mein Bruder ist acht Jahre alt und geht in die Schule. Er ist …}
+- [ ] {Student.}
+- [x] {Schüler.}
+- [ ] {Lehrer.}
+! A child at school is {ein Schüler}. {Ein Student} is at university, and {ein Lehrer} teaches.
+=== de
+titel: Wörter für Schule und Deutschkurs
+seo: Wörter für Schule und Kurs: Deutsch A1
+meta: Tafel, Heft, Stift und Hausaufgabe: einfache Wörter für den Deutschkurs. Du lernst auch die Anweisungen in Übungen wie ankreuzen und ergänzen.
+alt: Zwei Lernende stehen an einer Tafel mit Wimpeln und den Buchstaben A bis E
+---
+Dein Deutschkurs beginnt. Die Lehrerin schreibt A, B, C, D und E an die Tafel. Dann sagt sie: „Schlagen Sie bitte das Buch auf.“ Was machst du? Du öffnest das Buch.
+
+## Dinge im Kursraum
+
+| der | die | das |
+| der Stift | die Tafel | das Buch |
+| der Tisch | die Tasche | das Heft |
+| der Stuhl | die Schere | das Wörterbuch |
+
+Du hast keinen Stift? Dann frag: „Hast du einen Stift für mich?“
+
+## Das sagt man im Kurs
+Die Lehrerin sagt:
+
+- Hören Sie bitte zu.
+- Schlagen Sie das Buch auf, Seite zwölf.
+- Arbeiten Sie zu zweit.
+- Lesen Sie den Text laut.
+
+Du sagst:
+
+- Wie heißt das auf Deutsch?
+- Wie schreibt man das?
+- Können Sie das bitte wiederholen?
+- Ich habe eine Frage.
+- Ich bin fertig.
+
+Sagt ihr im Kurs „du“? Dann sagt die Lehrerin: „Hör zu!“ und „Schlag das Buch auf!“ Mehr dazu liest du im Text über den [Imperativ](tag:02-27).
+
+## Das steht in der Übung
+- ankreuzen: Mach ein Kreuz bei der richtigen Antwort.
+- ergänzen: Ein Wort fehlt. Schreib das Wort.
+- verbinden: Zwei Teile gehören zusammen. Mach eine Linie.
+- unterstreichen: Mach eine Linie unter das Wort.
+- ausfüllen: Schreib deine Daten in ein Formular.
+
+## Schüler oder Student?
+Ein Schüler geht in die Schule. Eine Studentin lernt an der Universität. Im Deutschkurs bist du ein Teilnehmer oder eine Teilnehmerin. Mehr über die Schule liest du im Text über das [Schulsystem](tag:01-16).
+
+> Schreib kleine Zettel für deine Wohnung: der Tisch, die Tasche, das Heft. Schreib immer den Artikel dazu.
+
+quiz: Mein Bruder ist acht Jahre alt und geht in die Schule. Er ist …
+- [ ] Student.
+- [x] Schüler.
+- [ ] Lehrer.
+! Ein Kind in der Schule ist ein Schüler. Ein Student ist an der Universität. Ein Lehrer unterrichtet.
+=== ar
+titel: كلمات المدرسة والصف بالألمانية للمبتدئين
+seo: كلمات المدرسة والصف بالألمانية A1 مع أمثلة
+meta: كلمات تحتاج إليها في أول يوم من دورة الألمانية: أدوات الصف، وتعليمات المعلم والتمارين مثل ankreuzen، والفرق بين Schüler وStudent.
+alt: متعلمان عند سبورة عُلّقت عليها أعلام صغيرة بالحروف من A إلى E
+---
+في أول يوم من الدورة تكون الحروف سهلة والتعليمات صعبة. تقول المعلمة: {Schlagen Sie bitte das Buch auf.} فيفتح الجميع كتبهم، وتفتح كتابك مثلهم. بعد هذه القائمة ستفهم الجملة بنفسك.
+
+## أشياء في الصف
+
+| {der} | {die} | {das} |
+| {der Stift} قلم | {die Tafel} سبورة | {das Buch} كتاب |
+| {der Tisch} طاولة | {die Tasche} حقيبة | {das Heft} دفتر |
+| {der Stuhl} كرسي | {die Schere} مقص | {das Wörterbuch} قاموس |
+
+لا تعتمد على جنس الكلمة العربية: المقص مذكر عندنا و{die Schere} مؤنثة، والطاولة مؤنثة و{der Tisch} مذكر. وإن نسيت قلمك فاسأل: {Hast du einen Stift für mich?} هل عندك قلم لي؟
+
+## ماذا يقال في الصف؟
+يقول المعلم:
+
+- {Hören Sie bitte zu.} استمعوا من فضلكم.
+- {Schlagen Sie das Buch auf, Seite zwölf.} افتحوا الكتاب على الصفحة 12.
+- {Arbeiten Sie zu zweit.} اعملوا في مجموعات من اثنين.
+- {Lesen Sie den Text laut.} اقرؤوا النص بصوت عالٍ.
+
+وتقول أنت:
+
+- {Wie heißt das auf Deutsch?} ما اسم هذا بالألمانية؟
+- {Wie schreibt man das?} كيف يُكتب هذا؟
+- {Können Sie das bitte wiederholen?} هل يمكنك إعادة ذلك من فضلك؟
+- {Ich habe eine Frage.} عندي سؤال.
+- {Ich bin fertig.} انتهيت.
+
+وإذا كان التخاطب بصيغة {du} قيل لك: {Hör zu!} و{Schlag das Buch auf!} والشرح في مقال [صيغة الأمر](tag:02-27).
+
+## ماذا يطلب التمرين؟
+تجد هذه الأفعال فوق معظم التمارين، وفي الامتحانات أيضًا:
+
+- {ankreuzen}: ضع علامة أمام الجواب الصحيح
+- {ergänzen}: أكمل الناقص
+- {verbinden}: صِل بين جزأين
+- {unterstreichen}: ضع خطًا تحت الكلمة
+- {ausfüllen}: املأ الاستمارة
+
+## {Schüler} أم {Student}؟
+تفرّق العربية بين «تلميذ» و«طالب»، لكننا نقول أحيانًا «طالب» لمن هو في المدرسة. الألمانية أدق هنا: {der Schüler} و{die Schülerin} في المدرسة، و{der Student} و{die Studentin} في الجامعة. أما في دورة اللغة فأنت {Teilnehmer} أو {Teilnehmerin} أي مشارك أو مشاركة. وعن المدارس نفسها اقرأ [النظام المدرسي في ألمانيا](tag:01-16).
+
+> علّق أوراقًا صغيرة على الأشياء في بيتك: {der Tisch, die Tasche, das Heft}، ودائمًا مع أداة التعريف.
+
+وإن كنت ما زلت تتعلم الحروف، فدروس الأبجدية الثلاثة في [دورة المبتدئين](page:beginners) مجانية ولا تحتاج إلى حساب.
+
+quiz: {Mein Bruder ist acht Jahre alt und geht in die Schule. Er ist …}
+- [ ] {Student.}
+- [x] {Schüler.}
+- [ ] {Lehrer.}
+! الطفل في المدرسة {ein Schüler}. أما {ein Student} ففي الجامعة، و{ein Lehrer} هو المعلم.

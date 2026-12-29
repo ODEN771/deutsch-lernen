@@ -1,0 +1,143 @@
+tag: 02-11
+stufe: B1
+slug_de: karneval-fasching-fastnacht-unterschied
+links: b1, vocabulary, reading
+siehe: 01-06, 01-04, 02-25
+vokabeln:
+- der Karneval (usually singular) | carnival (Rhineland) | الكرنفال (في منطقة الراين)
+- das Kostüm, -e | costume | زي تنكري
+- sich verkleiden, verkleidet sich, hat sich verkleidet | to dress up | يتنكر
+- der Umzug, ¨-e | parade; also: moving house | موكب؛ وتعني أيضًا الانتقال إلى مسكن آخر
+- die Fastenzeit, -en | Lent, fasting period | موسم الصوم
+- die Maske, -n | mask | قناع
+- feiern, feiert, hat gefeiert | to celebrate | يحتفل
+=== en
+titel: Karneval, Fasching, Fastnacht: what is the difference?
+seo: Karneval, Fasching or Fastnacht? The difference
+meta: Three words for one season: where people say Karneval, Fasching or Fastnacht, what each word means and why the date moves every year with Easter.
+alt: People in historical costumes get ready backstage in a theatre
+---
+Ask for a {Karnevalskostüm} in Munich and people will understand you, but they would probably call it a {Faschingskostüm}. The word tells you roughly where you are. The season behind it is the same: the lively days before Lent.
+
+## Three words, three regions
+
+| Word | Mostly used in |
+| {der Karneval} | the Rhineland, for example Cologne and Düsseldorf |
+| {der Fasching} | much of Bavaria, Saxony, Austria |
+| {die Fastnacht} | the south-west, Mainz, parts of Bavaria |
+
+The borders are not sharp. In the south-west you will also see the spelling {Fasnacht}, without a t in the middle.
+
+## What the words say about fasting
+{Fastnacht} once meant the evening before the fast began. {Fasching} comes from an old word for serving drinks before Lent. The origin of {Karneval} is not certain. One common explanation is the medieval Latin {carne levare}, "to take away meat".
+
+So all three point to the same idea: eat, drink and celebrate now, because the quiet weeks are coming.
+
+## Different places, different customs
+In Cologne, {Weiberfastnacht} opens the street carnival on a Thursday. Women may cut off men's ties, so nobody wears a good one. The high point is the parade on {Rosenmontag}, when people on the floats throw sweets, called {Kamelle}. The shout is {Alaaf!} In Düsseldorf and Mainz it is {Helau!}
+
+In many towns of the Swabian-Alemannic south-west you meet carved wooden masks and costumes that are handed down in families. Elsewhere, children simply go to nursery or school dressed as pirates or animals.
+
+{Rosenmontag} is not a public holiday in any state. In the carnival strongholds, however, many schools, offices and shops close.
+
+## Why the date moves
+The season officially opens on 11 November at 11:11 in the Rhineland. The end depends on Easter. {Aschermittwoch}, Ash Wednesday, is always 46 days before Easter Sunday, and {Rosenmontag} is two days earlier.
+
+| | 2027 | 2028 |
+| {Weiberfastnacht} | 4 February | 24 February |
+| {Rosenmontag} | 8 February | 28 February |
+| {Aschermittwoch} | 10 February | 1 March |
+
+> {Der Umzug} is a carnival parade, but also a house move. {Am Montag ist Umzug} can mean either, so listen for the context.
+
+A useful question for colleagues is {Als was verkleidest du dich?} (What are you dressing up as?) If you like customs with costumes, read about [the children who dress as kings in January](tag:01-06). The [overview of the 16 states](tag:01-04) helps with the map.
+
+quiz: Your friend says: {Ich verkleide mich ___ Pirat.} Which word is missing?
+- [ ] {wie}
+- [x] {als}
+- [ ] {für}
+! After {sich verkleiden} you name the role with {als}: {Ich verkleide mich als Pirat.}
+=== de
+titel: Karneval, Fasching oder Fastnacht: Wie heißt es wo?
+seo: Karneval, Fasching, Fastnacht: der Unterschied
+meta: Karneval am Rhein, Fasching in Bayern, Fastnacht im Südwesten: Was bedeuten die drei Wörter und warum ändert sich das Datum jedes Jahr?
+alt: Menschen in historischen Kostümen bereiten sich hinter der Bühne eines Theaters vor
+---
+In Köln feiert man Karneval, in München Fasching und in Mainz Fastnacht. Gemeint ist immer dieselbe Zeit: die bunten Tage vor der Fastenzeit.
+
+## Welches Wort hört man wo?
+
+| Wort | Vor allem hier |
+| der Karneval | im Rheinland, zum Beispiel in Köln und Düsseldorf |
+| der Fasching | in großen Teilen Bayerns, in Sachsen und Österreich |
+| die Fastnacht | im Südwesten, in Mainz und in Teilen Bayerns |
+
+Die Grenzen sind nicht ganz klar. Im Südwesten liest man auch „Fasnacht“.
+
+## Was bedeuten die Wörter?
+Fastnacht war früher der Abend vor dem Beginn der Fastenzeit. Das Wort Fasching kommt von einem alten Wort für das Ausschenken von Getränken vor dem Fasten. Woher das Wort Karneval kommt, weiß man nicht genau. Vielleicht kommt es vom lateinischen „carne levare“, also „Fleisch wegnehmen“.
+
+## So feiert man
+In Köln beginnt der Straßenkarneval an Weiberfastnacht, einem Donnerstag. Am Rosenmontag gibt es einen großen Umzug, und von den Wagen fliegen Süßigkeiten. In Köln ruft man „Alaaf!“, in Düsseldorf und Mainz „Helau!“. Im Südwesten tragen viele Gruppen Masken aus Holz.
+
+Der Rosenmontag ist kein gesetzlicher Feiertag. In den Hochburgen bleiben aber viele Schulen, Büros und Geschäfte geschlossen.
+
+## Warum ist das Datum jedes Jahr anders?
+Im Rheinland beginnt die Saison am 11. November um 11:11 Uhr. Das Ende hängt von Ostern ab: Der Aschermittwoch liegt immer 46 Tage vor dem Ostersonntag.
+
+| | 2027 | 2028 |
+| Weiberfastnacht | 4. Februar | 24. Februar |
+| Rosenmontag | 8. Februar | 28. Februar |
+| Aschermittwoch | 10. Februar | 1. März |
+
+> „Umzug“ hat zwei Bedeutungen: Menschen ziehen im Kostüm durch die Stadt, oder jemand zieht in eine neue Wohnung.
+
+Auch im Januar tragen manche Kinder Kostüme: Lies mehr über [die Sternsinger](tag:01-06).
+
+quiz: Dein Freund sagt: Ich verkleide mich ___ Pirat. Welches Wort fehlt?
+- [ ] wie
+- [x] als
+- [ ] für
+! Nach „sich verkleiden“ nennt man die Rolle mit „als“: Ich verkleide mich als Pirat.
+=== ar
+titel: Karneval أم Fasching أم Fastnacht؟ ثلاثة أسماء لموسم واحد
+seo: الفرق بين Karneval و Fasching و Fastnacht في ألمانيا
+meta: لماذا يقول أهل كولونيا Karneval وأهل ميونخ Fasching؟ تعرّف على معنى الكلمات الثلاث ومناطق استخدامها، ولماذا يتغير موعد الكرنفال كل عام.
+alt: أشخاص بأزياء تاريخية يستعدون خلف كواليس المسرح
+---
+للكرنفال في ألمانيا أكثر من اسم، والاسم الذي تسمعه يدلك على المنطقة التي أنت فيها: {Karneval} في كولونيا، و{Fasching} في ميونخ، و{Fastnacht} في ماينتس. والموسم واحد: أيام المرح التي تسبق الصوم الكبير عند المسيحيين.
+
+## أين تُستخدم كل كلمة؟
+
+| الكلمة | المناطق الرئيسية |
+| {der Karneval} | منطقة الراين، مثل كولونيا ودوسلدورف |
+| {der Fasching} | أجزاء واسعة من بافاريا، وساكسونيا، والنمسا |
+| {die Fastnacht} | الجنوب الغربي، وماينتس، وأجزاء من بافاريا |
+
+هذه الحدود تقريبية. وفي الجنوب الغربي قد تجد الكلمة مكتوبة {Fasnacht} من دون حرف t في الوسط.
+
+## الصوم مختبئ في الكلمات
+الفعل {fasten} يعني «يصوم»، ومنه جاءت {Fastnacht}، أي المساء الذي يسبق بداية الصوم. أما {Fasching} فأصلها كلمة قديمة عن تقديم الشراب قبل الصوم. ولا يُعرف أصل {Karneval} على وجه اليقين، وأحد التفسيرات الشائعة أنه من اللاتينية {carne levare}، أي «رفع اللحم» عن المائدة.
+
+## عادات تختلف من مدينة إلى أخرى
+يبدأ كرنفال الشوارع في كولونيا يوم خميس اسمه {Weiberfastnacht}، وقد تقص فيه النساء ربطات عنق الرجال. والذروة موكب {Rosenmontag}، حين تُرمى الحلوى من العربات على الناس. الهتاف في كولونيا {Alaaf!}، وفي دوسلدورف وماينتس {Helau!} أما في الجنوب الغربي فتشتهر الأقنعة الخشبية المنحوتة.
+
+ولا يُعد {Rosenmontag} عطلة رسمية في أي ولاية، لكن كثيرًا من المدارس والمكاتب والمتاجر تغلق في معاقل الكرنفال.
+
+## لماذا يتغير الموعد؟
+يُفتتح الموسم في منطقة الراين يوم 11 نوفمبر في الساعة 11:11. أما نهايته فمرتبطة بعيد الفصح، الذي يُحسب موعده بالاعتماد على القمر: يقع {Aschermittwoch} دائمًا قبل أحد الفصح بستة وأربعين يومًا. ولذلك يتقدم الموعد أو يتأخر من عام إلى آخر، لكنه يبقى قريبًا من نهاية الشتاء، بخلاف رمضان الذي يدور على فصول السنة كلها.
+
+| | 2027 | 2028 |
+| {Weiberfastnacht} | 4 فبراير | 24 فبراير |
+| {Rosenmontag} | 8 فبراير | 28 فبراير |
+| {Aschermittwoch} | 10 فبراير | 1 مارس |
+
+> لكلمة {der Umzug} معنيان: موكب الكرنفال، والانتقال إلى مسكن جديد. السياق هو الذي يحدد المقصود.
+
+وإذا أردت أن تتعرف على عادة أخرى يرتدي فيها الأطفال أزياء خاصة، فاقرأ عن [أطفال النجمة في يناير](tag:01-06).
+
+quiz: يقول صديقك إنه سيتنكر في زي قرصان: {Ich verkleide mich ___ Pirat.} ما الكلمة الناقصة؟
+- [ ] {wie}
+- [x] {als}
+- [ ] {für}
+! بعد الفعل {sich verkleiden} نذكر الشخصية مع {als}: {Ich verkleide mich als Pirat.}

@@ -1,0 +1,127 @@
+tag: 04-20
+stufe: B1
+slug_de: hamburg-hafen-bruecken-speicherstadt
+links: reading, b1, vocabulary
+siehe: 01-04, 03-07, 02-25
+vokabeln:
+- der Hafen, ¨- | port, harbour | ميناء
+- der Speicher, - | warehouse; (computer) memory | مستودع؛ ذاكرة (الحاسوب)
+- die Brücke, -n | bridge | جسر
+- das Fleet, -e | canal in Hamburg | قناة مائية (في هامبورغ)
+- der Backstein, -e | brick | طوب
+- die Landungsbrücke, -n | landing stage, pier | رصيف رسوّ السفن
+- die Aussicht, -en | view | إطلالة
+=== en
+titel: Hamburg: port, bridges and Speicherstadt
+seo: Hamburg guide: port, Speicherstadt and Elbe tunnel
+meta: A seaport far from the sea, more than 2,500 bridges and a city of brick warehouses: what to see in Hamburg, what it costs and how people say hello.
+alt: A container port with cranes and ships in the morning sun
+---
+{Moin!} In Hamburg you can say it in the morning, at noon and at ten in the evening. It means hello, and one {Moin} is enough. If someone answers with nothing more than {Moin}, that is a complete and friendly reply.
+
+## A seaport without a sea
+Hamburg is Germany's largest seaport, yet it lies on the Elbe, more than 100 kilometres from the North Sea. In 2025 the port handled 8.3 million standard containers. It counts 7 May 1189 as its birthday.
+
+One of the best free sights is under the water. {Der Alte Elbtunnel} opened in 1911, is 426.5 metres long and leads under the river from the {Landungsbrücken} to the island of Steinwerder. Pedestrians and cyclists pay nothing (as of 2026). On the other side you turn round and see the city across the river.
+
+## Speicherstadt: a city for coffee and tea
+{Der Speicher} is a warehouse, and {die Speicherstadt} is a whole district of them, built in red brick from 1883 on wooden piles. Coffee, cocoa and tea were stored here. Since 2015 it has been a UNESCO World Heritage Site together with the {Kontorhausviertel}, the office quarter next door, where the {Chilehaus} stands.
+
+You already know the word from your computer: {der Speicher} is also the memory, and {speichern} means "to save a file".
+
+Between the buildings run narrow canals called {Fleete}. Boat tours go through them, but only when the water level is right, because the tide reaches the city.
+
+## More than 2,500 bridges
+Hamburg's tourist office counts over 2,500 bridges, more than Amsterdam or Venice. Many are so short that you cross them without noticing.
+
+For a view, go up to the {Plaza} of the {Elbphilharmonie}, the concert hall with the wavy roof. The {Plaza} is 37 metres up. It used to be free, but since October 2026 a ticket has cost 5 euros.
+
+## Words for a day in Hamburg
+- {Wo fahren die Hafenrundfahrten ab?} Where do the harbour tours leave?
+- {Ein Fischbrötchen mit Matjes, bitte.} One fish roll with young herring, please.
+- {Fährt die Fähre auch sonntags?} Does the ferry run on Sundays too?
+- {Bei diesem Schmuddelwetter bleibe ich drinnen.} {Schmuddelwetter} is the northern word for grey, wet and windy days.
+
+> Hamburg is a city and a federal state at the same time. Its full name is {Freie und Hansestadt Hamburg}, which is why the number plates begin with HH.
+
+How a city can be a state is explained in [the 16 German states](tag:01-04). Where the Elbe comes from is part of our article on [German rivers](tag:03-07).
+
+quiz: {Im Speicher lagerten die Händler Kaffee, Kakao und Tee.} What is {der Speicher} here?
+- [x] {ein Haus für Waren}
+- [ ] {ein Teil vom Computer}
+- [ ] {ein Schiff im Hafen}
+! The traders stored goods there, so it is a warehouse. The computer meaning exists too, but you cannot keep coffee in it.
+=== de
+titel: Hamburg: Hafen, Brücken und Speicherstadt
+seo: Hamburg entdecken: Hafen, Speicherstadt, Elbtunnel
+meta: Ein Seehafen weit weg vom Meer, über 2.500 Brücken und Lagerhäuser aus Backstein: Hamburg für Deutschlernende, mit Tipps und Wörtern.
+alt: Ein Containerhafen mit Kränen und Schiffen in der Morgensonne
+---
+„Moin!“ Das sagt man in Hamburg morgens, mittags und abends. Es bedeutet „Hallo“, und ein „Moin“ reicht.
+
+## Ein Seehafen ohne Meer
+Hamburg hat den größten Seehafen Deutschlands. Die Stadt liegt aber nicht am Meer, sondern an der Elbe. Bis zur Nordsee sind es mehr als 100 Kilometer. 2025 wurden im Hafen 8,3 Millionen Standardcontainer umgeschlagen.
+
+Unter der Elbe gibt es seit 1911 einen Tunnel. Der Alte Elbtunnel ist 426,5 Meter lang. Er beginnt bei den Landungsbrücken. Wer zu Fuß geht oder Rad fährt, bezahlt nichts (Stand 2026). Auf der anderen Seite hast du eine schöne Aussicht auf die Stadt.
+
+## Die Speicherstadt
+Ein Speicher ist ein Haus für Waren. Ab 1883 baute man in Hamburg einen ganzen Stadtteil aus solchen Häusern. Sie sind aus rotem Backstein und stehen auf Holzpfählen. Dort lagerten zum Beispiel Kaffee, Kakao und Tee. Seit 2015 gehört die Speicherstadt zusammen mit dem Kontorhausviertel zum UNESCO-Welterbe.
+
+Das Wort kennst du vielleicht vom Computer: Auch er hat einen Speicher, und du kannst Dateien speichern.
+
+Zwischen den Häusern liegen schmale Kanäle. In Hamburg heißen sie Fleete.
+
+## Über 2.500 Brücken
+Hamburg hat mehr Brücken als Amsterdam oder Venedig. Viele sind sehr kurz. Eine gute Aussicht hast du von der Plaza der Elbphilharmonie in 37 Metern Höhe. Seit Oktober 2026 kostet der Besuch 5 Euro.
+
+## Sätze für einen Tag in Hamburg
+- Wo fahren die Hafenrundfahrten ab?
+- Ein Fischbrötchen mit Matjes, bitte.
+- Fährt die Fähre auch sonntags?
+
+> Hamburg ist eine Stadt und zugleich ein Bundesland. Der volle Name ist „Freie und Hansestadt Hamburg“. Deshalb beginnen die Autokennzeichen mit HH.
+
+Mehr dazu steht im Text über die [16 Bundesländer](tag:01-04). Über die Elbe liest du etwas im Text über [deutsche Flüsse](tag:03-07).
+
+quiz: „Im Speicher lagerten die Händler Kaffee, Kakao und Tee.“ Was ist der Speicher hier?
+- [x] ein Haus für Waren
+- [ ] ein Teil vom Computer
+- [ ] ein Schiff im Hafen
+! Die Händler lagerten dort Waren. Es ist also ein Lagerhaus. Die Bedeutung beim Computer gibt es auch, sie passt hier aber nicht.
+=== ar
+titel: هامبورغ: ميناء بعيد عن البحر وأكثر من 2500 جسر
+seo: هامبورغ: الميناء ومدينة المستودعات ونفق الإلبه
+meta: دليل قصير إلى هامبورغ لمتعلمي الألمانية: الميناء والنفق القديم تحت النهر وحي المستودعات Speicherstadt، مع كلمات وجمل تنفعك في زيارتك.
+alt: ميناء حاويات فيه رافعات وسفن في شمس الصباح
+---
+{Moin!} تحية تصلح في هامبورغ صباحًا وظهرًا ومساءً، ومعناها ببساطة «مرحبًا». قلها مرة واحدة، فإذا جاءك الرد {Moin} فقط فهو رد كامل وودود.
+
+## ميناء بحري بلا بحر
+في هامبورغ أكبر ميناء بحري في ألمانيا، لكن المدينة تقع على نهر الإلبه {die Elbe}، على بعد أكثر من 100 كيلومتر من بحر الشمال. وقد مرّ عبر الميناء في عام 2025 نحو 8.3 مليون حاوية قياسية.
+
+وتحت النهر نفق للمشاة وراكبي الدراجات اسمه {der Alte Elbtunnel}. افتُتح عام 1911 وطوله 426.5 مترًا، ويبدأ عند {Landungsbrücken}، أي أرصفة السفن. المرور فيه مجاني للمشاة وراكبي الدراجات (حتى عام 2026)، ومن الضفة الأخرى ترى المدينة أمامك.
+
+## حي المستودعات
+{der Speicher} هو المستودع، و{die Speicherstadt} حي كامل من المستودعات، بُني من الطوب الأحمر ابتداءً من عام 1883 فوق ركائز خشبية. هنا خُزّن البن والكاكاو والشاي. ومنذ عام 2015 صار الحي، مع حي المكاتب المجاور {Kontorhausviertel}، من مواقع التراث العالمي لليونسكو.
+
+للكلمة معنى آخر تعرفه من حاسوبك: {der Speicher} هي الذاكرة، و{speichern} تعني حفظ الملف. وفي العربية نجد الصلة نفسها، فنحن «نخزّن» البضائع و«نخزّن» البيانات.
+
+وبين المباني قنوات ضيقة تسمى {Fleete}، تمر فيها القوارب السياحية حين يسمح منسوب الماء، لأن المد والجزر يصلان إلى المدينة.
+
+## جسور وإطلالة
+يذكر مكتب السياحة في هامبورغ أن فيها أكثر من 2500 جسر، أي أكثر مما في أمستردام أو البندقية. ومن أجمل الإطلالات شرفة {Plaza} في قاعة الحفلات {Elbphilharmonie}، على ارتفاع 37 مترًا. كان الدخول مجانيًا، ومنذ أكتوبر 2026 صار سعر التذكرة 5 يوروهات.
+
+## جمل ليوم في هامبورغ
+- {Wo fahren die Hafenrundfahrten ab?} من أين تنطلق جولات الميناء؟
+- {Fährt die Fähre auch sonntags?} هل تعمل العبّارة أيام الأحد أيضًا؟
+- {Ein Fischbrötchen, bitte.} شطيرة سمك من فضلك.
+
+> هامبورغ مدينة وولاية في الوقت نفسه، واسمها الكامل {Freie und Hansestadt Hamburg}، ولذلك تبدأ لوحات السيارات فيها بالحرفين HH.
+
+لمعرفة المزيد عن ذلك اقرأ مقال [الولايات الألمانية الست عشرة](tag:01-04)، وعن النهر مقال [أنهار ألمانيا](tag:03-07).
+
+quiz: {Im Speicher lagerten die Händler Kaffee, Kakao und Tee.} ما معنى {der Speicher} هنا؟
+- [x] {ein Haus für Waren}
+- [ ] {ein Teil vom Computer}
+- [ ] {ein Schiff im Hafen}
+! كان التجار يخزنون البضائع فيه، فهو مستودع. أما معنى ذاكرة الحاسوب فموجود أيضًا لكنه لا يناسب هذه الجملة.

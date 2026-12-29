@@ -1,0 +1,159 @@
+tag: 02-24
+stufe: A2
+slug_de: in-der-apotheke-auf-deutsch
+links: a2, speaking, vocabulary
+siehe: 01-13, 02-08, 01-08
+vokabeln:
+- die Apotheke, -n | pharmacy | صيدلية
+- das Rezept, -e | prescription | وصفة طبية
+- das Medikament, -e | medicine | دواء
+- die Tablette, -n | tablet, pill | قرص، حبة دواء
+- der Notdienst, -e | out-of-hours service | خدمة المناوبة
+- die Zuzahlung, -en | co-payment | مساهمة المريض في الثمن
+- die Nebenwirkung, -en | side effect | أثر جانبي
+- einnehmen, nimmt ein, hat eingenommen | to take (medicine) | يتناول (دواءً)
+=== en
+titel: At the German pharmacy: what to say
+seo: At the German pharmacy: phrases and prescriptions
+meta: Collect a prescription, describe a problem and ask how to take a medicine in German. Plus Apotheke or Drogerie, co-payment and night service.
+alt: A pharmacist hands a woman with a scarf a small packet
+---
+Look for the big red A. It marks {die Apotheke}, the place where you hand in a prescription. {Die Drogerie} sounds like "drugstore", but it sells shampoo, cleaning products, baby food and vitamins. Many medicines are sold only in a pharmacy, even some that need no prescription.
+
+## With a prescription
+{Das Rezept} is a prescription from the doctor. It also means a cooking recipe, but the place makes the meaning clear. With public health insurance you normally get an electronic one, {das E-Rezept}. You put your health insurance card into the reader at the counter.
+
+- {Guten Tag, ich möchte ein E-Rezept einlösen.} Hello, I'd like to collect an e-prescription.
+- {Das Medikament ist nicht da. Wir können es bestellen.} We don't have the medicine here. We can order it.
+- {Wann kann ich es abholen?} When can I pick it up?
+
+Do not wait too long. As of 2026, public insurance pays for most of these prescriptions only if you collect the medicine within 28 days.
+
+Adults usually pay part of the price themselves, {die Zuzahlung}. A law passed in 2026 sets it at 10 percent of the price from January 2027, with a minimum of 7.50 euros and a maximum of 15 euros per medicine, but never more than the medicine costs.
+
+## Without a prescription
+Say what is wrong and for how long. Then expect questions.
+
+- {Ich habe seit gestern Halsschmerzen. Was können Sie mir empfehlen?} I've had a sore throat since yesterday. What can you recommend?
+- {Nehmen Sie noch andere Medikamente?} Are you taking any other medicines?
+- {Haben Sie Allergien?} Do you have any allergies?
+
+Mention pregnancy, chronic illnesses and all other medicines, even if nobody asks. For more body words, see this list of [body parts and pain](tag:02-08).
+
+## Understand the instructions
+German uses the verb {einnehmen} for taking medicine. These are the phrases you will hear:
+
+| German | English |
+| {dreimal täglich} | three times a day |
+| {vor dem Essen / nach dem Essen} | before / after meals |
+| {alle acht Stunden} | every eight hours |
+| {mit viel Wasser} | with plenty of water |
+
+Repeat it to be safe: {Also morgens und abends eine Tablette, richtig?} You can also ask: {Können Sie mir das bitte aufschreiben?}
+
+## At night and on Sundays
+One pharmacy in the area is always on duty. This is {der Notdienst}. A notice at every pharmacy names the nearest one, or you can call 22833 from a mobile phone (this costs money) or 0800 00 22833 free from a landline. As of 2026, the pharmacy may add 2.50 euros between 8 pm and 6 am and on Sundays and public holidays.
+
+> This page helps with language, not with treatment. In a life-threatening emergency call 112. What to say to a practice is in our guide to [doctor's appointments](tag:01-13).
+
+quiz: The pharmacist says: {Nehmen Sie die Tabletten nach dem Essen ein.} What do you do?
+- [ ] {Zuerst die Tablette, dann das Essen.}
+- [x] {Zuerst das Essen, dann die Tablette.}
+- [ ] {Nur die Tablette, kein Essen.}
+! {Nach dem Essen} means after the meal. {Vor dem Essen} would mean before it.
+=== de
+titel: In der Apotheke: wichtige Sätze auf Deutsch
+seo: In der Apotheke: Sätze, Rezept und Notdienst
+meta: Ein Rezept einlösen, Beschwerden nennen und Hinweise verstehen: Sätze für die Apotheke, der Unterschied zur Drogerie und Infos zum Notdienst.
+alt: Eine Apothekerin gibt einer Frau mit Schal eine kleine Packung
+---
+Das große rote A zeigt dir: Hier ist eine Apotheke. Dort bekommst du Medikamente. In der Drogerie kaufst du zum Beispiel Shampoo, Putzmittel und Vitamine. Viele Medikamente gibt es nur in der Apotheke.
+
+## Mit Rezept
+Bist du gesetzlich versichert? Dann bekommst du vom Arzt meistens ein E-Rezept. In der Apotheke brauchst du deine Gesundheitskarte.
+
+- Guten Tag, ich möchte ein E-Rezept einlösen.
+- Das Medikament ist nicht da. Wir können es bestellen.
+- Wann kann ich es abholen?
+
+Warte nicht zu lange: Du hast meistens 28 Tage Zeit. Danach bezahlt die gesetzliche Krankenkasse das Medikament normalerweise nicht mehr (Stand 2026).
+
+Erwachsene bezahlen meistens einen Teil selbst. Das ist die Zuzahlung. Ab Januar 2027 sind es 10 Prozent vom Preis, mindestens 7,50 Euro und höchstens 15 Euro pro Medikament. Es ist aber nie mehr, als das Medikament kostet (Gesetz von 2026).
+
+## Ohne Rezept
+Sag, was du hast und seit wann:
+
+- Ich habe seit gestern Halsschmerzen. Was können Sie mir empfehlen?
+- Nehmen Sie noch andere Medikamente?
+- Haben Sie Allergien?
+
+Bist du schwanger oder hast du eine chronische Krankheit? Sag das immer, auch ohne Frage. Mehr Wörter findest du bei [Körper und Schmerzen](tag:02-08).
+
+## Wie nehme ich das Medikament ein?
+
+| Hinweis | Bedeutung |
+| dreimal täglich | morgens, mittags und abends |
+| vor dem Essen | zuerst die Tablette, dann das Essen |
+| alle acht Stunden | zum Beispiel um 6, 14 und 22 Uhr |
+
+Frag noch einmal nach: Also morgens und abends eine Tablette, richtig? Können Sie mir das bitte aufschreiben?
+
+## Nachts und am Sonntag
+Dann hat eine Apotheke in der Nähe Notdienst. An jeder Apotheke hängt ein Hinweis. Du kannst auch anrufen: 22833 vom Handy (das kostet etwas) oder kostenlos 0800 00 22833 vom Festnetz. Die Apotheke darf von 20 bis 6 Uhr und an Sonn- und Feiertagen 2,50 Euro extra nehmen (Stand 2026).
+
+> Hier lernst du Sprache. Das ist kein medizinischer Rat. Bei Lebensgefahr ruf 112 an. Sätze für die Praxis stehen im Artikel zum [Arzttermin](tag:01-13).
+
+quiz: Die Apothekerin sagt: Nehmen Sie die Tabletten nach dem Essen ein. Was machst du?
+- [ ] Zuerst die Tablette, dann das Essen.
+- [x] Zuerst das Essen, dann die Tablette.
+- [ ] Nur die Tablette, kein Essen.
+! „Nach dem Essen“ heißt: Du isst zuerst. „Vor dem Essen“ ist das Gegenteil.
+=== ar
+titel: في الصيدلية الألمانية: ماذا تقول؟
+seo: في الصيدلية بالألمانية: جمل مفيدة وصرف الوصفة
+meta: جمل ألمانية لصرف الوصفة ووصف الأعراض وفهم طريقة تناول الدواء، مع الفرق بين Apotheke و Drogerie وما تحتاج إلى معرفته عن الصيدليات المناوبة.
+alt: صيدلانية تسلّم امرأة ترتدي وشاحًا علبة صغيرة
+---
+ابحث عن حرف A أحمر كبير، فهو علامة الصيدلية {die Apotheke}. ولا تخلط بينها وبين {die Drogerie}، فهذا متجر للشامبو ومواد التنظيف وأغذية الأطفال والفيتامينات، ولا يصرف الوصفات. وكثير من الأدوية لا يُباع إلا في الصيدلية، حتى بعض ما لا يحتاج منها إلى وصفة.
+
+## معك وصفة طبية
+كلمة {das Rezept} تعني الوصفة الطبية ووصفة الطبخ معًا، تمامًا مثل كلمة «وصفة» في العربية. وإذا كان تأمينك الصحي حكوميًا فستحصل عادة على وصفة إلكترونية {das E-Rezept}، ويكفي أن تُدخل بطاقة التأمين في الجهاز عند الصيدلي.
+
+- {Guten Tag, ich möchte ein E-Rezept einlösen.} مرحبًا، أريد صرف وصفة إلكترونية.
+- {Das Medikament ist nicht da. Wir können es bestellen.} الدواء غير متوفر الآن، ويمكننا طلبه.
+- {Wann kann ich es abholen?} متى يمكنني استلامه؟
+
+لا تتأخر في صرفها، فالتأمين الحكومي لا يغطي معظم هذه الوصفات إلا إذا صُرفت خلال 28 يومًا (حتى عام 2026).
+
+ويدفع البالغون عادة جزءًا من الثمن يسمى {die Zuzahlung}. وبحسب قانون أُقرّ عام 2026 تبلغ هذه المساهمة ابتداءً من يناير 2027 عشرة في المئة من السعر، بحد أدنى 7.50 يورو وحد أقصى 15 يورو لكل دواء، على ألا تتجاوز ثمن الدواء نفسه.
+
+## من دون وصفة
+اذكر ما تشعر به ومنذ متى، وتوقع أن يسألك الصيدلي:
+
+- {Ich habe seit gestern Halsschmerzen. Was können Sie mir empfehlen?} حلقي يؤلمني منذ أمس. بماذا تنصحني؟
+- {Nehmen Sie noch andere Medikamente?} هل تتناول أدوية أخرى؟
+- {Haben Sie Allergien?} هل لديك حساسية؟
+
+أخبره بالحمل والأمراض المزمنة وكل دواء تتناوله حتى لو لم يسألك. ولمفردات أكثر راجع [كلمات الجسم والألم](tag:02-08).
+
+## افهم طريقة الاستعمال
+في العربية نأخذ الدواء أو نتناوله، وفي الألمانية نستخدم الفعل {einnehmen}.
+
+| الألمانية | المعنى |
+| {dreimal täglich} | ثلاث مرات يوميًا |
+| {vor dem Essen / nach dem Essen} | قبل الأكل / بعد الأكل |
+| {alle acht Stunden} | كل ثماني ساعات |
+| {mit viel Wasser} | مع كثير من الماء |
+
+أعد ما فهمته للتأكد: {Also morgens und abends eine Tablette, richtig?} أو اطلب كتابته: {Können Sie mir das bitte aufschreiben?}
+
+## في الليل ويوم الأحد
+هناك دائمًا صيدلية مناوبة في المنطقة، وتسمى هذه الخدمة {der Notdienst}. ستجد اسم أقربها معلقًا عند كل صيدلية، أو اتصل بالرقم 22833 من الهاتف المحمول (بتكلفة)، أو بالرقم المجاني 0800 00 22833 من الهاتف الأرضي. ويحق للصيدلية أن تضيف 2.50 يورو بين الثامنة مساءً والسادسة صباحًا وفي أيام الأحد والعطل الرسمية (حتى عام 2026).
+
+> هذه الصفحة تساعدك في اللغة ولا تقدم نصيحة طبية. عند الخطر على الحياة اتصل بالرقم 112. أما الحديث مع العيادة فتجده في مقال [موعد الطبيب](tag:01-13).
+
+quiz: يقول لك الصيدلي: {Nehmen Sie die Tabletten nach dem Essen ein.} ماذا تفعل؟
+- [ ] {Zuerst die Tablette, dann das Essen.}
+- [x] {Zuerst das Essen, dann die Tablette.}
+- [ ] {Nur die Tablette, kein Essen.}
+! {nach dem Essen} تعني بعد الأكل، أما قبل الأكل فهي {vor dem Essen}.

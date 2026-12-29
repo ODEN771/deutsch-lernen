@@ -1,0 +1,161 @@
+tag: 05-26
+stufe: B1
+slug_de: sich-hoeflich-beschweren
+links: speaking, b1, writing
+siehe: 03-31, 05-24, 04-11
+vokabeln:
+- sich beschweren über (+ Akk.), beschwert sich, hat sich beschwert | to complain about | يشتكي من
+- die Beschwerde, -n | complaint | شكوى
+- der Lärm (singular) | noise | ضجيج
+- die Rechnung, -en | bill | فاتورة
+- versalzen | too salty, oversalted | زائد الملوحة
+- die Lösung, -en | solution | حل
+- das Missverständnis, -se | misunderstanding | سوء تفاهم
+=== en
+titel: How to complain politely in German
+seo: How to complain politely in German: phrases that work
+meta: Cold soup, a loud hotel room, a wrong bill: complain in German in three steps, stay friendly and know what to say if the first answer is no.
+alt: A man with a receipt shows a jumper to a shop assistant
+---
+The soup is cold and the waiter asks {Schmeckt es Ihnen?} You can smile and suffer, or you can say one calm sentence. In Germany a factual complaint is usually taken as information: something is wrong, and now somebody can put it right.
+
+## Three steps: problem, effect, request
+A useful complaint answers three questions. What is wrong? Why does it matter? What would you like?
+
+1. **Problem:** {Entschuldigung, die Suppe ist leider kalt.}
+2. **Effect:** {So kann ich sie nicht essen.}
+3. **Request:** {Könnten Sie sie bitte noch einmal warm machen?}
+
+Many learners stop after step one and wait. The other person then has to guess what you want. Step three saves both of you time. The verb forms behind it are explained in [polite German with Konjunktiv II](tag:05-24).
+
+## Describe, do not accuse
+Talk about the thing, not about the person.
+
+| Sounds like an attack | Sounds like a fact |
+| {Sie haben falsch gerechnet!} | {Ich glaube, auf der Rechnung ist ein Fehler.} |
+| {Ihr Hotel ist viel zu laut!} | {In meinem Zimmer ist es nachts sehr laut.} |
+| {Nie antworten Sie mir!} | {Ich habe noch keine Antwort bekommen.} |
+
+Small words help: {leider}, {vielleicht}, {ich glaube}. So does a door for the other side: {Vielleicht ist das ein Missverständnis.}
+
+## In the restaurant, hotel and office
+- {Ich habe etwas anderes bestellt.} I ordered something different.
+- {Das Essen ist leider versalzen.} I'm afraid the food is too salty.
+- {Die Heizung in meinem Zimmer funktioniert nicht.} The heating in my room does not work.
+- {Ich warte seit einer Stunde. Können Sie mir sagen, wie lange es noch dauert?} I have been waiting for an hour. Can you tell me how much longer it will take?
+
+If you want to return something in a shop, like the man in the picture, other words and rules apply. They are in the article on [returns and warranty](tag:03-31).
+
+And if the answer is no? Stick to the point, and ask for the next step:
+
+- {Welche Lösung schlagen Sie vor?} What solution do you suggest?
+- {Könnte ich bitte mit der Leitung sprechen?} Could I speak to the manager, please?
+- {Dann möchte ich mich schriftlich beschweren. An wen kann ich schreiben?} Then I would like to complain in writing. Whom can I write to?
+
+> When it is solved, say so: {Vielen Dank, dass Sie sich darum gekümmert haben.}
+
+## The grammar of complaining
+{Sich beschweren} needs {über} with the accusative for the thing and {bei} with the dative for the person or place: {Ich habe mich beim Hotel über den Lärm beschwert.} Do not mix it up with {reklamieren}, which you use for faulty goods. For a written complaint, the structure from [how to write a good email](tag:04-11) works well.
+
+quiz: Complete the sentence: {Der Gast beschwert sich ___ Lärm.}
+- [x] {über den}
+- [ ] {über dem}
+- [ ] {für den}
+! {Sich beschweren über} takes the accusative: {über den Lärm}. {Für} does not go with this verb.
+=== de
+titel: Sich höflich beschweren: Problem, Folge, Bitte
+seo: Höflich beschweren auf Deutsch: Sätze für jeden Tag
+meta: Die Suppe ist kalt, das Hotelzimmer laut, die Rechnung falsch: So sagst du es ruhig und klar in drei Schritten. Mit Sätzen für den Alltag.
+alt: Ein Mann mit Kassenbon zeigt einer Verkäuferin einen Pullover
+---
+„Schmeckt es Ihnen?“, fragt der Kellner. Die Suppe ist kalt. Was sagst du jetzt? Du musst nicht unfreundlich werden, aber du darfst das Problem nennen.
+
+## Drei Schritte
+1. **Problem:** Entschuldigung, die Suppe ist leider kalt.
+2. **Folge:** So kann ich sie nicht essen.
+3. **Bitte:** Könnten Sie sie bitte noch einmal warm machen?
+
+Der dritte Schritt ist wichtig. Sonst weiß die andere Person nicht, was du möchtest.
+
+## Über die Sache sprechen
+Sprich über das Problem und nicht über die Person.
+
+| Lieber nicht | Besser |
+| Sie haben falsch gerechnet! | Ich glaube, auf der Rechnung ist ein Fehler. |
+| Ihr Hotel ist viel zu laut! | In meinem Zimmer ist es nachts sehr laut. |
+| Nie antworten Sie mir! | Ich habe noch keine Antwort bekommen. |
+
+Wörter wie „leider“ und „vielleicht“ machen deinen Satz freundlicher.
+
+## Sätze für den Alltag
+- Ich habe etwas anderes bestellt.
+- Das Essen ist leider versalzen.
+- Die Heizung in meinem Zimmer funktioniert nicht.
+- Ich warte seit einer Stunde. Wie lange dauert es noch?
+
+Du möchtest im Geschäft etwas zurückgeben? Dafür gibt es andere Wörter und Regeln. Du findest sie im Artikel über [Umtausch und Reklamation](tag:03-31).
+
+Ist die Antwort Nein? Dann frag nach dem nächsten Schritt:
+
+- Welche Lösung schlagen Sie vor?
+- Könnte ich bitte mit der Leitung sprechen?
+- Dann möchte ich mich schriftlich beschweren. An wen kann ich schreiben?
+
+> Hat es geklappt? Dann bedank dich: „Vielen Dank, dass Sie sich darum gekümmert haben.“
+
+## Die Grammatik
+Man beschwert sich **über** eine Sache (Akkusativ) und **bei** einer Person oder Stelle (Dativ): Ich habe mich beim Hotel über den Lärm beschwert. Höfliche Formen wie „könnten“ erklärt der Text zum [Konjunktiv II](tag:05-24).
+
+quiz: Ergänze: Der Gast beschwert sich ___ Lärm.
+- [x] über den
+- [ ] über dem
+- [ ] für den
+! „Sich beschweren über“ steht mit dem Akkusativ: über den Lärm. „Für“ passt nicht zu diesem Verb.
+=== ar
+titel: كيف تشتكي بأدب بالألمانية؟
+seo: الشكوى بأدب بالألمانية: جمل للمطعم والفندق
+meta: حساء بارد أو غرفة صاخبة أو فاتورة فيها خطأ؟ تعلّم أن تشتكي بالألمانية بثلاث خطوات وبنبرة هادئة، وماذا تقول إذا كان الجواب الأول لا.
+alt: رجل معه إيصال يُري البائعة سترة صوفية
+---
+يسألك النادل: {Schmeckt es Ihnen?} هل يعجبكم الطعام؟ والحساء أمامك بارد. قد تجامل وتقول نعم، لكن جملة هادئة واحدة أنفع لك وله. فالشكوى الموضوعية تُفهم في ألمانيا عادة على أنها معلومة: هناك خلل، ويمكن الآن إصلاحه.
+
+## ثلاث خطوات
+1. **المشكلة:** {Entschuldigung, die Suppe ist leider kalt.} عذرًا، الحساء بارد مع الأسف.
+2. **النتيجة:** {So kann ich sie nicht essen.} لا أستطيع أكله هكذا.
+3. **الطلب:** {Könnten Sie sie bitte noch einmal warm machen?} هل يمكنكم تسخينه مرة أخرى من فضلكم؟
+
+يتوقف بعض المتعلمين عند الخطوة الأولى وينتظرون. لكن الطرف الآخر لا يعرف عندئذ ماذا تريد، فلا تنسَ الخطوة الثالثة.
+
+## صِف المشكلة ولا تتهم الشخص
+
+| يبدو هجومًا | يبدو وصفًا |
+| {Sie haben falsch gerechnet!} | {Ich glaube, auf der Rechnung ist ein Fehler.} |
+| {Ihr Hotel ist viel zu laut!} | {In meinem Zimmer ist es nachts sehr laut.} |
+| {Nie antworten Sie mir!} | {Ich habe noch keine Antwort bekommen.} |
+
+الفرق أن الجمل الأولى تتحدث عن الشخص، والثانية عن الشيء. وتساعدك كلمات صغيرة مثل {leider} «مع الأسف» و{vielleicht} «ربما». ويمكنك أن تترك للآخر مخرجًا: {Vielleicht ist das ein Missverständnis.} لعله سوء تفاهم.
+
+## جمل جاهزة
+- {Ich habe etwas anderes bestellt.} طلبت شيئًا آخر.
+- {Das Essen ist leider versalzen.} الطعام مالح أكثر من اللازم.
+- {Die Heizung in meinem Zimmer funktioniert nicht.} التدفئة في غرفتي لا تعمل.
+- {Ich warte seit einer Stunde. Wie lange dauert es noch?} أنتظر منذ ساعة، فكم بقي؟
+
+أما إذا أردت إعادة سلعة إلى المتجر، كالرجل في الصورة، فلذلك كلمات وقواعد أخرى تجدها في مقال [الاستبدال والضمان](tag:03-31).
+
+وإذا كان الجواب «لا» فابقَ هادئًا واسأل عن الخطوة التالية:
+
+- {Welche Lösung schlagen Sie vor?} ما الحل الذي تقترحونه؟
+- {Könnte ich bitte mit der Leitung sprechen?} هل يمكنني التحدث مع الإدارة؟
+- {Dann möchte ich mich schriftlich beschweren. An wen kann ich schreiben?} أود إذن تقديم شكوى مكتوبة، فإلى من أكتب؟
+
+> إذا حُلّت المشكلة فاشكر من ساعدك: {Vielen Dank, dass Sie sich darum gekümmert haben.}
+
+## قاعدة الفعل
+في العربية نشتكي «من» شيء «إلى» شخص. وفي الألمانية يأتي الشيء بعد {über} مع {Akkusativ}، ويأتي الشخص أو الجهة بعد {bei} مع {Dativ}: {Ich habe mich beim Hotel über den Lärm beschwert.} ولصيغ مثل {könnten} اقرأ [الطلب المهذب](tag:05-24).
+
+quiz: أكمل الجملة: {Der Gast beschwert sich ___ Lärm.}
+- [x] {über den}
+- [ ] {über dem}
+- [ ] {für den}
+! {Sich beschweren über} يأخذ {Akkusativ}: {über den Lärm}. أما {für} فلا تأتي مع هذا الفعل.

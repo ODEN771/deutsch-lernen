@@ -1,0 +1,146 @@
+tag: 11-22
+stufe: A2
+slug_de: deutsches-r-und-ch-aussprechen
+links: speaking, beginners, exercises
+siehe: 02-04, 07-12, 05-04
+vokabeln:
+- die Aussprache, -n | pronunciation | نطق
+- der Laut, -e | sound | صوت (لغوي)
+- der Hals, ¨-e | throat, neck | حلق، رقبة
+- die Zunge, -n | tongue | لسان
+- die Kirche, -n | church | كنيسة
+- die Kirsche, -n | cherry | كرز
+- flüstern, flüstert, hat geflüstert | to whisper | يهمس
+=== en
+titel: The German r and ch: two sounds, clear exercises
+seo: How to pronounce the German r and ch: exercises
+meta: Learn the soft and the rough ch, the r in the throat and the r that almost disappears, with short exercises, word pairs and tips for Arabic speakers.
+alt: A woman practises at a mirror, beside her are a bee, a steaming kettle and a snake
+---
+Breathe on a cold window as if you wanted to clean it. Now raise the back of your tongue a little, until the air scrapes. That scrape is the {ch} in {Buch}. Add your voice to it, more gently, and you are close to the German {r}.
+
+## Two kinds of ch
+The sound before it decides which one you need.
+
+| After a, o, u, au: rough | After other sounds: soft |
+| {das Buch} | {die Bücher} |
+| {das Dach} | {die Dächer} |
+| {die Nacht} | {die Nächte} |
+| {das Loch} | {die Löcher} |
+
+You can see a pattern here: when the plural gets an umlaut, the sound moves from the back of the mouth to the front.
+
+For the soft {ch}, say a long {i} and hold your mouth still. Then stop the voice and let only the air continue, as if whispering. The ending {-chen} is always soft: {das Mädchen, ein bisschen}.
+
+## Do not let it turn into sch
+{Die Kirche} is a church, {die Kirsche} is a cherry. For {sch} the lips are round and pushed forward. For the soft {ch} they are spread, as in a small smile. Check in the mirror and switch slowly: {Kirche, Kirsche, Kirche}.
+
+Some regions, for example around Cologne, make the two sounds very similar. People will usually understand you from the context, so there is no need to panic.
+
+## An r at the start, an r at the end
+**Before a vowel** you hear a real {r}: {rot, Reise, fahren, drei}. In much of Germany it is made at the back, near the place of the rough {ch}. In parts of the south many people roll it with the tip of the tongue, and that is just as easy to understand.
+
+**After a long vowel or in the ending -er** the {r} becomes a short, open "a" sound: {Uhr, vier, Lehrer, Wasser}. If you roll it there, the word sounds heavy.
+
+One word can contain both: {der Fahrer}. The {r} in the middle is spoken, the last one melts away.
+
+> Pretend to gargle for two seconds, with an empty mouth. Then say {rot, rosa, Regen}.
+
+## If you speak Arabic
+You already own two of these sounds. The rough {ch} is close to خ, and the {r} at the back is close to a light غ. The soft {ch} is new. Many learners replace it with ش, and then {ich} sounds like "isch".
+
+## A minute a day
+Read this sentence slowly, then faster: {Ich möchte acht rote Bücher für Richard.} Record it once at the start of the week and once at the end. More sounds are covered in [our pronunciation tips](tag:02-04), and the vowels ä, ö and ü have [an article of their own](tag:07-12).
+
+quiz: In which word is the {ch} soft?
+- [ ] {das Buch}
+- [x] {die Bücher}
+- [ ] {der Bauch}
+! After {ü} the {ch} is soft. After {u} and {au} it is rough, at the back of the mouth.
+=== de
+titel: Das R und das CH: So sprichst du sie aus
+seo: R und CH richtig aussprechen: einfache Übungen
+meta: Buch und Bücher, Kirche und Kirsche, rot und Uhr: Übe das deutsche R und die zwei CH-Laute mit einem Spiegel und kurzen Wörtern.
+alt: Eine Frau übt vor einem Spiegel, daneben sind eine Biene, ein dampfender Wasserkessel und eine Schlange
+---
+„Buch“ und „Bücher“: Beide Wörter haben ein CH. Aber du hörst zwei verschiedene Laute. Auch das R hat zwei Seiten.
+
+## Zwei Laute für CH
+
+| nach a, o, u, au: hinten im Mund | nach anderen Lauten: vorne im Mund |
+| das Buch | die Bücher |
+| das Dach | die Dächer |
+| die Nacht | die Nächte |
+| das Loch | die Löcher |
+
+So findest du das weiche CH: Sag ein langes „i“. Bewege den Mund nicht mehr. Jetzt flüsterst du, nur die Luft kommt heraus. Die Endung -chen ist immer weich: das Mädchen, ein bisschen.
+
+## Kirche oder Kirsche?
+Eine Kirche ist ein Gebäude, eine Kirsche ist ein Obst. Schau in den Spiegel:
+
+- **Kirsche:** Die Lippen sind rund und vorne.
+- **Kirche:** Die Lippen sind breit, wie bei einem kleinen Lächeln.
+
+Sprich langsam: Kirche, Kirsche, Kirche.
+
+## Das R am Anfang und am Ende
+**Vor einem Vokal** hörst du das R: rot, Reise, fahren, drei. Viele Menschen sprechen es hinten im Hals. Im Süden rollen es viele mit der Zunge. Beides ist gut verständlich.
+
+**Nach einem langen Vokal und in der Endung -er** klingt das R fast wie ein kurzes „a“: Uhr, vier, Lehrer, Wasser.
+
+> Übe mit einem Wort: „der Fahrer“. Das R in der Mitte hörst du, das R am Ende fast nicht.
+
+## Eine Minute am Tag
+Lies diesen Satz erst langsam und dann schneller: „Ich möchte acht rote Bücher für Richard.“ Nimm dich am Anfang und am Ende der Woche auf. Hörst du einen Unterschied?
+
+Weitere Übungen gibt es im Text über die [Aussprache](tag:02-04) und bei [Ä, Ö und Ü](tag:07-12).
+
+quiz: In welchem Wort ist das CH weich?
+- [ ] das Buch
+- [x] die Bücher
+- [ ] der Bauch
+! Nach „ü“ ist das CH weich. Nach „u“ und „au“ spricht man es hinten im Mund.
+=== ar
+titel: كيف تنطق حرف r وصوتَي ch في الألمانية؟
+seo: نطق r وch بالألمانية: تمارين للناطقين بالعربية
+meta: الخاء العربية تساعدك في Buch، والغين تقرّبك من الراء الألمانية، فماذا عن ich؟ تمارين قصيرة أمام المرآة وأزواج كلمات مثل Kirche وKirsche.
+alt: امرأة تتدرب أمام مرآة، وبجانبها نحلة وإبريق يتصاعد منه البخار وثعبان
+---
+للناطق بالعربية ميزة هنا: صوتان يتعب معهما متعلمون كثيرون موجودان في لغته. الخاء قريبة من {ch} في {Buch}، والغين الخفيفة قريبة من الراء الألمانية. يبقى صوت واحد جديد فعلًا، وهو {ch} في {ich}.
+
+## صوتان لكتابة واحدة
+الحرف الذي يسبق {ch} هو الذي يحدد النطق:
+
+| بعد a وo وu وau: خاء | بعد الأصوات الأخرى: صوت أمامي رقيق |
+| {das Buch} | {die Bücher} |
+| {das Dach} | {die Dächer} |
+| {die Nacht} | {die Nächte} |
+| {das Loch} | {die Löcher} |
+
+لاحظ أن الصوت ينتقل من مؤخرة الفم إلى مقدمته حين يأخذ الجمع {Umlaut}.
+
+ولتجد الصوت الرقيق: قل «إي» طويلة وثبّت فمك، ثم أوقف الصوت ودع الهواء وحده يخرج كأنك تهمس. واللاحقة {-chen} رقيقة دائمًا: {das Mädchen}.
+
+## لا تجعله شينًا
+الخطأ الأكثر شيوعًا أن تُنطق {ich} كأنها «إش». والفرق قد يغيّر المعنى: {die Kirche} كنيسة، و{die Kirsche} حبة كرز. انظر في المرآة:
+
+- مع {sch} تستدير الشفتان وتتقدمان.
+- مع {ch} الرقيقة تنبسطان كأنك تبتسم ابتسامة خفيفة.
+
+كرّر ببطء: {Kirche, Kirsche, Kirche}. وفي بعض المناطق، كمنطقة كولونيا، يتقارب الصوتان عند أهلها أنفسهم.
+
+## الراء في أول المقطع وفي آخره
+**قبل حرف العلة** تُسمع الراء: {rot, Reise, fahren, drei}. تُنطق في معظم ألمانيا من مؤخرة الفم، كغين خفيفة لا مشددة. وفي أجزاء من الجنوب يكررها كثيرون بطرف اللسان كالراء العربية، وهي مفهومة تمامًا.
+
+**بعد حرف علة طويل وفي اللاحقة -er** تكاد الراء تختفي وتصير فتحة قصيرة: {Uhr, vier, Lehrer, Wasser}. هنا يخطئ كثير من المتعلمين العرب، لأن العربية تنطق كل راء مكتوبة.
+
+> جرّب كلمة واحدة تجمع الحالتين: {der Fahrer}. الراء الأولى مسموعة، والأخيرة تذوب.
+
+## دقيقة كل يوم
+اقرأ ببطء ثم أسرع: {Ich möchte acht rote Bücher für Richard.} سجّل صوتك في أول الأسبوع وفي آخره وقارن. ولأصوات أخرى اقرأ [نصائح النطق](tag:02-04)، ولحروف ä وö وü [مقال خاص بها](tag:07-12).
+
+quiz: في أي كلمة يُنطق {ch} رقيقًا؟
+- [ ] {das Buch}
+- [x] {die Bücher}
+- [ ] {der Bauch}
+! بعد {ü} يكون الصوت رقيقًا أماميًا. أما بعد {u} و{au} فيُنطق كالخاء.

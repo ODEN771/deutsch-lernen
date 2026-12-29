@@ -1,0 +1,151 @@
+tag: 06-10
+stufe: B1
+slug_de: passiv-im-deutschen-einfach-erklaert
+links: grammar, b1, writing
+siehe: 04-16, 02-21, 02-03
+vokabeln:
+- das Passiv (Sg.) | passive voice | المبني للمجهول
+- der Vorgang, ¨-e | process | عملية، مجرى
+- der Ton (Sg.) | clay | الطين، الصلصال
+- die Schale, -n | bowl | وعاء، سلطانية
+- formen, formt, hat geformt | to shape | يشكّل
+- trocknen, trocknet, hat getrocknet | to dry | يجفّف
+- brennen, brennt, hat gebrannt | to fire (pottery); to burn | يشوي الفخار؛ يحترق
+=== en
+titel: The German passive: wird gemacht
+seo: German passive voice: werden + participle explained
+meta: Build the German passive with werden and a participle. The main tenses in one table, passive with modal verbs, von or durch, and a short quiz.
+alt: Three friends in aprons shape bowls on potter's wheels in a workshop
+---
+How do you make a clay bowl? {Der Ton wird geknetet. Dann wird er geformt. Die Schale wird getrocknet und gebrannt.} Nobody in these sentences has a name, because it does not matter who does the work. The process is the topic, and for that German has the passive.
+
+## The recipe: werden + participle
+You need a form of {werden} in position two and a participle at the end.
+
+- Active: {Lena **formt** die Schale.}
+- Passive: {Die Schale **wird** von Lena **geformt**.}
+
+The accusative object of the active sentence becomes the subject. Watch what happens to a masculine noun: {Lena knetet den Ton} becomes {Der Ton wird geknetet}.
+
+The verb must match the new subject: {Die Schale wird geformt}, but {Die Schalen werden geformt}.
+
+## The tenses
+
+| Tense | Example |
+| Present | {Die Schale wird geformt.} |
+| Präteritum | {Die Schale wurde geformt.} |
+| Perfekt | {Die Schale ist geformt worden.} |
+| With a modal verb | {Die Schale muss geformt werden.} |
+
+Two details cause most mistakes. The Perfekt uses {sein}, and the last word is {worden}, not {geworden}. With a modal verb, {werden} stays in the infinitive at the very end. If you want to talk about the past, {wurde} is the most common choice and also the easiest.
+
+## Von or durch?
+Usually you leave the person out. If it matters, add {von} with the dative: {Die Vase wurde **von einer Künstlerin** gemacht.} For a cause or a means, {durch} with the accusative often fits: {Die Schale wurde **durch die Hitze** beschädigt.}
+
+## Where you meet it
+You will read the passive in instructions, news and official letters: {Ihr Antrag wird bearbeitet.} In conversation many people prefer {man}: {Man formt den Ton.} The meaning is nearly the same, but the sentence is active.
+
+Do not mix up the action and the result. {Die Tür wird geschlossen} describes the moment when someone closes it. {Die Tür ist geschlossen} describes the state afterwards.
+
+One small surprise: verbs with the dative keep their dative. {Man hilft mir} becomes {Mir wird geholfen}, not {Ich werde geholfen}. A list of such verbs is in our article on [helfen, danken and gefallen](tag:03-23).
+
+> Describe how you make tea or coffee, in four passive sentences: {Das Wasser wird gekocht. Die Tasse wird …}
+
+If you are unsure about the participles, repeat them with [the Perfekt](tag:02-21); you use the same forms here.
+
+quiz: Complete the sentence: {Die Schalen ___ gestern gebrannt.}
+- [ ] {wurde}
+- [x] {wurden}
+- [ ] {worden}
+! {Die Schalen} is plural and {gestern} is in the past, so you need {wurden}. {Wurde} is singular, and {worden} belongs at the end of the Perfekt: {sind gebrannt worden}.
+=== de
+titel: Das Passiv: Was wird hier gemacht?
+seo: Passiv im Deutschen: einfach erklärt mit Tabelle
+meta: So bildest du das Passiv mit werden und Partizip II: alle wichtigen Zeiten in einer Tabelle, Passiv mit Modalverb, von oder durch und ein Quiz.
+alt: Drei Freunde mit Schürzen formen in einer Werkstatt Schalen auf der Töpferscheibe
+---
+Wie entsteht eine Schale aus Ton? „Der Ton wird geknetet. Dann wird er geformt. Die Schale wird getrocknet und gebrannt.“ Wer das macht, ist hier nicht wichtig. Wichtig ist der Vorgang. Dafür benutzt man das Passiv.
+
+## So bildest du das Passiv
+Du brauchst eine Form von „werden“ und das Partizip II am Satzende.
+
+- Aktiv: Lena **formt** die Schale.
+- Passiv: Die Schale **wird** von Lena **geformt**.
+
+Das Akkusativobjekt aus dem Aktivsatz wird zum Subjekt: Lena knetet den Ton. Der Ton wird geknetet. Achte auf Singular und Plural: Die Schale wird geformt. Die Schalen werden geformt.
+
+## Die Zeiten
+
+| Zeit | Beispiel |
+| Präsens | Die Schale wird geformt. |
+| Präteritum | Die Schale wurde geformt. |
+| Perfekt | Die Schale ist geformt worden. |
+| mit Modalverb | Die Schale muss geformt werden. |
+
+Im Perfekt heißt es „worden“ und nicht „geworden“. Mit einem Modalverb steht „werden“ im Infinitiv ganz am Ende.
+
+## Von oder durch?
+Die Person lässt man meistens weg. Ist sie wichtig, nimmst du „von“ mit Dativ: Die Vase wurde **von einer Künstlerin** gemacht. Bei einer Ursache passt oft „durch“ mit Akkusativ: Die Schale wurde **durch die Hitze** beschädigt.
+
+## Passiv im Alltag
+Das Passiv steht oft in Anleitungen, in Nachrichten und in Briefen von Behörden: Ihr Antrag wird bearbeitet. Beim Sprechen hörst du häufig Sätze mit „man“: Man formt den Ton.
+
+Vorgang und Ergebnis sind nicht das Gleiche:
+
+- Die Tür wird geschlossen. (Jemand macht sie gerade zu.)
+- Die Tür ist geschlossen. (Sie ist jetzt zu.)
+
+Bei Verben mit Dativ bleibt der Dativ: Man hilft mir. Mir wird geholfen. Mehr davon findest du bei den [Verben mit Dativ](tag:03-23).
+
+> Beschreib in vier Passivsätzen, wie Tee gemacht wird: „Das Wasser wird gekocht. …“
+
+quiz: Ergänze: Die Schalen ___ gestern gebrannt.
+- [ ] wurde
+- [x] wurden
+- [ ] worden
+! „Die Schalen“ steht im Plural, und „gestern“ zeigt die Vergangenheit. Deshalb heißt es „wurden“. „Worden“ brauchst du im Perfekt: Die Schalen sind gebrannt worden.
+=== ar
+titel: المبني للمجهول في الألمانية: werden مع Partizip II
+seo: المبني للمجهول في الألمانية Passiv: شرح مع جدول
+meta: كيف تبني المبني للمجهول في الألمانية بالفعل werden؟ الأزمنة في جدول واحد، والأفعال المساعدة مثل müssen، والفرق بين von وdurch، ومقارنة بنائب الفاعل.
+alt: ثلاثة أصدقاء بمآزر يشكّلون أوعية من الطين على عجلات الخزّاف في ورشة
+---
+«كُسِر الإناء». تغيّر العربية حركات الفعل نفسه لتبنيه للمجهول، فيصير «كَسَر» «كُسِر». أما الألمانية فتستعين بفعل مساعد هو {werden}: {Der Ton wird geknetet. Dann wird er geformt.} يُعجن الطين ثم يُشكَّل. لا نذكر من قام بالعمل، لأن المهم هو العملية نفسها.
+
+## كيف تبني الجملة؟
+ضع صيغة من {werden} في الموقع الثاني، و{Partizip II} في آخر الجملة:
+
+- المعلوم: {Lena **formt** die Schale.} لينا تشكّل الوعاء.
+- المجهول: {Die Schale **wird** von Lena **geformt**.} يُشكَّل الوعاء على يد لينا.
+
+المفعول به يصبح مرفوعًا، كما يحدث لنائب الفاعل في العربية. انظر إلى المذكر: {Lena knetet den Ton} ثم {Der Ton wird geknetet}. ويتبع الفعل العدد: {Die Schale wird geformt} للمفرد، و{Die Schalen werden geformt} للجمع.
+
+## الأزمنة
+
+| الزمن | المثال |
+| {Präsens} | {Die Schale wird geformt.} |
+| {Präteritum} | {Die Schale wurde geformt.} |
+| {Perfekt} | {Die Schale ist geformt worden.} |
+| مع {müssen} | {Die Schale muss geformt werden.} |
+
+انتبه إلى أمرين: في {Perfekt} نستعمل {sein} وننهي الجملة بكلمة {worden} لا {geworden}. ومع أفعال مثل {müssen} تبقى {werden} مصدرًا في آخر الجملة. وللحديث عن الماضي تكفيك غالبًا صيغة {wurde}.
+
+## متى نذكر الفاعل؟
+غالبًا لا نذكره. فإن كان مهمًا أضفناه بحرف {von} مع {Dativ}: {Die Vase wurde **von einer Künstlerin** gemacht.} صُنعت المزهرية على يد فنانة. وإن كان سببًا لا شخصًا ناسبه غالبًا {durch} مع {Akkusativ}: {Die Schale wurde **durch die Hitze** beschädigt.} تضرر الوعاء بسبب الحرارة.
+
+## أين تصادفه؟
+في التعليمات والأخبار ورسائل الدوائر: {Ihr Antrag wird bearbeitet.} طلبك قيد المعالجة. أما في الحديث اليومي فكثيرًا ما تسمع {man}: {Man formt den Ton.} والمعنى قريب جدًا، لكن الجملة مبنية للمعلوم.
+
+وفرّق بين الحدث والنتيجة: {Die Tür wird geschlossen} يُغلَق الباب الآن، و{Die Tür ist geschlossen} الباب مغلق.
+
+والأفعال التي تطلب {Dativ} تحتفظ به: {Man hilft mir} تصبح {Mir wird geholfen}، لا {Ich werde geholfen}. وتجد قائمة بها في مقال [الأفعال مع Dativ](tag:03-23).
+
+> صف إعداد الشاي في أربع جمل بالمبني للمجهول: {Das Wasser wird gekocht. …}
+
+وإن لم تكن واثقًا من صيغ {Partizip II} فراجعها في مقال [الماضي Perfekt](tag:02-21)، فهي الصيغ نفسها.
+
+quiz: أكمل الجملة: {Die Schalen ___ gestern gebrannt.}
+- [ ] {wurde}
+- [x] {wurden}
+- [ ] {worden}
+! {Die Schalen} جمع، و{gestern} تدل على الماضي، فالصواب {wurden}. أما {wurde} فللمفرد، و{worden} مكانها آخر الجملة في {Perfekt}: {sind gebrannt worden}.

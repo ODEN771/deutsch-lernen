@@ -1,0 +1,171 @@
+tag: 11-12
+stufe: B1
+slug_de: ueber-nachrichten-sprechen
+links: speaking, b1, listening
+siehe: 05-06, 09-10, 07-26
+vokabeln:
+- die Nachricht, -en | piece of news; message | خبر؛ رسالة
+- die Schlagzeile, -n | headline | عنوان رئيسي
+- der Bericht, -e | report | تقرير
+- die Quelle, -n | source | مصدر
+- passieren, passiert, ist passiert | to happen | يحدث
+- es geht um + Akkusativ, es ging um | it is about | يدور الأمر حول
+- stimmen, stimmt, hat gestimmt | to be true, to be right | يكون صحيحًا
+=== en
+titel: How to talk about the news in German
+seo: Talk about the news in German: useful phrases
+meta: Hast du schon gehört …? Phrases to start a chat about the news in German, retell a report in three sentences, name your source and change the subject.
+alt: Two women with a newspaper and a tablet sit at a table with a radio, while a newsreader appears on the television behind them
+---
+A colleague puts down the coffee and says: {Hast du das mit der Brücke gehört?} You read about it this morning. You even understood it. Now you need a way in, three sentences and a way out.
+
+## The way in
+- {Hast du schon gehört, dass die Brücke gesperrt ist?}
+- {Hast du heute die Nachrichten gesehen?}
+- {Ich habe gerade etwas Interessantes gelesen.}
+
+If the other person starts and you know nothing about it, say so: {Nein, was ist denn passiert?} This is the easiest line of all, because now the others do the talking.
+
+## Retell it in three sentences
+Do not translate the article. Answer three questions.
+
+| Question | Example |
+| {Worum geht es?} | {Es geht um eine alte Brücke in der Innenstadt.} |
+| {Was ist passiert?} | {Man hat Schäden gefunden und die Brücke gesperrt.} |
+| {Was bedeutet das?} | {Die Busse fahren jetzt eine andere Strecke.} |
+
+{Es geht um} is the most useful phrase here. The subject is always {es}, and the topic is in the accusative: {Es geht um den neuen Bahnhof.} The past tense is {Es ging um …}
+
+## Say where it comes from
+The preposition changes with the medium:
+
+- {Ich habe in der Zeitung gelesen, dass …}
+- {Ich habe im Radio gehört, dass …}
+- {Ich habe im Fernsehen gesehen, dass …}
+- {Im Internet steht, dass …}
+
+{Stehen} is what written texts do in German: {Was steht in dem Artikel?}
+
+If you are not certain, show it. {Ich weiß nicht, ob das stimmt} and {Angeblich wird sie im Mai wieder freigegeben} (supposedly it will reopen in May) keep you honest. {Woher hast du das?} is the friendly question about somebody else's source.
+
+## React, or leave the subject
+Short reactions keep the talk going: {Echt? Das wusste ich nicht. Das ist ja schrecklich. Das freut mich. Mal sehen, was passiert.} Match them to the news: {Wie schön!} fits a new playground, not an accident.
+
+Politics can be sensitive, especially with people you hardly know. You do not have to take part:
+
+- {Dazu weiß ich zu wenig.}
+- {Darüber möchte ich lieber nicht sprechen.}
+- {Lass uns über etwas anderes reden.}
+
+If you do want to argue your point, use the phrases for [giving your opinion](tag:09-10).
+
+> {Die Nachricht} is one piece of news, but also a message on your phone. {Die Nachrichten} in the plural are the news programme.
+
+A small routine: choose one headline a day and answer the three questions aloud. Easy news sources and the language of headlines are in [German newspapers, radio and TV](tag:05-06).
+
+quiz: {Worum geht es in dem Artikel?} Which answer is correct?
+- [ ] {Es geht neue Radwege.}
+- [x] {Es geht um neue Radwege.}
+- [ ] {Es geht für neue Radwege.}
+! The fixed phrase is {es geht um} with the accusative. The question word already contains it: {worum}.
+=== de
+titel: Über Nachrichten sprechen: So geht es
+seo: Über Nachrichten sprechen auf Deutsch: Sätze
+meta: „Hast du schon gehört …?“ Mit diesen Sätzen erzählst du eine Nachricht in drei Schritten, nennst die Quelle und reagierst passend.
+alt: Zwei Frauen lesen Zeitung und schauen auf ein Tablet, im Fernsehen hinter ihnen laufen Nachrichten
+---
+Eine Kollegin fragt: „Hast du das mit der Brücke gehört?“ Du hast darüber gelesen, aber dir fehlen die passenden Wörter. Mit ein paar festen Sätzen kannst du trotzdem mitreden.
+
+## So fängst du an
+- Hast du schon gehört, dass die Brücke gesperrt ist?
+- Hast du heute die Nachrichten gesehen?
+- Ich habe gerade etwas Interessantes gelesen.
+
+Du weißt nichts über das Thema? Dann frag: „Nein, was ist denn passiert?“
+
+## Erzähl in drei Sätzen
+
+| Frage | Beispiel |
+| Worum geht es? | Es geht um eine alte Brücke in der Innenstadt. |
+| Was ist passiert? | Man hat Schäden gefunden und die Brücke gesperrt. |
+| Was bedeutet das? | Die Busse fahren jetzt eine andere Strecke. |
+
+Nach „es geht um“ steht der Akkusativ: Es geht um den neuen Bahnhof.
+
+## Nenn deine Quelle
+- Ich habe in der Zeitung gelesen, dass …
+- Ich habe im Radio gehört, dass …
+- Ich habe im Fernsehen gesehen, dass …
+- Im Internet steht, dass …
+
+Bist du nicht sicher? Dann sag: „Ich weiß nicht, ob das stimmt.“ Du kannst auch fragen: „Woher hast du das?“
+
+## Reagieren oder das Thema wechseln
+Bei guten Nachrichten passt: „Wie schön! Das freut mich.“ Bei schlechten Nachrichten sagst du: „Das ist ja schrecklich.“ Oft genügt auch: „Echt? Das wusste ich nicht.“
+
+Über Politik möchte nicht jeder sprechen. Dann helfen diese Sätze:
+
+- Dazu weiß ich zu wenig.
+- Lass uns über etwas anderes reden.
+
+Möchtest du mehr dazu sagen? Dann lies den Text [Die eigene Meinung sagen](tag:09-10).
+
+> Eine Nachricht kann eine Information aus der Zeitung sein, aber auch eine Mitteilung auf deinem Handy. Die Sendung heißt immer „die Nachrichten“.
+
+Wo du leichte Nachrichten findest, steht im Text über [Zeitungen, Radio und Fernsehen](tag:05-06).
+
+quiz: Worum geht es in dem Artikel? Welche Antwort ist richtig?
+- [ ] Es geht neue Radwege.
+- [x] Es geht um neue Radwege.
+- [ ] Es geht für neue Radwege.
+! Der feste Ausdruck heißt „es geht um“. Danach steht der Akkusativ. Auch im Fragewort steckt „um“: worum.
+=== ar
+titel: كيف تتحدث عن الأخبار بالألمانية؟
+seo: الحديث عن الأخبار بالألمانية: جمل جاهزة
+meta: من Hast du schon gehört إلى تغيير الموضوع: جمل ألمانية تبدأ بها الحديث عن خبر، وتلخصه في ثلاث جمل، وتذكر مصدره، وترد بما يناسبه.
+alt: امرأتان تجلسان إلى طاولة عليها راديو، إحداهما تقرأ جريدة والأخرى تمسك جهازًا لوحيًا، وخلفهما مذيعة أخبار على التلفاز
+---
+يسألك زميل في الاستراحة: {Hast du das mit der Brücke gehört?} هل سمعت بأمر الجسر؟ لقد قرأت الخبر وفهمته، لكن كيف تشارك في الحديث؟ يكفيك مدخل وثلاث جمل ومخرج.
+
+## المدخل
+- {Hast du schon gehört, dass die Brücke gesperrt ist?} هل سمعت أن الجسر مغلق؟
+- {Hast du heute die Nachrichten gesehen?} هل شاهدت الأخبار اليوم؟
+- {Ich habe gerade etwas Interessantes gelesen.} قرأت للتو شيئًا مثيرًا للاهتمام.
+
+وإذا بدأ غيرك ولم تكن تعرف الخبر فاسأل ببساطة: {Nein, was ist denn passiert?} لا، ماذا حدث؟
+
+## لخّص الخبر في ثلاث جمل
+
+| السؤال | مثال |
+| {Worum geht es?} | {Es geht um eine alte Brücke in der Innenstadt.} |
+| {Was ist passiert?} | {Man hat Schäden gefunden und die Brücke gesperrt.} |
+| {Was bedeutet das?} | {Die Busse fahren jetzt eine andere Strecke.} |
+
+عبارة {es geht um} تقابل «يدور الأمر حول». فاعلها دائمًا {es}، ويأتي الموضوع بعدها في حالة {Akkusativ}: {Es geht um den neuen Bahnhof.}
+
+## اذكر المصدر
+- {Ich habe in der Zeitung gelesen, dass …} قرأت في الجريدة أن…
+- {Ich habe im Radio gehört, dass …} سمعت في الراديو أن…
+- {Im Internet steht, dass …} مكتوب في الإنترنت أن…
+
+لاحظ أن الألمانية تقول إن الكلام «يقف» في النص: {Was steht in dem Artikel?} وإن لم تكن متأكدًا فقل {Ich weiß nicht, ob das stimmt}، أي لا أعرف إن كان هذا صحيحًا. وللسؤال عن مصدر غيرك: {Woher hast du das?}
+
+## ردّ الفعل أو تغيير الموضوع
+للخبر السار {Wie schön!} وللخبر المحزن {Das ist ja schrecklich.} ويصلح في معظم الأحوال: {Echt? Das wusste ich nicht.} حقًا؟ لم أكن أعرف.
+
+قد يكون الحديث في السياسة حساسًا مع من لا تعرفهم جيدًا، ولست مضطرًا إلى المشاركة فيه:
+
+- {Dazu weiß ich zu wenig.} لا أعرف ما يكفي عن هذا.
+- {Lass uns über etwas anderes reden.} لنتحدث عن شيء آخر.
+
+أما إذا أردت أن تناقش فاستعن بعبارات [إبداء الرأي](tag:09-10).
+
+> {Die Nachricht} خبر واحد، وهي أيضًا رسالة على هاتفك. أما {die Nachrichten} بالجمع فهي نشرة الأخبار.
+
+اختر عنوانًا واحدًا كل يوم وأجب عن الأسئلة الثلاثة بصوت عالٍ. وتجد مصادر إخبارية سهلة في مقال [الصحف والإذاعة والتلفزيون](tag:05-06).
+
+quiz: {Worum geht es in dem Artikel?} أي إجابة صحيحة؟
+- [ ] {Es geht neue Radwege.}
+- [x] {Es geht um neue Radwege.}
+- [ ] {Es geht für neue Radwege.}
+! العبارة الثابتة هي {es geht um} وبعدها {Akkusativ}، وحرف الجر موجود في أداة السؤال نفسها: {worum}.

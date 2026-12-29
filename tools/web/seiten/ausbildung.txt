@@ -1,0 +1,175 @@
+links: work, b1, goethe, arabic
+=== en
+titel: Ausbildung in Germany for Arabs: language, money, steps
+seo: Ausbildung in Germany for Arabs: level, visa, steps
+meta: Ausbildung in Germany from an Arab country: which German level you need, how much money the visa asks for, how to apply and how to spot a scam.
+alt: Learners at a table; behind them a teacher shows symbols for different jobs
+---
+An {Ausbildung} is paid vocational training with a contract, and it is one of the main routes to Germany for people without a German degree. The language decides a lot: you usually need B1 before the embassy accepts your application.
+
+## Which German level for which plan?
+The table shows the general rules as of December 2026. The embassy responsible for your place of residence has the final word.
+
+| Plan | German | Also important |
+| Training with a contract | usually B1 | a training contract with a company or school |
+| Nursing training | often B2 | many schools and hospitals set this themselves |
+| Looking for a training place | B1 | under 35, school certificate that allows university entry |
+| Joining a husband or wife | A1 | there are exceptions, ask the embassy |
+| Opportunity Card | A1, or English B2 | at least six points |
+
+Embassies normally want a certificate from a recognised provider such as Goethe-Institut or ÖSD, and many of them only accept one that is less than a year old. So do not take the exam too early.
+
+## How much money do you need?
+For 2026 the official portal Make it in Germany names these monthly amounts:
+
+- **Training in a company:** 1,048 euros gross (822 euros net).
+- **Training at a school:** 959 euros net.
+- **Looking for a training place:** 1,091 euros, for example in a blocked account.
+
+Here is the point many people miss. The legal minimum pay in the first year is 764 euros for training that starts in 2027. If your pay is below the visa amount, you must prove the difference, for example with a blocked account. We found no official 2027 visa amounts by the end of December 2026, so check before you apply.
+
+quiz: Your contract says 900 euros gross a month. What does that mean for the visa, using the 2026 amounts?
+- [ ] The visa is impossible.
+- [x] You must prove the missing money in another way.
+- [ ] Nothing, every contract is enough.
+! 900 euros is below 1,048 euros gross. The gap can be covered, for example with a blocked account or a declaration of commitment.
+
+## Five steps to a training place
+1. **Reach B1.** Start with [the beginner page](page:beginners) and plan the exam for the time when you apply.
+2. **Choose an occupation** and read what the work is really like. The article about [how Ausbildung works](tag:01-22) explains company and school.
+3. **Apply early.** Training often starts in August or September, and large companies choose about a year before. The job board of the {Bundesagentur für Arbeit} is free.
+4. **Prepare the interview,** which is often a video call.
+5. **Sign the contract** and only then apply for the visa with all documents and translations.
+
+## Sentences for the interview
+- {Ich interessiere mich für den Beruf, weil ich gern mit Menschen arbeite.} I am interested in the job because I like working with people.
+- {Ich habe die B1-Prüfung im Mai bestanden.} I passed the B1 exam in May.
+- {Ich kann ab September anfangen.} I can start from September.
+- {Könnten Sie die Frage bitte wiederholen?} Could you repeat the question, please?
+
+quiz: Complete the sentence: {Ich möchte eine Ausbildung ___ Koch machen.}
+- [x] {als}
+- [ ] {wie}
+- [ ] {für}
+! The fixed phrase is {eine Ausbildung als Koch machen}. {als} names the real job; {wie} only compares.
+
+## How to spot a scam
+> Nobody can guarantee you a visa. Be careful if someone sells contracts, asks for a large sum before you have spoken to the company, or offers a language certificate without an exam.
+
+Look up the company yourself, call it, and compare the name on the contract with the official website.
+=== de
+titel: Ausbildung in Deutschland für Menschen aus arabischen Ländern
+seo: Ausbildung in Deutschland für Araber: Niveau und Visum
+meta: Ausbildung in Deutschland aus einem arabischen Land: Welches Deutschniveau brauchst du, wie viel Geld verlangt das Visum und wie bewirbst du dich?
+alt: Lernende sitzen am Tisch, hinter ihnen zeigt eine Lehrkraft Symbole für Berufe
+---
+Eine Ausbildung ist Lernen im Beruf: mit Vertrag und mit Geld jeden Monat. Für das Visum brauchst du meistens Deutsch auf dem Niveau B1.
+
+## Welches Niveau brauchst du?
+Das sind die allgemeinen Regeln, Stand Dezember 2026. Die Botschaft entscheidet.
+
+| Plan | Deutsch | Auch wichtig |
+| Ausbildung mit Vertrag | meistens B1 | Vertrag mit Betrieb oder Schule |
+| Ausbildung in der Pflege | oft B2 | Schule oder Klinik entscheidet |
+| Ausbildungsplatz suchen | B1 | unter 35 Jahre, Schulabschluss für die Universität |
+| Zum Ehepartner ziehen | A1 | es gibt Ausnahmen |
+| Chancenkarte | A1 oder Englisch B2 | mindestens sechs Punkte |
+
+Viele Botschaften akzeptieren nur ein Zertifikat, das nicht älter als ein Jahr ist. Mach die Prüfung also nicht zu früh.
+
+## Wie viel Geld brauchst du?
+Das offizielle Portal Make it in Germany nennt für 2026 diese Beträge im Monat:
+
+- **Ausbildung im Betrieb:** 1.048 Euro brutto (822 Euro netto).
+- **Ausbildung in der Schule:** 959 Euro netto.
+- **Ausbildungsplatz suchen:** 1.091 Euro, zum Beispiel auf einem Sperrkonto.
+
+Achtung: Die Mindestvergütung ist 764 Euro im ersten Jahr, wenn die Ausbildung 2027 beginnt. Ist dein Lohn zu niedrig, musst du das fehlende Geld nachweisen. Offizielle Visum-Beträge für 2027 haben wir Ende Dezember 2026 nicht gefunden.
+
+quiz: In deinem Vertrag stehen 900 Euro brutto im Monat. Was heißt das für das Visum (Beträge 2026)?
+- [ ] Das Visum ist unmöglich.
+- [x] Du musst das fehlende Geld anders nachweisen.
+- [ ] Nichts, jeder Vertrag ist genug.
+! 900 Euro sind weniger als 1.048 Euro brutto. Der Rest geht zum Beispiel mit einem Sperrkonto.
+
+## Fünf Schritte
+1. Lerne bis B1. Der Anfang ist auf der [Seite für Anfänger](page:beginners).
+2. Wähle einen Beruf. Lies zuerst, [wie eine Ausbildung funktioniert](tag:01-22).
+3. Bewirb dich früh. Viele Ausbildungen beginnen im August oder September.
+4. Übe das Vorstellungsgespräch. Oft ist es ein Videoanruf.
+5. Unterschreib den Vertrag. Dann beantragst du das Visum.
+
+## Sätze für das Gespräch
+- Ich interessiere mich für den Beruf, weil ich gern mit Menschen arbeite.
+- Ich habe die B1-Prüfung im Mai bestanden.
+- Ich kann ab September anfangen.
+- Könnten Sie die Frage bitte wiederholen?
+
+quiz: Was passt? Ich möchte eine Ausbildung ___ Koch machen.
+- [x] als
+- [ ] wie
+- [ ] für
+! Man sagt: „eine Ausbildung als Koch machen“. „Als“ nennt den Beruf, „wie“ vergleicht nur.
+
+## Vorsicht vor Betrug
+> Niemand kann dir ein Visum garantieren. Kauf keinen Vertrag und kein Zertifikat ohne Prüfung. Such die Firma selbst im Internet und ruf dort an.
+=== ar
+titel: الأوسبيلدونغ في ألمانيا للعرب: اللغة والمال والخطوات
+seo: الأوسبيلدونغ في ألمانيا للعرب: المستوى والشروط
+meta: دليل الأوسبيلدونغ Ausbildung للعرب: مستوى الألمانية المطلوب للتأشيرة، والمبلغ الشهري، وخطوات التقديم من بلدك، وكيف تكشف عروض الاحتيال.
+alt: متعلمون حول طاولة، وخلفهم معلم يعرض رموزًا لمهن مختلفة
+---
+الأوسبيلدونغ {Ausbildung} تدريب مهني بعقد وراتب شهري، وهو من أهم الطرق إلى ألمانيا لمن لا يحمل شهادة جامعية ألمانية. واللغة هي الشرط الذي يستغرق أطول وقت: تحتاج عادةً إلى مستوى B1 قبل أن تقدّم طلب التأشيرة.
+
+## أي مستوى ألماني تحتاج؟
+هذه هي القواعد العامة حتى ديسمبر 2026. والكلمة الأخيرة للسفارة الألمانية المسؤولة عن مكان إقامتك.
+
+| الهدف | الألمانية | شروط مهمة أخرى |
+| أوسبيلدونغ بعقد | B1 عادةً | عقد مع شركة أو مدرسة مهنية |
+| أوسبيلدونغ التمريض | B2 غالبًا | تحدده المدرسة أو المستشفى |
+| البحث عن مكان تدريب | B1 | العمر أقل من 35، وشهادة ثانوية تؤهل للجامعة |
+| الالتحاق بالزوج أو الزوجة | A1 | توجد استثناءات، اسأل السفارة |
+| بطاقة الفرص {Chancenkarte} | A1 أو إنجليزية B2 | ست نقاط على الأقل |
+
+تطلب السفارات شهادة من جهة معترف بها مثل معهد غوته أو ÖSD، وكثير منها لا يقبل شهادة مضى عليها أكثر من سنة. لذلك لا تدخل الامتحان قبل موعد التقديم بوقت طويل.
+
+## كم تحتاج من المال؟
+يذكر الموقع الحكومي Make it in Germany لعام 2026 هذه المبالغ الشهرية:
+
+- **تدريب في شركة:** 1048 يورو قبل الاقتطاعات، أي 822 يورو صافية.
+- **تدريب في مدرسة مهنية:** 959 يورو صافية.
+- **البحث عن مكان تدريب:** 1091 يورو، في حساب مغلق {Sperrkonto} مثلًا.
+
+وهنا نقطة لا ينتبه إليها كثيرون: الحد الأدنى القانوني لأجر السنة الأولى هو 764 يورو لمن يبدأ تدريبه عام 2027، وهذا أقل من مبلغ التأشيرة. فإذا كان راتبك أقل من المطلوب وجب عليك أن تثبت الفرق بطريقة أخرى، مثل الحساب المغلق. ولم نجد حتى نهاية ديسمبر 2026 مبالغ رسمية للتأشيرة لعام 2027، فتأكد منها قبل التقديم.
+
+quiz: في عقدك 900 يورو شهريًا قبل الاقتطاعات. ماذا يعني ذلك للتأشيرة بحسب مبالغ 2026؟
+- [ ] التأشيرة مستحيلة.
+- [x] عليك أن تثبت المبلغ الناقص بطريقة أخرى.
+- [ ] لا شيء، فأي عقد يكفي.
+! 900 يورو أقل من 1048 يورو. ويمكن تغطية الفرق بحساب مغلق أو بتعهد رسمي من شخص مقيم في ألمانيا مثلًا.
+
+## خمس خطوات من بلدك إلى مكان التدريب
+1. **تعلّم الألمانية حتى B1.** ابدأ من [صفحة المبتدئين](page:beginners)، وحدد موعد الامتحان بحيث تكون الشهادة حديثة عند التقديم.
+2. **اختر المهنة** واقرأ عن يوم العمل الحقيقي فيها. يشرح مقال [ما هو التدريب المهني؟](tag:01-22) كيف تتوزع أيامك بين الشركة والمدرسة.
+3. **قدّم مبكرًا.** يبدأ التدريب غالبًا في أغسطس أو سبتمبر، وتختار الشركات الكبيرة متدربيها قبل ذلك بنحو سنة. وموقع وكالة العمل الألمانية {Bundesagentur für Arbeit} مجاني للبحث عن الأماكن.
+4. **استعد للمقابلة،** وهي في الغالب مكالمة فيديو بالألمانية.
+5. **وقّع العقد،** ثم قدّم طلب التأشيرة مع الوثائق والترجمات التي تطلبها السفارة في بلدك.
+
+شروط الوثائق ومراكز الامتحان تختلف من بلد إلى آخر. اقرأ صفحة بلدك: [المغرب](page:morocco) أو [الجزائر](page:algeria) أو [تونس](page:tunisia) أو [مصر](page:egypt) أو [السعودية والخليج](page:gulf) أو [بلاد الشام والعراق](page:levant).
+
+## جمل تحتاجها في المقابلة
+- {Ich interessiere mich für den Beruf, weil ich gern mit Menschen arbeite.} أهتم بهذه المهنة لأنني أحب العمل مع الناس.
+- {Ich habe die B1-Prüfung im Mai bestanden.} نجحت في امتحان B1 في مايو.
+- {Ich kann ab September anfangen.} أستطيع أن أبدأ من سبتمبر.
+- {Könnten Sie die Frage bitte wiederholen?} هل يمكنكم إعادة السؤال من فضلكم؟
+
+quiz: أكمل الجملة: {Ich möchte eine Ausbildung ___ Koch machen.}
+- [x] {als}
+- [ ] {wie}
+- [ ] {für}
+! التعبير هو {eine Ausbildung als Koch machen}. تدل {als} على المهنة نفسها، أما {wie} فللتشبيه فقط.
+
+## كيف تكشف الاحتيال؟
+> لا أحد يستطيع أن يضمن لك التأشيرة. احذر ممن يبيع عقود الأوسبيلدونغ، أو يطلب مبلغًا كبيرًا قبل أن تتحدث مع الشركة، أو يعرض شهادة لغة من دون امتحان.
+
+ابحث عن الشركة بنفسك، واتصل بالرقم المكتوب في موقعها الرسمي، وقارن الاسم والعنوان بما في العقد.

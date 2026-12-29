@@ -1,0 +1,151 @@
+tag: 12-29
+stufe: B1
+slug_de: feuerwerk-silvester-regeln-deutschland
+links: reading, b1, speaking
+siehe: 12-31, 01-01, 12-28
+vokabeln:
+- das Feuerwerk, -e | fireworks | ألعاب نارية
+- der Böller, - | firecracker, banger | مفرقعة نارية
+- die Rakete, -n | rocket | صاروخ ألعاب نارية
+- das Verbot, -e | ban | حظر، منع
+- erlaubt | allowed | مسموح
+- die Verletzung, -en | injury | إصابة
+- der Lärm (no plural) | noise | ضجيج
+- anzünden | to light, to set fire to | يُشعل
+=== en
+titel: Fireworks in Germany: what is allowed and why people argue
+seo: Fireworks in Germany: New Year rules and debate
+meta: When you may buy and light New Year fireworks in Germany, where they are forbidden, and the German words and arguments you need for the yearly debate.
+alt: Firefighters with a fire engine show children their hose in an old town.
+---
+Adults in Germany may light rockets and firecrackers on only two days of the year: 31 December and 1 January. The rules below apply nationwide as of 2026. Your town can add stricter ones, so check its website before the evening.
+
+## The rules at a glance
+
+| Question | Rule (as of 2026) |
+| When is it sold? | 29 to 31 December; from the 28th if one of those days is a Sunday |
+| Who may use it? | people aged 18 or over |
+| When may you light it? | 31 December and 1 January |
+| Where is it always forbidden? | close to hospitals, churches, children's homes, care homes and buildings that catch fire easily |
+
+This table is about {Kategorie F2}, the typical New Year fireworks. Small items such as sparklers usually belong to {Kategorie F1}. They are sold all year to anyone aged 12 or over.
+
+> Buy only products with a CE mark and a registration number. Never relight a firework that did not go off.
+
+## Words on signs and in the news
+
+Many cities set up a {Verbotszone}, often in the old town or around a busy square. Read the notice carefully. {Böllerverbot} may cover only bangers, while {Feuerwerksverbot} covers rockets too.
+
+- {Das Abbrennen von Feuerwerk ist hier verboten.}
+- {Das Verbot gilt von 18 Uhr bis 6 Uhr.}
+
+If something burns or someone is badly hurt, call 112: {Es brennt! Wir brauchen Hilfe.}
+
+## Two sides of one question
+
+Every December the country discusses a general ban on private fireworks. There was none as of 2026, although interior ministers have debated the topic more than once.
+
+Supporters of a ban point to injuries, frightened animals, rubbish and attacks on emergency crews. They also mention the air: according to the Federal Environment Agency, New Year's fireworks cause almost one per cent of a year's fine dust (PM10).
+
+Opponents speak of tradition and personal freedom. Many say that illegal fireworks are the real problem, and that existing rules should be enforced better.
+
+## Say what you think
+
+Try one sentence for each side. This is good practice for the [B1 level](page:b1), where you often have to give an opinion and a reason.
+
+- {Ich bin für ein Verbot, weil viele Tiere Angst haben.}
+- {Ich bin gegen ein Verbot, weil das Feuerwerk für mich dazugehört.}
+- {Ich finde, dass die Stadt ein gemeinsames Feuerwerk organisieren sollte.}
+
+Fireworks are only one part of the evening. The rest is in our article on [Silvester customs](tag:12-31).
+
+quiz: A sign says: {Feuerwerk verboten – gilt nicht am 31.12. und 1.1.} What does it mean?
+- [ ] {Man darf nie Feuerwerk anzünden.}
+- [x] {Am 31. Dezember darf man Feuerwerk anzünden.}
+- [ ] {Am 30. Dezember darf man Feuerwerk anzünden.}
+! {gilt nicht} means "does not apply". The ban is lifted on those two days only, so 30 December is still forbidden.
+=== de
+titel: Feuerwerk an Silvester: Diese Regeln gelten
+seo: Feuerwerk an Silvester: Regeln in Deutschland
+meta: Wann darf man Feuerwerk kaufen und anzünden, und wo ist es verboten? Die wichtigsten Regeln in Deutschland und die Argumente in der Debatte.
+alt: Feuerwehrleute mit einem Feuerwehrauto zeigen Kindern in einer Altstadt ihren Schlauch.
+---
+Raketen und Böller sind in Deutschland für Privatpersonen nur an zwei Tagen erlaubt: am 31. Dezember und am 1. Januar. Deine Stadt kann strengere Regeln haben. Schau deshalb vorher auf ihre Internetseite.
+
+## Kaufen und anzünden
+
+Das gilt für normales Silvesterfeuerwerk (Kategorie F2), Stand 2026:
+
+- Man kann es vom 29. bis zum 31. Dezember kaufen. Ist einer dieser Tage ein Sonntag, beginnt der Verkauf schon am 28.
+- Man muss mindestens 18 Jahre alt sein.
+- In der Nähe von Krankenhäusern, Kirchen, Kinderheimen und Altersheimen ist es immer verboten. Das gilt auch bei Häusern, die leicht brennen.
+
+Kleine Artikel wie Wunderkerzen gehören meistens zur Kategorie F1. Man darf sie ab 12 Jahren das ganze Jahr kaufen.
+
+> Zünde einen Böller nie ein zweites Mal an. Im Notfall wählst du die 112.
+
+## Was ist eine Verbotszone?
+
+Viele Städte verbieten Böller oder das ganze Feuerwerk an bestimmten Orten, zum Beispiel in der Altstadt. Lies das Schild genau: Ein Böllerverbot gilt oft nicht für Raketen.
+
+## Dafür oder dagegen?
+
+Ein allgemeines Verbot gab es 2026 nicht, aber man diskutiert jedes Jahr darüber. Die einen nennen Verletzungen, Müll, schlechte Luft und Angst bei Tieren. Die anderen sprechen von Tradition und Freiheit. Viele von ihnen finden, dass vor allem illegales Feuerwerk gefährlich ist.
+
+So sagst du deine Meinung, zum Beispiel in einer Prüfung auf [Niveau B1](page:b1):
+
+- Ich bin für ein Verbot, weil viele Tiere Angst haben.
+- Ich bin gegen ein Verbot, weil das Feuerwerk für mich dazugehört.
+
+Was sonst noch zum Abend gehört, liest du im Artikel über [Silvester und seine Bräuche](tag:12-31).
+
+quiz: Auf einem Schild steht: „Feuerwerk verboten – gilt nicht am 31.12. und 1.1.“ Was bedeutet das?
+- [ ] Man darf nie Feuerwerk anzünden.
+- [x] Am 31. Dezember darf man Feuerwerk anzünden.
+- [ ] Am 30. Dezember darf man Feuerwerk anzünden.
+! „Gilt nicht“ heißt: Die Regel ist an diesen Tagen nicht aktiv. Am 30. Dezember bleibt das Feuerwerk verboten.
+=== ar
+titel: الألعاب النارية في ألمانيا: المسموح والممنوع
+seo: قوانين الألعاب النارية في ألمانيا ليلة رأس السنة
+meta: متى يُسمح بشراء الألعاب النارية وإشعالها في ألمانيا، وأين تُمنع، ولماذا يتجدد الجدل حولها كل عام، مع الكلمات الألمانية التي تحتاجها لفهم اللافتات.
+alt: رجال إطفاء مع سيارة إطفاء يعرضون خرطومهم على أطفال في مدينة قديمة.
+---
+لا يُسمح للأفراد في ألمانيا بإشعال الصواريخ والمفرقعات إلا في يومين من السنة: 31 ديسمبر و1 يناير. وقد تضع مدينتك قواعد أشد، فراجع موقعها الرسمي قبل السهرة.
+
+## القواعد الأساسية
+
+هذه هي القواعد حتى عام 2026 لألعاب رأس السنة المعتادة، واسمها {Kategorie F2}:
+
+- **البيع:** من 29 إلى 31 ديسمبر، ويبدأ يوم 28 إذا وقع أحد هذه الأيام يوم أحد.
+- **العمر:** 18 سنة على الأقل.
+- **أماكن ممنوعة دائمًا:** بالقرب من المستشفيات والكنائس ودور الأطفال ودور المسنين والمباني السريعة الاشتعال.
+
+أما الأشياء الصغيرة مثل الشموع الشرارية {Wunderkerzen} فتنتمي غالبًا إلى {Kategorie F1}، ويجوز بيعها طوال السنة لمن بلغ 12 عامًا.
+
+> لا تُشعل مفرقعة لم تنفجر مرة ثانية. وفي حالة الحريق أو الإصابة الخطيرة اتصل بالرقم 112.
+
+## كيف تفهم اللافتة؟
+
+تحدد مدن كثيرة منطقة حظر اسمها {Verbotszone}، وغالبًا ما تكون في المدينة القديمة. انتبه إلى الفرق: {Böllerverbot} قد يشمل المفرقعات وحدها، أما {Feuerwerksverbot} فيشمل الصواريخ أيضًا.
+
+- {Das Abbrennen von Feuerwerk ist hier verboten.}
+- {Das Verbot gilt von 18 Uhr bis 6 Uhr.}
+
+الفعل {gelten} مهم في كل نص قانوني، ومعناه «يسري». نقول {es gilt} أي يسري، و{es gilt nicht} أي لا يسري.
+
+## جدل يعود كل ديسمبر
+
+لم يكن هناك حتى عام 2026 حظر عام في البلاد كلها، لكن النقاش يتكرر سنويًا. يتحدث المؤيدون للحظر عن الإصابات والنفايات وتلوث الهواء وخوف الحيوانات والاعتداء على رجال الإسعاف. ويرى المعارضون أن الألعاب النارية تقليد وحرية شخصية، وأن الخطر الحقيقي في المفرقعات غير القانونية.
+
+عبّر عن رأيك مع {weil}، ولاحظ أن الفعل ينتقل إلى آخر الجملة:
+
+- {Ich bin für ein Verbot, weil viele Tiere Angst haben.}
+- {Ich bin gegen ein Verbot, weil das Feuerwerk für mich dazugehört.}
+
+إبداء الرأي مع ذكر السبب مهارة أساسية في [مستوى B1](page:b1). وإن أردت معرفة بقية طقوس السهرة فاقرأ عن [عادات ليلة رأس السنة](tag:12-31).
+
+quiz: كُتب على لافتة: {Feuerwerk verboten – gilt nicht am 31.12. und 1.1.} ما المعنى؟
+- [ ] {Man darf nie Feuerwerk anzünden.}
+- [x] {Am 31. Dezember darf man Feuerwerk anzünden.}
+- [ ] {Am 30. Dezember darf man Feuerwerk anzünden.}
+! عبارة {gilt nicht} تعني «لا يسري». فالمنع مرفوع في هذين اليومين فقط، ويبقى قائمًا يوم 30 ديسمبر.

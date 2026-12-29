@@ -1,0 +1,167 @@
+tag: 05-27
+stufe: A2
+slug_de: deutsche-saetze-fuer-die-reise
+links: a2, vocabulary, speaking
+siehe: 04-26, 01-25, 03-10
+vokabeln:
+- die Reise, -n | journey, trip | رحلة، سفر
+- der Koffer, - | suitcase | حقيبة سفر
+- der Flug, ¨-e | flight | رحلة جوية
+- der Flughafen, ¨- | airport | مطار
+- der Ausweis, -e | identity card | بطاقة هوية
+- verpassen, verpasst, hat verpasst | to miss (a train, a flight) | يفوته (القطار، الطائرة)
+- die Verspätung, -en | delay | تأخير
+- abholen, holt ab, hat abgeholt | to pick up, to collect | يصطحب، يستلم
+=== en
+titel: German phrases for travelling, from packing to arrival
+seo: German travel phrases for airport, trip and arrival
+meta: Short German sentences for a trip: at check-in, when a suitcase is missing, when you miss a connection, and how to choose nach, in or an.
+alt: A woman with a suitcase waves goodbye at the airport
+---
+{Gute Reise! Komm gut an!} One person says it, the other waves and disappears towards the gate. These two wishes cover most goodbyes at an airport. For everything after them, here are the sentences in the order you may need them.
+
+## Before you leave
+- {Ich fliege am Freitag nach Wien.} I'm flying to Vienna on Friday.
+- {Wann musst du am Flughafen sein?} When do you have to be at the airport?
+- {Hast du deinen Ausweis dabei?} Do you have your ID with you?
+- {Kannst du mich zum Flughafen bringen?} Can you take me to the airport?
+
+A useful pair is {bringen} and {abholen}. Someone takes you there, and someone picks you up: {Holst du mich am Sonntag ab?}
+
+## At the airport
+You will probably hear {Haben Sie Gepäck zum Aufgeben?} It means: do you have luggage to check in? Possible answers are {Ja, einen Koffer} and {Nein, nur Handgepäck}.
+
+Your own questions can stay short:
+
+- {Wo ist Gate B12?}
+- {Hat der Flug Verspätung?}
+- {Ich hätte gern einen Platz am Fenster.}
+
+## When something goes wrong
+
+| Situation | What you say |
+| You missed your connection. | {Ich habe meinen Anschluss verpasst. Was kann ich jetzt tun?} |
+| Your suitcase has not come. | {Mein Koffer ist nicht angekommen.} |
+| You cannot find your passport. | {Ich habe meinen Reisepass verloren.} |
+| You feel sick. | {Mir ist schlecht. Können Sie mir bitte helfen?} |
+
+If your suitcase is missing, somebody will ask {Wie sieht er aus?} Prepare one sentence: {Er ist blau und ziemlich groß.}
+
+## Nach, in or an?
+Three small words cause many travel mistakes.
+
+- **{nach}** for cities and most countries: {nach Berlin, nach Österreich}
+- **{in}** for countries with an article: {in die Türkei, in den Libanon, in die Schweiz}
+- **{an}** for the edge of water: {ans Meer, an die Ostsee, an den Bodensee}
+
+And one exception that you will use every time: {Ich fahre nach Hause.} Why it is {in die Türkei} and not {in der Türkei} is explained in [Wo or Wohin?](tag:03-10)
+
+> Write the address of your accommodation on paper in German. If your phone battery is dead, show the note and say: {Ich muss zu dieser Adresse.}
+
+Once you are there, send a short message: {Ich bin gut angekommen!} The next question from home will be {Wie war die Reise?} Try {Lang, aber schön} or {Anstrengend. Der Flug hatte zwei Stunden Verspätung.}
+
+For tickets and platforms, read [buying a train ticket](tag:04-26). If you then stand in front of the station and do not know where to go, use our sentences for [asking the way](tag:01-25).
+
+quiz: Complete the sentence: {Im Sommer fliege ich ___ Türkei.}
+- [ ] {nach}
+- [x] {in die}
+- [ ] {in der}
+! {Die Türkei} has an article, so you need {in}. You are moving towards a place, so it is the accusative: {in die Türkei}.
+=== de
+titel: Gute Reise! Deutsche Sätze für unterwegs
+seo: Deutsch für die Reise: Sätze für Flughafen und Zug
+meta: Kurze Sätze für deine Reise: am Flughafen, wenn der Koffer fehlt oder der Zug weg ist. Und: Fährt man nach, in oder an einen Ort?
+alt: Eine Frau mit einem Koffer winkt am Flughafen zum Abschied
+---
+„Gute Reise! Komm gut an!“ Das sagt man beim Abschied. Aber was sagst du danach, am Flughafen oder bei einem Problem? Hier findest du kurze Sätze für unterwegs.
+
+## Vor der Reise
+- Ich fliege am Freitag nach Wien.
+- Hast du deinen Ausweis dabei?
+- Kannst du mich zum Flughafen bringen?
+- Holst du mich am Sonntag ab?
+
+## Am Flughafen
+Am Schalter hörst du oft: „Haben Sie Gepäck zum Aufgeben?“ Du antwortest: „Ja, einen Koffer.“ Oder: „Nein, nur Handgepäck.“
+
+Du kannst auch fragen:
+
+- Wo ist Gate B12?
+- Hat der Flug Verspätung?
+- Ich hätte gern einen Platz am Fenster.
+
+## Es gibt ein Problem
+
+| Situation | Das sagst du |
+| Der Zug oder das Flugzeug ist weg. | Ich habe meinen Anschluss verpasst. |
+| Dein Koffer ist nicht da. | Mein Koffer ist nicht angekommen. |
+| Dein Pass ist weg. | Ich habe meinen Reisepass verloren. |
+| Es geht dir nicht gut. | Mir ist schlecht. Können Sie mir bitte helfen? |
+
+Jemand fragt vielleicht: „Wie sieht der Koffer aus?“ Dann sagst du: „Er ist blau und ziemlich groß.“
+
+## Nach, in oder an?
+- **nach:** Städte und die meisten Länder: nach Berlin, nach Österreich
+- **in:** Länder mit Artikel: in die Türkei, in den Libanon, in die Schweiz
+- **an:** Meer und See: ans Meer, an die Ostsee, an den Bodensee
+
+Lern auch: Ich fahre nach Hause. Mehr zu „Wo?“ und „Wohin?“ liest du bei den [Wechselpräpositionen](tag:03-10).
+
+> Schreib die Adresse von deinem Hotel auf einen Zettel. Dann kannst du sagen: „Ich muss zu dieser Adresse.“
+
+Bist du da? Dann schreib deiner Familie: „Ich bin gut angekommen!“ Dann fragt vielleicht jemand: „Wie war die Reise?“ Du kannst sagen: „Lang, aber schön.“ Für den Bahnhof hilft dir der Text über [Fahrkarten](tag:04-26).
+
+quiz: Ergänze: Im Sommer fliege ich ___ Türkei.
+- [ ] nach
+- [x] in die
+- [ ] in der
+! „Die Türkei“ hat einen Artikel. Deshalb brauchst du „in“. Die Frage ist „Wohin?“, also steht der Akkusativ: in die Türkei.
+=== ar
+titel: جمل ألمانية للسفر من الحقيبة حتى الوصول
+seo: جمل ألمانية للسفر: المطار والحقيبة والوصول
+meta: جمل ألمانية قصيرة لرحلتك: عند تسجيل الأمتعة، وإذا ضاعت الحقيبة أو فاتتك الرحلة التالية، ومتى تقول nach ومتى تقول in أو an قبل المكان.
+alt: امرأة معها حقيبة سفر تلوّح مودّعة في المطار
+---
+نقول للمسافر «رحلة سعيدة» و«تصل بالسلامة». ويقول الألمان في الموقف نفسه: {Gute Reise!} و{Komm gut an!} احفظ العبارتين للوداع، ثم خذ معك الجمل التالية بترتيب الرحلة.
+
+## قبل السفر
+- {Ich fliege am Freitag nach Wien.} سأسافر بالطائرة إلى فيينا يوم الجمعة.
+- {Hast du deinen Ausweis dabei?} هل هويتك معك؟
+- {Kannst du mich zum Flughafen bringen?} هل يمكنك أن توصلني إلى المطار؟
+- {Holst du mich am Sonntag ab?} هل تأتي لاصطحابي يوم الأحد؟
+
+لاحظ الفعلين: {bringen} لمن يوصلك، و{abholen} لمن يستقبلك ويأخذك معه.
+
+## في المطار
+سيسألك الموظف غالبًا: {Haben Sie Gepäck zum Aufgeben?} أي: هل لديكم أمتعة للشحن؟ أجب: {Ja, einen Koffer} نعم، حقيبة واحدة، أو {Nein, nur Handgepäck} لا، حقيبة يد فقط. واسأل أنت:
+
+- {Wo ist Gate B12?} أين البوابة {B12}؟
+- {Hat der Flug Verspätung?} هل الرحلة متأخرة؟
+- {Ich hätte gern einen Platz am Fenster.} أود مقعدًا بجانب النافذة.
+
+## إذا حدثت مشكلة
+
+| الموقف | ماذا تقول؟ |
+| فاتتك الرحلة التالية | {Ich habe meinen Anschluss verpasst. Was kann ich jetzt tun?} |
+| لم تصل حقيبتك | {Mein Koffer ist nicht angekommen.} |
+| ضاع جواز سفرك | {Ich habe meinen Reisepass verloren.} |
+| تشعر بالغثيان | {Mir ist schlecht. Können Sie mir bitte helfen?} |
+
+انتبه إلى الفاعل: في العربية «فاتني القطار»، فالقطار هو الفاعل. وفي الألمانية أنت الفاعل: {Ich habe den Zug verpasst.} وإذا سألوك عن الحقيبة {Wie sieht er aus?} فقل مثلًا: {Er ist blau und ziemlich groß.} إنها زرقاء وكبيرة نوعًا ما.
+
+## ثلاث ترجمات لكلمة «إلى»
+- **{nach}** مع المدن ومعظم البلدان: {nach Berlin, nach Ägypten, nach Marokko}
+- **{in}** مع البلدان التي لها أداة: {in die Türkei, in den Libanon, in die Schweiz}
+- **{an}** مع البحر والبحيرة: {ans Meer, an die Ostsee, an den Bodensee}
+
+واحفظ العبارة {Ich fahre nach Hause} أي: أنا ذاهب إلى البيت. ولتعرف لماذا نقول {in die} لا {in der}، اقرأ [Wo أم Wohin؟](tag:03-10)
+
+> اكتب عنوان إقامتك بالألمانية على ورقة. فإذا نفدت بطارية هاتفك فأرِ الورقة لمن يساعدك وقل: {Ich muss zu dieser Adresse.}
+
+وبعد الوصول طمئن أهلك أو أصدقاءك: {Ich bin gut angekommen!} وصلت بالسلامة. وسيسألونك: {Wie war die Reise?} كيف كانت الرحلة؟ قل: {Lang, aber schön.} طويلة لكنها جميلة. أما القطار فله مقال عن [شراء التذكرة](tag:04-26)، وللسؤال عن العنوان اقرأ [السؤال عن الطريق](tag:01-25).
+
+quiz: أكمل الجملة: {Im Sommer fliege ich ___ Türkei.}
+- [ ] {nach}
+- [x] {in die}
+- [ ] {in der}
+! لاسم {die Türkei} أداة، لذلك نستعمل {in}. وفي الجملة حركة نحو مكان، فنحتاج إلى {Akkusativ}: {in die Türkei}.

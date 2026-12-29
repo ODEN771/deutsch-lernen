@@ -1,0 +1,225 @@
+links: speaking, exams, a2, exercises
+=== en
+titel: German listening practice: understand real spoken German
+seo: German listening practice: strategies and spoken forms
+meta: Why spoken German sounds so different from your textbook, the short forms you hear every day, listening strategies and a 15-minute practice routine.
+alt: A woman with headphones listens on a train while sound waves become a landscape
+---
+You know the words on paper, but in conversation they fly past. Often the reason is simple: in everyday speech, small words become shorter and run together. Once you know the common short forms, you will recognise far more of what you hear.
+
+## Short forms in spoken German
+These forms are normal in relaxed conversation. You will hear them from friends, colleagues and in films. You do not need to use them yourself, and you should not write them in an exam.
+
+| You hear | Full form | English |
+| {haste} | {hast du} | have you, do you have |
+| {biste} | {bist du} | are you |
+| {is'} | {ist} | is |
+| {ich hab} | {ich habe} | I have |
+| {nich} | {nicht} | not |
+| {'ne} | {eine} | a (feminine) |
+| {'nen} | {einen} | a (masculine, accusative) |
+| {gibt's} | {gibt es} | there is, is there |
+| {aufm} | {auf dem} | on the |
+| {was} | {etwas} | something |
+
+Regional forms come on top of this. In parts of the south, for example, you may hear {net} instead of {nicht}.
+
+quiz: A friend asks: {„Haste mal 'ne Minute?“} What is the full sentence?
+- [ ] {Hasst du meine Minute?}
+- [x] {Hast du mal eine Minute?}
+- [ ] {Hast du mal keine Minute?}
+! {haste} is {hast du}, and {'ne} is {eine}. The friend wants to talk to you briefly.
+
+## Before, during and after listening
+**Before:** Look at the situation and guess. At a station you expect times, platforms and the word {Verspätung} (delay). In a surgery you expect days, times and names.
+
+**During:** Listen for the stressed words. Nouns, numbers and main verbs usually carry the message. If you miss a word, let it go and stay with the speaker.
+
+**After:** Say in one sentence what it was about. Only then listen again for details.
+
+## Small words that change everything
+Many mistakes happen with words that look unimportant. Listen carefully for these:
+
+- {nicht … sondern}: the second piece of information counts.
+- {erst um acht}: not before eight.
+- {außer montags}: every day, but not on Mondays.
+- {leider}: bad news is coming.
+- {doch}: "yes", as an answer to a negative question.
+
+Numbers need special attention too. German says the ones before the tens: {vierundzwanzig} is 24, literally "four-and-twenty". In announcements and timetables you hear the 24-hour clock: {15 Uhr 40}. Among friends the same time is often {zwanzig vor vier}.
+
+quiz: You hear: {„Der Zug nach Köln fährt heute nicht von Gleis vier, sondern von Gleis sieben.“} Where does the train leave?
+- [ ] From platform 4
+- [x] From platform 7
+- [ ] It does not run today
+! {nicht … sondern} corrects the information. What comes after {sondern} is true.
+
+## A 15-minute routine
+Choose a recording of one to two minutes with a written text. Your level is right if you understand the main point the first time.
+
+1. Listen once without the text and note the topic. (2 minutes)
+2. Listen again and write down five words you are sure of. (3 minutes)
+3. Read the text while you listen. Mark the places you did not catch. (4 minutes)
+4. Repeat the marked sentences aloud at the speaker's speed. (4 minutes)
+5. Listen one last time without the text. (2 minutes)
+
+> Two or three short sessions with the same recording teach you more than three new recordings heard once.
+
+You will find more ideas for everyday life in [how to improve your German listening skills](tag:01-21).
+
+## Listening in exams
+In A1 exams of Goethe-Institut and telc, you hear short conversations and phone messages twice, but announcements only once. So read the question first and underline the key word: a time, a place, a price. Formats differ from exam to exam, so check yours on the [overview of German exams](page:exams).
+
+faq: How can I practise listening with Deutsch Step by Step?
+The lessons contain dialogues and texts with several male and female voices. They are AI voices, and you can set the speed from 0.75× to 1.5×. The first ten lessons of the basic course are free; dictation and all A1 to C1 lessons belong to Premium.
+
+faq: Should I slow recordings down?
+Yes, for sounds you cannot separate yet. Then listen again at normal speed on the same day, because real conversations do not slow down.
+=== de
+titel: Hören üben: gesprochenes Deutsch besser verstehen
+seo: Deutsch hören üben: Strategien und kurze Formen
+meta: Warum klingt Deutsch im Alltag anders als im Buch? Lerne kurze Formen wie „haste“ und „is'“, gute Strategien und einen Übungsplan für 15 Minuten.
+alt: Eine Frau mit Kopfhörern hört im Zug zu, Schallwellen werden zu einer Landschaft
+---
+Du kennst die Wörter, aber im Gespräch geht alles zu schnell. Das hat oft einen einfachen Grund: Im Alltag spricht man kleine Wörter kürzer. Wenn du diese kurzen Formen kennst, verstehst du viel mehr.
+
+## Kurze Formen im Alltag
+Diese Formen hörst du bei Freunden, bei Kollegen und im Film. Du musst sie nicht selbst benutzen. Schreib sie nicht in einer Prüfung.
+
+| Du hörst | Lange Form | Beispiel |
+| haste | hast du | Haste Zeit? |
+| biste | bist du | Biste müde? |
+| is' | ist | Das is' gut. |
+| ich hab | ich habe | Ich hab Hunger. |
+| nich | nicht | Ich weiß nich. |
+| 'ne | eine | Das ist 'ne gute Idee. |
+| 'nen | einen | Ich hab 'nen Termin. |
+| gibt's | gibt es | Was gibt's heute? |
+| aufm | auf dem | Es liegt aufm Tisch. |
+| was | etwas | Ich will dir was zeigen. |
+
+Es gibt auch regionale Formen. In Teilen von Süddeutschland hörst du zum Beispiel „net“ für „nicht“.
+
+quiz: Ein Freund fragt: „Haste mal 'ne Minute?“ Wie heißt der ganze Satz?
+- [ ] Hasst du meine Minute?
+- [x] Hast du mal eine Minute?
+- [ ] Hast du mal keine Minute?
+! „Haste“ ist „hast du“ und „'ne“ ist „eine“. Der Freund möchte kurz mit dir sprechen.
+
+## Vor, beim und nach dem Hören
+**Vorher:** Wo ist das Gespräch? Welche Wörter erwartest du? Am Bahnhof hörst du Uhrzeiten, Gleise und oft das Wort „Verspätung“.
+
+**Beim Hören:** Achte auf die betonten Wörter. Nomen, Zahlen und Verben sind meistens wichtig. Du verstehst ein Wort nicht? Hör einfach weiter.
+
+**Danach:** Sag in einem Satz: Worum geht es? Hör dann noch einmal und achte auf Details.
+
+## Kleine Wörter sind wichtig
+- nicht … sondern: Die zweite Information ist richtig.
+- erst um acht: nicht vor acht Uhr
+- außer montags: an allen Tagen, aber nicht am Montag
+- leider: Jetzt kommt eine schlechte Nachricht.
+- doch: „Ja“ nach einer Frage mit „nicht“ oder „kein“
+
+Auch Zahlen sind schwer. Bei 24 hörst du zuerst die Vier: vierundzwanzig. Am Bahnhof sagt man „15 Uhr 40“. Freunde sagen oft „zwanzig vor vier“.
+
+quiz: Du hörst: „Der Zug nach Köln fährt heute nicht von Gleis vier, sondern von Gleis sieben.“ Wo fährt der Zug ab?
+- [ ] Von Gleis 4
+- [x] Von Gleis 7
+- [ ] Er fährt heute nicht.
+! „Nicht … sondern“ korrigiert die Information. Richtig ist der Teil nach „sondern“.
+
+## Dein Plan für 15 Minuten
+Nimm eine Aufnahme von ein bis zwei Minuten. Du brauchst auch den Text dazu.
+
+1. Hör ohne Text. Was ist das Thema? (2 Minuten)
+2. Hör noch einmal und schreib fünf Wörter auf. (3 Minuten)
+3. Hör und lies mit. Markiere schwere Stellen. (4 Minuten)
+4. Sprich die markierten Sätze laut nach. (4 Minuten)
+5. Hör zum Schluss wieder ohne Text. (2 Minuten)
+
+> Hör lieber eine Aufnahme dreimal als drei Aufnahmen nur einmal.
+
+Mehr Tipps für den Alltag findest du in [besser Deutsch hören](tag:01-21).
+
+## Hören in der Prüfung
+In den A1-Prüfungen von Goethe und telc hörst du kurze Gespräche und Nachrichten am Telefon zweimal, Durchsagen aber nur einmal. Lies deshalb zuerst die Frage und markiere das wichtigste Wort. Andere Formate findest du in der [Übersicht über die Prüfungen](page:exams).
+
+faq: Wie übe ich Hören mit Deutsch Step by Step?
+In den Lektionen gibt es Dialoge und Texte mit mehreren Stimmen. Es sind KI-Stimmen. Das Tempo kannst du von 0,75× bis 1,5× einstellen. Die ersten zehn Lektionen im Grundkurs sind kostenlos. Diktate und alle Lektionen von A1 bis C1 gehören zu Premium.
+
+faq: Soll ich langsamer hören?
+Am Anfang ist das gut. Hör den Text aber am gleichen Tag auch im normalen Tempo.
+=== ar
+titel: تدريب الاستماع بالألمانية: افهم اللغة المحكية
+seo: تدريب الاستماع بالألمانية: استراتيجيات وخطة يومية
+meta: لماذا تختلف الألمانية المحكية عن لغة الكتاب؟ تعرّف على الصيغ المختصرة التي تسمعها كل يوم، واستراتيجيات الاستماع، وخطة تدريب من 15 دقيقة.
+alt: امرأة تضع سماعات وتستمع في القطار، والموجات الصوتية تتحول إلى منظر طبيعي
+---
+تعرف الكلمات على الورق، لكنها تمر بسرعة في الحديث. والسبب بسيط في الغالب: الكلمات الصغيرة تُختصر في الكلام اليومي وتلتصق بما بعدها. وأنت تعرف هذا من العربية، فلغة الحديث فيها تختلف أيضًا عن لغة الكتاب.
+
+## الصيغ المختصرة في الألمانية المحكية
+هذه الصيغ عادية في الحديث غير الرسمي، وستسمعها من الأصدقاء والزملاء وفي الأفلام. ليس عليك أن تستعملها، ولا تكتبها في الامتحان.
+
+| ما تسمعه | الصيغة الكاملة | المعنى |
+| {haste} | {hast du} | هل لديك |
+| {biste} | {bist du} | هل أنت |
+| {is'} | {ist} | يكون |
+| {ich hab} | {ich habe} | لديّ |
+| {nich} | {nicht} | لا، ليس |
+| {'ne} | {eine} | أداة التنكير للمؤنث |
+| {'nen} | {einen} | أداة التنكير للمذكر في {Akkusativ} |
+| {gibt's} | {gibt es} | يوجد |
+| {aufm} | {auf dem} | على الـ |
+| {was} | {etwas} | شيء ما |
+
+وتضاف إلى ذلك صيغ إقليمية. ففي أجزاء من الجنوب مثلًا قد تسمع {net} بدلًا من {nicht}.
+
+quiz: يسألك صديق: {„Haste mal 'ne Minute?“} ما الجملة الكاملة؟
+- [ ] {Hasst du meine Minute?}
+- [x] {Hast du mal eine Minute?}
+- [ ] {Hast du mal keine Minute?}
+! {haste} هي {hast du}، و{'ne} هي {eine}. صديقك يريد أن يتحدث معك قليلًا.
+
+## قبل الاستماع وأثناءه وبعده
+**قبل الاستماع:** فكّر في الموقف وتوقّع الكلمات. في محطة القطار تتوقع أوقاتًا وأرصفة وكلمة {Verspätung} (تأخير). وفي عيادة الطبيب تتوقع أيامًا ومواعيد وأسماء.
+
+**أثناء الاستماع:** ركّز على الكلمات التي ينبرها المتحدث، فالأسماء والأرقام والأفعال تحمل المعنى عادةً. وإذا فاتتك كلمة فاتركها وتابع.
+
+**بعد الاستماع:** لخّص الموضوع في جملة واحدة، ثم استمع مرة أخرى بحثًا عن التفاصيل.
+
+## كلمات صغيرة تغيّر المعنى
+- {nicht … sondern}: ليس كذا بل كذا، والمعلومة الثانية هي الصحيحة.
+- {erst um acht}: ليس قبل الثامنة.
+- {außer montags}: كل يوم ما عدا الاثنين.
+- {leider}: للأسف، أي أن خبرًا غير سار قادم.
+- {doch}: «بلى»، جوابًا عن سؤال منفي.
+
+أما الأرقام فلديك فيها ميزة: الألمانية تضع الآحاد قبل العشرات كالعربية تمامًا، فكلمة {vierundzwanzig} هي «أربعة وعشرون». وفي الإعلانات يُستعمل نظام 24 ساعة: {15 Uhr 40}، وبين الأصدقاء يقال كثيرًا {zwanzig vor vier}.
+
+quiz: تسمع: {„Der Zug nach Köln fährt heute nicht von Gleis vier, sondern von Gleis sieben.“} من أي رصيف ينطلق القطار؟
+- [ ] من الرصيف 4
+- [x] من الرصيف 7
+- [ ] لا ينطلق اليوم
+! {nicht … sondern} تصحح المعلومة، والصحيح هو ما يأتي بعد {sondern}.
+
+## خطة من 15 دقيقة
+اختر تسجيلًا مدته دقيقة أو دقيقتان ومعه نص مكتوب. المستوى مناسب لك إذا فهمت الفكرة الرئيسية من المرة الأولى.
+
+1. استمع مرة بلا نص واكتب الموضوع. (دقيقتان)
+2. استمع ثانية واكتب خمس كلمات أنت متأكد منها. (3 دقائق)
+3. اقرأ النص وأنت تستمع وضع علامة على ما فاتك. (4 دقائق)
+4. كرر الجمل التي وضعت عليها علامة بصوت مسموع وبسرعة المتحدث. (4 دقائق)
+5. استمع مرة أخيرة بلا نص. (دقيقتان)
+
+> الاستماع إلى تسجيل واحد ثلاث مرات أنفع من ثلاثة تسجيلات تسمعها مرة واحدة.
+
+وتجد أفكارًا أخرى للحياة اليومية في [كيف تحسّن مهارة الاستماع بالألمانية](tag:01-21).
+
+## الاستماع في الامتحان
+في امتحانات A1 لدى معهد غوته وtelc تسمع المحادثات القصيرة والرسائل الهاتفية مرتين، أما الإعلانات فمرة واحدة فقط. لذلك اقرأ السؤال أولًا وحدد الكلمة الأهم: وقتًا أو مكانًا أو سعرًا. ولأن الصيغ تختلف، راجع [نظرة عامة على امتحانات الألمانية](page:exams).
+
+faq: كيف أتدرب على الاستماع في Deutsch Step by Step؟
+في الدروس حوارات ونصوص بعدة أصوات رجالية ونسائية. هي أصوات مولّدة بالذكاء الاصطناعي، ويمكنك ضبط السرعة من 0.75× إلى 1.5×. الدروس العشرة الأولى من الدورة الأساسية مجانية، أما الإملاء وكل دروس A1 إلى C1 فضمن Premium.
+
+faq: هل أبطئ التسجيل؟
+نعم، إذا كنت لا تستطيع بعد أن تميّز الأصوات. ثم استمع في اليوم نفسه بالسرعة العادية، لأن المحادثات الحقيقية لا تنتظر.

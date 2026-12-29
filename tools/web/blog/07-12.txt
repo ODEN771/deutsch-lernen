@@ -1,0 +1,140 @@
+tag: 07-12
+stufe: A2
+slug_de: umlaute-ae-oe-ue-ueben
+links: speaking, beginners, a2, arabic
+siehe: 02-04, 05-04, 02-15
+vokabeln:
+- der Umlaut, -e | umlaut | حرف علة بنقطتين (ä, ö, ü)
+- die Lippe, -n | lip | شفة
+- die Zunge, -n | tongue | لسان
+- rund | round | مستدير
+- der Spiegel, - | mirror | مرآة
+- üben, übt, hat geübt | to practise | يتدرّب
+- die Aussprache | pronunciation | النطق
+=== en
+titel: Ü, ö, ä: training the umlauts
+seo: German umlauts ä, ö, ü: how to pronounce them
+meta: Train the German umlauts with your lips and tongue: how ä, ö and ü work, why schon is not schön, word pairs to compare and a plan for one week.
+alt: A woman holds up cards with the letters Ä and Ü, a card with Ö lies in front of her
+---
+{Schon} means "already", {schön} means "beautiful". {Ich konnte} is "I was able to", {ich könnte} is "I could". Two dots, another word. The good news is that your mouth already knows both halves of the sound. It only has to do them at the same time.
+
+## Ü: the tongue says ie, the lips say u
+1. Say a long {ie}, as in {vier}. Feel the tongue: it is high and at the front.
+2. Freeze the tongue. Move only the lips, until they are small and round as for {u}.
+3. Let the voice run. {Vier} becomes {für}.
+
+If you hear {u}, your tongue has slipped back. Touch your lower front teeth with the tip of the tongue and start again. If you still hear {ie}, your lips are too flat.
+
+## Ö: the same trick, one step lower
+Start with the long {e} in {See}. Keep the tongue still and round the lips, a little wider than for {ü}. {Lesen} turns into {lösen}, {Besen} into {die Bösen}.
+
+Many Arabic speakers find both sounds new, because Arabic has neither. Begin with the long vowel in {fiel}, not with the {u}. Starting from {u} is the usual reason why {Tür} sounds like {Tour}.
+
+## Ä: easier than it looks
+Short {ä} sounds like short {e}: {die Gäste, die Äpfel}. Long {ä} is more open, as in {der Käse} or {spät}. Many people in Germany say it almost like a long {e}, and nobody minds. Together with {u} it makes a different sound: {äu} is spoken like {eu}, as in {die Häuser}.
+
+## Hear the pair, then say the pair
+
+| Without | With | What changes |
+| {die Mutter} | {die Mütter} | mother, mothers |
+| {der Vogel} | {die Vögel} | bird, birds |
+| {schon} | {schön} | already, beautiful |
+| {ich konnte} | {ich könnte} | I was able to, I could |
+
+The dots often mark the plural, as in the first two rows. More of these forms are in our article on the [German plural](tag:02-15).
+
+Length matters too. {Die Hüte} are hats, with a long {ü}. {Die Hütte} is a hut, with a short one.
+
+## A week with one minute a day
+Take one pair per day. Say it slowly five times in front of a mirror, record it once and listen. On the last day, read this aloud: {Fünf müde Vögel hören schöne Töne.} For other sounds, see our [pronunciation tips](tag:02-04).
+
+> No umlaut on your keyboard? Write {ae, oe, ue}: {schoen, Tuer}. Do not simply leave out the dots.
+
+quiz: You are at a friend's new flat and you like it. What do you say?
+- [ ] {Die Wohnung ist schon!}
+- [x] {Die Wohnung ist schön!}
+- [ ] {Die Wohnung ist schonen!}
+! {Schön} means beautiful. {Schon} means already, and {schonen} is a verb: to go easy on something.
+=== de
+titel: Ü, ö, ä: So übst du die Umlaute
+seo: Umlaute ä, ö, ü richtig aussprechen
+meta: Übe die Umlaute mit Lippen und Zunge: einfache Schritte für ü, ö und ä, Wortpaare wie schon und schön und ein kleiner Plan für eine Woche.
+alt: Eine Frau hält Karten mit den Buchstaben Ä und Ü hoch, vor ihr liegt eine Karte mit Ö
+---
+„Schon“ und „schön“ sind zwei verschiedene Wörter. Nur zwei Punkte machen den Unterschied. Mit den Lippen und der Zunge kannst du das üben.
+
+## Das Ü
+1. Sag ein langes ie wie in „vier“.
+2. Die Zunge bleibt vorne. Sie bewegt sich nicht.
+3. Mach die Lippen klein und rund. Aus „vier“ wird „für“.
+
+Hörst du ein u? Dann ist die Zunge zu weit hinten. Hörst du ein i? Dann sind die Lippen nicht rund.
+
+## Das Ö
+Das Ö geht genauso. Du beginnst mit dem langen e in „See“. Dann machst du die Lippen rund. Aus „lesen“ wird „lösen“.
+
+## Das Ä
+Das kurze ä klingt wie ein kurzes e: die Gäste, die Äpfel. Das lange ä ist offener: der Käse, spät. Viele Menschen sprechen es fast wie ein langes e. Das ist kein Problem. Das äu klingt wie eu: die Häuser.
+
+## Wortpaare
+
+| ohne Punkte | mit Punkten |
+| die Mutter | die Mütter |
+| der Vogel | die Vögel |
+| schon | schön |
+| ich konnte | ich könnte |
+
+Oft zeigen die Punkte den Plural. Mehr dazu steht im Text über den [Plural](tag:02-15). Es gibt auch lange und kurze Umlaute: „die Hüte“ hat ein langes ü, „die Hütte“ hat ein kurzes ü.
+
+## Eine Minute am Tag
+Nimm jeden Tag ein Wortpaar. Sprich es fünfmal vor dem Spiegel. Nimm deine Stimme auf und hör sie an. Am Ende der Woche liest du diesen Satz: Fünf müde Vögel hören schöne Töne. Weitere Laute übst du mit den [Tipps zur Aussprache](tag:02-04).
+
+> Du hast kein ü auf der Tastatur? Dann schreib ue: Tuer. Für ö schreibst du oe, für ä schreibst du ae.
+
+quiz: Du bist in der neuen Wohnung von einer Freundin. Die Wohnung gefällt dir. Was sagst du?
+- [ ] Die Wohnung ist schon!
+- [x] Die Wohnung ist schön!
+- [ ] Die Wohnung ist schonen!
+! „Schön“ ist das Adjektiv, das du hier brauchst. „Schon“ ist ein Wort für die Zeit: Ich bin schon da. „Schonen“ ist ein Verb.
+=== ar
+titel: كيف تنطق الحروف الألمانية ü وö وä؟
+seo: نطق ü وö وä بالألمانية: تمارين للناطقين بالعربية
+meta: صوتا ü وö غير موجودين في العربية. تعلّم وضع اللسان والشفتين خطوة بخطوة، وقارن بين schon وschön، وتدرّب دقيقة واحدة كل يوم أمام المرآة.
+alt: امرأة ترفع بطاقتين عليهما الحرفان Ä وÜ وأمامها بطاقة عليها الحرف Ö
+---
+{schon} تعني «بالفعل»، و{schön} تعني «جميل». نقطتان فوق الحرف تصنعان كلمة أخرى، تمامًا كما تفرّق النقاط في العربية بين «حرب» و«جرب». لكن الأذن العربية لا تلتقط هذا الفرق بسهولة، لأن صوتي {ü} و{ö} غير موجودين في لغتنا. والحل يبدأ من الفم لا من الأذن.
+
+## صوت {ü}: لسان الياء وشفتا الواو
+1. قل ياءً طويلة كما في «فيل»، وانتبه إلى لسانك: إنه مرتفع وفي مقدمة الفم.
+2. ثبّت اللسان في مكانه. طرفه يلمس الأسنان السفلى من الداخل.
+3. ضمّ شفتيك كأنك ستنطق الواو في «نور»، ولا تحرك اللسان.
+
+ما تسمعه الآن هو {ü}. جرّب: {vier} ثم {für}. والخطأ الشائع هو البدء من الواو، فيرجع اللسان إلى الخلف وتصبح {Tür} (باب) مثل {Tour} (جولة). ابدأ دائمًا من الياء.
+
+## صوت {ö}: الفكرة نفسها والفم أوسع قليلًا
+ابدأ من الصوت الطويل في {See}، وهو قريب من نطق كثير من اللهجات العربية لكلمة «بيت» بالإمالة. ثبّت اللسان واضمم الشفتين، وستنتقل من {lesen} (يقرأ) إلى {lösen} (يحلّ).
+
+## صوت {ä}: الأسهل
+القصير منه يُنطق مثل {e} القصيرة: {die Gäste, die Äpfel}. والطويل أكثر انفتاحًا: {der Käse, spät}. وكثير من الألمان ينطقونه قريبًا من {e} الطويلة، فلا تقلق بشأنه. أما {äu} فتُنطق «أُوي» مثل {eu}: {die Häuser}.
+
+## قارن بين الكلمتين
+
+| بلا نقطتين | مع النقطتين | المعنى |
+| {die Mutter} | {die Mütter} | الأم، الأمهات |
+| {der Vogel} | {die Vögel} | الطائر، الطيور |
+| {schon} | {schön} | بالفعل، جميل |
+| {ich konnte} | {ich könnte} | استطعتُ، قد أستطيع |
+
+في السطرين الأولين تدل النقطتان على الجمع، وهذا يشبه جمع التكسير لأن التغيير يقع داخل الكلمة. تجد المزيد في مقال [الجمع في الألمانية](tag:02-15). وانتبه إلى الطول أيضًا: {die Hüte} (قبعات) بصوت طويل، و{die Hütte} (كوخ) بصوت قصير.
+
+## دقيقة كل يوم
+خذ زوجًا واحدًا من الكلمات يوميًا، وانطقه خمس مرات أمام المرآة، ثم سجّل صوتك واستمع. وفي آخر الأسبوع اقرأ: {Fünf müde Vögel hören schöne Töne.} أي: خمسة طيور متعبة تسمع أنغامًا جميلة. ولبقية الأصوات راجع [نصائح تحسين النطق](tag:02-04).
+
+> إذا لم تجد هذه الحروف على لوحة المفاتيح فاكتب {ae, oe, ue}، مثل {schoen}. ولا تحذف النقطتين دون بديل.
+
+quiz: أنت في شقة صديقتك الجديدة وقد أعجبتك. ماذا تقول؟
+- [ ] {Die Wohnung ist schon!}
+- [x] {Die Wohnung ist schön!}
+- [ ] {Die Wohnung ist schonen!}
+! {schön} تعني جميل. أما {schon} فتعني بالفعل، و{schonen} فعل معناه الرفق بالشيء والمحافظة عليه.

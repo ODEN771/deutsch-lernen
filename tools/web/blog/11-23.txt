@@ -1,0 +1,152 @@
+tag: 11-23
+stufe: B2
+slug_de: partizipien-als-adjektive
+links: grammar, b2, reading
+siehe: 08-03, 03-17, 06-04
+vokabeln:
+- das Partizip, -ien | participle | صيغة الفاعل أو المفعول (Partizip)
+- einlaufen, läuft ein, ist eingelaufen | to shrink (clothes) | ينكمش (الثوب)
+- das Etikett, -en | label | بطاقة (على الثوب)
+- gleichzeitig | at the same time | في الوقت نفسه
+- abgeschlossen | completed | منتهٍ، مكتمل
+- der Vorgang, ¨-e | process, action | عملية، حدث
+- trocknen, trocknet, hat/ist getrocknet | to dry | يجفف، يجف
+=== en
+titel: Der lachende Mann: participles as adjectives in German
+seo: German participles as adjectives: lachend or gekocht?
+meta: Kochendes Wasser or gekochtes Wasser? Learn how German turns verbs into adjectives with Partizip I and II, and how to unpack long noun phrases.
+alt: A horrified man holds up a tiny jumper by the washing machine while a woman laughs and points at the care label
+---
+{Kochendes Wasser} will burn you. {Gekochtes Wasser} may be standing in the fridge. Both adjectives come from {kochen}, and a single choice of form tells the reader whether the action is still going on or already over.
+
+## Partizip I: still in progress
+Take the infinitive, add {-d}, then the normal adjective ending: {lachen, lachend, die lachende Frau}. The person or thing does the action itself, at that moment.
+
+- {die laufende Waschmaschine}: the machine that is running
+- {steigende Preise}: prices that are rising
+
+## Partizip II: done, or done to it
+You know this form from the Perfekt; [here is how it is built](tag:08-03). As an adjective it has two readings:
+
+- **Passive:** {die gewaschene Hose}, trousers that have been washed
+- **Completed change:** {der eingelaufene Pullover}, a jumper that has shrunk
+
+The second type works with verbs of change or arrival that form the Perfekt with {sein}: {der angekommene Zug}. With an intransitive verb like {arbeiten} it is impossible. {Der gearbeitete Mann} does not exist. You need a relative clause: {der Mann, der gearbeitet hat}.
+
+## The endings are the usual ones
+
+| With article | Without article |
+| {der eingelaufene Pullover} | {eingelaufene Pullover} (plural) |
+| {die lachende Frau} | {lachende Kinder} |
+| {mit dem gewaschenen Hemd} | {mit kochendem Wasser} |
+
+After {sein} the Partizip II stays bare: {Das Hemd ist gewaschen.} The Partizip I is rarely used there. For "she is laughing", German says {Sie lacht}, never {Sie ist lachend}. A few forms have become ordinary adjectives and may stand after {sein}: {Das Buch ist spannend. Der Film war enttäuschend.}
+
+## Unpack the long ones
+Written German packs whole clauses between article and noun:
+
+{der bei sechzig Grad gewaschene und deshalb eingelaufene Pullover}
+
+Read it in three moves. Find the article ({der}). Jump to the noun ({Pullover}). Then turn the middle into a relative clause: {der Pullover, der bei sechzig Grad gewaschen wurde und deshalb eingelaufen ist}. You meet such phrases in newspapers, contracts and academic texts. In conversation, the [relative clause](tag:06-04) is almost always the better choice.
+
+## People made from participles
+Some participles have become nouns and keep their adjective endings: {der Reisende, ein Reisender}; {die Angestellte}; {die Studierenden}. So you write {mit einem Angestellten}, but {ein Angestellter hat angerufen}.
+
+> Quick test: can you say "who or which is doing it right now"? Then take the form with {-d}.
+
+If the endings themselves are the problem, go back to [this calm introduction](tag:03-17).
+
+quiz: Complete the sentence: {Die ___ Frau zeigt auf das Etikett.} She is laughing at this moment.
+- [ ] {gelachte}
+- [ ] {lachend}
+- [x] {lachende}
+! The action is in progress, so you need Partizip I, and before a noun it takes an ending: {die lachende Frau}. {Gelacht} cannot be used as an adjective here.
+=== de
+titel: Der lachende Mann: Partizipien als Adjektive
+seo: Partizip I und II als Adjektiv: Regeln und Beispiele
+meta: Kochendes oder gekochtes Wasser? So verwendest du Partizip I und Partizip II als Adjektive und löst lange Nomengruppen in Texten auf.
+alt: Ein entsetzter Mann hält neben der Waschmaschine einen winzigen Pullover hoch, eine Frau lacht und zeigt auf das Pflegeetikett
+---
+Mit kochendem Wasser kann man sich verbrühen, gekochtes Wasser kann dagegen längst kalt sein. Beide Adjektive stammen vom selben Verb. Die Form verrät, ob ein Vorgang noch läuft oder schon abgeschlossen ist.
+
+## Partizip I: Es passiert gerade
+Man bildet es aus Infinitiv + d und hängt die Adjektivendung an: lachen, lachend, die lachende Frau. Die Person oder Sache tut selbst etwas, und zwar gleichzeitig: die laufende Waschmaschine, steigende Preise.
+
+## Partizip II: Es ist geschehen
+Hier gibt es zwei Bedeutungen:
+
+- **Passiv:** Die gewaschene Hose ist eine Hose, die gewaschen wurde.
+- **Abgeschlossene Veränderung:** Der eingelaufene Pullover ist ein Pullover, der eingelaufen ist.
+
+Die zweite Gruppe umfasst Verben der Veränderung oder Ankunft, die das Perfekt mit „sein“ bilden, etwa „der angekommene Zug“. Bei Verben wie „arbeiten“ geht das nicht. Man sagt: der Mann, der gearbeitet hat.
+
+## Endungen und Stellung
+
+| mit Artikel | ohne Artikel |
+| der eingelaufene Pullover | eingelaufene Pullover (Plural) |
+| die lachende Frau | lachende Kinder |
+| mit dem gewaschenen Hemd | mit kochendem Wasser |
+
+Nach „sein“ bleibt das Partizip II ohne Endung: Das Hemd ist gewaschen. Das Partizip I steht dort nur, wenn es zu einem normalen Adjektiv geworden ist: Das Buch ist spannend. Sonst nimmt man das Verb: Sie lacht.
+
+## Lange Gruppen auflösen
+In Zeitungen und Fachtexten steht zwischen Artikel und Nomen manchmal ein halber Satz: der bei sechzig Grad gewaschene und deshalb eingelaufene Pullover.
+
+Such zuerst den Artikel, spring dann zum Nomen und mach aus der Mitte einen [Relativsatz](tag:06-04): der Pullover, der bei sechzig Grad gewaschen wurde und deshalb eingelaufen ist. Beim Sprechen klingt der Relativsatz fast immer natürlicher.
+
+> Auch Nomen können aus Partizipien entstehen: der Reisende, die Angestellte, die Studierenden. Sie behalten die Adjektivendungen: Ein Angestellter hat angerufen.
+
+Wie man das Partizip II bildet, steht in [diesem Artikel](tag:08-03).
+
+quiz: Ergänze: Die ___ Frau zeigt auf das Etikett. (Sie lacht in diesem Moment.)
+- [ ] gelachte
+- [ ] lachend
+- [x] lachende
+! Der Vorgang läuft noch, also Partizip I. Vor dem Nomen braucht es eine Endung: die lachende Frau. „Gelacht“ kann hier kein Adjektiv sein.
+=== ar
+titel: من الفعل إلى الصفة: Partizip I وPartizip II في الألمانية
+seo: اسم الفاعل والمفعول بالألمانية: Partizip I وII كصفة
+meta: ما الفرق بين kochendes Wasser وgekochtes Wasser؟ شرح لاستعمال Partizip I وII صفةً بمقارنة مع اسم الفاعل واسم المفعول، وطريقة لفك الجمل الطويلة.
+alt: رجل مذعور يرفع كنزة صغيرة جدًا بجانب الغسالة، وامرأة تضحك وتشير إلى بطاقة تعليمات الغسيل
+---
+تفرّق العربية بين «كاتب» و«مكتوب»، وبين «غاسل» و«مغسول». للألمانية زوج قريب من هذا: {Partizip I} يشبه اسم الفاعل، و{Partizip II} يشبه في الغالب اسم المفعول. فـ {kochendes Wasser} ماء يغلي الآن، و{gekochtes Wasser} ماء سبق غليه وربما برد.
+
+## الصيغة الأولى: الحدث جارٍ
+خذ المصدر وأضف {-d} ثم نهاية الصفة: {lachen, lachend, die lachende Frau}. الموصوف هو من يقوم بالفعل، وفي اللحظة نفسها:
+
+- {die laufende Waschmaschine} الغسالة الدائرة
+- {steigende Preise} أسعار آخذة في الارتفاع
+
+## الصيغة الثانية: الحدث وقع
+لها معنيان:
+
+- **المبني للمجهول:** {die gewaschene Hose} البنطال المغسول
+- **تغيّر اكتمل:** {der eingelaufene Pullover} الكنزة التي انكمشت
+
+المعنى الثاني خاص بأفعال التغيّر أو الوصول التي تأخذ {sein} في الماضي، مثل {der angekommene Zug}. أما فعل لازم مثل {arbeiten} فلا تُصاغ منه هذه الصفة، بل نستعمل جملة صلة: {der Mann, der gearbeitet hat}.
+
+## النهايات هي نهايات الصفات المعتادة
+
+| مع أداة | بلا أداة |
+| {der eingelaufene Pullover} | {eingelaufene Pullover} (جمع) |
+| {die lachende Frau} | {lachende Kinder} |
+| {mit dem gewaschenen Hemd} | {mit kochendem Wasser} |
+
+وهنا فخ للناطق بالعربية: نقول «هي ضاحكة» و«أنا ذاهب»، لكن {Sie ist lachend} و{Ich bin gehend} لا تُقالان في الألمانية. قل {Sie lacht} و{Ich gehe}. ويُستثنى ما صار صفة عادية، مثل {Das Buch ist spannend}.
+
+## فكّ العبارات الطويلة
+تضع الألمانية المكتوبة أحيانًا جملة كاملة بين الأداة والاسم:
+
+{der bei sechzig Grad gewaschene und deshalb eingelaufene Pullover}
+
+ابحث عن الأداة {der}، ثم اقفز إلى الاسم {Pullover}، ثم حوّل ما بينهما إلى [جملة صلة](tag:06-04): {der Pullover, der bei sechzig Grad gewaschen wurde und deshalb eingelaufen ist}. تصادف هذا الأسلوب في الصحف والعقود، أما في الكلام فجملة الصلة أقرب إلى الطبيعي.
+
+> بعض هذه الصيغ صار اسمًا يحتفظ بنهايات الصفة: {der Reisende} المسافر، {die Angestellte} الموظفة، {die Studierenden} الطلاب.
+
+لصياغة {Partizip II} نفسها راجع [هذا المقال](tag:08-03)، وللنهايات راجع [مدخل نهايات الصفات](tag:03-17).
+
+quiz: أكمل الجملة: {Die ___ Frau zeigt auf das Etikett.} (المرأة تضحك الآن)
+- [ ] {gelachte}
+- [ ] {lachend}
+- [x] {lachende}
+! الحدث جارٍ فنحتاج إلى {Partizip I}، وقبل الاسم لا بد من نهاية: {die lachende Frau}. أما {gelacht} فلا تصلح صفة هنا.

@@ -1,0 +1,149 @@
+tag: 03-18
+stufe: A2
+slug_de: deutsch-lernen-mit-untertiteln
+links: listening, a2, b1
+siehe: 01-21, 02-10, 02-22
+vokabeln:
+- der Untertitel, - | subtitle | ترجمة أو نص أسفل الشاشة
+- die Folge, -n | episode | حلقة
+- die Serie, -n | series | مسلسل
+- die Nachrichten (plural) | news | الأخبار
+- einschalten, schaltet ein, hat eingeschaltet | to switch on | يشغّل
+- ausschalten, schaltet aus, hat ausgeschaltet | to switch off | يطفئ
+- verstehen, versteht, hat verstanden | to understand | يفهم
+=== en
+titel: German subtitles: when they help and when they hurt
+seo: Learning German with subtitles: what really helps
+meta: German subtitles, English subtitles or none? What each option trains, what a study found, and a routine with one short scene you can repeat this week.
+alt: Two people follow the news in the paper, on television and on a tablet
+---
+After an hour of a German series with English subtitles you can retell the whole plot. Now try to quote one German sentence from it. If nothing comes, your eyes were reading English while your ears took a break.
+
+## Three settings, three effects
+
+| Setting | Good for | The catch |
+| subtitles in your language | following a difficult story, relaxing | you hardly need to listen |
+| German subtitles | linking sound and spelling | you may read instead of listen |
+| no subtitles | real listening practice | too hard if you miss most of it |
+
+None of them is wrong. The question is what you want from the next twenty minutes.
+
+## What a study found
+In 2016 researchers in Barcelona published an experiment with Spanish speakers who were learning English at an intermediate level. They watched one episode of an English series, with English subtitles, Spanish subtitles or none. Afterwards the group with English subtitles had improved its listening more than the other two.
+
+It was a single hour and a different language pair, so do not expect miracles. But it supports a simple habit: as soon as you can follow at all, choose subtitles in the language you are learning.
+
+## When German subtitles get in the way
+- **You read ahead.** You know the sentence before the actor says it, so your ear has nothing to do.
+- **The text is not the same.** Subtitles often shorten what is said, because reading takes time. With dubbed films the subtitles may even come from a different translation.
+- **The text is automatic.** Machine-made subtitles can contain mistakes, especially with names and dialects.
+
+## One scene, four rounds
+Take a scene of about two minutes, not a full film.
+
+1. Watch without subtitles. Who wants what?
+2. Watch with German subtitles. Stop and note three useful phrases.
+3. Watch again without subtitles and listen for exactly these three.
+4. Say one of them aloud in the same tone as the actor.
+
+News items work well too, because the pictures and the speaker tell you the same story. Choose a topic you already know from your own language.
+
+> A beginner who misses nearly everything should not suffer for the sake of principle. Watch the scene in your language first, then switch to German. You will know what is coming and can listen for the words.
+
+If the sounds themselves are the problem, train them with the [three-round listening method](tag:01-21). If the actors sound too fast, there is help with [understanding native speakers](tag:02-10). In our lessons you can work with short dialogues in the same way. The [listening page](page:listening) shows how.
+
+quiz: A German subtitle says: {Ich hab's vergessen.} What is the long form of {hab's}?
+- [ ] {habe sie}
+- [x] {habe es}
+- [ ] {hast es}
+! The apostrophe stands for the missing letter of {es}, and {hab} is short for {habe}. The sentence means "I forgot it."
+=== de
+titel: Untertitel: Wann helfen sie dir beim Deutschlernen?
+seo: Deutsch lernen mit Untertiteln: So geht es
+meta: Deutsche Untertitel, Untertitel in deiner Sprache oder keine? Lies, was dir wann hilft, und übe mit einer kurzen Szene in vier Schritten.
+alt: Zwei Personen verfolgen die Nachrichten in der Zeitung, im Fernsehen und auf dem Tablet
+---
+Du siehst eine deutsche Serie mit Untertiteln in deiner Sprache. Du verstehst die Geschichte gut. Aber welchen deutschen Satz hast du gehört? Oft lesen wir nur und hören nicht zu.
+
+## Drei Möglichkeiten
+
+| Untertitel | Vorteil | Nachteil |
+| in deiner Sprache | Du verstehst die Geschichte. | Du hörst wenig zu. |
+| auf Deutsch | Du hörst und siehst die Wörter. | Du liest vielleicht nur. |
+| keine | Du übst das Hören. | Es ist manchmal zu schwer. |
+
+## Was sagt die Forschung?
+2016 gab es eine Studie aus Barcelona. Studierende aus Spanien haben eine Folge einer englischen Serie gesehen. Eine Gruppe hatte englische Untertitel, eine Gruppe spanische und eine Gruppe keine. Die Gruppe mit englischen Untertiteln hat danach beim Hören die größten Fortschritte gemacht. Es war aber nur eine Stunde.
+
+Für dich heißt das: Nimm deutsche Untertitel, wenn du schon etwas verstehst.
+
+## Vorsicht mit dem Text
+- Untertitel sind oft kürzer als der gesprochene Satz.
+- Automatische Untertitel haben manchmal Fehler.
+- Wer zu schnell liest, hört nicht mehr richtig zu.
+
+## Eine Szene, vier Schritte
+Nimm eine Szene von etwa zwei Minuten.
+
+1. Schau sie ohne Untertitel an. Worum geht es?
+2. Schalte die deutschen Untertitel ein. Schreib drei gute Sätze auf.
+3. Schalte die Untertitel aus. Hörst du die drei Sätze?
+4. Sprich einen Satz laut nach.
+
+Auch kurze Nachrichten sind gut, denn die Bilder helfen dir.
+
+> Verstehst du fast nichts? Dann schau die Szene zuerst in deiner Sprache an und danach auf Deutsch.
+
+Noch mehr Übungen findest du in den Tipps zum [Hörverstehen](tag:01-21).
+
+quiz: Im Untertitel steht: „Ich hab's vergessen.“ Was ist die lange Form von „hab's“?
+- [ ] habe sie
+- [x] habe es
+- [ ] hast es
+! „Hab“ ist kurz für „habe“, und das „s“ kommt von „es“: Ich habe es vergessen.
+=== ar
+titel: الترجمة على الشاشة: متى تساعدك في الألمانية ومتى تعيقك؟
+seo: تعلم الألمانية بالمسلسلات: أي ترجمة تختار؟
+meta: ترجمة عربية أم نص ألماني أم بلا أي نص؟ تعرّف على فائدة كل خيار وعيبه، وما وجدته دراسة علمية، وجرّب تمرينًا بمشهد قصير من أربع خطوات.
+alt: شخصان يتابعان الأخبار في الجريدة وعلى التلفاز وعلى جهاز لوحي
+---
+كثيرون منا كبروا على أفلام أجنبية مترجمة إلى العربية، ومع ذلك لم يتعلموا لغاتها جميعًا. السبب بسيط: العين تقرأ والأذن تستريح. فإذا شاهدت مسلسلًا ألمانيًا بترجمة عربية، فاسأل نفسك في نهايته: أي جملة ألمانية بقيت في ذاكرتي؟
+
+## ثلاثة خيارات
+
+| على الشاشة | الفائدة | العيب |
+| ترجمة عربية | تفهم القصة وتستمتع | تكاد لا تحتاج إلى الاستماع |
+| نص ألماني | تربط الصوت بالكتابة | قد تقرأ بدل أن تسمع |
+| بلا نص | تدريب حقيقي للأذن | صعب إن فاتك معظم الكلام |
+
+وللنص الألماني فائدة خاصة لك: كلمات مثل {schön} و{schon} متقاربة في السمع لمن لم يعتد حرف {ö}، ورؤيتها مكتوبة تبيّن لك الفرق.
+
+## ماذا وجدت الدراسة؟
+في عام 2016 نشر باحثون في برشلونة تجربة مع متحدثين بالإسبانية يتعلمون الإنجليزية في مستوى متوسط. شاهدوا حلقة واحدة من مسلسل إنجليزي: مجموعة بنص إنجليزي، وأخرى بترجمة إسبانية، وثالثة بلا نص. وتحسّن الاستماع عند مجموعة النص الإنجليزي أكثر من غيرها.
+
+كانت ساعة واحدة ولغتين أخريين، فلا تنتظر المعجزات. لكنها تدعم عادة بسيطة: ما إن تستطع المتابعة ولو جزئيًا، فاختر النص باللغة التي تتعلمها.
+
+## متى يعيقك النص الألماني؟
+- عندما تسبق الممثل بالقراءة فلا يبقى لأذنك عمل.
+- عندما يختلف النص عن الكلام، فهو يُختصر كثيرًا لأن القراءة تحتاج إلى وقت.
+- عندما يكون آليًا، فقد يحتوي على أخطاء، خصوصًا في الأسماء واللهجات.
+
+## مشهد واحد وأربع خطوات
+اختر مشهدًا من نحو دقيقتين:
+
+1. شاهده بلا نص. من يريد ماذا؟
+2. شاهده مع النص الألماني ودوّن ثلاث عبارات مفيدة.
+3. شاهده مرة أخرى بلا نص، وانتظر هذه العبارات الثلاث.
+4. كرر واحدة منها بصوت مسموع وبنبرة الممثل نفسها.
+
+والأخبار القصيرة مناسبة أيضًا، خصوصًا إن قرأت الخبر بالعربية قبلها.
+
+> إن كنت مبتدئًا ولا تفهم شيئًا تقريبًا، فشاهد المشهد بالعربية أولًا ثم بالألمانية. ستعرف ما سيأتي وتنتبه إلى الكلمات.
+
+وإن كانت المشكلة في الأصوات نفسها، فتدرّب بـ[طريقة الجولات الثلاث](tag:01-21).
+
+quiz: في نص ألماني على الشاشة: {Ich hab's vergessen.} ما الصيغة الكاملة من {hab's}؟
+- [ ] {habe sie}
+- [x] {habe es}
+- [ ] {hast es}
+! {hab} اختصار {habe}، وحرف {s} بقي من {es}. ومعنى الجملة: لقد نسيتُه.

@@ -1,0 +1,175 @@
+tag: 01-08
+stufe: A1
+slug_de: zahlen-und-preise-auf-deutsch
+links: vocabulary, beginners, a1, listening
+siehe: 01-20, 01-31, 01-19
+vokabeln:
+- die Zahl, -en | number | العدد
+- der Preis, -e | price | السعر
+- kosten | to cost | يكلّف
+- der Euro, -s | euro | اليورو
+- der Cent, -s | cent | السنت
+- das Kilo, -s | kilo | الكيلو
+- das Wechselgeld | change (money back) | الباقي (من النقود)
+- teuer | expensive | غالٍ
+=== en
+titel: German numbers and prices without panic
+seo: German numbers and prices: how to say and hear them
+meta: Learn how German numbers from 13 to 99 are built, how prices are written and spoken, and which phrases you will hear at the market or the till.
+alt: A man shops at a market stall with a price sign for three euros.
+---
+{Vierundzwanzig} means twenty-four, but a German speaker says the four first: "four-and-twenty". Once your ear expects that order, prices at the till stop sounding like noise.
+
+## Small number first, then the ten
+
+From 13 to 19, add {zehn}: {dreizehn}, {vierzehn}, {fünfzehn}. Two of them lose a few letters: {sechzehn} (no s) and {siebzehn} (no en).
+
+From 21 upwards, say the unit, then {und}, then the ten. Everything is written as one word.
+
+| Number | German | Built from |
+| 21 | {einundzwanzig} | 1 + 20 |
+| 38 | {achtunddreißig} | 8 + 30 |
+| 67 | {siebenundsechzig} | 7 + 60 |
+| 99 | {neunundneunzig} | 9 + 90 |
+
+Watch two details. {Eins} becomes {ein} inside a longer number, and {dreißig} is the only ten that ends in {-ßig} and not in {-zig}.
+
+> When someone dictates a phone number in pairs, wait for the second half before you write. {Dreiundvierzig} is 43, and many learners have already put down a 3.
+
+## What the price sign says
+
+Germany uses a comma where English uses a point: 3,50 €. For thousands it is the other way round, so 1.200 € is twelve hundred euros.
+
+You read the euros first and the cents last:
+
+- 3,00 € → {drei Euro}
+- 3,50 € → {drei Euro fünfzig} or simply {drei fünfzig}
+- 12,99 € → {zwölf Euro neunundneunzig}
+- 0,80 € → {achtzig Cent}
+
+After a number, {Euro} and {Cent} stay the same. You say {zehn Euro}, never {zehn Euros}.
+
+## At the market stall
+
+You only need a handful of sentences:
+
+- {Was kostet der Käse?} How much is the cheese?
+- {Was kosten die Äpfel?} How much are the apples?
+- {Ein Kilo Tomaten, bitte.} A kilo of tomatoes, please.
+- {Das macht sieben Euro vierzig.} That comes to 7.40.
+
+If the answer was too fast, ask {Können Sie das bitte wiederholen?} You can also look at the display on the till and say the number to yourself. That is free listening practice every time you shop. Our list of [supermarket words](tag:01-20) gives you the products to go with the prices.
+
+## Train the numbers you really use
+
+Counting from 1 to 100 helps less than you think, because in real life numbers arrive in random order. Say your house number, your birthday, the bus line and the prices on a receipt. The numbers lessons in the [basic course for beginners](page:beginners) are free and let you hear each one.
+
+quiz: You hear: {Das macht sechsundfünfzig Euro.} How much do you pay?
+- [ ] 65 €
+- [x] 56 €
+- [ ] 50,60 €
+! {Sechs-und-fünfzig} is 6 + 50. The unit comes first, so you hear the 6 before the 50.
+=== de
+titel: Zahlen und Preise auf Deutsch: keine Panik
+seo: Zahlen und Preise auf Deutsch verstehen und sagen
+meta: So baust du deutsche Zahlen von 13 bis 99, so liest du Preise richtig und so fragst du auf dem Markt nach dem Preis. Mit Beispielen und Quiz.
+alt: Ein Mann kauft an einem Marktstand ein, auf dem Schild steht ein Preis von drei Euro.
+---
+Du siehst 24 und sagst „vierundzwanzig“. Zuerst kommt die 4, dann die 20. Das ist am Anfang schwer, aber die Regel ist immer gleich.
+
+## Zahlen von 13 bis 99
+
+Von 13 bis 19 steht am Ende „zehn“: dreizehn, vierzehn, fünfzehn. Achtung: Es heißt **sechzehn** und **siebzehn**.
+
+Ab 21 sagst du: kleine Zahl + und + große Zahl. Du schreibst alles zusammen.
+
+| Zahl | Wort |
+| 21 | einundzwanzig |
+| 38 | achtunddreißig |
+| 67 | siebenundsechzig |
+| 99 | neunundneunzig |
+
+> Jemand sagt eine Telefonnummer? Hör die ganze Zahl und schreib erst dann.
+
+## Preise lesen
+
+Im Preis steht ein Komma: 3,50 €. Du sagst zuerst die Euro und dann die Cent.
+
+- 3,00 € = drei Euro
+- 3,50 € = drei Euro fünfzig
+- 12,99 € = zwölf Euro neunundneunzig
+- 0,80 € = achtzig Cent
+
+Nach einer Zahl sagst du immer „Euro“, nicht „Euros“: Das Buch kostet zehn Euro.
+
+## Auf dem Markt
+
+Diese Sätze brauchst du oft:
+
+- Was kostet der Käse?
+- Was kosten die Äpfel?
+- Ein Kilo Tomaten, bitte.
+- Das macht sieben Euro vierzig.
+
+Der Verkäufer spricht zu schnell? Frag: „Können Sie das bitte wiederholen?“ Die Wörter für den Einkauf findest du im Text über den [Supermarkt](tag:01-20).
+
+## So übst du
+
+Lies jeden Tag drei Preise laut: auf einem Kassenbon, im Supermarkt oder im Internet. Sag auch deine Hausnummer und deinen Geburtstag. Im [Grundkurs für Anfänger](page:beginners) kannst du die Zahlen kostenlos hören.
+
+quiz: Du hörst: „Das macht sechsundfünfzig Euro.“ Wie viel bezahlst du?
+- [ ] 65 €
+- [x] 56 €
+- [ ] 50,60 €
+! Sechsundfünfzig ist 6 + 50. Du hörst zuerst die 6 und dann die 50.
+=== ar
+titel: الأعداد والأسعار بالألمانية: أسهل مما تتوقع
+seo: الأعداد والأسعار بالألمانية مع النطق والأمثلة
+meta: تعلّم كيف تُبنى الأعداد الألمانية من 13 إلى 99، وكيف تُقرأ الأسعار بالفاصلة، والجمل التي تحتاجها في السوق وعند الدفع، مع أمثلة واختبار قصير.
+alt: رجل يتسوّق عند كشك في السوق وعليه لافتة سعر بثلاثة يوروهات.
+---
+لديك ميزة لا يملكها من يتحدث الإنجليزية: نحن نقول «أربعة وعشرون»، والألمان يقولون {vierundzwanzig}، أي الآحاد ثم الواو ثم العشرات. الترتيب نفسه تماماً، وما يتغير هو الكلمات فقط.
+
+## الآحاد أولاً كما في العربية
+
+من 13 إلى 19 نضيف {zehn} في النهاية: {dreizehn} و{vierzehn} و{fünfzehn}. وانتبه إلى عددين تسقط منهما بعض الحروف: {sechzehn} و{siebzehn}.
+
+ابتداءً من 21 نضع {und} بين الآحاد والعشرات، ونكتب العدد كله كلمة واحدة:
+
+| العدد | بالألمانية | التركيب |
+| 21 | {einundzwanzig} | 1 + 20 |
+| 38 | {achtunddreißig} | 8 + 30 |
+| 67 | {siebenundsechzig} | 7 + 60 |
+| 99 | {neunundneunzig} | 9 + 90 |
+
+> عند كتابة رقم هاتف يُملى عليك، انتظر حتى تسمع العدد كاملاً. فالكلمة {dreiundvierzig} تعني 43، لكنك تسمع الثلاثة أولاً وتكتب من اليسار إلى اليمين.
+
+## كيف تقرأ السعر؟
+
+تُستعمل الفاصلة للكسور: 3,50 €. أما النقطة فتفصل الآلاف، فالمبلغ 1.200 € هو ألف ومئتا يورو. نقول اليورو أولاً ثم السنتات:
+
+- 3,00 € ← {drei Euro}
+- 3,50 € ← {drei Euro fünfzig}
+- 12,99 € ← {zwölf Euro neunundneunzig}
+- 0,80 € ← {achtzig Cent}
+
+في العربية يتغير المعدود: يورو، يوروهان، ثلاثة يوروهات. في الألمانية تبقى كلمة {Euro} كما هي بعد كل عدد: {ein Euro} و{zehn Euro}.
+
+## جمل تكفيك في السوق
+
+- {Was kostet der Käse?} كم سعر الجبن؟
+- {Was kosten die Äpfel?} كم سعر التفاح؟ (الفعل هنا بصيغة الجمع)
+- {Ein Kilo Tomaten, bitte.} كيلو طماطم من فضلك.
+- {Das macht sieben Euro vierzig.} الحساب سبعة يوروهات وأربعون سنتاً.
+
+إذا كان البائع سريعاً فقل: {Können Sie das bitte wiederholen?} أي: هل يمكنك أن تعيد ذلك من فضلك؟ وستجد أسماء المنتجات في مقال [كلمات السوبرماركت](tag:01-20).
+
+## تدرّب على أعداد من حياتك
+
+العدّ من 1 إلى 100 بالترتيب لا يكفي، لأن الأعداد تأتيك في الواقع من دون ترتيب. قل بصوت عالٍ رقم بيتك وتاريخ ميلادك وأسعار آخر فاتورة. ويمكنك سماع الأعداد مجاناً في [الدورة الأساسية للمبتدئين](page:beginners).
+
+quiz: تسمع: {Das macht sechsundfünfzig Euro.} كم تدفع؟
+- [ ] 65 €
+- [x] 56 €
+- [ ] 50,60 €
+! {sechsundfünfzig} تعني ستة وخمسين: الآحاد أولاً ثم العشرات، كما في العربية.

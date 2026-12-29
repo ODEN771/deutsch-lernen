@@ -1,0 +1,162 @@
+tag: 03-30
+stufe: B1
+slug_de: sicherer-deutsch-sprechen
+links: speaking, b1, listening
+siehe: 01-02, 01-21, 02-16
+vokabeln:
+- der Mut (singular) | courage | الشجاعة
+- der Fehler, - | mistake | الخطأ
+- das Gespräch, -e | conversation | المحادثة
+- der Vortrag, ¨-e | talk, presentation | العرض، المحاضرة
+- wiederholen, wiederholt, hat wiederholt | to repeat | يكرر
+- sich trauen, traut sich, hat sich getraut | to dare | يجرؤ
+- üben, übt, hat geübt | to practise | يتدرب
+=== en
+titel: How to speak German with more confidence
+seo: Speak German with confidence: phrases and small steps
+meta: Phrases that buy you time, a rescue plan for missing words and a small speaking task for every week: how to feel more secure when you speak German.
+alt: A man presents a chart to colleagues
+---
+"I know the word, but it is gone as soon as I open my mouth." If that sounds familiar, you do not need more grammar tables first. You need a few sentences that hold the conversation open while you think.
+
+## Phrases that buy you three seconds
+Silence feels long to the person who is searching. Fill it in German:
+
+- {Moment, ich überlege kurz.} One moment, I am thinking.
+- {Wie sagt man das auf Deutsch?} How do you say that in German?
+- {Können Sie das bitte wiederholen?} Could you repeat that, please?
+- {Meinen Sie, dass ich morgen kommen soll?} Do you mean that I should come tomorrow?
+
+The last type is the most useful. You repeat what you understood, and the other person confirms or corrects it.
+
+## When the word is missing
+Describe the thing. Nobody needs to know that you were looking for {der Korkenzieher}.
+
+| Strategy | Example |
+| say what it is for | {das Ding, mit dem man eine Weinflasche öffnet} |
+| use the opposite | {nicht billig} instead of {teuer} |
+| give an example | {so etwas wie ein Löffel, aber größer} |
+
+Practise this at home: explain five objects from your kitchen without naming them.
+
+## Make the step smaller
+Confidence usually grows after you have done something, not before. So choose tasks you can manage this week:
+
+1. Ask a question you already know the answer to: {Ist hier noch frei?}
+2. Order something without switching to English.
+3. Phone and ask for opening times.
+4. Speak for one minute about your work in front of a friend.
+
+If people answer in English, say it kindly: {Können wir bitte Deutsch sprechen? Ich möchte üben.} A regular partner helps too; here is how to find a [language tandem](tag:02-16).
+
+## If you have to present something
+Learn the first two sentences and the last one by heart. The middle may be free. {Guten Tag, ich möchte Ihnen kurz unsere Ergebnisse zeigen. Auf dieser Grafik sehen Sie …} Finish with {Vielen Dank. Haben Sie Fragen?} When a question is too fast, you are allowed to ask for it again.
+
+> Count conversations, not mistakes. A wrong article rarely stops anyone from understanding you. A sentence you never say cannot help anyone.
+
+You can train the voice alone as well. Record one minute, listen once, choose one thing to improve and record it again. In our lessons you can record yourself and compare your version with the audio; you judge the result yourself. How this works is described under [speaking German](page:speaking), and for the first minute with someone new there are [phrases for small talk](tag:01-02).
+
+quiz: You did not catch the sentence. What is correct?
+- [ ] {Können Sie das bitte wiederholt?}
+- [ ] {Können Sie wiederholen das bitte?}
+- [x] {Können Sie das bitte wiederholen?}
+! After {können} the second verb is an infinitive and stands at the end: {wiederholen}.
+=== de
+titel: Mehr Mut beim Deutschsprechen: So geht es leichter
+seo: Sicherer Deutsch sprechen: Sätze und kleine Schritte
+meta: Was sagst du, wenn dir ein Wort fehlt? Mit nützlichen Sätzen, drei Strategien und kleinen Aufgaben sprichst du Schritt für Schritt sicherer Deutsch.
+alt: Ein Mann zeigt seinen Kollegen eine Grafik
+---
+Du kennst das Wort, aber im Gespräch fällt es dir nicht ein. Das passiert vielen Lernenden. Dann helfen dir keine neuen Regeln, sondern ein paar feste Sätze.
+
+## Sätze, die dir Zeit geben
+- Moment, ich überlege kurz.
+- Wie sagt man das auf Deutsch?
+- Können Sie das bitte wiederholen?
+- Meinen Sie, dass ich morgen kommen soll?
+
+Mit dem letzten Satz prüfst du, ob du richtig verstanden hast.
+
+## Wenn ein Wort fehlt
+
+| Strategie | Beispiel |
+| Funktion erklären | das Ding, mit dem man eine Weinflasche öffnet |
+| Gegenteil benutzen | nicht billig (= teuer) |
+| Vergleich machen | so etwas wie ein Löffel, aber größer |
+
+Übe zu Hause: Beschreibe fünf Dinge aus deiner Küche, ohne ihren Namen zu sagen.
+
+## Kleine Aufgaben für diese Woche
+1. Frag im Zug oder im Café: Ist hier noch frei?
+2. Bestell etwas und sprich dabei nur Deutsch.
+3. Ruf in einem Geschäft an und frag nach den Öffnungszeiten.
+4. Sprich eine Minute lang über deine Arbeit.
+
+Antwortet jemand auf Englisch? Dann sag freundlich: Können wir bitte Deutsch sprechen? Ich möchte üben. Regelmäßig üben kannst du auch mit einem [Tandempartner](tag:02-16).
+
+## Wenn du etwas präsentierst
+Lern den Anfang und den Schluss auswendig. In der Mitte darfst du frei sprechen.
+
+- Guten Tag, ich möchte Ihnen kurz unsere Ergebnisse zeigen.
+- Auf dieser Grafik sehen Sie …
+- Vielen Dank. Haben Sie Fragen?
+
+> Zähl deine Gespräche, nicht deine Fehler. Auch mit einem falschen Artikel verstehen dich die meisten Leute.
+
+Für den Anfang eines Gesprächs findest du hier [Sätze für den Small Talk](tag:01-02).
+
+quiz: Du hast den Satz nicht verstanden. Was ist richtig?
+- [ ] Können Sie das bitte wiederholt?
+- [ ] Können Sie wiederholen das bitte?
+- [x] Können Sie das bitte wiederholen?
+! Nach „können“ steht das zweite Verb im Infinitiv, und zwar am Ende: wiederholen.
+=== ar
+titel: كيف تتحدث الألمانية بثقة أكبر؟
+seo: التحدث بالألمانية بثقة: جمل جاهزة وخطوات صغيرة
+meta: ماذا تقول حين تضيع منك الكلمة؟ جمل ألمانية تمنحك وقتًا للتفكير، وثلاث طرق لوصف ما لا تعرف اسمه، ومهام صغيرة تتدرب بها هذا الأسبوع.
+alt: رجل يعرض رسمًا بيانيًا على زملائه
+---
+تعرف الكلمة جيدًا، ثم تختفي لحظة تحتاج إليها. الحل هنا ليس جدول قواعد جديدًا، وإنما جمل قليلة محفوظة تُبقي الحديث مستمرًا ريثما تفكر.
+
+## جمل تمنحك ثواني للتفكير
+- {Moment, ich überlege kurz.} لحظة، أفكر قليلًا.
+- {Wie sagt man das auf Deutsch?} كيف نقول ذلك بالألمانية؟
+- {Können Sie das bitte wiederholen?} هل يمكنك تكرار ذلك من فضلك؟
+- {Meinen Sie, dass ich morgen kommen soll?} هل تقصد أن آتي غدًا؟
+
+والجملة الأخيرة أنفعها: تعيد ما فهمته بكلماتك، فيؤكده الطرف الآخر أو يصححه.
+
+## حين لا تجد الكلمة
+صِف الشيء بدل أن تتوقف:
+
+| الطريقة | مثال |
+| اذكر وظيفته | {das Ding, mit dem man eine Weinflasche öffnet} |
+| استخدم العكس | {nicht billig} بدل {teuer} |
+| شبّهه بشيء آخر | {so etwas wie ein Löffel, aber größer} |
+
+تدرّب في البيت: صف خمسة أشياء من مطبخك من دون أن تسميها.
+
+## خطوات صغيرة لهذا الأسبوع
+تأتي الثقة غالبًا بعد التجربة لا قبلها، فابدأ بما تقدر عليه:
+
+1. اسأل في القطار أو المقهى: {Ist hier noch frei?} هل هذا المكان شاغر؟
+2. اطلب شيئًا من دون أن تنتقل إلى الإنجليزية.
+3. اتصل بمتجر واسأل عن مواعيد العمل.
+4. تحدث دقيقة واحدة عن عملك أمام صديق.
+
+وإذا أجابك أحد بالإنجليزية فقل بلطف: {Können wir bitte Deutsch sprechen? Ich möchte üben.} ويفيدك أيضًا أن تجد [شريكًا لتبادل اللغة](tag:02-16).
+
+ولا تقلق من لكنتك. بعض الأصوات مثل ch في {Bach} قريبة من الخاء العربية، وهذه ميزة لك. أما الأصوات الجديدة مثل {ü} و{p} فتتحسن بالتكرار.
+
+## إذا طُلب منك تقديم عرض
+احفظ أول جملتين وآخر جملة، واترك الوسط حرًا: {Guten Tag, ich möchte Ihnen kurz unsere Ergebnisse zeigen. Auf dieser Grafik sehen Sie …} واختم بقولك: {Vielen Dank. Haben Sie Fragen?}
+
+> عُدّ محادثاتك لا أخطاءك. فالخطأ في أداة التعريف نادرًا ما يمنع الناس من فهمك.
+
+ويمكنك أن تتدرب وحدك أيضًا: سجّل دقيقة، واستمع إليها، وحسّن شيئًا واحدًا ثم أعد التسجيل. اقرأ المزيد في صفحة [التحدث بالألمانية](page:speaking)، وابدأ حديثك مع الآخرين بهذه [العبارات القصيرة](tag:01-02).
+
+quiz: لم تفهم الجملة. ما الصيغة الصحيحة؟
+- [ ] {Können Sie das bitte wiederholt?}
+- [ ] {Können Sie wiederholen das bitte?}
+- [x] {Können Sie das bitte wiederholen?}
+! بعد {können} يأتي الفعل الثاني في المصدر وفي آخر الجملة: {wiederholen}.

@@ -1,0 +1,180 @@
+tag: 12-19
+stufe: A2
+slug_de: geschenk-kaufen-beratung-im-geschaeft
+links: speaking, a2, listening
+siehe: 01-31, 01-08, 12-27
+vokabeln:
+- die Beratung, -en | advice (in a shop) | استشارة، نصيحة
+- der Verkäufer, - / die Verkäuferin, -nen | shop assistant | البائع / البائعة
+- empfehlen, empfiehlt, hat empfohlen | to recommend | ينصح بـ، يوصي بـ
+- ausgeben, gibt aus, hat ausgegeben | to spend (money) | ينفق
+- der Schal, -s | scarf | وشاح
+- die Wolle (meist Singular) | wool | صوف
+- der Gutschein, -e | voucher | قسيمة
+- einpacken, packt ein, hat eingepackt | to wrap, to pack | يغلّف
+=== en
+titel: Asking for advice in a German shop
+seo: Buy a gift in German: how to ask for advice in a shop
+meta: A complete dialogue for buying a present in German: say who it is for, name your budget, ask for a recommendation and have it wrapped.
+alt: Two friends try on winter jackets and scarves in a clothes shop
+---
+{Ich suche ein Geschenk für meinen Bruder.} That is all the shop assistant needs to start helping. Three more pieces of information make the advice better: what the person likes, what you want to spend and what they already have.
+
+## A conversation to read aloud
+Karim is looking for a present. {V} is the shop assistant.
+
+- **V:** {Guten Tag! Kann ich Ihnen helfen?}
+- **Karim:** {Ja, gern. Ich suche ein Geschenk für meinen Bruder.}
+- **V:** {Was mag er denn?}
+- **Karim:** {Er fährt viel Fahrrad, auch im Winter.}
+- **V:** {Dann empfehle ich Ihnen einen Schal oder Handschuhe. Wie viel möchten Sie ausgeben?}
+- **Karim:** {Ungefähr dreißig Euro.}
+- **V:** {Dieser Schal ist aus Wolle und kostet 28 Euro.}
+- **Karim:** {Kratzt er?}
+- **V:** {Nein, er ist ganz weich. Fühlen Sie mal!}
+- **Karim:** {Stimmt. Haben Sie ihn auch in Dunkelblau?}
+- **V:** {Ja, hier bitte.}
+- **Karim:** {Den nehme ich. Können Sie ihn als Geschenk einpacken?}
+
+{Kratzt er?} asks whether it is itchy. {Er} is the scarf, because {der Schal} is masculine. Things are not always {es} in German.
+
+## Three sentences to make your own
+
+| You want to say | Pattern |
+| who it is for | {Ich suche etwas für meine Mutter / meinen Chef / ein Kind.} |
+| what the person likes | {Sie liest gern. Er kocht gern.} |
+| how much you can spend | {Es soll nicht mehr als zwanzig Euro kosten.} |
+
+After {für} you need the accusative: {für meinen Vater, für meine Schwester, für mein Patenkind}. For a child, give the age: {Sie wird sechs.} She is turning six.
+
+## Let the assistant do the thinking
+Open questions bring better ideas than "Is this good?":
+
+- {Was können Sie mir empfehlen?}
+- {Was ist der Unterschied zwischen den beiden?}
+- {Haben Sie etwas Ähnliches, das nicht so teuer ist?}
+
+If nothing convinces you, you do not have to buy. {Ich überlege es mir noch. Vielen Dank für die Beratung!} is polite and ends the conversation.
+
+## At the till
+{Können Sie bitte das Preisschild abmachen?} asks for the price tag to be removed. {Haben Sie Geschenkpapier?} helps if the shop does not wrap for you; some do it free of charge, others charge or have none. If you really cannot decide, ask {Haben Sie auch Gutscheine?}
+
+> Ask before you pay whether the present can be exchanged, and keep the receipt. How that conversation goes after the holidays is in [exchanging a present](tag:12-27).
+
+Sizes, colours and the changing room have their own article on [buying clothes](tag:01-31). If the prices come too fast, revise the [numbers](tag:01-08).
+
+quiz: Complete the sentence: {Ich suche ein Geschenk für ___ Chef.}
+- [ ] {mein}
+- [x] {meinen}
+- [ ] {meinem}
+! {Für} always takes the accusative. {Der Chef} is masculine, so {mein} becomes {meinen}.
+=== de
+titel: Ein Geschenk kaufen: So fragst du im Geschäft
+seo: Geschenk kaufen auf Deutsch: Dialog und Sätze
+meta: Für wen ist das Geschenk? Was darf es kosten? Mit diesem Dialog und einfachen Sätzen bekommst du im Geschäft eine gute Beratung.
+alt: Zwei Freundinnen probieren in einem Geschäft Winterjacken und Schals an
+---
+„Ich suche ein Geschenk für meinen Bruder.“ Mit diesem Satz beginnt das Gespräch im Geschäft. Sag dann noch, was die Person mag und wie viel Geld du ausgeben möchtest.
+
+## Ein Dialog
+Karim sucht ein Geschenk. V ist die Verkäuferin.
+
+- **V:** Guten Tag! Kann ich Ihnen helfen?
+- **Karim:** Ja, gern. Ich suche ein Geschenk für meinen Bruder.
+- **V:** Was mag er denn?
+- **Karim:** Er fährt viel Fahrrad, auch im Winter.
+- **V:** Dann empfehle ich Ihnen einen Schal oder Handschuhe. Wie viel möchten Sie ausgeben?
+- **Karim:** Ungefähr dreißig Euro.
+- **V:** Dieser Schal ist aus Wolle und kostet 28 Euro.
+- **Karim:** Kratzt er?
+- **V:** Nein, er ist ganz weich. Fühlen Sie mal!
+- **Karim:** Stimmt. Haben Sie ihn auch in Dunkelblau?
+- **V:** Ja, hier bitte.
+- **Karim:** Den nehme ich. Können Sie ihn als Geschenk einpacken?
+
+## Für wen ist das Geschenk?
+Nach „für“ steht immer der Akkusativ:
+
+- für meinen Vater
+- für meine Schwester
+- für mein Patenkind
+
+Bei Kindern ist das Alter wichtig: Sie wird sechs.
+
+## Gute Fragen
+- Was können Sie mir empfehlen?
+- Was ist der Unterschied zwischen den beiden?
+- Haben Sie etwas Ähnliches, das nicht so teuer ist?
+
+Du findest nichts? Dann sag: „Ich überlege es mir noch. Vielen Dank für die Beratung!“ Du musst nichts kaufen.
+
+## An der Kasse
+- Können Sie bitte das Preisschild abmachen?
+- Haben Sie Geschenkpapier?
+- Haben Sie auch Gutscheine?
+
+> Frag vor dem Bezahlen: „Kann man das umtauschen?“ Und behalte den Kassenbon. Den Dialog für später findest du beim [Umtausch nach Weihnachten](tag:12-27).
+
+Du suchst Kleidung für dich selbst? Dann lies den Text über [Kleidung kaufen](tag:01-31).
+
+quiz: Ergänze: Ich suche ein Geschenk für ___ Chef.
+- [ ] mein
+- [x] meinen
+- [ ] meinem
+! „Für“ braucht den Akkusativ. „Der Chef“ ist maskulin, also heißt es „für meinen Chef“.
+=== ar
+titel: شراء هدية بالألمانية: كيف تطلب النصيحة في المتجر؟
+seo: شراء هدية بالألمانية: حوار كامل في المتجر
+meta: حوار كامل مع البائعة: لمن الهدية؟ ماذا يحب؟ وكم تريد أن تنفق؟ مع جمل جاهزة لطلب النصيحة والتغليف والاعتذار بلطف من دون شراء.
+alt: صديقتان تجرّبان سترات وأوشحة شتوية في متجر ملابس
+---
+قد يصعب عليك اختيار هدية وحدك، لكن البائعة تستطيع مساعدتك إذا عرفت ثلاثة أشياء: لمن الهدية، وماذا يحب، وكم تريد أن تدفع. ابدأ هكذا: {Ich suche ein Geschenk für meinen Bruder.} أي: أبحث عن هدية لأخي.
+
+## حوار كريم مع البائعة
+الحرف {V} يعني {die Verkäuferin}، أي البائعة.
+
+- **V:** {Guten Tag! Kann ich Ihnen helfen?} هل أستطيع مساعدتك؟
+- **كريم:** {Ja, gern. Ich suche ein Geschenk für meinen Bruder.} نعم، أبحث عن هدية لأخي.
+- **V:** {Was mag er denn?} ماذا يحب؟
+- **كريم:** {Er fährt viel Fahrrad, auch im Winter.} يركب الدراجة كثيرًا، حتى في الشتاء.
+- **V:** {Dann empfehle ich Ihnen einen Schal oder Handschuhe. Wie viel möchten Sie ausgeben?} أنصحك إذن بوشاح أو قفازات. كم تريد أن تنفق؟
+- **كريم:** {Ungefähr dreißig Euro.} نحو ثلاثين يورو.
+- **V:** {Dieser Schal ist aus Wolle und kostet 28 Euro.} هذا الوشاح من الصوف وسعره 28 يورو.
+- **كريم:** {Kratzt er?} هل ملمسه خشن؟
+- **V:** {Nein, er ist ganz weich.} لا، إنه ناعم جدًا.
+- **كريم:** {Den nehme ich. Können Sie ihn als Geschenk einpacken?} سآخذه. هل يمكنك تغليفه كهدية؟
+
+لاحظ أن كريمًا يقول {er} عن الوشاح لأن {der Schal} مذكر، وهذا مألوف لنا: فنحن أيضًا نقول «هو» و«هي» عن الأشياء.
+
+## لمن الهدية؟
+في العربية تكفي اللام: لأبي، لأختي. أما الألمانية فتستعمل {für} وبعدها {Akkusativ} دائمًا:
+
+- {für meinen Vater} لأبي
+- {für meine Schwester} لأختي
+- {für mein Kind} لطفلي
+
+وإن كانت الهدية لطفل فاذكر عمره: {Sie wird sechs.} ستبلغ السادسة.
+
+## أسئلة تفتح لك خيارات
+
+- {Was können Sie mir empfehlen?} بماذا تنصحني؟
+- {Was ist der Unterschied zwischen den beiden?} ما الفرق بين الاثنين؟
+- {Haben Sie etwas Ähnliches, das nicht so teuer ist?} هل عندكم شيء مشابه أقل سعرًا؟
+
+المساومة على السعر ليست معتادة في معظم المتاجر الألمانية، فالأفضل أن تسأل عن بديل أرخص. وإذا لم يعجبك شيء فقل: {Ich überlege es mir noch. Vielen Dank für die Beratung!} أي: سأفكر في الأمر، شكرًا على النصيحة.
+
+## عند الصندوق
+
+- {Können Sie bitte das Preisschild abmachen?} هل يمكنك نزع بطاقة السعر؟
+- {Haben Sie Geschenkpapier?} هل عندكم ورق هدايا؟
+- {Haben Sie auch Gutscheine?} هل عندكم قسائم شراء؟
+
+> اسأل قبل الدفع إن كان التبديل ممكنًا واحتفظ بالإيصال. وستجد حوار ما بعد العيد في مقال [تبديل هدية عيد الميلاد](tag:12-27).
+
+وإذا كنت تشتري لنفسك فاقرأ [شراء الملابس بالألمانية](tag:01-31).
+
+quiz: أكمل الجملة: {Ich suche ein Geschenk für ___ Chef.}
+- [ ] {mein}
+- [x] {meinen}
+- [ ] {meinem}
+! يأتي {Akkusativ} دائمًا بعد {für}. وكلمة {der Chef} مذكرة، فتصبح {mein} على صيغة {meinen}.

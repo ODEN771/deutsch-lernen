@@ -1,0 +1,155 @@
+tag: 08-01
+stufe: B1
+slug_de: deutsch-in-der-schweiz-bundesfeier
+links: vocabulary, reading, b1
+siehe: 02-25, 08-09, 07-29
+vokabeln:
+- die Bundesfeier, -n | Swiss National Day celebration | احتفال العيد الوطني السويسري
+- der Feiertag, -e | public holiday | عطلة رسمية
+- die Mundart, -en | dialect | لهجة
+- das Velo, -s | bicycle (Swiss) | دراجة (في سويسرا)
+- das Billett, -s/-e | ticket (Swiss) | تذكرة (في سويسرا)
+- die Landessprache, -n | national language | لغة وطنية
+- das Feuerwerk, -e | fireworks | ألعاب نارية
+=== en
+titel: German in Switzerland: words for Swiss National Day
+seo: Swiss National Day and Swiss German for learners
+meta: Why Switzerland celebrates on 1 August, how many people there speak German, why the letter ß is missing and which Swiss words you should recognise.
+alt: A guide shows three visitors an old town with arcades, Swiss flags, a clock tower and a fountain with a bear
+---
+On 1 August, bonfires burn on Swiss hills, children carry paper lanterns and church bells ring in the evening. The day is called {die Bundesfeier} or simply {der 1. August}. For learners it is a good moment to look at the German that is written and spoken there.
+
+## An old letter and a young holiday
+The date goes back to the Federal Charter, {der Bundesbrief}, which is dated to the beginning of August 1291. For a long time hardly anyone knew the document. The first national celebration took place in 1891, for the 600th anniversary, and since 1899 the day has been marked every year.
+
+It stayed a normal working day in many places. In 1993 about 84 percent of voters said yes to a day off, and since 1994 the whole country has had a public holiday on 1 August.
+
+## Four languages, two kinds of German
+Switzerland has four national languages: German, French, Italian and Romansh. In 2023, 61 percent of the population named German or Swiss German as a main language, according to the Federal Statistical Office.
+
+In daily life, people in the German-speaking part normally talk to each other in dialect, {Schweizerdeutsch}. This includes doctors, professors and bank managers; dialect is not a sign of little education. Newspapers, letters and most books use standard German, which many Swiss people call {Schriftdeutsch}.
+
+If you speak standard German, people will usually understand you without difficulty. If you lose the thread, ask: {Könnten Sie bitte Hochdeutsch sprechen?}
+
+## A keyboard without ß
+Swiss standard German does not use the letter {ß}. It always has {ss} instead:
+
+| Germany and Austria | Switzerland |
+| {die Straße} | {die Strasse} |
+| {Viele Grüße} | {Viele Grüsse} |
+| {heißen} | {heissen} |
+
+So {Strasse} in a letter from Basel is not a mistake. In an exam or a letter in Germany, keep the ß.
+
+## Words you will meet on the road
+These words are standard in Switzerland, not slang:
+
+- {das Velo}: {das Fahrrad}, bicycle
+- {das Billett}: {die Fahrkarte}, ticket
+- {das Poulet}: {das Hähnchen}, chicken
+- {parkieren}: {parken}, to park
+- {grillieren}: {grillen}, to barbecue
+
+Greetings differ by region. {Grüezi} is typical of Zurich and the east, while in Bern you hear {Grüessech}.
+
+> Use your own standard words and learn to recognise the Swiss ones. Nobody expects you to say {Velo}, but you should know what you are renting.
+
+Why neighbouring regions can sound so different is explained in our article on [German dialects](tag:02-25). And why it is {in die Schweiz} and not {nach Schweiz}, you can read in [countries with articles](tag:08-09).
+
+quiz: Which spelling is correct on a street sign in Zurich?
+- [ ] {Bahnhofstraße}
+- [x] {Bahnhofstrasse}
+- [ ] {Banhofstrasse}
+! Switzerland writes {ss} where Germany writes {ß}. In the third option the {h} of {Bahn} is missing, and that is wrong everywhere.
+=== de
+titel: Deutsch in der Schweiz: Wörter zum 1. August
+seo: Deutsch in der Schweiz: Bundesfeier, Velo und kein ß
+meta: Warum feiert die Schweiz am 1. August? Wer spricht dort Deutsch, warum fehlt das ß und was ist ein Velo? Ein kurzer Überblick für Lernende.
+alt: Eine Stadtführerin zeigt drei Gästen eine Altstadt mit Lauben, Schweizer Fahnen, Uhrturm und Bärenbrunnen
+---
+Am Abend des 1. August brennen in der Schweiz große Feuer auf den Hügeln. Kinder tragen Lampions, und die Kirchenglocken läuten. Das Land feiert seinen Nationalfeiertag, die Bundesfeier.
+
+## Ein alter Brief und ein junger Feiertag
+Das Datum erinnert an den Bundesbrief vom Anfang August 1291. Gefeiert wurde aber erst viel später: 1891 gab es die erste Bundesfeier, 600 Jahre nach dem Brief. Seit 1899 feiert man jedes Jahr.
+
+Lange war der 1. August an vielen Orten ein normaler Arbeitstag. 1993 stimmten rund 84 Prozent für einen freien Tag. Seit 1994 ist er im ganzen Land ein Feiertag.
+
+## Vier Sprachen und zweimal Deutsch
+Die Schweiz hat vier Landessprachen: Deutsch, Französisch, Italienisch und Rätoromanisch. 2023 nannten 61 Prozent der Bevölkerung Deutsch oder Schweizerdeutsch als Hauptsprache.
+
+Im Alltag sprechen die Menschen in der Deutschschweiz meistens Mundart, also Schweizerdeutsch. Auch Ärztinnen und Professoren tun das. Zeitungen und Briefe schreibt man auf Hochdeutsch. Du verstehst etwas nicht? Dann frag: „Könnten Sie bitte Hochdeutsch sprechen?“
+
+## Schreiben ohne ß
+In der Schweiz benutzt man kein ß. Man schreibt immer ss:
+
+| Deutschland und Österreich | Schweiz |
+| die Straße | die Strasse |
+| Viele Grüße | Viele Grüsse |
+| heißen | heissen |
+
+In einer Prüfung oder in einem Brief in Deutschland schreibst du weiter ß.
+
+## Schweizer Wörter für unterwegs
+- das Velo: das Fahrrad
+- das Billett: die Fahrkarte
+- das Poulet: das Hähnchen
+- parkieren: parken
+- grillieren: grillen
+
+Auch die Begrüßung ist regional. In Zürich und in der Ostschweiz hörst du oft „Grüezi“, in Bern „Grüessech“.
+
+> Du musst diese Wörter nicht selbst benutzen. Es reicht, wenn du sie erkennst.
+
+Mehr über Unterschiede zwischen den Regionen steht im Text über [Dialekte](tag:02-25). Warum man „in die Schweiz“ sagt, erklärt der Text über [Länder mit Artikel](tag:08-09).
+
+quiz: Welche Schreibweise ist auf einem Straßenschild in Zürich richtig?
+- [ ] Bahnhofstraße
+- [x] Bahnhofstrasse
+- [ ] Banhofstrasse
+! In der Schweiz schreibt man ss statt ß. Beim dritten Wort fehlt das h von „Bahn“. Das ist überall falsch.
+=== ar
+titel: الألمانية في سويسرا: كلمات لليوم الوطني في 1 أغسطس
+seo: الألمانية في سويسرا: اللهجة والكلمات واليوم الوطني
+meta: لماذا تحتفل سويسرا في الأول من أغسطس؟ وكم نسبة من يتحدثون الألمانية فيها؟ ولماذا لا يكتب السويسريون حرف ß؟ كلمات سويسرية تفيدك في السفر.
+alt: مرشدة تُري ثلاثة زوار مدينة قديمة فيها أروقة وأعلام سويسرية وبرج ساعة ونافورة عليها دب
+---
+من تعلّم العربية الفصحى ثم سافر بين البلاد العربية يفهم حال الألمانية في سويسرا فورًا: لغة للكتابة ولهجة للحديث. واليوم الوطني السويسري، {die Bundesfeier}، في الأول من أغسطس مناسبة جيدة للتعرف على الاثنتين.
+
+## وثيقة قديمة وعطلة حديثة
+يعود التاريخ إلى وثيقة اسمها {der Bundesbrief} مؤرخة في بداية أغسطس 1291. لكن أول احتفال وطني أقيم عام 1891 في الذكرى الستمئة، وصار سنويًا منذ 1899. تُشعل النيران على التلال مساءً، ويحمل الأطفال فوانيس ورقية، وتُقرع أجراس الكنائس.
+
+وظل اليوم يوم عمل عاديًا في أماكن كثيرة، إلى أن وافق نحو 84 في المئة من المصوّتين عام 1993 على جعله عطلة. ومنذ 1994 هو عطلة رسمية في البلاد كلها.
+
+## أربع لغات وألمانيتان
+اللغات الوطنية أربع: الألمانية والفرنسية والإيطالية والرومانشية. وفي عام 2023 ذكر 61 في المئة من السكان الألمانية أو الألمانية السويسرية لغةً رئيسية لهم، بحسب المكتب الاتحادي للإحصاء.
+
+في الحياة اليومية يتحدث أهل المنطقة الناطقة بالألمانية فيما بينهم باللهجة، {Schweizerdeutsch}، ومنهم الطبيب والأستاذ الجامعي. أما الصحف والرسائل فتُكتب بالألمانية الفصحى. تحدّث أنت بالفصحى وسيفهمك الناس عادةً. وإن لم تفهم فقل: {Könnten Sie bitte Hochdeutsch sprechen?} هل يمكنكم التحدث بالألمانية الفصحى من فضلكم؟
+
+## كتابة بلا حرف ß
+لا تستعمل سويسرا الحرف {ß}، بل تكتب {ss} دائمًا:
+
+| في ألمانيا والنمسا | في سويسرا |
+| {die Straße} | {die Strasse} |
+| {Viele Grüße} | {Viele Grüsse} |
+| {heißen} | {heissen} |
+
+فإذا وصلتك رسالة من بازل وفيها {Strasse} فليست خطأ. لكن احتفظ بحرف {ß} في الامتحان وفي رسائلك داخل ألمانيا.
+
+## كلمات تصادفها في الطريق
+- {das Velo}: الدراجة، وفي ألمانيا {das Fahrrad}
+- {das Billett}: التذكرة، وفي ألمانيا {die Fahrkarte}
+- {das Poulet}: الدجاج، وفي ألمانيا {das Hähnchen}
+- {parkieren}: يركن السيارة، وفي ألمانيا {parken}
+- {grillieren}: يشوي، وفي ألمانيا {grillen}
+
+والتحية تختلف أيضًا: {Grüezi} شائعة في زيورخ وشرق البلاد، و{Grüessech} في برن.
+
+> لا يُنتظر منك أن تستعمل هذه الكلمات. يكفي أن تعرفها حين تسمعها أو تقرؤها.
+
+لتعرف سبب تنوع اللهجات اقرأ [مقال اللهجات الألمانية](tag:02-25)، ولتعرف لماذا نقول {in die Schweiz} اقرأ [البلدان التي تأخذ أداة تعريف](tag:08-09).
+
+quiz: أي كتابة صحيحة على لافتة شارع في زيورخ؟
+- [ ] {Bahnhofstraße}
+- [x] {Bahnhofstrasse}
+- [ ] {Banhofstrasse}
+! تكتب سويسرا {ss} بدل {ß}. وفي الخيار الثالث سقط حرف {h} من كلمة {Bahn}، وهذا خطأ في كل مكان.

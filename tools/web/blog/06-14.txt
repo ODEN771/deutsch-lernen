@@ -1,0 +1,158 @@
+tag: 06-14
+stufe: B1
+slug_de: brief-an-den-vermieter-schreiben
+links: writing, b1, vocabulary
+siehe: 02-01, 04-11, 03-15
+vokabeln:
+- der Vermieter, - / die Vermieterin, -nen | landlord / landlady | مؤجّر / مؤجّرة
+- der Mangel, ¨- | defect | عيب، خلل
+- der Schaden, ¨- | damage | ضرر
+- undicht | leaking, not tight | غير محكم، يسرّب
+- die Frist, -en | deadline | مهلة
+- beseitigen, beseitigt, hat beseitigt | to remove, to fix | يزيل، يعالج
+- der Mieterverein, -e | tenants' association | جمعية المستأجرين
+=== en
+titel: Writing to your landlord in German
+seo: Letter to your landlord in German: model and phrases
+meta: Water at the window, a blocked drain? Use this model letter in German to report a problem to your landlord, with phrases to swap and tips on proof.
+alt: A woman writes on a laptop at home, with a key and a blank card floating beside her
+---
+If something in your flat breaks, tell your landlord soon. German law says that tenants must report a defect without delay, and anyone who stays silent can be liable for further damage. A phone call is a good start. A letter is better, because you can prove later what you said and when.
+
+## The model letter
+Put your name, address, phone number and the date at the top. Then comes the subject line, without the word {Betreff}, and the text:
+
+{Undichtes Fenster im Schlafzimmer, Gartenstraße 8, 2. Stock links}
+
+{Sehr geehrte Frau Krüger,}
+
+{in unserer Wohnung ist das Fenster im Schlafzimmer undicht. Seit dem 10. Juni läuft bei Regen Wasser auf den Boden. Der Fleck neben der Heizung ist etwa 30 Zentimeter groß. Zwei Fotos lege ich bei.}
+
+{Ich bitte Sie, den Schaden bis zum 28. Juni zu beseitigen. Bitte teilen Sie mir mit, wann ein Handwerker kommen kann. Sie erreichen mich ab 16 Uhr unter der Nummer oben.}
+
+{Mit freundlichen Grüßen}
+
+{Samir Haddad}
+
+Notice the order: what, where, since when, how bad, what you would like and by when. That is all a landlord needs. If several people signed the rental contract, all of them should be named as senders.
+
+## Swap the problem
+- {Der Abfluss in der Dusche ist verstopft.} The shower drain is blocked.
+- {Das Warmwasser fällt immer wieder aus.} The hot water keeps failing.
+- {An der Wand im Bad ist Schimmel.} There is mould on the bathroom wall.
+- {Die Wohnungstür schließt nicht richtig.} The front door does not close properly.
+- {Im Treppenhaus funktioniert das Licht nicht.} The light in the stairwell does not work.
+
+Describe what you see. Leave guesses about whose fault it is out of the letter.
+
+## Send it so that you can prove it
+Keep a copy of the letter and the photos. The Berlin tenants' association recommends registered post ({das Einschreiben}), or putting the letter into the letterbox in front of a witness. Name the deadline as a date, not as "in two weeks". How much time is reasonable depends on the problem.
+
+> Water is pouring out, you smell gas, or there is a fire? Do not write a letter. Leave the flat if there is danger and call for help at once: 112 for the fire brigade.
+
+## If nobody answers
+Send a short reminder: {Auf mein Schreiben vom 14. Juni habe ich noch keine Antwort bekommen.} After that, get advice before you do anything else. Do not simply pay less rent or order a repair at the landlord's cost. Mistakes there can be expensive. A {Mieterverein} advises its members, usually for a yearly fee.
+
+This text helps with the language and is not legal advice. The frame for greetings and closings is explained in [writing German emails](tag:04-11), and words from your contract are in [renting in Germany](tag:02-01).
+
+quiz: Complete the sentence: {Ich bitte Sie ___ eine schnelle Reparatur.}
+- [x] {um}
+- [ ] {für}
+- [ ] {nach}
+! The verb is {jemanden um etwas bitten}, with the accusative. {Für} belongs to {danken}: {Ich danke Ihnen für die Reparatur.}
+=== de
+titel: Einen Brief an den Vermieter schreiben
+seo: Brief an den Vermieter: Mangel melden mit Muster
+meta: Ein Fenster ist undicht oder der Abfluss ist verstopft? Mit diesem Musterbrief meldest du deinem Vermieter einen Schaden klar und höflich.
+alt: Eine Frau schreibt zu Hause am Laptop, neben ihr schweben ein Schlüssel und eine leere Karte
+---
+In deiner Wohnung ist etwas kaputt? Dann sag es deinem Vermieter bald. Mieterinnen und Mieter müssen einen Mangel sofort melden. Das steht im Gesetz. Ein Anruf ist ein guter Anfang, aber mit einem Brief kannst du später alles beweisen.
+
+## Der Musterbrief
+Oben stehen dein Name, deine Adresse, deine Telefonnummer und das Datum. Dann kommen die Betreffzeile und der Text:
+
+Undichtes Fenster im Schlafzimmer, Gartenstraße 8, 2. Stock links
+
+Sehr geehrte Frau Krüger,
+
+in unserer Wohnung ist das Fenster im Schlafzimmer undicht. Seit dem 10. Juni läuft bei Regen Wasser auf den Boden. Der Fleck neben der Heizung ist etwa 30 Zentimeter groß. Zwei Fotos lege ich bei.
+
+Ich bitte Sie, den Schaden bis zum 28. Juni zu beseitigen. Bitte teilen Sie mir mit, wann ein Handwerker kommen kann. Sie erreichen mich ab 16 Uhr unter der Nummer oben.
+
+Mit freundlichen Grüßen
+
+Samir Haddad
+
+Im Brief steht also: Was ist kaputt? Wo? Seit wann? Wie schlimm ist es? Was soll bis wann passieren?
+
+## Andere Probleme
+- Der Abfluss in der Dusche ist verstopft.
+- Das Warmwasser fällt immer wieder aus.
+- An der Wand im Bad ist Schimmel.
+- Die Wohnungstür schließt nicht richtig.
+
+Beschreib nur, was du siehst. Schreib nicht, wer vielleicht schuld ist.
+
+## Den Brief sicher schicken
+Behalte eine Kopie und die Fotos. Der Berliner Mieterverein empfiehlt ein Einschreiben. Du kannst den Brief auch vor einem Zeugen in den Briefkasten werfen. Nenne für die Reparatur ein genaues Datum.
+
+> Bei einem Brand oder Gasgeruch schreibst du keinen Brief. Verlass die Wohnung und ruf sofort Hilfe: Die Feuerwehr hat die Nummer 112.
+
+## Wenn niemand antwortet
+Schreib eine kurze Erinnerung: „Auf mein Schreiben vom 14. Juni habe ich noch keine Antwort bekommen.“ Danach solltest du dich beraten lassen, zum Beispiel bei einem Mieterverein. Bezahl nicht einfach weniger Miete, denn Fehler können teuer werden.
+
+Dieser Text hilft dir bei der Sprache. Er ist keine Rechtsberatung. Mehr über Anrede und Gruß liest du unter [E-Mails schreiben](tag:04-11). Wörter aus dem Mietvertrag erklärt der Text über [Miete und Kaution](tag:02-01).
+
+quiz: Ergänze: Ich bitte Sie ___ eine schnelle Reparatur.
+- [x] um
+- [ ] für
+- [ ] nach
+! Es heißt „jemanden um etwas bitten“. „Für“ passt zu „danken“: Ich danke Ihnen für die Reparatur.
+=== ar
+titel: كيف تكتب إلى مالك البيت بالألمانية؟
+seo: رسالة إلى المؤجر بالألمانية: نموذج جاهز للتبليغ عن عطل
+meta: نافذة يتسرب منها الماء أو مصرف مسدود؟ نموذج رسالة بالألمانية لإبلاغ المؤجر عن عطل في الشقة، مع جمل بديلة ونصائح لإثبات الإرسال.
+alt: امرأة تكتب على حاسوب محمول في بيتها، وبجانبها مفتاح وبطاقة فارغة يطفوان في الهواء
+---
+إذا تعطل شيء في شقتك فأخبر المؤجر سريعًا. فالقانون الألماني يلزم المستأجر بالإبلاغ عن الخلل من دون تأخير، ومن يسكت قد يتحمل ما ينتج عن سكوته من ضرر. الاتصال الهاتفي بداية جيدة، لكن الرسالة المكتوبة تثبت لاحقًا ما قلته ومتى قلته.
+
+## نموذج الرسالة
+اكتب في الأعلى اسمك وعنوانك ورقم هاتفك والتاريخ، ثم سطر الموضوع من دون كلمة {Betreff}، ثم النص:
+
+{Undichtes Fenster im Schlafzimmer, Gartenstraße 8, 2. Stock links}
+
+{Sehr geehrte Frau Krüger,}
+
+{in unserer Wohnung ist das Fenster im Schlafzimmer undicht. Seit dem 10. Juni läuft bei Regen Wasser auf den Boden. Der Fleck neben der Heizung ist etwa 30 Zentimeter groß. Zwei Fotos lege ich bei.}
+
+{Ich bitte Sie, den Schaden bis zum 28. Juni zu beseitigen. Bitte teilen Sie mir mit, wann ein Handwerker kommen kann. Sie erreichen mich ab 16 Uhr unter der Nummer oben.}
+
+{Mit freundlichen Grüßen}
+
+{Samir Haddad}
+
+ومعناها باختصار: نافذة غرفة النوم غير محكمة، ومنذ 10 يونيو يدخل ماء المطر إلى الأرض، وأرجو إصلاح الضرر حتى 28 يونيو وإبلاغي بموعد قدوم الفني. ولا تحتاج الرسالة إلى مقدمة طويلة أو تحيات متعددة كما في الرسائل العربية: ما المشكلة، وأين، ومنذ متى، وماذا تطلب وحتى أي تاريخ. وإذا وقّع عقد الإيجار أكثر من شخص فاذكروا أسماءكم جميعًا.
+
+## بدّل المشكلة
+- {Der Abfluss in der Dusche ist verstopft.} مصرف الدش مسدود.
+- {Das Warmwasser fällt immer wieder aus.} ينقطع الماء الساخن مرة بعد مرة.
+- {An der Wand im Bad ist Schimmel.} على جدار الحمام عفن.
+- {Die Wohnungstür schließt nicht richtig.} باب الشقة لا يُغلق جيدًا.
+
+صف ما تراه فقط، ولا تكتب تخمينات عن المسؤول عن العطل.
+
+## أرسلها بطريقة يمكن إثباتها
+احتفظ بنسخة من الرسالة والصور. وتنصح جمعية المستأجرين في برلين بالبريد المسجل {das Einschreiben}، أو بوضع الرسالة في صندوق البريد أمام شاهد. واكتب المهلة تاريخًا محددًا، لا «خلال أسبوعين». أما طول المهلة المعقولة فيتوقف على نوع المشكلة.
+
+> عند الحريق أو رائحة الغاز لا تكتب رسالة. غادر الشقة واطلب المساعدة فورًا: رقم الإطفاء 112.
+
+## إذا لم يصلك جواب
+أرسل تذكيرًا قصيرًا: {Auf mein Schreiben vom 14. Juni habe ich noch keine Antwort bekommen.} ثم اطلب المشورة قبل أي خطوة أخرى. لا تدفع إيجارًا أقل من تلقاء نفسك، ولا تطلب إصلاحًا على حساب المؤجر، فالخطأ هنا قد يكلفك كثيرًا. تقدم جمعية المستأجرين {Mieterverein} المشورة لأعضائها، مقابل اشتراك سنوي في العادة.
+
+هذا المقال يساعدك في اللغة وليس استشارة قانونية. تجد صيغ التحية والختام في مقال [كتابة البريد الإلكتروني](tag:04-11)، وكلمات عقد الإيجار في مقال [الإيجار في ألمانيا](tag:02-01).
+
+quiz: أكمل الجملة: {Ich bitte Sie ___ eine schnelle Reparatur.}
+- [x] {um}
+- [ ] {für}
+- [ ] {nach}
+! التركيب هو {jemanden um etwas bitten} مع {Akkusativ}. أما {für} فتأتي مع {danken}: {Ich danke Ihnen für die Reparatur.}

@@ -1,0 +1,170 @@
+tag: 11-18
+stufe: A2
+slug_de: einen-termin-finden-der-allen-passt
+links: a2, speaking, work
+siehe: 09-30, 01-13, 08-19
+vokabeln:
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- vorschlagen, schlägt vor, hat vorgeschlagen | to suggest | يقترح
+- passen, passt, hat gepasst (+ Dativ) | to suit, to be convenient | يناسب
+- verschieben, verschiebt, hat verschoben | to postpone, to move | يؤجّل، ينقل إلى موعد آخر
+- absagen, sagt ab, hat abgesagt | to cancel | يلغي (موعدًا)
+- frei | free, available | متفرّغ
+- spätestens | at the latest | على أبعد تقدير
+=== en
+titel: Finding a time that suits everyone in German
+seo: Arrange a time in German: suggest, refuse, confirm
+meta: Four people, one free evening: how to suggest a time in German, say no politely, understand halb acht and confirm the result in a single sentence.
+alt: A woman and a man shake hands at a desk, a calendar and a clock hang on the wall
+---
+One person works late on Tuesdays, another has a course on Wednesdays, and the third answers only with a thumbs-up. Arranging a time for a group is a small negotiation. In German it runs in four steps: suggest, react, offer something else, confirm.
+
+## Suggest two times, not one
+An open question such as {Wann habt ihr Zeit?} often brings five different answers. Two concrete options are easier to deal with:
+
+- {Passt es euch am Dienstag um sechs oder lieber am Donnerstag?}
+- {Ich schlage Montag um 17 Uhr vor.}
+- {Wie wäre es mit Freitagabend?}
+
+With {passen} the person is in the dative: {mir, dir, Ihnen, euch}. In the office, write {Passt Ihnen Dienstag um zehn?}
+
+## Say no and keep the door open
+A bare {Nein, das geht nicht} ends the conversation. Add a counter-offer:
+
+- {Am Dienstag kann ich leider nicht. Geht es auch am Mittwoch?}
+- {Vor fünf schaffe ich es nicht, aber ab halb sechs habe ich Zeit.}
+- {Mir ist beides recht.} Both are fine with me.
+
+You do not owe anyone a detailed reason. {Da habe ich schon einen Termin} is enough.
+
+## Four time traps
+
+| You hear | It means |
+| {um halb acht} | at 7:30, not 8:30 |
+| {ab acht} | from eight onwards |
+| {bis spätestens acht} | by eight at the latest |
+| {heute in acht Tagen} | a week from today |
+
+The last line looks like a mistake in arithmetic, but it is an old and common way of saying "in a week". {In vierzehn Tagen} means in two weeks.
+
+{Nächsten Freitag} is risky as well. Some people mean the coming Friday, others the one after it. Add the date and nobody has to guess: {am Freitag, dem 26.} How dates work is explained in [the first, on the first](tag:06-16).
+
+## Confirm in one sentence
+At the end, somebody should repeat day, time and place:
+
+{Also, wir treffen uns am Donnerstag um halb sieben vor dem Kino. Stimmt das so?}
+
+If something changes later, choose the right verb. {Verschieben} means there will be another time, {absagen} means the meeting is off: {Können wir das Treffen auf nächste Woche verschieben?} and {Ich muss für morgen leider absagen.}
+
+> In a group chat, {Passt!} is a complete answer. It means: fine with me.
+
+For your own plans and how sure you are of them, see [talking about plans](tag:09-30). If you need a time at a doctor's surgery, use [this phone dialogue](tag:01-13).
+
+quiz: Your friend writes: {Wir treffen uns um halb neun.} When should you be there?
+- [x] at 8:30
+- [ ] at 9:00
+- [ ] at 9:30
+! {Halb neun} is halfway to nine, so 8:30. For 9:30 you would say {halb zehn}.
+=== de
+titel: Wann passt es allen? Zusammen einen Termin finden
+seo: Termin finden auf Deutsch: Sätze für Gruppen
+meta: Vorschlagen, freundlich Nein sagen, eine andere Zeit nennen und bestätigen: einfache Sätze für einen Termin mit Freunden oder Kollegen.
+alt: Eine Frau und ein Mann geben sich am Schreibtisch die Hand, an der Wand hängen ein Kalender und eine Uhr
+---
+Eine Person arbeitet am Dienstag lange, eine andere hat am Mittwoch einen Kurs. Wann könnt ihr euch treffen? Mit vier Schritten findet ihr einen Termin.
+
+## 1. Zwei Zeiten vorschlagen
+Frag nicht nur: „Wann habt ihr Zeit?“ Nenn lieber zwei Möglichkeiten:
+
+- Passt es euch am Dienstag um sechs oder lieber am Donnerstag?
+- Ich schlage Montag um 17 Uhr vor.
+- Wie wäre es mit Freitagabend?
+
+Nach „passen“ steht die Person im Dativ: Passt dir das? Passt Ihnen Dienstag um zehn?
+
+## 2. Nein sagen und etwas anderes anbieten
+- Am Dienstag kann ich leider nicht. Geht es auch am Mittwoch?
+- Vor fünf schaffe ich es nicht, aber ab halb sechs habe ich Zeit.
+- Mir ist beides recht.
+
+Du musst keinen genauen Grund nennen. Es reicht: „Da habe ich schon einen Termin.“
+
+## 3. Die Uhrzeit richtig verstehen
+
+| Du hörst | Das bedeutet |
+| um halb acht | um 7:30 Uhr |
+| ab acht | um acht oder später |
+| bis spätestens acht | nicht später als acht |
+| heute in acht Tagen | in einer Woche |
+
+Auch „nächsten Freitag“ ist nicht immer klar. Manche meinen diesen Freitag, andere den Freitag danach. Sag deshalb auch das [Datum](tag:06-16).
+
+## 4. Den Termin bestätigen
+Am Ende wiederholt eine Person den Tag, die Uhrzeit und den Ort: „Also, wir treffen uns am Donnerstag um halb sieben vor dem Kino. Stimmt das so?“
+
+Später gibt es ein Problem? Dann hast du zwei Verben:
+
+- **verschieben:** Es gibt einen neuen Termin. „Können wir das Treffen auf nächste Woche verschieben?“
+- **absagen:** Das Treffen findet nicht statt. „Ich muss für morgen leider absagen.“
+
+> Im Chat reicht ein Wort: „Passt!“ Das heißt: Die Zeit ist gut für mich.
+
+Mehr Sätze findest du im Text über [Pläne](tag:09-30).
+
+quiz: Deine Freundin schreibt: „Wir treffen uns um halb neun.“ Wann musst du da sein?
+- [x] um 8:30 Uhr
+- [ ] um 9:00 Uhr
+- [ ] um 9:30 Uhr
+! Halb neun ist 8:30 Uhr. Für 9:30 Uhr sagt man „halb zehn“.
+=== ar
+titel: كيف تتفقون على موعد يناسب الجميع بالألمانية؟
+seo: الاتفاق على موعد بالألمانية: جمل للاقتراح والاعتذار
+meta: جمل ألمانية لاقتراح موعد على مجموعة، والاعتذار بلطف، وتقديم بديل، وتأكيد الاتفاق، مع شرح أوقات تربك المتعلمين مثل halb acht.
+alt: امرأة ورجل يتصافحان إلى مكتب، وعلى الجدار تقويم وساعة
+---
+أحدكم يعمل حتى المساء يوم الثلاثاء، وآخر لديه دورة يوم الأربعاء، والثالث لا يردّ إلا بإشارة الإعجاب. الاتفاق على موعد لمجموعة تفاوض صغير، ويسير بالألمانية في أربع خطوات: اقتراح، ثم رد، ثم بديل، ثم تأكيد.
+
+## اقترح وقتين لا سؤالًا مفتوحًا
+سؤال مثل {Wann habt ihr Zeit?} قد يأتيك بخمسة أجوبة مختلفة. الأسهل أن تعرض خيارين:
+
+- {Passt es euch am Dienstag um sechs oder lieber am Donnerstag?} هل يناسبكم الثلاثاء في السادسة أم تفضلون الخميس؟
+- {Ich schlage Montag um 17 Uhr vor.} أقترح الاثنين في الخامسة مساءً.
+- {Wie wäre es mit Freitagabend?} ما رأيكم في مساء الجمعة؟
+
+الفعل {passen} قريب من «يناسب»، لكن الشخص يأتي معه في حالة {Dativ}: {Passt dir das?} وللمخاطبة الرسمية {Passt Ihnen Dienstag um zehn?}
+
+## اعتذر واترك الباب مفتوحًا
+عبارة {Nein, das geht nicht} وحدها تنهي الحديث. أضف إليها بديلًا:
+
+- {Am Dienstag kann ich leider nicht. Geht es auch am Mittwoch?} لا أستطيع يوم الثلاثاء للأسف. هل يصلح الأربعاء؟
+- {Vor fünf schaffe ich es nicht, aber ab halb sechs habe ich Zeit.} لا ألحق قبل الخامسة، لكنني متفرغ من الخامسة والنصف.
+- {Mir ist beides recht.} كلاهما يناسبني.
+
+ولا يلزمك أن تشرح السبب بالتفصيل، تكفي جملة {Da habe ich schon einen Termin}، أي: لدي موعد في ذلك الوقت.
+
+## أوقات تربك السامع
+
+| ما تسمعه | معناه |
+| {um halb acht} | السابعة والنصف، لا الثامنة والنصف |
+| {ab acht} | من الثامنة فما بعد |
+| {bis spätestens acht} | الثامنة على أبعد تقدير |
+| {heute in acht Tagen} | بعد أسبوع من اليوم |
+
+في العربية نقول «السابعة والنصف» فننطلق من الساعة التي مضت، أما الألمانية فتنظر إلى الساعة القادمة: {halb acht} هي منتصف الطريق إلى الثامنة.
+
+وعبارة {nächsten Freitag} ملتبسة أيضًا، فبعض الناس يقصد الجمعة القادمة وبعضهم التي تليها. اذكر [التاريخ](tag:06-16) معها فيزول الشك.
+
+## أكّد الموعد بجملة واحدة
+{Also, wir treffen uns am Donnerstag um halb sieben vor dem Kino. Stimmt das so?} أي: إذن نلتقي يوم الخميس في السادسة والنصف أمام السينما، أليس كذلك؟
+
+وإذا طرأ شيء ففرّق بين فعلين: {verschieben} أي ننقل اللقاء إلى وقت آخر، و{absagen} أي نلغيه.
+
+> في محادثة المجموعة تكفي كلمة واحدة: {Passt!} ومعناها: يناسبني.
+
+للحديث عن نواياك وخططك اقرأ [كيف تتحدث عن خططك](tag:09-30)، ولحجز موعد عند الطبيب استعمل [هذا الحوار الهاتفي](tag:01-13).
+
+quiz: كتبت لك صديقتك: {Wir treffen uns um halb neun.} متى تكون هناك؟
+- [x] في 8:30
+- [ ] في 9:00
+- [ ] في 9:30
+! {Halb neun} تعني منتصف الساعة المؤدية إلى التاسعة، أي 8:30. أما 9:30 فهي {halb zehn}.

@@ -1,0 +1,130 @@
+tag: 02-25
+stufe: B1
+slug_de: warum-gibt-es-so-viele-dialekte
+links: listening, b1, vocabulary
+siehe: 01-04, 02-10, 01-21
+vokabeln:
+- der Dialekt, -e | dialect | لهجة
+- die Mundart, -en | dialect (another word for it) | لهجة محلية
+- das Hochdeutsch (no plural) | standard German | الألمانية الفصحى
+- die Aussprache, -n | pronunciation | النطق
+- die Grenze, -n | border | حدود
+- das Gebiet, -e | area, region | منطقة
+- verstehen, versteht, hat verstanden | to understand | يفهم
+=== en
+titel: Why Germany has so many dialects
+seo: Why Germany has so many dialects: a short history
+meta: Ik, ich, i: one country, many ways to speak. How old sound changes, small states and Luther's Bible shaped German dialects, and what learners need.
+alt: A crowd in a town square with many colourful speech bubbles
+---
+Travel from Kiel to Munich and the word for "I" can change from {ik} to {ich} to {i}. Dialects are not careless versions of standard German. Most of them are older than the standard language, which was put together later so that all regions could understand each other.
+
+## An old line across the map
+In the early Middle Ages, consonants began to change in the south. A {p} became {pf} or {f}, a {t} became {s} or {z}, and a {k} became {ch}. The change spread north but lost its force on the way. The far north did not take part.
+
+| Low German (north) | Standard German | English |
+| {maken} | {machen} | to make |
+| {Water} | {Wasser} | water |
+| {Appel} | {Apfel} | apple |
+
+The Low German words look close to English, because English did not go through this change either. Linguists call the border between {maken} and {machen} the {Benrather Linie}, after a district of Düsseldorf. They divide the dialects into three large areas: Low German in the north, Central German in the middle and Upper German in the south.
+
+## No single centre
+For centuries there was no German state with one dominant capital. The area consisted of many principalities and free cities. Most people rarely travelled far, so each region kept its own words and sounds. A German nation state was founded only in 1871.
+
+## How a common language grew
+Writers and printers needed a German that worked in many places. Martin Luther's translation of the Bible, with the New Testament in 1522 and the complete Bible in 1534, spread widely and had a strong influence on written German.
+
+Speech followed much later. In 1898 rules for pronunciation on stage were published, so that actors everywhere sounded alike. School, radio and television then carried the standard into homes.
+
+## Dialects today
+In a survey by the Leibniz Institute for the German Language in 2017, about 41 percent of those asked said they spoke a dialect. Many people move between dialect, a regional accent and the standard, depending on who is listening.
+
+Low German has a special position. Germany protects it as a regional language under a European charter. Sorbian and Frisian, by the way, are not German dialects but separate languages.
+
+## What this means for you
+Learn standard German first. People understand it everywhere, and news, exams and offices use it. Then collect the words of your own region, starting with greetings such as {Moin} in the north or {Servus} in the south.
+
+> If you lose the thread, say: {Können Sie das bitte auf Hochdeutsch sagen?} It is a normal request and not rude.
+
+Our tips for [understanding native speakers](tag:02-10) help with accents. To place the regions on the map, start with the [16 federal states](tag:01-04).
+
+quiz: Which sentence is standard German?
+- [ ] {Ik maak dat.}
+- [x] {Ich mache das.}
+- [ ] {I mach des.}
+! {Ich mache das} is standard German. {Ik maak dat} is Low German, and {I mach des} is heard in parts of the south.
+=== de
+titel: Warum gibt es in Deutschland so viele Dialekte?
+seo: Warum gibt es so viele Dialekte in Deutschland?
+meta: Ik, ich oder i? Eine kurze Geschichte der deutschen Dialekte: alte Lautgrenzen, viele kleine Staaten, Luthers Bibel und die Situation heute.
+alt: Viele Menschen auf einem Stadtplatz mit bunten Sprechblasen
+---
+Im Norden sagen manche Menschen „ik“, im Süden sagen manche „i“, und im Deutschkurs lernst du „ich“. Dialekte sind kein falsches Deutsch. Die meisten sind sogar älter als die Standardsprache.
+
+## Eine alte Grenze
+Im frühen Mittelalter veränderten sich im Süden viele Konsonanten. Aus p wurde pf oder f, aus t wurde s oder z, und aus k wurde ch. Diese Veränderung kam nicht bis in den Norden.
+
+| Niederdeutsch | Standarddeutsch |
+| maken | machen |
+| Water | Wasser |
+| Appel | Apfel |
+
+Die Grenze zwischen „maken“ und „machen“ heißt Benrather Linie. Benrath ist ein Stadtteil von Düsseldorf. Man teilt die Dialekte in drei große Gruppen: Niederdeutsch im Norden, Mitteldeutsch in der Mitte und Oberdeutsch im Süden.
+
+## Viele Staaten, kein Zentrum
+Lange gab es keinen deutschen Staat mit einer wichtigen Hauptstadt, sondern viele Fürstentümer und freie Städte. Die meisten Menschen reisten selten weit. Deshalb blieb die Sprache in jeder Region anders. Erst 1871 entstand ein deutscher Nationalstaat.
+
+## Eine gemeinsame Sprache
+Martin Luther übersetzte die Bibel ins Deutsche. Das Neue Testament erschien 1522, die ganze Bibel 1534. Sie hatte großen Einfluss auf die geschriebene Sprache. Im Jahr 1898 erschienen Regeln für die Aussprache im Theater. Später brachten auch Schule, Radio und Fernsehen das Hochdeutsche in die Familien.
+
+## Und heute?
+2017 sagten in einer Umfrage des Leibniz-Instituts für Deutsche Sprache rund 41 Prozent der Befragten in Deutschland, dass sie einen Dialekt sprechen. Niederdeutsch ist als Regionalsprache geschützt. Sorbisch und Friesisch sind keine deutschen Dialekte, sondern eigene Sprachen.
+
+> Wenn du etwas nicht verstehst, frag: „Können Sie das bitte auf Hochdeutsch sagen?“ Das ist nicht unhöflich.
+
+Lern zuerst Hochdeutsch, denn das versteht man überall. Hier findest du [Tipps für Gespräche mit Muttersprachlern](tag:02-10) und einen Überblick über die [16 Bundesländer](tag:01-04).
+
+quiz: Welcher Satz ist Standarddeutsch?
+- [ ] Ik maak dat.
+- [x] Ich mache das.
+- [ ] I mach des.
+! „Ich mache das“ ist Standarddeutsch. „Ik maak dat“ ist Niederdeutsch. „I mach des“ hört man in Teilen von Süddeutschland.
+=== ar
+titel: لماذا تكثر اللهجات في ألمانيا؟
+seo: اللهجات الألمانية: لماذا هي كثيرة ومن أين جاءت؟
+meta: من ik في الشمال إلى i في الجنوب: قصة اللهجات الألمانية باختصار، من تغيّر الأصوات القديم إلى ترجمة لوثر للكتاب المقدس، وما الذي يحتاج إليه متعلم اللغة منها.
+alt: حشد في ساحة مدينة مع فقاعات كلام ملونة كثيرة
+---
+من يتحدث العربية يعرف معنى أن تتغير الكلمة بين مدينة وأخرى. في ألمانيا يحدث الأمر نفسه: كلمة «أنا» هي {ich} في الألمانية الفصحى، لكنك قد تسمع {ik} في الشمال و{i} في الجنوب. واللهجات ليست ألمانية خاطئة، بل إن معظمها أقدم من اللغة المعيارية نفسها.
+
+## حد قديم على الخريطة
+في أوائل العصور الوسطى بدأت بعض الحروف الساكنة تتغير في الجنوب: صار {p} يُنطق {pf} أو {f}، وصار {t} يُنطق {s} أو {z}، وصار {k} يُنطق {ch}. امتد التغيّر شمالًا ثم توقف قبل أن يصل إلى أقصى الشمال.
+
+| الألمانية الدنيا (الشمال) | الألمانية الفصحى | المعنى |
+| {maken} | {machen} | يفعل |
+| {Water} | {Wasser} | ماء |
+| {Appel} | {Apfel} | تفاحة |
+
+يسمى الحد بين {maken} و{machen} خط بنرات {Benrather Linie}، نسبة إلى حي في مدينة دوسلدورف. وتُقسم اللهجات إلى ثلاث مجموعات كبرى: {Niederdeutsch} في الشمال، و{Mitteldeutsch} في الوسط، و{Oberdeutsch} في الجنوب.
+
+## دول كثيرة بلا مركز واحد
+ظلت المنطقة قرونًا مقسمة إلى إمارات ومدن حرة كثيرة، ولم تكن لها عاصمة واحدة تفرض لغتها. وكان معظم الناس نادرًا ما يسافرون بعيدًا، فاحتفظت كل منطقة بكلماتها. ولم تقم دولة قومية ألمانية إلا عام 1871.
+
+## كيف نشأت لغة مشتركة؟
+ترجم مارتن لوثر الكتاب المقدس إلى الألمانية، فصدر العهد الجديد عام 1522 والترجمة الكاملة عام 1534، وكان لها أثر كبير في لغة الكتابة. وفي عام 1898 صدرت قواعد للنطق على خشبة المسرح. ثم حملت المدرسة والإذاعة والتلفزيون اللغة المشتركة إلى البيوت.
+
+## هل الوضع مثل الفصحى والعامية؟
+التشابه جزئي فقط. فالفصحى العربية ليست لغة البيت، أما الألمانية المعيارية {Hochdeutsch} فيتحدث بها كثيرون في بيوتهم وفي الشارع كل يوم. وفي استطلاع لمعهد لايبنتس للغة الألمانية عام 2017 قال نحو 41 في المئة من المشاركين في ألمانيا إنهم يتحدثون لهجة. وتحمي ألمانيا الألمانية الدنيا بصفتها لغة إقليمية. أما الصوربية والفريزية فلغتان مستقلتان وليستا لهجتين ألمانيتين.
+
+والخبر الجيد أن ما تتعلمه في الدورة هو نفسه ما يفهمه الناس في كل مكان. ابدأ به، ثم أضف كلمات منطقتك، مثل التحية {Moin} في الشمال و{Servus} في الجنوب.
+
+> إذا لم تفهم فقل: {Können Sie das bitte auf Hochdeutsch sagen?} هذا طلب عادي وليس فيه إساءة.
+
+تساعدك [نصائح فهم المتحدثين الأصليين](tag:02-10) على التعامل مع اللكنات، ولمعرفة المناطق ابدأ بمقال [الولايات الألمانية الست عشرة](tag:01-04).
+
+quiz: أي جملة مكتوبة بالألمانية الفصحى؟
+- [ ] {Ik maak dat.}
+- [x] {Ich mache das.}
+- [ ] {I mach des.}
+! {Ich mache das} هي الصيغة المعيارية. أما {Ik maak dat} فمن الألمانية الدنيا، و{I mach des} تُسمع في أجزاء من الجنوب.

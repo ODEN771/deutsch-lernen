@@ -1,0 +1,144 @@
+tag: 02-17
+stufe: B1
+slug_de: muelltrennung-in-deutschland-erklaert
+links: b1, vocabulary, reading
+siehe: 01-24, 02-01, 03-15
+vokabeln:
+- der Müll (singular) | rubbish, waste | القمامة
+- die Tonne, -n | large bin; ton | حاوية القمامة؛ طن
+- trennen, trennt, hat getrennt | to separate | يفصل، يفرز
+- die Verpackung, -en | packaging | التغليف، العبوة
+- der Restmüll (singular) | residual waste | النفايات المتبقية
+- das Altpapier (singular) | waste paper | الورق المستعمل
+- wegwerfen, wirft weg, hat weggeworfen | to throw away | يرمي
+=== en
+titel: Why Germans separate their rubbish
+seo: Mülltrennung: how to sort rubbish in Germany
+meta: Which bin for a pizza box, a receipt or a broken glass? How waste sorting works in Germany, why it exists and why bin colours change from town to town.
+alt: Three people sort rubbish into bins while a man rides past on a cargo bike
+---
+Put potato peel in the green bin in Hamburg and you have done it right. Do the same in Stuttgart and you have put it in with the paper. Bin colours in Germany are a local matter, so the first rule of {Mülltrennung} is to read the lid.
+
+## Two cities, two systems
+
+| Waste | Hamburg | Stuttgart |
+| paper ({Altpapier}) | blue | green |
+| organic waste ({Biomüll}) | green | brown |
+| the rest ({Restmüll}) | black | grey |
+
+Stuttgart is gradually bringing in bins with a grey body (as of 2026). There only the lid shows the colour.
+
+Yellow is the most reliable colour. A yellow bin or bag is for packaging made of plastic, metal or mixed materials. Some towns let you put other plastic and metal objects in as well and call it {Wertstofftonne}.
+
+## What goes where
+- **Paper:** newspapers, letters, cardboard boxes, folded flat. A greasy pizza box is not clean paper. Receipts on thermal paper do not belong here either.
+- **Packaging:** yoghurt pots, tins, drinks cartons. Empty is enough, you do not have to wash them. Take off the lid and do not stack pots inside each other.
+- **Organic:** fruit and vegetable scraps, coffee grounds, eggshells. No plastic bags, and check locally before you use "compostable" ones.
+- **Glass:** jars and bottles without a deposit go into public containers for white, brown and green glass. Blue glass goes in with the green.
+- **{Restmüll}:** nappies, cold ash, broken cups, used tissues, receipts.
+
+A broken drinking glass also belongs in the {Restmüll}, because it is a different kind of glass from a jar. Batteries never go in any bin at home. Shops that sell them have collection boxes.
+
+> Glass containers are loud. The permitted times are usually printed on them, and Sundays are normally off limits.
+
+## Why people bother
+Part of the answer is the law. Germany's waste act requires households' paper, glass, plastic, metal and organic waste to be collected separately. Part of it is money: in many towns you pay for {Restmüll} by the size of the bin, so sorting well keeps the bill down.
+
+The rest is material. Old paper becomes new paper, and glass can be melted again and again. Food scraps can turn into biogas and compost, while residual waste is mostly burned.
+
+If you are new in a building, one question settles most problems: {Entschuldigung, in welche Tonne kommt das?}
+
+## The missing category
+Bottles with a deposit do not belong in any of these bins. They go back to the shop, as explained in [how Pfand works](tag:01-24). Rules about bins are often part of the [Hausordnung](tag:03-15), the house rules in your building.
+
+quiz: You have a till receipt on thermal paper. Which answer is right?
+- [ ] {Der Kassenbon kommt ins Altpapier.}
+- [x] {Der Kassenbon kommt in den Restmüll.}
+- [ ] {Der Kassenbon kommt in den Biomüll.}
+! Thermal paper has a special coating, so it goes into the {Restmüll}. {Kommen in} takes the accusative here: {in den Restmüll}.
+=== de
+titel: Mülltrennung: Was kommt in welche Tonne?
+seo: Mülltrennung in Deutschland einfach erklärt
+meta: Papier, Verpackung, Bio, Glas oder Restmüll? Hier liest du, was in welche Tonne kommt und warum die Farben nicht überall gleich sind.
+alt: Drei Menschen sortieren Müll in Tonnen, ein Mann fährt auf einem Lastenrad
+---
+In Hamburg ist die grüne Tonne für Biomüll. In Stuttgart ist die grüne Tonne für Papier. Die Farben sind also nicht überall gleich. Lies deshalb immer zuerst, was auf der Tonne steht.
+
+## Zwei Städte, zwei Systeme
+
+| Müll | Hamburg | Stuttgart |
+| Altpapier | blau | grün |
+| Biomüll | grün | braun |
+| Restmüll | schwarz | grau |
+
+Stuttgart bekommt nach und nach neue Tonnen (Stand 2026). Sie sind grau, und nur der Deckel hat die Farbe aus der Tabelle.
+
+In die gelbe Tonne oder den gelben Sack kommen Verpackungen aus Plastik, Metall und gemischten Materialien.
+
+## Was kommt wohin?
+- **Altpapier:** Zeitungen, Briefe und Kartons. Kassenbons aus Thermopapier gehören nicht dazu.
+- **Verpackungen:** Joghurtbecher, Dosen und Getränkekartons. Sie müssen leer sein, aber du musst sie nicht spülen.
+- **Biomüll:** Reste von Obst und Gemüse, Kaffeesatz und Eierschalen. Plastiktüten gehören nicht hinein.
+- **Glas:** Gläser und Flaschen ohne Pfand kommen in den Glascontainer. Man trennt weißes, braunes und grünes Glas. Blaues Glas kommt zum grünen.
+- **Restmüll:** Windeln, kalte Asche, kaputte Tassen und Kassenbons.
+
+Auch ein kaputtes Trinkglas kommt in den Restmüll. Alte Batterien gibst du im Geschäft ab.
+
+> Glascontainer sind laut. Meistens steht darauf, wann man sie benutzen darf.
+
+## Warum trennt man den Müll?
+Das Gesetz verlangt, dass Papier, Glas, Plastik, Metall und Biomüll getrennt gesammelt werden. Aus altem Papier wird neues Papier, und Glas kann man immer wieder schmelzen. Aus Biomüll können Biogas und Kompost entstehen. Restmüll wird dagegen meistens verbrannt.
+
+Es geht auch um Geld. In vielen Städten bezahlt man für eine große Restmülltonne mehr als für eine kleine.
+
+Bist du neu im Haus? Dann frag deine Nachbarn: Entschuldigung, in welche Tonne kommt das?
+
+Flaschen mit Pfand bringst du zurück ins Geschäft. Wie das geht, liest du im Artikel über [Pfand in Deutschland](tag:01-24). Regeln für den Müll stehen oft auch in der [Hausordnung](tag:03-15).
+
+quiz: Du hast einen Kassenbon aus Thermopapier. Was ist richtig?
+- [ ] Der Kassenbon kommt ins Altpapier.
+- [x] Der Kassenbon kommt in den Restmüll.
+- [ ] Der Kassenbon kommt in den Biomüll.
+! Thermopapier hat eine besondere Schicht. Deshalb gehört es in den Restmüll.
+=== ar
+titel: فرز القمامة في ألمانيا: ماذا تضع في كل حاوية؟
+seo: فرز النفايات في ألمانيا Mülltrennung: دليل مبسط
+meta: أين تضع إيصال المتجر أو الكوب المكسور أو علبة الزبادي؟ دليل مبسط لفرز النفايات في ألمانيا، وأسباب الفرز، ولماذا تختلف ألوان الحاويات.
+alt: ثلاثة أشخاص يفرزون القمامة في حاويات، ورجل يقود دراجة شحن
+---
+قد تنتقل من هامبورغ إلى شتوتغارت فتجد الحاوية الخضراء نفسها، لكن لغرض آخر: في الأولى لبقايا الطعام، وفي الثانية للورق. ألوان الحاويات في ألمانيا شأن محلي، فاقرأ المكتوب عليها قبل أن تعتمد على اللون.
+
+## مدينتان ونظامان
+
+| النوع | هامبورغ | شتوتغارت |
+| الورق {Altpapier} | أزرق | أخضر |
+| النفايات العضوية {Biomüll} | أخضر | بني |
+| ما تبقى {Restmüll} | أسود | رمادي |
+
+وتستبدل شتوتغارت حاوياتها تدريجيًا بأخرى رمادية الجسم (حتى عام 2026)، فلا يظهر اللون إلا على الغطاء.
+
+أما الأصفر فهو الأكثر ثباتًا: الحاوية الصفراء أو الكيس الأصفر للعبوات المصنوعة من البلاستيك أو المعدن أو من مواد مختلطة.
+
+## ما الذي يوضع وأين؟
+- **الورق:** الصحف والرسائل والصناديق المطوية. لا تضع معه الكرتون الملوث بالزيت ولا إيصالات الورق الحراري.
+- **العبوات:** علب الزبادي والمعلبات وكرتون المشروبات. يكفي أن تكون فارغة، ولا يلزم غسلها.
+- **النفايات العضوية:** بقايا الخضار والفاكهة، وتفل القهوة، وقشر البيض، من دون أكياس بلاستيكية.
+- **الزجاج:** البرطمانات والزجاجات التي لا تأمين عليها توضع في حاويات عامة، ويُفصل فيها الأبيض والبني والأخضر. والزجاج الأزرق يوضع مع الأخضر.
+- **{Restmüll}:** الحفاضات والرماد البارد والأكواب المكسورة والإيصالات.
+
+كأس الشرب المكسورة مكانها {Restmüll} أيضًا، لأن زجاجها يختلف عن زجاج البرطمانات. أما البطاريات فلا توضع في أي حاوية منزلية، بل تعيدها إلى المتاجر التي تبيعها.
+
+> حاويات الزجاج مزعجة للجيران، ولذلك تُكتب عليها عادة الأوقات المسموح بها. وتجنب استخدامها يوم الأحد.
+
+## لماذا كل هذا الفرز؟
+أول الأسباب القانون، فهو يوجب جمع الورق والزجاج والبلاستيك والمعدن والنفايات العضوية جمعًا منفصلًا. والثاني المال: في مدن كثيرة يعتمد الرسم على حجم حاوية {Restmüll}، فمن يفرز جيدًا قد تكفيه حاوية أصغر. والثالث المواد نفسها: يعود الورق ورقًا، ويُصهر الزجاج من جديد، وقد تتحول بقايا الطعام إلى غاز حيوي وسماد، بينما يُحرق معظم ما في {Restmüll}.
+
+إذا كنت جديدًا في المبنى فاسأل جارك: {Entschuldigung, in welche Tonne kommt das?} (عذرًا، في أي حاوية يوضع هذا؟)
+
+أما الزجاجات التي دفعت عنها تأمينًا فتعيدها إلى المتجر، كما يشرح مقال [نظام Pfand](tag:01-24). وقواعد القمامة كثيرًا ما تكون جزءًا من [نظام المبنى Hausordnung](tag:03-15).
+
+quiz: معك إيصال من الورق الحراري. ما الجملة الصحيحة؟
+- [ ] {Der Kassenbon kommt ins Altpapier.}
+- [x] {Der Kassenbon kommt in den Restmüll.}
+- [ ] {Der Kassenbon kommt in den Biomüll.}
+! للورق الحراري طبقة خاصة، فلا يوضع مع الورق العادي بل في {Restmüll}. ولاحظ {Akkusativ} بعد {in} للدلالة على الاتجاه: {in den Restmüll}.

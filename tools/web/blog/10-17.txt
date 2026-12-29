@@ -1,0 +1,160 @@
+tag: 10-17
+stufe: B1
+slug_de: statt-trotz-waehrend-mit-genitiv
+links: grammar, b1, exercises
+siehe: 06-28, 08-16, 07-03
+vokabeln:
+- statt / anstatt (+ Genitiv) | instead of | بدلًا من
+- trotz (+ Genitiv) | in spite of | رغم
+- während (+ Genitiv) | during | أثناء، خلال
+- innerhalb (+ Genitiv) | within | خلال، في غضون
+- außerhalb (+ Genitiv) | outside (of) | خارج
+- der Regenschirm, -e | umbrella | مظلة
+- das Gewitter, - | thunderstorm | عاصفة رعدية
+- das Blatt, ¨-er | sheet (of paper); leaf | ورقة
+=== en
+titel: Während, wegen, trotz: genitive prepositions
+seo: German genitive prepositions: statt, trotz, während
+meta: Trotz des Regens or obwohl es regnet? How statt, trotz, während and innerhalb work, how to turn them into clauses, and when the dative steps in.
+alt: A child holds an upturned umbrella in a hilly landscape while sheets of paper fall from the clouds
+---
+{Trotz des Regens bleibt das Kind draußen.} Behind the first three words hides a whole sentence: it is raining, and that should be a reason to go inside. Prepositions with the genitive pack a situation into a small parcel, which is why news and e-mails are full of them.
+
+## Five useful parcels
+
+| Preposition | Question it answers | Example |
+| {während} | when? | {während des Gewitters} |
+| {wegen} | why? | {wegen der Wolken} |
+| {trotz} | against which obstacle? | {trotz des Regens} |
+| {statt} | in place of what? | {statt eines Regenschirms} |
+| {innerhalb} | within which time or place? | {innerhalb einer Woche} |
+
+The opposite of {innerhalb} is {außerhalb}: {außerhalb der Öffnungszeiten}. {Anstatt} means the same as {statt}.
+
+How the genitive itself is formed, and what people say instead of {wegen des Wetters}, is explained in [the genitive article](tag:06-28). Here we look at what you can do with it.
+
+## Unpack the parcel
+Every one of these phrases can become a clause with a verb. In conversation the clause often sounds lighter.
+
+- {Trotz des Regens} becomes {Obwohl es regnet}
+- {Wegen des Regens} becomes {Weil es regnet}
+- {Während des Essens} becomes {Während wir essen}
+
+{Trotz} needs a noun and {obwohl} needs a verb. {Obwohl des Regens} is therefore impossible, and so is {trotz es regnet}. For the third relative in this family, see [obwohl and trotzdem](tag:08-16).
+
+## Während has two jobs
+{Während} can stand before a noun and before a clause. Before a noun it is a preposition. Before a subject and a verb it opens a clause, and the verb goes to the end:
+
+1. {Während des Films klingelte das Telefon.}
+2. {Während wir den Film sahen, klingelte das Telefon.}
+
+As a clause opener it can also show a contrast: {Während Mia den Regen mag, bleibt Jonas lieber zu Hause.} This is not about time. The word means "whereas".
+
+{Statt} has a partner with an infinitive: {Statt nach Hause zu gehen, sammelt sie Blätter.}
+
+## When you see a dative
+Not every dative after {trotz} is a mistake. According to Duden, it is the normal choice when a plural noun stands alone and cannot show the genitive: {trotz Beweisen}. In southern Germany, Austria and Switzerland {trotz dem Regen} is also common. In an exam, {trotz des Regens} is always the safe form.
+
+> Do not forget the noun. Masculine and neuter nouns usually need {-s} or {-es}: {während des Tages, statt des Autos}.
+
+To practise, take three sentences with {weil} from your last text and rewrite them with {wegen}.
+
+quiz: Which word fits? {___ des Regens spielen die Kinder draußen.}
+- [ ] {Obwohl}
+- [x] {Trotz}
+- [ ] {Weil}
+! After the gap comes a noun in the genitive and no verb of its own, so you need a preposition. {Obwohl} and {weil} introduce a clause: {Obwohl es regnet, …}
+=== de
+titel: Statt, trotz, während: Präpositionen mit Genitiv
+seo: Präpositionen mit Genitiv: statt, trotz, während
+meta: Trotz des Regens oder obwohl es regnet? So benutzt du statt, trotz, während und innerhalb richtig und machst aus ihnen einen Nebensatz.
+alt: Ein Kind hält einen umgedrehten Regenschirm, und aus den Wolken fallen viele Blätter Papier
+---
+Trotz des Regens bleibt das Kind draußen. In den Wörtern „trotz des Regens“ steckt ein ganzer Satz: Es regnet, aber das ist kein Problem. In Nachrichten und in E-Mails findest du solche Ausdrücke oft.
+
+## Fünf nützliche Präpositionen
+
+| Präposition | Frage | Beispiel |
+| während | Wann? | während des Gewitters |
+| wegen | Warum? | wegen der Wolken |
+| trotz | Gegen welches Hindernis? | trotz des Regens |
+| statt | Was nicht? | statt eines Regenschirms |
+| innerhalb | In welcher Zeit? An welchem Ort? | innerhalb einer Woche |
+
+Das Gegenteil von „innerhalb“ ist „außerhalb“: außerhalb der Öffnungszeiten. Die Formen des Genitivs findest du [hier erklärt](tag:06-28).
+
+## Mach einen Nebensatz daraus
+- Trotz des Regens … Obwohl es regnet, …
+- Wegen des Regens … Weil es regnet, …
+- Während des Essens … Während wir essen, …
+
+Nach „trotz“ steht ein Nomen. Nach „obwohl“ steht ein Satz mit Verb. Mehr dazu liest du im Text über [obwohl und trotzdem](tag:08-16).
+
+## „Während“ kann beides
+1. Während des Films klingelte das Telefon.
+2. Während wir den Film sahen, klingelte das Telefon.
+
+Im ersten Satz ist „während“ eine Präposition. Im zweiten Satz beginnt damit ein Nebensatz, und das Verb steht am Ende.
+
+„Während“ kann auch einen Gegensatz zeigen: Während Mia den Regen mag, bleibt Jonas lieber zu Hause.
+
+Bei „statt“ gibt es eine Form mit „zu“: Statt nach Hause zu gehen, sammelt sie Blätter.
+
+## Und der Dativ?
+Manchmal steht nach „trotz“ der Dativ. Im Plural ohne Artikel ist das normal, denn dort sieht man den Genitiv nicht: trotz Beweisen. In Süddeutschland, Österreich und der Schweiz hört man auch „trotz dem Regen“. In einer Prüfung bist du mit „trotz des Regens“ sicher.
+
+> Denk an die Endung am Nomen. Maskuline und neutrale Nomen brauchen meistens -s oder -es: während des Tages, statt des Autos.
+
+quiz: Welches Wort passt? ___ des Regens spielen die Kinder draußen.
+- [ ] Obwohl
+- [x] Trotz
+- [ ] Weil
+! Nach der Lücke steht ein Nomen im Genitiv. Deshalb brauchst du eine Präposition. „Obwohl“ und „weil“ beginnen einen Nebensatz.
+=== ar
+titel: حروف الجر مع Genitiv: statt وtrotz وwährend
+seo: حروف الجر مع Genitiv: شرح statt وtrotz وwährend
+meta: هل تقول trotz des Regens أم obwohl es regnet؟ شرح لحروف الجر التي تأخذ حالة Genitiv، وكيف تحوّلها إلى جملة كاملة، ومتى يظهر Dativ مكانها.
+alt: طفل يحمل مظلة مقلوبة بين التلال وأوراق بيضاء تتساقط من الغيوم
+---
+قل «رغم المطر» ثم قل «مع أن السماء تمطر». المعنى واحد، لكن الأولى اسم مجرور والثانية جملة فيها فعل. وهذا هو تمامًا الفرق بين {trotz des Regens} و{obwohl es regnet}، فأنت تعرف الفكرة من لغتك.
+
+## خمسة حروف نافعة
+
+| الحرف | المعنى | مثال |
+| {während} | أثناء | {während des Gewitters} |
+| {wegen} | بسبب | {wegen der Wolken} |
+| {trotz} | رغم | {trotz des Regens} |
+| {statt} | بدلًا من | {statt eines Regenschirms} |
+| {innerhalb} | خلال، داخل | {innerhalb einer Woche} |
+
+عكس {innerhalb} هو {außerhalb}: {außerhalb der Öffnungszeiten} أي خارج أوقات الدوام. ويشبه {Genitiv} هنا المضاف إليه في العربية: «أثناءَ العاصفةِ». أما طريقة صياغته فتجدها في مقال [حالة Genitiv](tag:06-28).
+
+## من الاسم إلى الجملة
+يمكنك أن تفكّ كل عبارة إلى جملة، وكثيرًا ما يكون ذلك أخف في الحديث:
+
+- {Trotz des Regens} تصبح {Obwohl es regnet}
+- {Wegen des Regens} تصبح {Weil es regnet}
+- {Während des Essens} تصبح {Während wir essen}
+
+بعد {trotz} يأتي اسم، وبعد {obwohl} تأتي جملة. لذلك لا يصح أن تقول {trotz es regnet}. ولمعرفة موقع {trotzdem} بينهما اقرأ [obwohl أم trotzdem](tag:08-16).
+
+## الكلمة ذات الوظيفتين
+تأتي {während} قبل اسم، وتأتي أيضًا قبل جملة كاملة:
+
+1. {Während des Films klingelte das Telefon.} رنّ الهاتف أثناء الفيلم.
+2. {Während wir den Film sahen, klingelte das Telefon.} رنّ الهاتف بينما كنا نشاهد الفيلم.
+
+في الجملة الثانية ينتقل الفعل {sahen} إلى نهاية الجملة الفرعية. وقد تدل {während} على المقابلة لا على الزمن، تمامًا مثل «بينما» في العربية: {Während Mia den Regen mag, bleibt Jonas lieber zu Hause.} تحب ميا المطر، بينما يفضّل يوناس البقاء في البيت.
+
+ومع {statt} يمكن استعمال المصدر: {Statt nach Hause zu gehen, sammelt sie Blätter.} بدلًا من أن تعود إلى البيت تجمع الأوراق.
+
+## متى ترى {Dativ}؟
+يذكر قاموس Duden أن {Dativ} هو المعتاد بعد {trotz} إذا جاء الجمع وحده ولم يظهر عليه {Genitiv}، مثل {trotz Beweisen} أي «رغم وجود أدلة». وفي جنوب ألمانيا والنمسا وسويسرا يشيع أيضًا {trotz dem Regen}. أما في الامتحان فاختر {trotz des Regens} وأنت مطمئن.
+
+> لا تنسَ نهاية الاسم نفسه: المذكر والمحايد يأخذان غالبًا {-s} أو {-es}، مثل {während des Tages} و{statt des Autos}.
+
+quiz: أي كلمة تناسب الفراغ؟ {___ des Regens spielen die Kinder draußen.}
+- [ ] {Obwohl}
+- [x] {Trotz}
+- [ ] {Weil}
+! بعد الفراغ اسم في حالة {Genitiv}، فالمطلوب حرف جر. أما {obwohl} و{weil} فتأتي بعدهما جملة فيها فعل.

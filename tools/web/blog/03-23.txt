@@ -1,0 +1,150 @@
+tag: 03-23
+stufe: A2
+slug_de: verben-mit-dativ
+links: grammar, a2, exercises
+siehe: 01-23, 01-31, 01-09
+vokabeln:
+- helfen, hilft, hat geholfen | to help | يساعد
+- danken, dankt, hat gedankt | to thank | يشكر
+- gefallen, gefällt, hat gefallen | to please, be liked | يُعجب
+- gehören, gehört, hat gehört | to belong to | يخصّ، هو مِلك لـ
+- schmecken, schmeckt, hat geschmeckt | to taste good | يطيب مذاقه لـ
+- antworten, antwortet, hat geantwortet | to answer | يجيب
+- fehlen, fehlt, hat gefehlt | to be missing, be missed | ينقص، يُفتقد
+- die Geldbörse, -n | wallet, purse | المحفظة
+=== en
+titel: Verbs that take the dative: helfen, danken, gefallen
+seo: German dative verbs: list, examples and a memory trick
+meta: Ich helfe dir, das gefällt mir: learn the most useful German verbs with the dative in three small groups, with examples and the mistakes to avoid.
+alt: A woman gives an older man his lost wallet in a park
+---
+A wallet lies on a park bench. A woman picks it up, runs after an older man and asks: {Gehört die Geldbörse Ihnen?} He is relieved: {Ja, sie gehört mir. Ich danke Ihnen!} Both verbs, {gehören} and {danken}, need the dative.
+
+With most German verbs a single object stands in the accusative. The verbs below are the exception, and there is no reliable rule that predicts all of them. Learn them in groups.
+
+## Group 1: you do something for or towards a person
+
+| Verb | Example |
+| {helfen} | {Kannst du mir helfen?} |
+| {danken} | {Ich danke der Frau.} |
+| {antworten} | {Er antwortet dem Lehrer.} |
+| {gratulieren} | {Wir gratulieren dir!} |
+| {zuhören} | {Hör mir bitte zu.} |
+
+English hides the difference: "I see him" and "I help him" look the same. German says {Ich sehe ihn}, but {Ich helfe ihm}.
+
+## Group 2: the thing is the subject
+Here the sentence is turned round compared with English. The thing does the action, and the person feels it.
+
+- {Der Film gefällt mir.} I like the film. (The film pleases me.)
+- {Die Suppe schmeckt meinem Vater.} My father likes the soup.
+- {Du fehlst mir.} I miss you. (You are missing to me.)
+- {Die Bücher gehören der Schule.} The books belong to the school.
+
+The verb agrees with the thing, not with the person: {Der Schuh gefällt mir}, but {Die Schuhe gefallen mir}. Two more verbs from this family, {passen} and {stehen}, appear in our article on [shopping for clothes](tag:01-31).
+
+## Group 3: person or thing?
+{Glauben} takes the dative for the person and the accusative for the thing: {Ich glaube dir.} I believe you. {Ich glaube das nicht.} I don't believe that.
+
+{Antworten} takes the dative only for the person. For the question you need {auf}: {Ich antworte dir morgen. Ich antworte auf deine Frage.}
+
+> Store each verb with {mir}: {hilf mir, das gefällt mir, das gehört mir, das schmeckt mir}. If you remember the sound, you remember the case.
+
+## The pronouns you need
+{mir, dir, ihm, ihr, ihm, uns, euch, ihnen} and, for the polite form, {Ihnen}. With nouns, use {dem} for masculine and neuter, {der} for feminine and {den} plus -n for the plural. If you want to see the dative and the accusative side by side, read [Akkusativ or Dativ](tag:01-23). You will find practice by level under [German exercises](page:exercises).
+
+quiz: Complete the sentence: {Die Geldbörse gehört ___ Mann.}
+- [ ] {der}
+- [ ] {den}
+- [x] {dem}
+! {Gehören} takes the dative, and {der Mann} becomes {dem Mann}. The subject is {die Geldbörse}.
+=== de
+titel: Verben mit Dativ: helfen, danken, gefallen
+seo: Verben mit Dativ: Liste, Beispiele und Übung
+meta: Ich helfe dir, das gefällt mir: Lerne wichtige Verben mit Dativ in drei Gruppen, mit einfachen Beispielen und einem Trick zum Merken.
+alt: Eine Frau gibt einem älteren Mann im Park seine verlorene Geldbörse
+---
+Im Park liegt eine Geldbörse. Eine Frau findet sie und fragt einen Mann: „Gehört die Geldbörse Ihnen?“ Der Mann freut sich: „Ja, sie gehört mir. Ich danke Ihnen!“
+
+Die meisten Verben haben ein Objekt im Akkusativ. „Gehören“ und „danken“ brauchen aber den Dativ. Diese Verben musst du lernen.
+
+## Gruppe 1: Du machst etwas für eine Person
+
+| Verb | Beispiel |
+| helfen | Kannst du mir helfen? |
+| danken | Ich danke der Frau. |
+| antworten | Er antwortet dem Lehrer. |
+| gratulieren | Wir gratulieren dir! |
+| zuhören | Hör mir bitte zu. |
+
+Vergleiche: Ich sehe ihn. Ich helfe ihm.
+
+## Gruppe 2: Die Sache ist das Subjekt
+- Der Film gefällt mir.
+- Die Suppe schmeckt meinem Vater.
+- Die Bücher gehören der Schule.
+- Du fehlst mir.
+
+Das Verb passt zur Sache: Der Schuh gefällt mir. Die Schuhe gefallen mir.
+
+## Gruppe 3: Person oder Sache?
+Bei „glauben“ steht die Person im Dativ: Ich glaube dir. Die Sache steht im Akkusativ: Ich glaube das nicht.
+
+Bei „antworten“ steht nur die Person im Dativ: Ich antworte dir. Für die Frage brauchst du „auf“: Ich antworte auf deine Frage.
+
+> Lern jedes Verb mit „mir“: Das gefällt mir. Das gehört mir. Das schmeckt mir.
+
+## Die Pronomen im Dativ
+Sie heißen: mir, dir, ihm, ihr, ihm, uns, euch, ihnen. Die höfliche Form ist „Ihnen“. Den Unterschied zum Akkusativ erklärt der Artikel [Akkusativ oder Dativ](tag:01-23).
+
+quiz: Ergänze: Die Geldbörse gehört ___ Mann.
+- [ ] der
+- [ ] den
+- [x] dem
+! „Gehören“ braucht den Dativ. Aus „der Mann“ wird „dem Mann“.
+=== ar
+titel: أفعال ألمانية تأخذ Dativ: helfen و danken و gefallen
+seo: الأفعال مع Dativ في الألمانية: قائمة وأمثلة واضحة
+meta: لماذا نقول ich helfe dir وليس ich helfe dich؟ أهم الأفعال الألمانية التي تأخذ Dativ في ثلاث مجموعات، مع أمثلة ومقارنة مفيدة بالعربية.
+alt: امرأة تعيد إلى رجل مسن محفظته الضائعة في حديقة
+---
+وجدت امرأة محفظة في الحديقة فسألت رجلًا مسنًا: {Gehört die Geldbörse Ihnen?} فأجاب مرتاحًا: {Ja, sie gehört mir. Ich danke Ihnen!} في هذا الحوار القصير فعلان، {gehören} و{danken}، وكلاهما يحتاج إلى {Dativ}.
+
+الأصل أن يأخذ الفعل ذو المفعول الواحد {Akkusativ}. أما الأفعال التالية فتخرج عن ذلك، ولا توجد قاعدة تتنبأ بها كلها، لذلك من الأسهل حفظها في مجموعات.
+
+## المجموعة الأولى: فعل موجَّه إلى شخص
+
+| الفعل | المعنى | مثال |
+| {helfen} | يساعد | {Kannst du mir helfen?} |
+| {danken} | يشكر | {Ich danke der Frau.} |
+| {antworten} | يجيب | {Er antwortet dem Lehrer.} |
+| {gratulieren} | يهنئ | {Wir gratulieren dir!} |
+| {zuhören} | يستمع إلى | {Hör mir bitte zu.} |
+
+في العربية نقول «أراه» و«أساعده» بالضمير نفسه، أما الألمانية فتفرّق: {Ich sehe ihn}، لكن {Ich helfe ihm}. من هنا يأتي الخطأ الشائع {Ich helfe dich}، والصحيح {Ich helfe dir}.
+
+## المجموعة الثانية: الشيء هو الفاعل
+هنا تساعدك العربية كثيرًا، فالفعل {gefallen} يعمل مثل «أعجب» تمامًا: الشيء فاعل والشخص متأثر به.
+
+- {Der Film gefällt mir.} يعجبني الفيلم.
+- {Die Suppe schmeckt meinem Vater.} يطيب الحساء لأبي.
+- {Die Bücher gehören der Schule.} الكتب ملك للمدرسة.
+- {Du fehlst mir.} أشتاق إليك (حرفيًا: أنت تنقصني).
+
+والفعل يتبع الشيء لا الشخص: {Der Schuh gefällt mir}، لكن {Die Schuhe gefallen mir}. ومن هذه العائلة أيضًا {passen} و{stehen}، وتجدهما في مقال [شراء الملابس](tag:01-31).
+
+## المجموعة الثالثة: شخص أم شيء؟
+مع {glauben} يكون الشخص في {Dativ} والشيء في {Akkusativ}: {Ich glaube dir.} أصدقك. {Ich glaube das nicht.} لا أصدق ذلك.
+
+ومع {antworten} تقول {Ich antworte dir}، لكن الإجابة عن سؤال تحتاج إلى {auf}: {Ich antworte auf deine Frage.}
+
+> احفظ كل فعل مع {mir}: {Das gefällt mir. Das gehört mir. Das schmeckt mir.} عندما يعتاد سمعك العبارة، لن تفكر في الحالة.
+
+## الضمائر في {Dativ}
+هي {mir, dir, ihm, ihr, ihm, uns, euch, ihnen}، وصيغة الاحترام {Ihnen}. ولرؤية الحالتين جنبًا إلى جنب اقرأ [الفرق بين Akkusativ و Dativ](tag:01-23)، ثم تدرّب مع [تمارين الألمانية](page:exercises).
+
+quiz: أكمل الجملة: {Die Geldbörse gehört ___ Mann.}
+- [ ] {der}
+- [ ] {den}
+- [x] {dem}
+! الفعل {gehören} يأخذ {Dativ}، فتصبح {der Mann} في هذه الحالة {dem Mann}. والفاعل هنا هو {die Geldbörse}.

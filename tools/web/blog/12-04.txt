@@ -1,0 +1,139 @@
+tag: 12-04
+stufe: B1
+slug_de: barbaratag-barbarazweige-schneiden
+links: b1, vocabulary, reading
+siehe: 03-28, 11-30, 12-06
+vokabeln:
+- der Zweig, -e | branch, twig | غصن
+- blühen, blüht, hat geblüht | to bloom | يُزهر
+- die Blüte, -n | blossom | زهرة (على الشجر)
+- die Knospe, -n | bud | برعم
+- der Kirschbaum, ¨-e | cherry tree | شجرة كرز
+- die Vase, -n | vase | مزهرية
+- der Frost, ¨-e | frost | صقيع
+- der Brauch, ¨-e | custom | عادة، تقليد
+=== en
+titel: Barbaratag: cherry branches that bloom at Christmas
+seo: Barbaratag on 4 December: how Barbara branches bloom
+meta: Cut a cherry branch on 4 December and it may bloom at Christmas. How the German Barbara custom works, the legend behind it and the words you need.
+alt: A woman with a red scarf stands under a tree that shows blossom, green leaves, autumn leaves and snow side by side
+---
+On 4 December a cherry tree looks as if nothing will ever happen to it again. Cut a branch, put it in water in a warm room, and about three weeks later there may be white flowers on your table. The branch is called {der Barbarazweig}, and the day is {der Barbaratag}.
+
+## How to do it
+1. Choose a branch with buds. Cherry is the classic, but apple, plum, hazel and forsythia work too.
+2. Lay it in lukewarm water overnight.
+3. Cut the end at an angle with a sharp knife, so that it can take up more water.
+4. Put it in a vase in a bright place, not next to the radiator.
+5. Change the water every three or four days.
+
+The branch needs to have felt some frost first. If the autumn was mild, the nature organisation NABU suggests one or two days in the freezer.
+
+> Use your own garden or ask the owner: {Darf ich mir einen Zweig abschneiden?} Do not take branches from the wild.
+
+## Who was Barbara?
+Little about her is certain. According to the legend, she lived around the year 300 in Asia Minor. Her father locked her in a tower, and she became a Christian against his will. On the way to prison her dress caught on a cherry twig. She gave it water, and it bloomed on the day she died.
+
+Another legend says that a rock opened to hide her. That is one reason why miners took her as their patron saint, {die Schutzpatronin der Bergleute}. Some old mining towns still hold processions on her day.
+
+## A name on every branch
+The custom had a playful side as well. Young women gave each branch the name of a man they liked. The one whose branch bloomed first was the one they would marry, or so people said. Today most people simply enjoy the flowers, and blossoms on time are said to bring luck for the coming year.
+
+Not everyone in Germany knows the custom, and 4 December is a normal working day. For some it is a religious tradition, for others a small experiment with nature.
+
+## Talking about it
+
+| German | English |
+| {Die Knospen gehen auf.} | The buds are opening. |
+| {Der Zweig blüht schon.} | The branch is already in bloom. |
+| {Der Zweig ist vertrocknet.} | The branch has dried up. |
+
+{Hoffentlich blüht er bis Weihnachten!} is a sentence you can use for three weeks. If you want more words for what grows outside, see [plants and the garden](tag:03-28). Another December custom that counts the days is the [Adventskranz](tag:11-30).
+
+quiz: Complete the sentence: {Ich stelle den Zweig in ___ Vase.}
+- [x] {die}
+- [ ] {der}
+- [ ] {den}
+! {Stellen} is a movement to a place, so {in} takes the accusative: {in die Vase}. Later the branch is standing there: {Er steht in der Vase.}
+=== de
+titel: Barbaratag: Zweige, die an Weihnachten blühen
+seo: Barbarazweige schneiden: Brauch am 4. Dezember
+meta: Am 4. Dezember schneidet man Barbarazweige, damit sie an Weihnachten blühen. So geht es, und das erzählt die Legende über die heilige Barbara.
+alt: Eine Frau mit rotem Schal steht unter einem Baum, der alle vier Jahreszeiten zeigt
+---
+Am 4. Dezember sieht ein Kirschbaum ganz kahl aus. Trotzdem kannst du einen Zweig abschneiden und ins Warme holen. Mit etwas Glück blüht er nach ungefähr drei Wochen, also pünktlich zu Weihnachten. Diese Zweige heißen Barbarazweige.
+
+## So funktioniert es
+1. Nimm einen Zweig mit Knospen. Gut sind Kirsche, Apfel, Pflaume, Hasel oder Forsythie.
+2. Leg ihn über Nacht in lauwarmes Wasser.
+3. Schneide das Ende mit einem scharfen Messer schräg an.
+4. Stell den Zweig in eine Vase. Er braucht viel Licht, soll aber nicht direkt neben der Heizung stehen.
+5. Wechsle alle drei bis vier Tage das Wasser.
+
+Die Zweige brauchen vorher etwas Frost. War es noch nicht kalt genug? Dann kann der Zweig für ein bis zwei Tage in den Gefrierschrank.
+
+> Schneide nur Zweige im eigenen Garten ab oder frag: „Darf ich mir einen Zweig abschneiden?“
+
+## Wer war Barbara?
+Man weiß nur wenig Sicheres über sie. Die Legende erzählt, dass sie um das Jahr 300 in Kleinasien lebte. Ihr Vater sperrte sie in einen Turm, und sie wurde gegen seinen Willen Christin. Auf dem Weg ins Gefängnis blieb ihr Kleid an einem Kirschzweig hängen. Sie gab dem Zweig Wasser, und er blühte an dem Tag, an dem sie starb.
+
+Barbara ist auch die Schutzpatronin der Bergleute. In manchen alten Bergbaustädten gibt es an diesem Tag noch Umzüge.
+
+## Ein Spiel mit Namen
+Früher gaben junge Frauen den Zweigen Namen von Männern. Welcher Zweig blühte zuerst? Diesen Mann sollte die Frau heiraten. Heute freuen sich die meisten einfach über die Blüten. Man sagt, dass sie Glück für das nächste Jahr bringen.
+
+Nicht alle Menschen in Deutschland kennen den Brauch. Der 4. Dezember ist auch kein Feiertag.
+
+## Nützliche Sätze
+- Die Knospen gehen auf.
+- Der Zweig blüht schon.
+- Hoffentlich blüht er bis Weihnachten!
+
+Mehr Wörter findest du im Text über [Pflanzen und Garten](tag:03-28). Ein anderer Brauch in dieser Zeit ist der [Adventskranz](tag:11-30).
+
+quiz: Ergänze: Ich stelle den Zweig in ___ Vase.
+- [x] die
+- [ ] der
+- [ ] den
+! Wohin stelle ich den Zweig? In die Vase (Akkusativ). Wo steht er dann? In der Vase (Dativ).
+=== ar
+titel: يوم القديسة بربارة في ألمانيا: أغصان تزهر في عيد الميلاد
+seo: Barbaratag في 4 ديسمبر: أغصان الكرز وعيد البربارة
+meta: في 4 ديسمبر يقطع بعض الناس في ألمانيا غصن كرز ليزهر في عيد الميلاد. تعرّف إلى الطريقة والقصة، وإلى صلتها بعيد البربارة في بلاد الشام.
+alt: امرأة بوشاح أحمر تقف تحت شجرة تظهر عليها الفصول الأربعة، من الزهر إلى الثلج
+---
+عيد البربارة معروف لكثيرين في لبنان وسوريا وفلسطين والأردن: قمح مسلوق بالسكر واليانسون والزبيب، وأطفال متنكرون يطوفون على البيوت. وللقديسة بربارة يوم في ألمانيا أيضًا، هو {der Barbaratag} في 4 ديسمبر، لكن رمزه هناك غصن كرز في مزهرية.
+
+## كيف يزهر الغصن في الشتاء؟
+1. اختر غصنًا عليه براعم. الكرز هو المعتاد، ويصلح التفاح والبرقوق والبندق أيضًا.
+2. ضعه ليلة كاملة في ماء فاتر.
+3. اقطع طرفه قطعًا مائلًا بسكين حاد ليمتص ماءً أكثر.
+4. ضعه في مزهرية في مكان مضيء بعيد عن المدفأة.
+5. غيّر الماء كل ثلاثة أو أربعة أيام.
+
+بعد نحو ثلاثة أسابيع قد تتفتح الأزهار، أي في أيام عيد الميلاد. ويحتاج الغصن قبل ذلك إلى شيء من الصقيع. فإن كان الخريف دافئًا، تنصح جمعية حماية الطبيعة NABU بوضعه يومًا أو يومين في المجمّد.
+
+> لا تقطع إلا من حديقتك، أو استأذن صاحب الشجرة: {Darf ich mir einen Zweig abschneiden?} هل تسمح لي أن أقطع غصنًا؟
+
+## ماذا تروي القصة؟
+المؤكد عن بربارة قليل. تروي الحكاية أنها عاشت نحو عام 300 في آسيا الصغرى، وأن أباها حبسها في برج، وأنها اعتنقت المسيحية رغمًا عنه. وفي طريقها إلى السجن علق ثوبها بغصن كرز، فسقته ماءً، فأزهر يوم موتها. وفي المشرق رواية أخرى تقول إنها اختبأت في حقل قمح، ومن هنا طبق القمح.
+
+وتقول رواية ثالثة إن صخرة انشقت لتخفيها، ولهذا يعدّها عمال المناجم شفيعتهم: {die Schutzpatronin der Bergleute}. وما زالت بعض مدن المناجم القديمة تقيم مواكب في يومها.
+
+## اسم على كل غصن
+كانت الشابات قديمًا يسمّين كل غصن باسم رجل، ومن أزهر غصنه أولًا فهو الزوج المنتظر، كما كان يقال. أما اليوم فيستمتع معظم من يحافظون على هذه العادة بالزهر نفسه، ويُقال إنه يجلب الحظ في السنة الجديدة. ولا يعرف الجميع في ألمانيا هذه العادة، و4 ديسمبر يوم عمل عادي.
+
+## جمل عن الغصن
+
+| بالألمانية | المعنى |
+| {Die Knospen gehen auf.} | البراعم تتفتح. |
+| {Der Zweig blüht schon.} | الغصن مزهر الآن. |
+| {Hoffentlich blüht er bis Weihnachten!} | أرجو أن يزهر قبل عيد الميلاد! |
+
+وستجد كلمات أخرى في مقال [النباتات والحديقة](tag:03-28). ومن عادات هذه الأسابيع أيضًا [إكليل Adventskranz](tag:11-30).
+
+quiz: أكمل الجملة: {Ich stelle den Zweig in ___ Vase.}
+- [x] {die}
+- [ ] {der}
+- [ ] {den}
+! الفعل {stellen} يدل على حركة نحو مكان، فيأتي بعد {in} الـ{Akkusativ}: {in die Vase}. وبعد أن يستقر الغصن نقول: {Er steht in der Vase.}

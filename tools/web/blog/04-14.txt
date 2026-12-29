@@ -1,0 +1,148 @@
+tag: 04-14
+stufe: B1
+slug_de: fuehrerschein-in-deutschland-machen
+links: b1, vocabulary, reading, listening
+siehe: 02-12, 01-25, 01-10
+vokabeln:
+- der Führerschein, -e | driving licence | رخصة قيادة
+- die Fahrschule, -n | driving school | مدرسة تعليم القيادة
+- der Fahrlehrer, - / die Fahrlehrerin, -nen | driving instructor | مدرب / مدربة قيادة
+- die Theorieprüfung, -en | theory test | الامتحان النظري
+- die praktische Prüfung, -en | practical test | الامتحان العملي
+- umschreiben, schreibt um, hat umgeschrieben | to exchange (a licence) | يستبدل (الرخصة)
+- der Sehtest, -s | eye test | فحص النظر
+- die Vorfahrt (singular) | right of way | أولوية المرور
+=== en
+titel: Getting a driving licence in Germany
+seo: German driving licence: rules, tests and languages
+meta: How long a foreign licence is valid in Germany, what a new one requires, which languages the theory test offers and what the 2027 reform changes.
+alt: A young woman drives a learner car with the driving instructor beside her
+---
+First question: do you already have a licence, and where was it issued? The answer decides whether you can simply drive on, have a deadline of six months or start at a driving school. All rules here are as of December 2026.
+
+## You already have a licence
+
+| Issued in | After you move to Germany |
+| EU, Iceland, Liechtenstein, Norway | A valid car licence generally stays valid. |
+| another country | You may drive for six more months. Then you need a German licence. |
+
+The six months start when you take up residence in Germany. The office can extend the period, by up to six months, only if you can show that you will live here no longer than twelve months in total.
+
+To exchange the licence, you apply at the {Fahrerlaubnisbehörde}, often called {Führerscheinstelle}. For some countries, such as Switzerland, Japan or the United Kingdom, a car licence can be exchanged without a test. For countries that are not on the official list you take the theory and the practical test, but the full training at a driving school is not compulsory. An eye test and a first-aid course are normally needed here too. Learner's permits do not count. Ask your office early which papers and translations it wants.
+
+## You start from zero
+For a car licence, class B, you must be 18, or 17 if you first drive with a registered adult beside you. You need:
+
+1. {der Sehtest}, an eye test
+2. {der Erste-Hilfe-Kurs}, at least nine lessons of 45 minutes
+3. an application at the office and a contract with a {Fahrschule}
+4. {die Theorieprüfung}, with 30 questions for a first car licence
+5. {die praktische Prüfung}, within twelve months of the theory test
+
+The transport ministry puts the average cost at about 3,400 euros. Prices differ a lot, so compare schools.
+
+## Theory test in Arabic, English or Turkish
+You can take the theory test in German or in one of the foreign languages listed in the regulation. English, French, Turkish, Russian and Standard Arabic are among them. Kurmanji and Ukrainian are added from 1 April 2027, which makes fourteen. During lessons and on the road you will still need German: {Biegen Sie an der Ampel links ab. Achten Sie auf die Vorfahrt!}
+
+## What is planned for 2027
+{Bundestag} and {Bundesrat} approved a reform in late 2026. Most of it is due to apply from 1 July 2027: theory lessons no longer have to take place in the classroom, the list of questions gets shorter, and the fixed number of twelve special drives disappears. Drives on country roads, on the motorway and in the dark stay compulsory, but the instructor decides how many you need. Learners may also be able to practise with a private companion, where their state takes part in the trial. Some details were still open in December 2026. Until the new rules apply, the old ones count.
+
+> Do not wait until month five. Appointments, translations and tests take time, and after the deadline your old licence no longer lets you drive in Germany.
+
+This is language help and general information, not legal advice. Your local office has the final word. You will also need your [registration of address](tag:02-12), and for the road itself our phrases for [directions](tag:01-25) are useful.
+
+quiz: Your instructor says: {Biegen Sie an der nächsten Kreuzung rechts ab.} What should you do?
+- [ ] {anhalten}
+- [ ] {geradeaus fahren}
+- [x] {nach rechts fahren}
+! {Abbiegen} is a separable verb and means to turn into another street. {Rechts} is right, and {geradeaus} would be straight on.
+=== de
+titel: Der Führerschein in Deutschland: umschreiben oder neu machen?
+seo: Führerschein in Deutschland: Regeln und Prüfungen
+meta: Wie lange gilt ein ausländischer Führerschein? Was brauchst du für die Klasse B, und was soll sich 2027 ändern? Einfach erklärt.
+alt: Eine junge Frau fährt ein Fahrschulauto, neben ihr sitzt der Fahrlehrer
+---
+Hast du schon einen Führerschein? Dann ist wichtig, aus welchem Land er kommt. Alle Regeln in diesem Text haben den Stand Dezember 2026.
+
+## Du hast schon einen Führerschein
+
+| Aus welchem Land? | Nach dem Umzug nach Deutschland |
+| EU, Island, Liechtenstein, Norwegen | Ein gültiger Autoführerschein gilt in der Regel weiter. |
+| anderes Land | Du darfst noch sechs Monate fahren. Danach brauchst du eine deutsche Fahrerlaubnis. |
+
+Die sechs Monate zählen ab dem Tag, an dem du deinen Wohnsitz in Deutschland hast. Für die Umschreibung stellst du einen Antrag bei der Fahrerlaubnisbehörde. Viele sagen auch „Führerscheinstelle“. Bei einigen Ländern, zum Beispiel der Schweiz oder Japan, brauchst du für das Auto keine Prüfung. Steht dein Land nicht auf der offiziellen Liste, musst du die Theorieprüfung und die praktische Prüfung machen. Eine komplette Ausbildung ist dann aber nicht vorgeschrieben. Den Sehtest und den Erste-Hilfe-Kurs brauchst du normalerweise trotzdem.
+
+## Du fängst neu an
+Für die Klasse B musst du 18 sein. Beim Begleiteten Fahren geht es schon ab 17. Du brauchst:
+
+1. einen Sehtest
+2. einen Erste-Hilfe-Kurs
+3. einen Antrag bei der Behörde und eine Fahrschule
+4. die Theorieprüfung
+5. die praktische Prüfung
+
+Im Durchschnitt kostet das nach Angaben des Verkehrsministeriums rund 3.400 Euro. Vergleiche deshalb mehrere Fahrschulen.
+
+## Die Theorieprüfung in anderen Sprachen
+Du kannst die Theorieprüfung auf Deutsch machen oder zum Beispiel auf Englisch, Türkisch, Russisch oder Hocharabisch. Ab dem 1. April 2027 kommen Kurmandschi und Ukrainisch dazu. Dann sind es vierzehn Fremdsprachen.
+
+## Was 2027 neu werden soll
+Bundestag und Bundesrat haben Ende 2026 einer Reform zugestimmt. Die meisten Regeln sollen ab dem 1. Juli 2027 gelten. Der Theorieunterricht muss dann nicht mehr im Unterrichtsraum stattfinden. Es gibt weniger Prüfungsfragen zum Lernen, und die feste Zahl von zwölf Sonderfahrten fällt weg. Fahrten auf der Landstraße, auf der Autobahn und im Dunkeln bleiben Pflicht. Wie viele du brauchst, entscheidet die Fahrschule. Im Dezember 2026 waren einige Details noch offen. Bis zum Start gelten die alten Regeln.
+
+> Kümmere dich früh um die Umschreibung. Termine, Übersetzungen und Prüfungen brauchen Zeit.
+
+Dieser Text ist keine Rechtsberatung. Frag im Zweifel deine Behörde. Vorher brauchst du auch die [Anmeldung](tag:02-12).
+
+quiz: Dein Fahrlehrer sagt: „Biegen Sie an der nächsten Kreuzung rechts ab.“ Was sollst du tun?
+- [ ] anhalten
+- [ ] geradeaus fahren
+- [x] nach rechts fahren
+! „Abbiegen“ ist ein trennbares Verb. Es bedeutet: in eine andere Straße fahren.
+=== ar
+titel: رخصة القيادة في ألمانيا: استبدال الرخصة أم البدء من الصفر؟
+seo: رخصة القيادة في ألمانيا: الشروط والامتحان بالعربية
+meta: كم تصلح رخصتك الأجنبية في ألمانيا؟ وما خطوات الحصول على رخصة جديدة؟ وهل الامتحان النظري متاح بالعربية؟ مع التغييرات المنتظرة في 2027.
+alt: شابة تقود سيارة تعليم ومدرب القيادة يجلس إلى جانبها
+---
+إذا كانت رخصتك صادرة من بلد عربي، فلديك مهلة ستة أشهر من بدء إقامتك في ألمانيا. بعدها لا يحق لك القيادة بها، وتحتاج إلى رخصة ألمانية. كل ما يلي بحسب الوضع في ديسمبر 2026.
+
+## لديك رخصة بالفعل
+
+| بلد الإصدار | بعد انتقالك إلى ألمانيا |
+| الاتحاد الأوروبي وآيسلندا وليختنشتاين والنرويج | تبقى رخصة السيارة السارية صالحة في العادة |
+| أي بلد آخر | تقود بها ستة أشهر، ثم تحتاج إلى رخصة ألمانية |
+
+لا تُمدَّد المهلة، بستة أشهر على الأكثر، إلا لمن يثبت أن إقامته في ألمانيا لن تتجاوز اثني عشر شهرًا.
+
+يُسمى الاستبدال {die Umschreibung}، وتقدّم الطلب لدى {die Fahrerlaubnisbehörde}، ويسميها الناس أيضًا {Führerscheinstelle}. هناك قائمة رسمية بدول تُستبدل رخصها بشروط أسهل، وليس فيها أي دولة عربية. لذلك يكون عليك اجتياز الامتحانين النظري والعملي، لكن القانون لا يلزمك بدورة كاملة في مدرسة القيادة. وتحتاج عادةً أيضًا إلى فحص النظر ودورة الإسعافات الأولية. اسأل الدائرة مبكرًا عن الوثائق والترجمات المطلوبة، وانتبه إلى أن رخصتك يجب أن تكون سارية عند تقديم الطلب.
+
+## تبدأ من الصفر
+لرخصة السيارة، أي الفئة B، يجب أن يكون عمرك 18 عامًا، أو 17 عامًا إذا قدت أولًا برفقة شخص بالغ مسجّل. وتحتاج إلى:
+
+1. {der Sehtest} فحص النظر
+2. {der Erste-Hilfe-Kurs} دورة إسعافات أولية لا تقل عن تسع حصص، مدة الحصة 45 دقيقة
+3. طلب لدى الدائرة والتسجيل في {die Fahrschule}
+4. {die Theorieprüfung} الامتحان النظري
+5. {die praktische Prüfung} الامتحان العملي، خلال اثني عشر شهرًا من النجاح في النظري
+
+يبلغ متوسط التكلفة نحو 3400 يورو بحسب وزارة النقل، لكن الأسعار تختلف كثيرًا، فقارن بين أكثر من مدرسة.
+
+## هل الامتحان النظري بالعربية؟
+نعم. {Hocharabisch}، أي العربية الفصحى، من اللغات المسموح بها، ومنها أيضًا الإنجليزية والفرنسية والتركية. وابتداءً من 1 أبريل 2027 تضاف الكرمانجية والأوكرانية. لكنك ستسمع الألمانية في السيارة، فتدرّب على جمل مثل:
+
+- {Biegen Sie an der Ampel links ab.} انعطف يسارًا عند الإشارة.
+- {Achten Sie auf die Vorfahrt!} انتبه إلى أولوية المرور!
+- {Halten Sie bitte hier an.} توقف هنا من فضلك.
+
+## ما المنتظر في عام 2027؟
+وافق {Bundestag} و{Bundesrat} في أواخر 2026 على إصلاح لتعليم القيادة، ومن المقرر أن يسري معظمه من 1 يوليو 2027. لن يكون حضور الدروس النظرية في قاعة المدرسة إلزاميًا، وستقل أسئلة الامتحان المطلوب تعلّمها، ويُلغى العدد الثابت من الرحلات التدريبية الخاصة، وهو اليوم اثنتا عشرة. لكن القيادة على الطرق الريفية والطريق السريع وفي الظلام تبقى إلزامية، ويحدد المدرّب عددها. كانت بعض التفاصيل ما زالت مفتوحة في ديسمبر 2026، وحتى بدء العمل بالقواعد الجديدة تبقى القديمة سارية.
+
+> لا تنتظر الشهر الخامس. المواعيد والترجمات والامتحانات تحتاج إلى وقت.
+
+هذه معلومات عامة ومساعدة لغوية وليست استشارة قانونية، والقول الفصل لدائرتك المحلية. وستحتاج أولًا إلى [تسجيل عنوانك](tag:02-12).
+
+quiz: يقول المدرب: {Biegen Sie an der nächsten Kreuzung rechts ab.} ماذا تفعل؟
+- [ ] {anhalten}
+- [ ] {geradeaus fahren}
+- [x] {nach rechts fahren}
+! {abbiegen} فعل منفصل معناه الانعطاف إلى شارع آخر، و{rechts} تعني يمينًا. أما {geradeaus} فتعني إلى الأمام مباشرة.

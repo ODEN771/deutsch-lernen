@@ -1,0 +1,164 @@
+tag: 04-07
+stufe: A2
+slug_de: symptome-auf-deutsch-beschreiben
+links: a2, speaking, vocabulary
+siehe: 01-13, 02-08, 02-24
+vokabeln:
+- die Beschwerden (Plural) | symptoms, complaints | أعراض، شكوى صحية
+- Mir ist schlecht. | I feel sick (nauseous). | أشعر بالغثيان.
+- schwindelig | dizzy | مصاب بدوار
+- der Blutdruck (Singular) | blood pressure | ضغط الدم
+- jucken, juckt, hat gejuckt | to itch | يحكّ، يسبب حكة
+- sich übergeben, übergibt sich, hat sich übergeben | to vomit | يتقيأ
+- schlimmer | worse | أسوأ
+- plötzlich | suddenly | فجأة
+=== en
+titel: How to describe symptoms in German
+seo: Describe symptoms in German: phrases that help
+meta: Tell a doctor in German how a problem began, how often it comes and what makes it worse, and speak for a relative too. Language help with a quiz.
+alt: A doctor measures an older man's blood pressure while three young people watch
+---
+{Mir ist schlecht} means that your stomach is upset. {Ich bin schlecht} means that you are a bad person. That small difference decides whether the doctor reaches for a bowl or raises an eyebrow, so this is a good place to begin.
+
+## Mir ist … or Ich bin …?
+For many body feelings, German puts the person in the dative:
+
+- {Mir ist schlecht.} I feel sick.
+- {Mir ist schwindelig.} I feel dizzy.
+- {Mir ist heiß.} I feel hot.
+
+But other conditions use {ich bin}: {Ich bin müde. Ich bin erkältet.} And some take a verb of their own: {Ich huste viel. Ich schwitze nachts. Meine Haut juckt.} For parts of the body and types of pain, use our [list of body words](tag:02-08).
+
+## Tell it as a short story
+A practice can help you faster if your report has an order. Four answers are enough:
+
+| Question | Your sentence |
+| {Wann hat es angefangen?} | {Es hat am Montag plötzlich angefangen.} |
+| {Wie oft kommt es?} | {Es kommt zwei- oder dreimal am Tag.} |
+| {Wird es besser oder schlechter?} | {Es wird jeden Tag schlimmer.} |
+| {Wann ist es besonders stark?} | {Es ist stärker, wenn ich Treppen steige.} |
+
+Notice the tenses. What is finished stands in the Perfekt: {Ich habe mich heute Morgen übergeben.} What is still going on stands in the present: {Ich huste immer noch.}
+
+> Write your four answers on your phone before the appointment. You may read them out: {Ich habe mir ein paar Sätze aufgeschrieben.}
+
+## When you speak for someone else
+Perhaps you go with your father or a neighbour. Then {mir} becomes {ihm} for a man and {ihr} for a woman:
+
+- {Meinem Vater ist oft schwindelig.} My father often feels dizzy.
+- {Ihr ist seit gestern schlecht.} She has been feeling sick since yesterday.
+- {Sie hat sich zweimal übergeben.} She has vomited twice.
+- {Ich übersetze für meine Mutter.} I'm translating for my mother.
+
+Translate what is said, not what you think it means. If a word is missing, say so: {Ich kenne das Wort nicht. Können Sie es anders erklären?}
+
+## What you will hear during the examination
+- {Machen Sie bitte den Arm frei.} Please roll up your sleeve.
+- {Ich messe jetzt Ihren Blutdruck.} I'm going to take your blood pressure now.
+- {Atmen Sie tief ein und aus.} Breathe in and out deeply.
+- {Haben Sie Vorerkrankungen?} Have you had any illnesses we should know about?
+
+This article helps with the language only. It cannot tell you what a symptom means. With sudden chest pain, trouble breathing or any danger to life, call 112: {Er bekommt keine Luft!} The phone call to a practice is covered in [making a doctor's appointment](tag:01-13), and medicines in [at the pharmacy](tag:02-24).
+
+quiz: Your stomach is upset. What do you say?
+- [ ] {Ich bin schlecht.}
+- [x] {Mir ist schlecht.}
+- [ ] {Ich habe schlecht.}
+! The person stands in the dative: {mir}. {Ich bin schlecht} is about your character or your skills, and {Ich habe schlecht} is not a complete sentence.
+=== de
+titel: Beschwerden beschreiben: So erklärst du, was los ist
+seo: Symptome auf Deutsch beschreiben: einfache Sätze
+meta: Wann hat es angefangen? Wird es schlimmer? Lerne einfache Sätze für das Gespräch in der Arztpraxis, auch wenn du für eine andere Person sprichst.
+alt: Eine Ärztin misst den Blutdruck eines älteren Mannes, drei junge Leute sehen zu
+---
+„Mir ist schlecht“ und „Ich bin schlecht“ klingen ähnlich. Aber nur der erste Satz passt in der Arztpraxis. Er heißt: Mein Magen ist nicht in Ordnung. Der zweite Satz heißt: Ich kann etwas nicht gut oder ich bin kein guter Mensch.
+
+## Mir ist … oder Ich bin …?
+- Mir ist schlecht. Mir ist schwindelig. Mir ist heiß.
+- Ich bin müde. Ich bin erkältet.
+- Ich huste viel. Ich schwitze nachts. Meine Haut juckt.
+
+Andere Wörter lernst du im Text über [Körper und Schmerzen](tag:02-08).
+
+## Vier Fragen, vier Antworten
+
+| Frage | Antwort |
+| Wann hat es angefangen? | Es hat am Montag plötzlich angefangen. |
+| Wie oft kommt es? | Es kommt zwei- oder dreimal am Tag. |
+| Wird es besser oder schlechter? | Es wird jeden Tag schlimmer. |
+| Wann ist es besonders stark? | Es ist stärker, wenn ich Treppen steige. |
+
+Was vorbei ist, steht im Perfekt: Ich habe mich heute Morgen übergeben. Was noch da ist, steht im Präsens: Ich huste immer noch.
+
+> Schreib deine Antworten vor dem Termin auf. Du darfst sie vorlesen: „Ich habe mir ein paar Sätze aufgeschrieben.“
+
+## Du sprichst für eine andere Person
+- Meinem Vater ist oft schwindelig.
+- Ihm ist seit gestern schlecht.
+- Meine Mutter hat sich zweimal übergeben.
+- Ich übersetze für meine Mutter.
+
+Fehlt dir ein Wort? Dann frag: „Können Sie das anders erklären?“
+
+## Das sagt die Ärztin
+- Machen Sie bitte den Arm frei.
+- Ich messe jetzt Ihren Blutdruck.
+- Atmen Sie tief ein und aus.
+
+Dieser Text hilft dir nur bei der Sprache. Er ist kein medizinischer Rat. Bekommt jemand keine Luft oder ist das Leben in Gefahr, ruf die 112 an. Sätze für das Telefon stehen im Text über den [Arzttermin](tag:01-13).
+
+quiz: Dein Magen ist nicht in Ordnung. Was sagst du?
+- [ ] Ich bin schlecht.
+- [x] Mir ist schlecht.
+- [ ] Ich habe schlecht.
+! Die Person steht im Dativ: mir. „Ich bin schlecht“ hat eine andere Bedeutung, und „Ich habe schlecht“ ist kein vollständiger Satz.
+=== ar
+titel: كيف تصف ما تشعر به للطبيب بالألمانية؟
+seo: وصف الأعراض بالألمانية: جمل جاهزة عند الطبيب
+meta: كيف تشرح بالألمانية متى بدأت المشكلة وكم تتكرر وماذا يزيدها، وكيف تتكلم نيابةً عن أحد أقاربك عند الطبيب. مساعدة لغوية مع اختبار قصير.
+alt: طبيبة تقيس ضغط دم رجل مسن وثلاثة شبان ينظرون إليهما
+---
+تريد أن تقول «أشعر بالغثيان» فتقول {Ich bin schlecht}، ومعناها في الحقيقة «أنا سيئ». الجملة الصحيحة هي {Mir ist schlecht}. هذا الفرق الصغير أول ما ينبغي أن تعرفه قبل أن تصف حالتك.
+
+## Mir ist أم Ich bin؟
+مع كثير من الأحاسيس يأتي الشخص في حالة {Dativ}، كأنك تقول «لي حرّ» أو «بي دوار»:
+
+- {Mir ist schlecht.} أشعر بالغثيان.
+- {Mir ist schwindelig.} أشعر بالدوار.
+- {Mir ist heiß.} أشعر بالحر.
+
+لكنك تقول {Ich bin müde} أنا متعب، و{Ich bin erkältet} أنا مصاب بالزكام. ولبعض الأعراض فعل خاص: {Ich huste viel. Ich schwitze nachts. Meine Haut juckt.} أسعل كثيرًا، أتعرق ليلًا، جلدي يحكّني. أما أسماء أعضاء الجسم وأنواع الألم فتجدها في [مقال الجسم والألم](tag:02-08).
+
+## رتّب كلامك في أربع إجابات
+
+| السؤال | جوابك |
+| {Wann hat es angefangen?} متى بدأ؟ | {Es hat am Montag plötzlich angefangen.} |
+| {Wie oft kommt es?} كم مرة يأتي؟ | {Es kommt zwei- oder dreimal am Tag.} |
+| {Wird es besser oder schlechter?} هل يتحسن أم يسوء؟ | {Es wird jeden Tag schlimmer.} |
+| {Wann ist es besonders stark?} متى يشتد؟ | {Es ist stärker, wenn ich Treppen steige.} |
+
+استعمل {Perfekt} لما انتهى: {Ich habe mich heute Morgen übergeben.} أي تقيأت هذا الصباح. واستعمل المضارع لما هو مستمر: {Ich huste immer noch.} ما زلت أسعل.
+
+> اكتب إجاباتك الأربع في هاتفك قبل الموعد، ولا حرج في قراءتها: {Ich habe mir ein paar Sätze aufgeschrieben.}
+
+## حين تتكلم نيابةً عن غيرك
+قد ترافق والدك أو جارتك. عندئذ تصبح {mir} للمذكر {ihm} وللمؤنث {ihr}:
+
+- {Meinem Vater ist oft schwindelig.} يشعر والدي بالدوار كثيرًا.
+- {Ihr ist seit gestern schlecht.} تشعر بالغثيان منذ أمس.
+- {Ich übersetze für meine Mutter.} أترجم لوالدتي.
+
+انقل ما يُقال كما هو، ولا تضف تفسيرك. وإذا غابت عنك كلمة فقل: {Ich kenne das Wort nicht. Können Sie es anders erklären?}
+
+## ما ستسمعه في أثناء الفحص
+- {Machen Sie bitte den Arm frei.} اكشف عن ذراعك من فضلك.
+- {Ich messe jetzt Ihren Blutdruck.} سأقيس ضغط دمك الآن.
+- {Atmen Sie tief ein und aus.} تنفس بعمق.
+
+هذا المقال مساعدة لغوية فقط وليس نصيحة طبية. عند ألم مفاجئ في الصدر أو ضيق في التنفس أو خطر على الحياة اتصل بالرقم 112. وللاتصال بالعيادة اقرأ [حجز موعد عند الطبيب](tag:01-13)، وللأدوية [في الصيدلية](tag:02-24).
+
+quiz: تشعر بالغثيان. ماذا تقول؟
+- [ ] {Ich bin schlecht.}
+- [x] {Mir ist schlecht.}
+- [ ] {Ich habe schlecht.}
+! يأتي الشخص في حالة {Dativ}: {mir}. أما {Ich bin schlecht} فتصف شخصك أو قدرتك، و{Ich habe schlecht} جملة ناقصة.

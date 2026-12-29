@@ -1,0 +1,164 @@
+tag: 03-16
+stufe: A2
+slug_de: woerter-fuer-kueche-und-kochen
+links: vocabulary, a2, exercises
+siehe: 01-20, 02-02, 03-05
+vokabeln:
+- der Topf, ¨-e | pot, saucepan | قِدر
+- die Pfanne, -n | frying pan | مقلاة
+- das Schneidebrett, -er | chopping board | لوح التقطيع
+- schneiden, schneidet, hat geschnitten | to cut | يقطّع
+- schälen, schält, hat geschält | to peel | يقشّر
+- braten, brät, hat gebraten | to fry | يقلي
+- umrühren, rührt um, hat umgerührt | to stir | يحرّك
+- das Rezept, -e | recipe | وصفة
+=== en
+titel: German kitchen and cooking words you will really use
+seo: German kitchen vocabulary: tools, verbs, recipes
+meta: Pot, pan, peel, stir: learn the German kitchen words through one simple recipe, with the abbreviations EL and TL and phrases for cooking with friends.
+alt: Four friends cook together in a kitchen
+---
+{Wer schneidet die Zwiebeln?} When friends cook together, this question comes early, and nobody rushes to answer it. If you know a dozen kitchen words, you can at least choose a better job: {Ich schäle lieber die Kartoffeln.}
+
+## Grab the right thing
+Start with the objects that somebody will ask you for:
+
+- {das Messer} and {das Schneidebrett}: knife and chopping board
+- {der Topf} and {die Pfanne}: a deep pot and a flat pan
+- {der Deckel}: the lid
+- {das Sieb}: the sieve or colander for pasta
+- {der Herd} and {der Backofen}: the hob and the oven
+
+The question is {Kannst du mir bitte den Deckel geben?} Only masculine words change here: {den Topf, den Deckel}, but {die Pfanne, das Sieb}.
+
+## Kochen has more than one meaning
+{Kochen} is the word for cooking in general, but also for boiling:
+
+- {Omar kocht gern.} Omar likes cooking.
+- {Das Wasser kocht.} The water is boiling.
+- {Ich koche Kaffee.} I am making coffee.
+
+For other methods German has separate verbs. In a pan with fat you {braten}: {Ich brate ein Ei.} In the oven you {backen}, whether it is bread, cake or pizza. Outside in summer you {grillen}.
+
+## A recipe in five lines
+This vegetable pan, {eine Gemüsepfanne}, serves four. German recipes often put the verb in the infinitive at the end of the line.
+
+1. {Vier Kartoffeln schälen und in Würfel schneiden.} Peel four potatoes and dice them.
+2. {Zwei Zwiebeln und zwei Paprika klein schneiden.} Chop two onions and two peppers.
+3. {2 EL Öl in einer Pfanne erhitzen.} Heat two tablespoons of oil in a pan.
+4. {Die Kartoffeln etwa 15 Minuten braten und oft umrühren.} Fry the potatoes for about 15 minutes, stirring often.
+5. {Das Gemüse dazugeben, noch zehn Minuten braten und mit Salz und Pfeffer würzen.} Add the vegetables, fry for ten more minutes and season with salt and pepper.
+
+> {EL} is {Esslöffel}, a tablespoon. {TL} is {Teelöffel}, a teaspoon. {Eine Prise Salz} is a pinch of salt.
+
+## Talking while you cook
+- {Was kann ich machen?} What can I do?
+- {Probier mal! Fehlt noch Salz?} Have a taste. Does it need more salt?
+- {Pass auf, der Topf ist heiß!} Careful, the pot is hot!
+- {Wer deckt den Tisch?} Who is setting the table?
+
+Cook one dish you know well and name every step aloud in German. Your hands will help you remember the verbs. For the shopping list, use the [20 supermarket words](tag:01-20), and for the rest of the flat the article on [rooms and furniture](tag:02-02).
+
+quiz: Complete the sentence: {Ich brate zwei Eier in der ___.}
+- [ ] {Topf}
+- [x] {Pfanne}
+- [ ] {Backofen}
+! {Die Pfanne} is feminine, so {in der Pfanne} fits. The other two are masculine and would need {im}. You also use a pan to fry.
+=== de
+titel: Küche und Kochen: die wichtigsten Wörter
+seo: Wörter für Küche und Kochen mit einem Rezept
+meta: Topf, Pfanne, schälen, umrühren: Lerne die wichtigsten Wörter für die Küche mit einem einfachen Rezept und Sätzen zum gemeinsamen Kochen.
+alt: Vier Freunde kochen zusammen in einer Küche
+---
+Vier Freunde stehen in der Küche. „Wer schneidet die Zwiebeln?“, fragt Mia. Keiner antwortet. „Ich schäle lieber die Kartoffeln“, sagt Jonas.
+
+## Das brauchst du
+- das Messer und das Schneidebrett: zum Schneiden
+- der Topf: für Suppe oder Nudeln
+- die Pfanne: zum Braten
+- das Sieb: Das Wasser läuft heraus, die Nudeln bleiben im Sieb.
+- der Herd und der Backofen: Hier wird das Essen heiß.
+
+Du brauchst etwas? Frag so: Kannst du mir bitte den Deckel geben?
+
+## Kochen, braten, backen
+- Omar kocht gern. Er macht gern etwas zu essen.
+- Das Wasser kocht. Es hat 100 Grad.
+- Ich brate ein Ei. Das mache ich mit Öl in der Pfanne.
+- Wir backen einen Kuchen. Das machen wir im Backofen.
+
+## Rezept: Gemüsepfanne für vier Personen
+In Rezepten steht das Verb oft im Infinitiv am Ende.
+
+1. Vier Kartoffeln schälen und in Würfel schneiden.
+2. Zwei Zwiebeln und zwei Paprika klein schneiden.
+3. 2 EL Öl in einer Pfanne erhitzen.
+4. Die Kartoffeln etwa 15 Minuten braten und oft umrühren.
+5. Das Gemüse dazugeben, noch zehn Minuten braten und mit Salz und Pfeffer würzen.
+
+> EL heißt Esslöffel, TL heißt Teelöffel. Eine Prise Salz ist sehr wenig Salz.
+
+## Sätze beim Kochen
+- Was kann ich machen?
+- Probier mal! Fehlt noch Salz?
+- Pass auf, der Topf ist heiß!
+- Wer deckt den Tisch?
+
+Koch heute etwas Einfaches und sag jeden Schritt laut auf Deutsch. Für den Einkauf helfen dir die [Wörter für den Supermarkt](tag:01-20).
+
+quiz: Ergänze: Ich brate zwei Eier in der ___.
+- [ ] Topf
+- [x] Pfanne
+- [ ] Backofen
+! Es heißt: die Pfanne, in der Pfanne. „Topf“ und „Backofen“ sind maskulin: im Topf, im Backofen.
+=== ar
+titel: مفردات المطبخ والطبخ بالألمانية مع وصفة بسيطة
+seo: مفردات المطبخ بالألمانية: أدوات وأفعال ووصفة
+meta: القدر والمقلاة والتقشير والتحريك: تعلّم مفردات المطبخ بالألمانية من خلال وصفة سهلة، وافهم اختصاري EL وTL، مع جمل للطبخ مع الأصدقاء.
+alt: أربعة أصدقاء يطبخون معًا في مطبخ
+---
+{Wer schneidet die Zwiebeln?} من يقطّع البصل؟ سؤال يُطرح في كل مطبخ يجتمع فيه الأصدقاء، ولا يتحمس أحد للإجابة. إن عرفت بضع كلمات أمكنك أن تختار مهمة أسهل: {Ich schäle lieber die Kartoffeln.} أفضّل أن أقشّر البطاطس.
+
+## أدوات سيطلبونها منك
+- {das Messer} السكين، و{das Schneidebrett} لوح التقطيع
+- {der Topf} القدر العميق، و{die Pfanne} المقلاة
+- {der Deckel} الغطاء
+- {das Sieb} المصفاة
+- {der Herd} الموقد، و{der Backofen} الفرن
+
+تطلب الشيء هكذا: {Kannst du mir bitte den Deckel geben?} هل تناولني الغطاء من فضلك؟ والمذكر وحده يتغير هنا: {den Topf}، أما {die Pfanne} و{das Sieb} فيبقيان كما هما.
+
+## الفعل kochen أوسع مما تظن
+للعربية فعل لكل معنى: طبخ وغلى وسلق وأعدّ القهوة. أما الألمانية فتكتفي هنا بفعل واحد:
+
+- {Omar kocht gern.} عمر يحب الطبخ.
+- {Das Wasser kocht.} الماء يغلي.
+- {Ich koche Eier.} أسلق بيضًا.
+- {Ich koche Kaffee.} أعدّ القهوة.
+
+لكنها تفرّق في الطرق الأخرى: {braten} للقلي في المقلاة، و{backen} للخبز في الفرن، سواء كان خبزًا أو كعكًا أو بيتزا، و{grillen} للشواء.
+
+## وصفة في خمسة أسطر
+هذه مقلاة خضار {eine Gemüsepfanne} لأربعة أشخاص. لاحظ أن الفعل في الوصفات الألمانية يأتي غالبًا بصيغة المصدر في آخر السطر، بينما تبدأ الوصفة العربية بالفعل: «قشّر» أو «يُقشَّر».
+
+1. {Vier Kartoffeln schälen und in Würfel schneiden.} قشّر أربع حبات بطاطس وقطّعها مكعبات.
+2. {Zwei Zwiebeln und zwei Paprika klein schneiden.} قطّع بصلتين وحبتي فلفل قطعًا صغيرة.
+3. {2 EL Öl in einer Pfanne erhitzen.} سخّن ملعقتين كبيرتين من الزيت في مقلاة.
+4. {Die Kartoffeln etwa 15 Minuten braten und oft umrühren.} اقلِ البطاطس نحو 15 دقيقة مع التحريك المتكرر.
+5. {Das Gemüse dazugeben, noch zehn Minuten braten und mit Salz und Pfeffer würzen.} أضف الخضار واقلِ عشر دقائق أخرى، ثم تبّل بالملح والفلفل.
+
+> {EL} اختصار {Esslöffel} أي ملعقة كبيرة، و{TL} اختصار {Teelöffel} أي ملعقة صغيرة. و{eine Prise Salz} رشة ملح.
+
+## أحاديث حول الموقد
+- {Was kann ich machen?} بماذا أساعد؟
+- {Probier mal! Fehlt noch Salz?} ذُق! هل ينقصه ملح؟
+- {Pass auf, der Topf ist heiß!} انتبه، القدر ساخن!
+- {Wer deckt den Tisch?} من يجهّز المائدة؟
+
+اطبخ طبقًا تعرفه وسمِّ كل خطوة بالألمانية بصوت مسموع. ولقائمة المشتريات استعن بمقال [مفردات السوبرماركت](tag:01-20).
+
+quiz: أكمل الجملة: {Ich brate zwei Eier in der ___.}
+- [ ] {Topf}
+- [x] {Pfanne}
+- [ ] {Backofen}
+! كلمة {die Pfanne} مؤنثة، فنقول {in der Pfanne}. أما {Topf} و{Backofen} فمذكران ويأتيان مع {im}.

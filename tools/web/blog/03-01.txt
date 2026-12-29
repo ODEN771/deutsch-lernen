@@ -1,0 +1,137 @@
+tag: 03-01
+stufe: A2
+slug_de: wann-beginnt-der-fruehling-in-deutschland
+links: vocabulary, a2, reading
+siehe: 01-14, 03-27, 03-28
+vokabeln:
+- der Frühling, -e | spring | الربيع
+- der Frühlingsanfang, ¨-e | beginning of spring | بداية الربيع
+- die Jahreszeit, -en | season | الفصل (من فصول السنة)
+- blühen, blüht, hat geblüht | to bloom, to flower | يُزهر
+- die Wiese, -n | meadow | المرج
+- der Strauch, ¨-er | shrub, bush | الشجيرة
+- der Nachtfrost, ¨-e | night frost | صقيع الليل
+=== en
+titel: When does spring begin in Germany?
+seo: When does spring begin in Germany? Dates for 2027
+meta: Spring in Germany starts on 1 March, on 20 March 2027 or when the hazel flowers. See who uses which date and learn the German words for spring.
+alt: Friends read and have a picnic in a meadow full of flowers
+---
+There are three correct answers: on 1 March, on 20 March, or when the hazel says so. Weather services, astronomers and gardeners each have their own first day of spring, and German news reports mention all three.
+
+## 1 March: the date for weather statistics
+For the German weather service, {der Deutsche Wetterdienst} (DWD), spring starts on 1 March and covers March, April and May. This is {der meteorologische Frühlingsanfang}. The reason is practical. Whole months are easier to count and compare than seasons that begin in the middle of one.
+
+## 20 March 2027: the date in the calendar
+{Der astronomische Frühlingsanfang} is the moment when the sun crosses the celestial equator from south to north. Day and night are then about equally long, which explains the long word {die Tagundnachtgleiche}.
+
+In 2027 this happens on Saturday, 20 March, at around 21:25 German time. The moment is the same all over the world, but the clock is not. In Dubai it will already be after midnight, so the date there is 21 March. In Germany the last spring to begin on 21 March was in 2011.
+
+## Hazel, forsythia, apple: spring in three steps
+The third calendar has no fixed dates. Phenology watches plants, and it divides the year into ten seasons. Three of them are spring:
+
+| Season | It begins when … |
+| {der Vorfrühling} (pre-spring) | the hazel flowers ({die Hasel}) |
+| {der Erstfrühling} (first spring) | the forsythia flowers ({die Forsythie}) |
+| {der Vollfrühling} (full spring) | the apple trees flower ({der Apfelbaum}) |
+
+This spring does not arrive everywhere at once. Apple trees in the warm Rhine valley often flower well before those in the hills. Pre-spring can even begin in the middle of calendar winter.
+
+> March can still be cold. Night frost, {der Nachtfrost}, is normal, so gardeners wait before they put delicate plants outside.
+
+## Talking about spring
+{Der Frühling} and {das Frühjahr} mean the same season. For "in spring" you need {im}: {im Frühling}, {im März}. A date takes {am}: {am 20. März}.
+
+- {Es wird wärmer.} It is getting warmer.
+- {Die Tage werden länger.} The days are getting longer.
+- {Die ersten Blumen blühen schon.} The first flowers are already out.
+
+If it snows after all, you will need the [words for winter weather](tag:01-14) a little longer. At the end of the month comes another change: [the clocks go forward](tag:03-27).
+
+quiz: Complete the sentence: {Der Frühling beginnt 2027 ___ 20. März.}
+- [ ] {im}
+- [x] {am}
+- [ ] {um}
+! Dates and days take {am}. Months and seasons take {im}, and clock times take {um}: {im März, am 20. März, um 21 Uhr}.
+=== de
+titel: Wann beginnt der Frühling in Deutschland?
+seo: Frühlingsanfang 2027: Wann beginnt der Frühling?
+meta: Der Frühling beginnt am 1. März, am 20. März 2027 oder mit der Haselblüte. Drei Kalender und die wichtigsten Frühlingswörter in einfachem Deutsch.
+alt: Freunde lesen und machen ein Picknick auf einer Wiese mit vielen Blumen
+---
+Beginnt der Frühling am 1. März? Der Wetterdienst sagt ja. Der Kalender sagt: noch nicht. Und die Pflanzen haben ihre eigene Antwort.
+
+## Der 1. März
+Für den Deutschen Wetterdienst beginnt der Frühling immer am 1. März. Er dauert drei ganze Monate: März, April und Mai. So kann man das Wetter von verschiedenen Jahren leichter vergleichen. Dieser Tag heißt meteorologischer Frühlingsanfang.
+
+## Der 20. März 2027
+Der astronomische Frühlingsanfang hat mit der Sonne zu tun. Tag und Nacht sind dann ungefähr gleich lang. 2027 ist das am Samstag, dem 20. März, um etwa 21:25 Uhr deutscher Zeit. In Dubai ist es dann schon nach Mitternacht. Dort ist also schon der 21. März. In Deutschland war der Frühlingsanfang zuletzt 2011 am 21. März.
+
+## Was sagen die Pflanzen?
+Es gibt auch einen Kalender der Natur. Er hat zehn Jahreszeiten. Drei davon gehören zum Frühling:
+
+| Jahreszeit | Welche Pflanze blüht? |
+| Vorfrühling | die Hasel |
+| Erstfrühling | die Forsythie |
+| Vollfrühling | der Apfelbaum |
+
+Ein festes Datum gibt es hier nicht. Am warmen Rhein blühen die Apfelbäume oft früher als in den Bergen.
+
+> Im März kann es nachts noch frieren. Das nennt man Nachtfrost.
+
+## Über den Frühling sprechen
+Man sagt: im Frühling, im März, aber am 20. März.
+
+- Es wird wärmer.
+- Die Tage werden länger.
+- Die ersten Blumen blühen schon.
+
+Und wenn es doch noch schneit? Dann helfen dir die [Wörter für das Winterwetter](tag:01-14). Ende März kommt außerdem die [Zeitumstellung](tag:03-27).
+
+quiz: Ergänze: Der Frühling beginnt 2027 ___ 20. März.
+- [ ] im
+- [x] am
+- [ ] um
+! Vor einem Datum steht am. Bei Monaten und Jahreszeiten sagt man im: im März, im Frühling. Bei der Uhrzeit sagt man um.
+=== ar
+titel: متى يبدأ الربيع في ألمانيا؟
+seo: بداية الربيع في ألمانيا 2027: ثلاثة مواعيد
+meta: يبدأ الربيع في ألمانيا في 1 مارس، أو في 20 مارس 2027، أو مع إزهار البندق. تعرّف على المواعيد الثلاثة وسبب اختلافها وعلى كلمات الربيع بالألمانية.
+alt: أصدقاء يقرؤون ويتنزهون في مرج مليء بالزهور
+---
+قد تسمع في نشرة الطقس الألمانية في 1 مارس أن الربيع بدأ، ثم تسمع الخبر نفسه مرة أخرى بعد نحو ثلاثة أسابيع. لا تناقض في ذلك، فلخبراء الأرصاد موعد، ولعلماء الفلك موعد، وللنباتات موعد ثالث.
+
+## الأول من مارس: موعد الأرصاد
+تعدّ هيئة الأرصاد الألمانية {Deutscher Wetterdienst} الربيع ثلاثة أشهر كاملة: مارس وأبريل ومايو. والسبب عملي، فمقارنة الأشهر الكاملة بين سنة وأخرى أسهل من مقارنة فصول تبدأ في منتصف الشهر. ويسمى هذا اليوم {der meteorologische Frühlingsanfang}.
+
+## 20 مارس 2027: الموعد الفلكي
+هذا هو الاعتدال الربيعي، حين يتساوى الليل والنهار تقريبًا. واسمه بالألمانية كلمة طويلة تصف المعنى حرفيًا: {die Tagundnachtgleiche}، أي «تساوي النهار والليل».
+
+يقع الاعتدال عام 2027 يوم السبت 20 مارس نحو الساعة 21:25 بتوقيت ألمانيا. واللحظة واحدة في العالم كله، لكن الساعة تختلف: ففي دبي يكون منتصف الليل قد مرّ، ويكون التاريخ 21 مارس. أما في ألمانيا فآخر مرة بدأ فيها الربيع في 21 مارس كانت عام 2011.
+
+## موعد النباتات
+هناك تقويم طبيعي يقسم السنة إلى عشرة فصول بحسب نمو النباتات، ثلاثة منها للربيع:
+
+| الفصل | يبدأ عندما يُزهر |
+| {der Vorfrühling} ما قبل الربيع | البندق {die Hasel} |
+| {der Erstfrühling} الربيع الأول | الفورسيثيا {die Forsythie} |
+| {der Vollfrühling} الربيع الكامل | شجر التفاح {der Apfelbaum} |
+
+لا تاريخ ثابتًا هنا. فأشجار التفاح في وادي الراين الدافئ كثيرًا ما تزهر قبل أشجار المرتفعات.
+
+> لا تتعجل في تخزين معطفك: صقيع الليل {der Nachtfrost} أمر معتاد في مارس.
+
+## كيف تتحدث عن الربيع؟
+حرف الجر «في» العربي يقابله هنا حرفان: {im} مع الشهر والفصل، مثل {im März} و{im Frühling}، و{am} مع التاريخ واليوم، مثل {am 20. März}.
+
+- {Es wird wärmer.} الجو يزداد دفئًا.
+- {Die Tage werden länger.} النهار يطول.
+- {Die ersten Blumen blühen schon.} بدأت أولى الزهور تتفتح.
+
+وإن فاجأك الثلج في مارس، فارجع إلى [كلمات الطقس الشتوي](tag:01-14). وفي نهاية الشهر ينتظرك تغيير آخر هو [التوقيت الصيفي](tag:03-27).
+
+quiz: أكمل الجملة: {Der Frühling beginnt 2027 ___ 20. März.}
+- [ ] {im}
+- [x] {am}
+- [ ] {um}
+! نستخدم {am} مع التاريخ واليوم، و{im} مع الشهر والفصل، و{um} مع الساعة.

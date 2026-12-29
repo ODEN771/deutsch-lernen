@@ -1,0 +1,155 @@
+tag: 07-16
+stufe: B1
+slug_de: vertrag-kuendigen-kuendigung-schreiben
+links: writing, b1, vocabulary
+siehe: 04-11, 06-26, 05-26
+vokabeln:
+- die Kündigung, -en | cancellation, notice | إنهاء العقد، فسخ
+- kündigen, kündigt, hat gekündigt | to cancel, to give notice | ينهي (عقدًا)
+- der Vertrag, ¨-e | contract | عقد
+- die Kündigungsfrist, -en | notice period | مهلة الإنهاء
+- die Mindestlaufzeit, -en | minimum term | الحد الأدنى لمدة العقد
+- sich verlängern, verlängert sich, hat sich verlängert | to be renewed, extended | يتمدّد
+- die Bestätigung, -en | confirmation | تأكيد
+- fristgerecht | within the notice period | ضمن المهلة المحددة
+=== en
+titel: How to cancel a contract: die Kündigung
+seo: Cancel a contract in Germany: Kündigung in German
+meta: Cancel a phone or gym contract in German: notice periods, the cancellation button, a short model letter and the words you need, as of 2026.
+alt: A laptop, a lamp and an open notebook on a desk by a window, next to a dark green wall
+---
+A desk, a laptop and a short text are often enough to end a phone or gym contract in Germany. You need three facts first. Who is the contract with, what is your customer number, and when does {die Mindestlaufzeit}, the minimum term, end?
+
+## How long is the notice period?
+For many consumer contracts the rules are friendlier than they used to be (as of 2026).
+
+- **Phone, mobile and internet:** After the minimum term you can cancel at any time with one month's notice. This also applies to older contracts.
+- **Gym, streaming and similar contracts signed since 1 March 2022:** They may only be renewed for an indefinite period, and then you can leave with at most one month's notice. If you want to leave at the end of the first term, the notice period may also be one month at most.
+- **Contracts signed before that date:** Longer periods may still apply. Check the terms.
+
+Insurance follows its own rules. What counts is the day your notice arrives, not the day you write it.
+
+## The cancellation button
+If a company lets consumers sign such contracts on its website, the site must also have a cancellation button. It says {Verträge hier kündigen} or something equally clear, and you must be able to find it without logging in. This helps you even if you signed in a shop.
+
+A second button, for example {jetzt kündigen}, sends your notice. The company must confirm it at once electronically. If the button is missing, you may be able to cancel without any notice period. Websites for financial services are an exception.
+
+## A short letter is enough
+You do not have to give a reason. Put your name, address and customer number at the top, then write:
+
+{Betreff: Kündigung meines Vertrags, Kundennummer 123456}
+
+{Sehr geehrte Damen und Herren,}
+
+{hiermit kündige ich meinen Vertrag fristgerecht zum nächstmöglichen Zeitpunkt.}
+
+{Bitte bestätigen Sie mir die Kündigung und das Datum, an dem der Vertrag endet.}
+
+{Mit freundlichen Grüßen}
+
+For phone and gym contracts an e-mail is normally sufficient. Keep a copy and the confirmation.
+
+> Flats and jobs are different. Notice for a rental or employment contract must be on paper and signed by hand. An e-mail is not valid there.
+
+## If they call you back
+Some companies phone with a new offer. Stay polite and firm: {Vielen Dank, aber ich möchte bei meiner Kündigung bleiben. Bitte schicken Sie mir nur die Bestätigung.}
+
+This is language help, not legal advice. If a company refuses, ask the consumer advice centre, the {Verbraucherzentrale}. For the right tone, see [writing German emails](tag:04-11). Before the next contract, read about [buying a SIM card](tag:06-26).
+
+quiz: You want the contract to end as early as the rules allow. Which phrase do you write?
+- [ ] {zum letzten Zeitpunkt}
+- [x] {zum nächstmöglichen Zeitpunkt}
+- [ ] {zum gleichen Zeitpunkt}
+! {Nächstmöglich} means the next possible date. You can use it when you do not know the exact end of the contract.
+=== de
+titel: Einen Vertrag kündigen: So schreibst du die Kündigung
+seo: Vertrag kündigen: Muster, Fristen und Wörter
+meta: Handy oder Fitnessstudio kündigen: Fristen, Kündigungsbutton und ein kurzer Musterbrief auf Deutsch, dazu die wichtigsten Wörter (Stand 2026).
+alt: Ein Laptop, eine Lampe und ein offenes Heft auf einem Schreibtisch am Fenster, daneben eine dunkelgrüne Wand
+---
+Du brauchst dein Fitnessstudio nicht mehr oder möchtest einen anderen Handyvertrag? Dann musst du kündigen. Such zuerst deine Kundennummer und schau in den Vertrag: Wann endet die Mindestlaufzeit?
+
+## Welche Frist gilt?
+- **Handy, Telefon und Internet:** Nach der Mindestlaufzeit kannst du jederzeit mit einer Frist von einem Monat kündigen.
+- **Fitnessstudio und ähnliche Verträge seit dem 1. März 2022:** Auch hier beträgt die Frist höchstens einen Monat.
+- **Ältere Verträge:** Dort kann noch eine längere Frist gelten.
+
+Für Versicherungen gibt es andere Regeln (Stand 2026). Wichtig ist der Tag, an dem deine Kündigung ankommt.
+
+## Der Kündigungsbutton
+Kann man solche Verträge auf der Webseite einer Firma abschließen? Dann muss es dort auch einen Button für die Kündigung geben. Darauf steht zum Beispiel „Verträge hier kündigen“. Du musst dich dafür nicht einloggen. Die Firma muss die Kündigung sofort elektronisch bestätigen. Für Finanzdienstleistungen gilt diese Regel nicht.
+
+## Ein kurzer Musterbrief
+Einen Grund musst du nicht nennen. Oben stehen dein Name, deine Adresse und die Kundennummer. Dann schreibst du:
+
+Betreff: Kündigung meines Vertrags, Kundennummer 123456
+
+Sehr geehrte Damen und Herren,
+
+hiermit kündige ich meinen Vertrag fristgerecht zum nächstmöglichen Zeitpunkt.
+
+Bitte bestätigen Sie mir die Kündigung und das Datum, an dem der Vertrag endet.
+
+Mit freundlichen Grüßen
+
+Beim Handy und beim Fitnessstudio reicht normalerweise eine E-Mail. Mehr zum richtigen Ton steht im Artikel über [E-Mails](tag:04-11).
+
+> Achtung bei Wohnung und Arbeit: Diese Kündigung muss auf Papier stehen, und du musst sie mit der Hand unterschreiben.
+
+## Wenn die Firma anruft
+Manchmal bekommst du ein neues Angebot. Du kannst höflich Nein sagen: „Vielen Dank, aber ich möchte bei meiner Kündigung bleiben.“
+
+Dieser Text ist keine Rechtsberatung. Bei Problemen hilft dir die Verbraucherzentrale. Suchst du einen neuen Tarif? Dann lies den Text über die [SIM-Karte](tag:06-26).
+
+quiz: Der Vertrag soll so früh enden, wie es die Regeln erlauben. Was schreibst du?
+- [ ] zum letzten Zeitpunkt
+- [x] zum nächstmöglichen Zeitpunkt
+- [ ] zum gleichen Zeitpunkt
+! „Nächstmöglich“ heißt: Das ist der erste Termin, der möglich ist. So kannst du schreiben, wenn du das genaue Ende nicht kennst.
+=== ar
+titel: كيف تنهي عقدًا في ألمانيا؟ كتابة Kündigung
+seo: إنهاء عقد في ألمانيا: نموذج Kündigung بالألمانية
+meta: كيف تنهي عقد الهاتف أو النادي الرياضي في ألمانيا: مهلة الإنهاء، وزر الإلغاء في الموقع، ونموذج رسالة قصير بالألمانية مع شرحه بالعربية.
+alt: حاسوب محمول ومصباح ودفتر مفتوح على مكتب قرب نافذة وإلى جانبها جدار أخضر داكن
+---
+العقد في ألمانيا لا ينتهي عادة لمجرد أنك توقفت عن استعمال الخدمة. عليك أن ترسل {die Kündigung}، أي إشعار الإنهاء. وقبل أن تكتب، جهّز رقم العميل {die Kundennummer} وابحث في العقد عن نهاية {die Mindestlaufzeit}، وهي الحد الأدنى لمدته.
+
+## كم تبلغ المهلة؟
+هذه هي القواعد العامة لعقود المستهلكين (حتى عام 2026):
+
+- **الهاتف والإنترنت:** بعد انتهاء المدة الدنيا يمكنك الإنهاء في أي وقت بمهلة شهر واحد، ويشمل ذلك العقود القديمة.
+- **النادي الرياضي وخدمات البث وما شابهها، إذا وُقّع العقد منذ 1 مارس 2022:** لا تزيد المهلة على شهر واحد، سواء عند نهاية المدة الأولى أو بعد التمديد.
+- **العقود الأقدم:** قد تسري عليها مهلة أطول، فاقرأ الشروط.
+
+وللتأمينات قواعد خاصة. والعبرة بيوم وصول الإشعار لا بيوم كتابته.
+
+## زر الإلغاء
+إذا كان موقع الشركة يتيح للمستهلكين إبرام عقود كهذه، فيجب أن يوجد فيه زر للإنهاء مكتوب عليه {Verträge hier kündigen} أو عبارة بالوضوح نفسه، ومن دون تسجيل الدخول. ويفيدك الزر حتى لو وقّعت العقد في المتجر. بعده يأتي زر ثانٍ مثل {jetzt kündigen} يرسل الإشعار، وعلى الشركة أن تؤكد استلامه إلكترونيًا على الفور. وإذا كان الزر غائبًا فقد يحق لك الإنهاء دون أي مهلة. وتُستثنى مواقع الخدمات المالية.
+
+## نموذج رسالة قصير
+لست ملزمًا بذكر السبب. اكتب في الأعلى اسمك وعنوانك، ثم:
+
+{Betreff: Kündigung meines Vertrags, Kundennummer 123456}
+
+{Sehr geehrte Damen und Herren,}
+
+{hiermit kündige ich meinen Vertrag fristgerecht zum nächstmöglichen Zeitpunkt.}
+
+{Bitte bestätigen Sie mir die Kündigung und das Datum, an dem der Vertrag endet.}
+
+{Mit freundlichen Grüßen}
+
+ومعناه: أنهي عقدي بهذا الإشعار ضمن المهلة وفي أقرب موعد ممكن، وأرجو تأكيد الإنهاء وتاريخ نهاية العقد. ولعقود الهاتف والنادي يكفي البريد الإلكتروني عادة. احتفظ بنسخة وبرسالة التأكيد.
+
+> السكن والعمل حالة مختلفة: إنهاء عقد الإيجار أو عقد العمل يجب أن يكون على ورق وبتوقيع بخط اليد، ولا يصح بالبريد الإلكتروني.
+
+## إذا اتصلت بك الشركة
+قد يعرضون عليك سعرًا جديدًا. ابقَ مهذبًا وحازمًا: {Vielen Dank, aber ich möchte bei meiner Kündigung bleiben.} شكرًا جزيلًا، لكنني متمسك بإنهاء العقد.
+
+هذه مساعدة لغوية وليست استشارة قانونية. وعند الخلاف يمكنك اللجوء إلى مركز حماية المستهلك {Verbraucherzentrale}. ولأسلوب الرسائل اقرأ [كتابة البريد الإلكتروني بالألمانية](tag:04-11)، وقبل العقد التالي اقرأ عن [شراء شريحة هاتف](tag:06-26).
+
+quiz: تريد أن ينتهي العقد في أبكر موعد تسمح به القواعد. ماذا تكتب؟
+- [ ] {zum letzten Zeitpunkt}
+- [x] {zum nächstmöglichen Zeitpunkt}
+- [ ] {zum gleichen Zeitpunkt}
+! {nächstmöglich} تعني أقرب موعد ممكن، وتستعملها عندما لا تعرف تاريخ نهاية العقد بالضبط.

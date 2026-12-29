@@ -1,0 +1,164 @@
+tag: 03-29
+stufe: A1
+slug_de: mein-dein-sein-ihr-possessivartikel
+links: grammar, a1, exercises
+siehe: 01-26, 01-05, 01-23
+vokabeln:
+- der Schlüssel, - | key | المفتاح
+- das Handy, -s | mobile phone | الهاتف المحمول
+- die Tasse, -n | cup, mug | الكوب
+- der Rucksack, ¨-e | rucksack, backpack | حقيبة الظهر
+- das Buch, ¨-er | book | الكتاب
+- der Schreibtisch, -e | desk | المكتب (الطاولة)
+- suchen, sucht, hat gesucht | to look for | يبحث عن
+=== en
+titel: Mein, dein, sein, ihr: possessive articles
+seo: German possessive articles: mein, dein, sein, ihr
+meta: Whose key is it? Learn mein, dein, sein, ihr, unser and euer with one clear table, the right endings and the difference between ihr and Ihr.
+alt: A woman at a desk with her books, phone, key, mug and rucksack
+---
+Look at the desk in front of you and name five things: {mein Handy, mein Schlüssel, meine Tasse, mein Rucksack, meine Bücher}. You have just used the possessive article in its two basic forms, {mein} and {meine}.
+
+## Step 1: who owns it?
+
+| Person | Possessive | Example |
+| {ich} | {mein} | {mein Buch} |
+| {du} | {dein} | {dein Buch} |
+| {er, es} | {sein} | {sein Buch} |
+| {sie} (she) | {ihr} | {ihr Buch} |
+| {wir} | {unser} | {unser Buch} |
+| {ihr} (you all) | {euer} | {euer Buch} |
+| {sie} (they) | {ihr} | {ihr Buch} |
+| {Sie} (formal) | {Ihr} | {Ihr Buch} |
+
+{Ihr} can mean "her", "their" and, with a capital letter, the polite "your". The situation usually makes it clear: {Anna sucht ihr Handy. Frau Kaya, ist das Ihr Handy?}
+
+## Step 2: what is owned?
+The owner chooses the word, but the thing chooses the ending. The endings are the same as for {ein} and {kein}.
+
+- masculine: {mein Schlüssel}
+- neuter: {mein Handy}
+- feminine: {meine Tasse}
+- plural: {meine Bücher}
+
+So a man says {meine Tasse}, because {die Tasse} is feminine. His own gender plays no part. In the same way, {seine Schwester} is "his sister" and {ihr Bruder} is "her brother".
+
+## Step 3: the object
+After verbs such as {haben}, {suchen} and {brauchen}, only the masculine changes. It gets {-en}:
+
+- {Das ist mein Schlüssel.} but {Ich suche meinen Schlüssel.}
+- {Das ist meine Tasse.} and {Ich suche meine Tasse.}
+- {Das ist mein Handy.} and {Ich suche mein Handy.}
+
+This is the accusative. You can read more about it in [Akkusativ or Dativ](tag:01-23) when you are ready.
+
+> {Euer} loses an e when it gets an ending: {euer Auto}, but {eure Wohnung} and {euren Garten}.
+
+## Practise with real things
+Put five objects from your bag on the table and say what they are. Then speak about someone else: {Das ist Karim. Das ist sein Rucksack. Er sucht seinen Schlüssel.} Now do the same for Lena: {Das ist ihr Rucksack. Sie sucht ihren Schlüssel.}
+
+Family photos work even better, because the people bring their gender with them. The words for it are in our article on [German family members](tag:01-26). If you are unsure whether a noun is {der}, {die} or {das}, check that first; the ending depends on it.
+
+quiz: The key belongs to Anna. Complete the sentence: {Anna sucht ___ Schlüssel.}
+- [ ] {ihr}
+- [x] {ihren}
+- [ ] {seinen}
+! The owner is Anna ({sie}), so you need {ihr-}. {Der Schlüssel} is masculine and the object, so the ending is {-en}.
+=== de
+titel: mein, dein, sein, ihr: So benutzt du die Wörter
+seo: Possessivartikel: mein, dein, sein, ihr (A1)
+meta: Mein Handy, meine Tasse, meinen Schlüssel: Lerne die Possessivartikel mit einer Tabelle, einfachen Beispielen und einer kurzen Übung.
+alt: Eine Frau am Schreibtisch mit Büchern, Handy, Schlüssel, Tasse und Rucksack
+---
+Was liegt auf deinem Schreibtisch? Vielleicht das: mein Handy, mein Schlüssel, meine Tasse, meine Bücher. „Mein“ und „meine“ sagen: Das gehört mir.
+
+## Wem gehört es?
+
+| Person | Artikel | Beispiel |
+| ich | mein | mein Buch |
+| du | dein | dein Buch |
+| er, es | sein | sein Buch |
+| sie (eine Frau) | ihr | ihr Buch |
+| wir | unser | unser Buch |
+| ihr | euer | euer Buch |
+| sie (viele Personen) | ihr | ihr Buch |
+| Sie | Ihr | Ihr Buch |
+
+„Ihr“ mit großem I ist höflich: Frau Kaya, ist das Ihr Handy?
+
+## Welche Endung ist richtig?
+Das Nomen ist wichtig:
+
+- der Schlüssel: mein Schlüssel
+- das Handy: mein Handy
+- die Tasse: meine Tasse
+- die Bücher (Plural): meine Bücher
+
+Auch ein Mann sagt „meine Tasse“, denn es heißt „die Tasse“.
+
+## Ich suche meinen Schlüssel
+Nach „haben“, „suchen“ und „brauchen“ steht der Akkusativ. Nur das maskuline Wort ändert sich:
+
+- Das ist mein Schlüssel. Ich suche meinen Schlüssel.
+- Das ist meine Tasse. Ich suche meine Tasse.
+- Das ist mein Handy. Ich suche mein Handy.
+
+> Bei „euer“ fällt oft ein e weg: euer Auto, aber eure Wohnung.
+
+## Übung
+Leg fünf Sachen auf den Tisch und sprich: Das ist mein Rucksack. Dann sprich über andere Personen: Das ist Karim. Das ist sein Rucksack. Das ist Lena. Das ist ihr Rucksack. Du kannst auch über deine [Familie](tag:01-26) sprechen: Das ist meine Schwester.
+
+quiz: Der Schlüssel gehört Anna. Ergänze: Anna sucht ___ Schlüssel.
+- [ ] ihr
+- [x] ihren
+- [ ] seinen
+! Anna ist eine Frau, also „ihr“. „Der Schlüssel“ ist maskulin und steht im Akkusativ: ihren Schlüssel.
+=== ar
+titel: mein و dein و sein و ihr: أدوات الملكية بالألمانية
+seo: أدوات الملكية بالألمانية: mein, dein, sein, ihr
+meta: كيف تقول «مفتاحي» و«كتابها» بالألمانية؟ جدول واضح لأدوات الملكية، وشرح للنهايات الصحيحة، والفرق بين ihr و Ihr، مع تمرين قصير.
+alt: امرأة إلى مكتبها ومعها كتبها وهاتفها ومفتاحها وكوبها وحقيبة ظهرها
+---
+«كتابي» كلمة واحدة في العربية، وكلمتان في الألمانية: {mein Buch}. فالملكية عندنا ضمير متصل بآخر الاسم، وعندهم كلمة مستقلة تقف قبله وتأخذ مكان أداة التعريف. لذلك لا تقل {das mein Buch}.
+
+## الخطوة الأولى: من المالك؟
+
+| الضمير | أداة الملكية | مثال |
+| {ich} | {mein} | {mein Buch} كتابي |
+| {du} | {dein} | {dein Buch} كتابكَ، كتابكِ |
+| {er, es} | {sein} | {sein Buch} كتابه |
+| {sie} (هي) | {ihr} | {ihr Buch} كتابها |
+| {wir} | {unser} | {unser Buch} كتابنا |
+| {ihr} (أنتم) | {euer} | {euer Buch} كتابكم |
+| {sie} (هم) | {ihr} | {ihr Buch} كتابهم |
+| {Sie} (للاحترام) | {Ihr} | {Ihr Buch} كتاب حضرتك |
+
+تأتي {ihr} إذن بمعنى «ـها» و«ـهم»، وبحرف كبير {Ihr} للمخاطبة الرسمية. والسياق يوضح المقصود: {Frau Kaya, ist das Ihr Handy?}
+
+## الخطوة الثانية: ما الشيء المملوك؟
+المالك يحدد الكلمة، والشيء يحدد النهاية:
+
+- المذكر: {mein Schlüssel}
+- المحايد: {mein Handy}
+- المؤنث: {meine Tasse}
+- الجمع: {meine Bücher}
+
+في العربية لا تتغير ياء «كوبي» و«حقيبتي» مع جنس الاسم. أما في الألمانية فيقول الرجل {meine Tasse} لأن {die Tasse} مؤنثة، ولا علاقة لذلك به هو. وكذلك {seine Schwester} أخته، و{ihr Bruder} أخوها.
+
+## الخطوة الثالثة: المفعول به
+بعد أفعال مثل {haben} و{suchen} و{brauchen} يتغير المذكر وحده ويأخذ {-en}:
+
+- {Das ist mein Schlüssel.} لكن {Ich suche meinen Schlüssel.}
+- {Das ist meine Tasse.} و{Ich suche meine Tasse.}
+- {Das ist mein Handy.} و{Ich suche mein Handy.}
+
+> تفقد {euer} حرف e عند إضافة نهاية: {euer Auto}، لكن {eure Wohnung}.
+
+## تمرين من حقيبتك
+ضع خمسة أشياء على الطاولة وسمّها، ثم تحدث عن غيرك: {Das ist Karim. Er sucht seinen Schlüssel. Das ist Lena. Sie sucht ihren Schlüssel.} وصور العائلة مناسبة جدًا لهذا التمرين، وكلماتها في مقال [أفراد العائلة بالألمانية](tag:01-26).
+
+quiz: المفتاح لآنا. أكمل الجملة: {Anna sucht ___ Schlüssel.}
+- [ ] {ihr}
+- [x] {ihren}
+- [ ] {seinen}
+! المالكة آنا ({sie}) فنحتاج إلى {ihr}، و{der Schlüssel} مذكر ومفعول به، فتصبح {ihren}.

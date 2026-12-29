@@ -1,0 +1,170 @@
+tag: 04-15
+stufe: A2
+slug_de: deutsche-woerter-rund-ums-geld
+links: vocabulary, a2, exercises
+siehe: 01-08, 03-12, 03-23
+vokabeln:
+- das Bargeld (singular) | cash | نقود نقدية
+- der Schein, -e | banknote | ورقة نقدية
+- die Münze, -n | coin | قطعة نقدية
+- sparen, spart, hat gespart | to save (money) | يدّخر
+- ausgeben, gibt aus, hat ausgegeben | to spend (money) | ينفق
+- leihen, leiht, hat geliehen | to lend; to borrow | يعير؛ يستعير
+- schulden, schuldet, hat geschuldet | to owe | يدين (لشخص) بـ
+- pleite | broke | مفلس
+=== en
+titel: German words about money
+seo: German money vocabulary: spend, save, lend, owe
+meta: Schein, Münze, sparen, ausgeben, leihen: everyday German words about money, the verb that means both lend and borrow, and what Kohle has to do with it.
+alt: Three friends sit at a table with papers, a calculator and a piggy bank
+---
+Three friends want to go away for a weekend. On the table are a calculator, a few bills and the piggy bank. What do they need to say? Not much about banks, but a lot about counting, sharing and borrowing.
+
+## Notes, coins and change
+- {das Bargeld}: cash
+- {der Schein, die Scheine}: notes. {Hast du einen Zwanziger?} asks for a 20-euro note.
+- {die Münze, die Münzen}: coins
+- {das Kleingeld}: small change
+- {das Sparschwein}: the piggy bank, literally "savings pig"
+
+At a till, two more words help. {Haben Sie es passend?} asks if you have the exact amount. If not, you get {das Wechselgeld} back.
+
+{Das Geld} itself is singular: {Das Geld ist weg.} It is never {die Geld}.
+
+## Five verbs for one weekend
+
+| Verb | Example |
+| {verdienen} (to earn) | {Mia verdient in der Bäckerei Geld.} |
+| {sparen} (to save) | {Wir sparen für eine Reise.} |
+| {ausgeben} (to spend) | {Ich gebe zu viel Geld für Kaffee aus.} |
+| {sich leisten} (to afford) | {Das Hotel können wir uns nicht leisten.} |
+| {schulden} (to owe) | {Du schuldest mir noch fünf Euro.} |
+
+Two traps for English speakers: the usual verb for making money at work is {verdienen}, not {machen}. And you {ausgeben} only money. Time is spent with {verbringen}: {Wir verbringen das Wochenende am See.}
+
+## Lend or borrow? One verb
+{Leihen} works in both directions. The little pronoun shows who gives and who takes:
+
+- {Ich leihe dir zehn Euro.} I lend you ten euros.
+- {Ich leihe mir zehn Euro von Omar.} I borrow ten euros from Omar.
+
+When the money returns, use {zurückgeben}: {Ich gebe dir das Geld am Freitag zurück.} The person is always in the dative, as with the verbs in [this article](tag:03-23).
+
+## Rich, broke, careful
+- {sparsam}: careful with money. This is usually a compliment.
+- {geizig}: stingy. This is not.
+- {großzügig}: generous
+- {pleite}: broke. {Ich bin pleite} is informal and common at the end of the month.
+
+Among friends you will also hear {die Kohle} (literally coal) or {die Knete} (modelling clay) for money: {Hast du genug Kohle dabei?} Use them with friends and keep them out of formal emails.
+
+> Learn a verb with its noun: {Geld sparen, Geld ausgeben, Geld verdienen}. The pair is easier to remember than two single words.
+
+For accounts and transfers, see [the words you need at the bank](tag:03-12). If the sums themselves are the problem, go back to [numbers and prices](tag:01-08).
+
+quiz: {Jonas hat mir zwanzig Euro geliehen.} Which sentence is true?
+- [ ] {Jonas schuldet mir zwanzig Euro.}
+- [x] {Ich schulde Jonas zwanzig Euro.}
+- [ ] {Jonas hat mir zwanzig Euro geschenkt.}
+! Jonas gave the money and I must return it, so I owe him. {Schenken} would mean that it was a present.
+=== de
+titel: Wörter rund ums Geld: sparen, ausgeben, leihen
+seo: Wortschatz Geld: wichtige Wörter mit Beispielen
+meta: Schein, Münze, Kleingeld, pleite: Lerne Wörter über Geld für den Alltag. Mit fünf wichtigen Verben und dem Unterschied bei „leihen“.
+alt: Drei Freunde sitzen mit Papieren, Taschenrechner und Sparschwein am Tisch
+---
+Drei Freunde möchten am Wochenende wegfahren. Auf dem Tisch sind ein Taschenrechner und ein Sparschwein. Reicht das Geld?
+
+## Scheine, Münzen und Kleingeld
+- das Bargeld: Scheine und Münzen
+- der Schein: zum Beispiel ein Zwanziger (20 Euro)
+- die Münze: zum Beispiel ein Euro oder 50 Cent
+- das Kleingeld: viele kleine Münzen
+- das Sparschwein: Dort sammelst du Geld.
+
+An der Kasse hörst du: „Haben Sie es passend?“ Wenn du zu viel gibst, bekommst du Wechselgeld zurück.
+
+## Fünf wichtige Verben
+
+| Verb | Beispiel |
+| verdienen | Mia verdient in der Bäckerei Geld. |
+| sparen | Wir sparen für eine Reise. |
+| ausgeben | Ich gebe zu viel Geld für Kaffee aus. |
+| sich leisten | Das Hotel können wir uns nicht leisten. |
+| schulden | Du schuldest mir noch fünf Euro. |
+
+Geld gibst du aus, aber Zeit verbringst du: Wir verbringen das Wochenende am See.
+
+## Leihen hat zwei Richtungen
+- Ich leihe **dir** zehn Euro. (Du bekommst das Geld.)
+- Ich leihe **mir** zehn Euro von Omar. (Ich bekomme das Geld.)
+
+Später sagst du: Ich gebe dir das Geld am Freitag zurück. Die Person steht im [Dativ](tag:03-23).
+
+## Wie ist die Person?
+Eine sparsame Person gibt wenig Geld aus. Das ist meistens positiv. „Geizig“ ist negativ. Eine großzügige Person gibt gern. Und wer pleite ist, hat kein Geld mehr.
+
+Unter Freunden sagt man auch „Kohle“ oder „Knete“. In einer formellen E-Mail passen diese Wörter nicht.
+
+> Lerne das Verb zusammen mit dem Nomen: Geld sparen, Geld ausgeben, Geld verdienen.
+
+Brauchst du Wörter für die Bank? Lies den Text über das [Bankkonto](tag:03-12).
+
+quiz: „Jonas hat mir zwanzig Euro geliehen.“ Welcher Satz stimmt?
+- [ ] Jonas schuldet mir zwanzig Euro.
+- [x] Ich schulde Jonas zwanzig Euro.
+- [ ] Jonas hat mir zwanzig Euro geschenkt.
+! Ich habe das Geld bekommen und muss es zurückgeben. Ein Geschenk muss man nicht zurückgeben.
+=== ar
+titel: كلمات ألمانية عن المال: من الادخار إلى الإفلاس
+seo: مفردات المال بالألمانية: يدّخر وينفق ويستعير
+meta: كلمات المال اليومية في الألمانية: Schein وMünze وsparen وausgeben، والفعل leihen الذي يعني يعير ويستعير معًا، مع أمثلة واختبار قصير.
+alt: ثلاثة أصدقاء يجلسون إلى طاولة عليها أوراق وآلة حاسبة وحصالة
+---
+في العربية فعلان من جذر واحد: أعار واستعار. أما الألمانية فتكتفي بفعل واحد هو {leihen}، وعليك أن تنتبه إلى الضمير لتعرف من أعطى ومن أخذ. لنبدأ بالنقود نفسها.
+
+## أوراق وقطع وفكّة
+- {das Bargeld} النقود النقدية
+- {der Schein} الورقة النقدية، و{der Zwanziger} ورقة العشرين
+- {die Münze} القطعة المعدنية
+- {das Kleingeld} الفكّة
+- {das Sparschwein} الحصالة، ومعناها الحرفي «خنزير الادخار» لأن شكلها التقليدي خنزير صغير
+
+عند صندوق الدفع قد تسمع: {Haben Sie es passend?} أي هل معك المبلغ بالضبط؟ وما يعيده إليك البائع هو {das Wechselgeld}.
+
+كلمة {das Geld} مفردة في الألمانية، مع أننا نقول «النقود» بصيغة الجمع: {Das Geld ist weg.} ذهبت النقود.
+
+## خمسة أفعال أساسية
+
+| الفعل | مثال |
+| {verdienen} يكسب | {Mia verdient in der Bäckerei Geld.} |
+| {sparen} يدّخر | {Wir sparen für eine Reise.} |
+| {ausgeben} ينفق | {Ich gebe zu viel Geld für Kaffee aus.} |
+| {sich leisten} يقدر على ثمنه | {Das Hotel können wir uns nicht leisten.} |
+| {schulden} يدين بـ | {Du schuldest mir noch fünf Euro.} |
+
+نقول بالعربية «أنفقت المال» و«قضيت الوقت»، والألمانية تفرّق بينهما أيضًا: {Geld ausgeben} و{Zeit verbringen}.
+
+## أعار أم استعار؟
+- {Ich leihe dir zehn Euro.} أعيرك عشرة يوروهات.
+- {Ich leihe mir zehn Euro von Omar.} أستعير عشرة يوروهات من عمر.
+
+الضمير {dir} يدل على أنك تعطي، و{mir} على أنك تأخذ لنفسك. وعند الرد تقول: {Ich gebe dir das Geld am Freitag zurück.} والشخص هنا دائمًا في حالة {Dativ}، كما في [هذه الأفعال](tag:03-23).
+
+## بخيل أم مقتصد؟
+- {sparsam} مقتصد، وهي صفة إيجابية غالبًا
+- {geizig} بخيل، وهي صفة سلبية
+- {großzügig} كريم
+- {pleite} مفلس، وتقال بين الأصدقاء: {Ich bin pleite.}
+
+وستسمع بين الأصدقاء {die Kohle}، أي «الفحم»، و{die Knete}، أي «المعجون»، بمعنى المال. لا تستعملهما في رسالة رسمية.
+
+> احفظ الفعل مع الاسم: {Geld sparen, Geld ausgeben, Geld verdienen}.
+
+أما كلمات الحساب والتحويل فتجدها في مقال [فتح حساب بنكي](tag:03-12).
+
+quiz: {Jonas hat mir zwanzig Euro geliehen.} أي جملة صحيحة؟
+- [ ] {Jonas schuldet mir zwanzig Euro.}
+- [x] {Ich schulde Jonas zwanzig Euro.}
+- [ ] {Jonas hat mir zwanzig Euro geschenkt.}
+! أعطاني يوناس المال وعليّ أن أعيده، فأنا المدين له. أما {schenken} فتعني أنه أهداه إليّ.

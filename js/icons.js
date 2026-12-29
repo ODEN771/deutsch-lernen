@@ -24,6 +24,8 @@ export const ICONS = {
   speaker: 'M4 9.5h3l5-4v13l-5-4H4z M16 9a4.5 4.5 0 0 1 0 6 M18.5 6.5a8 8 0 0 1 0 11',
   mute: 'M4 9.5h3l5-4v13l-5-4H4z M16 9.5l5 5 M21 9.5l-5 5',
   play: '*M7 4.5v15l12-7.5z',
+  vonvorn: 'M4 4.5v5h5M4.6 14.5a8 8 0 1 0 .9-7.3L4 9.5',
+  pause: '*M6.5 5h4v14h-4zM13.5 5h4v14h-4z',
   stop: '*M6.5 6.5h11v11h-11z',
   record: '*M12 18.5a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13z',
   mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M6 11a6 6 0 0 0 12 0 M12 17v4 M9 21h6',
@@ -67,7 +69,7 @@ export const ICONS = {
 export const EMOJI = {
   '🏠': 'home', '🎓': 'cap', '🧩': 'shapes', '📚': 'book', '📖': 'bookOpen', '🎧': 'headphones', '👂': 'headphones', '✍': 'pen', '🗣': 'speech',
   '🎮': 'gamepad', '📝': 'clipboard', '📈': 'chart', '👤': 'user', '🧑': 'user', '🔥': 'flame', '⭐': 'star', '🌟': 'star', '★': 'star', '🎯': 'target', '🍯': 'hexagon',
-  '🌧': 'rain', '🔗': 'link', '🧱': 'blocks', '🐲': 'zap', '💥': 'zap', '🔊': 'speaker', '🔇': 'mute', '▶': 'play', '⏹': 'stop', '⏺': 'record', '🎙': 'mic', '🔁': 'repeat',
+  '🌧': 'rain', '🔗': 'link', '🧱': 'blocks', '🐲': 'zap', '💥': 'zap', '🔊': 'speaker', '🔇': 'mute', '▶': 'play', '⏹': 'stop', '⏸': 'pause', '⏮': 'vonvorn', '⏺': 'record', '🎙': 'mic', '🔁': 'repeat',
   '📜': 'award', '🏅': 'award', '🏆': 'trophy', '🔎': 'search', '🔍': 'search', '⚠': 'warn', '📄': 'file', '⏱': 'timer', '🗂': 'cards', '🗺': 'map', '💡': 'bulb',
   '🔒': 'lock', '🔓': 'unlock', '📓': 'notebook', '🐢': 'gauge', '🧭': 'compass', '📐': 'ruler', '🚀': 'rocket', '💯': 'checkCircle', '⬇': 'download', '⬆': 'upload',
   '🎉': 'sparkles', '🗑': 'trash', '☀': 'sun', '🖨': 'printer', '🛠': 'tool', '✔': 'check', '✘': 'x', '↻': 'refresh', '🌱': 'sprout', '🌿': 'leaf', '🌳': 'tree', '🏔': 'mountain', '☰': 'menu',

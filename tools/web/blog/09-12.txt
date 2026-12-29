@@ -1,0 +1,153 @@
+tag: 09-12
+stufe: A2
+slug_de: woerterbuch-richtig-benutzen
+links: vocabulary, reading, a2, grammar
+siehe: 09-02, 02-26, 01-29
+vokabeln:
+- das Wörterbuch, ¨-er | dictionary | قاموس، معجم
+- nachschlagen, schlägt nach, hat nachgeschlagen | to look up | يبحث في القاموس
+- der Eintrag, ¨-e | entry | مدخل (في القاموس)
+- die Bedeutung, -en | meaning | معنى
+- die Abkürzung, -en | abbreviation | اختصار
+- die Grundform, -en | base form | الصيغة الأساسية
+- das Beispiel, -e | example | مثال
+=== en
+titel: How to use a German dictionary well
+seo: How to use a German dictionary: a guide for learners
+meta: Find the right German word in a dictionary: base forms, separable verbs, abbreviations like jmdm., long compounds and a quick test before you use a word.
+alt: A man at a desk full of books raises his fist happily and holds an open book
+---
+You type {ging} and get "went". Fine, but the sentence was {Der Film ging um elf Uhr zu Ende}, and nobody went anywhere. A dictionary gives good answers when you ask it the right question. These are the questions.
+
+## Before you search: find the base form
+Dictionaries list verbs in the infinitive and nouns in the singular. So you first take the word back to its start.
+
+| In the text | Look up |
+| {die Häuser} | {das Haus} |
+| {sie half} | {helfen} |
+| {er rief … an} | {anrufen} |
+| {den größeren} | {groß} |
+
+The third line is the most common trap. If a small word such as {an}, {auf}, {ab} or {vor} stands alone at the end of a sentence, it may belong to the verb. {Rufen} is to shout, {anrufen} is to phone. More about these verbs is in our article on [separable verbs](tag:01-29).
+
+Can't find a long word? Cut it. Read the last part first, because it carries the main meaning: {der Regenschirm} is {Regen} plus {Schirm}, an umbrella for rain.
+
+## What an entry tells you
+A good entry gives much more than a translation. For a noun, note the article and the plural. For a verb, note the case. The case hides in abbreviations:
+
+- {jmdn.} = {jemanden}, a person in the accusative: {jmdn. fragen}
+- {jmdm.} = {jemandem}, a person in the dative: {jmdm. helfen}
+- {etw.} = {etwas}, a thing
+- {ugs.} = {umgangssprachlich}, informal
+
+So {jmdm. etw. zeigen} already contains a whole sentence pattern: {Ich zeige dir das Foto.}
+
+## Choose the right meaning
+Never take the first translation automatically. Read the examples and ask which one is close to your sentence. {Die Bank} can be a bench or a place for money, and [other words with two meanings](tag:09-02) are just as tricky.
+
+If you go from your language into German, do one more check. Look up the German word you have found in the other direction. Does your meaning come back? If something quite different appears, choose another word.
+
+## Two tools worth knowing
+Two monolingual dictionaries can be used online free of charge: {duden.de} and {dwds.de}, a project of the Berlin-Brandenburg Academy of Sciences (as of 2026). At A2 use a bilingual dictionary for the meaning and these two for the article, the plural and the spelling. From B1 on, try reading the German explanation first.
+
+> Do not look up every word. Mark unknown words, finish the paragraph, and then check only the ones you still need. Write each one down with a short sentence.
+
+How to keep those words in your head is another story, told in [remembering vocabulary faster](tag:01-03).
+
+quiz: You read: {Er rief mich gestern an.} Which word do you look up?
+- [ ] {rufen}
+- [x] {anrufen}
+- [ ] {riefen}
+! {Rief … an} is the past of the separable verb {anrufen}, to phone. {Riefen} is a past form, not a base form, and {rufen} means to call out.
+=== de
+titel: So benutzt du ein Wörterbuch richtig
+seo: Wörterbuch richtig benutzen: Tipps für Deutschlerner
+meta: Wie findest du das richtige Wort? Grundform suchen, Abkürzungen verstehen, lange Wörter teilen und die passende Bedeutung wählen. Mit vielen Beispielen.
+alt: Ein Mann sitzt an einem Tisch voller Bücher, hält ein offenes Buch und freut sich
+---
+Du liest: „Er rief mich gestern an.“ Du suchst „rief“ im Wörterbuch und verstehst den Satz trotzdem nicht. Das liegt nicht am Wörterbuch. Du brauchst zuerst die richtige Form.
+
+## 1. Such die Grundform
+Verben stehen im Infinitiv, Nomen stehen im Singular.
+
+| Im Text | Im Wörterbuch |
+| die Häuser | das Haus |
+| sie half | helfen |
+| er rief … an | anrufen |
+| den größeren | groß |
+
+Steht am Satzende ein kleines Wort wie „an“, „auf“ oder „ab“? Dann gehört es vielleicht zum Verb. Mehr dazu steht im Artikel über [trennbare Verben](tag:01-29).
+
+Ein Wort ist sehr lang? Dann teile es: der Regenschirm = Regen + Schirm. Der letzte Teil ist am wichtigsten.
+
+## 2. Lies den ganzen Eintrag
+Bei Nomen brauchst du den Artikel und den Plural. Bei Verben brauchst du den Kasus. Diese Abkürzungen helfen dir:
+
+- jmdn. = jemanden (Akkusativ): jmdn. fragen
+- jmdm. = jemandem (Dativ): jmdm. helfen
+- etw. = etwas
+- ugs. = umgangssprachlich
+
+Ein Beispiel für „jmdm. etw. zeigen“: Ich zeige dir das Foto.
+
+## 3. Wähle die passende Bedeutung
+Nimm nicht immer die erste Übersetzung. Lies die Beispiele. Welches Beispiel passt zu deinem Satz? Eine Bank ist zum Sitzen da oder für dein Geld. Noch mehr [Wörter mit zwei Bedeutungen](tag:09-02) findest du hier im Blog.
+
+Du suchst ein deutsches Wort? Dann mach einen Test: Such das deutsche Wort auch in der anderen Richtung. Kommt deine Bedeutung zurück? Gut.
+
+## 4. Zwei gute Adressen
+Die Wörterbücher auf duden.de und dwds.de kannst du im Internet kostenlos benutzen (Stand 2026). Sie erklären die Wörter auf Deutsch. Dort findest du auch den Artikel, den Plural und die Schreibung.
+
+> Schlag nicht jedes Wort nach. Lies erst den Absatz zu Ende. Such dann nur die Wörter, die du wirklich brauchst.
+
+quiz: Du liest: „Er rief mich gestern an.“ Welches Wort suchst du im Wörterbuch?
+- [ ] rufen
+- [x] anrufen
+- [ ] riefen
+! „Rief … an“ kommt vom trennbaren Verb „anrufen“. „Rufen“ hat eine andere Bedeutung, und „riefen“ ist keine Grundform.
+=== ar
+titel: كيف تستعمل القاموس الألماني استعمالًا صحيحًا؟
+seo: استعمال القاموس الألماني: دليل عملي للمتعلمين
+meta: كيف تجد الكلمة الصحيحة في القاموس الألماني؟ الصيغة الأساسية، والأفعال المنفصلة، واختصارات مثل jmdm.، والكلمات الطويلة، واختيار المعنى المناسب.
+alt: رجل سعيد يجلس إلى طاولة مليئة بالكتب، يمسك كتابًا مفتوحًا ويرفع قبضته
+---
+في المعجم العربي التقليدي تبحث عن الجذر: «مكتبة» تجدها تحت «كتب». أما القاموس الألماني فمرتب بحسب الحرف الأول من الكلمة، ولا حاجة فيه إلى جذر. ومع ذلك تحتاج إلى خطوة قبل البحث: أن تعيد الكلمة إلى صيغتها الأساسية.
+
+## أولًا: ابحث عن الصيغة الأساسية
+تجد الفعل في المصدر {Infinitiv}، والاسم في المفرد:
+
+| في النص | في القاموس |
+| {die Häuser} | {das Haus} |
+| {sie half} | {helfen} |
+| {er rief … an} | {anrufen} |
+| {den größeren} | {groß} |
+
+السطر الثالث هو الفخ الأكثر شيوعًا. إذا رأيت في آخر الجملة كلمة صغيرة مثل {an} أو {auf} أو {ab}، فقد تكون جزءًا من الفعل: {rufen} معناه «ينادي»، و{anrufen} معناه «يتصل بالهاتف». راجع مقال [الأفعال المنفصلة](tag:01-29).
+
+وإذا لم تجد كلمة طويلة فقسّمها، وابدأ من جزئها الأخير لأنه يحمل المعنى الرئيسي: {der Regenschirm} من {Regen} أي مطر، و{Schirm} أي مظلة.
+
+## ثانيًا: اقرأ المدخل كله
+مع الاسم سجّل أداة التعريف والجمع، ومع الفعل سجّل الحالة الإعرابية. والحالة مختبئة في الاختصارات:
+
+- {jmdn.} = {jemanden}: شخص في {Akkusativ}، مثل {jmdn. fragen}
+- {jmdm.} = {jemandem}: شخص في {Dativ}، مثل {jmdm. helfen}
+- {etw.} = {etwas}: شيء ما
+- {ugs.} = {umgangssprachlich}: من لغة الحديث اليومي
+
+فعبارة {jmdm. etw. zeigen} تعطيك جملة كاملة: {Ich zeige dir das Foto.} أريك الصورة.
+
+## ثالثًا: اختر المعنى المناسب
+لا تأخذ الترجمة الأولى دائمًا، بل اقرأ الأمثلة وابحث عن المثال الأقرب إلى جملتك. كلمة {die Bank} تعني المصرف وتعني المقعد أيضًا، مثلما تعني «عين» في العربية أشياء كثيرة. وتجد غيرها في مقال [كلمات لها معنيان](tag:09-02).
+
+وعندما تنتقل من العربية إلى الألمانية، اختبر الكلمة التي وجدتها: ابحث عنها في الاتجاه المعاكس. هل عاد إليك المعنى الذي تريده؟ إن ظهر معنى بعيد فاختر كلمة أخرى.
+
+## رابعًا: موقعان مفيدان
+يمكنك استعمال {duden.de} و{dwds.de} مجانًا على الإنترنت (حتى عام 2026)، وهما يشرحان الكلمات بالألمانية. في مستوى A2 خذ المعنى من قاموس ثنائي اللغة، ثم تأكد فيهما من أداة التعريف والجمع والإملاء.
+
+> لا تبحث عن كل كلمة. أكمل الفقرة أولًا، ثم ابحث عن الكلمات التي ما زلت تحتاج إليها، واكتب كلًّا منها في جملة قصيرة.
+
+quiz: تقرأ: {Er rief mich gestern an.} عن أي كلمة تبحث في القاموس؟
+- [ ] {rufen}
+- [x] {anrufen}
+- [ ] {riefen}
+! {rief … an} ماضي الفعل المنفصل {anrufen} أي «يتصل بالهاتف». أما {rufen} فمعناه «ينادي»، و{riefen} صيغة ماضٍ وليست صيغة أساسية.

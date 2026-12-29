@@ -1,0 +1,137 @@
+tag: 06-01
+stufe: A2
+slug_de: kindertag-weltkindertag-unterschied
+links: a2, reading, vocabulary
+siehe: 05-28, 05-12, 06-19
+vokabeln:
+- der Kindertag, -e | Children's Day | يوم الطفل
+- der Feiertag, -e | public holiday | عطلة رسمية
+- feiern, feiert, hat gefeiert | to celebrate | يحتفل
+- das Kinderrecht, -e | children's right | حق من حقوق الطفل
+- das Fest, -e | party, festival | احتفال، مهرجان
+- der Spielplatz, ¨-e | playground | ملعب أطفال
+- das Bundesland, ¨-er | federal state | ولاية اتحادية
+=== en
+titel: Children's Day in Germany: June or September?
+seo: Children's Day in Germany: 1 June or 20 September?
+meta: Germany has two Children's Days, 1 June and 20 September. Where the two dates come from, who gets a day off, and what to say to children in German.
+alt: Young people play football in a park while someone plays the guitar under a tree
+---
+Ask two people in Germany when Children's Day is, and you may get two answers. One says 1 June, the other 20 September. Both are right, and the reason is a piece of German history.
+
+## Two states, two dates
+From 1949 to 1990 there were two German states. East Germany, the {DDR}, celebrated {der Internationale Kindertag} on 1 June from 1950 on. Many other countries, especially in Eastern Europe, use the same date.
+
+In 1954 the United Nations recommended that every country should have a children's day of its own and left the date open. West Germany settled on 20 September. This day is called {der Weltkindertag}.
+
+After reunification neither date disappeared. Many people who grew up in the east still think of 1 June first.
+
+| | {Internationaler Kindertag} | {Weltkindertag} |
+| Date | 1 June | 20 September |
+| Roots in Germany | East | West |
+| Public holiday | no | only in Thuringia |
+
+## Who has the day off?
+The first of June is not a public holiday anywhere in Germany. The 20th of September is different in one federal state. In {Thüringen} it has been a public holiday since 2019, and as of 2026 no other state has followed. {In Thüringen haben die Kinder am 20. September schulfrei.}
+
+## What happens on these days
+There is no fixed custom. Some families give a small present or go for an ice cream. Towns, clubs and nurseries may organise a {Kinderfest} with games, music and face painting. In September, organisations often use the day to talk about {Kinderrechte}: the right to education, to play and to be heard.
+
+Useful sentences for the day:
+
+- {Alles Gute zum Kindertag!} Happy Children's Day!
+- {Was möchtest du heute machen?} What would you like to do today?
+- {Gehen wir auf den Spielplatz?} Shall we go to the playground?
+- {Wer möchte ein Eis?} Who would like an ice cream?
+
+## A look at the word
+{Der Kindertag} is made of {Kinder} and {Tag}. The first part is the plural form, because the day is for all children. The same form sits in {der Kindergarten}, which has [its own story](tag:05-28). The last part decides the article: {der Tag}, so {der Kindertag}. More about such words is in our article on [how German builds long words](tag:02-26).
+
+> Say the date with {am}: {am ersten Juni}, {am zwanzigsten September}.
+
+quiz: Your friend lives in Erfurt, in Thuringia, and says: {Am 20. September muss ich nicht arbeiten.} Why?
+- [ ] {Sie hat Geburtstag.}
+- [x] {Der Weltkindertag ist in Thüringen ein Feiertag.}
+- [ ] {Der Weltkindertag ist in ganz Deutschland ein Feiertag.}
+! Only Thuringia has made 20 September a public holiday. In the other federal states it is a normal day.
+=== de
+titel: Kindertag in Deutschland: Juni oder September?
+seo: Kindertag oder Weltkindertag? Der Unterschied
+meta: Deutschland hat zwei Kindertage: am 1. Juni und am 20. September. Hier liest du, warum das so ist und wo die Menschen an diesem Tag frei haben.
+alt: Junge Leute spielen im Park Fußball, unter einem Baum spielt jemand Gitarre
+---
+Wann ist in Deutschland Kindertag? Manche Leute sagen: am 1. Juni. Andere sagen: am 20. September. Beide Antworten sind richtig.
+
+## Zwei Staaten, zwei Tage
+Von 1949 bis 1990 gab es zwei deutsche Staaten. In der DDR feierte man ab 1950 am 1. Juni den Internationalen Kindertag. Dieses Datum kennt man auch in vielen anderen Ländern.
+
+1954 empfahlen die Vereinten Nationen: Jedes Land soll einen Tag für die Kinder haben. In der Bundesrepublik wurde das der 20. September. Er heißt Weltkindertag. Heute gibt es in Deutschland beide Tage.
+
+| | Internationaler Kindertag | Weltkindertag |
+| Datum | 1. Juni | 20. September |
+| Geschichte | DDR | Bundesrepublik |
+| Feiertag | nein | nur in Thüringen |
+
+## Wer hat frei?
+Der 1. Juni ist in keinem Bundesland ein Feiertag. In Thüringen ist der 20. September seit 2019 ein Feiertag. Dort haben die Kinder schulfrei, und viele Eltern müssen nicht arbeiten. In den anderen Bundesländern ist es ein normaler Tag (Stand 2026).
+
+## Was machen die Familien?
+Es gibt keine feste Tradition. Manche Kinder bekommen ein kleines Geschenk. Manche Familien gehen Eis essen. In vielen Städten gibt es ein Kinderfest mit Musik und Spielen. Im September sprechen viele Organisationen über Kinderrechte, zum Beispiel über das Recht auf Bildung.
+
+- Alles Gute zum Kindertag!
+- Was möchtest du heute machen?
+- Gehen wir auf den Spielplatz?
+- Wer möchte ein Eis?
+
+> Beim Datum brauchst du „am“: am ersten Juni, am zwanzigsten September.
+
+Kinder und Tag: Aus zwei Wörtern wird ein neues Wort. Das letzte Wort bestimmt den Artikel. Es heißt der Tag, also auch der Kindertag. Noch ein Wort mit „Kinder“ ist der [Kindergarten](tag:05-28).
+
+quiz: Deine Freundin wohnt in Erfurt in Thüringen. Sie sagt: „Am 20. September muss ich nicht arbeiten.“ Warum?
+- [ ] Sie hat Geburtstag.
+- [x] Der Weltkindertag ist in Thüringen ein Feiertag.
+- [ ] Der Weltkindertag ist in ganz Deutschland ein Feiertag.
+! Nur in Thüringen ist der 20. September ein Feiertag. In den anderen Bundesländern ist er ein normaler Tag.
+=== ar
+titel: يوم الطفل في ألمانيا: في يونيو أم في سبتمبر؟
+seo: يوم الطفل في ألمانيا: 1 يونيو أم 20 سبتمبر؟
+meta: لألمانيا يومان للطفل: الأول من يونيو والعشرون من سبتمبر. اقرأ من أين جاء التاريخان، وأين يكون اليوم عطلة رسمية، وماذا تقول للأطفال بالألمانية.
+alt: شباب يلعبون كرة القدم في حديقة عامة وشخص يعزف الغيتار تحت شجرة
+---
+في ألمانيا لا يوم واحد للطفل، بل يومان. اسأل شخصًا من لايبزيغ فقد يقول لك: الأول من يونيو، واسأل آخر من كولونيا فقد يقول: العشرون من سبتمبر. وكلاهما على حق.
+
+## دولتان وتاريخان
+بين عامي 1949 و1990 كانت هناك دولتان ألمانيتان. احتفلت ألمانيا الشرقية، واسمها بالألمانية {die DDR}، بيوم الطفل العالمي {der Internationale Kindertag} في الأول من يونيو ابتداءً من عام 1950. وهو التاريخ المعروف أيضًا في بلدان كثيرة، ولا سيما في شرق أوروبا.
+
+وفي عام 1954 أوصت الأمم المتحدة بأن يخصص كل بلد يومًا للأطفال، وتركت له اختيار التاريخ. فكان في ألمانيا الغربية العشرين من سبتمبر، واسمه {der Weltkindertag}. وبعد إعادة توحيد البلاد بقي اليومان معًا.
+
+| | {Internationaler Kindertag} | {Weltkindertag} |
+| التاريخ | 1 يونيو | 20 سبتمبر |
+| أصله في ألمانيا | الشرق | الغرب |
+| عطلة رسمية؟ | لا | في تورينغن فقط |
+
+## من لا يعمل في هذا اليوم؟
+الأول من يونيو ليس عطلة رسمية في أي ولاية. أما العشرون من سبتمبر فهو عطلة رسمية في ولاية تورينغن {Thüringen} منذ عام 2019، وهي الولاية الوحيدة التي أقرته حتى عام 2026.
+
+{In Thüringen haben die Kinder am 20. September schulfrei.} أي: لا مدرسة للأطفال في تورينغن في هذا اليوم. وكلمة {schulfrei} مركبة من «مدرسة» و«خالٍ من».
+
+## كيف يحتفل الناس؟
+لا توجد عادة ثابتة. بعض الأسر تقدم هدية صغيرة أو تخرج لتناول المثلجات، وقد تنظم المدن والجمعيات مهرجانًا للأطفال {ein Kinderfest} فيه ألعاب وموسيقى. وفي سبتمبر تتحدث منظمات كثيرة عن حقوق الطفل {die Kinderrechte}، مثل الحق في التعليم واللعب.
+
+جمل تقولها للأطفال:
+
+- {Alles Gute zum Kindertag!} كل عام وأنت بخير بمناسبة يوم الطفل!
+- {Was möchtest du heute machen?} ماذا تحب أن تفعل اليوم؟
+- {Gehen wir auf den Spielplatz?} هل نذهب إلى الملعب؟
+- {Wer möchte ein Eis?} من يريد المثلجات؟
+
+## نظرة إلى الكلمة
+نقول بالعربية «يوم الطفل» بالإضافة، والمضاف أولًا. أما الألمانية فتلصق الكلمتين وتعكس الترتيب: {Kinder} ثم {Tag}. والكلمة الأخيرة هي التي تحدد أداة التعريف: {der Tag}، إذن {der Kindertag}. وتجد شرحًا أوسع في مقال [الكلمات الألمانية المركبة](tag:02-26)، وقصة كلمة أخرى من العائلة نفسها في مقال [روضة الأطفال](tag:05-28).
+
+> مع التاريخ استعمل {am}: {am ersten Juni} و{am zwanzigsten September}.
+
+quiz: صديقتك تسكن في إرفورت بولاية تورينغن وتقول: {Am 20. September muss ich nicht arbeiten.} لماذا؟
+- [ ] {Sie hat Geburtstag.}
+- [x] {Der Weltkindertag ist in Thüringen ein Feiertag.}
+- [ ] {Der Weltkindertag ist in ganz Deutschland ein Feiertag.}
+! تورينغن وحدها جعلت العشرين من سبتمبر عطلة رسمية، وهو في بقية الولايات يوم عادي.

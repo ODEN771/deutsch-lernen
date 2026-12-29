@@ -1,0 +1,128 @@
+tag: 10-03
+stufe: B1
+slug_de: tag-der-deutschen-einheit-3-oktober
+links: reading, b1, vocabulary
+siehe: 10-07, 08-13, 11-09
+vokabeln:
+- die Einheit | unity | الوحدة
+- die Wiedervereinigung | reunification | إعادة التوحيد
+- der Beitritt, -e | accession, joining | الانضمام
+- beitreten, tritt bei, ist beigetreten | to join (a state, an organisation) | ينضم إلى
+- der Vertrag, ¨-e | treaty, contract | معاهدة، عقد
+- der Feiertag, -e | public holiday | عطلة رسمية
+- das Bundesland, ¨-er | federal state | ولاية اتحادية
+=== en
+titel: 3 October: why Germany celebrates the Day of German Unity
+seo: Day of German Unity: what happened on 3 October 1990?
+meta: Germany became one state again on 3 October 1990. Follow the steps from the open Wall to the treaty and learn how the public holiday is spent.
+alt: People celebrate at the open Berlin Wall as a white car drives through, with the Brandenburg Gate behind
+---
+On 3 October 1990 the German Democratic Republic, the {DDR}, joined the Federal Republic of Germany. After more than forty years there was one German state again. The date is a public holiday in the whole country: {der Tag der Deutschen Einheit}.
+
+## Not the day the Wall opened
+Many people think first of the open Wall in Berlin, as in the picture. That was on 9 November 1989, almost eleven months earlier. The holiday marks the day on which unity became law. The ninth of November carries [other memories as well](tag:11-09), above all the pogroms of 1938.
+
+## Eleven months in five steps
+1. **9 November 1989:** The border opens.
+2. **18 March 1990:** The people of the {DDR} elect their parliament, the {Volkskammer}, in a free vote for the first time.
+3. **23 August 1990:** The {Volkskammer} decides that the {DDR} will join the Federal Republic on 3 October. 294 members vote for it, 62 against, and 7 abstain.
+4. **31 August 1990:** Both governments sign the {Einigungsvertrag}, the Unification Treaty.
+5. **3 October 1990:** The accession takes effect.
+
+The fourteen districts of the {DDR} were replaced by five states: Brandenburg, Mecklenburg-Vorpommern, Saxony, Saxony-Anhalt and Thuringia. East and West Berlin became one state too, and the city became the capital.
+
+## How the day is spent
+Public holidays are normally a matter for the individual states. This one is the exception, because it was fixed for all of Germany in the {Einigungsvertrag}. Shops are generally closed.
+
+The official celebration moves from place to place. The host is the state that chairs the {Bundesrat} at the time. In 2026 it was Bremen; for 2027 Düsseldorf is planned.
+
+Since 1997 many mosques have also opened their doors to visitors on this date. The {Tag der offenen Moschee} was placed on the national holiday on purpose, to show that Muslims are part of the country.
+
+## Words for this subject
+- {die Wiedervereinigung}: the usual word in conversation and in the media
+- {die Deutsche Einheit}: the more official term
+- {der Beitritt}: the legal step of joining
+- {die Wende}: the time of change in 1989 and 1990
+
+{Beitreten} takes the dative: {Die DDR trat der Bundesrepublik bei.}
+
+> For the date itself, use {am} and an ordinal number: {am dritten Oktober}.
+
+For the state that ended on this day, read [the GDR in ten facts](tag:10-07). How the border came to be closed is told in the article on [13 August 1961](tag:08-13).
+
+quiz: What does Germany mark on 3 October?
+- [ ] the opening of the Berlin Wall in 1989
+- [x] the unity of the two German states in 1990
+- [ ] the founding of the Federal Republic in 1949
+! The Wall opened on 9 November 1989. The Federal Republic was founded in May 1949. Unity took effect on 3 October 1990.
+=== de
+titel: Der 3. Oktober: Tag der Deutschen Einheit
+seo: Tag der Deutschen Einheit: Was geschah am 3. Oktober?
+meta: Seit dem 3. Oktober 1990 ist Deutschland wieder ein Staat. Lies, welche Schritte es bis zur Einheit gab und wie der Feiertag heute aussieht.
+alt: Menschen feiern an der offenen Berliner Mauer, ein weißes Auto fährt hindurch, hinten steht das Brandenburger Tor
+---
+Am 3. Oktober 1990 trat die DDR der Bundesrepublik Deutschland bei. Nach mehr als vierzig Jahren gab es wieder einen gemeinsamen deutschen Staat. Deshalb ist der 3. Oktober in ganz Deutschland ein Feiertag.
+
+## Nicht der Tag des Mauerfalls
+Viele denken bei der Einheit zuerst an die offene Mauer in Berlin, wie auf dem Bild. Das war aber am 9. November 1989, also fast elf Monate früher. Der Feiertag erinnert an den Tag, an dem die Einheit rechtlich gültig wurde. Der 9. November hat [noch eine andere Bedeutung](tag:11-09): Er erinnert vor allem an die Pogrome von 1938.
+
+## Der Weg zur Einheit
+1. **9. November 1989:** Die Grenze wird geöffnet.
+2. **18. März 1990:** Die Menschen in der DDR wählen zum ersten Mal frei ihr Parlament, die Volkskammer.
+3. **23. August 1990:** Die Volkskammer beschließt den Beitritt zum 3. Oktober.
+4. **31. August 1990:** Beide Regierungen unterschreiben den Einigungsvertrag.
+5. **3. Oktober 1990:** Deutschland ist wieder vereint.
+
+Aus der DDR wurden fünf neue Bundesländer: Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen. Auch Ost- und West-Berlin wurden wieder eine Stadt, und Berlin wurde Hauptstadt.
+
+## Der Feiertag heute
+Die meisten Geschäfte sind geschlossen. Die offizielle Feier findet jedes Jahr in einem anderen Bundesland statt. Im Jahr 2026 war sie in Bremen, für 2027 ist Düsseldorf geplant. Seit 1997 laden an diesem Tag auch viele Moscheen Besucher ein. Das ist der Tag der offenen Moschee.
+
+> Das Verb „beitreten“ steht mit dem Dativ: Die DDR trat **der Bundesrepublik** bei.
+
+Mehr über diesen Staat erfährst du im Text [Die DDR in zehn Punkten](tag:10-07). Über den Bau der Mauer liest du im Artikel zum [13. August 1961](tag:08-13).
+
+quiz: Woran erinnert der 3. Oktober?
+- [ ] an die Öffnung der Berliner Mauer im Jahr 1989
+- [x] an die Einheit der beiden deutschen Staaten im Jahr 1990
+- [ ] an die Gründung der Bundesrepublik im Jahr 1949
+! Die Mauer wurde am 9. November 1989 geöffnet, und die Bundesrepublik wurde im Mai 1949 gegründet. Die Einheit gilt seit dem 3. Oktober 1990.
+=== ar
+titel: الثالث من أكتوبر: يوم الوحدة الألمانية
+seo: يوم الوحدة الألمانية: ماذا حدث في 3 أكتوبر 1990؟
+meta: لماذا يوافق العيد الوطني في ألمانيا 3 أكتوبر وليس يوم سقوط الجدار؟ الخطوات من فتح الحدود إلى معاهدة الوحدة، وكيف يمضي هذا اليوم حاليًا.
+alt: أناس يحتفلون عند جدار برلين المفتوح وسيارة بيضاء تعبر، وخلفهم بوابة براندنبورغ
+---
+في 3 أكتوبر 1990 انضمت جمهورية ألمانيا الديمقراطية {DDR} إلى جمهورية ألمانيا الاتحادية، فعادت للألمان دولة واحدة بعد أكثر من أربعين عامًا. ولهذا صار التاريخ عطلة رسمية في البلاد كلها، واسمه {der Tag der Deutschen Einheit}.
+
+## ليس يوم فتح الجدار
+تُظهر الصورة المشهد الأشهر، أي الحدود المفتوحة في برلين. لكن ذلك كان في 9 نوفمبر 1989، قبل الوحدة بنحو أحد عشر شهرًا. أما العطلة فتخص اليوم الذي أصبحت فيه الوحدة نافذة قانونًا. ولتاريخ 9 نوفمبر [ذاكرة أخرى](tag:11-09)، في مقدمتها الاعتداءات المنظمة على اليهود عام 1938.
+
+## خمس خطوات نحو الوحدة
+1. **9 نوفمبر 1989:** تُفتح الحدود.
+2. **18 مارس 1990:** ينتخب سكان {DDR} برلمانهم {Volkskammer} انتخابًا حرًا للمرة الأولى.
+3. **23 أغسطس 1990:** يقرر هذا البرلمان الانضمام إلى ألمانيا الاتحادية اعتبارًا من 3 أكتوبر، بأغلبية 294 صوتًا مقابل 62 وامتناع 7.
+4. **31 أغسطس 1990:** توقّع الحكومتان معاهدة الوحدة {Einigungsvertrag}.
+5. **3 أكتوبر 1990:** يصبح الانضمام نافذًا.
+
+ونشأت في الشرق خمس ولايات هي براندنبورغ ومكلنبورغ-فوربومرن وساكسونيا وساكسونيا-أنهالت وتورينغن. وتوحّد شطرا برلين، وأصبحت المدينة عاصمة البلاد.
+
+## كيف يمضي هذا اليوم؟
+تحدد الولايات عادةً عطلاتها الرسمية بنفسها، إلا هذه العطلة فقد حددتها معاهدة الوحدة لألمانيا كلها. وتكون معظم المتاجر مغلقة. وينتقل الاحتفال الرسمي كل عام إلى الولاية التي ترأس مجلس الولايات {Bundesrat}: كان في بريمن عام 2026، والمقرر لعام 2027 مدينة دوسلدورف.
+
+ومنذ عام 1997 تفتح مساجد كثيرة أبوابها للزوار في التاريخ نفسه، في ما يسمى {Tag der offenen Moschee}. وقد اختير العيد الوطني عمدًا للتعبير عن أن المسلمين جزء من هذا البلد.
+
+## كلمات للموضوع
+- {die Wiedervereinigung} إعادة التوحيد، وهي الكلمة الشائعة
+- {der Beitritt} الانضمام بمعناه القانوني
+- {die Wende} مرحلة التحول في عامي 1989 و1990
+
+> نقول في العربية «انضم إلى»، أما {beitreten} فيأتي بعده {Dativ} بلا حرف جر: {Die DDR trat der Bundesrepublik bei.}
+
+للمزيد عن الدولة التي انتهت في هذا اليوم اقرأ [عشر حقائق عن ألمانيا الشرقية](tag:10-07)، وعن إغلاق الحدود مقال [13 أغسطس 1961](tag:08-13).
+
+quiz: ما الذي تحييه ألمانيا في 3 أكتوبر؟
+- [ ] فتح جدار برلين عام 1989
+- [x] وحدة الدولتين الألمانيتين عام 1990
+- [ ] تأسيس ألمانيا الاتحادية عام 1949
+! فُتح الجدار في 9 نوفمبر 1989، وتأسست ألمانيا الاتحادية في مايو 1949، أما الوحدة فأصبحت نافذة في 3 أكتوبر 1990.

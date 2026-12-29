@@ -1,0 +1,141 @@
+tag: 02-10
+stufe: B1
+slug_de: muttersprachler-besser-verstehen
+links: listening, speaking, b1
+siehe: 01-21, 02-16, 02-25
+vokabeln:
+- der Muttersprachler, - / die Muttersprachlerin, -nen | native speaker | متحدث أصلي / متحدثة أصلية
+- verstehen, versteht, hat verstanden | to understand | يفهم
+- nachfragen, fragt nach, hat nachgefragt | to ask again, check | يستفسر، يسأل للتأكد
+- wiederholen, wiederholt, hat wiederholt | to repeat | يكرّر
+- ruinieren, ruiniert, hat ruiniert | to ruin | يُتلف
+- der Ausdruck, ¨-e | expression | تعبير
+- der Dialekt, -e | dialect | لهجة
+=== en
+titel: How to understand native German speakers
+seo: How to understand native German speakers: 5 tactics
+meta: Lost when Germans talk among themselves? Use the frame of the sentence, let small words pass and ask precise questions that keep the talk going.
+alt: A man and a woman talk on a park bench, a microphone beside them
+---
+Your teacher is easy to follow, and the man on the park bench is not. He does not know which words you have learned, he starts sentences and drops them, and he will not stop for a dictionary. So you need tactics for the conversation itself.
+
+## Listen to the frame
+German gives you two fixed points: the verb in position two and the last word of the sentence. Between them there is often detail you can afford to lose.
+
+{Ich **hab** mir gestern bei dem Regen leider das Handy **ruiniert**.}
+
+If you catch {hab}, {Handy} and {ruiniert}, you have the story. Then think about the reaction he expects: sympathy, an answer or a decision.
+
+## Let the small words pass
+Spoken German is full of words that carry mood, not information: {ja, doch, mal, halt, eben, eigentlich}. {Das ist halt so} tells you the same fact as {Das ist so}, with a shrug added. Do not translate them while you listen. Notice them, and let the feeling for them grow.
+
+## Ask for the missing piece
+{Wie bitte?} makes the other person repeat everything, often just as fast. A precise question works better:
+
+| You missed | Ask |
+| the time | {Um wie viel Uhr?} |
+| the place | {Wo genau?} |
+| one word | {Was heißt „ruiniert“?} |
+| the point | {Meinst du, das Handy ist kaputt?} |
+
+The last type is the strongest. You say what you understood, and the other person only has to confirm or correct it. If speed is the problem, say it once: {Kannst du ein bisschen langsamer sprechen? Ich lerne noch Deutsch.}
+
+> Do not nod when you are lost. After three nods you are too far behind to ask, and the other person thinks all is well.
+
+## Expect regional surprises
+{Moin} is a greeting in the north, at any time of day. {Servus} can mean hello or goodbye in Bavaria and Austria. The clock is a famous trap: in parts of the east and south, {viertel drei} means 2:15, a quarter of the way to three. Elsewhere people say {Viertel nach zwei}. When in doubt, check: {Also um 14:15 Uhr?} There is more in our article on [German dialects](tag:02-25).
+
+## After the conversation
+Write down one phrase you heard but could not have said yourself. One is enough. Next time, use it.
+
+Tactics help you to survive a talk; your ear still needs training. For that, use the [three-round listening method](tag:01-21) with short recordings. For regular conversations with someone patient, [look for a tandem partner](tag:02-16).
+
+quiz: A colleague from Leipzig says: {Wir treffen uns um viertel drei.} When do you meet?
+- [x] {um 14:15 Uhr}
+- [ ] {um 14:45 Uhr}
+- [ ] {um 15:15 Uhr}
+! In this regional system {viertel drei} is one quarter of the third hour, so 2:15. A quarter past three would be {viertel vier}.
+=== de
+titel: Muttersprachler verstehen: So kommst du im Gespräch mit
+seo: Deutsche Muttersprachler verstehen: fünf Strategien
+meta: Im Kurs verstehst du alles, im Park fast nichts? Mit diesen Strategien folgst du einem Gespräch besser und fragst nach, ohne es zu stoppen.
+alt: Ein Mann und eine Frau unterhalten sich auf einer Parkbank, neben ihnen steht ein Mikrofon
+---
+Deine Lehrerin verstehst du gut, aber den Mann auf der Parkbank nicht. Er spricht schnell, lässt Sätze offen und weiß nicht, welche Wörter du kennst. Mit ein paar Strategien kommst du trotzdem mit.
+
+## Achte auf den Rahmen
+Wichtige Informationen stehen oft an zwei Stellen: beim Verb auf Position zwei und am Ende des Satzes.
+
+Ich **hab** mir gestern bei dem Regen leider das Handy **ruiniert**.
+
+Hast du „hab“, „Handy“ und „ruiniert“ verstanden? Dann kennst du die Geschichte schon.
+
+## Kleine Wörter dürfen vorbeigehen
+Wörter wie ja, doch, mal, halt und eben zeigen oft nur ein Gefühl. „Das ist halt so“ bedeutet fast dasselbe wie „Das ist so“. Übersetze diese Wörter nicht, während du zuhörst.
+
+## Frag genau nach
+Nach „Wie bitte?“ hörst du oft alles noch einmal, und zwar genauso schnell. Besser ist eine genaue Frage:
+
+| Das fehlt dir | So fragst du |
+| die Uhrzeit | Um wie viel Uhr? |
+| der Ort | Wo genau? |
+| ein Wort | Was heißt „ruiniert“? |
+| der Sinn | Meinst du, das Handy ist kaputt? |
+
+Du kannst auch sagen: Kannst du ein bisschen langsamer sprechen? Ich lerne noch Deutsch.
+
+> Nicke nicht, wenn du nichts verstehst. Frag lieber sofort nach.
+
+## Regionale Überraschungen
+Im Norden grüßt man zu jeder Tageszeit mit „Moin“. „Servus“ kann in Bayern und Österreich „Hallo“ oder „Tschüss“ bedeuten. Auch die Uhrzeit ist nicht überall gleich: In Teilen von Ost- und Süddeutschland heißt 14:15 Uhr „viertel drei“. Anderswo sagt man „Viertel nach zwei“. Mehr darüber liest du beim Thema [Dialekte](tag:02-25).
+
+## Nach dem Gespräch
+Schreib einen Ausdruck auf, den du gehört hast, und benutze ihn beim nächsten Mal. Dein Ohr trainierst du mit der [Methode in drei Runden](tag:01-21).
+
+quiz: Eine Kollegin aus Leipzig sagt: „Wir treffen uns um viertel drei.“ Wann trefft ihr euch?
+- [x] um 14:15 Uhr
+- [ ] um 14:45 Uhr
+- [ ] um 15:15 Uhr
+! „Viertel drei“ bedeutet: Von der dritten Stunde ist erst ein Viertel vorbei. Es ist also 14:15 Uhr.
+=== ar
+titel: كيف تفهم الألمان عندما يتحدثون بسرعة؟
+seo: كيف تفهم المتحدثين الأصليين بالألمانية؟
+meta: تفهم معلمتك ولا تفهم جارك؟ خمس استراتيجيات تساعدك على متابعة حديث الألمان، وأسئلة دقيقة تستوضح بها ما فاتك من دون أن يتوقف الحوار.
+alt: رجل وامرأة يتحدثان على مقعد في حديقة وبجانبهما ميكروفون
+---
+من تعلّم العربية الفصحى ثم نزل إلى سوق في القاهرة أو الدار البيضاء يعرف هذا الشعور: الكلمات مألوفة، لكن الكلام يفلت منك. يحدث لك مثله في ألمانيا حين تنتقل من غرفة الدرس إلى مقعد في الحديقة. الفارق بين اللغة المكتوبة والمحكية هناك أصغر عادة، ومع ذلك تحتاج إلى استراتيجيات.
+
+## استمع إلى إطار الجملة
+في الجملة الألمانية نقطتان ثابتتان: الفعل في الموضع الثاني، والكلمة الأخيرة. وما بينهما كثيرًا ما يكون تفاصيل.
+
+{Ich **hab** mir gestern bei dem Regen leider das Handy **ruiniert**.}
+
+إذا التقطت {hab} و{Handy} و{ruiniert} فقد فهمت القصة: تعطّل هاتفه. لا تتوقف عند أول كلمة مجهولة، فالكلمة الأهم قد تكون الأخيرة.
+
+## دع الكلمات الصغيرة تمر
+كلمات مثل {ja, doch, mal, halt, eben} تنقل شعورًا أكثر مما تنقل معلومة، كما نقول نحن «يعني» و«طيب» في حديثنا. فجملة {Das ist halt so} تعني {Das ist so} مع شيء من التسليم بالأمر. لا تترجمها في أثناء الاستماع.
+
+## اسأل عما فاتك بالتحديد
+إذا قلت {Wie bitte?} أعاد المتكلم كل شيء، وغالبًا بالسرعة نفسها. السؤال المحدد أنفع:
+
+| ما فاتك | اسأل |
+| الوقت | {Um wie viel Uhr?} |
+| المكان | {Wo genau?} |
+| كلمة واحدة | {Was heißt „ruiniert“?} |
+| الفكرة | {Meinst du, das Handy ist kaputt?} |
+
+النوع الأخير هو الأقوى: تقول ما فهمته، فيؤكده الآخر أو يصححه. ويمكنك أن تطلب التمهل: {Kannst du ein bisschen langsamer sprechen? Ich lerne noch Deutsch.}
+
+> لا تهز رأسك موافقًا وأنت لا تفهم. كلما تأخر السؤال صار أصعب.
+
+## مفاجآت من مناطق مختلفة
+{Moin} تحية في الشمال في أي وقت من اليوم. و{Servus} في بافاريا والنمسا قد تعني «مرحبًا» أو «مع السلامة». وانتبه إلى الساعة: في أجزاء من الشرق والجنوب تعني {viertel drei} الثانية والربع، أي مرّ ربع الساعة الثالثة. وفي مناطق أخرى يقولون {Viertel nach zwei}. إذا شككت فتأكد: {Also um 14:15 Uhr?} وتجد المزيد في مقال [اللهجات الألمانية](tag:02-25).
+
+## بعد الحديث
+اكتب تعبيرًا واحدًا سمعته ولم تكن لتقوله أنت، واستخدمه في المرة القادمة. ودرّب أذنك في البيت بـ[طريقة الجولات الثلاث](tag:01-21)، وإن أردت حديثًا منتظمًا مع شخص صبور، فابحث عن [شريك تبادل لغوي](tag:02-16).
+
+quiz: تقول زميلة من لايبزيغ: {Wir treffen uns um viertel drei.} متى تلتقيان؟
+- [x] {um 14:15 Uhr}
+- [ ] {um 14:45 Uhr}
+- [ ] {um 15:15 Uhr}
+! في هذا النظام الإقليمي تعني {viertel drei} أن ربع الساعة الثالثة قد مضى، أي الثانية والربع. أما الثالثة والربع فهي {viertel vier}.

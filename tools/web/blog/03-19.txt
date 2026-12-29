@@ -1,0 +1,173 @@
+tag: 03-19
+stufe: A2
+slug_de: sich-auf-deutsch-entschuldigen
+links: speaking, a2, writing
+siehe: 02-23, 01-12, 02-18
+vokabeln:
+- die Entschuldigung, -en | apology; excuse me | اعتذار؛ عفوًا
+- sich entschuldigen, entschuldigt sich, hat sich entschuldigt | to apologise | يعتذر
+- leidtun, tut leid, hat leidgetan (+ Dativ) | to be sorry | يشعر بالأسف
+- der Fehler, - | mistake | خطأ
+- einlaufen, läuft ein, ist eingelaufen | to shrink (clothes) | ينكمش (الملابس)
+- die Verspätung, -en | delay | تأخر
+- schlimm | bad, serious | سيئ، خطير
+=== en
+titel: Entschuldigung! Ways to say sorry in German
+seo: How to say sorry in German: from oops to formal
+meta: Entschuldigung, tut mir leid or Verzeihung? Choose the right German apology for a small bump, a late arrival or a ruined jumper, and reply kindly.
+alt: A man holds up a shrunken jumper from the washing machine, a woman laughs
+---
+The jumper went in at 60 degrees and came out in a size for dolls. {Oh nein, dein Pullover ist eingelaufen! Das tut mir so leid.} She laughs, luckily. But which German sorry would you have picked: {Sorry}, {Entschuldigung} or {Es tut mir leid}?
+
+## Small, medium, serious
+
+| Situation | Say |
+| you bump into someone | {Entschuldigung!} or {Sorry!} |
+| you are ten minutes late | {Entschuldige bitte die Verspätung.} |
+| you broke or ruined something | {Es tut mir wirklich leid.} |
+| a formal letter | {Ich möchte mich für den Fehler entschuldigen.} |
+
+{Sorry} is common among friends and colleagues, but it sounds light. For anything that hurts or costs money, use {Es tut mir leid}. {Verzeihung} is a slightly more old-fashioned alternative to {Entschuldigung}.
+
+## One word, two jobs
+{Entschuldigung} also means "excuse me". You use it to stop a stranger or to get past in a full tram: {Entschuldigung, darf ich mal durch?} The tone and the situation tell people whether you want something or regret something.
+
+When you use it as a verb, choose between {du} and {Sie}:
+
+- {Entschuldige bitte!} to a friend
+- {Entschuldigen Sie bitte!} to a stranger or your boss
+
+If you are unsure which one fits, read [how Germans choose between du and Sie](tag:02-23).
+
+## Tut mir leid is not about guilt alone
+Word for word, {Es tut mir leid} means "it does sorrow to me". The person is in the dative: {mir}, {uns}, {ihr}. Because it describes a feeling, it also works when you did nothing wrong:
+
+- {Meine Katze ist krank. – Oh, das tut mir leid.}
+- {Tut mir leid, wir haben schon geschlossen.}
+
+If someone has died, the usual words are {Mein herzliches Beileid}.
+
+## A good apology has three parts
+Say it, name it, repair it:
+
+1. {Es tut mir leid.}
+2. {Ich habe deinen Pullover zu heiß gewaschen.}
+3. {Ich kaufe dir einen neuen.}
+
+A reason can help, but keep it short: {Ich habe das Etikett nicht gelesen.}
+
+> Beware of {Entschuldigung, aber …} After {aber} many listeners hear a defence, not an apology.
+
+## And if you are the one with the tiny jumper?
+Friendly answers are {Schon gut}, {Kein Problem}, {Macht nichts} and {Das ist nicht so schlimm}. If it does matter, you can be honest and still polite: {Ich bin ein bisschen traurig, aber danke, dass du es mir sagst.}
+
+Being late is the classic case for an apology, and a message sent in time softens it. More about that in [why punctuality matters](tag:01-12).
+
+quiz: Complete the sentence: {Es tut ___ leid, ich habe deinen Geburtstag vergessen.}
+- [ ] {ich}
+- [ ] {mich}
+- [x] {mir}
+! The person who feels sorry stands in the dative: {Es tut mir leid.} The subject of the sentence is {es}.
+=== de
+titel: Entschuldigung! So sagst du auf Deutsch, dass es dir leidtut
+seo: Sich auf Deutsch entschuldigen: Sätze für den Alltag
+meta: Sorry, Entschuldigung oder Es tut mir leid? Lerne einfache Sätze für kleine und große Fehler und freundliche Antworten auf eine Entschuldigung.
+alt: Ein Mann hält einen eingelaufenen Pullover aus der Waschmaschine hoch, eine Frau lacht
+---
+„Oh nein, dein Pullover ist eingelaufen! Das tut mir so leid.“ Der Mann hat den Pullover zu heiß gewaschen. Jetzt ist er viel zu klein. Zum Glück lacht seine Freundin.
+
+## Was sagst du wann?
+
+| Situation | Satz |
+| Du stößt jemanden aus Versehen an. | Entschuldigung! / Sorry! |
+| Du kommst zehn Minuten zu spät. | Entschuldige bitte die Verspätung. |
+| Du hast etwas kaputt gemacht. | Es tut mir wirklich leid. |
+| Du schreibst einen formellen Brief. | Ich möchte mich für den Fehler entschuldigen. |
+
+„Sorry“ passt gut bei Freunden. Bei einem großen Fehler ist „Es tut mir leid“ besser.
+
+## Du oder Sie?
+- Zu einem Freund sagst du: Entschuldige bitte!
+- Zu einer fremden Person sagst du: Entschuldigen Sie bitte!
+
+Mehr dazu liest du im Text über [du und Sie](tag:02-23).
+
+„Entschuldigung“ sagst du auch, wenn du etwas fragen möchtest: Entschuldigung, darf ich mal durch?
+
+## Es tut mir leid
+Die Person steht im Dativ: Es tut mir leid. Es tut uns leid. Du kannst den Satz auch benutzen, wenn du keinen Fehler gemacht hast:
+
+- Meine Katze ist krank. – Oh, das tut mir leid.
+
+## Drei Schritte
+1. Es tut mir leid.
+2. Ich habe deinen Pullover zu heiß gewaschen.
+3. Ich kaufe dir einen neuen.
+
+> Sag lieber nicht: „Entschuldigung, aber …“ Das klingt oft nicht ehrlich.
+
+## Freundliche Antworten
+- Schon gut.
+- Kein Problem.
+- Macht nichts.
+- Das ist nicht so schlimm.
+
+Kommst du oft zu spät? Dann lies, warum [Pünktlichkeit](tag:01-12) für viele wichtig ist.
+
+quiz: Ergänze: Es tut ___ leid, ich habe deinen Geburtstag vergessen.
+- [ ] ich
+- [ ] mich
+- [x] mir
+! Bei „leidtun“ steht die Person im Dativ: Es tut mir leid.
+=== ar
+titel: كيف تعتذر بالألمانية؟ من Sorry إلى الاعتذار الرسمي
+seo: الاعتذار بالألمانية: Entschuldigung وTut mir leid
+meta: متى تقول Entschuldigung ومتى تقول Es tut mir leid؟ جمل اعتذار للخطأ الصغير والكبير، وصيغة رسمية للرسائل، وردود لطيفة على من يعتذر إليك.
+alt: رجل يرفع كنزة منكمشة أخرجها من الغسالة، وامرأة تضحك
+---
+دخلت الكنزة الغسالة على حرارة 60 درجة وخرجت بمقاس دمية. {Oh nein, dein Pullover ist eingelaufen! Das tut mir so leid.} يا إلهي، انكمشت كنزتك! أنا آسف جدًا. ضحكت صاحبتها لحسن الحظ، لكن أي اعتذار كنت ستختار؟
+
+## لكل موقف عبارته
+
+| الموقف | العبارة |
+| اصطدمت بشخص بالخطأ | {Entschuldigung!} أو {Sorry!} |
+| تأخرت عشر دقائق | {Entschuldige bitte die Verspätung.} |
+| أتلفت شيئًا | {Es tut mir wirklich leid.} |
+| رسالة رسمية | {Ich möchte mich für den Fehler entschuldigen.} |
+
+{Sorry} شائعة بين الأصدقاء والزملاء لكنها خفيفة. فإن كان الخطأ مؤلمًا أو مكلفًا فقل {Es tut mir leid}.
+
+## Entschuldigung مثل «عفوًا» و«آسف» معًا
+في العربية تقول «عفوًا» أو «لو سمحت» لتستوقف شخصًا، و«آسف» لتعتذر. أما {Entschuldigung} فتصلح للأمرين: {Entschuldigung, darf ich mal durch?} تعني «عفوًا، هل تسمح لي بالمرور؟» لكن انتبه: «عفوًا» التي نرد بها على «شكرًا» هي {bitte} وليست {Entschuldigung}.
+
+وعند استعمال الفعل اختر الصيغة بحسب الشخص:
+
+- {Entschuldige bitte!} لصديق
+- {Entschuldigen Sie bitte!} لشخص لا تعرفه أو لمديرك
+
+وللتفصيل اقرأ [متى نقول du ومتى نقول Sie](tag:02-23).
+
+## Es tut mir leid ليست اعترافًا بالذنب دائمًا
+الشخص هنا في {Dativ}: {mir} و{uns}، والفاعل هو {es}. فلا تترجم «أنا آسف» كلمة بكلمة، لأن الجملة لا تبدأ بـ{ich}. ويمكنك أن تقولها للمواساة أيضًا:
+
+- {Meine Katze ist krank. – Oh, das tut mir leid.} قطتي مريضة. – أوه، يؤسفني ذلك.
+
+أما في التعزية فالعبارة المعتادة هي {Mein herzliches Beileid}.
+
+## اعتذار جيد في ثلاث خطوات
+1. قل إنك آسف: {Es tut mir leid.}
+2. سمِّ الخطأ: {Ich habe deinen Pullover zu heiß gewaschen.}
+3. أصلحه: {Ich kaufe dir einen neuen.}
+
+> تجنّب {Entschuldigung, aber …} فما يأتي بعد {aber} يبدو دفاعًا عن النفس لا اعتذارًا.
+
+## كيف ترد على الاعتذار؟
+{Schon gut} لا عليك، {Kein Problem} لا مشكلة، {Macht nichts} لا بأس، {Das ist nicht so schlimm} الأمر ليس بهذا السوء.
+
+والتأخر من أكثر أسباب الاعتذار، فاقرأ لماذا [للمواعيد أهمية](tag:01-12) عند كثيرين في ألمانيا.
+
+quiz: أكمل الجملة: {Es tut ___ leid, ich habe deinen Geburtstag vergessen.}
+- [ ] {ich}
+- [ ] {mich}
+- [x] {mir}
+! الشخص الذي يشعر بالأسف يأتي في {Dativ}: {Es tut mir leid.} أما فاعل الجملة فهو {es}.

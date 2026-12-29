@@ -1,0 +1,158 @@
+tag: 04-21
+stufe: B1
+slug_de: redewendungen-mit-tieren
+links: vocabulary, b1, reading
+siehe: 02-20, 01-01, 02-26
+vokabeln:
+- die Redewendung, -en | idiom | تعبير اصطلاحي
+- die Eselsbrücke, -n | memory aid, mnemonic | حيلة للتذكّر
+- der Hahn, ¨-e | rooster | ديك
+- der Sack, ¨-e | sack | كيس
+- die Klappe, -n | flap; fly swatter (in the idiom) | غطاء متحرك؛ مضرب الذباب (في التعبير)
+- krähen, kräht, hat gekräht | to crow | يصيح (الديك)
+- begraben, begräbt, hat begraben | to bury | يدفن
+- verraten, verrät, hat verraten | to give away, to reveal | يفشي
+=== en
+titel: German idioms with animals: donkey, dog, cat and rooster
+seo: German animal idioms: 7 phrases you will really hear
+meta: Seven German animal idioms with natural examples, from Eselsbrücke to die Katze im Sack kaufen, and which one you should not say to people's faces.
+alt: A man touches the statue of the Bremen Town Musicians
+---
+A donkey, a dog, a cat and a rooster stand on each other's backs beside Bremen's town hall. The bronze figure by Gerhard Marcks shows the Bremen Town Musicians, and people touch the donkey's front legs to make a wish. In the Brothers Grimm's tale, the four never actually reach Bremen. In everyday German, they turn up all the time.
+
+## The donkey builds a bridge
+{Eine Eselsbrücke} is a "donkey bridge": a small trick that helps you remember something.
+
+- {Hast du eine Eselsbrücke für den Artikel?} Do you have a trick for remembering the article?
+
+The verb that goes with it is {bauen}: {Ich baue mir eine Eselsbrücke.} The word is friendly and works in class and at the office.
+
+## The dog and the rooster
+{Da liegt der Hund begraben} literally means "that's where the dog is buried". You say it when you find the real cause of a problem.
+
+- {Der Drucker ist in Ordnung, aber das Kabel ist kaputt. Da liegt der Hund begraben!}
+
+{Danach kräht kein Hahn} means that nobody cares about something: no rooster crows about it.
+
+- {In zwei Wochen kräht kein Hahn mehr danach.} In two weeks nobody will care any more.
+
+## The cat has two sacks
+These two look alike, so learn them as a pair.
+
+| Idiom | Meaning |
+| {die Katze im Sack kaufen} | to buy something without checking it first |
+| {die Katze aus dem Sack lassen} | to reveal a secret or a plan |
+
+- {Ich möchte die Wohnung erst sehen. Ich kaufe doch nicht die Katze im Sack.}
+- {Gestern hat sie die Katze aus dem Sack gelassen: Sie zieht nach Wien.}
+
+## Two more, and one warning
+{Zwei Fliegen mit einer Klappe schlagen} is the German version of killing two birds with one stone. Here two flies are hit with one swatter: {Ich fahre mit dem Rad zur Arbeit. So schlage ich zwei Fliegen mit einer Klappe: Ich spare Geld und bewege mich.}
+
+{Einen Vogel haben} means to be crazy. {Du hast wohl einen Vogel!} is rude, so understand it but do not use it on strangers.
+
+> Do not change the words inside an idiom. {Zwei Vögel mit einem Stein} is understandable, but it is not a German idiom.
+
+The lucky pig, {Schwein haben}, has its place in our article on [New Year traditions](tag:01-01). If you like words such as {Eselsbrücke} that are built from two parts, look at [how German compounds work](tag:02-26).
+
+quiz: Tom bought a used laptop online without testing it. It does not work. What do his friends say?
+- [ ] {Du hast die Katze aus dem Sack gelassen.}
+- [x] {Du hast die Katze im Sack gekauft.}
+- [ ] {Du hast zwei Fliegen mit einer Klappe geschlagen.}
+! {Die Katze im Sack kaufen} means buying something without checking it. {Aus dem Sack lassen} would mean that Tom revealed a secret.
+=== de
+titel: Redewendungen mit Tieren: Esel, Hund, Katze und Hahn
+seo: Redewendungen mit Tieren: Bedeutung und Beispiele
+meta: Was ist eine Eselsbrücke, und warum kauft man keine Katze im Sack? Sieben Redewendungen mit Tieren, einfach erklärt und mit Beispielen.
+alt: Ein Mann berührt die Statue der Bremer Stadtmusikanten
+---
+Neben dem Bremer Rathaus stehen vier Tiere aufeinander: ein Esel, ein Hund, eine Katze und ein Hahn. Es sind die Bremer Stadtmusikanten aus dem Märchen der Brüder Grimm. Alle vier kommen auch in deutschen Redewendungen vor.
+
+## Der Esel
+Eine Eselsbrücke ist ein kleiner Trick, mit dem du dir etwas besser merken kannst.
+
+- Hast du eine Eselsbrücke für diesen Artikel?
+- Ich baue mir eine Eselsbrücke.
+
+## Der Hund und der Hahn
+„Da liegt der Hund begraben“ sagt man, wenn man die wahre Ursache eines Problems gefunden hat.
+
+- Der Drucker ist in Ordnung, aber das Kabel ist kaputt. Da liegt der Hund begraben!
+
+„Danach kräht kein Hahn“ bedeutet: Das interessiert niemanden.
+
+- In zwei Wochen kräht kein Hahn mehr danach.
+
+## Die Katze und der Sack
+Diese zwei Redewendungen verwechselt man leicht:
+
+| Redewendung | Bedeutung |
+| die Katze im Sack kaufen | etwas kaufen, ohne es vorher zu prüfen |
+| die Katze aus dem Sack lassen | ein Geheimnis oder einen Plan verraten |
+
+- Ich möchte die Wohnung erst sehen. Ich kaufe doch nicht die Katze im Sack.
+- Gestern hat sie die Katze aus dem Sack gelassen: Sie zieht nach Wien.
+
+## Fliegen und Vögel
+Wer mit einer Handlung zwei Ziele erreicht, schlägt zwei Fliegen mit einer Klappe. Ein Beispiel: Du fährst mit dem Rad zur Arbeit. So sparst du Geld und bewegst dich.
+
+„Du hast wohl einen Vogel!“ heißt: Du bist verrückt. Das ist unhöflich. Du solltest den Satz verstehen, aber nicht zu Fremden sagen.
+
+> Ändere die Wörter in einer Redewendung nicht. Sonst klingt sie falsch oder komisch.
+
+Auch das Schwein hat eine Redewendung. Du findest sie im Artikel über [Neujahr](tag:01-01). Und wie Wörter wie „Eselsbrücke“ entstehen, liest du im Text über [lange Wörter](tag:02-26).
+
+quiz: Tom hat online einen gebrauchten Laptop gekauft und ihn vorher nicht getestet. Er funktioniert nicht. Was sagen seine Freunde?
+- [ ] Du hast die Katze aus dem Sack gelassen.
+- [x] Du hast die Katze im Sack gekauft.
+- [ ] Du hast zwei Fliegen mit einer Klappe geschlagen.
+! Wer die Katze im Sack kauft, prüft die Ware vorher nicht. „Die Katze aus dem Sack lassen“ bedeutet: ein Geheimnis verraten.
+=== ar
+titel: تعابير ألمانية بأسماء الحيوانات: الحمار والكلب والقطة والديك
+seo: تعابير ألمانية بأسماء الحيوانات مع المعنى والأمثلة
+meta: سبعة تعابير ألمانية بأسماء الحيوانات مع أمثلة طبيعية وما يقابلها بالعربية: من حيلة التذكّر Eselsbrücke إلى شراء القطة في الكيس.
+alt: رجل يلمس تمثال موسيقيي بريمن
+---
+«هنا مربط الفرس» نقولها بالعربية حين نصل إلى لبّ المسألة. أما الألماني فيقول: {Da liegt der Hund begraben}، أي «هنا دُفن الكلب». تغيّر الحيوان وبقي المعنى قريبًا جدًا.
+
+## أربعة حيوانات من حكاية واحدة
+بجانب مبنى بلدية بريمن تمثال لحمار وكلب وقطة وديك يقف بعضها فوق بعض. إنهم موسيقيو بريمن في حكاية الأخوين غريم، ويلمس الزوار ساقي الحمار الأماميتين ويتمنون أمنية. ولكل حيوان من الأربعة تعبير في الألمانية اليومية.
+
+**الحمار:** {die Eselsbrücke} حرفيًا «جسر الحمار»، وهي حيلة صغيرة تساعدك على التذكّر.
+
+- {Hast du eine Eselsbrücke für den Artikel?} هل لديك حيلة لحفظ أداة التعريف؟
+
+**الكلب:** تقول {Da liegt der Hund begraben} عندما تكتشف السبب الحقيقي للمشكلة.
+
+- {Der Drucker ist in Ordnung, aber das Kabel ist kaputt. Da liegt der Hund begraben!} الطابعة سليمة لكن السلك تالف. هنا مربط الفرس!
+
+**الديك:** {Danach kräht kein Hahn} أي «لا يصيح ديك من أجل ذلك»، والمقصود أن الأمر لا يهم أحدًا.
+
+- {In zwei Wochen kräht kein Hahn mehr danach.} بعد أسبوعين لن يهتم أحد بالأمر.
+
+## القطة والكيس: تعبيران متشابهان
+يختلف التعبيران في كلمات قليلة، لكن المعنى بعيد. احفظهما معًا:
+
+| التعبير | المعنى |
+| {die Katze im Sack kaufen} | يشتري شيئًا دون أن يفحصه |
+| {die Katze aus dem Sack lassen} | يكشف سرًا أو خطة |
+
+- {Ich möchte die Wohnung erst sehen. Ich kaufe doch nicht die Katze im Sack.}
+- {Gestern hat sie die Katze aus dem Sack gelassen: Sie zieht nach Wien.}
+
+الأول قريب من قولنا «يشتري سمكًا في ماء».
+
+## عصفوران عندنا وذبابتان عندهم
+نضرب بالعربية عصفورين بحجر واحد، وفي الألمانية تُضرب ذبابتان بمضرب واحد: {zwei Fliegen mit einer Klappe schlagen}. مثال: تذهب إلى العمل بالدراجة، فتوفّر المال وتتحرك في الوقت نفسه.
+
+وللطير تعبير آخر: {Du hast wohl einen Vogel!} ومعناه «هل جُننت؟». هذه عبارة غير مهذبة، فافهمها إذا سمعتها ولا تقلها لغريب.
+
+> لا تترجم التعبير العربي كلمة بكلمة ولا تبدّل كلمات التعبير الألماني. احفظه كاملًا مع جملة واحدة.
+
+كلمة {Eselsbrücke} نفسها مركّبة من كلمتين، وقد شرحنا ذلك في مقال [الكلمات الألمانية الطويلة](tag:02-26).
+
+quiz: اشترى توم حاسوبًا مستعملًا من الإنترنت دون أن يجرّبه، ثم وجده لا يعمل. ماذا يقول له أصدقاؤه؟
+- [ ] {Du hast die Katze aus dem Sack gelassen.}
+- [x] {Du hast die Katze im Sack gekauft.}
+- [ ] {Du hast zwei Fliegen mit einer Klappe geschlagen.}
+! {Die Katze im Sack kaufen} تعني الشراء دون فحص. أما {aus dem Sack lassen} فتعني كشف السر.

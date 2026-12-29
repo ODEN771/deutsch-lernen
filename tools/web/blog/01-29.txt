@@ -1,0 +1,141 @@
+tag: 01-29
+stufe: A2
+slug_de: trennbare-verben-einfach-erklaert
+links: grammar, a2, exercises
+siehe: 01-11, 01-17, 01-21
+vokabeln:
+- aufstehen, steht auf, ist aufgestanden | to get up | ينهض من النوم
+- anrufen, ruft an, hat angerufen | to call (by phone) | يتصل هاتفيًا
+- einkaufen, kauft ein, hat eingekauft | to shop | يتسوق
+- mitkommen, kommt mit, ist mitgekommen | to come along | يأتي مع
+- anfangen, fängt an, hat angefangen | to begin | يبدأ
+- die Vorsilbe, -n | prefix | البادئة
+- trennbar | separable | قابل للفصل
+=== en
+titel: German separable verbs made easy
+seo: German separable verbs: rules and examples
+meta: Why does the verb split in Ich stehe um sieben auf? Learn how German separable verbs work in the present, with modal verbs and in the Perfekt.
+alt: Hands build a tower from coloured building blocks
+---
+{Ich stehe um sieben auf.} Look for {stehe} in a dictionary and you find "stand". The missing piece is at the other end of the sentence: {auf}. Together they make {aufstehen}, to get up. German takes some verbs apart like building blocks, and it always does so in the same way.
+
+## The prefix goes to the end
+In a normal statement the conjugated part stays in position two. The prefix moves to the very end, however long the sentence is.
+
+| Infinitive | Sentence |
+| {anrufen} | {Ich rufe dich morgen an.} |
+| {einkaufen} | {Wir kaufen am Samstag ein.} |
+| {mitkommen} | {Kommst du heute Abend mit?} |
+| {anfangen} | {Der Film fängt um acht an.} |
+
+In a yes/no question the verb moves to the front, and the prefix still comes last. If the verb is irregular without a prefix, it is irregular with one: {ich fahre, du fährst}, so {du fährst ab}.
+
+## How do you recognise them?
+Say the verb aloud. If the stress falls on the prefix, it separates: {anrufen}, {einkaufen}. Common separable prefixes are {ab, an, auf, aus, ein, mit, vor, zu, zurück}.
+
+These prefixes never separate and are never stressed: {be, emp, ent, er, ge, ver, zer}. So it is {Ich verstehe dich}, never {Ich stehe dich ver}. A few prefixes, such as {um} and {über}, can do both. Learn those one by one.
+
+## Three places where the verb stays together
+**With a modal verb** the infinitive stands whole at the end: {Ich muss morgen früh aufstehen.}
+
+**In the {Perfekt}** the syllable {ge} slips between the two parts: {Ich habe dich gestern angerufen. Wir sind spät aufgestanden.}
+
+**After words like {weil} and {dass}** the two parts meet again: {Ich bin müde, weil ich früh aufstehe.}
+
+> When you listen, wait for the last word. {Ich mache das Fenster auf} and {Ich mache das Fenster zu} differ only there: one opens the window, the other closes it.
+
+## Describe your morning
+The best training is your own day. Write five sentences in order: {Ich wache auf. Ich stehe auf. Ich ziehe mich an. Ich mache das Radio an. Ich gehe los.} Then add a time to each one: {Um halb sieben wache ich auf.} The verb remains in second place, as in every [German main clause](tag:01-11), and the prefix keeps its place at the end.
+
+Tomorrow, tell the same morning in the {Perfekt}. You will use both forms of the same verbs within two days. For more structures, go to [German grammar](page:grammar).
+
+quiz: Which sentence is correct?
+- [ ] {Ich anrufe dich morgen.}
+- [x] {Ich rufe dich morgen an.}
+- [ ] {Ich rufe an dich morgen.}
+! The conjugated verb {rufe} is in position two and the prefix {an} closes the sentence.
+=== de
+titel: Trennbare Verben einfach erklärt
+seo: Trennbare Verben: Regeln und Beispiele (A2)
+meta: Ich stehe um sieben auf: Lerne, wann sich ein Verb trennt, wo die Vorsilbe steht und wie du die Sätze im Perfekt und mit Modalverben baust.
+alt: Hände bauen einen Turm aus bunten Bausteinen
+---
+Manche Verben haben zwei Teile, wie zwei Bausteine: auf + stehen, an + rufen, ein + kaufen. Im Satz stehen die Teile oft nicht zusammen: Ich **stehe** um sieben **auf**.
+
+## Die Vorsilbe steht am Ende
+
+| Infinitiv | Satz |
+| anrufen | Ich rufe dich morgen an. |
+| einkaufen | Wir kaufen am Samstag ein. |
+| mitkommen | Kommst du heute Abend mit? |
+| anfangen | Der Film fängt um acht an. |
+
+Im Aussagesatz steht das Verb auf Position 2, in einer Ja/Nein-Frage auf Position 1. Die Vorsilbe steht immer ganz am Ende.
+
+## Trennbar oder nicht?
+Sprich das Verb laut. Ist die Vorsilbe betont? Dann ist das Verb trennbar: **an**rufen, **ein**kaufen.
+
+- Oft trennbar: ab, an, auf, aus, ein, mit, vor, zu, zurück
+- Nie trennbar: be, emp, ent, er, ge, ver, zer
+
+Deshalb sagt man: Ich verstehe dich. Ich bezahle die Rechnung.
+
+## Wann bleibt das Verb zusammen?
+- **Mit Modalverb:** Ich muss morgen früh aufstehen.
+- **Im Perfekt:** Ich habe dich gestern angerufen. Das „ge“ steht in der Mitte.
+- **Im Nebensatz:** Ich bin müde, weil ich früh aufstehe.
+
+> Warte beim Hören auf das letzte Wort. „Ich mache das Fenster auf“ und „Ich mache das Fenster zu“ bedeuten das Gegenteil.
+
+## Übung: dein Morgen
+Schreib fünf Sätze über deinen Morgen: Ich wache auf. Ich stehe auf. Ich ziehe mich an. Ich mache das Radio an. Ich gehe los. Schreib dann die Uhrzeit dazu: Um halb sieben wache ich auf. Warum steht „wache“ vor „ich“? Das erklärt der Artikel über [das Verb auf Position 2](tag:01-11).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich anrufe dich morgen.
+- [x] Ich rufe dich morgen an.
+- [ ] Ich rufe an dich morgen.
+! „Rufe“ steht auf Position 2, die Vorsilbe „an“ steht am Ende.
+=== ar
+titel: الأفعال المنفصلة في الألمانية بشرح سهل
+seo: الأفعال المنفصلة في الألمانية: القاعدة والأمثلة
+meta: لماذا ينقسم الفعل في Ich stehe um sieben auf؟ تعلّم قاعدة الأفعال المنفصلة في المضارع ومع الأفعال المساعدة وفي الماضي Perfekt مع أمثلة.
+alt: يدان تبنيان برجًا من مكعبات ملونة
+---
+كلمة صغيرة في آخر الجملة قد تغيّر معنى الفعل كله. {Ich mache das Fenster auf} تعني «أفتح النافذة»، و{Ich mache das Fenster zu} تعني «أغلق النافذة». هذه الكلمة الصغيرة جزء من الفعل، ولذلك نسمي هذه الأفعال {trennbare Verben} أي الأفعال المنفصلة.
+
+## البادئة تذهب إلى النهاية
+في الجملة العادية يبقى الجزء المصرّف في الموضع الثاني، وتنتقل البادئة إلى آخر الجملة مهما طالت.
+
+| المصدر | الجملة |
+| {anrufen} يتصل | {Ich rufe dich morgen an.} |
+| {einkaufen} يتسوق | {Wir kaufen am Samstag ein.} |
+| {mitkommen} يأتي مع | {Kommst du heute Abend mit?} |
+| {anfangen} يبدأ | {Der Film fängt um acht an.} |
+
+وفي سؤال نعم أو لا ينتقل الفعل إلى أول الجملة، وتبقى البادئة في آخرها.
+
+في العربية يتغير المعنى مع حرف الجر، مثل «رغب في» و«رغب عن»، لكن الحرف يبقى عادة قريبًا من الفعل. أما في الألمانية فعليك أن تنتظر حتى آخر كلمة.
+
+## كيف تعرف أن الفعل منفصل؟
+انطق الفعل بصوت عالٍ. إذا وقعت النبرة على البادئة فهو منفصل، كما في {anrufen} و{einkaufen}.
+
+- بادئات تنفصل غالبًا: {ab, an, auf, aus, ein, mit, vor, zu, zurück}
+- بادئات لا تنفصل أبدًا: {be, emp, ent, er, ge, ver, zer}
+
+لذلك نقول {Ich verstehe dich} من دون أي فصل. وهناك بادئات قليلة مثل {um} و{über} تأتي بالطريقتين، فاحفظ أفعالها واحدًا واحدًا.
+
+## متى يبقى الفعل متصلًا؟
+- **مع الأفعال المساعدة مثل {müssen}:** {Ich muss morgen früh aufstehen.} يجب أن أستيقظ غدًا باكرًا.
+- **في الماضي {Perfekt}:** تدخل {ge} بين الجزأين: {Ich habe dich gestern angerufen.} اتصلت بك أمس.
+- **بعد {weil} و{dass}:** {Ich bin müde, weil ich früh aufstehe.} أنا متعب لأنني أستيقظ باكرًا.
+
+## صف صباحك
+اكتب خمس جمل عن بداية يومك: {Ich wache auf. Ich stehe auf. Ich ziehe mich an. Ich mache das Radio an. Ich gehe los.} ثم أضف الوقت: {Um halb sieben wache ich auf.} يبقى الفعل في المكان الثاني كما في كل [جملة ألمانية رئيسية](tag:01-11).
+
+> في اليوم التالي احكِ الصباح نفسه بصيغة {Perfekt}، فتتدرب على شكلي الفعل معًا.
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich anrufe dich morgen.}
+- [x] {Ich rufe dich morgen an.}
+- [ ] {Ich rufe an dich morgen.}
+! الفعل المصرّف {rufe} في الموضع الثاني، والبادئة {an} في نهاية الجملة.

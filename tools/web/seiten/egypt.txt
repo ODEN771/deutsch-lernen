@@ -1,0 +1,138 @@
+links: arabic, ausbildung, goethe, speaking
+=== en
+titel: Learning German in Egypt: questions, sounds and exams
+seo: Learn German in Egypt: Goethe exam and typical mistakes
+meta: Learn German in Egypt: what Egyptian Arabic changes in your German, where to take the Goethe exam in Cairo, Alexandria and Hurghada, and visa levels.
+alt: Travellers ask a man for the way and he points across a river
+---
+Egyptian Arabic gives you a few German sounds for free, and it also causes two very typical mistakes: the question word in the wrong place and a doubled “not”. Both are easy to fix once you see them.
+
+## The question word comes first
+In Cairo you ask “inta rāyiḥ fēn?”, literally “you going where?”. In German the question word is always at the front, followed by the verb.
+
+| Egyptian order | German |
+| you going where? | {Wohin gehst du?} |
+| you doing what? | {Was machst du?} |
+| the lesson when? | {Wann ist der Kurs?} |
+
+quiz: Which question is correct?
+- [ ] {Du wohnst wo?}
+- [ ] {Wo du wohnst?}
+- [x] {Wo wohnst du?}
+! Question word first, verb second, then the subject: {Wo wohnst du?}
+
+## Introduce yourself
+- {Ich komme aus Ägypten, aus Alexandria.} I am from Egypt, from Alexandria.
+- {Ich bin Ägypter.} (man) {Ich bin Ägypterin.} (woman)
+- {Kairo ist sehr groß und laut, aber ich liebe die Stadt.} Cairo is very big and loud, but I love the city.
+
+The {y} in {Ägypten} sounds like {ü}.
+
+## One “not” is enough
+Egyptian wraps the verb: “ma-ba‘rafsh” (I don’t know). German uses one word: {Ich weiß es nicht.} Before a noun without an article you need {kein}: {Ich habe kein Auto.}
+
+## Sounds
+- **g is easy:** the Egyptian gīm is the German {g} in {gut} and {Garten}.
+- **Long e and o:** you know them from “bēt” and “yōm”: {See, Rose}.
+- **p and b:** practise pairs such as {Pass – Bass}.
+- **z is ts:** {Zeit} begins like the end of “cats”, not like zāy.
+
+## Where to take the exam
+The Goethe-Institut holds exams in Cairo, Alexandria and Hurghada. You book online and pay by international credit card. Write your name and date of birth exactly as in your ID, because they appear on the certificate. For Hurghada, the 2026 list gave 8,500 pounds for a full B1 exam and 5,600 pounds after a recent Goethe course. Other places and dates can cost a different amount, so check the institute’s website.
+
+## Which certificate for the embassy?
+For joining a spouse, the German embassy in Cairo asks for A1 and names Goethe-Institut, telc and ÖSD. As a rule the exam must not be more than one year ago (information sheet of August 2026). For training you usually need B1; the page about [Ausbildung for Arabs](page:ausbildung) has the details.
+=== de
+titel: Deutsch lernen in Ägypten: Fragen, Laute und Prüfungen
+seo: Deutsch lernen in Ägypten: Goethe-Prüfung und Tipps
+meta: Deutsch lernen in Ägypten: typische Fehler aus dem Ägyptischen, Goethe-Prüfungen in Kairo, Alexandria und Hurghada und das Niveau für das Visum.
+alt: Reisende fragen einen Mann nach dem Weg, er zeigt über einen Fluss
+---
+Sprichst du ägyptisches Arabisch? Dann sind einige Laute leicht. Zwei Fehler sind aber typisch. Hier lernst du die Lösung.
+
+## Das Fragewort steht am Anfang
+In Kairo steht das Fragewort oft am Ende. Im Deutschen steht es immer am Anfang. Dann kommt das Verb.
+
+- Wohin gehst du?
+- Was machst du?
+- Wann ist der Kurs?
+
+quiz: Welche Frage ist richtig?
+- [ ] Du wohnst wo?
+- [ ] Wo du wohnst?
+- [x] Wo wohnst du?
+! Zuerst kommt das Fragewort, dann das Verb, dann „du“.
+
+## Stell dich vor
+- Ich komme aus Ägypten, aus Alexandria.
+- Ich bin Ägypter. / Ich bin Ägypterin.
+- Kairo ist sehr groß und laut, aber ich liebe die Stadt.
+
+Das y in „Ägypten“ klingt wie ü. Das Land hat keinen Artikel. Nur wenn ein Adjektiv davor steht, brauchst du „das“: das alte Ägypten.
+
+## Nur ein „nicht“
+Im Ägyptischen hat die Verneinung zwei Teile. Im Deutschen ist es ein Wort: Ich weiß es nicht. Vor einem Nomen ohne Artikel steht „kein“: Ich habe kein Auto.
+
+## Laute
+- Das g in „gut“ kennst du schon.
+- Das lange e in „See“ und das lange o in „Rose“ kennst du auch.
+- Übe p und b: Pass – Bass.
+- Das z klingt wie ts: Zeit, zehn, zwanzig. Es ist nicht das arabische z.
+- Nimm dich auf und vergleiche.
+
+## Prüfungen und Visum
+Das Goethe-Institut prüft in Kairo, Alexandria und Hurghada. Man bucht online. Für Hurghada nannte die Liste 2026 für B1 8.500 Pfund, nach einem Goethe-Kurs 5.600 Pfund.
+
+Für den Ehegattennachzug verlangt die Botschaft in Kairo A1 von Goethe-Institut, telc oder ÖSD. Das Zertifikat soll nicht älter als ein Jahr sein. Für eine [Ausbildung](page:ausbildung) brauchst du meistens B1.
+=== ar
+titel: تعلم الألمانية في مصر: السؤال والنطق والامتحان
+seo: تعلم الألمانية في مصر: امتحان جوته وأخطاء شائعة
+meta: تعلم اللغة الألمانية للمصريين: أخطاء تأتي من العامية المصرية وحلولها، وامتحان جوته في القاهرة والإسكندرية والغردقة، ومستوى اللغة للتأشيرة.
+alt: مسافرون يسألون رجلًا عن الطريق فيشير إلى الجهة الأخرى من النهر
+---
+تمنحك العامية المصرية بعض الأصوات الألمانية بلا تعب، لكنها تسبب أيضًا خطأين معروفين: أداة استفهام في غير مكانها، ونفي مكرر. وكلاهما سهل العلاج متى انتبهت إليه.
+
+## أداة الاستفهام في أول السؤال
+نقول في القاهرة «إنت رايح فين؟» فتأتي أداة الاستفهام في الآخر. أما في الألمانية فتأتي أولًا دائمًا، وبعدها الفعل مباشرة.
+
+| بالعامية المصرية | الترجمة الحرفية الخاطئة | الصواب |
+| إنت رايح فين؟ | {Du gehst wohin?} | {Wohin gehst du?} |
+| بتعمل إيه؟ | {Du machst was?} | {Was machst du?} |
+| الكورس إمتى؟ | {Der Kurs ist wann?} | {Wann ist der Kurs?} |
+
+quiz: أي سؤال صحيح؟
+- [ ] {Du wohnst wo?}
+- [ ] {Wo du wohnst?}
+- [x] {Wo wohnst du?}
+! أداة الاستفهام أولًا، ثم الفعل، ثم الفاعل: {Wo wohnst du?}
+
+## عرّف بنفسك وبلدك
+- {Ich komme aus Ägypten, aus Alexandria.} أنا من مصر، من الإسكندرية.
+- {Ich bin Ägypter.} أنا مصري. {Ich bin Ägypterin.} أنا مصرية.
+
+حرف {y} في {Ägypten} يُنطق مثل {ü}.
+
+## نفي واحد يكفي
+تحيط العامية الفعل بالنفي من الجهتين: «ما بعرفش». وفي الألمانية كلمة واحدة:
+
+- {Ich weiß es nicht.} لا أعرف.
+- {Ich komme heute nicht.} لن آتي اليوم.
+- {Ich habe kein Auto.} ليس عندي سيارة.
+
+استعمل {kein} قبل اسم نكرة، و{nicht} في معظم الحالات الأخرى.
+
+## النطق: ما السهل وما الصعب؟
+- **حرف {g}:** هو الجيم القاهرية نفسها، كما في {gut} و{Garten}.
+- **الحركتان الطويلتان:** تعرفهما من «بيت» و«يوم» بالعامية، وهما في {See} و{Rose}.
+- **حرفا {p} و{b}:** تدرب على أزواج مثل {Pass – Bass}. ففي العامية يتحول {p} كثيرًا إلى باء.
+- **حرف {z}:** يُنطق «تس» وليس زايًا: {Zeit, zehn, zwanzig}.
+
+> سجّل صوتك وأنت تقول {Pizza} بالألمانية. الحرف الأول بنفخة هواء، والوسط «تس». كلمة واحدة تدربك على صوتين. وتجد تمارين أخرى في [صفحة التحدث](page:speaking).
+
+## امتحان جوته في مصر
+يُجري معهد جوته الامتحانات في القاهرة والإسكندرية والغردقة. تحجز عبر الإنترنت وتدفع ببطاقة ائتمان دولية. واكتب اسمك وتاريخ ميلادك كما في بطاقتك تمامًا، لأنهما سيظهران في الشهادة.
+
+ذكرت قائمة عام 2026 للغردقة 8500 جنيه لامتحان B1 كاملًا، و5600 جنيه لمن أنهى دورة في المعهد خلال آخر ستة أشهر. وقد تختلف الأسعار بحسب المكان والموعد، فراجع موقع المعهد ولا تعتمد على أسعار المدونات. وتجد أجزاء الامتحان في [صفحة امتحان غوته](page:goethe).
+
+## أي شهادة تقبلها السفارة في القاهرة؟
+للالتحاق بالزوج أو الزوجة تطلب السفارة الألمانية مستوى A1، وتذكر ثلاث جهات: معهد جوته وtelc وÖSD. ويجب عادةً ألا يكون قد مضى على الامتحان أكثر من سنة، بحسب ورقة معلومات مؤرخة في أغسطس 2026. أما التدريب المهني فيحتاج عادةً إلى B1، وتجد التفاصيل في [دليل الأوسبيلدونغ للعرب](page:ausbildung).

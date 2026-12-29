@@ -1,0 +1,157 @@
+tag: 06-18
+stufe: A2
+slug_de: wie-lange-deutsch-lernen
+links: courses, a2, b1, beginners
+siehe: 01-15, 05-25, 06-30
+vokabeln:
+- das Ziel, -e | goal | هدف
+- die Stufe, -n | step, level | درجة، مستوى
+- die Unterrichtseinheit, -en | teaching unit (45 minutes) | حصة دراسية (45 دقيقة)
+- die Stunde, -n | hour | ساعة
+- ungefähr | approximately | تقريبًا
+- erreichen, erreicht, hat erreicht | to reach | يبلغ، يحقق
+- schaffen, schafft, hat geschafft | to manage | ينجز، يتمكن من
+=== en
+titel: How long does it take to learn German?
+seo: How long does it take to learn German? Hours per level
+meta: Rough hours for each German level from A1 to C1, how to turn them into months for your own week, and how to set a goal you can really check.
+alt: A woman with a briefcase walks up a glass staircase in an office building
+---
+Between 350 and 650 lessons of 45 minutes: that is the rough guide the Goethe-Institut gives for reaching B1, counted from zero. The range is wide on purpose. Nobody can tell you your exact number, and you should be careful with anyone who promises one.
+
+## The rough guide
+A teaching unit ({Unterrichtseinheit}) is 45 minutes. The numbers below are totals from the very beginning, not extra lessons per level (as of 2026).
+
+| Level | Teaching units in total | That is about |
+| A1 | 80–200 | 60–150 hours |
+| A2 | 200–350 | 150–260 hours |
+| B1 | 350–650 | 260–490 hours |
+| B2 | 600–800 | 450–600 hours |
+| C1 | 800–1,000 | 600–750 hours |
+
+For comparison: the general integration course in Germany plans 600 teaching units of language lessons, and its goal is B1.
+
+## Why people differ so much
+Your first language, other languages you know, time, health, and whether you hear German every day all play a part. So does what you do between lessons. Two people in the same course can need very different amounts of time, and neither of them is doing anything wrong.
+
+## Turn hours into months
+Do the sum with your real week, not with your ideal one.
+
+1. How many hours did you study last week? Say it was four.
+2. Take the range for your goal. For B1 from zero: 260 to 490 hours.
+3. Divide. At four hours a week you get about 65 to 122 weeks, so somewhere between fifteen months and a little over two years.
+
+If that looks long, change one of two things: the hours or the goal. A daily quarter of an hour adds up as well, as the [15-minute routine](tag:01-15) shows.
+
+## Set a goal you can check
+"I want to speak fluently" is a wish. You will never know the day it comes true. Better goals name a situation:
+
+- {Ich möchte im August allein zum Arzt gehen.}
+- {Ich möchte bis Oktober eine E-Mail ohne Hilfe schreiben.}
+- {Ich möchte dieses Jahr die Prüfung A2 machen.}
+
+{Bis} plus a month tells you when to look back. If you missed the goal, ask why. Often it was simply too big for the time.
+
+> Goals follow a staircase, too. {Schritt für Schritt} means step by step, and a landing in between is allowed.
+
+If you do not know where you are standing now, compare what you can do with the lists for [A2](page:a2) and [B1](page:b1). Do things feel slower after B1? That is common, and there is a text about [the B1 plateau](tag:05-25).
+
+quiz: Which goal can you check most easily?
+- [ ] {Ich möchte gut Deutsch sprechen.}
+- [ ] {Ich möchte irgendwann mehr lernen.}
+- [x] {Ich möchte bis Oktober zehn E-Mails schreiben.}
+! It names a number and a time. {Irgendwann} means "some day", and {gut} is hard to measure.
+=== de
+titel: Wie lange dauert es, Deutsch zu lernen?
+seo: Wie lange dauert Deutsch lernen? Stunden pro Stufe
+meta: Wie viele Stunden brauchst du ungefähr für A1, A2 oder B1? Rechne mit deiner eigenen Woche und finde ein Ziel, das du prüfen kannst.
+alt: Eine Frau mit Aktentasche geht in einem Bürohaus eine Glastreppe hinauf
+---
+Wie lange brauchst du für Deutsch? Eine genaue Zahl gibt es nicht. Aber das Goethe-Institut nennt ungefähre Zahlen. Sie helfen dir beim Planen.
+
+## Ungefähre Zahlen
+Eine Unterrichtseinheit hat 45 Minuten. Die Zahlen zählen immer vom Anfang an (Stand 2026).
+
+| Stufe | Unterrichtseinheiten | Stunden |
+| A1 | 80–200 | ungefähr 60–150 |
+| A2 | 200–350 | ungefähr 150–260 |
+| B1 | 350–650 | ungefähr 260–490 |
+| B2 | 600–800 | ungefähr 450–600 |
+| C1 | 800–1.000 | ungefähr 600–750 |
+
+Ein Vergleich: Der allgemeine Integrationskurs hat 600 Unterrichtseinheiten Sprachkurs. Das Ziel ist B1.
+
+## Jeder Mensch lernt anders
+Welche Sprachen kennst du schon? Wie viel Zeit hast du? Hörst du jeden Tag Deutsch? Das alles ist wichtig. Zwei Personen im gleichen Kurs brauchen oft verschieden viel Zeit. Das ist normal.
+
+## Rechne mit deiner Woche
+1. Wie viele Stunden hast du letzte Woche gelernt? Zum Beispiel vier.
+2. Du möchtest von null bis B1 lernen. Das sind 260 bis 490 Stunden.
+3. Teile die Zahl durch vier. Du brauchst ungefähr 65 bis 122 Wochen.
+
+Das ist lang? Dann lern jeden Tag ein bisschen mehr oder nimm zuerst ein kleineres Ziel. Auch [15 Minuten am Tag](tag:01-15) helfen.
+
+## Ein gutes Ziel
+„Ich möchte gut Deutsch sprechen“ ist ein Wunsch. Ein gutes Ziel kannst du prüfen:
+
+- Ich möchte im August allein zum Arzt gehen.
+- Ich möchte bis Oktober eine E-Mail ohne Hilfe schreiben.
+- Ich möchte dieses Jahr die Prüfung A2 machen.
+
+> Schritt für Schritt: Auf einer Treppe darfst du auch eine Pause machen.
+
+Du weißt nicht, wo du jetzt stehst? Lies auf den Seiten [A2](page:a2) und [B1](page:b1), was man auf diesen Stufen kann.
+
+quiz: Welches Ziel kannst du am besten prüfen?
+- [ ] Ich möchte gut Deutsch sprechen.
+- [ ] Ich möchte irgendwann mehr lernen.
+- [x] Ich möchte bis Oktober zehn E-Mails schreiben.
+! Hier gibt es eine Zahl und eine Zeit. „Irgendwann“ ist kein Termin, und „gut“ kann man schwer messen.
+=== ar
+titel: كم يستغرق تعلم اللغة الألمانية؟
+seo: كم يستغرق تعلم الألمانية؟ عدد الساعات لكل مستوى
+meta: عدد الساعات التقريبي لكل مستوى في الألمانية من A1 إلى C1، وكيف تحوّله إلى أشهر بحسب أسبوعك أنت، وكيف تضع هدفًا يمكنك التحقق منه.
+alt: امرأة تحمل حقيبة عمل وتصعد درجًا زجاجيًا في مبنى مكاتب
+---
+«أتقن الألمانية في ثلاثة أشهر»: إعلان تراه كثيرًا، ولا يستطيع أحد أن يضمنه لك. ما لدينا هو أرقام تقريبية ينشرها معهد غوته، وهي تكفي لتخطط بهدوء.
+
+## أرقام للاسترشاد
+الحصة الدراسية {Unterrichtseinheit} مدتها 45 دقيقة. والأرقام التالية هي المجموع من نقطة الصفر، لا ما يضاف في كل مستوى (حتى عام 2026).
+
+| المستوى | مجموع الحصص | ما يعادل تقريبًا |
+| A1 | 80–200 | 60–150 ساعة |
+| A2 | 200–350 | 150–260 ساعة |
+| B1 | 350–650 | 260–490 ساعة |
+| B2 | 600–800 | 450–600 ساعة |
+| C1 | 800–1000 | 600–750 ساعة |
+
+وللمقارنة: يضم القسم اللغوي في دورة الاندماج العامة في ألمانيا {Integrationskurs} 600 حصة، وهدفه المستوى B1.
+
+## لماذا المدى واسع؟
+لأن الناس مختلفون: لغتك الأم، واللغات التي تعرفها، ووقتك، وصحتك، وهل تسمع الألمانية كل يوم. من يعرف الإنجليزية مثلًا يجد كلمات متشابهة كثيرة وحروفًا مألوفة، ومن يبدأ بحروف جديدة يحتاج إلى وقت إضافي في البداية. فلا تقس نفسك بزميلك في الدورة.
+
+## حوّل الساعات إلى أشهر
+احسب بأسبوعك الحقيقي لا بالأسبوع الذي تتمناه:
+
+1. كم ساعة درست في الأسبوع الماضي؟ لنقل أربع ساعات.
+2. خذ المدى المناسب لهدفك: من الصفر إلى B1 نحو 260 إلى 490 ساعة.
+3. اقسم: النتيجة نحو 65 إلى 122 أسبوعًا، أي ما بين خمسة عشر شهرًا وأكثر من سنتين بقليل.
+
+إن بدا لك هذا طويلًا فغيّر أحد أمرين: عدد الساعات أو حجم الهدف. وحتى [ربع ساعة يوميًا](tag:01-15) تتراكم مع الوقت.
+
+## هدف يمكن التحقق منه
+«أريد أن أتحدث بطلاقة» أمنية، ولن تعرف في أي يوم تحققت. أما الهدف الجيد فيصف موقفًا محددًا:
+
+- {Ich möchte im August allein zum Arzt gehen.} أريد أن أذهب إلى الطبيب وحدي في أغسطس.
+- {Ich möchte bis Oktober eine E-Mail ohne Hilfe schreiben.} أريد أن أكتب رسالة إلكترونية من دون مساعدة قبل حلول أكتوبر.
+- {Ich möchte dieses Jahr die Prüfung A2 machen.} أريد أن أؤدي امتحان A2 هذا العام.
+
+> عبارة {Schritt für Schritt} تعني «خطوة خطوة». وعلى الدرج يجوز لك أن تستريح أيضًا.
+
+لا تعرف مستواك الحالي؟ قارن ما تستطيع فعله بما تصفه صفحتا [A2](page:a2) و[B1](page:b1). وإذا شعرت بعد B1 بأنك لا تتقدم، فاقرأ مقال [تجاوز مرحلة الركود](tag:05-25).
+
+quiz: أي هدف يسهل التحقق منه؟
+- [ ] {Ich möchte gut Deutsch sprechen.}
+- [ ] {Ich möchte irgendwann mehr lernen.}
+- [x] {Ich möchte bis Oktober zehn E-Mails schreiben.}
+! فيه عدد وموعد. أما {irgendwann} فتعني «يومًا ما»، وكلمة {gut} يصعب قياسها.

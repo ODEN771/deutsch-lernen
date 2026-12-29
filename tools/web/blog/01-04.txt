@@ -1,0 +1,184 @@
+tag: 01-04
+stufe: A2
+slug_de: 16-bundeslaender-hauptstaedte
+links: reading, a2, work
+siehe: 01-06, 01-16, 01-10
+vokabeln:
+- das Bundesland, ¨-er | federal state | ولاية اتحادية
+- die Hauptstadt, ¨-e | capital city | عاصمة
+- der Stadtstaat, -en | city-state | ولاية مدينة
+- der Einwohner, - | inhabitant | ساكن، نسمة
+- die Regierung, -en | government | حكومة
+- die Grenze, -n | border | حدود
+- der Norden (no plural) | north | الشمال
+=== en
+titel: The 16 German states explained in five minutes
+seo: The 16 German states and capitals (Bundesländer)
+meta: All 16 German states with their capitals in one table, what a state decides for itself, the three city-states, and how to say where you live in German.
+alt: A fisherman by the sea, a man with a backpack and a man in Lederhosen in front of mountains.
+---
+Whether your child has school next Monday can depend on your address. Germany is a federation, and each of its 16 states, called {Bundesländer}, makes many decisions on its own.
+
+## All states and capitals
+
+| State | Capital | Region |
+| {Baden-Württemberg} | {Stuttgart} | south-west |
+| {Bayern} | {München} | south-east |
+| {Berlin} | {Berlin} | north-east |
+| {Brandenburg} | {Potsdam} | north-east |
+| {Bremen} | {Bremen} | north-west |
+| {Hamburg} | {Hamburg} | north |
+| {Hessen} | {Wiesbaden} | centre |
+| {Mecklenburg-Vorpommern} | {Schwerin} | north-east |
+| {Niedersachsen} | {Hannover} | north-west |
+| {Nordrhein-Westfalen} | {Düsseldorf} | west |
+| {Rheinland-Pfalz} | {Mainz} | west |
+| {Saarland} | {Saarbrücken} | south-west |
+| {Sachsen} | {Dresden} | east |
+| {Sachsen-Anhalt} | {Magdeburg} | east |
+| {Schleswig-Holstein} | {Kiel} | north |
+| {Thüringen} | {Erfurt} | centre |
+
+Two capitals surprise many learners: the capital of {Hessen} is {Wiesbaden}, not {Frankfurt}, and that of {Nordrhein-Westfalen} is {Düsseldorf}, not {Köln}.
+
+## Big, small and very small
+
+{Bayern} covers the largest area. {Nordrhein-Westfalen} has the most people, about 18 million. {Bremen} is smallest in both respects, with around 700,000 inhabitants.
+
+{Berlin}, {Hamburg} and {Bremen} are {Stadtstaaten}, cities that are states at the same time. {Bremen} consists of two cities, {Bremen} and {Bremerhaven}. Five states in the east, among them {Sachsen} and {Thüringen}, joined the Federal Republic in 1990 with reunification.
+
+## What a state decides
+
+- **Schools and universities:** types of school, curricula and holiday dates differ.
+- **Police:** most officers work for a state.
+- **Public holidays:** 6 January is a holiday in three states only. Read why children [dress up as kings](tag:01-06) on that day.
+
+Taxes, passports and most employment laws are the same everywhere. The states have a say in national laws through the {Bundesrat} in Berlin.
+
+## Saying where you live
+
+Most state names have no article, so you simply use {in}: {Ich wohne in Hessen.} The exception is {das Saarland}, which needs one: {Ich wohne im Saarland.}
+
+- {In welchem Bundesland wohnst du?}
+- {Ich komme aus Sachsen.}
+- {Kiel liegt im Norden von Deutschland.}
+
+> Learn your own state first, then its neighbours. A map on the wall is faster than a list.
+
+Moving to Germany for a job? Our page on [German for work](page:work) helps with the language side.
+
+quiz: Which sentence is correct?
+- [ ] {Ich wohne in Saarland.}
+- [x] {Ich wohne im Saarland.}
+- [ ] {Ich wohne im Bayern.}
+! {Das Saarland} has an article, so {in dem} becomes {im}. {Bayern} has none: {Ich wohne in Bayern.}
+=== de
+titel: Die 16 Bundesländer und ihre Hauptstädte
+seo: 16 Bundesländer mit Hauptstädten: Tabelle
+meta: Alle 16 Bundesländer mit Hauptstadt in einer Tabelle, dazu die drei Stadtstaaten und die Frage: Heißt es „in Saarland“ oder „im Saarland“?
+alt: Ein Fischer am Meer, ein Mann mit Rucksack und ein Mann in Lederhose vor Bergen.
+---
+Deutschland hat 16 Bundesländer. Jedes Land hat eine Hauptstadt und eine eigene Regierung. Deshalb sind zum Beispiel die Schulferien nicht überall gleich.
+
+## Die Tabelle
+
+| Bundesland | Hauptstadt |
+| Baden-Württemberg | Stuttgart |
+| Bayern | München |
+| Berlin | Berlin |
+| Brandenburg | Potsdam |
+| Bremen | Bremen |
+| Hamburg | Hamburg |
+| Hessen | Wiesbaden |
+| Mecklenburg-Vorpommern | Schwerin |
+| Niedersachsen | Hannover |
+| Nordrhein-Westfalen | Düsseldorf |
+| Rheinland-Pfalz | Mainz |
+| Saarland | Saarbrücken |
+| Sachsen | Dresden |
+| Sachsen-Anhalt | Magdeburg |
+| Schleswig-Holstein | Kiel |
+| Thüringen | Erfurt |
+
+Achtung: Die Hauptstadt von Hessen ist nicht Frankfurt, sondern Wiesbaden.
+
+## Groß und klein
+
+Bayern hat die größte Fläche. In Nordrhein-Westfalen leben die meisten Menschen, ungefähr 18 Millionen. Bremen ist das kleinste Land und hat rund 700.000 Einwohner.
+
+Berlin, Hamburg und Bremen sind Stadtstaaten: Sie sind Stadt und Bundesland zusammen.
+
+## Was entscheidet ein Bundesland?
+
+Die Länder entscheiden zum Beispiel über Schulen, Polizei und viele Feiertage. Der 6. Januar ist nur in drei Ländern frei. Was an diesem Tag passiert, liest du im Artikel über [die Sternsinger](tag:01-06). Pässe und die meisten Steuern sind dagegen überall gleich geregelt.
+
+## „in“ oder „im“?
+
+Die meisten Länder haben keinen Artikel. Nur das Saarland hat einen.
+
+- Ich wohne **in** Hessen.
+- Ich wohne **im** Saarland.
+- Kiel liegt im Norden von Deutschland.
+
+> Lern zuerst dein eigenes Bundesland, dann die Nachbarn.
+
+Du möchtest mehr kurze Texte über Deutschland verstehen? Hier sind [Tipps zum Lesen](page:reading).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich wohne in Saarland.
+- [x] Ich wohne im Saarland.
+- [ ] Ich wohne im Bayern.
+! Das Saarland hat einen Artikel: in dem = im. Bayern hat keinen Artikel: Ich wohne in Bayern.
+=== ar
+titel: الولايات الألمانية الست عشرة وعواصمها
+seo: الولايات الألمانية وعواصمها: جدول كامل بـ16 ولاية
+meta: جدول بالولايات الألمانية الست عشرة وعواصمها، مع شرح ما تقرره كل ولاية بنفسها، وما هي ولايات المدن، وكيف تقول بالألمانية أين تسكن.
+alt: صياد عند البحر ورجل يحمل حقيبة ظهر ورجل بسروال جلدي أمام الجبال.
+---
+قد تبدأ العطلة المدرسية عند صديقك في هامبورغ قبل أسابيع من عطلة أطفالك في ميونخ. السبب أن ألمانيا دولة اتحادية من 16 ولاية، والولاية بالألمانية {das Bundesland}، ولكل واحدة حكومتها وقراراتها.
+
+## الجدول الكامل
+
+| الولاية | العاصمة | الاسم بالعربية |
+| {Baden-Württemberg} | {Stuttgart} | بادن فورتمبيرغ |
+| {Bayern} | {München} | بافاريا |
+| {Berlin} | {Berlin} | برلين |
+| {Brandenburg} | {Potsdam} | براندنبورغ |
+| {Bremen} | {Bremen} | بريمن |
+| {Hamburg} | {Hamburg} | هامبورغ |
+| {Hessen} | {Wiesbaden} | هسن |
+| {Mecklenburg-Vorpommern} | {Schwerin} | مكلنبورغ فوربومرن |
+| {Niedersachsen} | {Hannover} | ساكسونيا السفلى |
+| {Nordrhein-Westfalen} | {Düsseldorf} | شمال الراين وستفاليا |
+| {Rheinland-Pfalz} | {Mainz} | راينلاند بفالتس |
+| {Saarland} | {Saarbrücken} | سارلاند |
+| {Sachsen} | {Dresden} | ساكسونيا |
+| {Sachsen-Anhalt} | {Magdeburg} | ساكسونيا أنهالت |
+| {Schleswig-Holstein} | {Kiel} | شليسفيغ هولشتاين |
+| {Thüringen} | {Erfurt} | تورينغن |
+
+## الأكبر والأصغر
+
+بافاريا هي الأكبر مساحة، وشمال الراين وستفاليا هي الأكثر سكانًا بنحو 18 مليون نسمة. وبريمن هي الأصغر، ويسكنها قرابة 700 ألف نسمة. أما برلين وهامبورغ وبريمن فهي {Stadtstaaten}، أي مدن وولايات في الوقت نفسه.
+
+## ما الذي تقرره الولاية؟
+
+تتولى الولايات شؤون المدارس والجامعات والجزء الأكبر من الشرطة وكثيرًا من العطل الرسمية. فيوم 6 يناير مثلًا عطلة في ثلاث ولايات فقط، واقرأ هنا [من هم الأطفال الذين يغنّون في هذا اليوم](tag:01-06). أما جواز السفر ومعظم قوانين العمل فواحدة في البلاد كلها.
+
+## كيف تقول أين تسكن؟
+
+معظم أسماء الولايات بلا أداة تعريف، فنستعمل {in} وحدها. والاستثناء هو {das Saarland}، فتندمج {in} مع {dem} وتصبح {im}:
+
+- {Ich wohne in Hessen.}
+- {Ich wohne im Saarland.}
+- {In welchem Bundesland wohnst du?}
+
+> ابدأ بولايتك ثم الولايات المجاورة لها، فالخريطة أسهل من القائمة.
+
+إذا كنت تخطط للعمل في ألمانيا فستفيدك صفحة [الألمانية من أجل العمل](page:work).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich wohne in Saarland.}
+- [x] {Ich wohne im Saarland.}
+- [ ] {Ich wohne im Bayern.}
+! لكلمة {das Saarland} أداة تعريف، فتصبح {in dem} مختصرة {im}. أما {Bayern} فبلا أداة: {Ich wohne in Bayern.}

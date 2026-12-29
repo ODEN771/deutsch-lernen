@@ -1,0 +1,142 @@
+tag: 02-12
+stufe: A2
+slug_de: wohnung-anmelden-in-deutschland
+links: a2, speaking, vocabulary
+siehe: 02-01, 01-07, 03-12
+vokabeln:
+- die Anmeldung, -en | registration | التسجيل
+- das Bürgeramt, ¨-er | citizens' office | مكتب خدمات المواطنين
+- der Wohnungsgeber, - | person providing the home, usually the landlord | مقدّم السكن، وهو المؤجر عادة
+- die Meldebestätigung, -en | registration certificate | شهادة تسجيل السكن
+- einziehen, zieht ein, ist eingezogen | to move in | ينتقل إلى مسكن
+- das Formular, -e | form | استمارة
+- unterschreiben, unterschreibt, hat unterschrieben | to sign | يوقّع
+=== en
+titel: Anmeldung: how to register your address in Germany
+seo: Anmeldung in Germany: documents, deadline, phrases
+meta: You have two weeks after moving in. See which documents the Bürgeramt wants, what the landlord must sign and what to say at the desk in German.
+alt: An official at a desk shows a man a very long form
+---
+Two weeks: that is how long you have to register your address after you move into a home in Germany. The registration is called {die Anmeldung}, and the bank, your employer and other offices may ask for the paper you get.
+
+## Who has to register, and when
+The rule comes from the federal registration law, {das Bundesmeldegesetz}. The two weeks start on the day you move in, not on the day you sign the rental contract.
+
+There are exceptions for short stays. If you live abroad and only come for a temporary stay, you do not have to register for the first three months. If you are moving to Germany to live, the two weeks apply. If you are already registered here and take a second place for up to six months, you do not have to register it.
+
+Appointments can be scarce in big cities. Book as soon as you know your moving date. Being late can lead to a fine of up to 1,000 euros (as of 2026).
+
+## What to bring
+- **ID card or passport** for every person you register
+- **{Wohnungsgeberbestätigung}**, a signed confirmation that you have moved in
+- **The registration form**, {der Meldeschein}, if your town uses one
+
+The confirmation comes from the person who gives you the home, usually the landlord or the main tenant if you sublet. It contains their name and address, your new address, the moving-in date and the names of everyone moving in. The rental contract does not replace it. If the landlord refuses to sign, tell the office straight away.
+
+Some towns want more, such as a marriage or birth certificate when a family registers for the first time. Your town's website has the exact list.
+
+## At the desk
+
+- {Guten Tag, ich möchte mich anmelden.} Hello, I would like to register.
+- {Wann sind Sie eingezogen?} When did you move in?
+- {Am ersten Februar.} On the first of February.
+- {Haben Sie die Wohnungsgeberbestätigung dabei?} Do you have the landlord's confirmation with you?
+- {Ja, hier bitte.} Yes, here you are.
+- {Bitte prüfen Sie Ihre Daten und unterschreiben Sie hier.} Please check your details and sign here.
+
+Compare the spelling of your name with your passport letter by letter. You then receive {die Meldebestätigung}.
+
+> The form may ask for your religion. This entry matters: members of certain churches pay church tax, {Kirchensteuer}. Answer correctly, and ask if you do not understand the question.
+
+## Three words that look alike
+{Anmelden} means to register, {ummelden} to change your registration after a move within Germany, and {abmelden} to deregister when you leave the country. All three are separable: {Ich melde mich heute an.} Here is [how separable verbs work](tag:01-29). Still looking for a place? Start with [Kaltmiete, Warmmiete and Kaution](tag:02-01).
+
+quiz: You moved in yesterday. What do you say at the {Bürgeramt}?
+- [x] {Ich möchte mich anmelden.}
+- [ ] {Ich möchte mich abmelden.}
+- [ ] {Ich möchte mich anziehen.}
+! {Sich anmelden} is to register. {Sich abmelden} is to deregister, and {sich anziehen} means to get dressed.
+=== de
+titel: Wohnung anmelden: So geht es beim Bürgeramt
+seo: Wohnung anmelden: Frist, Papiere und Dialog
+meta: Du hast eine neue Wohnung? Hier liest du, wie viel Zeit du für die Anmeldung hast, welche Papiere du brauchst und was man im Bürgeramt sagt.
+alt: Ein Beamter zeigt einem Mann am Schreibtisch ein sehr langes Formular
+---
+Du bist in eine neue Wohnung eingezogen. Jetzt musst du dich anmelden, und du hast dafür zwei Wochen Zeit. Das macht man beim Bürgeramt. In manchen Städten heißt es auch Einwohnermeldeamt.
+
+## Wer muss sich anmelden?
+Die Regel steht im Bundesmeldegesetz. Die zwei Wochen beginnen am Tag des Einzugs.
+
+Für kurze Aufenthalte gibt es Ausnahmen. Wohnst du im Ausland und bist nur kurz hier, höchstens drei Monate? Dann musst du dich nicht anmelden. Bist du schon in Deutschland gemeldet und wohnst höchstens sechs Monate an einem anderen Ort? Auch dann ist keine neue Anmeldung nötig.
+
+In großen Städten sind Termine manchmal knapp. Such deshalb früh einen Termin. Wer sich zu spät anmeldet, muss vielleicht eine Geldbuße bezahlen: bis zu 1.000 Euro (Stand 2026).
+
+## Was musst du mitbringen?
+- deinen Ausweis oder deinen Pass
+- die Wohnungsgeberbestätigung
+- das Formular, wenn deine Stadt eins hat
+
+Die Wohnungsgeberbestätigung bekommst du meistens vom Vermieter. Er schreibt, wann du eingezogen bist, und unterschreibt das Papier. Der Mietvertrag allein reicht nicht. Manche Städte brauchen noch andere Dokumente. Die Liste steht auf der Internetseite deiner Stadt.
+
+## Im Bürgeramt
+- Guten Tag, ich möchte mich anmelden.
+- Wann sind Sie eingezogen?
+- Am ersten Februar.
+- Haben Sie die Wohnungsgeberbestätigung dabei?
+- Ja, hier bitte.
+- Bitte prüfen Sie Ihre Daten und unterschreiben Sie hier.
+
+Am Ende bekommst du eine Meldebestätigung.
+
+> Ist dein Name richtig geschrieben? Vergleiche ihn mit deinem Pass, bevor du unterschreibst. Manchmal fragt das Formular auch nach der Religion. Antworte richtig, denn Mitglieder von manchen Kirchen bezahlen Kirchensteuer.
+
+## Anmelden, ummelden, abmelden
+Du kommst neu nach Deutschland: Du meldest dich an. Du ziehst in Deutschland um: Du meldest dich um. Du ziehst ins Ausland: Du meldest dich ab. Mehr über solche Verben liest du bei den [trennbaren Verben](tag:01-29). Wörter wie Kaltmiete und Kaution erklärt der Artikel über das [Mieten in Deutschland](tag:02-01).
+
+quiz: Du bist gestern eingezogen. Was sagst du im Bürgeramt?
+- [x] Ich möchte mich anmelden.
+- [ ] Ich möchte mich abmelden.
+- [ ] Ich möchte mich anziehen.
+! Mit einer neuen Wohnung meldet man sich an. „Sich abmelden“ ist das Gegenteil, und „sich anziehen“ hat mit Kleidung zu tun.
+=== ar
+titel: Anmeldung: كيف تسجل عنوانك في ألمانيا؟
+seo: تسجيل السكن في ألمانيا Anmeldung: المهلة والأوراق
+meta: أمامك أسبوعان بعد الانتقال إلى مسكنك. تعرّف على أوراق تسجيل السكن في ألمانيا، وما يجب أن يوقعه المؤجر، والجمل التي تحتاج إليها في المكتب.
+alt: موظف يعرض على رجل استمارة طويلة جدًا على مكتبه
+---
+بعد أن تنتقل إلى مسكن في ألمانيا، أمامك أسبوعان لتسجيل عنوانك لدى البلدية. اسم هذا التسجيل {die Anmeldung}، وقد يطلب منك البنك أو صاحب العمل أو جهات أخرى الورقة التي تحصل عليها في نهايته.
+
+## من يجب أن يسجل ومتى؟
+يحدد القاعدةَ قانونُ التسجيل الاتحادي {Bundesmeldegesetz}. وتُحسب المهلة من يوم الانتقال الفعلي، لا من يوم توقيع عقد الإيجار.
+
+وهناك استثناءات للإقامات القصيرة. فإذا كنت تعيش خارج ألمانيا وجئت لإقامة مؤقتة، فلا يلزمك التسجيل خلال الأشهر الثلاثة الأولى. أما إذا انتقلت إلى ألمانيا للعيش فيها، فمهلتك أسبوعان. وإذا كنت مسجلًا في ألمانيا وسكنت مكانًا آخر مدة لا تتجاوز ستة أشهر، فلا يلزمك تسجيله.
+
+المواعيد قليلة أحيانًا في المدن الكبرى، فاحجز مبكرًا. وقد يؤدي التأخر إلى غرامة تصل إلى 1000 يورو (حتى عام 2026).
+
+## الأوراق المطلوبة
+- الهوية أو جواز السفر لكل شخص تسجله
+- {Wohnungsgeberbestätigung}: تأكيد موقّع بأنك انتقلت إلى المسكن
+- استمارة التسجيل {der Meldeschein}، إن كانت بلديتك تستخدمها
+
+يصدر التأكيد عمّن يقدم لك السكن، وهو المؤجر عادة، أو المستأجر الأصلي إذا استأجرت منه. وعقد الإيجار لا يغني عنه. وإذا رفض المؤجر التوقيع فأبلغ المكتب فورًا. وقد تطلب بعض المدن وثائق أخرى، مثل عقد الزواج أو شهادة الميلاد عند تسجيل العائلة أول مرة، وتجد القائمة الدقيقة في موقع مدينتك.
+
+## حوار في المكتب
+- {Guten Tag, ich möchte mich anmelden.} مرحبًا، أود أن أسجل عنواني.
+- {Wann sind Sie eingezogen?} متى انتقلت إلى المسكن؟
+- {Am ersten Februar.} في الأول من فبراير.
+- {Haben Sie die Wohnungsgeberbestätigung dabei?} هل معك تأكيد المؤجر؟
+- {Ja, hier bitte.} نعم، تفضل.
+- {Bitte prüfen Sie Ihre Daten und unterschreiben Sie hier.} راجع بياناتك من فضلك ووقّع هنا.
+
+للاسم العربي أكثر من كتابة بالحروف اللاتينية، فتأكد من أنه مطابق لجواز سفرك حرفًا بحرف قبل التوقيع. بعد ذلك تستلم شهادة التسجيل {die Meldebestätigung}.
+
+> قد تسألك الاستمارة عن ديانتك. لهذا السؤال أثر مالي، لأن أعضاء بعض الكنائس يدفعون ضريبة الكنيسة {Kirchensteuer}. أجب بدقة، واسأل الموظف إن لم تفهم السؤال.
+
+## ثلاثة أفعال من جذر واحد
+تغيّر البادئةُ المعنى هنا: {anmelden} للتسجيل، و{ummelden} لتغيير العنوان عند الانتقال داخل ألمانيا، و{abmelden} لإلغاء التسجيل عند مغادرة البلد. وهي أفعال تنفصل بادئتها: {Ich melde mich heute an.} اقرأ المزيد عن [الأفعال المنفصلة](tag:01-29). وإن كنت ما زلت تبحث عن مسكن فابدأ بمقال [الإيجار ومبلغ التأمين في ألمانيا](tag:02-01).
+
+quiz: انتقلت أمس إلى مسكنك الجديد. ماذا تقول في {Bürgeramt}؟
+- [x] {Ich möchte mich anmelden.}
+- [ ] {Ich möchte mich abmelden.}
+- [ ] {Ich möchte mich anziehen.}
+! الفعل {sich anmelden} للتسجيل، و{sich abmelden} لإلغائه، أما {sich anziehen} فمعناه أن ترتدي ملابسك.

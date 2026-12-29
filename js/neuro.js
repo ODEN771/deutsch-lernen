@@ -4,7 +4,7 @@
 // Nichts hiervon wird beim ersten Seitenaufruf geladen.
 import { store } from './storage.js';
 import * as konserve from './konserve.js';
-import { tempo, marke, sauber, KANDIDATEN_ALLE, VORAUSWAHL } from './sprechplan.js';
+import { tempo, marke, sauber, grundStimme, KANDIDATEN_ALLE, VORAUSWAHL } from './sprechplan.js';
 export { tempo };
 
 // Zehn fertige Stimmen des Modells. Namen nur zur Anzeige im Profil.
@@ -176,17 +176,28 @@ export function clip(text, sid, rate = 1) {
   const t = sauber(text), tp = tempo(rate), m = marke(tp), k = `${sid}|${m}|${t}`;
   if (speicher.has(k)) { const p = speicher.get(k); speicher.delete(k); speicher.set(k, p); return p; }
   return merke(k, (async () => {
-    const fertig = await konserve.hole(t, sid, m).catch(() => null);
+    let fertig = await konserve.hole(t, sid, m).catch(() => null);
+    const grund = grundStimme(sid);
+    if (!fertig && grund !== sid) {
+      // Nur in normalem Tempo aufgenommen? Dann spielt audio.js diese Aufnahme langsamer/schneller – die Person behält ihre Stimme.
+      if (m !== marke(tempo(1)) && await konserve.gibtEs(t, sid, marke(tempo(1))).catch(() => false)) { speicher.delete(k); return null; }
+      fertig = await konserve.hole(t, grund, m).catch(() => null);
+    }
     if (fertig) return fertig;
     if (!bereit()) { speicher.delete(k); return null; }
-    const hk = await konserve.schluessel(t, sid, m);
+    const hk = await konserve.schluessel(t, grund, m);
     const alt = await ausClips(hk); if (alt) return alt;
-    const d = await rufe('sprich', { text: t, stimme: sid, ...tp });
+    const d = await rufe('sprich', { text: t, stimme: grund, ...tp });
     inClips(hk, d.wav);
     return URL.createObjectURL(d.wav);
   })());
 }
 export const erzeuge = clip;
+// Steht für diesen Text eine fertige Aufnahme (normales Tempo) im Verzeichnis?
+export const hatAufnahme = async (text, sid) => {
+  const t = sauber(text), m = marke(tempo(1));
+  try { return await konserve.gibtEs(t, sid, m) || await konserve.gibtEs(t, grundStimme(sid), m); } catch { return false; }
+};
 // Rohe Samples für das Audio-Studio (nur mit geladenem Modell)
 export async function rohTon(text, sid, rate = 1) { const d = await rufe('sprich', { text: sauber(text), stimme: sid, ...tempo(rate), roh: true }); return { pcm: d.pcm, sr: d.sr }; }
 export const konservenMarke = (rate) => marke(tempo(rate));

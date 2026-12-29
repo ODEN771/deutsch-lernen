@@ -1,0 +1,144 @@
+tag: 05-20
+stufe: B1
+slug_de: deshalb-trotzdem-ausserdem-konnektoren
+links: grammar, b1, writing
+siehe: 04-10, 01-11, 12-30
+vokabeln:
+- deshalb | therefore, that is why | لذلك
+- trotzdem | nevertheless, still | مع ذلك
+- außerdem | besides, in addition | بالإضافة إلى ذلك
+- sonst | otherwise, or else | وإلا
+- danach | after that | بعد ذلك
+- verbinden, verbindet, hat verbunden | to connect | يربط
+- der Grund, ¨-e | reason | سبب
+=== en
+titel: Deshalb, trotzdem, außerdem: useful connectors
+seo: Deshalb, trotzdem, außerdem: German connectors
+meta: Connect your German sentences with deshalb, trotzdem, außerdem, sonst and danach: what each word does, where the verb goes and how weil is different.
+alt: A hand joins wooden discs with a golden line
+---
+{Es regnet. Ich gehe spazieren.} Two correct sentences, but the listener has to guess what they have to do with each other. One word solves it: {Es regnet. Trotzdem gehe ich spazieren.} Now it is clear that the rain does not stop you.
+
+## Five words, five relations
+
+| Word | What it shows | Example |
+| {deshalb} | result | {Der Bus fährt nicht. Deshalb gehe ich zu Fuß.} |
+| {trotzdem} | unexpected result | {Ich bin müde. Trotzdem lerne ich noch.} |
+| {außerdem} | one more point | {Das Zimmer ist hell. Außerdem ist es billig.} |
+| {sonst} | what happens if not | {Beeil dich, sonst verpassen wir den Zug.} |
+| {danach} | next step | {Wir essen. Danach spielen wir Karten.} |
+
+{Deswegen} and {darum} mean the same as {deshalb}. Use them when you do not want to repeat yourself.
+
+## The verb comes directly after
+These words are not like {und} or {aber}. They fill position one, so the verb follows at once and the subject comes third. It is the same rule as after {heute} or {am Montag}, explained in [verb in second place](tag:01-11).
+
+- {Deshalb **gehe** ich zu Fuß.}
+- {Trotzdem **habe** ich gut geschlafen.}
+
+The connector can also stand in the middle: {Ich gehe deshalb zu Fuß.} This sounds a little calmer, and in texts it adds variety.
+
+You can write a full stop or a comma before the connector: {Der Bus fährt nicht, deshalb gehe ich zu Fuß.}
+
+## Two directions: deshalb and weil
+Both words speak about reason and result, but they stand on opposite sides.
+
+- {Ich bleibe zu Hause, **weil** ich krank bin.} After {weil} comes the reason.
+- {Ich bin krank. **Deshalb** bleibe ich zu Hause.} After {deshalb} comes the result.
+
+{Obwohl} and {trotzdem} form a pair in the same way: {Obwohl es kalt ist, schwimmt sie} and {Es ist kalt. Trotzdem schwimmt sie.} With {weil} and {obwohl} the verb goes to the end. Why that happens is the topic of [weil and dass](tag:04-10).
+
+> Test yourself: can you replace the word with "that is why"? Then you need {deshalb}, not {weil}.
+
+## Use them in your own texts
+Take a short text you have written and look for two sentences that belong together. Add one connector, then check the verb. One in every third or fourth sentence is enough. A text in which each sentence begins with {außerdem} sounds like a shopping list.
+
+In exams such connectors help the reader to follow your email or opinion. More ideas are on the [writing page](page:writing).
+
+quiz: Which sentence is correct?
+- [ ] {Mein Handy ist kaputt, deshalb ich schreibe dir eine E-Mail.}
+- [x] {Mein Handy ist kaputt, deshalb schreibe ich dir eine E-Mail.}
+- [ ] {Mein Handy ist kaputt, deshalb ich dir eine E-Mail schreibe.}
+! {Deshalb} takes position one. The verb {schreibe} follows immediately, then the subject {ich}. The verb does not go to the end, as it would after {weil}.
+=== de
+titel: Deshalb, trotzdem, außerdem: Sätze gut verbinden
+seo: Deshalb, trotzdem, außerdem: Regeln und Beispiele
+meta: So verbindest du Sätze mit deshalb, trotzdem, außerdem, sonst und danach: Bedeutung, Position des Verbs und der Unterschied zu weil und obwohl.
+alt: Eine Hand verbindet Holzscheiben mit einer goldenen Linie
+---
+„Es regnet. Ich gehe spazieren.“ Beide Sätze sind richtig, aber etwas fehlt. „Es regnet. Trotzdem gehe ich spazieren.“ Jetzt versteht man den Zusammenhang: Der Regen stört dich nicht.
+
+## Fünf Wörter und ihre Bedeutung
+
+| Wort | Bedeutung | Beispiel |
+| deshalb | Folge | Der Bus fährt nicht. Deshalb gehe ich zu Fuß. |
+| trotzdem | Folge, die man nicht erwartet | Ich bin müde. Trotzdem lerne ich noch. |
+| außerdem | noch ein Punkt | Das Zimmer ist hell. Außerdem ist es billig. |
+| sonst | Was passiert, wenn nicht? | Beeil dich, sonst verpassen wir den Zug. |
+| danach | nächster Schritt | Wir essen. Danach spielen wir Karten. |
+
+„Deswegen“ und „darum“ bedeuten das Gleiche wie „deshalb“.
+
+## Wo steht das Verb?
+Diese Wörter stehen auf Position 1. Danach kommt sofort das Verb und dann das Subjekt: Deshalb **gehe** ich zu Fuß. Das kennst du schon von Sätzen mit „heute“ oder „am Montag“. Hier kannst du die [Regel für Position 2](tag:01-11) wiederholen.
+
+Das Wort kann auch in der Mitte stehen: Ich gehe deshalb zu Fuß.
+
+## Deshalb oder weil?
+- Ich bleibe zu Hause, **weil** ich krank bin. Nach „weil“ steht der Grund.
+- Ich bin krank. **Deshalb** bleibe ich zu Hause. Nach „deshalb“ steht die Folge.
+
+Genauso ist es bei „obwohl“ und „trotzdem“: Obwohl es kalt ist, schwimmt sie. Es ist kalt. Trotzdem schwimmt sie. Bei „weil“ und „obwohl“ steht das Verb am Ende. Mehr dazu liest du im Text über [weil und dass](tag:04-10).
+
+> Nimm einen alten Text von dir und verbinde zwei Sätze. Prüf danach: Steht das Verb direkt hinter dem neuen Wort?
+
+## Nicht zu viele
+In jedem dritten oder vierten Satz ein solches Wort: Das ist genug. Beginnt jeder Satz mit „außerdem“, klingt der Text wie eine Liste. Weitere Tipps gibt es auf der Seite zum [Schreiben](page:writing).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Mein Handy ist kaputt, deshalb ich schreibe dir eine E-Mail.
+- [x] Mein Handy ist kaputt, deshalb schreibe ich dir eine E-Mail.
+- [ ] Mein Handy ist kaputt, deshalb ich dir eine E-Mail schreibe.
+! „Deshalb“ steht auf Position 1. Dann kommt das Verb „schreibe“ und danach das Subjekt „ich“.
+=== ar
+titel: كيف تربط الجمل الألمانية بكلمات deshalb وtrotzdem وaußerdem؟
+seo: أدوات الربط بالألمانية: deshalb وtrotzdem وغيرها
+meta: تعلّم ربط الجمل الألمانية بكلمات deshalb وtrotzdem وaußerdem وsonst وdanach: معنى كل كلمة، وموقع الفعل بعدها، والفرق بينها وبين weil.
+alt: يد تصل أقراصًا خشبية بخط ذهبي
+---
+النص العربي يحب الربط: نبدأ جملنا بالواو والفاء من دون أن ننتبه. أما النص الألماني فلا يحتمل أن تبدأ كل جملة بكلمة {und}. ولديه أدوات أدق تبيّن العلاقة: {Es regnet. Trotzdem gehe ich spazieren.} أي: السماء تمطر، ومع ذلك أخرج للتنزه.
+
+## خمس كلمات وخمس علاقات
+
+| الكلمة | العلاقة | مثال |
+| {deshalb} لذلك | نتيجة | {Der Bus fährt nicht. Deshalb gehe ich zu Fuß.} |
+| {trotzdem} مع ذلك | نتيجة غير متوقعة | {Ich bin müde. Trotzdem lerne ich noch.} |
+| {außerdem} إضافة إلى ذلك | نقطة أخرى | {Das Zimmer ist hell. Außerdem ist es billig.} |
+| {sonst} وإلا | ما يحدث إن لم نفعل | {Beeil dich, sonst verpassen wir den Zug.} |
+| {danach} بعد ذلك | الخطوة التالية | {Wir essen. Danach spielen wir Karten.} |
+
+و{deswegen} و{darum} بمعنى {deshalb} تمامًا، فاستعملها كي لا تكرر الكلمة نفسها.
+
+## الفعل يأتي بعدها مباشرة
+في العربية تقول «لذلك أنا أمشي» أو «لذلك أمشي»، وكلاهما مقبول. أما في الألمانية فهذه الكلمات تشغل الموقع الأول، فيأتي الفعل بعدها فورًا ثم الفاعل: {Deshalb **gehe** ich zu Fuß}، ولا نقول {Deshalb ich gehe}. إنها [قاعدة الفعل في الموقع الثاني](tag:01-11) نفسها.
+
+ويمكن أن تأتي الكلمة في وسط الجملة أيضًا: {Ich gehe deshalb zu Fuß.}
+
+## بين {deshalb} و{weil}
+كلتاهما عن السبب والنتيجة، لكن في اتجاهين متعاكسين:
+
+- {Ich bleibe zu Hause, **weil** ich krank bin.} بعد {weil} يأتي السبب: لأنني مريض.
+- {Ich bin krank. **Deshalb** bleibe ich zu Hause.} بعد {deshalb} تأتي النتيجة: لذلك أبقى في البيت.
+
+والزوج الثاني هو {obwohl} و{trotzdem}، مثل «مع أنّ» و«مع ذلك»: {Obwohl es kalt ist, schwimmt sie} و{Es ist kalt. Trotzdem schwimmt sie.} وانتبه: بعد {weil} و{obwohl} يذهب الفعل إلى آخر الجملة، وتجد التفصيل في مقال [weil وdass](tag:04-10).
+
+> إذا كانت ترجمتها «لذلك» فهي {deshalb}، وإذا كانت «لأن» فهي {weil}.
+
+## جرّب في نصك
+خذ نصًا قصيرًا كتبته من قبل، وابحث عن جملتين بينهما علاقة، وأضف كلمة ربط واحدة ثم راجع موقع الفعل. تكفي كلمة كل ثلاث جمل أو أربع. ولمزيد من الأفكار انظر [صفحة الكتابة](page:writing).
+
+quiz: ما الجملة الصحيحة؟
+- [ ] {Mein Handy ist kaputt, deshalb ich schreibe dir eine E-Mail.}
+- [x] {Mein Handy ist kaputt, deshalb schreibe ich dir eine E-Mail.}
+- [ ] {Mein Handy ist kaputt, deshalb ich dir eine E-Mail schreibe.}
+! {Deshalb} في الموقع الأول، فيأتي الفعل {schreibe} بعدها مباشرة ثم الفاعل {ich}. ولا يذهب الفعل إلى آخر الجملة كما يحدث بعد {weil}.

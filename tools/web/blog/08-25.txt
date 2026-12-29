@@ -1,0 +1,123 @@
+tag: 08-25
+stufe: A2
+slug_de: deutsch-lernen-mit-maerchen
+links: reading, a2, listening, writing
+siehe: 08-23, 03-24, 04-16
+vokabeln:
+- Es war einmal … | Once upon a time … | كان يا ما كان
+- der Topf, ¨-e | pot | قِدر
+- der Brei, -e | porridge | عصيدة
+- arm | poor | فقير
+- der Wald, ¨-er | forest | غابة
+- satt | full (after eating) | شبعان
+- nacherzählen, erzählt nach, hat nacherzählt | to retell | يعيد سرد القصة
+=== en
+titel: Learn German with fairy tales
+seo: Learn German with fairy tales: a method for A2
+meta: Fairy tales repeat words and sentences, so they suit German learners. Which tale to start with, how to handle old words, and a short tale to try.
+alt: A reader in a library armchair, with a ship, a castle and a forest rising from the open book
+---
+{„Töpfchen, koche!“} In one of the shortest tales by the Brothers Grimm, these two words make a little pot cook porridge. The girl knows how to stop it. Her mother does not, and soon the porridge is running down the street. You need very little German to enjoy that, and you will not forget {kochen} again.
+
+## Why tales suit learners
+They repeat themselves. The same sentence comes back two or three times with a small change, as if somebody had written an exercise. The people are simple types, the plot is clear, and you may know the story already from your own language.
+
+They also have fixed formulas. Many begin with {Es war einmal …} and a well-known ending is {Und wenn sie nicht gestorben sind, dann leben sie noch heute.}
+
+## The pot, in easy German
+Here is the story retold at A2 level:
+
+{Es war einmal ein armes Mädchen. Es lebte allein mit seiner Mutter, und sie hatten nichts zu essen. Im Wald traf das Mädchen eine alte Frau. Die Frau schenkte ihm einen kleinen Topf. Das Mädchen sagte: „Töpfchen, koche!“, und der Topf kochte süßen Brei. Es sagte: „Töpfchen, steh!“, und der Topf hörte auf. Eines Tages war das Mädchen nicht zu Hause …}
+
+You can guess the rest. The title is {Der süße Brei}.
+
+## A method in four steps
+1. **Pick a short one.** {Der süße Brei} or {Die Sterntaler} fits on one page. {Hänsel und Gretel} is much longer.
+2. **Collect the verbs.** Tales are told in the simple past: {war, hatte, traf, schenkte}. Write the infinitive next to each. The article on [the Präteritum](tag:04-16) helps with the forms.
+3. **Retell it aloud.** Use the Perfekt, as you would for a friend: {Ein Mädchen hat im Wald eine alte Frau getroffen.}
+4. **Change the ending.** Write three sentences. What does the mother say when the girl comes home?
+
+## Watch out for old German
+The original texts are free online, because they are out of copyright. They date from the 19th century, though. You will meet spellings like {gieng} for {ging}, and words nobody uses in a shop. Do not learn those. For a start, take a simplified edition for learners, as described in [what to read as a beginner](tag:03-24).
+
+Some originals are also quite cruel, so read a tale yourself before you give it to a child.
+
+> The little pot is {das Töpfchen}, although {der Topf} is masculine. Every noun with {-chen} is neuter, which is why it is {das Mädchen}.
+
+Who wrote all this down, and why, is told in our article on [the Brothers Grimm](tag:08-23).
+
+quiz: You read: {Sie aßen den süßen Brei.} Which infinitive belongs to {aßen}?
+- [ ] {sitzen}
+- [x] {essen}
+- [ ] {lassen}
+! {Essen, aß, gegessen}. The simple past of {sitzen} is {saßen}, and that of {lassen} is {ließen}.
+=== de
+titel: Mit Märchen Deutsch lernen
+seo: Deutsch lernen mit Märchen: Tipps für A2
+meta: Märchen wiederholen viele Wörter und Sätze. So liest du ein kurzes Märchen auf Deutsch, übst die Vergangenheit und erzählst es selbst nach.
+alt: Eine lesende Person im Sessel einer Bibliothek, aus dem Buch steigen ein Schiff, ein Schloss und ein Wald auf
+---
+„Töpfchen, koche!“ In einem kurzen Märchen der Brüder Grimm macht ein kleiner Topf nach diesen Worten süßen Brei. Ein Mädchen kann den Topf stoppen. Die Mutter kann es nicht, und bald läuft der Brei auf die Straße.
+
+## Warum Märchen gut zum Lernen sind
+In Märchen kommen viele Sätze zwei- oder dreimal vor. Die Handlung ist klar. Vielleicht kennst du die Geschichte schon in deiner Sprache. Viele Märchen beginnen mit „Es war einmal …“. Ein bekanntes Ende ist: „Und wenn sie nicht gestorben sind, dann leben sie noch heute.“
+
+## Der süße Brei, einfach erzählt
+Es war einmal ein armes Mädchen. Es lebte allein mit seiner Mutter, und sie hatten nichts zu essen. Im Wald traf das Mädchen eine alte Frau. Die Frau schenkte ihm einen kleinen Topf. Das Mädchen sagte: „Töpfchen, koche!“, und der Topf kochte süßen Brei. Es sagte: „Töpfchen, steh!“, und der Topf hörte auf. Eines Tages war das Mädchen nicht zu Hause …
+
+Wie geht es weiter? Erzähl die Geschichte zu Ende.
+
+## In vier Schritten
+1. Such ein kurzes Märchen, zum Beispiel „Die Sterntaler“.
+2. Sammle die Verben im [Präteritum](tag:04-16) und schreib den Infinitiv dazu: traf – treffen, schenkte – schenken.
+3. Erzähl das Märchen laut nach. Nimm dafür das Perfekt: Ein Mädchen hat im Wald eine alte Frau getroffen.
+4. Schreib ein neues Ende. Drei Sätze sind genug.
+
+## Vorsicht, altes Deutsch!
+Die Originale findest du kostenlos im Internet. Sie sind aus dem 19. Jahrhundert, und manche Wörter benutzt heute niemand mehr. Dort steht zum Beispiel „gieng“ statt „ging“. Lies am Anfang lieber eine einfache Ausgabe. Welche Texte noch zu dir passen, steht [in diesem Artikel](tag:03-24).
+
+> Wörter mit -chen haben immer den Artikel „das“: der Topf, aber das Töpfchen.
+
+Mehr über die Männer hinter den Märchen liest du [hier: Wer waren die Brüder Grimm?](tag:08-23)
+
+quiz: Du liest: „Sie aßen den süßen Brei.“ Welcher Infinitiv gehört zu „aßen“?
+- [ ] sitzen
+- [x] essen
+- [ ] lassen
+! Essen, aß, gegessen. Das Präteritum von „sitzen“ ist „saßen“, und von „lassen“ heißt es „ließen“.
+=== ar
+titel: تعلّم الألمانية بالحكايات الخرافية
+seo: تعلم الألمانية بالقصص والحكايات: طريقة لمستوى A2
+meta: جمل الحكايات تتكرر، ولذلك تناسب متعلم الألمانية. بأي حكاية تبدأ، وكيف تتعامل مع الكلمات القديمة، مع حكاية قصيرة بلغة سهلة للتجربة.
+alt: قارئة على كرسي في مكتبة، وتصعد من الكتاب المفتوح سفينة وقلعة وغابة
+---
+{Es war einmal …} هي «كان يا ما كان» الألمانية. تسمعها فتعرف فورًا ما ينتظرك: فقير طيب، وغابة، وشيء سحري. وهذه المعرفة المسبقة هي سر فائدة الحكايات، فأنت تفهم القصة قبل أن تفهم كل كلمة.
+
+## لماذا تناسب الحكايات المتعلم؟
+لأنها تكرر نفسها. تعود الجملة الواحدة مرتين أو ثلاثًا بتغيير بسيط، كأنها تمرين. والأحداث واضحة، والشخصيات بسيطة. وللحكاية خاتمة معروفة أيضًا: {Und wenn sie nicht gestorben sind, dann leben sie noch heute.} أي: وإن لم يموتوا فهم أحياء إلى اليوم.
+
+## حكاية القدر الصغيرة بلغة سهلة
+هذه حكاية {Der süße Brei} أي «العصيدة الحلوة» للأخوين غريم، أعدنا سردها بألمانية مبسطة:
+
+{Es war einmal ein armes Mädchen. Es lebte allein mit seiner Mutter, und sie hatten nichts zu essen. Im Wald traf das Mädchen eine alte Frau. Die Frau schenkte ihm einen kleinen Topf. Das Mädchen sagte: „Töpfchen, koche!“, und der Topf kochte süßen Brei. Es sagte: „Töpfchen, steh!“, und der Topf hörte auf. Eines Tages war das Mädchen nicht zu Hause …}
+
+في غياب الفتاة تأمر الأم القدر بالطبخ ولا تعرف كلمة التوقف، فتملأ العصيدة البيت ثم الشارع. كيف تنتهي القصة؟ حاول أن تكتب ذلك بالألمانية.
+
+## أربع خطوات
+1. **اختر حكاية قصيرة** مثل {Die Sterntaler}. أما {Hänsel und Gretel} فأطول بكثير.
+2. **اجمع الأفعال.** تُروى الحكايات بالماضي البسيط: {war, hatte, traf, schenkte}. اكتب المصدر بجانب كل فعل، وراجع مقال [Präteritum](tag:04-16).
+3. **احكِها بصوت عالٍ** بزمن {Perfekt} كأنك تكلم صديقًا: {Ein Mädchen hat im Wald eine alte Frau getroffen.}
+4. **غيّر النهاية** في ثلاث جمل. ماذا تقول الأم حين تعود ابنتها؟
+
+## انتبه إلى الألمانية القديمة
+النصوص الأصلية متاحة مجانًا على الإنترنت، لكنها من القرن التاسع عشر. ستجد فيها {gieng} بدل {ging} وكلمات لم تعد مستعملة، فلا تحفظها. الأفضل أن تبدأ بطبعة مبسطة للمتعلمين، كما في مقال [ماذا يقرأ المبتدئ](tag:03-24). وبعض النصوص الأصلية قاسية، فاقرأها أولًا قبل أن تعطيها لطفل.
+
+> {der Topf} مذكر، لكن {das Töpfchen} محايد. فاللاحقة {-chen} للتصغير، مثل وزن «فُعَيل» في العربية، وكل اسم ينتهي بها محايد. ولهذا نقول {das Mädchen}.
+
+أما قصة من جمع هذه الحكايات فتجدها في مقال [الأخوين غريم](tag:08-23).
+
+quiz: تقرأ: {Sie aßen den süßen Brei.} ما مصدر الفعل {aßen}؟
+- [ ] {sitzen}
+- [x] {essen}
+- [ ] {lassen}
+! {essen, aß, gegessen}. أما ماضي {sitzen} فهو {saßen}، وماضي {lassen} هو {ließen}.

@@ -1,0 +1,64 @@
+name: Débutants
+adresse: apprendre-l-allemand-debutant
+links: a1, courses, morocco, pricing
+=== fr
+titel: Apprendre l’allemand depuis zéro : dix leçons gratuites
+seo: Apprendre l’allemand gratuitement : cours débutant
+meta: Commence l’allemand depuis zéro avec dix leçons gratuites : alphabet, prononciation, nombres et premiers mots, avec un plan pour les quatre premières semaines.
+alt: Un homme est assis à côté de gros cubes avec les lettres A, B et C
+---
+Tu peux commencer l’allemand aujourd’hui, avec les lettres, les sons, les nombres et quelques mots. Ce sont les dix premières leçons du cours de base. Elles sont gratuites, et tu peux les ouvrir sans créer de compte.
+
+## Les dix leçons gratuites
+| Thème | Leçons | Pourquoi au début ? |
+| Alphabet | 3 | épeler ton nom, lire les panneaux |
+| Nombres | 3 | comprendre les prix, l’heure, un numéro |
+| Prononciation | 2 | apprendre chaque mot avec le bon son |
+| Premiers mots | 2 | saluer et être poli |
+
+Dans ces dix leçons, les explications sont en français. Les boutons restent en allemand : tu les retiens vite.
+
+## Ce que le français t’apprend déjà
+Tu connais des sons que beaucoup d’apprenants cherchent longtemps.
+
+- {ü} se dit comme le u de « tu » : {Tür, fünf, müde}.
+- {ö} ressemble au eu de « peu » : {schön, hören}.
+- {w} se dit comme v : {Wasser, wohnen}.
+
+D’autres lettres trompent les francophones :
+
+- {u} se dit « ou » : {gut, Schule}.
+- {z} se dit « ts » : {zehn, Zug}.
+- {ei} se dit comme « aïe » : {mein, drei}.
+- {eu} se dit « oï » : {heute, neun}.
+- {h} au début du mot s’entend : {Haus, Hand}.
+
+quiz: Comment prononces-tu {neu} ?
+- [ ] comme « neuf » sans le f
+- [x] comme « noï »
+- [ ] comme « nou »
+! En allemand, {eu} se dit « oï » : {neu, heute, Deutsch}. Le son de « peu » s’écrit {ö}.
+
+## Les nombres : plus simples qu’en français, mais à l’envers
+Pas de « soixante-dix » ni de « quatre-vingt-dix » : on dit {siebzig} et {neunzig}. En revanche, l’unité vient avant la dizaine : {einundzwanzig}, un-et-vingt. C’est exactement l’ordre de l’arabe « wāḥid wa-‘ishrūn ».
+
+quiz: Quelqu’un dit {fünfundsiebzig}. Quel nombre est-ce ?
+- [ ] 57
+- [x] 75
+- [ ] 65
+! Tu entends d’abord {fünf} (5), puis {siebzig} (70). Cela fait 75.
+
+## Un premier mois réaliste
+Quinze à vingt minutes par jour suffisent.
+
+1. **Semaine 1, les lettres :** épelle ton nom, ta rue et ta ville à voix haute.
+2. **Semaine 2, les sons :** répète chaque mot trois fois et enregistre-toi.
+3. **Semaine 3, les nombres :** dis des prix, ton âge et l’heure.
+4. **Semaine 4, les premiers mots :** apprends les salutations et revois ce qui reste fragile.
+
+À la fin, tu n’as pas encore le niveau A1, mais tu sais dire : {Guten Tag, ich heiße Amine. Ich komme aus Marokko.}
+
+> Apprends chaque nom avec son article dès le premier jour : {der Tisch, die Lampe, das Buch}. Il y a trois genres, et ce ne sont pas toujours ceux du français.
+
+## Et après ?
+Les 15 autres leçons du cours de base et le [cours A1](page:a1) font partie de Premium. Si tu vis au Maghreb, lis aussi la page de ton pays : [Maroc](page:morocco), [Algérie](page:algeria) ou [Tunisie](page:tunisia).

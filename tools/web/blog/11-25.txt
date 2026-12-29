@@ -1,0 +1,144 @@
+tag: 11-25
+stufe: B2
+slug_de: soziale-marktwirtschaft-einfach-erklaert
+links: b2, reading, vocabulary, work
+siehe: 09-07, 05-21, 05-23
+vokabeln:
+- der Wettbewerb, -e | competition | منافسة
+- das Eigentum (nur Singular) | property, ownership | ملكية
+- der soziale Ausgleich | social balance | توازن اجتماعي
+- die Gewerkschaft, -en | trade union | نقابة عمالية
+- der Tarifvertrag, ¨-e | collective agreement | اتفاق جماعي على الأجور
+- der Betriebsrat, ¨-e | works council | مجلس العاملين في المنشأة
+- eingreifen, greift ein, hat eingegriffen | to intervene | يتدخل
+- umstritten | disputed | مختلَف عليه
+=== en
+titel: The social market economy: Germany's economic idea explained
+seo: Social market economy in Germany explained simply
+meta: What Germany's social market economy means, who shaped the term, where you notice it at work and which words you need for a B2 discussion about it.
+alt: A man with a tablet and a woman in high-visibility vests look at a milling machine in front of a factory
+---
+A bakery decides for itself what a roll costs. It cannot decide to employ its staff without health insurance. These two sentences contain the core of {die soziale Marktwirtschaft}: prices and products are left to the market, while the state sets rules and protects people in difficult situations.
+
+## Where the idea comes from
+After the Second World War goods were rationed and prices controlled. In the western zones the currency reform of June 1948 was combined with steps away from this controlled economy. Ludwig Erhard, later the first Federal Minister for Economic Affairs, pushed for that course.
+
+The term is usually credited to the economist Alfred Müller-Armack, who used it in a book published in 1947. He wanted to connect the freedom of the market with {sozialer Ausgleich}, social balance.
+
+## Is it in the constitution?
+You will not find the term in the Grundgesetz. In 1954 the Federal Constitutional Court described the constitution as neutral in economic policy. Still, the text sets limits on both sides: it protects private property and adds {Eigentum verpflichtet}, property entails obligations. It also calls Germany a social federal state.
+
+The term does appear in the treaty of May 1990 on economic union between the two German states, and in the EU Treaty, which speaks of a highly competitive social market economy.
+
+## Where you notice it
+
+| Principle | Example |
+| competition | a cartel office acts against price-fixing |
+| social insurance | employer and employee both pay contributions |
+| free collective bargaining | unions and employers negotiate wages |
+| co-determination | staff can elect a works council from five permanent employees |
+
+{Tarifautonomie} is the word for the third row. The state does not normally dictate these agreements, although it does set a legal minimum wage. What the contributions look like on paper is shown in [how to read a payslip](tag:05-21).
+
+## What people argue about
+Hardly any party rejects the term, but its content is disputed. How high should taxes be? When should the state help a company? How much protection do tenants need? Some would like more market, others more balance, and both sides quote the same idea.
+
+For a discussion these patterns are useful:
+
+- {Meiner Ansicht nach sollte der Staat hier stärker eingreifen.}
+- {Dagegen spricht, dass der Wettbewerb darunter leidet.}
+- {Es kommt darauf an, wer die Kosten trägt.}
+
+> {Sozial} is a false friend for some learners. Here it means concerned with fairness and protection, not sociable.
+
+The firms that shape this economy are often smaller than you might expect: read about [the Mittelstand](tag:09-07).
+
+quiz: What does {Tarifautonomie} mean?
+- [ ] Every company sets the taxes itself.
+- [x] Unions and employers negotiate wages and working conditions without instructions from the state.
+- [ ] The state fixes the price of bread.
+! {Der Tarif} here is the agreed wage scale, and {Autonomie} means that the two sides decide themselves.
+=== de
+titel: Was bedeutet soziale Marktwirtschaft?
+seo: Soziale Marktwirtschaft einfach erklärt (B2)
+meta: Freier Markt und sozialer Ausgleich: Herkunft, Grundprinzipien und Streitpunkte der sozialen Marktwirtschaft, mit Redemitteln für B2.
+alt: Ein Mann mit Tablet und eine Frau in Warnwesten stehen vor einer Fabrik an einer Fräsmaschine
+---
+Eine Bäckerei entscheidet selbst, was ein Brötchen kostet. Sie darf aber nicht entscheiden, ihre Angestellten ohne Krankenversicherung zu beschäftigen. Darin steckt der Kern der sozialen Marktwirtschaft: Preise und Produkte regelt der Markt, während der Staat Regeln setzt und Menschen in schwierigen Lagen schützt.
+
+## Woher die Idee kommt
+Nach dem Zweiten Weltkrieg waren viele Waren rationiert und die Preise kontrolliert. Mit der Währungsreform vom Juni 1948 begann in den Westzonen die Abkehr von dieser Zwangswirtschaft. Dafür setzte sich vor allem Ludwig Erhard ein, der spätere Wirtschaftsminister.
+
+Den Begriff schreibt man meist dem Ökonomen Alfred Müller-Armack zu. Er verwendete ihn in einem Buch, das 1947 erschien, und wollte die Freiheit des Marktes mit sozialem Ausgleich verbinden.
+
+## Steht sie im Grundgesetz?
+Der Begriff kommt dort nicht vor. Das Bundesverfassungsgericht bezeichnete das Grundgesetz 1954 als wirtschaftspolitisch neutral. Grenzen zieht es trotzdem: Es schützt das Eigentum, stellt aber zugleich fest: „Eigentum verpflichtet.“ Ausdrücklich genannt wird die soziale Marktwirtschaft dagegen im Staatsvertrag zwischen den beiden deutschen Staaten vom Mai 1990 und im EU-Vertrag.
+
+## Woran man sie im Alltag erkennt
+
+| Prinzip | Beispiel |
+| Wettbewerb | Das Kartellamt geht gegen Preisabsprachen vor. |
+| Sozialversicherung | Arbeitgeber und Beschäftigte zahlen Beiträge. |
+| Tarifautonomie | Gewerkschaften und Arbeitgeber verhandeln über Löhne. |
+| Mitbestimmung | Ab fünf ständigen Beschäftigten kann ein Betriebsrat gewählt werden. |
+
+## Worüber gestritten wird
+Den Begriff lehnt kaum eine Partei ab, sein Inhalt ist jedoch umstritten. Wie hoch sollen Steuern sein? Wann soll der Staat einem Unternehmen helfen? Für eine Diskussion eignen sich diese Sätze:
+
+- Meiner Ansicht nach sollte der Staat hier stärker eingreifen.
+- Dagegen spricht, dass der Wettbewerb darunter leidet.
+- Es kommt darauf an, wer die Kosten trägt.
+
+> „Sozial“ bedeutet hier nicht „gesellig“. Gemeint sind Gerechtigkeit und Schutz.
+
+Welche Firmen diese Wirtschaft prägen, liest du im Artikel über den [Mittelstand](tag:09-07). Wo die Beiträge auf der Abrechnung stehen, zeigt der Text über die [Gehaltsabrechnung](tag:05-21).
+
+quiz: Was bedeutet Tarifautonomie?
+- [ ] Jedes Unternehmen legt seine Steuern selbst fest.
+- [x] Gewerkschaften und Arbeitgeber verhandeln Löhne und Arbeitsbedingungen ohne Anweisung des Staates.
+- [ ] Der Staat bestimmt den Brotpreis.
+! „Tarif“ meint hier die vereinbarten Löhne, und „Autonomie“ heißt, dass beide Seiten selbst entscheiden.
+=== ar
+titel: ما هو اقتصاد السوق الاجتماعي في ألمانيا؟
+seo: اقتصاد السوق الاجتماعي في ألمانيا: شرح مبسط
+meta: كيف تجمع ألمانيا بين حرية السوق والحماية الاجتماعية؟ أصل المصطلح، ومظاهره في مكان العمل، وعبارات ألمانية للنقاش في مستوى B2.
+alt: رجل يحمل جهازًا لوحيًا وامرأة، كلاهما بسترة عاكسة، أمام آلة تفريز قرب مصنع
+---
+يحدد صاحب المخبز سعر خبزه بنفسه، لكنه لا يستطيع أن يشغّل العاملين لديه بلا تأمين صحي. في هذا المثال خلاصة {die soziale Marktwirtschaft}: للسوق حرية الأسعار والمنتجات، وللدولة أن تضع القواعد وتحمي الناس في الظروف الصعبة.
+
+## من أين جاءت الفكرة؟
+بعد الحرب العالمية الثانية كانت السلع توزَّع بالحصص والأسعار خاضعة للرقابة. وفي يونيو 1948 اقترن إصلاح العملة في مناطق الاحتلال الغربية ببداية الخروج من هذا الاقتصاد الموجَّه. وكان Ludwig Erhard، الذي صار لاحقًا أول وزير اتحادي للاقتصاد، من أبرز الدافعين إلى ذلك.
+
+أما المصطلح فيُنسب عادة إلى الاقتصادي Alfred Müller-Armack الذي استعمله في كتاب صدر عام 1947. أراد أن يربط حرية السوق بما يسمى {sozialer Ausgleich}، أي التوازن الاجتماعي.
+
+## هل يذكرها الدستور؟
+لا يرد المصطلح في الدستور الألماني. وقد وصفت المحكمة الدستورية الاتحادية الدستور عام 1954 بأنه محايد في السياسة الاقتصادية. لكنه يرسم حدودًا: يحمي الملكية الخاصة ويضيف {Eigentum verpflichtet}، أي أن الملكية ترتّب واجبات.
+
+ويرد المصطلح صراحة في معاهدة مايو 1990 بين الدولتين الألمانيتين، وفي معاهدة الاتحاد الأوروبي.
+
+## أين تلاحظها في حياتك؟
+
+| المبدأ | مثال |
+| المنافسة {der Wettbewerb} | هيئة مكافحة الاحتكار تتصدى للاتفاق على الأسعار |
+| التأمين الاجتماعي | يدفع صاحب العمل والعامل اشتراكات |
+| حرية التفاوض {die Tarifautonomie} | النقابات وأصحاب العمل يتفاوضون على الأجور |
+| المشاركة في القرار | يمكن انتخاب مجلس للعاملين ابتداءً من خمسة عاملين دائمين |
+
+ومع أن الدولة لا تملي اتفاقات الأجور عادة، فإنها تحدد حدًا أدنى قانونيًا للأجر. ولترى الاشتراكات على الورق اقرأ [كيف تقرأ كشف الراتب](tag:05-21).
+
+## علامَ يختلف الناس؟
+قلّما يرفض حزب المصطلح نفسه، لكن الخلاف على مضمونه قائم: ما الحد المناسب للضرائب؟ ومتى تساعد الدولة شركة متعثرة؟ هذه عبارات تفيدك في النقاش:
+
+- {Meiner Ansicht nach sollte der Staat hier stärker eingreifen.} في رأيي ينبغي أن تتدخل الدولة هنا بقوة أكبر.
+- {Dagegen spricht, dass der Wettbewerb darunter leidet.} يعارض ذلك أن المنافسة تتضرر.
+- {Es kommt darauf an, wer die Kosten trägt.} الأمر يتوقف على من يتحمل التكاليف.
+
+> لا تخلط بين {soziale Marktwirtschaft} و«الاشتراكية» {der Sozialismus}. الأولى تقوم على السوق والملكية الخاصة.
+
+كثير من الشركات التي تحمل هذا الاقتصاد أصغر مما تتوقع، وتجد قصتها في مقال [Mittelstand](tag:09-07).
+
+quiz: ما معنى {Tarifautonomie}؟
+- [ ] تحدد كل شركة ضرائبها بنفسها.
+- [x] تتفاوض النقابات وأصحاب العمل على الأجور وظروف العمل من دون أوامر من الدولة.
+- [ ] تحدد الدولة سعر الخبز.
+! {der Tarif} هنا هو الأجر المتفق عليه، و{Autonomie} تعني أن الطرفين يقرران بنفسيهما.

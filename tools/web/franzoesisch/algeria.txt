@@ -1,0 +1,60 @@
+name: Algérie
+adresse: apprendre-l-allemand-en-algerie
+links: beginners, ausbildung, goethe, a1
+=== fr
+titel: Apprendre l’allemand en Algérie : le passé sans peur
+seo: Apprendre l’allemand en Algérie : examen et visa
+meta: Apprendre l’allemand en Algérie : le parfait allemand expliqué avec le passé composé, l’examen Goethe à Alger et le niveau demandé par l’ambassade.
+alt: Un étudiant avec des livres et un plan quitte l’université
+---
+Pour beaucoup d’Algériens, l’allemand est la troisième ou la quatrième langue. C’est un avantage : le passé allemand fonctionne presque comme le passé composé, et tu peux raconter ta journée très tôt.
+
+## Le parfait : « avoir » et « être » en allemand
+| Français | Allemand | Auxiliaire |
+| j’ai mangé | {ich habe gegessen} | {haben} |
+| j’ai travaillé | {ich habe gearbeitet} | {haben} |
+| je suis allé | {ich bin gegangen} | {sein} |
+| je suis resté | {ich bin geblieben} | {sein} |
+
+Trois différences à retenir :
+
+- **Le participe va à la fin :** {Ich habe gestern in Oran gearbeitet.}
+- **Les verbes réfléchis prennent {haben} :** « je me suis lavé » devient {ich habe mich gewaschen}.
+- **« Être » se conjugue avec {sein} :** « j’ai été malade » devient {ich bin krank gewesen}, et plus souvent {ich war krank}.
+
+Et une bonne nouvelle : le participe ne s’accorde jamais. « Elle est partie » et « il est parti » ont la même forme : {gegangen}.
+
+quiz: Comment dis-tu « Je me suis levé tôt » ?
+- [x] {Ich bin früh aufgestanden.}
+- [ ] {Ich habe früh aufgestanden.}
+- [ ] {Ich bin mich früh aufgestanden.}
+! {aufstehen} exprime un changement de position et prend {sein}. En allemand, ce verbe n’est pas réfléchi.
+
+## Le genre : ne copie pas le français
+| Français | Allemand |
+| la table | {der Tisch} |
+| la voiture | {das Auto} |
+| le soleil | {die Sonne} |
+| la lune | {der Mond} |
+
+Pour le soleil et la lune, l’arabe est le meilleur guide : « shams » est féminin et « qamar » masculin, comme en allemand. Une règle simple existe aussi : les mots en {-tion} sont féminins dans les deux langues, par exemple {die Situation}.
+
+## L’examen d’allemand en Algérie
+Le Goethe-Institut d’Alger propose des examens de A1 à C2. En décembre 2026, nous n’avons trouvé ni lieu d’examen officiel de l’institut hors d’Alger, ni liste de prix publiée. Si tu habites à Oran, Constantine ou Annaba, demande directement à l’institut les dates, les tarifs et les lieux, plusieurs mois à l’avance.
+
+> Un centre qui prépare à l’examen n’est pas forcément un centre agréé qui le fait passer. Seul l’organisme agréé délivre le certificat.
+
+Le contenu des épreuves est sur la page [examen Goethe](page:goethe).
+
+## Ce que demande l’ambassade à Alger
+- **{Ausbildung} :** au moins B1 pour une formation qualifiante.
+- **Rejoindre un époux ou une épouse :** un certificat A1, en original avec une copie.
+
+Demande à l’ambassade quels certificats elle accepte et comment faire authentifier les documents algériens. Le contrat, l’argent et les étapes sont expliqués dans le guide de l’[Ausbildung depuis le Maghreb](page:ausbildung).
+
+## Te présenter
+- {Ich komme aus Algerien, aus Constantine.} Je viens d’Algérie, de Constantine.
+- {Ich bin Algerier.} / {Ich bin Algerierin.} Je suis algérien / algérienne.
+- {Meine Muttersprachen sind Kabylisch und Arabisch.} Mes langues maternelles sont le kabyle et l’arabe.
+
+Ne confonds pas {Algerien}, le pays, et {Algier}, la capitale. Prêt à commencer ? Ouvre les [dix leçons gratuites](page:beginners).

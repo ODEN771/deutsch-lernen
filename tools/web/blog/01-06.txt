@@ -1,0 +1,140 @@
+tag: 01-06
+stufe: B1
+slug_de: dreikoenigstag-sternsinger
+links: reading, b1, vocabulary
+siehe: 01-04, 12-28, 01-01
+vokabeln:
+- der Sternsinger, - | star singer, carol singer | مُنشد النجمة
+- der König, -e | king | ملك
+- der Stern, -e | star | نجمة
+- die Krone, -n | crown | تاج
+- der Segen, - | blessing | بركة
+- die Kreide, -n | chalk | طباشير
+- spenden | to donate | يتبرع
+- klingeln | to ring the bell | يقرع الجرس
+=== en
+titel: Three Kings' Day: who are the children at your door?
+seo: Three Kings' Day in Germany: the Sternsinger
+meta: What the chalk letters C+M+B on German doors mean, who the Sternsinger are, where 6 January is a public holiday, and what to say when they ring.
+alt: A woman stands in front of two house doors with the numbers 21 and 22.
+---
+Look above the front doors in many German towns and you may see a line of chalk: **20*C+M+B+27**. It is not graffiti. Children dressed as kings wrote it there in early January.
+
+## Reading the chalk
+
+The numbers at both ends are the year, here 2027. The star stands for the star of Bethlehem. The three letters are usually explained as the Latin sentence **Christus mansionem benedicat**, "May Christ bless this house". Many people also read them as Caspar, Melchior and Balthasar, the traditional names of the three kings.
+
+The Bible itself speaks of wise men from the East. It gives neither their number nor their names, and it does not call them kings.
+
+## Who are the Sternsinger?
+
+They are children and teenagers, mostly from Catholic parishes. Protestant groups and friends of other faiths join in too in some places. In small groups they go from house to house with crowns, robes and a star on a stick. They sing or recite a verse, write the blessing and collect money for children's projects around the world.
+
+The nationwide campaign has existed since 1959. According to the organisers, it has raised more than 1.4 billion euros in total. Each year has a theme; for 2027 it is healthy food for children.
+
+## When the bell rings
+
+You are free to open or not. Most visits last only a few minutes.
+
+- {Guten Tag, wir sind die Sternsinger. Dürfen wir für Sie singen?}
+- {Ja, gern! Kommen Sie alle aus unserer Gemeinde?} (to the adult with them)
+- {Ich möchte etwas spenden.}
+- {Nein danke, heute nicht. Einen schönen Tag noch!}
+
+Sweets are welcome in many places. If you are unsure about a group, ask for the {Ausweis} of the campaign, or give your donation directly to the parish.
+
+## A holiday in three states
+
+6 January has several names: {Dreikönigstag}, {Heilige Drei Könige} or, in church language, {Epiphanias}. It is a public holiday in {Baden-Württemberg}, {Bayern} and {Sachsen-Anhalt}. Shops are closed there, while people in the other 13 states go to work. Austria also has the day off. Why such rules differ is explained in [the 16 German states](tag:01-04).
+
+For many families the day marks the end of the Christmas season, and the tree goes out.
+
+> Grammar note: {für} always takes the accusative. {Sie sammeln Geld für den guten Zweck.}
+
+Short cultural texts like this are good training material. See our tips on [reading German](page:reading).
+
+quiz: What do the Sternsinger do?
+- [ ] {Sie verkaufen Sterne und Kronen.}
+- [x] {Sie singen und sammeln Spenden für Kinder.}
+- [ ] {Sie bringen die Geschenke zu Weihnachten.}
+! The verb is {sammeln}, to collect. {Die Spende} is the donation, and the money supports children's projects.
+=== de
+titel: Dreikönigstag: Was machen die Sternsinger?
+seo: Dreikönigstag und Sternsinger einfach erklärt
+meta: Warum steht im Januar C+M+B an vielen Türen? Lies, wer die Sternsinger sind, wo der 6. Januar ein Feiertag ist und was du an der Tür sagen kannst.
+alt: Eine Frau steht vor zwei Haustüren mit den Nummern 21 und 22.
+---
+An vielen Haustüren steht im Januar etwas mit Kreide: 20*C+M+B+27. Das haben Kinder geschrieben, die als Könige verkleidet sind. Man nennt sie Sternsinger.
+
+## Was bedeuten die Zeichen?
+
+20 und 27 sind zusammen das Jahr 2027. Der Stern steht für den Stern von Bethlehem. Die Buchstaben sind die Abkürzung für einen lateinischen Satz: „Christus mansionem benedicat“. Auf Deutsch heißt das: Christus segne dieses Haus. Viele denken bei den Buchstaben auch an die drei Könige Caspar, Melchior und Balthasar.
+
+## Von Haus zu Haus
+
+Die Sternsinger kommen meistens aus katholischen Gemeinden. Sie tragen Kronen und einen Stern. Sie singen ein Lied oder sprechen ein Gedicht. Dann schreiben sie den Segen an die Tür und sammeln Geld für Kinder in der ganzen Welt. Die Aktion gibt es in ganz Deutschland seit 1959.
+
+## Es klingelt – und jetzt?
+
+Du musst nicht öffnen und nichts spenden. Diese Sätze helfen dir:
+
+- Guten Tag, wir sind die Sternsinger. Dürfen wir für Sie singen?
+- Ja, gern! Ich möchte auch etwas spenden.
+- Nein danke, heute nicht. Einen schönen Tag noch!
+
+## Frei oder nicht frei?
+
+Der 6. Januar ist nur in drei Bundesländern ein Feiertag: in Baden-Württemberg, in Bayern und in Sachsen-Anhalt. Dort sind die Geschäfte geschlossen. In den anderen Ländern ist es ein normaler Arbeitstag. Hier findest du [alle 16 Bundesländer](tag:01-04) in einer Tabelle.
+
+Für viele Familien endet an diesem Tag die Weihnachtszeit. Dann kommt der Weihnachtsbaum aus dem Wohnzimmer.
+
+> „Für“ steht immer mit dem Akkusativ: Sie sammeln Geld für den guten Zweck.
+
+Du liest gern solche Texte? Hier gibt es [Tipps zum Lesen auf Deutsch](page:reading).
+
+quiz: Was machen die Sternsinger?
+- [ ] Sie verkaufen Sterne und Kronen.
+- [x] Sie singen und sammeln Spenden für Kinder.
+- [ ] Sie bringen die Geschenke zu Weihnachten.
+! „Sammeln“ ist hier das wichtige Verb. Eine Spende ist Geld, das man freiwillig gibt, um zu helfen.
+=== ar
+titel: عيد الملوك الثلاثة: من هم أطفال النجمة عند الباب؟
+seo: عيد الملوك الثلاثة في ألمانيا ومعنى C+M+B
+meta: لماذا يكتب الأطفال C+M+B بالطباشير على أبواب البيوت في ألمانيا؟ تعرّف على Sternsinger، وعلى الولايات التي تعطّل يوم 6 يناير، وما تقوله لهم.
+alt: امرأة تقف أمام بابي منزلين رقمهما 21 و22.
+---
+ربما لاحظت فوق باب بنايتك في ألمانيا كتابة بالطباشير مثل **20*C+M+B+27** وتساءلت عنها. إنها بركة مسيحية يكتبها في أوائل يناير أطفال يرتدون زي الملوك، واسمهم {die Sternsinger} أي «منشدو النجمة».
+
+## فك الرموز
+
+الرقمان على الطرفين هما السنة، أي 2027 في مثالنا، والنجمة ترمز إلى نجمة بيت لحم. أما الحروف فهي اختصار جملة لاتينية معناها «ليبارك المسيح هذا البيت». ويرى فيها كثيرون أيضًا أسماء الملوك الثلاثة: كاسبار وملكيور وبالتازار.
+
+## ماذا يفعل هؤلاء الأطفال؟
+
+يأتي معظمهم من الرعايا الكاثوليكية. يمرون على البيوت في مجموعات صغيرة ومعهم تيجان ونجمة على عصا، فينشدون أو يلقون أبياتًا، ثم يكتبون البركة ويجمعون التبرعات لمشاريع تساعد الأطفال في أنحاء العالم. بدأت الحملة على مستوى ألمانيا عام 1959، ويقول المنظمون إنها جمعت حتى الآن أكثر من 1.4 مليار يورو.
+
+## إذا رنّ الجرس
+
+لست ملزمًا بفتح الباب ولا بالتبرع، ورفضك المهذب مقبول تمامًا:
+
+- {Guten Tag, wir sind die Sternsinger. Dürfen wir für Sie singen?}
+- {Ja, gern! Ich möchte auch etwas spenden.}
+- {Nein danke, heute nicht. Einen schönen Tag noch!}
+
+عبارة {Einen schönen Tag noch!} تصلح لكل وداع لطيف، مع البائع أو ساعي البريد أيضًا.
+
+## عطلة في ثلاث ولايات فقط
+
+اليوم اسمه {Dreikönigstag} أو {Heilige Drei Könige}. وهو عطلة رسمية في {Baden-Württemberg} و{Bayern} و{Sachsen-Anhalt}، حيث تغلق المتاجر. وفي بقية الولايات يوم عمل عادي. لمعرفة سبب هذا الاختلاف اقرأ عن [الولايات الألمانية الست عشرة](tag:01-04).
+
+وتعدّ عائلات كثيرة هذا اليوم نهاية موسم عيد الميلاد، فتُخرج الشجرة من غرفة الجلوس.
+
+> قاعدة صغيرة: {für} يتبعها {Akkusativ} دائمًا: {Sie sammeln Geld für den guten Zweck.}
+
+ولمزيد من التدريب على نصوص كهذه زر صفحة [القراءة بالألمانية](page:reading).
+
+quiz: ماذا يفعل {die Sternsinger}؟
+- [ ] {Sie verkaufen Sterne und Kronen.}
+- [x] {Sie singen und sammeln Spenden für Kinder.}
+- [ ] {Sie bringen die Geschenke zu Weihnachten.}
+! الفعل {sammeln} يعني «يجمع»، و{die Spende} هي التبرع، والمال يذهب إلى مشاريع للأطفال.

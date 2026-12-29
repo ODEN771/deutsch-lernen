@@ -1,0 +1,142 @@
+tag: 10-02
+stufe: B1
+slug_de: was-aendert-sich-auf-b2
+links: b2, b1, reading, writing
+siehe: 05-25, 06-18, 11-15
+vokabeln:
+- das Niveau, -s | level | المستوى
+- der Zusammenhang, ¨-e | connection, context | الترابط، السياق
+- die Stellungnahme, -n | statement of opinion | إبداء الرأي، موقف مكتوب
+- begründen, begründet, hat begründet | to give reasons for | يعلّل
+- abstrakt | abstract | مجرد
+- sich verständigen, verständigt sich, hat sich verständigt | to make oneself understood | يتفاهم
+- der Nachteil, -e | disadvantage | عيب، سلبية
+=== en
+titel: From B1 to B2 in German: what really changes
+seo: German B2: what changes after B1 and how to get there
+meta: B2 German is less about new rules than about precision. See what the level expects, compare B1 and B2 sentences and plan your next steps.
+alt: A hiker with a map looks at a path with coloured flags that leads up a hill
+---
+At B1 you can say what you think. At B2 you are expected to say why, how strongly, and what speaks against it. The grammar grows a little, but the bigger change is in what you do with it.
+
+## What the level describes
+The Common European Framework of Reference describes six levels, and B2 is the fourth. Put simply, a B2 speaker can:
+
+- understand the main ideas of complex texts, including abstract topics
+- talk with native speakers without great effort on either side
+- write clear, detailed texts on many subjects
+- explain a position and name advantages and disadvantages
+
+Notice the word "main". You do not have to understand every word in a newspaper article.
+
+## The same idea, two levels
+
+| B1 | B2 |
+| {Ich finde das nicht gut, weil es teuer ist.} | {Dagegen spricht vor allem der hohe Preis.} |
+| {Viele Leute arbeiten zu Hause. Das ist praktisch.} | {Dass viele zu Hause arbeiten, hat durchaus Vorteile.} |
+| {Weil das Wetter schlecht war, fiel das Fest aus.} | {Wegen des schlechten Wetters fiel das Fest aus.} |
+
+The left column is good German, and you will keep using it. The right column gives you a second option for a report, a discussion or a formal e-mail. In the last row a whole clause has become a noun phrase. This happens often in news and official letters, so learn to read it first and write it later.
+
+## Where to put your time
+1. **Read longer.** One article of a page or more, twice a week. After each paragraph, write down its point in five words.
+2. **Collect phrases, not words.** {Eine Rolle spielen, in Frage kommen, zur Folge haben}: at this level the partners of a word matter as much as the word.
+3. **Argue against yourself.** Write four sentences for an idea and four against it.
+4. **Repair B1.** Wrong adjective endings and lost verbs do not vanish by themselves.
+
+> A useful test: explain a rule at your workplace or school to somebody who disagrees with it. If you run out of words, you have found your next topic.
+
+## How long it takes
+The Goethe-Institut names 600 to 800 teaching units of 45 minutes as a guide for reaching B2 from zero (as of 2026). How long that is in months depends on you, as our article on [learning time](tag:06-18) shows.
+
+If you feel stuck rather than slow, read about the [B1 plateau](tag:05-25) first. Our B2 course has twelve lessons and is part of Premium. The [B2 page](page:b2) lists its topics.
+
+quiz: Which phrase has the same meaning as {weil es stark regnete}?
+- [ ] {trotz des starken Regens}
+- [ ] {während des starken Regens}
+- [x] {wegen des starken Regens}
+! {Wegen} gives the reason, like {weil}. {Trotz} means "in spite of", and {während} only tells you when.
+=== de
+titel: Von B1 zu B2: Was ändert sich wirklich?
+seo: Deutsch B2: Was kommt nach B1?
+meta: Was erwartet dich auf dem Niveau B2? Vergleiche Sätze auf B1 und B2 und finde heraus, was du jetzt lesen, schreiben und üben solltest.
+alt: Eine Wanderin mit Karte sieht einen Weg mit bunten Fahnen, der auf einen Berg führt
+---
+Auf B1 kannst du sagen, was du denkst. Auf B2 sollst du auch erklären, warum du das denkst und was dagegen spricht. Du lernst also nicht nur neue Grammatik. Du lernst vor allem, genauer zu sein.
+
+## Was bedeutet B2?
+Wer B2 erreicht hat, kann
+
+- die wichtigsten Inhalte von schwierigen Texten verstehen,
+- sich ohne große Mühe mit Muttersprachlern unterhalten,
+- klare und ausführliche Texte schreiben,
+- eine Meinung begründen und Vor- und Nachteile nennen.
+
+Du musst aber nicht jedes Wort verstehen.
+
+## Ein Gedanke, zwei Niveaus
+
+| B1 | B2 |
+| Ich finde das nicht gut, weil es teuer ist. | Dagegen spricht vor allem der hohe Preis. |
+| Weil das Wetter schlecht war, fiel das Fest aus. | Wegen des schlechten Wetters fiel das Fest aus. |
+
+Die Sätze links sind richtig und gut. Du kannst sie weiter benutzen. Die Sätze rechts passen besser zu einem Bericht oder zu einer formellen E-Mail.
+
+## So kommst du weiter
+1. **Lies längere Texte.** Notiere nach jedem Absatz das Wichtigste in fünf Wörtern.
+2. **Lerne Wörter zusammen:** eine Rolle spielen, in Frage kommen, zur Folge haben.
+3. **Diskutiere mit dir selbst.** Schreib vier Sätze für eine Idee und vier dagegen.
+4. **Wiederhole B1.** Alte Fehler verschwinden nicht von allein.
+
+> Erkläre jemandem eine Regel aus deiner Arbeit oder Schule. Fehlen dir Wörter? Dann kennst du dein nächstes Thema.
+
+## Wie lange dauert das?
+Das Goethe-Institut nennt als Orientierung 600 bis 800 Unterrichtseinheiten von null bis B2 (Stand 2026). Eine Einheit dauert 45 Minuten. Mehr dazu liest du im Text über die [Lernzeit](tag:06-18). Hast du das Gefühl, dass du nicht mehr weiterkommst? Dann hilft dir der Text über das [B1-Plateau](tag:05-25).
+
+quiz: Was bedeutet das Gleiche wie „weil es stark regnete“?
+- [ ] trotz des starken Regens
+- [ ] während des starken Regens
+- [x] wegen des starken Regens
+! „Wegen“ nennt den Grund, genau wie „weil“. „Trotz“ zeigt einen Gegensatz, und „während“ sagt nur, wann etwas passiert.
+=== ar
+titel: من B1 إلى B2 في الألمانية: ما الذي يتغير فعلًا؟
+seo: مستوى B2 في الألمانية: ماذا بعد B1؟
+meta: ما المطلوب في مستوى B2 في اللغة الألمانية؟ قارن بين جمل من B1 وB2، وتعرّف إلى أربع خطوات عملية، وإلى الوقت التقريبي للوصول إلى هذا المستوى.
+alt: متنزهة تحمل خريطة وتنظر إلى طريق عليه أعلام ملونة يصعد إلى قمة
+---
+في مستوى B1 تستطيع أن تقول رأيك. وفي B2 يُنتظر منك أن تعلّله، وأن تذكر ما يعارضه، وأن تختار الكلمة الأدق. القواعد الجديدة أقل مما تتوقع، والتغيير الأكبر في طريقة استعمالها.
+
+## ماذا يصف هذا المستوى؟
+يقسم الإطار الأوروبي المرجعي اللغات إلى ستة مستويات، وB2 رابعها. ومن يبلغه يستطيع أن:
+
+- يفهم الأفكار الرئيسية في نصوص صعبة، ومنها الموضوعات المجردة
+- يتحدث مع أهل اللغة من دون عناء كبير للطرفين
+- يكتب نصوصًا واضحة ومفصلة
+- يدافع عن رأي ويذكر المزايا والعيوب
+
+لاحظ عبارة «الأفكار الرئيسية»: لا يُطلب منك فهم كل كلمة.
+
+## فكرة واحدة بمستويين
+
+| B1 | B2 |
+| {Ich finde das nicht gut, weil es teuer ist.} | {Dagegen spricht vor allem der hohe Preis.} |
+| {Weil das Wetter schlecht war, fiel das Fest aus.} | {Wegen des schlechten Wetters fiel das Fest aus.} |
+
+الجمل الأولى صحيحة وستظل تستعملها. أما الثانية فتناسب التقرير والنقاش والرسالة الرسمية. وفي السطر الأخير تحولت جملة كاملة إلى اسم. والفكرة مألوفة لك: نقول «لأن الطقس كان سيئًا» ونقول أيضًا «بسبب سوء الطقس». تعلّم أن تفهم هذا الأسلوب عند القراءة أولًا، ثم اكتب به.
+
+## أين تضع وقتك؟
+1. **اقرأ نصوصًا أطول.** لخّص كل فقرة في خمس كلمات.
+2. **احفظ العبارات لا الكلمات المفردة:** {eine Rolle spielen} يؤدي دورًا، و{in Frage kommen} يكون خيارًا ممكنًا، و{zur Folge haben} يؤدي إلى.
+3. **جادل نفسك.** اكتب أربع جمل تؤيد فكرة وأربعًا تعارضها.
+4. **أصلح ما بقي من B1.** الأخطاء القديمة لا تختفي وحدها.
+
+> جرّب أن تشرح قاعدة من عملك أو مدرستك لشخص لا يوافق عليها. حيث تنقصك الكلمات تجد موضوعك التالي.
+
+## كم يستغرق ذلك؟
+يذكر معهد غوته من 600 إلى 800 حصة، مدة كل منها 45 دقيقة، للوصول من الصفر إلى B2، وهو رقم إرشادي (حتى عام 2026). وتجد تفصيلًا أكثر في مقال [مدة تعلم الألمانية](tag:06-18). وإذا شعرت أنك تراوح مكانك فاقرأ عن [تجاوز الجمود في B1](tag:05-25). أما موضوعات دروسنا الاثني عشر في هذا المستوى، وهي ضمن Premium، فتجدها في [صفحة B2](page:b2).
+
+quiz: أي عبارة لها معنى {weil es stark regnete}؟
+- [ ] {trotz des starken Regens}
+- [ ] {während des starken Regens}
+- [x] {wegen des starken Regens}
+! تذكر {wegen} السبب مثل {weil}. أما {trotz} فتعني «رغم»، و{während} تعني «أثناء» وتحدد الزمن فقط.

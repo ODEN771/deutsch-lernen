@@ -10,6 +10,7 @@ import { store } from '../storage.js';
 import { paypalAn, paypalAufruf } from '../cloud.js';
 import { sprache } from '../i18n.js';
 import { themaBild } from '../titelbilder.js';
+import { melde } from '../messung.js';
 
 // einmalig: true = Zugang für den Zeitraum (wie SQL Quest), false = Abo mit automatischer Verlängerung
 const ANGEBOTE = [
@@ -34,7 +35,7 @@ export function rueckkehrVonKasse() {
   const q = new URLSearchParams(location.search);
   if (!q.has('paid') && !q.has('paypal')) return false;
   if (q.get('paypal') === 'abbruch') merk(KASSE, null);
-  else { merk(BEZAHLT, String(Date.now())); if (q.get('subscription_id')) merk(PPSUB, q.get('subscription_id')); }
+  else { melde('checkout_return'); merk(BEZAHLT, String(Date.now())); if (q.get('subscription_id')) merk(PPSUB, q.get('subscription_id')); }
   history.replaceState(null, '', location.pathname + '#/premium');
   return true;
 }
@@ -46,6 +47,7 @@ function zurKasse(a) {
     location.hash = '#/registrieren?weiter=premium';
     return;
   }
+  melde('begin_checkout');
   merk(KAUF, null); merk(KASSE, String(Date.now()));
   const u = new URL(a.link);
   if (k.email) u.searchParams.set('prefilled_email', k.email);

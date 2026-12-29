@@ -4,8 +4,9 @@ import { BILDNAMEN } from '../bilduebung.js';
 import { store } from '../storage.js';
 import { ladeIndex, ladeLektion, lektionInfo, niveauInfo } from '../content.js';
 import { runExercises, BEREICHE, recorderWidget, satzGrafik } from '../exercise.js';
-import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio.js';
-import { steuerung } from '../steuerung.js';
+import { speak, stopSpeak, resetRollen, speakZeile } from '../audio.js';
+import { hoerleiste } from '../hoerleiste.js';
+import { absaetze, ERZAEHLER, leseStimme, rollenspielZeilen } from '../sprechplan.js';
 import { vokabelUebungen } from '../gen.js';
 import { kursbuchBereich, teilQuote } from './kursbuch.js';
 import { lektionBild, geschichteBild, kulturBild } from '../titelbilder.js';
@@ -80,7 +81,7 @@ export async function lektion(seite, p) {
       h('h1', {}, h('span', { class: 'badge', style: { '--nf': n.farbe } }, `${n.symbol} ${l.niveau}`), ` Lektion ${l.nummer}: ${l.titel}`),
       l.themen ? h('p', {}, l.themen) : null)));
   seite.append(lektionStart(l, n, st));
-  if (l.story) { const b = geschichteBild(l.id); seite.append(h('section', { class: 'karte-box story-karte' }, mitBild(b ? { art: 'szene', el: b } : null, [h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.')], 'links'))); }
+  if (l.story) { const b = geschichteBild(l.id); seite.append(h('section', { class: 'karte-box story-karte' }, mitBild(b ? { art: 'szene', el: b } : null, [h('h2', {}, `📖 ${l.story.kapitel}`), h('p', { lang: 'de' }, l.story.text), vorleser(l.story.text, ERZAEHLER.geschichte, 'Geschichte anhören', l.niveau), h('p', { class: 'klein' }, 'Story-Modus: Karims Geschichte ist der rote Faden durch alle Lektionen.')], 'links'))); }
   const kbb = kursbuchBereich(l); if (kbb) seite.append(kbb);
   seite.append(h('h2', {}, kbb ? 'Training nach Fertigkeiten' : 'Die sechs Blöcke'), h('div', { class: 'gitter bereich-gitter' }, Object.entries(BEREICHE).map(([b, [name, icon]]) => {
     const q = st?.bereiche[b]?.best || 0;
@@ -95,6 +96,7 @@ export async function lektion(seite, p) {
     const inhaltLk = !mitAr ? [h('h2', {}, `🗺️ Landeskunde: ${lk.titel}`), h('p', {}, lk.text)]
       : [h('h2', {}, `🗺️ Landeskunde: ${lk.titel}`), lk.titelAr ? arText(lk.titelAr, 'ar-untertitel') : null,
         ...(stufe(l.niveau) >= 4 ? [de, h('div', { class: 'ar-hilfe' }, arText(lk.textAr))] : [arText(lk.textAr), deutschOriginal(de, l.niveau, '🇩🇪 النص بالألمانية – Auf Deutsch')])];
+    inhaltLk.push(vorleser(lk.text, ERZAEHLER.sachtext, 'Text anhören', l.niveau));
     seite.append(h('aside', { class: 'karte-box landeskunde' }, mitBild((() => { const k = kulturBild(l.id); return k ? { art: 'szene', el: k } : null; })(), inhaltLk)));
   }
 }
@@ -195,7 +197,8 @@ const BLOECKE = {
       const box = h('article', { class: 'karte-box' }, h('div', {}, [h('h2', {}, AR && t.titelAr ? h('span', { lang: 'de' }, t.titel) : t.titel, erledigt(l, 'sprechen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null, ...situation(t, l.niveau)]));
       if (t.typ === 'dialog') {
         resetRollen();
-        box.append(h('div', { class: 'knopfreihe' }, ...(() => { const st = steuerung(); return [btn('▶ Ganzen Dialog hören', async () => { st.an(); await speakDialog(t.zeilen); st.aus(); }), st.el]; })()),
+        const licht = (i) => box.querySelectorAll('.dialog > li').forEach((li, k) => li.classList.toggle('hl-jetzt', k === i));
+        box.append(hoerleiste(t.zeilen, { name: 'Ganzen Dialog hören', niveau: l.niveau, beiZeile: licht }),
           h('ol', { class: 'dialog' }, t.zeilen.map((z) => {
             const li = h('li', { class: 'mit-figur' }, rollenBild(z.rolle), h('strong', {}, z.rolle + ': '), h('span', { lang: 'de' }, z.text), ' ', h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${z.text}`, onclick: () => speakZeile(t.zeilen, t.zeilen.indexOf(z)) }, '🔊'), z.ar && store.s.profile.hilfssprache ? h('div', {}, ar(z.ar)) : null);
             li.append(h('details', {}, h('summary', {}, 'Nachsprechen (Shadowing)'), recorderWidget(z.text)));
@@ -216,9 +219,9 @@ const BLOECKE = {
   },
   lesen(inhalt, l, zurueck, neu, bx) {
     l.lesen.forEach((t, i) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null,
-      mitBild(i ? null : textBild(l.id, 'lesen'), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), lesetext(t, { figuren: true })], i % 2 ? 'links' : 'rechts'),
+      mitBild(i ? null : textBild(l.id, 'lesen'), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), ...leseMitTon(t, l.niveau, { figuren: true })], i % 2 ? 'links' : 'rechts'),
       h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
-        const lauf = h('div', {}); clear(inhalt).append(h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), lesetext(t)), lauf);
+        const lauf = h('div', {}); clear(inhalt).append(h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), leseMitTon(t, l.niveau)), lauf);
         runExercises(lauf, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (e) => store.setTeil(l.id, 'lesen', t.id, e.quote, l.lesen.length) });
       })))));
     inhalt.append(bildKarte(inhalt, l, 'lesen', zurueck, bx));
@@ -231,7 +234,7 @@ const BLOECKE = {
         if (!versucht && !confirm('Tipp: Versuche zuerst die Aufgaben ohne Transkript. Trotzdem jetzt anzeigen?')) return;
         skript.hidden = !skript.hidden; tKnopf.textContent = skript.hidden ? '📄 Transkript anzeigen' : '📄 Transkript verbergen';
       }, 'sek');
-      const player = hoerPlayer(t);
+      const player = hoerPlayer(t, l.niveau, (i) => skript.querySelectorAll('li').forEach((li, k) => li.classList.toggle('hl-jetzt', k === i)));
       const aufgaben = h('div', {});
       // Bild nur aus Titel und Situation (der Hörtext selbst bleibt ein Hörtext)
       const box = h('article', { class: 'karte-box' }, mitBild(i ? null : textBild(l.id, 'hoeren'), [h('h2', {}, t.titel, erledigt(l, 'hoeren', t.id)), ...situation(t, l.niveau), player], i % 2 ? 'links' : 'rechts'),
@@ -277,31 +280,24 @@ export function lesetext(t, { figuren = false } = {}) {
   return box;
 }
 
-export function hoerPlayer(t) {
-  const max = t.maxWiederholungen || 3; let uebrig = max, laeuft = false, abbruch = false, rate = store.s.profile.tempo || 1;
-  const info = h('span', { class: 'klein', 'aria-live': 'polite' }, `Noch ${uebrig}× hören möglich`);
-  const play = btn('▶ Anhören', async () => {
-    if (laeuft || uebrig <= 0) return;
-    laeuft = true; abbruch = false; uebrig--; play.disabled = true; info.textContent = 'Läuft …';
-    if (t.audioUrl) { await new Promise((res) => { const a = new Audio(t.audioUrl); a.playbackRate = rate; a.onended = res; a.onerror = res; st.an(a); a.play().catch(res); }); }
-    else { st.an(); resetRollen(); await speakDialog(t.skript, { rate, abbruch: () => abbruch }); }
-    st.aus(); laeuft = false; play.disabled = uebrig <= 0; info.textContent = uebrig > 0 ? `Noch ${uebrig}× hören möglich` : 'Keine Wiederholung mehr. Jetzt die Aufgaben lösen!';
-  });
-  const st = steuerung({ onStopp: () => { abbruch = true; } });
-  const tempo = h('select', { class: 'eingabe schmal', 'aria-label': 'Geschwindigkeit', onchange: (e) => { rate = +e.target.value; } }, [0.75, 1, 1.25].map((r) => h('option', { value: r, selected: r === rate }, `${String(r).replace('.', ',')}×`)));
-  return h('div', { class: 'player' }, play, st.el, h('label', { class: 'klein' }, 'Tempo ', tempo), info, t.audioUrl ? null : h('span', { class: 'klein' }, '(Computerstimme)'));
+// Lesetext mit Hörleiste: der Absatz, der gerade gelesen wird, ist markiert
+export function leseMitTon(t, niveau, opts) {
+  const text = lesetext(t, opts), ps = () => [...text.children].filter((p) => p.textContent.trim());
+  return [vorleser(t.text, leseStimme(niveau), 'Text anhören', niveau, (i) => ps().forEach((p, k) => p.classList.toggle('hl-jetzt', k === i))), text];
 }
+export const vorleser = (text, sid, name, niveau, beiZeile) => hoerleiste(absaetze(text).map((x) => ({ text: x, sid })), { name, niveau, beiZeile, pause: 0.7 });
+export const hoerPlayer = (t, niveau, beiZeile) => hoerleiste(t.skript, { name: 'Anhören', max: t.maxWiederholungen || 3, niveau, beiZeile });
 
 // Verzweigtes Rollenspiel
 function rollenspiel(t, fertig) {
   const box = h('div', { class: 'rollenspiel' }); let fehler = 0;
   const zeige = (id) => {
     const k = t.knoten[id]; clear(box);
-    box.append(h('div', { class: 'sprechblase' }, h('strong', {}, `${t.figurSymbol || '🧑'} ${t.figur}: `), k.text, ' ', ttsKnopf(k.text, t.figur)));
+    box.append(h('div', { class: 'sprechblase' }, h('strong', {}, `${t.figurSymbol || '🧑'} ${t.figur}: `), k.text, ' ', h('button', { type: 'button', class: 'chip', 'aria-label': `Vorlesen: ${k.text}`, onclick: () => speakZeile(rollenspielZeilen(t, k.text), 0) }, '🔊')));
     if (!k.optionen?.length) { box.append(h('p', { class: 'bestanden' }, `Geschafft! ${fehler ? `(${fehler} unpassende Antworten)` : 'Ohne Fehler!'}`), btn('✔ Rollenspiel abschließen', fertig)); return; }
     const reaktion = h('div', { 'aria-live': 'polite' });
     box.append(h('p', { class: 'klein' }, 'Was sagst du?'), h('div', { class: 'optionen' }, shuffle(k.optionen).map((o) => h('button', { type: 'button', class: 'option', lang: 'de', onclick: (e) => {
-      if (o.weiter) { speak(o.text, { rolle: 'ich' }); zeige(o.weiter); }
+      if (o.weiter) { speakZeile(rollenspielZeilen(t, '', o.text), 1); zeige(o.weiter); }
       else { fehler++; e.currentTarget.classList.add('ist-falsch'); e.currentTarget.disabled = true; clear(reaktion).append(h('div', { class: 'sprechblase lustig' }, h('strong', {}, `${t.figurSymbol || '🧑'} ${t.figur}: `), o.reaktion), h('p', { class: 'warum' }, h('strong', {}, 'Warum passt das nicht? '), o.erklaerung)); }
     } }, o.text))), reaktion);
   };

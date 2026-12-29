@@ -1,0 +1,166 @@
+tag: 12-23
+stufe: B1
+slug_de: glueckwuensche-und-wuensche-auf-deutsch
+links: vocabulary, b1, grammar
+siehe: 03-17, 12-12, 11-01
+vokabeln:
+- der Wunsch, ¨-e | wish | أمنية
+- der Glückwunsch, ¨-e | congratulations | تهنئة
+- wünschen, wünscht, hat gewünscht (+ Dat. + Akk.) | to wish | يتمنى
+- gratulieren (+ Dat.), gratuliert, hat gratuliert | to congratulate | يهنئ
+- die Besserung (singular) | recovery, improvement | تحسّن، شفاء
+- das Beileid (singular) | condolences | تعزية
+- gesegnet | blessed | مبارك
+- nachträglich | belated(ly) | متأخر، بعد فوات الموعد
+=== en
+titel: German wishes for every occasion, from exams to Eid
+seo: German wishes for birthdays, exams, travel and feasts
+meta: What to say in German for a birthday, an exam, an illness, a new baby, a death or a religious feast, and why it is einen guten Start with -en.
+alt: A chimney sweep hands three friends a pink lucky pig; a clover leaf, a ladybird, a horseshoe and a toadstool are in front
+---
+{Viel Glück!} and {Herzlichen Glückwunsch!} both contain {Glück}, but they belong to different moments. You say the first before something happens and the second after it has gone well. Mix them up after a passed exam, and it sounds as if the hard part were still to come.
+
+## Which wish fits?
+
+| Occasion | What you say |
+| birthday | {Alles Gute zum Geburtstag!} |
+| before an exam | {Viel Erfolg! Ich drücke dir die Daumen.} |
+| illness | {Gute Besserung!} |
+| a journey | {Gute Reise! Komm gut an!} |
+| a new job | {Viel Erfolg im neuen Job!} |
+| a new baby | {Herzlichen Glückwunsch zur Geburt eurer Tochter!} |
+
+{Die Daumen drücken}, "to press your thumbs", is the German version of crossing your fingers.
+
+Wait for the day itself with birthday wishes. Some people believe that early congratulations bring bad luck. Too late is no problem: {Alles Gute nachträglich!}
+
+## Feasts of different faiths
+
+For Christmas there is {Frohe Weihnachten!} and for Easter {Frohe Ostern!} During the Muslim month of fasting you can say {Ich wünsche dir einen gesegneten Ramadan.} At its end comes {Frohes Zuckerfest!}, and for Eid al-Adha {Frohes Opferfest!} Many people also use {Eid Mubarak} in German. For Hanukkah, {Frohes Chanukka!} is understood.
+
+You are not sure what somebody celebrates? {Ich wünsche dir schöne Feiertage} leaves it open.
+
+## When someone has died
+
+Keep it short. {Mein herzliches Beileid} is the usual formula. To someone close you can write {Es tut mir sehr leid. Ich denke an dich.} In a card, {Ich wünsche Ihnen viel Kraft} is also common. What to say at a cemetery is described in the article on [Allerheiligen](tag:11-01).
+
+## The grammar behind it
+
+{Wünschen} takes two objects: the person in the dative, the wish in the accusative.
+
+- masculine: {Ich wünsche dir einen guten Start.}
+- feminine: {Ich wünsche Ihnen eine gute Reise.}
+- neuter: {Wir wünschen euch ein schönes Fest.}
+- plural: {Ich wünsche dir schöne Feiertage.}
+
+The short forms are these same sentences with the beginning cut off. This explains the {-en} in {Herzlichen Glückwunsch} and {Guten Rutsch}: both nouns are masculine, and the accusative is still there.
+
+> The occasion follows with {zu} and the dative: {zum Geburtstag, zur Hochzeit, zur bestandenen Prüfung}.
+
+If the endings feel shaky, start with this [introduction to adjective endings](tag:03-17). For longer texts, see [how to write a Christmas card](tag:12-12).
+
+quiz: Complete the sentence: {Ich wünsche dir einen ___ Start im neuen Job.}
+- [ ] {guter}
+- [ ] {gute}
+- [x] {guten}
+! {Der Start} is masculine, and the wish is in the accusative: {einen guten Start}.
+=== de
+titel: Glückwünsche auf Deutsch: Was sagst du wann?
+seo: Wünsche auf Deutsch für Geburtstag, Prüfung und Feste
+meta: Geburtstag, Prüfung, Krankheit, neuer Job, Trauer oder religiöses Fest: Hier findest du den passenden Wunsch und die Grammatik dazu.
+alt: Ein Schornsteinfeger gibt drei Freunden ein Glücksschwein; vorne sind Kleeblatt, Marienkäfer, Hufeisen und Fliegenpilz
+---
+„Viel Glück!“ sagst du vor einer Prüfung. „Herzlichen Glückwunsch!“ sagst du danach, wenn alles gut gegangen ist. In beiden Sätzen steckt das Wort „Glück“, aber der Moment ist ein anderer.
+
+## Der passende Wunsch
+
+| Anlass | Das sagst du |
+| Geburtstag | Alles Gute zum Geburtstag! |
+| vor einer Prüfung | Viel Erfolg! Ich drücke dir die Daumen. |
+| Krankheit | Gute Besserung! |
+| Reise | Gute Reise! Komm gut an! |
+| neuer Job | Viel Erfolg im neuen Job! |
+| Geburt | Herzlichen Glückwunsch zur Geburt eurer Tochter! |
+
+Zum Geburtstag gratuliert man besser nicht zu früh, denn manche Menschen glauben, dass das Unglück bringt. Hast du den Tag vergessen? Dann schreib: „Alles Gute nachträglich!“
+
+## Religiöse Feste
+Zu christlichen Festen passen „Frohe Weihnachten!“ und „Frohe Ostern!“ Im Fastenmonat kannst du sagen: „Ich wünsche dir einen gesegneten Ramadan.“ Danach heißt es „Frohes Zuckerfest!“ und beim Opferfest „Frohes Opferfest!“ Zum jüdischen Lichterfest passt „Frohes Chanukka!“ Wenn du nicht weißt, was jemand feiert, sag einfach: „Schöne Feiertage!“
+
+## Wenn jemand gestorben ist
+Hier genügen wenige Worte: „Mein herzliches Beileid.“ Guten Freunden kannst du schreiben: „Es tut mir sehr leid. Ich denke an dich.“ Mehr dazu steht im Text über [Allerheiligen](tag:11-01).
+
+## Die Grammatik
+Nach „wünschen“ steht die Person im Dativ und der Wunsch im Akkusativ:
+
+- Ich wünsche dir einen guten Start. (der Start)
+- Ich wünsche Ihnen eine gute Reise. (die Reise)
+- Wir wünschen euch ein schönes Fest. (das Fest)
+- Ich wünsche dir schöne Feiertage. (Plural)
+
+Kurze Wünsche stehen auch im Akkusativ. Deshalb heißt es „Herzlichen Glückwunsch“ und „Guten Rutsch“.
+
+> Den Anlass nennst du mit „zu“ und Dativ: zum Geburtstag, zur Hochzeit, zur bestandenen Prüfung.
+
+Du bist bei den Endungen noch unsicher? Hier ist [ein ruhiger Anfang](tag:03-17).
+
+quiz: Ergänze: Ich wünsche dir einen ___ Start im neuen Job.
+- [ ] guter
+- [ ] gute
+- [x] guten
+! „Der Start“ ist maskulin, und der Wunsch steht im Akkusativ: einen guten Start.
+=== ar
+titel: التهاني والأمنيات بالألمانية: ماذا تقول في كل مناسبة؟
+seo: تهانٍ وأمنيات بالألمانية: العيد والميلاد والامتحان
+meta: عبارات ألمانية للتهنئة بعيد الميلاد والمولود ورمضان والعيد، وللمريض والمسافر، وللتعزية، مع قاعدة wünschen ونهايات الصفات في سطور قليلة.
+alt: منظف مداخن يقدم لثلاثة أصدقاء خنزيرًا ورديًا يرمز إلى الحظ، وفي الأمام ورقة برسيم ودعسوقة وحدوة حصان وفطر أحمر
+---
+نقول بالعربية «مبروك» لمن نجح و«بالتوفيق» لمن سيُمتحن. وفي الألمانية فرق مشابه: {Viel Glück!} أو {Viel Erfolg!} قبل الحدث، و{Herzlichen Glückwunsch!} بعد أن يتم على خير.
+
+## لكل مناسبة عبارتها
+
+| المناسبة | ماذا تقول |
+| عيد ميلاد شخص | {Alles Gute zum Geburtstag!} |
+| قبل الامتحان | {Viel Erfolg! Ich drücke dir die Daumen.} |
+| المرض | {Gute Besserung!} |
+| السفر | {Gute Reise! Komm gut an!} |
+| عمل جديد | {Viel Erfolg im neuen Job!} |
+| مولود جديد (بنت) | {Herzlichen Glückwunsch zur Geburt eurer Tochter!} |
+
+{Ich drücke dir die Daumen} معناها الحرفي «أضغط لك إبهاميّ»، والمقصود: أتمنى لك التوفيق.
+
+لا تهنئ أحدًا بعيد ميلاده قبل اليوم نفسه، فبعض الناس يتشاءمون من ذلك. وإن نسيت فقل بعده: {Alles Gute nachträglich!}
+
+## رمضان والعيد وأعياد أخرى
+إذا أراد زميل ألماني أن يهنئك فقد تسمع إحدى هذه العبارات، ويمكنك أن تستعملها أنت أيضًا:
+
+- {Ich wünsche dir einen gesegneten Ramadan.} أتمنى لك شهر رمضان مباركًا.
+- {Frohes Zuckerfest!} عيد فطر سعيد! والمعنى الحرفي للاسم «عيد السكر».
+- {Frohes Opferfest!} عيد أضحى سعيد!
+- {Frohe Weihnachten!} و{Frohe Ostern!} لعيدي الميلاد والفصح.
+- {Frohes Chanukka!} لعيد الأنوار اليهودي.
+
+وإن لم تعرف بماذا يحتفل الشخص فقل: {Schöne Feiertage!} والرد المناسب على معظم هذه التهاني هو {Danke, gleichfalls!} أو {Vielen Dank!}
+
+## في العزاء
+العبارة المعتادة هي {Mein herzliches Beileid}، أي: خالص التعازي. ولصديق قريب يمكنك أن تكتب: {Es tut mir sehr leid. Ich denke an dich.} يؤسفني ذلك كثيرًا، أنا أفكر فيك. والكلام القليل هنا يكفي. وللمزيد اقرأ عن [عيد جميع القديسين](tag:11-01).
+
+## القاعدة وراء العبارات
+بعد {wünschen} يأتي الشخص في {Dativ} والأمنية في {Akkusativ}:
+
+- المذكر: {Ich wünsche dir einen guten Start.}
+- المؤنث: {Ich wünsche Ihnen eine gute Reise.}
+- المحايد: {Wir wünschen euch ein schönes Fest.}
+- الجمع: {Ich wünsche dir schöne Feiertage.}
+
+والعبارات القصيرة هي الجملة نفسها بعد حذف أولها، كما نقول «سفرًا سعيدًا» بالنصب ونحذف الفعل. ولهذا نقول {Herzlichen Glückwunsch} بالنهاية {-en}: الاسم مذكر وفي حالة {Akkusativ}.
+
+> المناسبة تأتي بعد {zu} مع {Dativ}: {zum Geburtstag, zur Hochzeit}.
+
+إن كانت النهايات تربكك فابدأ من [نهايات الصفات](tag:03-17).
+
+quiz: أكمل الجملة: {Ich wünsche dir einen ___ Start im neuen Job.}
+- [ ] {guter}
+- [ ] {gute}
+- [x] {guten}
+! {der Start} مذكر، والأمنية في حالة {Akkusativ}، لذلك نقول {einen guten Start}.

@@ -1,0 +1,150 @@
+tag: 07-31
+stufe: A2
+slug_de: deutsch-lernen-in-den-ferien
+links: exercises, vocabulary, listening, a2
+siehe: 01-15, 04-06, 02-28
+vokabeln:
+- die Ferien (Plural) | (school) holidays | عطلة مدرسية
+- der Urlaub, -e | holiday, leave from work | إجازة
+- die Pause, -n | break | استراحة
+- das Heft, -e | notebook | دفتر
+- die Bank, ¨-e | bench | مقعد طويل
+- vergessen, vergisst, hat vergessen | to forget | ينسى
+- sich erholen, erholt sich, hat sich erholt | to rest, to recover | يستريح، يستجم
+=== en
+titel: Keep your German alive in the holidays
+seo: Learn German in the holidays: a 10-minute plan
+meta: No course, no desk, no pressure: a small holiday plan with ten minutes of German a day, seven light tasks and an easy way back after a missed day.
+alt: A smiling woman holds a cat and a book next to a park bench with a sandwich and a backpack
+---
+A bench, a sandwich, a book, and a cat that has decided to stay. This is not the place for grammar tables. It is a very good place for ten minutes of German.
+
+## Choose a minimum, not a goal
+Big holiday plans often end on the third day. A minimum survives. Decide on something you can do even on a day at the beach:
+
+- one page of reading, or
+- one short recording, or
+- three sentences in a notebook.
+
+Do it at a fixed moment, such as with your first coffee or while you wait for lunch. Everything beyond that is a bonus. In term time you can go back to a fuller [15-minute routine](tag:01-15).
+
+## Seven light tasks
+
+| Day | Ten minutes |
+| Monday | Read one page and underline two words. |
+| Tuesday | Describe the place where you are, aloud. |
+| Wednesday | Listen to one German song twice. |
+| Thursday | Write a postcard in German, even if you never send it. |
+| Friday | Repeat ten old words. |
+| Saturday | Read a menu, a sign or a leaflet in German. |
+| Sunday | Tell a friend or your phone about the week. |
+
+Three sentences for the postcard: {Liebe Mia, ich sitze gerade im Park. Es ist warm, und neben mir schläft eine Katze. Viele Grüße, Lena}
+
+Friday matters more than it looks. Words fade when you never meet them, and a short review brings many of them back. [Spaced repetition](tag:04-06) explains why a few cards on several days work better than a hundred on one.
+
+Put new words into your notebook only if you really met them on that day: {die Bank, der Schatten, die Katze}. If you like writing in the evening, [a tiny diary](tag:02-28) needs no more than three lines.
+
+## Ferien or Urlaub?
+Schools and universities have {Ferien}, always plural: {Die Ferien beginnen am Montag.} People with a job take {Urlaub}: {Ich habe zwei Wochen Urlaub.} You can say {Ich fahre in den Urlaub} for a trip and {Ich habe frei} for a day off.
+
+## If you miss a day
+Then you miss a day. Do not do twenty minutes to make up for it, because that turns the plan into a debt. Do the next ten minutes and go on. And if you want a week with no German at all, take it on purpose and write down the date when you start again.
+
+> Leave the book open where you will see it: on the breakfast table, on the towel, beside the bed. The easiest task to start is the one that is already lying there.
+
+quiz: You have two weeks off from your job. What do you say?
+- [ ] {Ich habe zwei Wochen Ferie.}
+- [x] {Ich habe zwei Wochen Urlaub.}
+- [ ] {Ich bin zwei Wochen Pause.}
+! Time off from work is {der Urlaub}. {Ferien} is only used in the plural, mostly for schools and universities.
+=== de
+titel: Deutsch in den Ferien: zehn Minuten am Tag
+seo: Deutsch lernen in den Ferien: ein kleiner Plan
+meta: Kein Kurs und kein Stress: ein kleiner Plan für die Ferien mit zehn Minuten Deutsch am Tag, sieben leichten Aufgaben und einem Tipp für Pausen.
+alt: Eine Frau mit Katze und Buch steht lächelnd neben einer Parkbank mit einem Brot und einem Rucksack
+---
+Eine Bank im Park, ein Brot, ein Buch und eine Katze: Das ist ein guter Platz für zehn Minuten Deutsch.
+
+## Mach einen kleinen Plan
+Große Pläne sind in den Ferien schwer. Nimm dir lieber wenig vor. Wähle eine Aufgabe für jeden Tag:
+
+- eine Seite lesen oder
+- einen kurzen Text hören oder
+- drei Sätze schreiben.
+
+Mach das immer zur gleichen Zeit, zum Beispiel beim ersten Kaffee. Nach den Ferien passt dann wieder die [Routine mit 15 Minuten](tag:01-15).
+
+## Sieben leichte Aufgaben
+
+| Tag | Zehn Minuten |
+| Montag | Lies eine Seite und markiere zwei Wörter. |
+| Dienstag | Beschreib laut den Ort, an dem du bist. |
+| Mittwoch | Hör ein deutsches Lied zweimal. |
+| Donnerstag | Schreib eine Postkarte auf Deutsch. |
+| Freitag | Wiederhole zehn alte Wörter. |
+| Samstag | Lies eine Speisekarte oder ein Schild. |
+| Sonntag | Erzähl einem Freund von deiner Woche. |
+
+Eine Postkarte kann so aussehen: „Liebe Mia, ich sitze gerade im Park. Es ist warm, und neben mir schläft eine Katze. Viele Grüße, Lena“
+
+In den Ferien musst du nicht viele neue Wörter lernen. Wiederhole lieber alte. Ein paar Karten an mehreren Tagen sind besser als hundert Karten an einem Tag. Warum das so ist, liest du im Text über [Karteikarten](tag:04-06). Am Abend kannst du auch drei Sätze in ein [kleines Tagebuch](tag:02-28) schreiben.
+
+## Ferien oder Urlaub?
+Schulen und Universitäten haben Ferien. Das Wort steht immer im Plural: Die Ferien beginnen am Montag. Wer arbeitet, nimmt Urlaub: Ich habe zwei Wochen Urlaub. Bei einem freien Tag sagst du: Ich habe heute frei.
+
+## Du hast einen Tag vergessen?
+Das ist nicht schlimm. Mach am nächsten Tag einfach weiter, wieder nur zehn Minuten. Du möchtest eine Woche Pause machen? Auch das ist gut. Schreib dir aber auf, wann du wieder anfängst.
+
+> Leg dein Buch auf den Frühstückstisch. Dann siehst du es jeden Morgen.
+
+quiz: Du musst zwei Wochen nicht arbeiten. Was sagst du?
+- [ ] Ich habe zwei Wochen Ferie.
+- [x] Ich habe zwei Wochen Urlaub.
+- [ ] Ich bin zwei Wochen Pause.
+! Freie Zeit von der Arbeit heißt Urlaub. Das Wort „Ferien“ gibt es nur im Plural. Man benutzt es meistens für Schulen und Universitäten.
+=== ar
+titel: حافظ على لغتك الألمانية في العطلة
+seo: تعلم الألمانية في العطلة: عشر دقائق في اليوم
+meta: بلا دورة ولا مكتب ولا ضغط: خطة صغيرة للعطلة بعشر دقائق من الألمانية يوميًا، وسبع مهام خفيفة، وطريقة سهلة للعودة إذا فاتك يوم.
+alt: امرأة مبتسمة تحمل قطة وكتابًا بجانب مقعد في حديقة عليه شطيرة وحقيبة ظهر
+---
+مقعد في حديقة وشطيرة وكتاب وقطة قررت أن تبقى معك. ليس هذا مكان جداول القواعد، لكنه مكان ممتاز لعشر دقائق من الألمانية.
+
+## حدّد الحد الأدنى لا الهدف الكبير
+خطط العطلة الكبيرة كثيرًا ما تنتهي في اليوم الثالث، أما الشيء الصغير فيبقى. اختر ما تستطيع فعله حتى في يوم على الشاطئ:
+
+- صفحة واحدة من القراءة، أو
+- تسجيل قصير واحد، أو
+- ثلاث جمل في دفتر.
+
+اربطه بلحظة ثابتة، كفنجان القهوة الأول. وكل ما زاد على ذلك مكسب. وبعد العطلة يمكنك العودة إلى [روتين الربع ساعة](tag:01-15).
+
+## سبع مهام خفيفة
+
+| اليوم | عشر دقائق |
+| الاثنين | اقرأ صفحة وضع خطًا تحت كلمتين |
+| الثلاثاء | صف بصوت عالٍ المكان الذي أنت فيه |
+| الأربعاء | استمع إلى أغنية ألمانية مرتين |
+| الخميس | اكتب بطاقة بريدية بالألمانية ولو لم ترسلها |
+| الجمعة | راجع عشر كلمات قديمة |
+| السبت | اقرأ قائمة طعام أو لافتة بالألمانية |
+| الأحد | احكِ لصديق أو لهاتفك عن أسبوعك |
+
+وهذه بطاقة جاهزة: {Liebe Mia, ich sitze gerade im Park. Es ist warm, und neben mir schläft eine Katze. Viele Grüße, Lena} عزيزتي ميا، أجلس الآن في الحديقة. الجو دافئ وبجانبي قطة نائمة. تحيات كثيرة، لينا.
+
+ويوم الجمعة أهم مما يبدو. الكلمات التي لا تلتقي بها تبهت، ومراجعة قصيرة تعيد كثيرًا منها. وبضع بطاقات في أيام متفرقة أنفع من مئة بطاقة في يوم واحد، كما يشرح مقال [التكرار المتباعد](tag:04-06). وإن كنت تحب الكتابة مساءً فإن [دفتر يوميات صغيرًا](tag:02-28) لا يحتاج إلا إلى ثلاثة أسطر.
+
+## Ferien أم Urlaub؟
+نقول بالعربية «عطلة» أو «إجازة» من دون تدقيق كبير، والألمانية تفرّق بينهما. {Die Ferien} لعطلة المدارس والجامعات، وهي جمع دائمًا: {Die Ferien beginnen am Montag.} و{der Urlaub} لإجازة الموظف: {Ich habe zwei Wochen Urlaub.} وإذا كان لديك يوم بلا عمل فقل: {Ich habe heute frei.}
+
+## إذا فاتك يوم
+فاتك يوم، لا أكثر. لا تضاعف الوقت في اليوم التالي، لأن الخطة تصير عندئذ دَينًا عليك. قم بالدقائق العشر التالية وتابع. وإذا أردت أسبوعًا بلا ألمانية فخذه عن قصد، واكتب تاريخ العودة.
+
+> اترك الكتاب حيث تراه: على مائدة الفطور أو بجانب السرير. أسهل مهمة هي التي تنتظرك أمام عينيك.
+
+quiz: لديك أسبوعان بلا عمل في وظيفتك. ماذا تقول؟
+- [ ] {Ich habe zwei Wochen Ferie.}
+- [x] {Ich habe zwei Wochen Urlaub.}
+- [ ] {Ich bin zwei Wochen Pause.}
+! الإجازة من العمل هي {der Urlaub}. أما {Ferien} فلا تأتي إلا جمعًا، وتُستعمل غالبًا للمدارس والجامعات.

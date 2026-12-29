@@ -1,0 +1,160 @@
+tag: 02-16
+stufe: A2
+slug_de: tandempartner-finden-und-deutsch-ueben
+links: speaking, a2, writing
+siehe: 01-02, 01-21, 02-10
+vokabeln:
+- das Tandem, -s | language exchange (pair) | التبادل اللغوي
+- die Muttersprache, -n | native language | اللغة الأم
+- sich treffen, trifft sich, hat sich getroffen (mit) | to meet (with) | يلتقي (بـ)
+- verbessern, verbessert, hat verbessert | to correct; to improve | يصحّح؛ يحسّن
+- der Fehler, - | mistake | خطأ
+- abwechselnd | taking turns | بالتناوب
+- das Thema, die Themen | topic | موضوع
+=== en
+titel: How to find and use a tandem partner
+seo: Tandem partner for German: how to find and use one
+meta: Where to look for a German tandem partner, a first message you can copy, a one-hour plan that is fair to both and phrases for asking to be corrected.
+alt: Two women study together in the evening with picture cards
+---
+You teach me yours, I teach you mine: that is the whole idea of a {Sprachtandem}. You speak German for half the time and your own language for the other half. Nobody pays, and both people are learner and helper.
+
+## Where to look
+- **Universities.** Many language centres run a tandem programme for students, and some accept other people too.
+- **Libraries, community centres and the {Volkshochschule}.** Look for a {Sprachcafé}, an open meeting where people practise languages.
+- **Online.** Language exchange apps and local groups work even if you do not live in Germany.
+
+If your language is one that few people around you learn, search online first. Your ideal partner may live in another city.
+
+## A first message that gets an answer
+Say who you are, what you offer and when you have time. Short is good:
+
+{Hallo Mia, ich heiße Omar und lerne seit einem Jahr Deutsch. Meine Muttersprache ist Arabisch. Ich suche eine Tandempartnerin oder einen Tandempartner. Hast du Lust, dich einmal pro Woche mit mir zu treffen? Ich habe am Dienstagabend Zeit.}
+
+> Meet in a public place the first time, such as a café or a library, and keep your address private until you know the person. If the messages feel like dating and you do not want that, stop.
+
+## One hour, split fairly
+
+| Time | What you do |
+| 25 minutes | only German |
+| 5 minutes | notes and questions |
+| 25 minutes | only the other language |
+| 5 minutes | notes, plan for next time |
+
+Set a timer. Without one, the pair usually slips into the language both speak best, and one person goes home without practice.
+
+Bring something to talk about. A photo from your week, a short text or a pile of picture cards works better than {Und, was machen wir heute?}
+
+## Say how you want to be corrected
+Constant correction kills a conversation, and no correction teaches you little. Agree on a rule at the start:
+
+- {Bitte verbessere mich nur bei großen Fehlern.} Please correct me only on big mistakes.
+- {Kannst du die Fehler aufschreiben und mir am Ende zeigen?} Can you write the mistakes down and show me at the end?
+- {Wie sagt man das normalerweise?} How do people normally say that?
+
+The third question is gold. Native speakers often cannot explain a rule, but they hear at once what sounds natural.
+
+## When it does not work out
+Give it three meetings. If you do not get on, a friendly line is enough: {Danke für die Treffen! Ich habe im Moment leider weniger Zeit.} Then look for someone else.
+
+For the first minutes, borrow a few [small talk phrases](tag:01-02). If your partner is hard to follow, these [listening tips](tag:01-21) help between meetings.
+
+quiz: You want your partner to correct you. What do you say?
+- [ ] {Bitte vergiss mich!}
+- [x] {Bitte verbessere mich!}
+- [ ] {Bitte besuche mich!}
+! {Verbessern} means to correct or improve. {Vergessen} is to forget and {besuchen} is to visit.
+=== de
+titel: Tandempartner finden: gemeinsam Sprachen üben
+seo: Tandempartner finden und richtig Deutsch üben
+meta: So findest du eine Tandempartnerin oder einen Tandempartner: gute Orte für die Suche, eine Nachricht als Beispiel und ein Plan für eine Stunde.
+alt: Zwei Frauen lernen am Abend zusammen mit Bildkarten
+---
+Du hilfst mir, und ich helfe dir. So funktioniert ein Sprachtandem. Zwei Personen treffen sich und sprechen abwechselnd zwei Sprachen. Das kostet nichts.
+
+## Wo kannst du suchen?
+- an der Universität, zum Beispiel im Sprachenzentrum
+- in der Bibliothek, in der Volkshochschule oder in einem Sprachcafé
+- im Internet, zum Beispiel in einer App für Sprachtandems
+
+## Die erste Nachricht
+Schreib kurz, wer du bist und wann du Zeit hast:
+
+Hallo Mia, ich heiße Omar und lerne seit einem Jahr Deutsch. Meine Muttersprache ist Arabisch. Ich suche eine Tandempartnerin oder einen Tandempartner. Hast du Lust, dich einmal pro Woche mit mir zu treffen? Ich habe am Dienstagabend Zeit.
+
+> Trefft euch beim ersten Mal in einem Café oder in der Bibliothek. Gib deine Adresse nicht sofort weiter.
+
+## Ein Plan für eine Stunde
+
+| Zeit | Was macht ihr? |
+| 25 Minuten | nur Deutsch sprechen |
+| 5 Minuten | Notizen und Fragen |
+| 25 Minuten | nur die andere Sprache sprechen |
+| 5 Minuten | Notizen und das nächste Thema |
+
+Stellt einen Timer. Dann haben beide gleich viel Zeit. Bringt auch ein Thema mit, zum Beispiel ein Foto, einen kurzen Text oder Bildkarten.
+
+## Fehler verbessern
+Sag am Anfang, was du möchtest:
+
+- Bitte verbessere mich nur bei großen Fehlern.
+- Kannst du die Fehler aufschreiben und mir am Ende zeigen?
+- Wie sagt man das normalerweise?
+
+Und wenn es nicht passt? Dann sagst du: Danke für die Treffen! Ich habe im Moment leider weniger Zeit.
+
+Für den Anfang helfen dir die Sätze aus dem Artikel über [Small Talk](tag:01-02). Verstehst du deinen Partner schlecht? Dann lies die [Tipps zum Hören](tag:01-21).
+
+quiz: Dein Partner soll deine Fehler sagen. Was sagst du?
+- [ ] Bitte vergiss mich!
+- [x] Bitte verbessere mich!
+- [ ] Bitte besuche mich!
+! „Verbessern“ heißt: Jemand sagt dir, wie es richtig ist.
+=== ar
+titel: كيف تجد شريك تبادل لغوي وتستفيد من كل لقاء؟
+seo: شريك التبادل اللغوي Tandem لتعلم الألمانية
+meta: أين تبحث عن شريك تبادل لغوي يتحدث الألمانية؟ رسالة أولى جاهزة، وخطة عادلة لساعة واحدة، وجمل تطلب بها تصحيح أخطائك من دون أن يتوقف الحديث.
+alt: امرأتان تدرسان معًا في المساء ببطاقات مصورة
+---
+لغتك العربية لها قيمة عند من يتعلمها، وبها تستطيع أن «تدفع» ثمن دروس المحادثة بالألمانية. هذه فكرة {das Sprachtandem}: شخصان يلتقيان، ويتحدثان نصف الوقت بلغة هذا ونصفه بلغة ذاك، من دون مقابل مالي.
+
+## أين تبحث؟
+- **الجامعات:** لدى كثير من مراكز اللغات برنامج تبادل. وأقسام الدراسات العربية والإسلامية مكان جيد للبحث عمّن يتعلم العربية.
+- **المكتبات و{Volkshochschule}:** اسأل عن {Sprachcafé}، وهو لقاء مفتوح لممارسة اللغات.
+- **الإنترنت:** تطبيقات التبادل اللغوي تفيدك حتى لو كنت خارج ألمانيا.
+
+واسأل شريكك منذ البداية: هل يريد الفصحى أم لهجة معينة؟ بهذا تتجنبان سوء الفهم.
+
+## الرسالة الأولى
+اذكر من أنت، وماذا تقدم، ومتى يناسبك اللقاء:
+
+{Hallo Mia, ich heiße Omar und lerne seit einem Jahr Deutsch. Meine Muttersprache ist Arabisch. Ich suche eine Tandempartnerin oder einen Tandempartner. Hast du Lust, dich einmal pro Woche mit mir zu treffen? Ich habe am Dienstagabend Zeit.}
+
+> ليكن اللقاء الأول في مكان عام مثل مقهى أو مكتبة، ولا تعطِ عنوان بيتك قبل أن تعرف الشخص جيدًا.
+
+## ساعة مقسمة بالعدل
+
+| الوقت | النشاط |
+| 25 دقيقة | الألمانية فقط |
+| 5 دقائق | ملاحظات وأسئلة |
+| 25 دقيقة | العربية فقط |
+| 5 دقائق | ملاحظات واختيار الموضوع القادم |
+
+استخدما مؤقتًا، وإلا انزلق الحديث إلى اللغة الأسهل، وربما إلى الإنجليزية. وأحضر معك مادة للحديث: صورة من أسبوعك، أو نصًا قصيرًا، أو بطاقات مصورة.
+
+## اتفقا على طريقة التصحيح
+التصحيح بعد كل كلمة يقطع الحديث، وغيابه لا يعلّمك كثيرًا. قل ما تريده بوضوح:
+
+- {Bitte verbessere mich nur bei großen Fehlern.} صحّح لي الأخطاء الكبيرة فقط من فضلك.
+- {Kannst du die Fehler aufschreiben und mir am Ende zeigen?} هل يمكنك أن تكتب الأخطاء وتريني إياها في النهاية؟
+- {Wie sagt man das normalerweise?} كيف يقال هذا عادة؟
+
+وإن لم تنسجما بعد بضعة لقاءات، فاعتذر بلطف: {Danke für die Treffen! Ich habe im Moment leider weniger Zeit.}
+
+لكسر الجليد في الدقائق الأولى استعن بـ[جمل الحديث القصير](tag:01-02)، ولتفهم شريكك بسهولة أكبر درّب أذنك بين اللقاءات بهذه [النصائح للاستماع](tag:01-21).
+
+quiz: تريد أن يصحح شريكك أخطاءك. ماذا تقول له؟
+- [ ] {Bitte vergiss mich!}
+- [x] {Bitte verbessere mich!}
+- [ ] {Bitte besuche mich!}
+! الفعل {verbessern} يعني «يصحّح» أو «يحسّن». أما {vergessen} فهو «ينسى»، و{besuchen} هو «يزور».

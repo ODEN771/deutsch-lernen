@@ -1,0 +1,142 @@
+tag: 03-13
+stufe: B1
+slug_de: wie-wird-deutschland-regiert-bund-laender-gemeinden
+links: reading, b1, work
+siehe: 01-04, 01-16, 02-12
+vokabeln:
+- der Bund (singular) | the Federation, federal level | الاتحاد، المستوى الاتحادي
+- die Gemeinde, -n | municipality | بلدية
+- das Gesetz, -e | law | قانون
+- der Abgeordnete, -n | member of parliament | نائب في البرلمان
+- wählen, wählt, hat gewählt | to vote, elect | ينتخب
+- zustimmen, stimmt zu, hat zugestimmt (+ Dativ) | to agree, consent | يوافق على
+- zuständig (für + Akkusativ) | responsible (for) | مختص، مسؤول
+=== en
+titel: How Germany is governed: Bund, Länder, Gemeinden
+seo: German federal system: Bund, Länder and Gemeinden
+meta: Who decides on schools, passports and rubbish bins in Germany? The three levels of government, and what sets the Bundestag apart from the Bundesrat.
+alt: Visitors look down into the plenary hall of the Bundestag
+---
+Imagine you need a new German passport. The passport law comes from Berlin, but the desk where you hand in your photo belongs to your town. German government works on three levels, and in daily life you meet all of them.
+
+## Three levels, three kinds of tasks
+
+| Level | How many | Typical tasks |
+| {der Bund} | 1 | defence, foreign policy, social insurance |
+| {die Länder} | 16 | schools, universities, police |
+| {die Gemeinden} | over 10,700 (as of 2026) | registration office, sewage, local roads |
+
+Between the towns and the states there is often a district, {der Landkreis}. Larger cities usually manage without one.
+
+The division is not perfectly clean. Many federal laws are carried out by the states and municipalities. So when something goes wrong, the useful question is {Wer ist dafür zuständig?}, who is responsible for this? Names and capitals of all the states are in our [five-minute overview](tag:01-04).
+
+## Bundestag: elected by the people
+{Der Bundestag} is the parliament. Citizens aged 18 and over normally elect it every four years, and it has 630 seats (as of 2026). It passes federal laws and elects the head of government, {der Bundeskanzler} or {die Bundeskanzlerin}. Visitors can watch from the stands above the plenary hall if they register beforehand.
+
+## Bundesrat: the voice of the states
+{Der Bundesrat} sounds similar but works differently. Nobody runs for it in an election. Its members come from the governments of the 16 states.
+
+- Each state has between three and six votes, depending on its population. Together there are 69.
+- A state must cast all its votes the same way.
+- A decision normally needs at least 35 votes.
+
+Some laws only pass if the {Bundesrat} agrees, for example many that affect the states' money. With other laws it can object, but the {Bundestag} can overrule the objection.
+
+> A memory aid: {Tag} in {Bundestag} is an old word for an assembly. {Rat} means council. In the {Bundesrat} the state governments sit in council.
+
+## The language of politics
+Two patterns will help you with the news. {Zustimmen} takes the dative: {Der Bundesrat stimmt dem Gesetz zu.} And {zuständig} goes with {für}: {Das Land ist für die Schulen zuständig.}
+
+Notice the word {Bund} itself. It hides in {Bundesland}, {Bundesliga} and {Bundesstraße}, and it almost always tells you that something concerns the whole country. To see one state task up close, read how the [school system](tag:01-16) works.
+
+quiz: Who sits in the {Bundesrat}?
+- [ ] members elected directly by the citizens
+- [x] members of the state governments
+- [ ] judges of the highest court
+! The 16 state governments send their members to the {Bundesrat}. The citizens elect the {Bundestag} directly.
+=== de
+titel: Bund, Länder, Gemeinden: Wie Deutschland regiert wird
+seo: Bund, Länder und Gemeinden einfach erklärt
+meta: Wer entscheidet über Schulen, Pässe und Straßen? Die drei Ebenen in Deutschland und der Unterschied zwischen Bundestag und Bundesrat.
+alt: Besucher schauen von oben in den Plenarsaal des Bundestags
+---
+Du brauchst einen neuen deutschen Pass? Das Gesetz dafür kommt vom Bund, aber den Antrag stellst du in deiner Stadt. In Deutschland verteilt sich die Politik auf drei Ebenen.
+
+## Drei Ebenen
+
+| Ebene | Anzahl | Typische Aufgaben |
+| der Bund | 1 | Verteidigung, Außenpolitik, Sozialversicherung |
+| die Länder | 16 | Schulen, Universitäten, Polizei |
+| die Gemeinden | über 10.700 (Stand 2026) | Bürgeramt, Abwasser, Straßen im Ort |
+
+Oft arbeiten die Ebenen zusammen. Viele Gesetze macht der Bund, aber die Länder und Gemeinden setzen sie um. Eine gute Frage ist deshalb: Wer ist dafür zuständig? Alle Länder findest du im Artikel über die [16 Bundesländer](tag:01-04).
+
+## Der Bundestag
+Der Bundestag ist das Parlament. Die Bürgerinnen und Bürger wählen ihn normalerweise alle vier Jahre. Er hat 630 Sitze (Stand 2026). Der Bundestag beschließt Gesetze und wählt den Bundeskanzler oder die Bundeskanzlerin. Wer sich vorher anmeldet, kann den Plenarsaal von der Tribüne aus sehen.
+
+## Der Bundesrat
+Im Bundesrat sitzen Mitglieder der 16 Landesregierungen.
+
+- Jedes Land hat drei bis sechs Stimmen. Zusammen sind es 69.
+- Ein Land muss alle Stimmen gleich abgeben.
+- Für einen Beschluss braucht man in der Regel mindestens 35 Stimmen.
+
+Manchen Gesetzen muss der Bundesrat zustimmen. Bei anderen Gesetzen kann er Einspruch einlegen, aber der Bundestag kann den Einspruch zurückweisen.
+
+> So merkst du es dir: Den Bundestag wählt das Volk. Im Bundesrat sitzen die Länder.
+
+## Zwei Muster für die Nachrichten
+- zustimmen + Dativ: Der Bundesrat stimmt dem Gesetz zu.
+- zuständig für + Akkusativ: Das Land ist für die Schulen zuständig.
+
+Warum Schulen nicht überall gleich sind, liest du im Text über das [Schulsystem](tag:01-16).
+
+quiz: Wer sitzt im Bundesrat?
+- [ ] Mitglieder, die das Volk direkt wählt
+- [x] Mitglieder der Landesregierungen
+- [ ] Richterinnen und Richter des höchsten Gerichts
+! Die 16 Landesregierungen schicken ihre Mitglieder in den Bundesrat. Direkt gewählt wird der Bundestag.
+=== ar
+titel: كيف تُحكم ألمانيا؟ الاتحاد والولايات والبلديات
+seo: نظام الحكم في ألمانيا: Bund وLänder وGemeinden
+meta: من يقرر في شؤون المدارس وجوازات السفر والطرق في ألمانيا؟ شرح مبسط للمستويات الثلاثة، وللفرق بين Bundestag وBundesrat مع مفردات الأخبار.
+alt: زوار ينظرون من الأعلى إلى قاعة الجلسات العامة في Bundestag
+---
+قانون جوازات السفر في ألمانيا يصدر في برلين، لكن المواطن يقدّم طلبه في دائرة مدينته، أما منهج مدرسة أطفاله فتضعه الولاية. ثلاثة مستويات من الحكم تلتقي في يوم عادي.
+
+## ثلاثة مستويات
+
+| المستوى | العدد | مهام نموذجية |
+| الاتحاد {der Bund} | 1 | الدفاع، السياسة الخارجية، التأمينات الاجتماعية |
+| الولايات {die Länder} | 16 | المدارس، الجامعات، الشرطة |
+| البلديات {die Gemeinden} | أكثر من 10700 (حتى عام 2026) | مكتب تسجيل السكان، الصرف الصحي، الطرق المحلية |
+
+كلمة {Land} قد تربكك، فهي تعني «بلد» وتعني أيضًا «ولاية». والدولة الاتحادية معروفة في العالم العربي كذلك، والإمارات العربية المتحدة مثال عليها، لكن توزيع الصلاحيات يختلف من دولة إلى أخرى.
+
+والحدود بين المستويات ليست صارمة، فكثير من قوانين الاتحاد تنفذها الولايات والبلديات. لهذا يفيدك أن تسأل: {Wer ist dafür zuständig?} أي: من المختص بهذا الأمر؟ وتجد أسماء الولايات وعواصمها في مقال [الولايات الست عشرة](tag:01-04).
+
+## Bundestag: ينتخبه الشعب
+{Der Bundestag} هو البرلمان. ينتخبه المواطنون من سن 18 عامًا كل أربع سنوات عادة، وفيه 630 مقعدًا (حتى عام 2026). يقرّ القوانين الاتحادية وينتخب رئيس الحكومة، أي المستشار {der Bundeskanzler} أو المستشارة {die Bundeskanzlerin}. ويستطيع الزوار مشاهدة قاعة الجلسات من الشرفة إذا سجلوا مسبقًا.
+
+## Bundesrat: صوت الولايات
+{Der Bundesrat} اسمه قريب من الأول، لكن لا أحد يترشح له في انتخابات، فأعضاؤه من حكومات الولايات نفسها.
+
+- لكل ولاية من ثلاثة إلى ستة أصوات بحسب عدد سكانها، والمجموع 69 صوتًا.
+- تصوّت الولاية بأصواتها كلها في اتجاه واحد.
+- يحتاج القرار عادة إلى 35 صوتًا على الأقل.
+
+بعض القوانين لا يصدر من دون موافقته، ومنها كثير مما يمس أموال الولايات. وفي القوانين الأخرى يحق له الاعتراض، لكن {Bundestag} يستطيع تجاوز اعتراضه.
+
+> للتذكر: {Rat} تعني «مجلس»، وفي {Bundesrat} تجتمع حكومات الولايات. أما {Bundestag} فيختاره الناخبون.
+
+## تركيبان يتكرران في الأخبار
+- {zustimmen} مع {Dativ}: {Der Bundesrat stimmt dem Gesetz zu.} يوافق المجلس على القانون. حيث تستعمل العربية «على» تكتفي الألمانية بالحالة.
+- {zuständig für} مع {Akkusativ}: {Das Land ist für die Schulen zuständig.} الولاية مسؤولة عن المدارس.
+
+ولترى مهمة من مهام الولايات عن قرب، اقرأ عن [النظام المدرسي](tag:01-16).
+
+quiz: من هم أعضاء {Bundesrat}؟
+- [ ] أعضاء ينتخبهم المواطنون مباشرة
+- [x] أعضاء من حكومات الولايات
+- [ ] قضاة أعلى محكمة
+! ترسل حكومات الولايات الست عشرة أعضاءها إلى {Bundesrat}. أما الذي ينتخبه المواطنون مباشرة فهو {Bundestag}.

@@ -1,0 +1,215 @@
+links: b2, c2, writing, work
+=== en
+titel: German C1 course: precise language for work and study
+seo: German C1 course online: advanced grammar
+meta: Take a German C1 text apart sentence by sentence, practise diplomatic phrasing and see all twelve lessons for university and working life.
+alt: A speaker gives a talk on a stage
+---
+Start with a short C1 text. Read it once without a dictionary and ask yourself who criticises what.
+
+{Dass künstliche Intelligenz die Medizin verändert, ist kaum zu bestreiten. Offen bleibt hingegen, wer die Verantwortung trägt, wenn ein Programm eine falsche Empfehlung gibt. Die bislang vorgelegten Regelungen sind zu allgemein, als dass sie im Klinikalltag helfen könnten, was Ärztinnen und Ärzte zunehmend kritisieren.}
+
+## Four structures inside this text
+
+- **A clause as the subject:** {Dass … verändert} fills position one, and the main verb {ist} follows directly.
+- **{sein} + {zu}:** {ist kaum zu bestreiten} means that one can hardly deny it. Depending on context, this form expresses possibility or duty: {Der Antrag ist bis Freitag einzureichen.}
+- **An extended participle phrase:** {die bislang vorgelegten Regelungen} packs a relative clause between article and noun: {die Regelungen, die bislang vorgelegt wurden}.
+- **An impossible consequence:** {zu allgemein, als dass sie … helfen könnten} says that the rules are too general to help.
+
+The last part, {was … kritisieren}, comments on the whole statement before it. That is why it begins with {was} and not with {die}.
+
+quiz: Which sentence is correct?
+- [ ] {Der Antrag wurde abgelehnt, das niemanden überraschte.}
+- [x] {Der Antrag wurde abgelehnt, was niemanden überraschte.}
+- [ ] {Der Antrag wurde abgelehnt, der niemanden überraschte.}
+! The clause comments on the complete statement, not on the noun {Antrag}. In that case German uses {was}.
+
+## Verbs that come with a noun
+
+Professional German often uses fixed pairs of noun and verb. The noun carries the meaning.
+
+| Simple verb | Fixed phrase | Example |
+| {entscheiden} | {eine Entscheidung treffen} | {Der Vorstand trifft morgen eine Entscheidung.} |
+| {erwägen} | {in Betracht ziehen} | {Wir ziehen einen Umzug in Betracht.} |
+| {kritisiert werden} | {in der Kritik stehen} | {Das Projekt steht in der Kritik.} |
+
+Learn them as complete units with article and preposition. Use them in reports, and use the simple verb when you want to sound direct.
+
+## Disagree without closing the door
+
+At this level, tone becomes part of correctness. Compare what people think with what they might say in a meeting:
+
+- {Das ist falsch.} → {Da bin ich mir nicht ganz sicher.}
+- {Das geht nicht.} → {Das dürfte schwierig werden.}
+- {Sie haben mich nicht verstanden.} → {Da habe ich mich wohl missverständlich ausgedrückt.}
+
+quiz: What does {Das dürfte schwierig werden} express?
+- [ ] a permission
+- [x] a cautious assumption
+- [ ] a wish
+! {Dürfte} plus infinitive signals that something is probable. In a meeting it is often a polite way of saying no.
+
+## The twelve lessons
+
+1. {Sprache im Beruf}: professional language, noun style
+2. {Wissenschaft und Forschung}: research, reporting sources
+3. {Wirtschaft und Globalisierung}: conditions and concessions
+4. {Recht und Gesellschaft}: law, {haben} and {sein} with {zu}, genitive
+5. {Psychologie und Entscheidungen}: unreal consequences, particles
+6. {Kunst, Kultur und Kritik}: word order as a stylistic device
+7. {Politik und Europa}: separable verbs, two-part connectors
+8. {Medizin und Ethik}: medical ethics, clauses that comment on a statement
+9. {Technik und digitale Gesellschaft}: word formation, technical language
+10. {Geschichte und Erinnerung}: time connectors, reported speech
+11. {Führung, Teamarbeit und Konflikte}: idioms, diplomatic language
+12. {Sprache, Identität und Zukunft}: coherent texts, closing lesson
+
+## Studying at C1
+
+Reading alone will not make you a C1 writer. After each lesson, choose five sentences and transform them: participle phrase into relative clause, fixed phrase into simple verb, statement into diplomatic version. Then use two of them in a text of your own. The page about [writing in German](page:writing) shows how to work with a model solution.
+
+Because nobody corrects your texts here, ask a colleague or tutor to read one now and then.
+
+## Access and limits
+
+All C1 lessons are premium. The free part is the start of the basic course, which will be far too easy for you. If you are unsure, look at the sample sentences on the [B2 page](page:b2) first. We have no simulation of a C1 exam, and C1 is our highest level. What comes later is described on the page [about C2](page:c2).
+=== de
+titel: Deutsch C1: präzise Sprache für Beruf und Studium
+seo: Deutsch C1 Kurs online: Grammatik und Stil
+meta: Ein C1-Text wird Satz für Satz erklärt: Partizipialattribute, feste Verbindungen und diplomatische Sprache, dazu alle zwölf Lektionsthemen.
+alt: Ein Redner hält einen Vortrag auf einer Bühne
+---
+Lies zuerst diesen kurzen C1-Text ohne Wörterbuch. Wer kritisiert hier was?
+
+Dass künstliche Intelligenz die Medizin verändert, ist kaum zu bestreiten. Offen bleibt hingegen, wer die Verantwortung trägt, wenn ein Programm eine falsche Empfehlung gibt. Die bislang vorgelegten Regelungen sind zu allgemein, als dass sie im Klinikalltag helfen könnten, was Ärztinnen und Ärzte zunehmend kritisieren.
+
+## Vier Strukturen aus dem Text
+
+- **Subjektsatz:** Der Satz mit „dass“ steht auf Position 1, danach folgt sofort das Verb „ist“.
+- **sein + zu:** „Ist kaum zu bestreiten“ bedeutet: Man kann es kaum bestreiten. Die Form kann auch eine Pflicht ausdrücken: Der Antrag ist bis Freitag einzureichen.
+- **Partizipialattribut:** „Die bislang vorgelegten Regelungen“ sind Regelungen, die bislang vorgelegt wurden.
+- **Irreale Folge:** „Zu allgemein, als dass sie helfen könnten“ heißt: Sie helfen nicht, weil sie zu allgemein sind.
+
+Der letzte Teil mit „was“ kommentiert die ganze Aussage davor.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Der Antrag wurde abgelehnt, das niemanden überraschte.
+- [x] Der Antrag wurde abgelehnt, was niemanden überraschte.
+- [ ] Der Antrag wurde abgelehnt, der niemanden überraschte.
+! Der Nebensatz bezieht sich auf die ganze Aussage und nicht auf das Nomen „Antrag“. Deshalb steht „was“.
+
+## Feste Verbindungen aus Nomen und Verb
+
+| Einfaches Verb | Feste Verbindung | Beispiel |
+| entscheiden | eine Entscheidung treffen | Der Vorstand trifft morgen eine Entscheidung. |
+| erwägen | in Betracht ziehen | Wir ziehen einen Umzug in Betracht. |
+| kritisiert werden | in der Kritik stehen | Das Projekt steht in der Kritik. |
+
+Lerne sie als Einheit mit Artikel und Präposition. In Berichten sind sie üblich, im Gespräch wirkt das einfache Verb oft direkter.
+
+## Diplomatisch widersprechen
+
+- Das ist falsch. → Da bin ich mir nicht ganz sicher.
+- Das geht nicht. → Das dürfte schwierig werden.
+- Sie haben mich nicht verstanden. → Da habe ich mich wohl missverständlich ausgedrückt.
+
+quiz: Was drückt „Das dürfte schwierig werden“ aus?
+- [ ] eine Erlaubnis
+- [x] eine vorsichtige Vermutung
+- [ ] einen Wunsch
+! „Dürfte“ mit Infinitiv zeigt, dass etwas wahrscheinlich ist. In einer Besprechung ist es oft ein höfliches Nein.
+
+## Die zwölf Lektionen
+
+1. Sprache im Beruf: Berufssprache, Nominalstil
+2. Wissenschaft und Forschung: Redewiedergabe
+3. Wirtschaft und Globalisierung: Konditional- und Konzessivsätze
+4. Recht und Gesellschaft: haben und sein mit zu, Genitiv
+5. Psychologie und Entscheidungen: irreale Folgen, Partikeln
+6. Kunst, Kultur und Kritik: Wortstellung als Stilmittel
+7. Politik und Europa: mehrteilige Konnektoren
+8. Medizin und Ethik: weiterführende Nebensätze
+9. Technik und digitale Gesellschaft: Wortbildung, Fachsprache
+10. Geschichte und Erinnerung: temporale Konnektoren
+11. Führung, Teamarbeit und Konflikte: Redewendungen, diplomatische Sprache
+12. Sprache, Identität und Zukunft: Textkohärenz, Abschluss
+
+## So arbeitest du auf C1
+
+Wähle nach jeder Lektion fünf Sätze und forme sie um: Partizipialattribut in Relativsatz, feste Verbindung in einfaches Verb, direkte Aussage in diplomatische. Verwende zwei davon in einem eigenen Text. Wie du mit einer Musterlösung arbeitest, zeigt die Seite [Schreiben](page:writing). Lass außerdem ab und zu jemanden mitlesen, denn hier korrigiert keine Lehrkraft.
+
+## Zugang und Grenzen
+
+Alle C1-Lektionen sind Premium. Eine Simulation für C1-Prüfungen gibt es nicht. Bist du unsicher, dann prüfe zuerst die Beispiele auf der [B2-Seite](page:b2). C1 ist unser höchstes Niveau. Wie es danach weitergehen kann, liest du auf der Seite [über C2](page:c2).
+=== ar
+titel: دورة ألماني C1: لغة دقيقة للعمل والجامعة
+seo: دورة ألماني C1: قواعد متقدمة وأسلوب
+meta: نحلل نصًا ألمانيًا بمستوى C1 جملة جملة، ونشرح العبارات الثابتة والأسلوب الدبلوماسي، مع موضوعات الدروس الاثني عشر وتمرينين.
+alt: متحدث يلقي محاضرة على مسرح
+---
+ابدأ بهذا النص القصير بمستوى C1. اقرأه مرة من دون قاموس، واسأل نفسك: من ينتقد ماذا؟
+
+{Dass künstliche Intelligenz die Medizin verändert, ist kaum zu bestreiten. Offen bleibt hingegen, wer die Verantwortung trägt, wenn ein Programm eine falsche Empfehlung gibt. Die bislang vorgelegten Regelungen sind zu allgemein, als dass sie im Klinikalltag helfen könnten, was Ärztinnen und Ärzte zunehmend kritisieren.}
+
+## أربعة تراكيب في النص
+
+- **جملة كاملة في موقع الفاعل:** تحتل {Dass … verändert} الموقع الأول ويليها الفعل {ist} مباشرة. يشبه ذلك المصدر المؤول في العربية: «أن تتأخر أمر وارد».
+- **{sein} مع {zu}:** معنى {ist kaum zu bestreiten} أنه يصعب إنكاره. وقد يدل التركيب على الواجب: {Der Antrag ist bis Freitag einzureichen.}
+- **وصف طويل قبل الاسم:** {die bislang vorgelegten Regelungen} تساوي {die Regelungen, die bislang vorgelegt wurden}. العربية تضع الوصف بعد الاسم، أما هنا فيقع بين الأداة والاسم، فابحث عن الاسم أولًا.
+- **نتيجة غير ممكنة:** {zu allgemein, als dass sie … helfen könnten} أي إنها أعم من أن تفيد.
+
+أما {was … kritisieren} في النهاية فتعلق على الكلام السابق كله.
+
+quiz: أي جملة صحيحة؟
+- [ ] {Der Antrag wurde abgelehnt, das niemanden überraschte.}
+- [x] {Der Antrag wurde abgelehnt, was niemanden überraschte.}
+- [ ] {Der Antrag wurde abgelehnt, der niemanden überraschte.}
+! تعود الجملة الثانية على الخبر كله، لا على الاسم {Antrag} وحده، ولذلك نستخدم {was}، مثل «وهو ما لم يفاجئ أحدًا».
+
+## عبارات ثابتة من اسم وفعل
+
+تكثر في لغة العمل أزواج ثابتة يحمل فيها الاسم المعنى. وفي العربية مثلها: «اتخذ قرارًا» بدل «قرر».
+
+| الفعل البسيط | العبارة الثابتة | مثال |
+| {entscheiden} | {eine Entscheidung treffen} | {Der Vorstand trifft morgen eine Entscheidung.} |
+| {erwägen} | {in Betracht ziehen} | {Wir ziehen einen Umzug in Betracht.} |
+| {kritisiert werden} | {in der Kritik stehen} | {Das Projekt steht in der Kritik.} |
+
+احفظها وحدة واحدة مع الأداة وحرف الجر.
+
+## خالف الرأي بلباقة
+
+في هذا المستوى تصبح النبرة جزءًا من صحة الكلام. قارن بين القول المباشر وما يناسب اجتماع عمل:
+
+- {Das ist falsch.} ← {Da bin ich mir nicht ganz sicher.}
+- {Das geht nicht.} ← {Das dürfte schwierig werden.}
+- {Sie haben mich nicht verstanden.} ← {Da habe ich mich wohl missverständlich ausgedrückt.}
+
+quiz: ماذا تعني {Das dürfte schwierig werden}؟
+- [ ] الإذن بشيء
+- [x] توقع حذر
+- [ ] أمنية
+! تدل {dürfte} مع المصدر على أن الأمر مرجح. وكثيرًا ما تكون في الاجتماعات رفضًا مهذبًا.
+
+## الدروس الاثنا عشر
+
+1. {Sprache im Beruf}: لغة المهنة والأسلوب الاسمي
+2. {Wissenschaft und Forschung}: البحث العلمي ونقل الأقوال
+3. {Wirtschaft und Globalisierung}: جمل الشرط والتنازل
+4. {Recht und Gesellschaft}: القانون، {haben} و{sein} مع {zu}، {Genitiv}
+5. {Psychologie und Entscheidungen}: القرارات والنتائج غير الواقعية والأدوات
+6. {Kunst, Kultur und Kritik}: ترتيب الكلمات وسيلةً أسلوبية
+7. {Politik und Europa}: الأفعال المنفصلة وأدوات الربط المزدوجة
+8. {Medizin und Ethik}: أخلاقيات الطب والجمل التابعة المعلِّقة
+9. {Technik und digitale Gesellschaft}: بناء الكلمات واللغة المتخصصة
+10. {Geschichte und Erinnerung}: أدوات الربط الزمنية والكلام المنقول
+11. {Führung, Teamarbeit und Konflikte}: التعابير الاصطلاحية واللغة الدبلوماسية
+12. {Sprache, Identität und Zukunft}: ترابط النص والدرس الختامي
+
+## كيف تدرس في هذا المستوى؟
+
+اختر بعد كل درس خمس جمل وحوّلها: الوصف الطويل إلى جملة وصل، والعبارة الثابتة إلى فعل بسيط، والقول المباشر إلى صياغة لبقة. ثم استخدم اثنتين منها في نص من كتابتك. وتشرح صفحة [الكتابة بالألمانية](page:writing) كيف تستفيد من الحل النموذجي. ولأن المنصة لا تقدم تصحيحًا بشريًا، اطلب من زميل أو مدرس أن يقرأ لك نصًا من حين إلى آخر.
+
+## الاشتراك والحدود
+
+دروس C1 كلها ضمن الاشتراك المميز، ولا توجد لدينا محاكاة لامتحانات هذا المستوى. إن لم تكن واثقًا من جاهزيتك فاطلع أولًا على أمثلة [صفحة B2](page:b2). ومستوى C1 هو أعلى مستوى لدينا، وتجد ما يليه في الصفحة الخاصة [بمستوى C2](page:c2).

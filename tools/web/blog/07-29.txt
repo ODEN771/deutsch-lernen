@@ -1,0 +1,157 @@
+tag: 07-29
+stufe: B1
+slug_de: bodensee-und-andere-seen
+links: reading, b1, vocabulary
+siehe: 03-07, 06-23, 05-29
+vokabeln:
+- der See, -n | lake | بحيرة
+- zweitgrößte, zweitgrößter, zweitgrößtes | second largest | ثاني أكبر
+- das Ufer, - | shore, bank | ضفة، شاطئ
+- die Tiefe, -n | depth | عمق
+- die Fläche, -n | area, surface | مساحة
+- die Insel, -n | island | جزيرة
+- die Grenze, -n | border | حدود
+- das Trinkwasser (nur Singular) | drinking water | مياه الشرب
+=== en
+titel: Lake Constance and other German lakes
+seo: German lakes: Bodensee, Müritz, Chiemsee and more
+meta: Which German lake is the largest, which one lies entirely in Germany, how deep are they, and how do you compare them in German? Five lakes with figures.
+alt: One woman jogs and another meditates beside a lake while the sun is low
+---
+Which lake is Germany's largest? There are two correct answers. {Der Bodensee}, Lake Constance, is the largest lake with a German shore, but Austria and Switzerland share it. The largest lake entirely inside Germany is {die Müritz} in Mecklenburg-Vorpommern.
+
+## Five lakes in figures
+
+| Lake | Area | Greatest depth |
+| {der Bodensee} | 536 km² | 254 m |
+| {die Müritz} | 109 km² | 30 m |
+| {der Chiemsee} | 80 km² | 73 m |
+| {der Schweriner See} | 62 km² | 52 m |
+| {der Starnberger See} | 56 km² | 128 m |
+
+These are rounded figures from the Federal Statistical Office. Other sources differ a little, because water levels and measurements change. For Lake Constance you will often read 251 metres.
+
+The {Müritz} is wide but shallow. The lakes near the Alps go much deeper, because glaciers carved out their basins.
+
+## A lake without a clear border
+In the large eastern part of Lake Constance, {der Obersee}, the three countries have never agreed on where the border runs. Daily life works anyway, and the water police of the three countries cooperate.
+
+The lake is also a water supply. Around four million people in Baden-Württemberg get drinking water from it, some of them far away from its shore.
+
+If you are out on the water, watch for orange flashing lights on the bank. Slow flashing, about 40 times a minute, warns of strong wind. Fast flashing, about 90 times a minute, means storm: go to the shore at once.
+
+## Islands and bird calls
+The Chiemsee is often called {das Bayerische Meer}, the Bavarian Sea. On one of its islands, {Herreninsel}, King Ludwig II built a palace after the model of Versailles.
+
+The name {Müritz} comes from a Slavic word that means something like "small sea". On its eastern side lies one of the [German national parks](tag:05-29), known for its birds, among them cranes and sea eagles.
+
+## Compare the lakes in German
+German packs a ranking into one word. You put the number in front of the superlative:
+
+- {Die Müritz ist der zweitgrößte See in der Tabelle.}
+- {Der Chiemsee ist der drittgrößte See.}
+- {Der Starnberger See ist der kleinste der fünf, aber der zweittiefste.}
+
+Lake names need their article, also after a preposition: {am Bodensee, an der Müritz, auf dem Chiemsee}. The basic forms are in [comparing in German](tag:04-05). And if you mix up {der See} and {die See}, the article on [North Sea and Baltic Sea](tag:06-23) sorts them out.
+
+> {Müritz} is feminine, although {See} is masculine. So people say {die Müritz}, but {der Chiemsee}.
+
+quiz: Look at the table. Which sentence is true?
+- [ ] {Der Chiemsee ist tiefer als der Starnberger See.}
+- [x] {Der Starnberger See ist der zweittiefste See in der Tabelle.}
+- [ ] {Die Müritz ist der tiefste See in der Tabelle.}
+! With 128 metres the {Starnberger See} comes second after the {Bodensee}. The {Chiemsee} is 73 metres deep and the {Müritz} only 30.
+=== de
+titel: Der Bodensee und andere große Seen
+seo: Große Seen in Deutschland: Bodensee, Müritz & Co.
+meta: Welcher See liegt ganz in Deutschland, wie tief ist der Bodensee, und wie vergleichst du Seen auf Deutsch? Fünf große Seen mit Zahlen.
+alt: Eine Frau joggt an einem See, eine andere meditiert, die Sonne steht tief
+---
+Welcher See ist der größte in Deutschland? Es gibt zwei richtige Antworten. Der Bodensee ist am größten, aber auch Österreich und die Schweiz liegen an seinem Ufer. Der größte See, der ganz in Deutschland liegt, ist die Müritz in Mecklenburg-Vorpommern.
+
+## Fünf Seen in Zahlen
+
+| See | Fläche | größte Tiefe |
+| der Bodensee | 536 km² | 254 m |
+| die Müritz | 109 km² | 30 m |
+| der Chiemsee | 80 km² | 73 m |
+| der Schweriner See | 62 km² | 52 m |
+| der Starnberger See | 56 km² | 128 m |
+
+Die gerundeten Zahlen kommen vom Statistischen Bundesamt. In anderen Quellen findest du etwas andere Werte. Die Seen in der Nähe der Alpen sind besonders tief, denn dort haben Gletscher das Land geformt.
+
+## Der Bodensee: drei Länder, viel Wasser
+Der große östliche Teil heißt Obersee. Dort haben sich die drei Länder nie auf eine genaue Grenze geeinigt. Im Alltag funktioniert es trotzdem.
+
+Etwa vier Millionen Menschen in Baden-Württemberg bekommen Trinkwasser aus dem Bodensee.
+
+Am Ufer gibt es orange Warnlichter. Blinken sie etwa 40-mal pro Minute, kommt starker Wind. Blinken sie etwa 90-mal pro Minute, kommt ein Sturm. Dann musst du sofort ans Ufer.
+
+## Chiemsee und Müritz
+Den Chiemsee nennt man auch „das Bayerische Meer“. Auf der Herreninsel ließ König Ludwig II. ein Schloss nach dem Vorbild von Versailles bauen.
+
+Der Name Müritz kommt aus dem Slawischen und bedeutet ungefähr „kleines Meer“. Am Ostufer liegt ein [Nationalpark](tag:05-29). Dort leben Kraniche und Seeadler.
+
+## Die Seen vergleichen
+Im Deutschen passt die Reihenfolge in ein Wort:
+
+- Die Müritz ist der zweitgrößte See in der Tabelle.
+- Der Chiemsee ist der drittgrößte See.
+- Der Starnberger See ist der kleinste der fünf, aber der zweittiefste.
+
+Die Namen brauchen einen Artikel: am Bodensee, an der Müritz, auf dem Chiemsee. Die Grundformen findest du beim [Vergleichen mit Komparativ und Superlativ](tag:04-05). Den Unterschied zwischen „der See“ und „die See“ erklärt der Text über [Nordsee und Ostsee](tag:06-23).
+
+> Achtung: Es heißt „der See“, aber „die Müritz“.
+
+quiz: Schau in die Tabelle. Welcher Satz stimmt?
+- [ ] Der Chiemsee ist tiefer als der Starnberger See.
+- [x] Der Starnberger See ist der zweittiefste See in der Tabelle.
+- [ ] Die Müritz ist der tiefste See in der Tabelle.
+! Der Starnberger See ist 128 Meter tief. Nur der Bodensee ist tiefer. Der Chiemsee ist 73 Meter tief, die Müritz nur 30 Meter.
+=== ar
+titel: بحيرة كونستانس وبحيرات ألمانية أخرى
+seo: بحيرات ألمانيا: بودنزيه وموريتس وكيمزيه
+meta: ما أكبر بحيرة في ألمانيا، وأيها تقع كلها داخل حدودها، وكم يبلغ عمقها، وكيف تقارن بينها بالألمانية؟ خمس بحيرات كبيرة بالأرقام.
+alt: امرأة تركض وأخرى تتأمل بجانب بحيرة والشمس منخفضة
+---
+ما أكبر بحيرة في ألمانيا؟ للسؤال جوابان صحيحان. {Der Bodensee}، أي بحيرة كونستانس، هي الأكبر، لكن النمسا وسويسرا تشتركان في ضفافها. أما أكبر بحيرة تقع كلها داخل ألمانيا فهي {die Müritz} في ولاية مكلنبورغ فوربومرن.
+
+## خمس بحيرات بالأرقام
+
+| البحيرة | المساحة | أقصى عمق |
+| {der Bodensee} | 536 كم² | 254 م |
+| {die Müritz} | 109 كم² | 30 م |
+| {der Chiemsee} | 80 كم² | 73 م |
+| {der Schweriner See} | 62 كم² | 52 م |
+| {der Starnberger See} | 56 كم² | 128 م |
+
+الأرقام مقرّبة ومصدرها المكتب الاتحادي للإحصاء، وقد تجد في مصادر أخرى أرقامًا مختلفة قليلًا. ولاحظ أن {Müritz} واسعة وقليلة العمق، بينما البحيرات القريبة من الألب أعمق لأن الأنهار الجليدية حفرت أحواضها.
+
+## بحيرة بلا حدود واضحة
+في الجزء الشرقي الكبير من بحيرة كونستانس، واسمه {der Obersee}، لم تتفق الدول الثلاث قط على خط الحدود. ومع ذلك تسير الحياة اليومية، وتتعاون شرطة المياه في البلدان الثلاثة.
+
+والبحيرة خزان ماء أيضًا: يحصل نحو أربعة ملايين شخص في ولاية بادن فورتمبيرغ على مياه الشرب منها، وبعضهم يسكن بعيدًا عن ضفافها.
+
+وإذا خرجت بقارب فانتبه إلى الأضواء البرتقالية الوامضة على الضفة. نحو 40 ومضة في الدقيقة تحذير من ريح قوية، ونحو 90 ومضة تعني عاصفة، فاتجه إلى الضفة فورًا.
+
+## قصر وطيور
+يسمّي الناس {der Chiemsee} «البحر البافاري» {das Bayerische Meer}. وعلى إحدى جزره، {Herreninsel}، بنى الملك لودفيغ الثاني قصرًا على نموذج قصر فرساي.
+
+أما اسم {Müritz} فمن أصل سلافي معناه قريب من «البحر الصغير». وعلى ضفتها الشرقية [حديقة وطنية](tag:05-29) تعيش فيها طيور الكركي والنسور البحرية.
+
+## قارن بين البحيرات بالألمانية
+نقول بالعربية «ثاني أكبر بحيرة» بكلمتين، أما الألمانية فتجمع الترتيب والتفضيل في كلمة واحدة:
+
+- {Die Müritz ist der zweitgrößte See in der Tabelle.} ثاني أكبر بحيرة في الجدول.
+- {Der Chiemsee ist der drittgrößte See.} ثالث أكبر بحيرة.
+- {Der Starnberger See ist der kleinste der fünf, aber der zweittiefste.} أصغر الخمس، لكنها ثانيتها عمقًا.
+
+وتحتاج أسماء البحيرات إلى أداة حتى بعد حرف الجر: {am Bodensee, an der Müritz, auf dem Chiemsee}. لمراجعة الأساس اقرأ [المقارنة والتفضيل](tag:04-05). وإذا اختلط عليك {der See} و{die See} فالجواب في مقال [بحر الشمال وبحر البلطيق](tag:06-23).
+
+> انتبه: {der See} مذكر، لكننا نقول {die Müritz} بالمؤنث.
+
+quiz: انظر إلى الجدول. أي جملة صحيحة؟
+- [ ] {Der Chiemsee ist tiefer als der Starnberger See.}
+- [x] {Der Starnberger See ist der zweittiefste See in der Tabelle.}
+- [ ] {Die Müritz ist der tiefste See in der Tabelle.}
+! عمق {Starnberger See} هو 128 مترًا، ولا يفوقه إلا {Bodensee}. أما {Chiemsee} فعمقها 73 مترًا، و{Müritz} ثلاثون مترًا فقط.

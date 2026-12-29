@@ -1,0 +1,158 @@
+tag: 11-10
+stufe: B1
+slug_de: das-oder-dass-unterschied
+links: grammar, b1, writing
+siehe: 04-10, 06-04, 09-18
+vokabeln:
+- der Artikel, - | article | أداة التعريف أو التنكير
+- das Komma, -s | comma | فاصلة
+- der Nebensatz, ¨-e | subordinate clause | جملة تابعة
+- ersetzen, ersetzt, hat ersetzt | to replace | يستبدل
+- sich beziehen auf, bezieht sich, hat sich bezogen | to refer to | يعود على، يشير إلى
+- hoffen, hofft, hat gehofft | to hope | يأمل
+- gleich klingen, klingt gleich, hat gleich geklungen | to sound the same | يتشابه في النطق
+=== en
+titel: Das or dass? One test that decides
+seo: Das or dass in German: the simple replacement test
+meta: Das and dass sound the same but do different jobs. Learn the three uses of das, the one use of dass and a quick test you can do while writing.
+alt: A woman writes a letter with a fountain pen at a desk, beside her a cup of tea, books and a laptop
+---
+Your ear cannot help you here. {Das} and {dass} are pronounced in exactly the same way, and that is why native speakers mix them up in writing too. What helps is a test that takes two seconds.
+
+## The test
+Replace the word with {dieses}, {jenes} or {welches}. If the sentence still works, write {das}. If it does not, write {dass}.
+
+- {Ich kenne ___ Lied.} → {Ich kenne dieses Lied.} It works: {das Lied}.
+- {Das Lied, ___ du singst, ist schön.} → {das Lied, welches du singst}. It works: {das}.
+- {Ich weiß, ___ du gern singst.} → {Ich weiß, dieses du gern singst.} Impossible: {dass}.
+
+The new sentence does not have to sound elegant. It only has to be possible.
+
+## Das has three jobs
+
+| Job | Example |
+| article | {Das Fenster ist offen.} |
+| pronoun, "that" or "this" | {Das ist mir zu teuer.} |
+| relative pronoun, "which" | {Das Kleid, das ich gekauft habe, passt nicht.} |
+
+The third job causes the most trouble, because it also comes after a comma and also sends the verb to the end. Look at the word before the comma. If {das} refers back to a neuter noun, it has one {s}. There is more on this in [relative clauses](tag:06-04).
+
+## Dass has only one
+{Dass} is a conjunction. It refers to nothing. It simply opens a clause, and very often a verb of thinking, saying or feeling stands before it: {wissen, glauben, hoffen, sagen, finden, sich freuen}.
+
+- {Ich hoffe, dass der Brief morgen ankommt.}
+- {Es ist gut, dass du fragst.}
+- {Dass er kommt, freut mich.} The clause can also stand first.
+
+Where the verb goes, and why, is explained in [weil and dass](tag:04-10).
+
+> In old books you will see {daß}. Since the spelling reform of 1996 the correct form has been {dass}.
+
+## Both in one sentence
+{Ich glaube, dass das das Haus ist, das wir gesucht haben.} This monster is correct. Take it apart:
+
+1. {dass}: opens the clause after {glauben}
+2. {das}: pronoun, "that"
+3. {das}: article of {Haus}
+4. {das}: relative pronoun, "which"
+
+One more pair needs attention. After {das}, {alles} and {etwas}, the next clause often begins with {was}: {Das, was du sagst, stimmt.}
+
+When you check a text of your own, do not reread everything. Search for each {das} and {dass} after a comma and run the test there. For more of this kind of checking, see [better German spelling](tag:09-18).
+
+quiz: Which words fit? {Ich glaube, ___ das Buch, ___ du suchst, hier liegt.}
+- [ ] {das … dass}
+- [x] {dass … das}
+- [ ] {dass … dass}
+! The first word opens the clause after {glauben}, so it is {dass}. The second refers to {das Buch} and could be {welches}, so it is {das}.
+=== de
+titel: Das oder dass? Ein Test hilft dir
+seo: Das oder dass? Der Unterschied einfach erklärt
+meta: „Das“ und „dass“ klingen gleich. Mit einem kurzen Test erkennst du, welches Wort du schreiben musst. Mit Beispielen, Tabelle und Übung.
+alt: Eine Frau schreibt am Schreibtisch einen Brief, neben ihr stehen Tee und ein Laptop
+---
+„Das“ und „dass“ klingen genau gleich. Deshalb machen auch viele Muttersprachler beim Schreiben Fehler. Ein kurzer Test hilft dir.
+
+## Der Test
+Ersetze das Wort durch „dieses“ oder „welches“. Ist der Satz noch möglich? Dann schreibst du „das“. Ist er nicht möglich? Dann schreibst du „dass“.
+
+- Ich kenne das Lied. → Ich kenne dieses Lied. (möglich)
+- Das Lied, das du singst, ist schön. → Das Lied, welches du singst, ist schön. (möglich)
+- Ich weiß, dass du gern singst. → „Ich weiß, dieses du gern singst.“ (nicht möglich)
+
+## „Das“ hat drei Aufgaben
+
+| Aufgabe | Beispiel |
+| Artikel | Das Fenster ist offen. |
+| Pronomen | Das ist mir zu teuer. |
+| Relativpronomen | Das Kleid, das ich gekauft habe, passt nicht. |
+
+Das Relativpronomen ist schwierig, denn es steht auch nach einem Komma. Frag dich: Bezieht sich das Wort auf ein Nomen? Hier bezieht es sich auf „das Kleid“. Mehr dazu liest du im Text über [Relativsätze](tag:06-04).
+
+## „Dass“ hat nur eine Aufgabe
+„Dass“ beginnt einen Nebensatz. Oft steht davor ein Verb wie wissen, glauben, hoffen, sagen oder finden.
+
+- Ich hoffe, dass der Brief morgen ankommt.
+- Es ist gut, dass du fragst.
+- Dass er kommt, freut mich.
+
+Das Verb steht am Ende. Das kennst du vielleicht schon aus dem Text über [weil und dass](tag:04-10).
+
+> In alten Büchern findest du „daß“. Seit der Rechtschreibreform von 1996 schreibt man „dass“.
+
+## Alles in einem Satz
+Ich glaube, dass das das Haus ist, das wir gesucht haben.
+
+Der Satz sieht seltsam aus, aber er ist richtig. Zuerst kommt „dass“, dann das Pronomen, dann der Artikel und am Ende das Relativpronomen.
+
+quiz: Welche Wörter passen? Ich glaube, ___ das Buch, ___ du suchst, hier liegt.
+- [ ] das … dass
+- [x] dass … das
+- [ ] dass … dass
+! Das erste Wort beginnt den Nebensatz nach „glauben“: dass. Das zweite Wort bezieht sich auf „das Buch“: das.
+=== ar
+titel: متى تكتب das ومتى تكتب dass؟
+seo: الفرق بين das وdass في الألمانية: اختبار سهل
+meta: تُنطق das وdass بالطريقة نفسها، لكن وظيفتيهما مختلفتان. اختبار سريع بكلمة welches ومقارنة بـ«أنّ» و«الذي» في العربية يحسمان الأمر.
+alt: امرأة تكتب رسالة بقلم حبر على مكتب عليه فنجان شاي وكتب وحاسوب محمول
+---
+لن تنقذك الأذن هنا، فكلمتا {das} و{dass} تُنطقان بالطريقة نفسها تمامًا، والألمان أنفسهم يخطئون في كتابتهما. لكن المتحدث بالعربية يملك مفتاحًا جيدًا: العربية تستعمل لهاتين الوظيفتين كلمتين مختلفتين كليًا.
+
+## المفتاح العربي: «أنّ» أم «الذي»؟
+إذا كانت الكلمة بعد الفاصلة بمعنى «أنّ» فاكتب {dass}. وإذا كانت بمعنى «الذي» أو «التي» فاكتب {das}:
+
+- {Ich weiß, dass du gern singst.} أعرف أنّك تحب الغناء.
+- {Das Lied, das du singst, ist schön.} الأغنية التي تغنيها جميلة.
+
+## الاختبار الألماني
+ضع {dieses} أو {welches} مكان الكلمة. إن بقيت الجملة ممكنة فهي {das}، وإلا فهي {dass}.
+
+- {das Lied, welches du singst}: ممكنة، إذن {das}.
+- {Ich weiß, dieses du gern singst}: غير ممكنة، إذن {dass}.
+
+## ثلاث وظائف لكلمة das
+
+| الوظيفة | مثال |
+| أداة تعريف | {Das Fenster ist offen.} |
+| اسم إشارة: هذا، ذلك | {Das ist mir zu teuer.} |
+| اسم موصول: الذي، التي | {Das Kleid, das ich gekauft habe, passt nicht.} |
+
+الوظيفة الثالثة هي الأصعب، لأنها تأتي بعد فاصلة ويذهب الفعل بعدها إلى آخر الجملة، كما يحدث مع {dass}. انظر إلى ما قبل الفاصلة: هل تعود الكلمة على اسم محايد؟ اقرأ المزيد في [الجمل الموصولة](tag:06-04).
+
+## وظيفة واحدة لكلمة dass
+{Dass} حرف ربط يفتح جملة تابعة ولا يعود على شيء. وكثيرًا ما يسبقه فعل قول أو ظن أو شعور مثل {wissen, glauben, hoffen, sagen}:
+
+- {Ich hoffe, dass der Brief morgen ankommt.} آمل أن تصل الرسالة غدًا.
+- {Es ist gut, dass du fragst.} حسنٌ أنك تسأل.
+
+أما موقع الفعل فتجد شرحه في مقال [weil وdass](tag:04-10).
+
+> ترى في الكتب القديمة {daß}. ومنذ إصلاح الإملاء عام 1996 صارت الكتابة الصحيحة {dass}.
+
+ولمن يحب التحدي جملة صحيحة تجمع كل شيء: {Ich glaube, dass das das Haus ist, das wir gesucht haben.} أي: أظن أن هذا هو البيت الذي بحثنا عنه.
+
+quiz: أي كلمتين تناسبان الجملة؟ {Ich glaube, ___ das Buch, ___ du suchst, hier liegt.}
+- [ ] {das … dass}
+- [x] {dass … das}
+- [ ] {dass … dass}
+! الأولى بمعنى «أنّ» بعد {glauben}، فهي {dass}. والثانية بمعنى «الذي» وتعود على {das Buch}، فهي {das}.

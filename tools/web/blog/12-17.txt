@@ -1,0 +1,161 @@
+tag: 12-17
+stufe: A2
+slug_de: party-wortschatz-anstossen-trinksprueche
+links: vocabulary, a2, speaking
+siehe: 04-18, 05-05, 12-31
+vokabeln:
+- die Party, -s | party | حفلة
+- der Gastgeber, - / die Gastgeberin, -nen | host | المضيف / المضيفة
+- der Gast, ¨-e | guest | ضيف
+- anstoßen, stößt an, hat angestoßen | to clink glasses, to toast | يقرع الكؤوس
+- das Glas, ¨-er | glass | كأس
+- alkoholfrei | alcohol-free | خالٍ من الكحول
+- feiern, feiert, hat gefeiert | to celebrate | يحتفل
+- der Erfolg, -e | success | نجاح
+=== en
+titel: German words for parties and toasts
+seo: German party words and toasts: from Prost to Zum Wohl
+meta: Party, Feier or Fest? Learn the German words for a party, how to raise a glass with auf, and how to join in happily with juice or water.
+alt: Six friends clink glasses over a table with a birthday cake and presents, under paper garlands
+---
+{Lasst uns anstoßen!} Everybody reaches for a glass, someone says two or three words, and the glasses touch. {Anstoßen} is the verb for exactly this moment. It is separable: {Wir stoßen auf Mia an.}
+
+## Party, Feier or Fest?
+
+| Word | Typical use |
+| {die Party, die Partys} | relaxed, with friends, music and food |
+| {die Feier, die Feiern} | for an occasion: {die Geburtstagsfeier, die Weihnachtsfeier} |
+| {das Fest, die Feste} | bigger or traditional: {das Straßenfest, das Familienfest} |
+
+Mind the plural {Partys}. The English spelling with {-ies} is wrong in German.
+
+The people have names too. {Der Gastgeber} or {die Gastgeberin} gives the party, {die Gäste} come, and {das Geburtstagskind} is the person with the birthday, even at the age of seventy.
+
+## Short words for the glass
+{Prost!} works among friends. It comes from Latin {prosit}, "may it be good for you". {Zum Wohl!} sounds a little more formal. What you do with your eyes and your first sip is explained in [table manners](tag:04-18).
+
+If you want to say what you are drinking to, use {auf} and the accusative:
+
+- {Auf dich!} To you!
+- {Auf das Geburtstagskind!}
+- {Auf den neuen Job!}
+- {Auf unsere Freundschaft!}
+- {Auf einen schönen Abend!}
+
+## A toast in four sentences
+Nobody expects a speech. Tap your glass gently, wait a moment and say:
+
+{Liebe Freunde, ich möchte kurz etwas sagen. Schön, dass ihr alle da seid! Danke, Lena, für die Einladung und das gute Essen. Auf Lena!}
+
+Change the name and the reason, and it fits almost any table.
+
+## Joining in without alcohol
+Many people do not drink, for all kinds of reasons, and no one needs to explain. You can clink glasses with juice, water or tea.
+
+- {Für mich bitte etwas Alkoholfreies.} Something alcohol-free for me, please.
+- {Ich trinke keinen Alkohol. Hast du Saft oder Wasser?}
+- {Ich nehme eine Apfelschorle.} That is apple juice with sparkling water.
+- {Ist in der Bowle Alkohol?} Is there alcohol in the punch?
+
+> In Germany beer and sparkling wine labelled {alkoholfrei} may contain up to 0.5 per cent alcohol. On {0,0 %} products it is at most 0.05 per cent (as of 2026). If you want none at all, choose juice, water or a soft drink.
+
+If you are the host, simply ask {Was möchtest du trinken?} and put the juice next to the other bottles. The words for the invitation itself are in [inviting someone](tag:05-05).
+
+quiz: Omar has passed his exam. How do you complete the toast? {Auf ___ Erfolg, Omar!} ({der Erfolg})
+- [ ] {deinem}
+- [x] {deinen}
+- [ ] {deine}
+! In a toast {auf} takes the accusative. {Der Erfolg} is masculine, so {dein} becomes {deinen}.
+=== de
+titel: Party-Wörter: anstoßen, trinken, mitfeiern
+seo: Party-Wortschatz: anstoßen und Trinksprüche
+meta: Party, Feier oder Fest? Hier lernst du Wörter für eine Party, kurze Trinksprüche mit „auf“ und Sätze für alle, die keinen Alkohol trinken.
+alt: Sechs Freunde stoßen über einem Tisch mit Geburtstagstorte und Geschenken an
+---
+Alle haben ein Glas in der Hand. Jemand sagt: „Lasst uns anstoßen!“ Dann berühren sich die Gläser. Das Verb ist trennbar: Wir stoßen auf Mia an.
+
+## Party, Feier oder Fest?
+- **die Party, die Partys:** Freunde, Musik und Essen
+- **die Feier, die Feiern:** Es gibt einen Grund, zum Beispiel bei der Geburtstagsfeier.
+- **das Fest, die Feste:** Es ist oft größer, zum Beispiel das Straßenfest.
+
+Der Gastgeber oder die Gastgeberin lädt ein. Die Gäste kommen. Das Geburtstagskind hat Geburtstag. Es kann auch siebzig Jahre alt sein.
+
+## Kurze Trinksprüche
+Mit Freunden sagst du „Prost!“ „Zum Wohl!“ ist ein bisschen formeller. Mit „auf“ und Akkusativ nennst du den Grund:
+
+- Auf dich!
+- Auf das Geburtstagskind!
+- Auf den neuen Job!
+- Auf unsere Freundschaft!
+
+Mehr über das Essen und Trinken am Tisch liest du bei den [Tischmanieren](tag:04-18).
+
+## Ein paar Worte sagen
+Vier Sätze sind genug: „Liebe Freunde, ich möchte kurz etwas sagen. Schön, dass ihr alle da seid! Danke, Lena, für die Einladung und das gute Essen. Auf Lena!“
+
+## Ohne Alkohol mitfeiern
+Viele Menschen trinken keinen Alkohol. Das musst du nicht erklären. Du kannst auch mit Saft oder Wasser anstoßen.
+
+- Für mich bitte etwas Alkoholfreies.
+- Ich trinke keinen Alkohol. Hast du Saft oder Wasser?
+- Ich nehme eine Apfelschorle.
+- Ist in der Bowle Alkohol?
+
+> In alkoholfreiem Bier und Sekt darf ein bisschen Alkohol sein: bis zu 0,5 Prozent (Stand 2026). Möchtest du gar keinen Alkohol? Dann nimm Saft oder Wasser.
+
+Du möchtest selbst eine Party machen? Dann hilft dir der Text über [Einladungen](tag:05-05).
+
+quiz: Omar hat seine Prüfung geschafft. Ergänze: Auf ___ Erfolg, Omar! (der Erfolg)
+- [ ] deinem
+- [x] deinen
+- [ ] deine
+! Nach „auf“ steht hier der Akkusativ. „Der Erfolg“ ist maskulin, also heißt es „deinen Erfolg“.
+=== ar
+titel: كلمات الحفلات بالألمانية وعبارات رفع الكأس
+seo: كلمات الحفلات بالألمانية: Prost وanstoßen وأخواتهما
+meta: ما الفرق بين Party وFeier وFest؟ تعلّم كلمات الحفلة بالألمانية، وعبارات التهنئة القصيرة مع auf، وكيف تشارك بكأس عصير من دون أي حرج.
+alt: ستة أصدقاء يقرعون كؤوسهم فوق طاولة عليها كعكة عيد ميلاد وهدايا
+---
+يرفع الجميع كؤوسهم، ويقول أحدهم كلمتين، ثم تتلامس الكؤوس. لهذه اللحظة فعل خاص في الألمانية هو {anstoßen}، وهو فعل منفصل: {Wir stoßen auf Mia an.} ولا يشترط الفعل نوع الشراب، فكأس العصير تكفي.
+
+## ثلاث كلمات للاحتفال
+
+| الكلمة | متى تُستعمل؟ |
+| {die Party, die Partys} | سهرة مريحة مع الأصدقاء |
+| {die Feier, die Feiern} | احتفال بمناسبة، مثل {die Geburtstagsfeier} |
+| {das Fest, die Feste} | احتفال أكبر أو تقليدي، مثل {das Straßenfest} |
+
+وكلمة {das Fest} تُستعمل للأعياد الدينية أيضًا، فعيد الفطر مثلًا يسمى {das Zuckerfest} في الكلام اليومي.
+
+المضيف هو {der Gastgeber} والمضيفة {die Gastgeberin}. أما صاحب عيد الميلاد فاسمه {das Geburtstagskind}، أي «طفل عيد الميلاد»، حتى لو بلغ السبعين.
+
+## عبارات قصيرة عند رفع الكأس
+بين الأصدقاء يقال {Prost!}، وأصلها لاتيني بمعنى «ليكن نافعًا لك». أما {Zum Wohl!} فأكثر رسمية بقليل، وهي قريبة من قولنا «بصحتك».
+
+ولتذكر المناسبة استعمل {auf} مع {Akkusativ}:
+
+- {Auf dich!} من أجلك!
+- {Auf das Geburtstagskind!} من أجل صاحب العيد!
+- {Auf den neuen Job!} من أجل العمل الجديد!
+- {Auf unsere Freundschaft!} من أجل صداقتنا!
+
+وإذا أردت أن تقول كلمة قصيرة فهذه أربع جمل جاهزة: {Liebe Freunde, ich möchte kurz etwas sagen. Schön, dass ihr alle da seid! Danke, Lena, für die Einladung und das gute Essen. Auf Lena!}
+
+## المشاركة من دون كحول
+كثيرون في ألمانيا لا يشربون الكحول لأسباب مختلفة، ولست مطالبًا بتقديم سبب. يكفي أن تقول:
+
+- {Für mich bitte etwas Alkoholfreies.} أريد شيئًا بلا كحول من فضلك.
+- {Ich trinke keinen Alkohol. Hast du Saft oder Wasser?} لا أشرب الكحول. هل عندك عصير أو ماء؟
+- {Ich nehme eine Apfelschorle.} سآخذ عصير تفاح مع ماء غازي.
+- {Ist in der Bowle Alkohol?} هل في شراب الفواكه هذا كحول؟
+
+> انتبه إلى كلمة {alkoholfrei} على البيرة والنبيذ الفوّار: القواعد تسمح بنسبة كحول تصل إلى 0.5 في المئة، أما منتجات {0,0 %} فحدّها 0.05 في المئة (حتى عام 2026). إذا كنت تتجنب الكحول تمامًا فالعصير والماء أوضح خيار.
+
+لمعرفة آداب المائدة اقرأ [Guten Appetit وProst](tag:04-18)، ولصياغة الدعوة نفسها راجع [كيف تدعو شخصًا](tag:05-05).
+
+quiz: نجح عمر في الامتحان. أكمل العبارة: {Auf ___ Erfolg, Omar!} ({der Erfolg})
+- [ ] {deinem}
+- [x] {deinen}
+- [ ] {deine}
+! تأتي {auf} هنا مع {Akkusativ}. وكلمة {der Erfolg} مذكرة، فتصبح {dein} على صيغة {deinen}.

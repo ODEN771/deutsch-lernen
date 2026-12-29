@@ -1,0 +1,136 @@
+tag: 10-19
+stufe: B2
+slug_de: einwanderungsland-deutschland-geschichte
+links: reading, b2, arabic
+siehe: 10-07, 05-08, 11-25
+vokabeln:
+- die Einwanderung, -en | immigration | هجرة إلى بلد
+- die Auswanderung, -en | emigration | هجرة من بلد
+- das Abkommen, - | agreement, treaty | اتفاقية
+- die Arbeitskraft, ¨-e | worker | يد عاملة، عامل
+- die Vertreibung, -en | expulsion | تهجير، طرد
+- der Nachkomme, -n | descendant | سليل، من الذرية
+- die Heimat, -en | home, homeland | وطن، موطن
+- zurückkehren, kehrt zurück, ist zurückgekehrt | to return | يعود
+=== en
+titel: Germany as a country of immigration
+seo: Immigration to Germany: a short history since 1945
+meta: From villages on the Volga to the recruitment agreements and today: who came to Germany and why, with current figures and the German words behind them.
+alt: Men in suits with suitcases step off an old train, and a man and a woman greet them on the platform
+---
+More than one in four people in Germany has what statisticians call a history of immigration. According to the Federal Statistical Office, 21.8 million people either moved to the country themselves since 1950 or were born there to two immigrant parents. That was 26.3 percent of the population in 2025.
+
+## First, people left
+For a long time movement went the other way. In 1763 the Russian empress Catherine II, born a German princess, invited foreigners to settle in her empire. Many families from German-speaking regions founded villages on the Volga.
+
+In August 1941, after Germany had attacked the Soviet Union, the Soviet leadership accused the Volga Germans collectively of treason and had them deported to Siberia and Kazakhstan. Many of their descendants came to Germany decades later. Since the mid-1980s about 2.3 million people have arrived from the former Soviet Union as {Aussiedler} or {Spätaussiedler}, including family members.
+
+## Arrivals after the war
+In 1950 around 12.5 million refugees and expelled people, mostly Germans from the former eastern territories and eastern Europe, lived in the two German states. They were not always welcome, although they spoke the language.
+
+West Germany soon needed workers and signed agreements with other countries: Italy in 1955, Turkey in 1961, Morocco in 1963, Tunisia in 1965 and several more. Until recruitment stopped in November 1973, about 14 million people came. Around 11 million went back. The others stayed, and many brought their families.
+
+East Germany recruited too. At the end of 1989 about 59,000 contract workers from Vietnam lived there, as well as people from Mozambique, Cuba and other states. Their contracts, and their stay, were limited in time.
+
+## Today
+Among people who immigrated themselves, the most frequent countries of origin in 2025 were Poland, Turkey, Ukraine, Russia and Syria. Work, study, family, war and persecution are all reasons for coming. Whether Germany is an {Einwanderungsland} was disputed for decades, and the rules are still a political issue.
+
+## Words carry opinions
+
+| Word | What to know |
+| {der Gastarbeiter} | "guest worker", used in the West at the time; many people dislike it today |
+| {der Vertragsarbeiter} | contract worker in East Germany |
+| {der Migrationshintergrund} | official term, statistically wider than the next one |
+| {die Einwanderungsgeschichte} | newer term, used for the figures above |
+
+Behind each statistic are single lives, so it is polite to let people decide what they want to tell. Someone who was born in Cologne may be tired of the question {Woher kommst du wirklich?}
+
+> {Einwandern} is to move into a country, {auswandern} to leave one. The small prefix changes the direction.
+
+More about the time of division is in the article on [life in the GDR](tag:10-07), and about the end of the war in [8 May 1945](tag:05-08).
+
+quiz: Which sentence describes somebody who left Germany for good?
+- [ ] {Sie ist 1965 nach Deutschland eingewandert.}
+- [x] {Sie ist 1965 aus Deutschland ausgewandert.}
+- [ ] {Sie ist 1965 nach Deutschland zurückgekehrt.}
+! {Aus-} points out of the country, {ein-} into it. {Zurückkehren} means to come back.
+=== de
+titel: Einwanderungsland Deutschland: eine kurze Geschichte
+seo: Einwanderungsland Deutschland: Geschichte und Zahlen
+meta: Von den Dörfern an der Wolga über die Anwerbeabkommen bis heute: Wer kam nach Deutschland, warum, und welche Wörter benutzt man dafür?
+alt: Männer mit Koffern steigen aus einem alten Zug, ein Mann und eine Frau begrüßen sie auf dem Bahnsteig
+---
+Mehr als jeder vierte Mensch in Deutschland hat eine Einwanderungsgeschichte. Nach Angaben des Statistischen Bundesamts waren das 2025 rund 21,8 Millionen Personen. Sie sind seit 1950 selbst eingewandert oder haben zwei eingewanderte Elternteile.
+
+## Zuerst gingen viele weg
+1763 lud die Zarin Katharina II. Menschen aus dem Ausland ein, sich in Russland niederzulassen. Viele Familien aus deutschsprachigen Gebieten gründeten daraufhin Dörfer an der Wolga.
+
+Im August 1941, nach dem deutschen Überfall auf die Sowjetunion, warf die sowjetische Führung den Wolgadeutschen pauschal Verrat vor und ließ sie nach Sibirien und Kasachstan deportieren. Viele Nachkommen kamen Jahrzehnte später nach Deutschland. Seit Mitte der 1980er-Jahre waren es zusammen mit ihren Angehörigen etwa 2,3 Millionen Menschen aus der ehemaligen Sowjetunion.
+
+## Ankunft nach dem Krieg
+1950 lebten rund 12,5 Millionen Flüchtlinge und Vertriebene in den beiden deutschen Staaten. Obwohl die meisten Deutsch sprachen, waren sie nicht überall willkommen.
+
+Bald brauchte die Bundesrepublik Arbeitskräfte. Sie schloss Abkommen mit Italien (1955), der Türkei (1961), Marokko (1963), Tunesien (1965) und weiteren Ländern. Bis zum Anwerbestopp im November 1973 kamen etwa 14 Millionen Menschen, von denen rund 11 Millionen zurückkehrten. Die anderen blieben und holten oft ihre Familien nach.
+
+Auch die DDR holte Arbeitskräfte ins Land. Ende 1989 lebten dort etwa 59.000 Vertragsarbeiter aus Vietnam, außerdem Menschen aus Mosambik, Kuba und anderen Staaten. Ihr Aufenthalt war zeitlich begrenzt.
+
+## Heute
+Unter den Menschen, die selbst eingewandert sind, waren 2025 die häufigsten Herkunftsländer Polen, die Türkei, die Ukraine, Russland und Syrien. Menschen kommen wegen der Arbeit, des Studiums oder der Familie, oder sie fliehen vor Krieg und Verfolgung. Lange war umstritten, ob Deutschland ein Einwanderungsland ist. Über die Regeln wird bis heute politisch gestritten.
+
+## Wörter sind nicht neutral
+
+| Wort | Das solltest du wissen |
+| der Gastarbeiter | damals im Westen üblich, heute von vielen abgelehnt |
+| der Vertragsarbeiter | Bezeichnung in der DDR |
+| der Migrationshintergrund | amtlicher Begriff, etwas weiter gefasst |
+| die Einwanderungsgeschichte | neuerer Begriff in der Statistik |
+
+> Wer in Köln geboren ist, hört die Frage „Woher kommst du wirklich?“ oft nicht gern. Lass die Menschen selbst entscheiden, was sie erzählen.
+
+Mehr über die Zeit der Teilung steht im Text über die [DDR](tag:10-07), mehr über das Kriegsende unter [8. Mai 1945](tag:05-08).
+
+quiz: Welcher Satz beschreibt eine Person, die Deutschland für immer verlassen hat?
+- [ ] Sie ist 1965 nach Deutschland eingewandert.
+- [x] Sie ist 1965 aus Deutschland ausgewandert.
+- [ ] Sie ist 1965 nach Deutschland zurückgekehrt.
+! „Aus-“ zeigt aus dem Land hinaus, „ein-“ ins Land hinein. „Zurückkehren“ bedeutet wiederkommen.
+=== ar
+titel: ألمانيا بلد هجرة: حكاية القادمين والمغادرين
+seo: تاريخ الهجرة إلى ألمانيا منذ 1945 حتى اليوم
+meta: من قرى الفولغا إلى اتفاقيات العمال مع تركيا والمغرب وتونس، ثم أرقام اليوم: قصة الهجرة إلى ألمانيا باختصار، ومعها المفردات الألمانية وما تحمله من معانٍ.
+alt: رجال يحملون حقائب ينزلون من قطار قديم ورجل وامرأة يستقبلانهم على الرصيف
+---
+لأكثر من ربع سكان ألمانيا ما تسميه الإحصاءات «تاريخ هجرة». فبحسب مكتب الإحصاء الاتحادي كان في ألمانيا عام 2025 نحو 21.8 مليون شخص، أي 26.3 في المئة من السكان، هاجروا بأنفسهم منذ عام 1950 أو وُلدوا في ألمانيا لأبوين مهاجرين.
+
+## في البداية كان الرحيل
+عام 1763 دعت القيصرة كاترين الثانية الأجانب إلى الاستقرار في روسيا، وكانت هي نفسها أميرة ألمانية المولد. فأسست عائلات كثيرة من المناطق الناطقة بالألمانية قرى على نهر الفولغا.
+
+وفي أغسطس 1941، بعد الهجوم الألماني على الاتحاد السوفييتي، اتهمت القيادة السوفييتية ألمان الفولغا جميعًا بالخيانة ورحّلتهم قسرًا إلى سيبيريا وكازاخستان. وبعد عقود جاء كثير من أحفادهم إلى ألمانيا: نحو 2.3 مليون شخص من الاتحاد السوفييتي السابق منذ منتصف الثمانينيات، ومنهم أفراد الأسر المرافقون. ويُطلق عليهم {Aussiedler} أو {Spätaussiedler}.
+
+## القادمون بعد الحرب
+عام 1950 كان يعيش في الدولتين الألمانيتين نحو 12.5 مليون لاجئ ومهجَّر، معظمهم ألمان من المناطق الشرقية السابقة ومن شرق أوروبا. ولم يلقوا الترحيب في كل مكان، مع أن اللغة واحدة.
+
+ثم احتاجت ألمانيا الغربية إلى العمال، فوقّعت اتفاقيات مع إيطاليا عام 1955، وتركيا عام 1961، والمغرب عام 1963، وتونس عام 1965، ودول أخرى. وحتى وقف الاستقدام في نوفمبر 1973 جاء نحو 14 مليون شخص، عاد منهم قرابة 11 مليونًا. أما الباقون فاستقروا، ولحقت بهم أسرهم في حالات كثيرة.
+
+واستقدمت ألمانيا الشرقية عمالًا أيضًا. ففي نهاية 1989 كان فيها نحو 59 ألف عامل من فيتنام، إلى جانب آخرين من موزمبيق وكوبا وغيرهما، وكانت إقامتهم محددة المدة.
+
+## اليوم
+أكثر بلدان المنشأ بين من هاجروا بأنفسهم هي بولندا وتركيا وأوكرانيا وروسيا وسوريا (أرقام 2025). منهم من جاء للعمل أو الدراسة أو ليلتحق بأسرته، ومنهم من فرّ من الحرب أو الاضطهاد. وقد اختلف السياسيون عقودًا في وصف ألمانيا بأنها {Einwanderungsland} أي بلد هجرة، وما زالت قواعد الهجرة موضع خلاف سياسي.
+
+## كلمات ليست محايدة
+
+| الكلمة | ما يحسن أن تعرفه |
+| {der Gastarbeiter} | «العامل الضيف»، تسمية شاعت في الغرب آنذاك ويرفضها كثيرون اليوم |
+| {der Vertragsarbeiter} | العامل المتعاقد في ألمانيا الشرقية |
+| {der Migrationshintergrund} | مصطلح رسمي أوسع من التالي |
+| {die Einwanderungsgeschichte} | مصطلح أحدث، وعليه تقوم الأرقام أعلاه |
+
+> تستعمل العربية كلمة «هجرة» في الاتجاهين. أما الألمانية فتميّز بالبادئة: {einwandern} دخول إلى بلد، و{auswandern} خروج منه.
+
+وقد لا يرتاح من وُلد في كولونيا إلى سؤال {Woher kommst du wirklich?} أي «من أين أنت حقًا؟»، فدع الناس يروون ما يشاؤون. وللمزيد عن سنوات التقسيم اقرأ مقال [ألمانيا الشرقية](tag:10-07)، وعن نهاية الحرب مقال [8 مايو 1945](tag:05-08).
+
+quiz: أي جملة تصف امرأة غادرت ألمانيا نهائيًا؟
+- [ ] {Sie ist 1965 nach Deutschland eingewandert.}
+- [x] {Sie ist 1965 aus Deutschland ausgewandert.}
+- [ ] {Sie ist 1965 nach Deutschland zurückgekehrt.}
+! تدل {aus-} على الخروج و{ein-} على الدخول، أما {zurückkehren} فمعناها «يعود».

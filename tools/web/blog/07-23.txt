@@ -1,0 +1,125 @@
+tag: 07-23
+stufe: B1
+slug_de: berlin-bezirke-und-geschichte
+links: b1, reading, vocabulary
+siehe: 05-08, 06-17, 01-10
+vokabeln:
+- der Bezirk, -e | district, borough | منطقة إدارية
+- der Kiez, -e | neighbourhood (Berlin word) | حي (كلمة برلينية)
+- die Hauptstadt, ¨-e | capital city | عاصمة
+- die Mauer, -n | wall | جدار، سور
+- die Teilung, -en | division | تقسيم
+- die Sehenswürdigkeit, -en | sight, place of interest | معلم سياحي
+- die Anmeldung, -en | registration, booking | تسجيل، حجز مسبق
+- der Einwohner, - | inhabitant | ساكن، نسمة
+=== en
+titel: Berlin: twelve districts and a divided past
+seo: Berlin for German learners: districts and history
+meta: How big Berlin is, what a Bezirk and a Kiez are, which dates explain the city and which words you hear there: a short guide for German learners.
+alt: A man holds a phone with a map, behind him the television tower, the cathedral and a tram
+---
+If you ask people in Berlin where they live, many will not say "Berlin". They say {in Pankow}, {in Neukölln} or the name of a few streets. The city is so large that it helps to look at it in pieces.
+
+## How many people?
+At the end of June 2026, 3,917,196 people were registered with a main home in Berlin. A second official count, which updates the census, gave about 3.7 million for the end of 2025. Both make Berlin the largest city in Germany.
+
+Since 2001 it has had twelve districts, {die Bezirke}. Pankow in the north-east had the most residents in mid-2026, about 429,000. Spandau in the west had the fewest, about 264,000. Even that is a big city of its own.
+
+A {Bezirk} has an office and a mayor. {Der Kiez} has neither: it is the everyday Berlin word for your own neighbourhood, with its bakery and its corner shop, {der Späti}.
+
+## Dates that explain the city
+From 1933 the National Socialist government ruled from Berlin. The persecution and murder of Europe's Jews were organised from here. The Memorial to the Murdered Jews of Europe stands close to the Brandenburg Gate.
+
+After [the end of the war in 1945](tag:05-08) four powers divided the city into sectors. On 13 August 1961 the East German government began to build the Wall. It separated families, friends and workplaces, and people died trying to cross it. It opened on 9 November 1989.
+
+Germany has been one state again since 3 October 1990, with Berlin as its capital. In 1991 the {Bundestag} voted to move from Bonn, and in 1999 it began its work in the rebuilt {Reichstagsgebäude}.
+
+## Three places to begin
+- **{Der Fernsehturm}:** 368 metres high, opened in the East in 1969. You see it from many parts of the city, which is useful when you are lost.
+- **{Die Reichstagskuppel}:** the glass dome above parliament. Entry is free, but you have to register beforehand (as of 2026).
+- **{Die Gedenkstätte Berliner Mauer}:** the memorial in Bernauer Straße shows what the border looked like.
+
+## Berlin in your ears
+Some older speakers say {ick} for {ich} and {dit} for {das}. A bread roll is {eine Schrippe}. In many cafés you will hear as much English as German. If a waiter switches, a friendly sentence brings you back: {Ich würde gern Deutsch sprechen, ich lerne es gerade.}
+
+> Distances are bigger than they look on the map. Choose one or two districts per day and use the trains in between. The basics are in [tickets and zones](tag:01-10).
+
+quiz: You read: {Der Eintritt ist frei. Eine Anmeldung ist erforderlich.} What does that mean?
+- [ ] You pay at the entrance.
+- [x] It costs nothing, but you have to register first.
+- [ ] You can simply walk in at any time.
+! {Der Eintritt ist frei} means free of charge. {Erforderlich} is the formal word for "necessary".
+=== de
+titel: Berlin: zwölf Bezirke und eine geteilte Geschichte
+seo: Berlin entdecken: Bezirke, Geschichte und Wörter
+meta: Wie viele Menschen leben in Berlin, was ist ein Kiez, und welche Daten erklären die Stadt? Ein kurzer Überblick mit Wörtern aus Berlin.
+alt: Ein Mann hält ein Handy mit Karte, hinter ihm stehen Fernsehturm und Dom, daneben fährt eine Straßenbahn
+---
+Viele Berliner sagen nicht: „Ich wohne in Berlin.“ Sie sagen: „Ich wohne in Pankow“ oder „in Neukölln“. Die Stadt ist so groß, dass man sie am besten in Teilen kennenlernt.
+
+## Wie groß ist Berlin?
+Ende Juni 2026 waren 3.917.196 Menschen mit ihrer Hauptwohnung in Berlin gemeldet. Eine zweite amtliche Statistik nennt für Ende 2025 rund 3,7 Millionen. Berlin ist die größte Stadt Deutschlands.
+
+Seit 2001 gibt es zwölf Bezirke. In Pankow leben die meisten Menschen, etwa 429.000. Spandau hat mit etwa 264.000 die wenigsten (Mitte 2026).
+
+Der Bezirk hat ein Amt und eine Bürgermeisterin oder einen Bürgermeister. Der Kiez ist etwas anderes: So nennt man in Berlin die eigene Nachbarschaft. Dort gibt es oft auch einen Späti, einen kleinen Laden mit langen Öffnungszeiten.
+
+## Wichtige Daten
+Ab 1933 regierten die Nationalsozialisten von Berlin aus. Hier wurden die Verfolgung und die Ermordung der europäischen Juden organisiert. In der Nähe des Brandenburger Tors steht heute das Denkmal für die ermordeten Juden Europas.
+
+Nach dem [Kriegsende 1945](tag:05-08) teilten vier Mächte die Stadt in Sektoren. Am 13. August 1961 begann die DDR, die Mauer zu bauen. Sie trennte Familien und Freunde. Menschen starben, als sie fliehen wollten. Am 9. November 1989 wurde die Mauer geöffnet.
+
+Seit dem 3. Oktober 1990 ist Deutschland wieder ein Staat, und Berlin ist die Hauptstadt. Seit 1999 arbeitet der Bundestag im Reichstagsgebäude.
+
+## Drei Orte für den Anfang
+- **Der Fernsehturm** ist 368 Meter hoch und wurde 1969 eröffnet.
+- **Die Reichstagskuppel** kannst du kostenlos besuchen. Du musst dich aber vorher anmelden (Stand 2026).
+- **Die Gedenkstätte Berliner Mauer** liegt an der Bernauer Straße und zeigt, wie die Grenze aussah.
+
+## So klingt Berlin
+Manche Menschen sagen „ick“ für „ich“ und „dit“ für „das“. Ein Brötchen heißt „Schrippe“. In vielen Cafés hörst du auch Englisch. Dann kannst du sagen: „Ich würde gern Deutsch sprechen, ich lerne es gerade.“
+
+> Die Wege sind lang. Nimm dir pro Tag nur einen oder zwei Bezirke vor. Hilfe bei [Fahrkarten und Zonen](tag:01-10) findest du hier auch.
+
+quiz: Du liest: „Der Eintritt ist frei. Eine Anmeldung ist erforderlich.“ Was bedeutet das?
+- [ ] Du bezahlst am Eingang.
+- [x] Es kostet nichts, aber du musst dich vorher anmelden.
+- [ ] Du kannst jederzeit einfach hineingehen.
+! „Der Eintritt ist frei“ heißt: Es ist kostenlos. „Erforderlich“ ist ein formelles Wort für „notwendig“.
+=== ar
+titel: برلين: اثنتا عشرة منطقة وتاريخ من الانقسام
+seo: برلين لمتعلمي الألمانية: المناطق والتاريخ
+meta: كم يبلغ عدد سكان برلين، وما الفرق بين Bezirk وKiez، وأي تواريخ تفسر المدينة، وأين تبدأ زيارتك؟ دليل قصير مع كلمات تسمعها هناك.
+alt: رجل يحمل هاتفًا عليه خريطة وخلفه برج التلفزيون والكاتدرائية وترام
+---
+اسأل أحد سكان برلين أين يسكن، وقد لا يجيبك «في برلين»، بل {in Pankow} أو {in Neukölln} أو يذكر اسم بضعة شوارع. فالمدينة واسعة إلى حد أن الأسهل هو التعرف إليها جزءًا جزءًا.
+
+## كم عدد السكان؟
+في نهاية يونيو 2026 كان 3,917,196 شخصًا مسجلين بسكنهم الرئيسي في برلين. وتذكر إحصائية رسمية أخرى، تُبنى على التعداد السكاني، نحو 3.7 ملايين في نهاية 2025. وفي الحالتين برلين هي أكبر مدن ألمانيا.
+
+تنقسم المدينة منذ 2001 إلى اثنتي عشرة منطقة إدارية {die Bezirke}. أكثرها سكانًا {Pankow} في الشمال الشرقي بنحو 429 ألفًا، وأقلها {Spandau} في الغرب بنحو 264 ألفًا (منتصف 2026).
+
+للمنطقة {Bezirk} إدارة ورئيس. أما {der Kiez} فكلمة برلينية دافئة معناها قريب من «الحارة»: الشوارع التي تعرفها، ومخبزك، والدكان الصغير الذي يفتح حتى وقت متأخر واسمه {der Späti}.
+
+## تواريخ تفسر المدينة
+منذ 1933 حكم النازيون من برلين، ومنها نُظّم اضطهاد يهود أوروبا وقتلهم. ويقع النصب التذكاري لليهود المقتولين في أوروبا قرب بوابة براندنبورغ.
+
+بعد [نهاية الحرب عام 1945](tag:05-08) قسّمت أربع دول المدينة إلى قطاعات. وفي 13 أغسطس 1961 بدأت حكومة ألمانيا الشرقية بناء الجدار، ففرّق بين العائلات والأصدقاء، ومات أشخاص وهم يحاولون عبوره. وفُتح الجدار في 9 نوفمبر 1989.
+
+ومنذ 3 أكتوبر 1990 عادت ألمانيا دولة واحدة عاصمتها برلين. وفي عام 1999 بدأ البرلمان {der Bundestag} عمله في مبنى {Reichstagsgebäude} بعد تجديده.
+
+## ثلاثة أماكن للبداية
+- **{Der Fernsehturm}:** برج التلفزيون، ارتفاعه 368 مترًا، وافتُتح في شرق المدينة عام 1969. تراه من أحياء كثيرة، وهذا مفيد إذا ضللت الطريق.
+- **{Die Reichstagskuppel}:** القبة الزجاجية فوق البرلمان. الدخول مجاني، لكن التسجيل المسبق ضروري (حتى عام 2026).
+- **{Die Gedenkstätte Berliner Mauer}:** موقع تذكاري في شارع {Bernauer Straße} يبيّن كيف كانت الحدود.
+
+## ماذا ستسمع؟
+يقول بعض أهل المدينة {ick} بدل {ich} و{dit} بدل {das}، ويسمّون الخبز الصغير {Schrippe}. وفي مقاهٍ كثيرة ستسمع الإنجليزية. فإذا حدّثك النادل بها فقل بلطف: {Ich würde gern Deutsch sprechen, ich lerne es gerade.} أود التحدث بالألمانية، فأنا أتعلمها.
+
+> المسافات أطول مما تبدو على الخريطة. اختر منطقة أو اثنتين في اليوم، واقرأ قبل ذلك عن [التذاكر والمناطق](tag:01-10).
+
+quiz: تقرأ: {Der Eintritt ist frei. Eine Anmeldung ist erforderlich.} ما المعنى؟
+- [ ] تدفع عند المدخل.
+- [x] الدخول مجاني، لكن عليك أن تسجّل مسبقًا.
+- [ ] يمكنك الدخول في أي وقت من دون تسجيل.
+! {Der Eintritt ist frei} تعني أن الدخول بلا مقابل. و{erforderlich} كلمة رسمية معناها «ضروري».

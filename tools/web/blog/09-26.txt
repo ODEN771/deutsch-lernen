@@ -1,0 +1,152 @@
+tag: 09-26
+stufe: B1
+slug_de: europaeischer-tag-der-sprachen
+links: speaking, b1, arabic
+siehe: 02-25, 05-09, 06-21
+vokabeln:
+- die Sprache, -n | language | لغة
+- die Muttersprache, -n | mother tongue, native language | اللغة الأم
+- die Minderheit, -en | minority | أقلية
+- anerkennen, erkennt an, hat anerkannt | to recognise (officially) | يعترف بـ
+- die Gebärdensprache, -n | sign language | لغة الإشارة
+- dolmetschen, dolmetscht, hat gedolmetscht | to interpret (speech) | يترجم شفويًا
+- übersetzen, übersetzt, hat übersetzt | to translate (writing) | يترجم (كتابةً)
+- zweisprachig | bilingual | ثنائي اللغة
+=== en
+titel: European Day of Languages and the languages of Germany
+seo: European Day of Languages: which languages Germany has
+meta: On 26 September Europe celebrates its languages. Meet Danish, Frisian, Sorbian, Romani, Low German and sign language, all at home in Germany.
+alt: Three interpreters with headsets sit in booths above a conference room with European flags
+---
+In parts of Lusatia, in the east of Germany, the street signs come in two languages, and the second one is not English. It is Sorbian, a Slavic language that has been spoken there for centuries. German is the main language of the country, but it has never been the only one.
+
+## Why 26 September?
+The European Day of Languages, {der Europäische Tag der Sprachen}, has been held every year on 26 September since 2001. The Council of Europe started it, together with the European Commission. The idea is to make Europe's many languages visible and to encourage people to learn them at any age. Schools, libraries and language institutes often join in.
+
+The Council of Europe, {der Europarat}, is not part of the EU. The two are easy to confuse, not least because they share a flag. The EU has a day of its own, [Europe Day in May](tag:05-09).
+
+## Languages with special protection
+Germany protects several languages under a European charter:
+
+| Language | Where it is at home |
+| {Dänisch} | the north of Schleswig-Holstein |
+| {Nordfriesisch} | the North Sea coast of Schleswig-Holstein, Heligoland |
+| {Saterfriesisch} | Saterland in Lower Saxony |
+| {Obersorbisch} | Upper Lusatia in Saxony |
+| {Niedersorbisch} | Lower Lusatia in Brandenburg |
+| {Romanes} | among German Sinti and Roma, across the country |
+| {Niederdeutsch} (Low German) | the north, as a regional language |
+
+The first six belong to four recognised national minorities: the Danes, the Frisians, the Sorbs, and the German Sinti and Roma. Low German is the language of a region, not of a minority. How it is related to standard German is explained in [the article on dialects](tag:02-25).
+
+## A language for the eyes
+{Die Deutsche Gebärdensprache}, DGS for short, has been recognised by law as a language in its own right since 2002. It has its own grammar and is not German spelled with the hands. Sign languages also differ from country to country.
+
+Then there are the languages that people brought with them, such as Turkish, Arabic, Russian or Polish. They have no protected status under the charter, yet you hear them every day in many towns.
+
+## Talk about your own languages
+- {Meine Muttersprache ist Arabisch.}
+- {Ich bin zweisprachig aufgewachsen.} I grew up bilingual.
+- {Zu Hause sprechen wir Englisch und Urdu.}
+- {Wie heißt das auf Türkisch?} What is that called in Turkish?
+
+For "in" a language you need {auf}: {auf Deutsch, auf Arabisch}. And two jobs have two verbs. {Übersetzen} is done in writing, {dolmetschen} is done aloud.
+
+> A small idea for the day: ask someone in your class for one word in their language that has no easy German translation. We have collected some [German candidates](tag:06-21).
+
+quiz: A woman hears a speech in German and says it aloud in Arabic at the same time. What is she doing?
+- [x] {Sie dolmetscht.}
+- [ ] {Sie buchstabiert.}
+- [ ] {Sie diktiert.}
+! {Dolmetschen} is spoken translation. {Buchstabieren} means to spell, and {diktieren} means to say something so that someone else writes it down.
+=== de
+titel: Tag der Sprachen: Welche Sprachen gibt es in Deutschland?
+seo: Europäischer Tag der Sprachen am 26. September
+meta: Dänisch, Friesisch, Sorbisch, Romanes, Niederdeutsch und Gebärdensprache: Diese Sprachen gehören zu Deutschland. Mit Sätzen über deine Sprachen.
+alt: Ein Mann und zwei Frauen mit Kopfhörern dolmetschen in Kabinen über einem Konferenzsaal mit europäischen Fahnen
+---
+In einigen Orten in der Lausitz stehen auf den Schildern zwei Sprachen: Deutsch und Sorbisch. Sorbisch ist eine slawische Sprache, die dort seit Jahrhunderten gesprochen wird. In Deutschland gab es nie nur eine Sprache.
+
+## Warum am 26. September?
+Seit 2001 findet jedes Jahr am 26. September der Europäische Tag der Sprachen statt. Der Europarat hat ihn zusammen mit der Europäischen Kommission ins Leben gerufen. Der Tag soll zeigen, wie viele Sprachen es in Europa gibt. Außerdem soll er Menschen Lust auf das Lernen machen.
+
+Der Europarat gehört nicht zur EU. Die EU feiert im Mai den [Europatag](tag:05-09).
+
+## Geschützte Sprachen
+
+| Sprache | Region |
+| Dänisch | im Norden von Schleswig-Holstein |
+| Nordfriesisch | Nordseeküste von Schleswig-Holstein, Helgoland |
+| Saterfriesisch | Saterland in Niedersachsen |
+| Obersorbisch | Oberlausitz in Sachsen |
+| Niedersorbisch | Niederlausitz in Brandenburg |
+| Romanes | bei deutschen Sinti und Roma im ganzen Land |
+| Niederdeutsch | im Norden, als Regionalsprache |
+
+In Deutschland sind vier nationale Minderheiten anerkannt: die Dänen, die Friesen, die Sorben sowie die deutschen Sinti und Roma. Niederdeutsch ist keine Minderheitensprache, sondern eine Regionalsprache. Mehr darüber liest du im Artikel über die [Dialekte](tag:02-25).
+
+## Eine Sprache für die Augen
+Die Deutsche Gebärdensprache (DGS) ist seit 2002 gesetzlich als eigene Sprache anerkannt. Sie hat eine eigene Grammatik. In anderen Ländern gibt es andere Gebärdensprachen.
+
+Viele Menschen in Deutschland sprechen zu Hause auch Türkisch, Arabisch, Russisch, Polnisch oder eine andere Sprache.
+
+## Über deine Sprachen sprechen
+- Meine Muttersprache ist Arabisch.
+- Ich bin zweisprachig aufgewachsen.
+- Wie heißt das auf Türkisch?
+
+Man sagt „auf Deutsch“ und „auf Arabisch“. Achte auch auf zwei Verben: Einen Text übersetzt man schriftlich. Wer dolmetscht, spricht.
+
+> Frag an diesem Tag jemanden nach einem schönen Wort in seiner Sprache. Deutsche Beispiele findest du bei den [Wörtern, die man schwer übersetzen kann](tag:06-21).
+
+quiz: Eine Frau hört eine Rede auf Deutsch und spricht sie gleichzeitig auf Arabisch. Was macht sie?
+- [x] Sie dolmetscht.
+- [ ] Sie buchstabiert.
+- [ ] Sie diktiert.
+! Beim Dolmetschen übersetzt man mündlich. Beim Buchstabieren nennt man einzelne Buchstaben. Beim Diktieren schreibt eine andere Person den Text auf.
+=== ar
+titel: اليوم الأوروبي للغات: ما اللغات التي تعيش في ألمانيا؟
+seo: اليوم الأوروبي للغات واللغات المحلية في ألمانيا
+meta: في 26 سبتمبر تحتفل أوروبا بلغاتها. تعرّف على الدنماركية والفريزية والصوربية ولغة الروما ولغة الإشارة، وكلها من لغات ألمانيا المعترف بها.
+alt: ثلاثة مترجمين فوريين بسماعات رأس في مقصورات فوق قاعة مؤتمرات فيها أعلام أوروبية
+---
+في بعض بلدات منطقة لاوزيتس شرق ألمانيا ترى لافتات الشوارع بلغتين، والثانية ليست الإنجليزية، بل الصوربية، وهي لغة سلافية يتحدث بها الصورب هناك منذ قرون. الألمانية لغة البلاد الأولى، لكنها لم تكن يومًا لغتها الوحيدة.
+
+## لماذا 26 سبتمبر؟
+منذ عام 2001 يُحتفل في هذا التاريخ من كل عام باليوم الأوروبي للغات {der Europäische Tag der Sprachen}. أطلقه مجلس أوروبا بالاشتراك مع المفوضية الأوروبية، ليُظهر تنوع لغات القارة ويشجع الناس على تعلمها في أي عمر.
+
+ومجلس أوروبا {der Europarat} ليس جزءًا من الاتحاد الأوروبي، وإن كان العلم واحدًا. أما الاتحاد فله يوم آخر هو [يوم أوروبا في مايو](tag:05-09).
+
+## لغات تتمتع بالحماية
+تحمي ألمانيا عدة لغات بموجب ميثاق أوروبي:
+
+| اللغة | موطنها |
+| {Dänisch} الدنماركية | شمال ولاية شليسفيغ هولشتاين |
+| {Nordfriesisch} الفريزية الشمالية | ساحل بحر الشمال في الولاية نفسها وجزيرة هيلغولاند |
+| {Saterfriesisch} فريزية زاترلاند | منطقة زاترلاند في ساكسونيا السفلى |
+| {Obersorbisch} الصوربية العليا | لاوزيتس العليا في ساكسونيا |
+| {Niedersorbisch} الصوربية السفلى | لاوزيتس السفلى في براندنبورغ |
+| {Romanes} لغة السنتي والروما | في أنحاء البلاد |
+| {Niederdeutsch} الألمانية السفلى | الشمال، بصفتها لغة إقليمية |
+
+اللغات الست الأولى تخص أربع أقليات قومية معترف بها: الدنماركيون، والفريزيون، والصورب، والسنتي والروما الألمان. أما الألمانية السفلى فلغة إقليم لا لغة أقلية، وتقرأ عن علاقتها بالفصحى الألمانية في مقال [اللهجات الألمانية](tag:02-25).
+
+## لغة تُرى ولا تُسمع
+لغة الإشارة الألمانية {die Deutsche Gebärdensprache} معترف بها قانونًا لغةً مستقلة منذ عام 2002. ولها قواعدها الخاصة، وليست تهجئة للألمانية باليدين. كما تختلف لغات الإشارة من بلد إلى آخر.
+
+وهناك لغات حملها الناس معهم، كالعربية والتركية والروسية والبولندية. ليست مشمولة بالميثاق، لكنك تسمعها كل يوم في مدن كثيرة.
+
+## تحدث عن لغاتك
+- {Meine Muttersprache ist Arabisch.} لغتي الأم هي العربية.
+- {Ich bin zweisprachig aufgewachsen.} نشأت على لغتين.
+- {Wie heißt das auf Deutsch?} ما اسم هذا بالألمانية؟
+
+حرف الباء في «بالألمانية» يقابله {auf}: {auf Deutsch, auf Arabisch}. ولكلمة «يترجم» فعلان: {übersetzen} للترجمة المكتوبة، و{dolmetschen} للترجمة الشفوية.
+
+> فكرة لهذا اليوم: اختر كلمة عربية يصعب نقلها، واشرحها بجملة ألمانية بسيطة. وستجد في المقابل [كلمات ألمانية عصية على الترجمة](tag:06-21).
+
+quiz: تسمع امرأة خطابًا بالألمانية وتنطقه بالعربية في الوقت نفسه. ماذا تفعل؟
+- [x] {Sie dolmetscht.}
+- [ ] {Sie buchstabiert.}
+- [ ] {Sie diktiert.}
+! {Dolmetschen} هي الترجمة الشفوية. أما {buchstabieren} فمعناه أن تتهجى الكلمة حرفًا حرفًا، و{diktieren} أن تملي نصًا على من يكتبه.

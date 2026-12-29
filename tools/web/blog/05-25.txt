@@ -1,0 +1,152 @@
+tag: 05-25
+stufe: B1
+slug_de: b1-plateau-ueberwinden
+links: b1, b2, courses, listening
+siehe: 02-10, 03-30, 05-20
+vokabeln:
+- der Fortschritt, -e | progress | تقدم
+- die Gewohnheit, -en | habit | عادة
+- der Ausdruck, ¨-e | expression | تعبير
+- sich trauen, traut sich, hat sich getraut | to dare | يجرؤ
+- aufnehmen, nimmt auf, hat aufgenommen | to record | يسجّل
+- vermeiden, vermeidet, hat vermieden | to avoid | يتجنب
+- genau | exact, precise | دقيق
+=== en
+titel: How to get past the B1 plateau in German
+seo: B1 plateau in German: how to move on to B2
+meta: You get by in German but stop improving? Find out what you avoid, replace overused words and follow a four-week plan with one focus per week.
+alt: A woman with a briefcase climbs a yellow staircase
+---
+At A1 you could hear yourself improve every week. At B1 you order, phone, explain and joke, and still have the feeling that nothing moves. Usually something does. The steps are simply harder to see, because one new word changes less when you already know two thousand.
+
+## Why it feels like standing still
+At B1 your German works, and that is the difficulty. People understand you, so there is little pressure to say things better. You have found safe sentences and you live in them. {Das ist gut. Ich mache das. Es gibt ein Problem.}
+
+So the first question is not "What do I not know?" but "What do I avoid?" Record yourself for two minutes about your last weekend. Then listen and make a list:
+
+- Which words come again and again?
+- Where did you change your plan in the middle of a sentence?
+- Which structure is missing altogether, perhaps {obwohl}, the passive or relative clauses?
+
+## Trade in your favourite words
+Pick three words you use too often and collect more precise ones.
+
+| Instead of | Try | Example |
+| {gut} | {hilfreich, überzeugend} | {Der Hinweis war hilfreich.} |
+| {machen} | {treffen, führen, stellen} | {Wir müssen eine Entscheidung treffen.} |
+| {sagen} | {behaupten, erwähnen, zugeben} | {Er hat zugegeben, dass er müde war.} |
+
+Learn the verb together with its noun: {ein Gespräch führen, eine Frage stellen}. Nouns and verbs that belong together make your German sound more natural than rare words do.
+
+## Move one step beyond comfortable
+Material that you understand completely keeps you where you are. Material that you do not understand at all does the same. Look for texts and recordings where you follow the main line but miss details. Then work with a short piece properly: listen, note the gaps, check them and listen again. For real conversations, our [tactics for native speakers](tag:02-10) help.
+
+## A plan for four weeks
+1. **Week 1:** record two minutes and choose one gap.
+2. **Week 2:** use that structure in five sentences a day, about your own life.
+3. **Week 3:** use it in conversation or in messages, even if it feels slow.
+4. **Week 4:** record the same topic again and compare.
+
+Then choose the next gap. One per month is more useful than ten on a list.
+
+> Keep the first recording. Your memory will tell you that you have always spoken like this. The recording knows better.
+
+You do not have to feel finished with B1 before you open a B2 text. Try one, and notice where it gets difficult. If your sentences are correct but short, start with [connectors such as deshalb and trotzdem](tag:05-20). What the next level contains is listed on the [B2 page](page:b2).
+
+quiz: Which verb goes with {eine Entscheidung}?
+- [ ] {stellen}
+- [x] {treffen}
+- [ ] {führen}
+! German says {eine Entscheidung treffen}. You use {stellen} with {eine Frage} and {führen} with {ein Gespräch}.
+=== de
+titel: Stillstand auf B1? So geht es wieder weiter
+seo: B1-Plateau überwinden: vier Wochen, ein Ziel
+meta: Du kommst mit deinem Deutsch zurecht, aber wirst nicht besser? Finde deine Lücke, tausche einfache Wörter aus und übe mit einem Vier-Wochen-Plan.
+alt: Eine Frau mit einer Aktentasche steigt eine gelbe Treppe hinauf
+---
+Du kannst telefonieren, einkaufen und von deinem Wochenende erzählen. Alle verstehen dich. Trotzdem hast du das Gefühl, dass dein Deutsch seit Monaten gleich bleibt. Dieses Gefühl kennen viele auf B1.
+
+## Warum es sich so anfühlt
+Am Anfang war jedes neue Wort ein großer Schritt. Jetzt kennst du schon viele Wörter, und ein einzelnes verändert weniger. Außerdem hast du sichere Sätze gefunden, die immer funktionieren. Deshalb probierst du seltener etwas Neues aus.
+
+Frag dich also: Was vermeide ich? Nimm dich zwei Minuten lang auf und erzähl von deinem letzten Wochenende. Hör dir die Aufnahme danach an:
+
+- Welche Wörter benutzt du sehr oft?
+- Welche Strukturen fehlen, zum Beispiel „obwohl“, das Passiv oder Relativsätze?
+
+## Wörter austauschen
+Wähl drei Wörter, die du zu oft benutzt, und such genauere.
+
+| Statt | Besser | Beispiel |
+| gut | hilfreich, überzeugend | Der Hinweis war hilfreich. |
+| machen | treffen, führen, stellen | Wir müssen eine Entscheidung treffen. |
+| sagen | behaupten, erwähnen, zugeben | Er hat zugegeben, dass er müde war. |
+
+Lern das Verb immer zusammen mit dem Nomen: ein Gespräch führen, eine Frage stellen.
+
+## Ein bisschen schwerer
+Wähl Texte, bei denen du das Thema verstehst, aber nicht jedes Detail. Arbeite lieber genau mit einem kurzen Stück als schnell mit einem langen.
+
+## Ein Plan für vier Wochen
+1. Nimm dich auf und wähl eine Lücke.
+2. Schreib jeden Tag fünf Sätze mit dieser Struktur.
+3. Benutz sie im Gespräch oder in Nachrichten, auch wenn es langsam geht.
+4. Sprich noch einmal über dasselbe Thema und vergleich die Aufnahmen.
+
+Danach kommt die nächste Lücke.
+
+> Lösch die erste Aufnahme nicht. Nach vier Wochen hörst du daran, was sich verändert hat.
+
+Sind deine Sätze richtig, aber sehr kurz? Dann üb zuerst Wörter wie [deshalb und trotzdem](tag:05-20). Fehlt dir der Mut beim Sprechen, hilft dir der Text über [mehr Sicherheit](tag:03-30).
+
+quiz: Welches Verb passt zu „eine Entscheidung“?
+- [ ] stellen
+- [x] treffen
+- [ ] führen
+! Es heißt: eine Entscheidung treffen. Man stellt eine Frage, und man führt ein Gespräch.
+=== ar
+titel: توقّف تقدمك عند B1؟ هكذا تتحرك من جديد
+seo: تجاوز مستوى B1 في الألمانية: خطة أربعة أسابيع
+meta: يفهمك الجميع لكنك لم تعد تتحسن؟ اكتشف ما تتجنبه في كلامك، واستبدل الكلمات المكررة بأدق منها، واتبع خطة من أربعة أسابيع نحو مستوى B2.
+alt: امرأة تحمل حقيبة أوراق وتصعد سلّمًا أصفر
+---
+تتكلم في الهاتف وتشرح مشكلتك وتمزح أحيانًا، والناس يفهمونك. ومع ذلك تشعر منذ شهور بأن لغتك واقفة في مكانها. يعرف هذا الشعور كثير من المتعلمين في مستوى {B1}، وله تفسير بسيط.
+
+## لماذا تشعر بأنك لا تتقدم؟
+في البداية كانت كل كلمة جديدة تفتح لك بابًا. أما الآن فأنت تعرف كلمات كثيرة، فلا يظهر أثر الكلمة الواحدة. ثم إنك وجدت جملًا آمنة تكفيك كل يوم: {Das ist gut. Ich mache das. Es gibt ein Problem.} وما دام الجميع يفهمك، فلا شيء يدفعك إلى قول الأمر بدقة أكبر.
+
+السؤال المفيد إذن هو: ماذا أتجنب؟ سجّل نفسك دقيقتين وأنت تحكي عن عطلة نهاية الأسبوع، ثم استمع وسجّل ملاحظاتك:
+
+- ما الكلمات التي تتكرر؟
+- أين غيّرت الجملة في منتصفها هربًا من صيغة صعبة؟
+- ما التركيب الغائب تمامًا، مثل {obwohl} أو المبني للمجهول أو جملة الصلة؟
+
+## استبدل كلماتك المفضلة
+
+| بدلًا من | جرّب | مثال |
+| {gut} | {hilfreich, überzeugend} | {Der Hinweis war hilfreich.} |
+| {machen} | {treffen, führen, stellen} | {Wir müssen eine Entscheidung treffen.} |
+| {sagen} | {behaupten, erwähnen, zugeben} | {Er hat zugegeben, dass er müde war.} |
+
+احفظ الفعل مع اسمه. نحن نقول «اتخذ قرارًا» و«أجرى حديثًا» و«طرح سؤالًا»، ولا نقول «عمل قرارًا». وللألمانية أزواجها أيضًا: {eine Entscheidung treffen, ein Gespräch führen, eine Frage stellen}.
+
+## اختر ما هو أصعب قليلًا
+النص الذي تفهمه كله لا يضيف إليك الكثير، والنص الذي لا تفهم منه شيئًا كذلك. ابحث عمّا تفهم فكرته وتفوتك بعض تفاصيله. ثم خذ منه مقطعًا قصيرًا: استمع، وحدد ما فاتك، وتحقق منه، واستمع مرة أخرى. ولأحاديث الناس السريعة اقرأ [كيف تفهم المتحدثين الأصليين](tag:02-10).
+
+## خطة لأربعة أسابيع
+1. **الأسبوع الأول:** سجّل دقيقتين واختر ثغرة واحدة.
+2. **الأسبوع الثاني:** اكتب كل يوم خمس جمل عن حياتك بهذا التركيب.
+3. **الأسبوع الثالث:** استعمله في الحديث والرسائل ولو كنت بطيئًا.
+4. **الأسبوع الرابع:** سجّل الموضوع نفسه وقارن بين التسجيلين.
+
+ثم انتقل إلى الثغرة التالية. ثغرة واحدة في الشهر أنفع من قائمة بعشر.
+
+> لا تحذف التسجيل الأول. ستظن بعد شهر أنك كنت تتكلم هكذا دائمًا، والتسجيل يريك الفرق.
+
+لا تنتظر حتى تشعر بأنك أتقنت {B1} كله. افتح نصًا من {B2} ولاحظ أين تتعثر. وإذا كانت جملك صحيحة لكنها قصيرة، فابدأ [بأدوات الربط مثل deshalb وtrotzdem](tag:05-20). وتجد محتوى المستوى التالي في صفحة [B2](page:b2).
+
+quiz: أي فعل يناسب {eine Entscheidung}؟
+- [ ] {stellen}
+- [x] {treffen}
+- [ ] {führen}
+! نقول {eine Entscheidung treffen} أي يتخذ قرارًا. أما {stellen} فمع {eine Frage}، و{führen} مع {ein Gespräch}.

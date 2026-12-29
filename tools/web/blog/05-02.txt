@@ -1,0 +1,147 @@
+tag: 05-02
+stufe: A2
+slug_de: erste-woche-im-neuen-job-saetze
+links: work, a2, speaking, vocabulary
+siehe: 03-09, 02-23, 01-18
+vokabeln:
+- die Einarbeitung (Sg.) | induction, initial training | فترة التدريب على العمل الجديد
+- der Ansprechpartner, - / die Ansprechpartnerin, -nen | contact person | الشخص المسؤول الذي ترجع إليه
+- anfangen, fängt an, hat angefangen | to start | يبدأ
+- zeigen, zeigt, hat gezeigt | to show | يُري
+- die Pause, -n | break | استراحة
+- zuständig (für + Akk.) | responsible (for) | مختص بـ، مسؤول عن
+- sich etwas aufschreiben, schreibt auf, hat aufgeschrieben | to write something down | يدوّن شيئًا
+=== en
+titel: German phrases for your first week at work
+seo: First week at work in German: useful phrases
+meta: From the first hello to the first Friday: German phrases for introducing yourself, asking for help, lunch with colleagues and leaving at the end of the day.
+alt: A woman shows a new colleague with a rucksack around a bright office
+---
+On your first morning you will probably say the same three sentences ten times. That is good news: prepare them well and half of the day is already covered.
+
+## Monday: saying who you are
+- {Guten Morgen, ich bin Samir Nasser. Ich fange heute hier an.} Good morning, I'm Samir Nasser. I'm starting here today.
+- {Ich bin der neue Kollege im Lager.} / {Ich bin die neue Kollegin in der Buchhaltung.} I'm the new colleague in the warehouse / in accounting.
+- {Freut mich! Wie war noch mal Ihr Name?} Pleased to meet you! What was your name again?
+
+The words {noch mal} make the question friendly: you did hear the name, there were just too many of them. If a colleague answers {Wir duzen uns hier alle}, everybody uses the informal {du}. How that choice works is explained in [Du or Sie](tag:02-23).
+
+## Tuesday: asking without feeling silly
+New people ask questions. Good questions name the exact thing you need.
+
+| You need … | You say … |
+| a person | {Wer ist dafür zuständig?} |
+| a place | {Wo finde ich die Schutzkleidung?} |
+| a demonstration | {Können Sie mir das bitte einmal zeigen?} |
+| time | {Einen Moment bitte, ich schreibe mir das auf.} |
+| certainty | {Habe ich das richtig verstanden: zuerst scannen, dann einpacken?} |
+
+The last one is the most useful. You repeat the task in your own words, and mistakes come to light before they happen.
+
+## Wednesday: the lunch break
+Around midday you may hear {Mahlzeit!} in the corridor. Literally it means "meal", but at many workplaces it is simply a greeting at lunchtime. You answer {Mahlzeit!} It is not used everywhere, so listen first.
+
+- {Wo macht ihr normalerweise Pause?} Where do you usually have your break?
+- {Kann ich mich zu euch setzen?} Can I join you?
+- {Ich komme gleich nach.} I'll join you in a minute.
+
+## Friday: leaving well
+Before you go, ask {Kann ich noch etwas tun?} If the answer is {Nein, mach Feierabend!}, you are free to leave. {Schönes Wochenende!} is answered with {Danke, gleichfalls!}
+
+A short sentence at the end of the week helps both sides: {Vielen Dank für die Hilfe in der ersten Woche.}
+
+> Draw a small plan of the room or team and write the names on it. {Guten Morgen, Frau Lehmann} on day two makes a better impression than perfect grammar.
+
+Words for desks, e-mails and meetings are in our [office vocabulary](tag:03-09), and more language for jobs is on the page [German for work](page:work).
+
+quiz: It is twelve o'clock. A colleague passes you in the corridor and says: {Mahlzeit!} What do you answer?
+- [ ] {Gute Besserung!}
+- [x] {Mahlzeit!}
+- [ ] {Auf Wiederhören!}
+! {Mahlzeit!} is a lunchtime greeting, and you simply return it. {Gute Besserung!} is for someone who is ill, and {Auf Wiederhören!} ends a phone call.
+=== de
+titel: Die erste Woche im neuen Job: Sätze, die helfen
+seo: Erster Arbeitstag auf Deutsch: nützliche Sätze
+meta: Sich vorstellen, Fragen stellen, Pause machen, Feierabend: einfache deutsche Sätze für deine erste Woche in einem neuen Job.
+alt: Eine Frau zeigt einem neuen Kollegen mit Rucksack das Büro
+---
+Am ersten Tag lernst du viele neue Leute kennen. Du sagst dann oft die gleichen Sätze. Übe sie vorher zu Hause.
+
+## Montag: Wer bist du?
+- Guten Morgen, ich bin Samir Nasser. Ich fange heute hier an.
+- Ich bin die neue Kollegin in der Buchhaltung.
+- Freut mich! Wie war noch mal Ihr Name?
+
+Du hast einen Namen vergessen? Das ist normal. Mit „noch mal“ klingt die Frage freundlich. Vielleicht sagt jemand: „Wir duzen uns hier alle.“ Dann sagst du „du“. Mehr dazu liest du in [Du oder Sie?](tag:02-23).
+
+## Dienstag: Fragen stellen
+- Wer ist dafür zuständig?
+- Wo finde ich die Schutzkleidung?
+- Können Sie mir das bitte einmal zeigen?
+- Einen Moment bitte, ich schreibe mir das auf.
+- Habe ich das richtig verstanden: zuerst scannen, dann einpacken?
+
+Die letzte Frage ist besonders gut. Du wiederholst die Aufgabe mit deinen Worten. So merkst du Fehler früh.
+
+## Mittwoch: Mittagspause
+In manchen Firmen hörst du mittags „Mahlzeit!“. Das ist dort ein Gruß. Du antwortest auch: „Mahlzeit!“ Möchtest du mit den anderen essen? Dann frag:
+
+- Wo macht ihr normalerweise Pause?
+- Kann ich mich zu euch setzen?
+
+## Freitag: Bis Montag!
+Frag am Ende: „Kann ich noch etwas tun?“ Vielleicht hörst du: „Nein, mach Feierabend!“ Dann kannst du gehen. Auf „Schönes Wochenende!“ antwortest du: „Danke, gleichfalls!“
+
+> Schreib die Namen von deinen Kollegen auf einen kleinen Plan. Am zweiten Tag kannst du dann sagen: „Guten Morgen, Frau Lehmann!“
+
+Weitere Wörter findest du im Text über [Wörter im Büro](tag:03-09).
+
+quiz: Es ist zwölf Uhr. Ein Kollege sagt im Flur: „Mahlzeit!“ Was antwortest du?
+- [ ] Gute Besserung!
+- [x] Mahlzeit!
+- [ ] Auf Wiederhören!
+! „Mahlzeit!“ ist mittags ein Gruß. „Gute Besserung!“ sagst du zu einem kranken Menschen, „Auf Wiederhören!“ am Telefon.
+=== ar
+titel: أسبوعك الأول في العمل: جمل ألمانية تحتاج إليها
+seo: جمل ألمانية لأول أسبوع في العمل الجديد
+meta: كيف تعرّف بنفسك في العمل بالألمانية، وتطلب المساعدة، وتجلس مع الزملاء في الاستراحة، وماذا ترد حين يقول لك أحدهم Mahlzeit؟
+alt: امرأة تعرّف زميلًا جديدًا يحمل حقيبة ظهر على المكتب
+---
+في صباحك الأول ستكرر الجمل الثلاث نفسها مرات عديدة أمام وجوه مختلفة. حضّرها جيدًا في البيت، وستقطع نصف الطريق.
+
+## الاثنين: من أنت؟
+- {Guten Morgen, ich bin Samir Nasser. Ich fange heute hier an.} صباح الخير، أنا سمير ناصر، وأبدأ العمل هنا اليوم.
+- {Ich bin die neue Kollegin in der Buchhaltung.} أنا الزميلة الجديدة في قسم المحاسبة. ويقول الرجل: {Ich bin der neue Kollege.}
+- {Freut mich! Wie war noch mal Ihr Name?} تشرفنا! ما اسمك مرة أخرى؟
+
+عبارة {noch mal} تجعل السؤال لطيفًا، ولا أحد يستغرب نسيان الأسماء في اليوم الأول. وإذا سمعت {Wir duzen uns hier alle} فالجميع هنا يتخاطبون بصيغة {du}. وللمزيد اقرأ [متى نقول du ومتى نقول Sie](tag:02-23).
+
+## الثلاثاء: اسأل بلا حرج
+
+| تحتاج إلى | تقول |
+| شخص مختص | {Wer ist dafür zuständig?} |
+| مكان شيء | {Wo finde ich die Schutzkleidung?} |
+| شرح عملي | {Können Sie mir das bitte einmal zeigen?} |
+| بعض الوقت | {Einen Moment bitte, ich schreibe mir das auf.} |
+| التأكد | {Habe ich das richtig verstanden: zuerst scannen, dann einpacken?} |
+
+السؤال الأخير أنفعها، فأنت تعيد المهمة بكلماتك، فيظهر سوء الفهم قبل أن يقع الخطأ.
+
+## الأربعاء: استراحة الغداء
+قد تسمع عند الظهر كلمة {Mahlzeit!} في الممر. معناها الحرفي «وجبة»، لكنها في أماكن عمل كثيرة مجرد تحية وقت الغداء، وترد عليها بالكلمة نفسها، كما ترد السلام بمثله. وهي ليست مستخدمة في كل مكان، فاستمع أولًا.
+
+- {Wo macht ihr normalerweise Pause?} أين تقضون الاستراحة عادةً؟
+- {Kann ich mich zu euch setzen?} هل يمكنني الجلوس معكم؟
+
+## الجمعة: إلى اللقاء يوم الاثنين
+اسأل قبل المغادرة: {Kann ich noch etwas tun?} أي: هل بقي شيء أفعله؟ فإن سمعت {Nein, mach Feierabend!} فقد انتهى يوم عملك. وترد على {Schönes Wochenende!} بقولك {Danke, gleichfalls!}، أي شكرًا ولك أيضًا.
+
+> ارسم مخططًا صغيرًا للمكان واكتب عليه أسماء الزملاء. أن تقول في اليوم الثاني {Guten Morgen, Frau Lehmann} يترك أثرًا أطيب من القواعد المتقنة.
+
+تجد كلمات المكتب والبريد والاجتماعات في مقال [مفردات المكتب](tag:03-09)، والمزيد في صفحة [الألمانية للعمل](page:work).
+
+quiz: الساعة الثانية عشرة ظهرًا، ومرّ بك زميل وقال: {Mahlzeit!} بماذا ترد؟
+- [ ] {Gute Besserung!}
+- [x] {Mahlzeit!}
+- [ ] {Auf Wiederhören!}
+! {Mahlzeit!} تحية وقت الغداء، وترد عليها بمثلها. أما {Gute Besserung!} فتقال للمريض، و{Auf Wiederhören!} في نهاية المكالمة الهاتفية.

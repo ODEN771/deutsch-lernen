@@ -1,0 +1,147 @@
+tag: 08-11
+stufe: B1
+slug_de: volksfeste-in-deutschland
+links: vocabulary, b1, listening
+siehe: 07-19, 09-17, 05-22
+vokabeln:
+- das Volksfest, -e | funfair, public festival | مهرجان شعبي
+- die Kirmes, -sen | funfair (western Germany) | مدينة ملاهٍ متنقلة (في غرب ألمانيا)
+- das Karussell, -s | merry-go-round | دوّامة الخيل
+- das Riesenrad, ¨-er | big wheel | العجلة الدوّارة
+- die Bude, -n | stall | كشك
+- der Schausteller, - | showman, fairground operator | صاحب لعبة أو كشك في الملاهي
+- gebrannte Mandeln (Pl.) | sugar-roasted almonds | لوز محمّص بالسكر
+=== en
+titel: Volksfeste: German funfairs beyond Oktoberfest
+seo: German Volksfeste beyond Oktoberfest: a guide
+meta: Cannstatter Volksfest, Bremer Freimarkt, Cranger Kirmes: when they take place, why the same event has so many names and what to say at the fair.
+alt: Two friends with shopping bags walk through a town fair with a carousel and a stall of gingerbread hearts
+---
+{Kirmes}, {Kerb}, {Dult}, {Rummel}, {Jahrmarkt}: if you see one of these words on a poster, expect rides, stalls and the smell of roasted almonds. Munich has the famous festival. Many other places have their own, often with a longer history.
+
+## One event, many names
+{Das Volksfest} is the general word, and it is understood everywhere. The local names tell you roughly where you are:
+
+| Name | Where you often hear it |
+| {die Kirmes} | Rhineland, Ruhr area |
+| {die Kerb, die Kerwe} | Hesse, Palatinate |
+| {die Dult} | parts of Bavaria |
+| {der Rummel} | Berlin and the east |
+
+{Kirmes} comes from {Kirchmesse}. Originally, people celebrated the anniversary of their church, and traders came along.
+
+## Three big ones
+**Cannstatter Volksfest, Stuttgart.** King Wilhelm I and Queen Katharina of Württemberg founded it in 1818 after years of hunger, as a festival of farming. It lasts 17 days and begins in late September. Locals often say {der Wasen}, after the ground where it stands.
+
+**Bremer Freimarkt.** According to the city, the first one was held in 1035. It lasts 17 days and begins in mid-October. In Bremen you may hear {Ischa Freimaak!}, dialect for "It's Freimarkt, after all".
+
+**Cranger Kirmes, Herne.** This fair in the Ruhr area grew out of a horse market. It starts in early August and lasts eleven days. The organisers speak of around four million visits a year, but such figures are estimates: nobody buys a ticket at the gate.
+
+## What to say between the stalls
+Entry to the ground is usually free, and you pay at each ride.
+
+- {Zwei Karten für das Riesenrad, bitte.}
+- {Ab wie viel Jahren darf man mitfahren?} From what age can you ride?
+- {Einmal gebrannte Mandeln, bitte. Die kleine Tüte.}
+- {Ich warte lieber hier unten.} I would rather wait down here.
+
+For rides, German uses {fahren} without an article: {Karussell fahren, Achterbahn fahren, Riesenrad fahren}.
+
+> Look for the {Familientag}. On that day many rides and stalls are cheaper. The date is on the fair's website.
+
+## Small fairs count too
+You do not need a trip to Stuttgart. Many towns and villages have a weekend with one carousel, a tent and a raffle, {die Tombola}. There it is easier to start a conversation than in a crowd of thousands. Two relatives of the fair have articles of their own: the [Schützenfest](tag:07-19) with its marksmen and [Oktoberfest](tag:09-17) in Munich.
+
+quiz: You read on a sign: {Mittwoch ist Familientag: Alle Fahrten zum halben Preis!} What does it mean?
+- [ ] On Wednesday only families may enter.
+- [x] On Wednesday the rides cost half as much.
+- [ ] On Wednesday the rides close at midday.
+! {Zum halben Preis} means "at half price". {Die Fahrt} is one turn on a ride here, although the word also means a journey.
+=== de
+titel: Volksfeste: Es gibt nicht nur das Oktoberfest
+seo: Volksfeste in Deutschland: Wasen, Freimarkt, Kirmes
+meta: Kirmes, Kerb, Dult oder Rummel? Lerne drei große Volksfeste in Stuttgart, Bremen und Herne kennen und die Sätze, die du dort brauchst.
+alt: Zwei Freundinnen mit Einkaufstaschen auf einem Stadtfest mit Karussell und Lebkuchenherzen
+---
+Es riecht nach gebrannten Mandeln, Musik kommt aus allen Richtungen, und über den Buden dreht sich ein Riesenrad. So sieht ein Volksfest aus. Das bekannteste findet in München statt, aber viele andere Städte haben ihr eigenes.
+
+## Ein Fest, viele Namen
+„Volksfest“ versteht man überall. Daneben gibt es regionale Wörter:
+
+| Name | Hier hört man ihn oft |
+| die Kirmes | Rheinland, Ruhrgebiet |
+| die Kerb, die Kerwe | Hessen, Pfalz |
+| die Dult | Teile von Bayern |
+| der Rummel | Berlin und Ostdeutschland |
+
+Das Wort „Kirmes“ kommt von „Kirchmesse“. Früher feierte man den Jahrestag der Kirche, und Händler kamen dazu.
+
+## Drei große Feste
+**Cannstatter Volksfest in Stuttgart:** König Wilhelm I. und Königin Katharina von Württemberg gründeten es 1818 nach einer Hungerzeit. Es beginnt Ende September und dauert 17 Tage. Viele sagen einfach „der Wasen“.
+
+**Bremer Freimarkt:** Nach Angaben der Stadt fand er 1035 zum ersten Mal statt. Er beginnt Mitte Oktober und dauert 17 Tage.
+
+**Cranger Kirmes in Herne:** Sie ist aus einem Pferdemarkt entstanden. Sie beginnt Anfang August und dauert elf Tage. Die Veranstalter sprechen von rund vier Millionen Besuchen im Jahr. Solche Zahlen sind aber Schätzungen, denn am Eingang kauft niemand eine Karte.
+
+## Sätze für den Besuch
+- Zwei Karten für das Riesenrad, bitte.
+- Ab wie viel Jahren darf man mitfahren?
+- Einmal gebrannte Mandeln, bitte. Die kleine Tüte.
+- Ich warte lieber hier unten.
+
+Man sagt ohne Artikel: Karussell fahren, Achterbahn fahren, Riesenrad fahren.
+
+> Achte auf den Familientag. Dann sind viele Fahrten billiger.
+
+Auch kleine Orte feiern, oft nur ein Wochenende lang. Dort kommst du leichter ins Gespräch. Mehr über verwandte Feste liest du in den Texten über das [Schützenfest](tag:07-19) und das [Oktoberfest](tag:09-17).
+
+quiz: Auf einem Schild steht: „Mittwoch ist Familientag: Alle Fahrten zum halben Preis!“ Was bedeutet das?
+- [ ] Am Mittwoch dürfen nur Familien auf den Platz.
+- [x] Am Mittwoch kosten die Fahrten nur die Hälfte.
+- [ ] Am Mittwoch schließen die Karussells schon mittags.
+! „Zum halben Preis“ heißt: Man bezahlt nur 50 Prozent. „Die Fahrt“ ist hier eine Runde mit dem Karussell oder dem Riesenrad.
+=== ar
+titel: مهرجانات ألمانيا الشعبية: أكثر من مهرجان أكتوبر
+seo: المهرجانات الشعبية في ألمانيا غير أكتوبرفست
+meta: من شتوتغارت إلى بريمن وهيرنه: ثلاثة مهرجانات شعبية كبيرة في ألمانيا، ومواعيدها، وأسماؤها المختلفة بين المناطق، وجمل تحتاج إليها هناك.
+alt: صديقتان تحملان أكياس تسوّق في مهرجان مدينة فيه دوّامة خيل وكشك لقلوب الكعك
+---
+إذا رأيت على ملصق كلمة {Kirmes} أو {Kerb} أو {Rummel} فتوقّع عجلة دوّارة وأكشاكًا ورائحة لوز محمّص بالسكر. مهرجان ميونخ أشهرها عالميًا، لكن مدنًا كثيرة لها مهرجانها الخاص، وبعضها أقدم منه بكثير.
+
+## احتفال واحد وأسماء كثيرة
+الكلمة العامة هي {das Volksfest}، وهي مركّبة من {Volk} (شعب) و{Fest} (عيد أو احتفال). أما الأسماء المحلية فتدلّك على المنطقة:
+
+| الاسم | أين تسمعه غالبًا؟ |
+| {die Kirmes} | منطقة الراين والرور |
+| {die Kerb, die Kerwe} | هسن وبفالتس |
+| {die Dult} | أجزاء من بافاريا |
+| {der Rummel} | برلين وشرق ألمانيا |
+
+وأصل {Kirmes} هو {Kirchmesse}: كان الناس يحتفلون بذكرى تدشين كنيستهم، فيأتي التجار ويقيمون سوقًا.
+
+## ثلاثة مهرجانات كبيرة
+**{Cannstatter Volksfest} في شتوتغارت:** أسسه ملك فورتمبيرغ فيلهلم الأول والملكة كاتارينا عام 1818 بعد سنوات من الجوع، وكان في الأصل احتفالًا زراعيًا. يبدأ في أواخر سبتمبر ويستمر 17 يومًا، ويسمّيه أهل المدينة {der Wasen}.
+
+**{Bremer Freimarkt} في بريمن:** تقول المدينة إن أول دورة له كانت عام 1035. يبدأ في منتصف أكتوبر ويستمر 17 يومًا.
+
+**{Cranger Kirmes} في هيرنه:** نشأ من سوق للخيل في منطقة الرور. يبدأ في أوائل أغسطس ويستمر أحد عشر يومًا. ويتحدث المنظمون عن نحو أربعة ملايين زيارة في السنة، لكنه رقم تقديري، فلا تذاكر عند المدخل.
+
+## جمل بين الأكشاك
+الدخول إلى الساحة مجاني في العادة، وتدفع عند كل لعبة:
+
+- {Zwei Karten für das Riesenrad, bitte.} تذكرتان للعجلة الدوّارة من فضلك.
+- {Ab wie viel Jahren darf man mitfahren?} من أي عمر يُسمح بالركوب؟
+- {Einmal gebrannte Mandeln, bitte. Die kleine Tüte.} لوز محمّص من فضلك، الكيس الصغير.
+- {Ich warte lieber hier unten.} أفضّل أن أنتظر هنا في الأسفل.
+
+في العربية «نركب» اللعبة، أما الألمانية فتستعمل {fahren} من دون أداة: {Karussell fahren, Riesenrad fahren}.
+
+> ابحث عن يوم العائلة {Familientag}، ففيه تنخفض أسعار كثير من الألعاب.
+
+ولا تنسَ المهرجانات الصغيرة في البلدات والقرى، فالحديث مع الناس هناك أسهل منه وسط الآلاف. ويمكنك أن تقرأ أيضًا عن [مهرجان الرماة Schützenfest](tag:07-19) وعن [مهرجان أكتوبر في ميونخ](tag:09-17).
+
+quiz: قرأت على لافتة: {Mittwoch ist Familientag: Alle Fahrten zum halben Preis!} ما المعنى؟
+- [ ] لا يدخل الساحة يوم الأربعاء إلا العائلات.
+- [x] تكلّف الألعاب يوم الأربعاء نصف السعر.
+- [ ] تتوقف الألعاب يوم الأربعاء عند الظهر.
+! {Zum halben Preis} تعني «بنصف السعر». و{die Fahrt} هنا جولة واحدة في اللعبة، مع أن الكلمة تعني أيضًا رحلة أو سفرة.

@@ -1,0 +1,164 @@
+tag: 03-04
+stufe: A2
+slug_de: auf-deutsch-denken-lernen
+links: speaking, a2, exercises
+siehe: 01-15, 01-03, 03-30
+vokabeln:
+- denken, denkt, hat gedacht | to think | يفكّر
+- übersetzen, übersetzt, hat übersetzt | to translate | يترجم
+- der Gedanke, -n | thought | الفكرة
+- umschreiben, umschreibt, hat umschrieben | to paraphrase | يعبّر بكلمات أخرى
+- fehlen, fehlt, hat gefehlt | to be missing | ينقص
+- der Ausdruck, ¨-e | expression | التعبير
+- die Muttersprache, -n | native language | اللغة الأم
+=== en
+titel: How to start thinking in German
+seo: How to think in German: five small steps
+meta: Stop translating every word in your head. Five small steps to start thinking in German, with ready-made phrases and a way around missing words.
+alt: A woman with a compass looks along a corridor of coloured doors
+---
+You are waiting for a bus and a thought goes through your head: it's late. In German that is {Der Bus hat Verspätung}, or simply {Er kommt nicht}. Thinking in German starts with small thoughts like this one, long before you can discuss politics.
+
+Do not wait for a day when a switch flips. German usually arrives in islands: first the kitchen, then the way to work, much later a dream.
+
+## 1. Choose one door
+Pick a single situation that comes back every day, such as shopping, cooking or waiting. For one week, only this situation belongs to German. Collect the five or six sentences you really need there:
+
+- {Was brauche ich noch?} What else do I need?
+- {Wo habe ich das hingelegt?} Where did I put it?
+- {Das ist mir zu teuer.} That is too expensive for me.
+
+When these come without effort, open the next door.
+
+## 2. Store phrases, not single words
+Word-by-word translation goes wrong because languages combine words differently.
+
+| English | Not | But |
+| take a photo | {ein Foto nehmen} | {ein Foto machen} |
+| ask a question | {eine Frage fragen} | {eine Frage stellen} |
+| take a break | {eine Pause nehmen} | {eine Pause machen} |
+
+If you save the whole expression, there is nothing left to translate.
+
+## 3. Walk around the missing word
+In your own language you never stop because of one word. Do the same in German and describe the thing:
+
+- {Das braucht man, wenn es regnet.} (an umbrella)
+- {Damit macht man eine Flasche auf.} (a bottle opener)
+- {Das ist das Gegenteil von laut.} (quiet)
+
+Look the word up later. The thought stays in German, and that is the exercise.
+
+## 4. Keep the thought at your level
+A thought like "I would have gone if someone had told me" is too heavy for A2. Cut it down: {Ich war nicht da. Niemand hat es mir gesagt.} Two short correct sentences are better than one that collapses halfway.
+
+## 5. Connect words to things
+When you learn {der Schlüssel}, picture your own key, not the English word. Touch it, say {mein Schlüssel}, use it. The path from thing to word then becomes shorter. For the reviewing itself, use these [vocabulary techniques](tag:01-03).
+
+> Translation is not forbidden. For a contract or a tricky grammar point it is the right tool. It only gets in the way when you want to speak.
+
+If you already have a [15-minute daily routine](tag:01-15), add one minute of silent German at the end. Nobody hears your mistakes there.
+
+quiz: You have forgotten the word {der Regenschirm} (umbrella). Which sentence describes it?
+- [ ] {Damit macht man eine Flasche auf.}
+- [x] {Das braucht man, wenn es regnet.}
+- [ ] {Das ist das Gegenteil von laut.}
+! {Der Regen} is the rain, and an umbrella is what you need when it rains. The other two sentences describe a bottle opener and the word {leise}.
+=== de
+titel: Auf Deutsch denken: So fängst du an
+seo: Auf Deutsch denken lernen: fünf kleine Schritte
+meta: Du übersetzt jedes Wort im Kopf? Mit fünf kleinen Schritten beginnst du, auf Deutsch zu denken: mit festen Ausdrücken und einfachen Umschreibungen.
+alt: Eine Frau mit einem Kompass schaut in einen Flur mit bunten Türen
+---
+Du wartest auf den Bus und denkst: Er kommt nicht. Das ist schon ein deutscher Gedanke. Er ist klein, aber richtig. Genau so fängt es an.
+
+## 1. Wähl eine Situation
+Nimm eine Situation, die jeden Tag kommt, zum Beispiel das Einkaufen oder das Kochen. In dieser Situation denkst du eine Woche lang auf Deutsch. Ein paar Sätze reichen:
+
+- Was brauche ich noch?
+- Wo habe ich das hingelegt?
+- Das ist mir zu teuer.
+
+Danach nimmst du eine neue Situation.
+
+## 2. Lern ganze Ausdrücke
+Jede Sprache verbindet Wörter anders. Lern deshalb nicht nur das Wort „Foto“, sondern den ganzen Ausdruck:
+
+- ein Foto machen
+- eine Frage stellen
+- eine Pause machen
+- Hunger haben
+
+## 3. Ein Wort fehlt? Beschreib es
+- Das braucht man, wenn es regnet. (der Regenschirm)
+- Damit macht man eine Flasche auf. (der Flaschenöffner)
+- Das ist das Gegenteil von laut. (leise)
+
+Das Wort kannst du später suchen. Dein Gedanke bleibt auf Deutsch.
+
+## 4. Denk in kurzen Sätzen
+Ein langer Satz ist oft zu schwer. Mach zwei kurze Sätze daraus: Ich war nicht da. Niemand hat es mir gesagt.
+
+## 5. Verbinde Wörter mit Dingen
+Du lernst das Wort „der Schlüssel“? Denk an deinen eigenen Schlüssel und nicht an das Wort in deiner Muttersprache. Mehr Ideen findest du bei den [Tipps zum Wörterlernen](tag:01-03).
+
+> Übersetzen ist nicht verboten. Bei einem Vertrag ist es sogar wichtig. Aber beim Sprechen macht es dich langsam.
+
+Übst du schon [jeden Tag 15 Minuten](tag:01-15)? Dann denk am Ende noch eine Minute still auf Deutsch.
+
+quiz: Du hast das Wort „der Regenschirm“ vergessen. Welcher Satz beschreibt es?
+- [ ] Damit macht man eine Flasche auf.
+- [x] Das braucht man, wenn es regnet.
+- [ ] Das ist das Gegenteil von laut.
+! Einen Regenschirm brauchst du bei Regen. Die anderen Sätze beschreiben einen Flaschenöffner und das Wort „leise“.
+=== ar
+titel: كيف تبدأ التفكير بالألمانية؟
+seo: التفكير بالألمانية: خمس خطوات صغيرة للبدء
+meta: هل تترجم كل كلمة في ذهنك قبل أن تتكلم؟ خمس خطوات بسيطة تساعدك على التفكير بالألمانية، مع تعبيرات جاهزة وطريقة لتجاوز الكلمة التي نسيتها.
+alt: امرأة تحمل بوصلة وتنظر إلى ممر فيه أبواب ملونة
+---
+حين تبني الجملة بالعربية في ذهنك ثم تنقلها إلى الألمانية، تقوم بعملين في وقت واحد، ولهذا يتأخر الكلام. والحل ليس أن تنتظر حتى تتقن اللغة، بل أن تبدأ بأفكار صغيرة جدًا. الحافلة لم تأتِ؟ فكّر: {Der Bus kommt nicht.}
+
+## 1. اختر بابًا واحدًا
+حدد موقفًا يتكرر كل يوم، كالتسوق أو الطبخ، واجعله للألمانية وحدها مدة أسبوع. تكفيك فيه جمل قليلة:
+
+- {Was brauche ich noch?} ماذا أحتاج أيضًا؟
+- {Wo habe ich das hingelegt?} أين وضعته؟
+- {Das ist mir zu teuer.} هذا غالٍ عليّ.
+
+عندما تأتيك هذه الجمل بلا جهد، انتقل إلى موقف آخر.
+
+## 2. احفظ التعبير كاملًا
+لكل لغة طريقتها في جمع الكلمات. فمن يترجم حرفيًا من العربية يصل إلى تعبير غريب:
+
+| بالعربية | بالألمانية | المعنى الحرفي |
+| يلتقط صورة | {ein Foto machen} | يعمل صورة |
+| يطرح سؤالًا | {eine Frage stellen} | يضع سؤالًا |
+| أنا جائع | {Ich habe Hunger} | عندي جوع |
+
+إذا حفظت التعبير كتلة واحدة، فلن يبقى ما تترجمه.
+
+## 3. التف حول الكلمة الناقصة
+بالعربية لا تتوقف لأنك نسيت كلمة، بل تقول «ذلك الشيء الذي…». افعل الأمر نفسه بالألمانية:
+
+- {Das braucht man, wenn es regnet.} نحتاج إليه عندما تمطر (المظلة).
+- {Damit macht man eine Flasche auf.} نفتح به الزجاجة (الفتّاحة).
+- {Das ist das Gegenteil von laut.} عكس كلمة «عالٍ» (هادئ).
+
+ابحث عن الكلمة لاحقًا، فالمهم أن تبقى الفكرة بالألمانية.
+
+## 4. صغّر الفكرة لتناسب مستواك
+العربية تحب الجمل الطويلة الموصولة بالواو، والألمانية في البداية أسهل بجمل قصيرة. بدل جملة شرط معقدة قل: {Ich war nicht da. Niemand hat es mir gesagt.} لم أكن هناك. لم يخبرني أحد.
+
+## 5. اربط الكلمة بالشيء
+عندما تتعلم {der Schlüssel}، تخيل مفتاح بيتك لا كلمة «مفتاح». ولمراجعة الكلمات اقرأ [كيف تحفظ المفردات أسرع](tag:01-03).
+
+> الترجمة ليست ممنوعة، فهي ضرورية لفهم عقد مثلًا. لكنها تبطئك أثناء الكلام.
+
+وإن كان لديك [روتين يومي من 15 دقيقة](tag:01-15)، فأضف إليه دقيقة تفكير صامت بالألمانية.
+
+quiz: نسيت كلمة {der Regenschirm} (المظلة). أي جملة تصفها؟
+- [ ] {Damit macht man eine Flasche auf.}
+- [x] {Das braucht man, wenn es regnet.}
+- [ ] {Das ist das Gegenteil von laut.}
+! {Der Regen} هو المطر، والمظلة هي ما نحتاج إليه عندما تمطر. أما الجملتان الأخريان فتصفان فتّاحة الزجاجات وكلمة {leise}.

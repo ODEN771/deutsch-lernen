@@ -1,0 +1,162 @@
+tag: 02-04
+stufe: A2
+slug_de: deutsche-aussprache-verbessern
+links: speaking, beginners, listening
+siehe: 01-21, 02-10, 01-15
+vokabeln:
+- die Aussprache, -n | pronunciation | النطق
+- der Vokal, -e | vowel | حرف علة، صوت لين
+- die Lippe, -n | lip | شفة
+- der Spiegel, - | mirror | مرآة
+- die Aufnahme, -n | recording | تسجيل
+- betonen, betont, hat betont | to stress | يشدّد على، ينبر
+- deutlich | clear, clearly | واضح، بوضوح
+=== en
+titel: How to improve your German pronunciation
+seo: How to improve your German pronunciation at home
+meta: Improve your German pronunciation with a mirror and your phone: long and short vowels, ü and ö, the two ch sounds and a five-minute routine.
+alt: A woman with headphones speaks into a microphone next to a mirror
+---
+Say {Miete} and {Mitte}. If both sound the same, a listener has to guess whether you mean the rent or the middle. A few such contrasts decide how easily people understand you, and you can train them alone.
+
+## Long or short: the vowel changes the word
+
+| Long vowel | Short vowel |
+| {der Staat} (state) | {die Stadt} (city) |
+| {die Miete} (rent) | {die Mitte} (middle) |
+| {der Ofen} (oven) | {offen} (open) |
+| {das Beet} (flower bed) | {das Bett} (bed) |
+
+Spelling helps. A double consonant marks a short vowel: {Bett, offen, Mitte}. A double vowel, {ie} or a silent {h} marks a long one: {Beet, Miete, fahren}.
+
+## Use a mirror for ü and ö
+These vowels are made with the lips.
+
+1. Say a long {ie}, as in {Miete}. Hold it.
+2. Keep your tongue still and round your lips as if to whistle. You hear {ü}: {müde, Tür}.
+3. Do the same from the long {e} in {Tee}. You get {ö}: {schön, hören}.
+
+The mirror shows whether your lips really move. If they stay flat, {für} turns into {vier}.
+
+## Letters that surprise English speakers
+- **w** sounds like English v: {Wasser}.
+- **v** often sounds like f: {Vater, vier}. In many foreign words it is an English v: {Vase}.
+- **z** is always ts, also at the start: {Zeit, zehn}.
+- **b, d, g** at the end of a word sound like p, t, k: {gelb, Hund, Tag}. The ending {-ig}, as in {wichtig}, usually sounds like {ich} in standard German. In the south you often hear k.
+
+{Ch} has two sounds. After {a, o, u} and {au} it is rough, at the back of the mouth: {Buch, acht}. After most other sounds it is soft: {ich, Milch, Bücher}. For the soft one, start the word "huge" and stretch the first sound.
+
+## Five minutes with your phone
+1. Choose one sentence with a recording by a German voice.
+2. Listen twice. Mark the stressed syllables.
+3. Record yourself.
+4. Play both versions one after the other and pick **one** difference.
+5. Record again and work only on that difference.
+
+> Correct one sound per week. Trying to fix everything at once usually fixes nothing.
+
+You can start with the two pronunciation lessons in the free part of our basic course; they are described on the [page for beginners](page:beginners). A clear accent is no problem at all. The aim is that nobody has to ask twice. For the other direction, sound to meaning, use this [listening method](tag:01-21).
+
+quiz: Which word has a long vowel?
+- [ ] {die Mitte}
+- [x] {die Miete}
+- [ ] {bitte}
+! {Ie} is a long vowel in {Miete}. The double {t} in {Mitte} and {bitte} shows that the {i} is short.
+=== de
+titel: Deutsche Aussprache verbessern: Übungen für zu Hause
+seo: Deutsche Aussprache verbessern: einfache Übungen
+meta: Lange und kurze Vokale, ü und ö, zwei Arten von ch: Mit einem Spiegel, deinem Handy und fünf Minuten am Tag sprichst du deutlicher Deutsch.
+alt: Eine Frau mit Kopfhörern spricht neben einem Spiegel in ein Mikrofon
+---
+Sag laut: Miete, Mitte. Hörst du den Unterschied? Das erste Wort hat ein langes i, das zweite ein kurzes. Solche Unterschiede kannst du gut allein üben.
+
+## Lang oder kurz?
+
+| langer Vokal | kurzer Vokal |
+| der Staat | die Stadt |
+| die Miete | die Mitte |
+| der Ofen | offen |
+| das Beet | das Bett |
+
+Achte auf die Schrift. Vor zwei gleichen Konsonanten ist der Vokal kurz: Bett, offen. Zwei gleiche Vokale, ie oder ein stummes h bedeuten: Der Vokal ist lang.
+
+## ü und ö mit dem Spiegel
+1. Sag ein langes i wie in Miete.
+2. Die Zunge bleibt so. Mach jetzt die Lippen rund. Du hörst ein ü: müde, Tür.
+3. Sag ein langes e wie in Tee und mach die Lippen rund. Du hörst ein ö: schön, hören.
+
+Schau in den Spiegel. Sind deine Lippen wirklich rund?
+
+## Buchstaben und Laute
+- z spricht man wie ts: Zeit, zehn.
+- v klingt oft wie f: Vater, vier.
+- b, d und g am Wortende klingen wie p, t und k: gelb, Hund, Tag.
+- ch klingt nach a, o, u und au rau: Buch, acht. Nach den meisten anderen Lauten klingt es weich: ich, Milch.
+
+## Fünf Minuten mit dem Handy
+1. Such einen Satz mit einer Tonaufnahme.
+2. Hör ihn zweimal.
+3. Sprich den Satz und nimm dich auf.
+4. Vergleiche beide Aufnahmen. Such nur einen Unterschied.
+5. Nimm den Satz noch einmal auf.
+
+> Übe pro Woche nur einen Laut. Das ist genug.
+
+Einen Akzent haben viele Menschen. Er ist kein Problem, wenn man dich gut versteht. Wie du dein Ohr trainierst, liest du bei den Tipps zum [Hörverstehen](tag:01-21). Mehr Ideen gibt es auf der Seite [Sprechen](page:speaking).
+
+quiz: Welches Wort hat einen langen Vokal?
+- [ ] die Mitte
+- [x] die Miete
+- [ ] bitte
+! In „Miete“ steht ie, deshalb ist der Vokal lang. In „Mitte“ und „bitte“ stehen zwei t, deshalb ist das i kurz.
+=== ar
+titel: كيف تحسّن نطقك للألمانية في البيت؟
+seo: تحسين نطق اللغة الألمانية: تمارين للعرب
+meta: تمارين نطق ألمانية تناسب المتحدثين بالعربية: الأصوات الطويلة والقصيرة، و ü و ö أمام المرآة، وصوتا ch، والتسجيل بالهاتف خمس دقائق.
+alt: امرأة تضع سماعات وتتحدث في ميكروفون بجانب مرآة
+---
+معك ميزة لا يملكها كثير من المتعلمين: العربية تفرّق بين الصوت القصير والطويل، كما في «كَتَبَ» و«كاتَبَ». والألمانية تفعل الشيء نفسه، فكلمة {Stadt} تعني مدينة، و{Staat} بصوت طويل تعني دولة.
+
+## الطويل والقصير
+
+| صوت طويل | صوت قصير |
+| {der Staat} دولة | {die Stadt} مدينة |
+| {die Miete} إيجار | {die Mitte} وسط |
+| {der Ofen} فرن | {offen} مفتوح |
+| {das Beet} حوض زهور | {das Bett} سرير |
+
+الكتابة تساعدك. الحرف الساكن المضاعف يدل على صوت قصير قبله: {Bett, offen}. أما {ie} أو تكرار حرف العلة أو حرف {h} الصامت فيدل على صوت طويل: {Miete, Beet, fahren}.
+
+## {ü} و{ö} أمام المرآة
+لا يوجد هذان الصوتان في العربية الفصحى، لكن تعلمهما سهل بالشفتين:
+
+1. قل «إي» طويلة كما في {Miete} وثبّت لسانك.
+2. دوّر شفتيك كأنك تصفّر، فتسمع {ü}: {müde, Tür}.
+3. قل {e} الطويلة كما في {Tee} ثم دوّر شفتيك، فتسمع {ö}: {schön, hören}.
+
+انظر في المرآة. إن بقيت شفتاك مسطحتين، تحولت {für} إلى {vier}.
+
+## أصوات تحتاج إلى انتباه خاص
+- **p و b:** في {p} يخرج نفَس واضح. ضع ورقة أمام فمك وقل {Papa}، فيجب أن تتحرك.
+- **ch:** بعد {a, o, u, au} يشبه حرف الخاء: {Buch, acht}. وبعد معظم الأصوات الأخرى يكون خفيفًا من مقدمة الفم: {ich, Milch}. لا تجعله شينًا.
+- **الحروف الساكنة المتتابعة:** لا تضف حركة بينها أو قبلها. قل {Straße} مباشرة، لا «إشتراسه».
+- **b, d, g** في آخر الكلمة تُنطق {p, t, k}: {gelb, Hund, Tag}.
+
+وهناك صوت تعرفه جيدًا: الهمزة. كثير من الألمان ينطقون همزة خفيفة قبل حرف العلة في أول الكلمة، كما في {am Abend}، ولا يصلون الكلمتين.
+
+## خمس دقائق مع الهاتف
+1. اختر جملة لها تسجيل بصوت ألماني.
+2. استمع إليها مرتين وحدد المقاطع المنبورة.
+3. سجّل صوتك.
+4. قارن التسجيلين واختر فرقًا **واحدًا** فقط.
+5. سجّل مرة أخرى وركّز على هذا الفرق.
+
+> صوت واحد في الأسبوع يكفي. من يحاول إصلاح كل شيء معًا يتعب بسرعة.
+
+يمكنك أن تبدأ بدرسي النطق في الجزء المجاني من الدورة الأساسية، وتجد وصفهما في [صفحة المبتدئين](page:beginners). ولا بأس بأن تبقى لك لكنة، فالهدف أن يفهمك الناس من أول مرة. ولتدريب الأذن اقرأ [طريقة الاستماع في ثلاث جولات](tag:01-21).
+
+quiz: أي كلمة فيها صوت علة طويل؟
+- [ ] {die Mitte}
+- [x] {die Miete}
+- [ ] {bitte}
+! الحرفان {ie} في {Miete} يدلان على صوت طويل. أما {tt} في {Mitte} و{bitte} فيدل على أن {i} قصيرة.

@@ -1,0 +1,157 @@
+tag: 09-03
+stufe: B1
+slug_de: je-desto-saetze-einfach-erklaert
+links: grammar, b1, exercises
+siehe: 04-05, 04-10, 08-16
+vokabeln:
+- je … desto … | the … the … | كلما … …
+- umso | (all) the (+ comparative) | بقدر ذلك (بديل desto)
+- trainieren, trainiert, hat trainiert | to train, to work out | يتدرّب
+- stark, stärker, am stärksten | strong | قوي
+- klettern, klettert, ist geklettert | to climb | يتسلّق
+- die Übung, -en | exercise; practice | تمرين
+- sich anmelden, meldet sich an, hat sich angemeldet | to sign up | يسجّل نفسه
+- je nachdem | depending on | بحسب، يتوقف على
+=== en
+titel: Je … desto: how to say "the more, the better"
+seo: Je … desto in German: word order and examples
+meta: Je mehr, desto besser: how German links two comparatives, where both verbs go, when to use umso instead of desto, and the mistakes to avoid.
+alt: A woman fills in a form in a sports hall while others climb a wall and do yoga
+---
+{Je öfter ich trainiere, desto stärker werde ich.} The more often I train, the stronger I get. Two things change together, and German ties them up with a pair of small words. The meaning is easy. The two verbs are what you have to watch.
+
+## Build it in two halves
+The first half starts with {je}, the second with {desto}. Each is followed at once by a comparative.
+
+| Half | Comparative | Rest |
+| {Je} | {öfter} | {ich trainiere,} |
+| {desto} | {stärker} | {werde ich.} |
+
+The {je} half is a subordinate clause, so its verb goes to the end, just as after {weil}. The {desto} half is the main clause. There {desto stärker} fills the first place, the verb comes second and the subject follows.
+
+More from the sports hall:
+
+- {Je höher sie klettert, desto ruhiger atmet sie.}
+- {Je früher du dich anmeldest, desto billiger ist der Kurs.}
+
+## Take the noun with you
+If the comparative belongs to a noun, the noun moves along with it. Do not leave it behind.
+
+- {Je mehr Übungen du machst, desto weniger Fehler machst du.}
+- {Je mehr Zeit ich habe, desto länger bleibe ich.}
+
+{Mehr} and {weniger} never take an ending, which makes them the best words to begin with. If the forms {stärker} or {höher} are not yet automatic, go back to [comparing in German](tag:04-05).
+
+## Short, and with umso
+When everybody knows what is meant, the verbs disappear: {Je früher, desto besser.} {Je mehr, desto lustiger.} You can answer a question with that and nothing else.
+
+{Umso} means the same as {desto} and can replace it: {Je länger ich warte, umso nervöser werde ich.} In exams both are correct. The first half always needs {je}.
+
+## Three typical mistakes
+1. **Two times je.** It survives in old expressions such as {je länger, je lieber}. For your own sentences use {desto} or {umso}.
+2. **No comparative.** After {je} you need {öfter}, not {oft}.
+3. **English word order.** {Desto ich werde stärker} is wrong. The verb stands directly after the comparative group: {desto stärker werde ich}.
+
+> Do not confuse the pair with {je nachdem}. {Je nachdem, wie das Wetter ist, gehen wir raus oder in die Halle} means "depending on".
+
+To practise, finish these with your own ideas: {Je älter ich werde, desto …} {Je mehr Deutsch ich höre, desto …} Say them aloud, with a short pause at the comma. If the verb at the end of the first half feels slow, train it with [weil and dass](tag:04-10).
+
+quiz: Which ending is correct? {Je länger ich Deutsch lerne, …}
+- [ ] {desto ich verstehe mehr.}
+- [x] {desto mehr verstehe ich.}
+- [ ] {desto mehr ich verstehe.}
+! {Desto mehr} takes the first place in the main clause. Then comes the verb, then the subject.
+=== de
+titel: Je … desto: zwei Dinge ändern sich zusammen
+seo: Je … desto: Satzstellung, Beispiele und Übung
+meta: Je öfter ich trainiere, desto stärker werde ich. Lerne den Satzbau mit je und desto, die Kurzform, das Wort umso und drei typische Fehler.
+alt: Eine Frau füllt in einer Sporthalle ein Formular aus, andere klettern oder machen Yoga
+---
+„Je öfter ich trainiere, desto stärker werde ich.“ Zwei Dinge ändern sich zusammen: das Training und die Kraft. Die Bedeutung ist einfach. Bei den Verben musst du aufpassen.
+
+## Der Satzbau
+
+| Teil | Komparativ | Rest |
+| Je | öfter | ich trainiere, |
+| desto | stärker | werde ich. |
+
+Der Teil mit „je“ ist ein Nebensatz. Deshalb steht das Verb am Ende. Der Teil mit „desto“ ist der Hauptsatz. Direkt nach dem Komparativ kommt das Verb und dann das Subjekt.
+
+- Je höher sie klettert, desto ruhiger atmet sie.
+- Je früher du dich anmeldest, desto billiger ist der Kurs.
+
+## Mit einem Nomen
+Gehört der Komparativ zu einem Nomen, dann bleiben die beiden zusammen:
+
+- Je mehr Übungen du machst, desto weniger Fehler machst du.
+- Je mehr Zeit ich habe, desto länger bleibe ich.
+
+„Mehr“ und „weniger“ haben nie eine Endung. Andere Formen wiederholst du im Text über [den Komparativ](tag:04-05).
+
+## Kurz und mit „umso“
+Oft sagt man nur: Je früher, desto besser. Das reicht als Antwort.
+
+Statt „desto“ kannst du auch „umso“ sagen: Je länger ich warte, umso nervöser werde ich. Beides ist richtig. Der erste Teil beginnt aber immer mit „je“.
+
+## Drei typische Fehler
+1. Zweimal „je“: Sag nicht „je mehr, je besser“, sondern „je mehr, desto besser“.
+2. Kein Komparativ: Es heißt „je öfter“ und nicht „je oft“.
+3. Falsche Reihenfolge: Es heißt „desto stärker werde ich“ und nicht „desto ich werde stärker“.
+
+> „Je nachdem“ hat eine andere Bedeutung: Je nachdem, wie das Wetter ist, gehen wir raus oder in die Halle. Das heißt: Es kommt auf das Wetter an.
+
+Ergänze zum Üben: Je älter ich werde, desto … Je mehr Deutsch ich höre, desto … Das Verb am Ende übst du auch mit [weil und dass](tag:04-10).
+
+quiz: Welches Ende ist richtig? Je länger ich Deutsch lerne, …
+- [ ] desto ich verstehe mehr.
+- [x] desto mehr verstehe ich.
+- [ ] desto mehr ich verstehe.
+! „Desto mehr“ steht im Hauptsatz auf Platz 1. Danach kommen das Verb und dann das Subjekt.
+=== ar
+titel: كيف تقول «كلما … …» بالألمانية؟ شرح je … desto
+seo: شرح je … desto بالألمانية: ترتيب الجملة وأمثلة
+meta: تعلّم تركيب je … desto الذي يقابل «كلما» في العربية: أين يقع الفعل في كل جزء، ومتى تستعمل umso، وما الأخطاء الثلاثة الشائعة، مع اختبار.
+alt: امرأة تملأ استمارة في صالة رياضية، وآخرون يتسلقون جدارًا ويمارسون اليوغا
+---
+نقول في العربية: كلما تدربتُ أكثر ازددتُ قوة. وتقول الألمانية: {Je öfter ich trainiere, desto stärker werde ich.} الفكرة واحدة، لكن العربية تكتفي بكلمة «كلما» في أول الجملة، أما الألمانية فتحتاج إلى أداتين، وبعد كل منهما صيغة التفضيل.
+
+## جزآن وفعلان
+
+| الأداة | صيغة التفضيل | بقية الجملة |
+| {Je} | {öfter} | {ich trainiere,} |
+| {desto} | {stärker} | {werde ich.} |
+
+الجزء الذي يبدأ بـ{je} جملة فرعية، فيذهب فعلها إلى النهاية كما يحدث بعد {weil}. والجزء الذي يبدأ بـ{desto} هو الجملة الرئيسية: تحتل {desto stärker} الموقع الأول، ثم يأتي الفعل، ثم الفاعل.
+
+- {Je höher sie klettert, desto ruhiger atmet sie.} كلما تسلقت أعلى صار تنفسها أهدأ.
+- {Je früher du dich anmeldest, desto billiger ist der Kurs.} كلما سجّلت أبكر كانت الدورة أرخص.
+
+لاحظ أن الفعل يسبق الفاعل في الجزء الثاني، وهذا ترتيب مألوف في العربية.
+
+## إذا كان معك اسم
+يبقى الاسم ملاصقًا لصيغة التفضيل ولا يتأخر عنها:
+
+- {Je mehr Übungen du machst, desto weniger Fehler machst du.} كلما زادت تمارينك قلّت أخطاؤك.
+- {Je mehr Zeit ich habe, desto länger bleibe ich.} كلما كان لديّ وقت أكثر بقيتُ مدة أطول.
+
+كلمتا {mehr} و{weniger} لا تأخذان نهاية أبدًا، فابدأ بهما. ولمراجعة صيغ مثل {stärker} اقرأ مقال [المقارنة بالألمانية](tag:04-05).
+
+## الصيغة القصيرة و{umso}
+كثيرًا ما تُحذف الأفعال: {Je früher, desto besser.} أي: كلما كان أبكر كان أفضل. وهي تكفي وحدها جوابًا.
+
+ويمكنك أن تضع {umso} مكان {desto} بالمعنى نفسه: {Je länger ich warte, umso nervöser werde ich.} أما الجزء الأول فيبدأ دائمًا بـ{je}.
+
+## ثلاثة أخطاء شائعة
+1. تكرار {je} مرتين. قل {je mehr, desto besser}.
+2. نسيان صيغة التفضيل. الصحيح {je öfter} وليس {je oft}.
+3. تقديم الفاعل على الفعل بعد {desto}. الصحيح {desto stärker werde ich}.
+
+> لا تخلط هذا التركيب بعبارة {je nachdem}، ومعناها «بحسب»: {Je nachdem, wie das Wetter ist, gehen wir raus oder in die Halle.} أي: نخرج أو نذهب إلى الصالة بحسب الطقس.
+
+تدرّب بإكمال: {Je mehr Deutsch ich höre, desto …} وإذا كان الفعل في آخر الجملة ما زال صعبًا فراجع [weil وdass](tag:04-10).
+
+quiz: ما التكملة الصحيحة؟ {Je länger ich Deutsch lerne, …}
+- [ ] {desto ich verstehe mehr.}
+- [x] {desto mehr verstehe ich.}
+- [ ] {desto mehr ich verstehe.}
+! تحتل {desto mehr} الموقع الأول في الجملة الرئيسية، ثم يأتي الفعل، ثم الفاعل.

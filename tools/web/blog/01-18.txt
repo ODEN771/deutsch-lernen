@@ -1,0 +1,147 @@
+tag: 01-18
+stufe: B1
+slug_de: was-bedeutet-feierabend
+links: work, b1, vocabulary
+siehe: 01-12, 01-30, 01-02
+vokabeln:
+- der Feierabend, -e | end of the working day, time after work | نهاية الدوام ووقت ما بعد العمل
+- die Schicht, -en | shift | النوبة، المناوبة
+- der Kollege, -n | colleague (male) | الزميل
+- die Überstunde, -n | hour of overtime | ساعة عمل إضافية
+- sich ausruhen | to rest | يستريح
+- erreichbar | reachable | يمكن الوصول إليه
+- der Berufsverkehr | rush-hour traffic | ازدحام وقت العمل
+=== en
+titel: What does Feierabend mean?
+seo: Feierabend meaning: how Germans say "done for the day"
+meta: Feierabend is the moment work ends and the free time after it. See where the word comes from, how to use it at work and when it means "Enough!".
+alt: Colleagues leave the office in the evening and laugh.
+---
+Six in the morning, a hospital in Leipzig. The night nurse puts on her jacket and says: {So, ich mache jetzt Feierabend.} It is not evening, and nobody is celebrating. She has simply finished work.
+
+## Two meanings in one word
+
+{Feierabend} is made of {Feier} (celebration) and {Abend} (evening). Today it names two things: the moment your working day ends, and the free hours that follow.
+
+- {Wann hast du heute Feierabend?} When do you finish today?
+- {Nach Feierabend gehe ich schwimmen.} After work I go swimming.
+
+English needs a whole phrase for this, such as "to knock off" or "to call it a day". German has a noun, and it takes only two verbs: {Feierabend haben} for the fact, {Feierabend machen} for the decision to stop.
+
+## From holy day to home time
+
+Centuries ago the word meant the evening before a holiday, when work stopped so that people could prepare for the feast. Over time the religious part faded and the stopping remained. That is why the word can be used at any hour and on any working day.
+
+## What people say at the door
+
+{Schönen Feierabend!} is the standard goodbye to someone who is leaving work. You can say it to colleagues or to the cashier near closing time. The reply is {Danke, dir auch!} or, more formally, {Danke, Ihnen auch!}
+
+It is {schönen} because the full sentence would be {Ich wünsche dir einen schönen Feierabend}, with the accusative.
+
+> Leaving while others still have hours to go? Then {Tschüss, bis morgen!} is the better choice, since {Schönen Feierabend} would not fit their day yet.
+
+Related words you will meet: {das Feierabendbier}, a beer after work, and {der Feierabendverkehr}, the evening rush hour.
+
+## When Feierabend is not friendly
+
+A parent who says {Jetzt ist aber Feierabend!} to two arguing children is not talking about work. Here it means "That's enough now!" The tone makes the difference.
+
+## Does everyone switch off?
+
+Many people value a clear line between work and private life, and some firms do not expect answers to e-mails in the evening. Others work shifts, overtime or from the kitchen table, where the line gets blurry. The law sets a frame: as of 2026, employees must generally have at least eleven hours of rest between two working days, with exceptions for some sectors.
+
+If you are starting a job, listen for the word in your first week. You will find more phrases for the office on our page about [German for work](page:work), and small talk for the way out in [five phrases that keep a chat going](tag:01-02).
+
+quiz: At 4 p.m. your colleague says: {Ich mache heute früher Feierabend.} What does this mean?
+- [ ] They are having a party this evening.
+- [x] They are finishing work earlier than usual today.
+- [ ] They are starting work earlier tomorrow.
+! {Feierabend machen} means to stop working for the day. {Früher} means earlier.
+=== de
+titel: Was bedeutet das Wort „Feierabend“?
+seo: Feierabend: Bedeutung, Herkunft und Beispiele
+meta: Schönen Feierabend! Was sagt man damit, woher kommt das Wort und warum kann man auch um sechs Uhr morgens Feierabend haben? Mit vielen Beispielsätzen.
+alt: Kolleginnen und Kollegen verlassen am Abend das Büro und lachen.
+---
+Es ist sechs Uhr morgens in einem Krankenhaus in Leipzig. Eine Pflegerin zieht ihre Jacke an und sagt: „So, ich mache jetzt Feierabend.“ Es ist nicht Abend, und es gibt keine Feier. Ihre Nachtschicht ist zu Ende.
+
+## Ein Wort, zwei Bedeutungen
+
+„Feierabend“ ist das Ende der Arbeit an einem Tag. Es ist aber auch die freie Zeit danach.
+
+- Wann hast du heute Feierabend?
+- Nach Feierabend gehe ich schwimmen.
+- Es ist schon spät. Machen wir Feierabend!
+
+## Woher kommt das Wort?
+
+Früher war der Feierabend der Abend vor einem Feiertag. Die Menschen hörten auf zu arbeiten und bereiteten das Fest vor. Später benutzte man das Wort für jeden Arbeitstag.
+
+## „Schönen Feierabend!“
+
+So verabschiedest du dich von Menschen, die jetzt mit der Arbeit fertig sind. Du kannst es zu Kolleginnen und Kollegen sagen oder kurz vor Ladenschluss an der Kasse. Die Antwort ist: „Danke, dir auch!“ oder „Danke, Ihnen auch!“
+
+Warum „schönen“? Der ganze Satz heißt: Ich wünsche dir einen schönen Feierabend. Das ist Akkusativ.
+
+> Du gehst nach Hause, aber deine Kollegin arbeitet noch lange? Dann sag lieber: „Tschüss, bis morgen!“
+
+## Manchmal klingt es streng
+
+Zwei Kinder streiten. Der Vater sagt: „Jetzt ist aber Feierabend!“ Das bedeutet hier: Schluss jetzt, es reicht!
+
+## Arbeit und freie Zeit
+
+Vielen Menschen ist eine klare Grenze wichtig: Nach der Arbeit lesen sie keine E-Mails mehr. Andere arbeiten in Schichten, machen Überstunden oder sitzen im Homeoffice. Dann ist die Grenze nicht so klar. Zwischen zwei Arbeitstagen müssen in der Regel mindestens elf Stunden Ruhe liegen, für einige Branchen gibt es Ausnahmen (Stand 2026).
+
+Mehr Wörter für den Beruf findest du auf der Seite [Deutsch für die Arbeit](page:work). Sätze für ein kurzes Gespräch auf dem Weg nach draußen stehen im Text über [Small Talk](tag:01-02).
+
+quiz: Um 16 Uhr sagt dein Kollege: „Ich mache heute früher Feierabend.“ Was bedeutet das?
+- [ ] Er feiert heute Abend eine Party.
+- [x] Er hört heute früher auf zu arbeiten.
+- [ ] Er fängt morgen früher an.
+! „Feierabend machen“ heißt: für heute mit der Arbeit aufhören. „Früher“ heißt hier: nicht so spät wie sonst.
+=== ar
+titel: ما معنى كلمة Feierabend؟
+seo: معنى Feierabend بالألمانية وكيف تستعملها في العمل
+meta: كلمة ألمانية تسمعها كل يوم في العمل ولا مقابل لها بكلمة عربية واحدة. تعرّف على معنى Feierabend وأصلها، ومتى تقول Schönen Feierabend، ومتى تكون توبيخاً.
+alt: زملاء يغادرون المكتب في المساء وهم يضحكون.
+---
+لو ترجمت {Feierabend} حرفياً لحصلت على «مساء الاحتفال»، لكنها لا تتعلق بحفلة، ولا يُشترط أن تكون في المساء. الممرضة التي تنتهي مناوبتها في السادسة صباحاً تقول هي أيضاً: {Ich mache jetzt Feierabend.} أي: انتهى عملي لهذا اليوم.
+
+## لحظة ووقت معاً
+
+للكلمة معنيان متصلان: لحظة انتهاء الدوام، والساعات الحرة التي تليها.
+
+- {Wann hast du heute Feierabend?} متى ينتهي دوامك اليوم؟
+- {Nach Feierabend gehe ich schwimmen.} أذهب إلى السباحة بعد الدوام.
+- {Machen wir Feierabend!} لنكتفِ بهذا القدر من العمل اليوم!
+
+نستعمل {haben} حين نذكر وقت الانتهاء، و{machen} حين نقرر التوقف.
+
+## من ليلة العيد إلى نهاية الدوام
+
+كانت الكلمة قديماً تعني المساء الذي يسبق يوم العيد، حين يتوقف الناس عن العمل ليستعدوا له، كما نقول «ليلة العيد» أو «الوقفة». ومع الزمن غاب المعنى الديني وبقي معنى التوقف عن العمل، فصارت تُقال في أي يوم.
+
+## متى تقول {Schönen Feierabend!}؟
+
+تقولها لمن أنهى عمله أو يوشك أن ينهيه: لزميل يغادر، أو لموظفة الصندوق قبيل الإغلاق. وهي قريبة في موقعها من قولنا «يعطيك العافية» عند الوداع. والرد: {Danke, dir auch!} وبصيغة الاحترام {Danke, Ihnen auch!}
+
+> إذا كنت تغادر وزميلك باقٍ لساعات فقل له {Tschüss, bis morgen!}، لأن دوامه لم ينتهِ بعد.
+
+أما النهاية {-en} في {schönen} فسببها أن الجملة الكاملة {Ich wünsche dir einen schönen Feierabend}، والكلمة فيها مفعول به.
+
+## حين تصبح توبيخاً
+
+يتشاجر طفلان فيقول الأب: {Jetzt ist aber Feierabend!} المقصود هنا «كفى الآن!»، ونبرة الصوت هي التي تكشف المعنى.
+
+## العمل والحياة الخاصة
+
+يحرص كثيرون على الفصل بين العمل والوقت الخاص، فلا يجيبون عن رسائل العمل مساءً. لكن هذا يختلف حسب المهنة، فهناك من يعمل بالمناوبات أو من البيت. وينص القانون عموماً، حتى عام 2026، على 11 ساعة راحة على الأقل بين يومَي عمل، مع استثناءات لبعض القطاعات.
+
+ستجد عبارات أخرى في صفحة [الألمانية للعمل](page:work)، وجملاً لحديث قصير مع الزملاء في مقال [الأحاديث القصيرة](tag:01-02).
+
+quiz: في الرابعة عصراً يقول زميلك: {Ich mache heute früher Feierabend.} ماذا يقصد؟
+- [ ] سيقيم حفلة هذا المساء
+- [x] سينهي عمله اليوم أبكر من المعتاد
+- [ ] سيبدأ العمل غداً أبكر
+! {Feierabend machen} تعني التوقف عن العمل لهذا اليوم، و{früher} تعني أبكر.

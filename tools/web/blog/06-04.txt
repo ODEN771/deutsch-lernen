@@ -1,0 +1,157 @@
+tag: 06-04
+stufe: B1
+slug_de: relativsaetze-einfach-erklaert
+links: grammar, b1, exercises
+siehe: 04-10, 01-23, 03-23
+vokabeln:
+- der Relativsatz, ¨-e | relative clause | جملة الصلة
+- das Relativpronomen, - | relative pronoun | الاسم الموصول
+- sich beziehen auf (+ Akk.), bezieht, hat bezogen | to refer to | يعود على، يشير إلى
+- das Komma, -s | comma | فاصلة
+- der Nebensatz, ¨-e | subordinate clause | جملة تابعة
+- beschreiben, beschreibt, hat beschrieben | to describe | يصف
+- sich vorstellen, stellt vor, hat vorgestellt | to introduce oneself | يعرّف بنفسه
+=== en
+titel: Der Mann, der …: German relative clauses
+seo: German relative clauses: der, den, dem explained
+meta: German relative clauses in two questions: which gender, which case? With a full table, examples with prepositions, the comma rule and a quiz.
+alt: A man stands up and introduces himself to a group sitting in a circle
+---
+A room full of new people, and you want to know about one of them. {Wer ist der Mann? Er stellt sich gerade vor.} Two short sentences do the job. One sentence does it better: {Wer ist der Mann, der sich gerade vorstellt?}
+
+The part after the comma is a relative clause. It describes a noun, and its verb goes to the end, as you know from [weil and dass](tag:04-10).
+
+## Two questions for one little word
+To choose the pronoun, ask two things.
+
+1. **Which noun does it refer to?** This gives you the gender and singular or plural.
+2. **What is its job inside the relative clause?** This gives you the case.
+
+Look at the same man in three jobs:
+
+- {Der Mann, **der** dort steht, heißt Samir.} He is standing: subject, nominative.
+- {Der Mann, **den** ich gestern getroffen habe, heißt Samir.} I met him: object, accusative.
+- {Der Mann, **dem** ich geholfen habe, heißt Samir.} {Helfen} takes the dative.
+
+The case of the noun in the main clause does not matter. Only the role after the comma counts.
+
+## The forms
+
+| | Masculine | Feminine | Neuter | Plural |
+| Nominative | {der} | {die} | {das} | {die} |
+| Accusative | {den} | {die} | {das} | {die} |
+| Dative | {dem} | {der} | {dem} | {denen} |
+
+You know these forms already: they are the definite articles. In this table there is a single exception, {denen} in the dative plural: {die Kollegen, denen ich schreibe}. The genitive forms {dessen} and {deren} ("whose") can wait.
+
+## With a preposition
+In English the preposition may drop to the end: "the woman I work with". In German it always stands in front of the pronoun and decides the case.
+
+- {Das ist die Frau, **mit der** ich arbeite.}
+- {Das ist der Kurs, **für den** ich mich interessiere.}
+- {Das sind die Freunde, **bei denen** ich wohne.}
+
+## Three habits to build
+- **Never leave the pronoun out.** English allows "the book I'm reading". German needs {das Buch, das ich lese}.
+- **Always use commas.** If the main clause continues, you need two: {Der Film, den wir gesehen haben, war lang.}
+- **Do not use {wer} or {wo} for people.** Say {die Frau, die …}. {Wo} is fine for places: {die Stadt, wo ich wohne} or {die Stadt, in der ich wohne}.
+
+> Practise with a photo of friends or family. Say one sentence per person: {Das ist die Freundin, die in Köln wohnt. Das ist der Onkel, den ich oft besuche.}
+
+If accusative and dative still feel shaky, repeat [the difference between them](tag:01-23) first.
+
+quiz: Complete the sentence: {Der Kollege, ___ ich gestern geholfen habe, kommt aus Syrien.}
+- [ ] {der}
+- [ ] {den}
+- [x] {dem}
+! {Der Kollege} is masculine singular, and {helfen} takes the dative. The masculine dative form is {dem}.
+=== de
+titel: Relativsätze: Der Mann, der, den oder dem …
+seo: Relativsätze einfach erklärt: der, den, dem
+meta: Mit zwei Fragen findest du das richtige Relativpronomen. Mit Tabelle, Beispielen mit Präposition, Regeln für das Komma und einem Quiz.
+alt: Ein Mann steht auf und stellt sich einer Gruppe vor
+---
+Du siehst in einem Raum viele neue Leute. „Wer ist der Mann? Er stellt sich gerade vor.“ Aus diesen zwei Sätzen kannst du einen machen: „Wer ist der Mann, der sich gerade vorstellt?“ Der zweite Teil ist ein Relativsatz. Er beschreibt ein Nomen, und das Verb steht am Ende.
+
+## Zwei Fragen helfen dir
+1. Auf welches Nomen bezieht sich das Pronomen? So findest du das Genus und den Numerus.
+2. Welche Aufgabe hat das Pronomen im Relativsatz? So findest du den Kasus.
+
+- Der Mann, **der** dort steht, heißt Samir. (Er steht dort: Nominativ)
+- Der Mann, **den** ich gestern getroffen habe, heißt Samir. (Ich habe ihn getroffen: Akkusativ)
+- Der Mann, **dem** ich geholfen habe, heißt Samir. (Ich habe ihm geholfen: Dativ)
+
+## Die Formen
+
+| | Maskulinum | Femininum | Neutrum | Plural |
+| Nominativ | der | die | das | die |
+| Akkusativ | den | die | das | die |
+| Dativ | dem | der | dem | denen |
+
+Fast alle Formen kennst du schon, denn sie sehen aus wie der bestimmte Artikel. In dieser Tabelle ist nur „denen“ anders: die Kollegen, denen ich schreibe.
+
+## Mit Präposition
+Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.
+
+- Das ist die Frau, **mit der** ich arbeite.
+- Das ist der Kurs, **für den** ich mich interessiere.
+- Das sind die Freunde, **bei denen** ich wohne.
+
+## Darauf musst du achten
+Das Relativpronomen darf nicht fehlen: das Buch, das ich lese. Auch die Kommas sind Pflicht. Geht der Hauptsatz danach weiter, brauchst du zwei: Der Film, den wir gesehen haben, war lang.
+
+> Nimm ein Foto von deinen Freunden und beschreib jede Person mit einem Satz: „Das ist die Freundin, die in Köln wohnt.“
+
+Mehr über das Verb am Ende liest du im Text über [weil und dass](tag:04-10). Den Unterschied zwischen den Fällen erklärt der Text über [Akkusativ und Dativ](tag:01-23).
+
+quiz: Ergänze: Der Kollege, ___ ich gestern geholfen habe, kommt aus Syrien.
+- [ ] der
+- [ ] den
+- [x] dem
+! „Der Kollege“ ist maskulin und steht im Singular. Das Verb „helfen“ braucht den Dativ. Deshalb heißt es „dem“.
+=== ar
+titel: الاسم الموصول في الألمانية: der وden وdem
+seo: جملة الصلة في الألمانية Relativsatz: شرح مبسط
+meta: كيف تختار بين der وden وdem في جملة الصلة الألمانية؟ سؤالان وجدول كامل وأمثلة مع حروف الجر، ومقارنة بالاسم الموصول «الذي» و«التي».
+alt: رجل يقف ويعرّف بنفسه أمام مجموعة من الجالسين
+---
+«الرجل الذي رأيته أمس». تعرف العربية جملة الصلة جيدًا، ومعها الاسم الموصول: الذي، التي، الذين. وفي الألمانية يؤدي هذا الدور {der, die, das}: {der Mann, der dort steht} أي الرجل الذي يقف هناك. والفعل المصرّف يذهب إلى آخر الجملة، كما في [جمل weil وdass](tag:04-10).
+
+## سؤالان لاختيار الكلمة
+1. **على أي اسم تعود؟** من هنا تعرف الجنس والعدد.
+2. **ما وظيفتها داخل جملة الصلة؟** من هنا تعرف الحالة الإعرابية.
+
+الرجل نفسه في ثلاث وظائف:
+
+- {Der Mann, **der** dort steht, heißt Samir.} هو الفاعل: {Nominativ}.
+- {Der Mann, **den** ich gestern getroffen habe, heißt Samir.} هو المفعول به: {Akkusativ}.
+- {Der Mann, **dem** ich geholfen habe, heißt Samir.} الفعل {helfen} يطلب {Dativ}.
+
+لا تنظر إلى حالة الاسم في الجملة الرئيسية، فالمهم هو ما بعد الفاصلة.
+
+## الصيغ
+
+| | المذكر | المؤنث | المحايد | الجمع |
+| {Nominativ} | {der} | {die} | {das} | {die} |
+| {Akkusativ} | {den} | {die} | {das} | {die} |
+| {Dativ} | {dem} | {der} | {dem} | {denen} |
+
+هذه هي أدوات التعريف التي تعرفها، ولا يختلف في الجدول إلا {denen} في الجمع: {die Kollegen, denen ich schreibe} الزملاء الذين أكتب إليهم.
+
+## ثلاثة فروق عن العربية
+- **لا ضمير عائد.** نقول «الرجل الذي رأيته» بالهاء. أما الألمانية فتقول {der Mann, den ich gesehen habe} من دون {ihn}، لأن {den} تكفي.
+- **الاسم النكرة يحتاج إليها أيضًا.** نقول «أعرف رجلًا يعمل هنا» بلا «الذي». وفي الألمانية لا بد منها: {Ich kenne einen Mann, der hier arbeitet.}
+- **حرف الجر يأتي أولًا.** نقول «المرأة التي أعمل معها»، والألمانية تضع {mit} قبل الاسم الموصول: {die Frau, mit der ich arbeite}. وحرف الجر هو الذي يحدد الحالة: {der Kurs, für den ich mich interessiere} و{die Freunde, bei denen ich wohne}.
+
+## الفاصلة إلزامية
+تفصل الفاصلة دائمًا بين الجملتين. وإذا استمرت الجملة الرئيسية بعد جملة الصلة فضع فاصلتين: {Der Film, den wir gesehen haben, war lang.}
+
+> خذ صورة لعائلتك أو أصدقائك، ثم صِف كل شخص بجملة: {Das ist die Freundin, die in Köln wohnt. Das ist der Onkel, den ich oft besuche.}
+
+إن كنت ما زلت تتردد بين الحالتين فراجع أولًا [الفرق بين Akkusativ وDativ](tag:01-23).
+
+quiz: أكمل الجملة: {Der Kollege, ___ ich gestern geholfen habe, kommt aus Syrien.}
+- [ ] {der}
+- [ ] {den}
+- [x] {dem}
+! {Der Kollege} مفرد مذكر، والفعل {helfen} يطلب {Dativ}، وصيغة المذكر فيه هي {dem}.

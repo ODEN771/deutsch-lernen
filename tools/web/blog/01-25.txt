@@ -1,0 +1,174 @@
+tag: 01-25
+stufe: A1
+slug_de: nach-dem-weg-fragen
+links: speaking, a1, vocabulary
+siehe: 01-10, 01-07, 01-23
+vokabeln:
+- der Weg, -e | way, path | الطريق
+- die Kreuzung, -en | crossroads | تقاطع
+- die Ampel, -n | traffic lights | إشارة المرور
+- der Bahnhof, ¨-e | train station | محطة القطار
+- geradeaus | straight ahead | إلى الأمام مباشرة
+- abbiegen, biegt ab, ist abgebogen | to turn (off) | ينعطف
+- zu Fuß | on foot | سيرًا على الأقدام
+=== en
+titel: How to ask for directions in German
+seo: Ask for directions in German: phrases and answers
+meta: Ask the way in German and understand the reply: zum or zur, links, rechts, geradeaus, plus a model dialogue and phrases for when you get lost.
+alt: Two travellers look at a city map in an old town
+---
+{Entschuldigung, wie komme ich zum Bahnhof?}
+
+With this one question you can cross any German-speaking town. Change the last word and it takes you to the museum, the pharmacy or your hotel. The harder part is the answer, so this page prepares you for both.
+
+## Zum or zur?
+{Zu} takes the dative and joins with the article. Masculine and neuter places take {zum}, feminine places take {zur}.
+
+| Place | Question ending |
+| {der Bahnhof} | … {zum Bahnhof?} |
+| {das Museum} | … {zum Museum?} |
+| {die Apotheke} | … {zur Apotheke?} |
+
+If you do not know whether a place exists nearby, ask differently: {Gibt es hier in der Nähe eine Apotheke?} Is there a pharmacy near here? For a masculine word say {einen}: {Gibt es hier einen Supermarkt?}
+
+## Listen for these words
+People will not speak in single words, but three things carry the meaning: a direction, a place and a number.
+
+- **Direction:** {links} (left), {rechts} (right), {geradeaus} (straight on)
+- **Place:** {an der Ampel} (at the lights), {an der Kreuzung} (at the crossroads), {über die Brücke} (across the bridge)
+- **Number:** {die erste Straße} (the first street), {die zweite Straße} (the second street)
+
+Be careful with one pair. {Gerade} can mean "straight" or "just now", while {geradeaus} always means straight ahead.
+
+## A conversation in the old town
+A: {Entschuldigung, wie komme ich zum Museum?}
+
+B: {Gehen Sie geradeaus bis zur Ampel. Dann nehmen Sie die zweite Straße links.}
+
+A: {Die zweite Straße links. Ist es weit?}
+
+B: {Nein, zu Fuß sind es fünf Minuten.}
+
+A: {Vielen Dank!}
+
+Look at the third line. The traveller repeats the key words. This checks the information and gives the other person a chance to correct it.
+
+## When you did not catch it
+Asking again is normal. Choose one of these:
+
+- {Können Sie das bitte wiederholen?} Can you repeat that, please?
+- {Bitte etwas langsamer.} A little slower, please.
+- {Können Sie mir das auf der Karte zeigen?} Can you show me on the map?
+
+> Start with {Entschuldigung}, not with the question. It gives a stranger a second to notice that you are speaking to them.
+
+Then practise at home: open a map of your own town and describe the way from your door to the nearest shop. If the route includes a bus or tram, read about [tickets and zones](tag:01-10). To record yourself and compare, see how [speaking practice](page:speaking) works.
+
+quiz: You are looking for the pharmacy ({die Apotheke}). What do you ask?
+- [ ] {Wie komme ich zum Apotheke?}
+- [x] {Wie komme ich zur Apotheke?}
+- [ ] {Wie komme ich zu die Apotheke?}
+! {Apotheke} is feminine. {Zu} plus the dative article {der} becomes {zur}.
+=== de
+titel: Nach dem Weg fragen: einfache Sätze
+seo: Nach dem Weg fragen: Sätze und Dialog für A1
+meta: Wie komme ich zum Bahnhof? Lerne Fragen nach dem Weg, die Wörter links, rechts und geradeaus und einen kurzen Dialog auf Niveau A1.
+alt: Zwei Reisende schauen in einer Altstadt auf einen Stadtplan
+---
+„Entschuldigung, wie komme ich zum Bahnhof?“ Diese Frage ist sehr praktisch. Du änderst nur den Ort und kannst nach allem fragen.
+
+## Zum oder zur?
+
+| Ort | Frage |
+| der Bahnhof | Wie komme ich **zum** Bahnhof? |
+| das Museum | Wie komme ich **zum** Museum? |
+| die Apotheke | Wie komme ich **zur** Apotheke? |
+
+Du suchst einen Ort, aber du kennst keinen? Dann fragst du so: „Gibt es hier in der Nähe eine Apotheke?“ Oder: „Gibt es hier einen Supermarkt?“
+
+## Wichtige Wörter in der Antwort
+- Richtung: links, rechts, geradeaus
+- Ort: an der Ampel, an der Kreuzung, über die Brücke
+- Zahl: die erste Straße, die zweite Straße
+
+## Ein Dialog
+A: Entschuldigung, wie komme ich zum Museum?
+
+B: Gehen Sie geradeaus bis zur Ampel. Dann nehmen Sie die zweite Straße links.
+
+A: Die zweite Straße links. Ist es weit?
+
+B: Nein, zu Fuß sind es fünf Minuten.
+
+A: Vielen Dank!
+
+Person A wiederholt die wichtigen Wörter. Das ist eine gute Idee. So merkst du schnell, ob alles richtig ist.
+
+## Du verstehst die Antwort nicht?
+- Können Sie das bitte wiederholen?
+- Bitte etwas langsamer.
+- Können Sie mir das auf der Karte zeigen?
+
+> Sag zuerst „Entschuldigung“. Dann weiß die Person: Du sprichst mit ihr.
+
+Übe zu Hause: Wie kommst du von deiner Tür zum Supermarkt? Sprich laut. Fährst du mit Bus oder Bahn? Dann lies den Artikel über [Tickets und Zonen](tag:01-10).
+
+quiz: Du suchst die Apotheke. Wie fragst du?
+- [ ] Wie komme ich zum Apotheke?
+- [x] Wie komme ich zur Apotheke?
+- [ ] Wie komme ich zu die Apotheke?
+! Es heißt „die Apotheke“. Aus „zu der“ wird „zur“.
+=== ar
+titel: كيف تسأل عن الطريق بالألمانية؟
+seo: السؤال عن الطريق بالألمانية: جمل وحوار قصير
+meta: تعلّم كيف تسأل عن الطريق بالألمانية وتفهم الجواب: متى تقول zum ومتى zur، وكلمات الاتجاهات، وحوار كامل، وجمل تنقذك إذا لم تفهم.
+alt: مسافران ينظران إلى خريطة المدينة في بلدة قديمة
+---
+{Entschuldigung, wie komme ich zum Bahnhof?}
+
+عفوًا، كيف أصل إلى محطة القطار؟ غيّر الكلمة الأخيرة فقط، وستصل بالسؤال نفسه إلى المتحف أو الصيدلية أو الفندق. وبما أن فهم الجواب أصعب من طرح السؤال، ستجد هنا ما يلزمك للاثنين.
+
+## متى {zum} ومتى {zur}؟
+يندمج حرف الجر {zu} مع أداة التعريف. قل {zum} مع المذكر والمحايد، و{zur} مع المؤنث.
+
+| المكان | السؤال |
+| {der Bahnhof} | {Wie komme ich zum Bahnhof?} |
+| {das Museum} | {Wie komme ich zum Museum?} |
+| {die Apotheke} | {Wie komme ich zur Apotheke?} |
+
+وإن كنت لا تعرف هل يوجد المكان قريبًا منك، فاسأل: {Gibt es hier in der Nähe eine Apotheke?} هل توجد صيدلية قريبة من هنا؟ ومع المذكر: {Gibt es hier einen Supermarkt?}
+
+## كلمات تلتقطها من الجواب
+لا تحتاج إلى فهم كل كلمة. ركّز على ثلاثة أشياء:
+
+- **الاتجاه:** {links} يسارًا، {rechts} يمينًا، {geradeaus} إلى الأمام مباشرة
+- **المكان:** {an der Ampel} عند الإشارة، {an der Kreuzung} عند التقاطع، {über die Brücke} عبر الجسر
+- **الرقم:** {die erste Straße} الشارع الأول، {die zweite Straße} الشارع الثاني
+
+## حوار في البلدة القديمة
+A: {Entschuldigung, wie komme ich zum Museum?}
+
+B: {Gehen Sie geradeaus bis zur Ampel. Dann nehmen Sie die zweite Straße links.}
+
+A: {Die zweite Straße links. Ist es weit?}
+
+B: {Nein, zu Fuß sind es fünf Minuten.}
+
+A: {Vielen Dank!}
+
+لاحظ أن السائل كرر الكلمات المهمة: الشارع الثاني يسارًا. بهذا يتأكد من أنه فهم، ويمنح الطرف الآخر فرصة لتصحيحه. أما الجواب الأخير فمعناه أن المسافة خمس دقائق سيرًا على الأقدام.
+
+## إذا لم تفهم
+- {Können Sie das bitte wiederholen?} هل يمكنك إعادة ذلك من فضلك؟
+- {Bitte etwas langsamer.} أبطأ قليلًا من فضلك.
+- {Können Sie mir das auf der Karte zeigen?} هل يمكنك أن تريني ذلك على الخريطة؟
+
+> ابدأ دائمًا بكلمة {Entschuldigung} ثم توقف لحظة، فينتبه الشخص إلى أنك تخاطبه قبل أن تطرح سؤالك.
+
+تدرّب في البيت على وصف الطريق من بابك إلى أقرب متجر بصوت عالٍ. وإن كنت ستركب الحافلة أو القطار، فاقرأ عن [التذاكر والمناطق](tag:01-10).
+
+quiz: تبحث عن الصيدلية {die Apotheke}. كيف تسأل؟
+- [ ] {Wie komme ich zum Apotheke?}
+- [x] {Wie komme ich zur Apotheke?}
+- [ ] {Wie komme ich zu die Apotheke?}
+! كلمة {Apotheke} مؤنثة، و{zu} مع أداة {Dativ} المؤنثة {der} تصبح {zur}.

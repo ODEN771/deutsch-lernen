@@ -1,0 +1,179 @@
+tag: 01-09
+stufe: A1
+slug_de: fuenf-fehler-beim-deutschlernen
+links: beginners, grammar, exercises
+siehe: 01-11, 01-05, 01-15
+vokabeln:
+- der Fehler, - | mistake | الخطأ
+- verbessern | to correct, to improve | يصحّح، يحسّن
+- richtig | correct | صحيح
+- falsch | wrong | خاطئ
+- der Satz, ¨-e | sentence | الجملة
+- das Heft, -e | notebook | الدفتر
+- vergessen | to forget | ينسى
+=== en
+titel: Five common mistakes German beginners make (and the fix)
+seo: 5 common German mistakes beginners make, with fixes
+meta: Ich bin kalt, ich bin lernen, ich habe nicht Zeit: five typical German beginner mistakes, why English speakers make them and what to say instead.
+alt: A woman has an idea while she corrects a page, with crumpled paper beside her.
+---
+"{Ich bin kalt}" is a perfectly built sentence. It just tells people that you are a cold person. Most beginner mistakes are like this one: English thinking in German words, and each has a quick repair.
+
+## 1. Saying {ich bin kalt} when you need a jumper
+
+- Wrong: {Ich bin kalt.}
+- Right: {Mir ist kalt.}
+
+For feeling cold, warm or sick, German says "to me it is": {Mir ist warm}, {Mir ist schlecht}. Learn these as fixed phrases and leave the grammar behind them for later.
+
+## 2. Building an -ing form that does not exist
+
+- Wrong: {Ich bin lernen Deutsch.}
+- Right: {Ich lerne Deutsch.}
+
+German has one normal present tense. {Ich lerne} means "I learn" and "I am learning". To stress that it is happening now, add a small word: {Ich lerne gerade Deutsch.}
+
+## 3. Using {nicht} where {kein} belongs
+
+- Wrong: {Ich habe nicht Zeit.}
+- Right: {Ich habe keine Zeit.}
+
+Would the positive sentence have {ein} or no article at all before the noun? Then the negative is {kein}: {Ich habe ein Auto} becomes {Ich habe kein Auto}. Use {nicht} for verbs, adjectives and nouns with {der, die, das}: {Das Auto ist nicht neu.}
+
+## 4. Liking things with the wrong word
+
+- Wrong: {Ich mag schwimmen gehen gern.}
+- Right: {Ich gehe gern schwimmen.}
+
+Use {mögen} with a noun: {Ich mag Kaffee.} Use {gern} with a verb: {Ich trinke gern Kaffee.} {Gern} normally stands right after the verb in short sentences.
+
+## 5. Writing nouns with a small letter
+
+- Wrong: {Meine schwester hat einen hund.}
+- Right: {Meine Schwester hat einen Hund.}
+
+Every noun gets a capital, in the middle of the sentence too. The upside is that capitals show you where the nouns are when you read. And {ich} stays small unless it starts the sentence.
+
+## Make your mistakes work for you
+
+Do not try to fix all five this week. Pick the one you make most often, write three correct sentences about your own life, and read them aloud for a few days. Then take the next.
+
+> Keep a page with two columns: your sentence on the left, the corrected one on the right. After a month you will see that you repeat the same three or four patterns.
+
+A sixth candidate, the position of the verb, is big enough for its own article: [why the German verb comes second](tag:01-11). You can also test yourself with [exercises that explain the answer](page:exercises).
+
+quiz: Which sentence is correct?
+- [ ] {Ich habe nicht Hunger.}
+- [x] {Ich habe keinen Hunger.}
+- [ ] {Ich bin kein Hunger.}
+! {Hunger} is a noun without an article here, so you negate it with {kein}. {Der Hunger} is masculine and the object of {haben}: {keinen Hunger}.
+=== de
+titel: Fünf typische Fehler am Anfang und wie du sie verbesserst
+seo: 5 typische Fehler beim Deutschlernen verbessern
+meta: Mir ist kalt oder ich bin kalt? Kein oder nicht? Fünf Fehler, die viele Anfänger im Deutschen machen, mit dem richtigen Satz und einer kurzen Regel.
+alt: Eine Frau korrigiert ein Blatt und hat eine Idee, neben ihr liegt zerknülltes Papier.
+---
+Fehler sind normal. Diese fünf machen sehr viele Anfänger. Lies zuerst den falschen Satz und such den Fehler selbst.
+
+## 1. „Ich bin kalt“
+
+- Falsch: Ich bin kalt.
+- Richtig: **Mir ist kalt.**
+
+So sagst du auch: Mir ist warm. Mir ist schlecht.
+
+## 2. „Ich bin lernen“
+
+- Falsch: Ich bin lernen Deutsch.
+- Richtig: **Ich lerne Deutsch.**
+
+Im Deutschen gibt es nur ein normales Präsens. Du machst es jetzt? Dann sag „gerade“: Ich lerne gerade Deutsch.
+
+## 3. „Ich habe nicht Zeit“
+
+- Falsch: Ich habe nicht Zeit.
+- Richtig: **Ich habe keine Zeit.**
+
+Bei einem Nomen mit „ein“ oder ohne Artikel sagst du „kein“: Ich habe kein Auto. Bei Verben und Adjektiven sagst du „nicht“: Das Auto ist nicht neu.
+
+## 4. „Mögen“ und „gern“
+
+„Mögen“ steht mit einem Nomen: Ich mag Kaffee.
+„Gern“ steht mit einem Verb: Ich trinke gern Kaffee.
+
+## 5. Nomen klein schreiben
+
+- Falsch: Meine schwester hat einen hund.
+- Richtig: **Meine Schwester hat einen Hund.**
+
+Alle Nomen beginnen mit einem großen Buchstaben. Das Wort „ich“ schreibst du klein. Nur am Anfang vom Satz ist es groß.
+
+## Was hilft?
+
+Such einen Fehler aus. Schreib drei richtige Sätze über dein Leben und lies sie laut. Nächste Woche nimmst du den nächsten Fehler.
+
+> Mach zwei Spalten in deinem Heft: links dein Satz, rechts der richtige Satz.
+
+Auch das Verb steht oft falsch. Hier lernst du die [Position vom Verb](tag:01-11). Und hier kannst du [Übungen mit Erklärung](page:exercises) machen.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich habe nicht Hunger.
+- [x] Ich habe keinen Hunger.
+- [ ] Ich bin kein Hunger.
+! „Hunger“ ist ein Nomen und steht hier ohne Artikel. Deshalb sagst du „kein“. Es heißt „der Hunger“, also: keinen Hunger.
+=== ar
+titel: خمسة أخطاء شائعة في الألمانية يقع فيها المبتدئ العربي
+seo: أخطاء شائعة في الألمانية للمبتدئين العرب وتصحيحها
+meta: لماذا نقول Ich müde وننسى الفعل؟ خمسة أخطاء شائعة لدى المبتدئين العرب في اللغة الألمانية، مع سبب كل خطأ والجملة الصحيحة وطريقة عملية للتخلص منه.
+alt: امرأة تصحّح ورقة وتخطر لها فكرة، وبجانبها أوراق مجعّدة.
+---
+حين تقول {Ich müde} فأنت تترجم «أنا متعب» كلمة كلمة، والجملة العربية سليمة من دون فعل. المشكلة أن الألمانية لا تقبل جملة كهذه. كثير من أخطاء البداية يأتي من لغتنا الأم، وهذا يجعل توقّعها وإصلاحها أسهل.
+
+## 1. نسيان فعل الكينونة
+
+- خطأ: {Ich müde.}
+- صواب: {Ich bin müde.}
+
+لا جملة خبرية عادية في الألمانية بلا فعل. كلما قلت بالعربية جملة اسمية مثل «البيت كبير»، فابحث عن مكان {sein}: {Das Haus ist groß.}
+
+## 2. ترجمة «أشعر بالبرد» حرفياً
+
+- خطأ: {Ich bin kalt.}
+- صواب: {Mir ist kalt.}
+
+الجملة الأولى تصف شخصاً بارد الطباع. أما الشعور بالبرد أو الحر أو الغثيان فيُقال مع {mir}: {Mir ist warm} و{Mir ist schlecht}. احفظها جملاً جاهزة.
+
+## 3. الخلط بين {nicht} و{kein}
+
+- خطأ: {Ich habe nicht Zeit.}
+- صواب: {Ich habe keine Zeit.}
+
+إذا كان الاسم نكرة، أي مع {ein} أو بلا أداة، فانفِه بـ{kein}: {Ich habe kein Auto.} وإذا كان النفي للفعل أو الصفة فاستعمل {nicht}: {Das Auto ist nicht neu.}
+
+## 4. وضع {gern} في غير مكانها
+
+مع الاسم نستعمل {mögen}: {Ich mag Kaffee.}
+ومع الفعل نستعمل {gern}: {Ich trinke gern Kaffee.}
+
+فلا تبحث عن مقابل لعبارة «أحب أن أشرب»، بل قل ما تفعله وأضف {gern} بعد الفعل.
+
+## 5. كتابة الأسماء بحرف صغير
+
+- خطأ: {Meine schwester hat einen hund.}
+- صواب: {Meine Schwester hat einen Hund.}
+
+لا توجد في العربية حروف كبيرة وصغيرة، لذلك ننسى هذه القاعدة بسهولة. كل اسم في الألمانية يبدأ بحرف كبير أينما وقع في الجملة، أما {ich} فتُكتب بحرف صغير ما لم تبدأ بها الجملة.
+
+## كيف تتخلص منها؟
+
+اختر خطأً واحداً فقط هذا الأسبوع. اكتب ثلاث جمل صحيحة عن حياتك واقرأها بصوت عالٍ عدة أيام، ثم انتقل إلى الخطأ التالي.
+
+> خصّص صفحة من عمودين: جملتك في جهة، والجملة المصحّحة في الجهة الأخرى. ستلاحظ بعد أسابيع أن أخطاءك تتكرر في أنماط قليلة.
+
+ويبقى موضع الفعل، وقد شرحناه في مقال [ترتيب الجملة الألمانية](tag:01-11). ولتختبر نفسك جرّب [التمارين مع الشرح](page:exercises).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich habe nicht Hunger.}
+- [x] {Ich habe keinen Hunger.}
+- [ ] {Ich bin kein Hunger.}
+! كلمة {Hunger} اسم بلا أداة هنا، فننفيها بـ{kein}. وهي مذكّرة ومفعول به للفعل {haben}، لذلك نقول {keinen}.

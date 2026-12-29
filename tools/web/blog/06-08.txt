@@ -1,0 +1,162 @@
+tag: 06-08
+stufe: A2
+slug_de: erster-arbeitstag-unterlagen-und-saetze
+links: work, a2, speaking
+siehe: 05-02, 03-09, 05-21
+vokabeln:
+- der Arbeitstag, -e | working day | يوم عمل
+- die Personalabteilung, -en | HR department | قسم الموارد البشرية
+- der Vorgesetzte, -n / die Vorgesetzte, -n | superior, line manager | الرئيس المباشر
+- der Arbeitsvertrag, ¨-e | employment contract | عقد العمل
+- die Steuer-ID, -s | tax identification number | الرقم الضريبي
+- die Krankenkasse, -n | health insurance fund | صندوق التأمين الصحي
+- der Schlüssel, - | key | مفتاح
+- unterschreiben, unterschreibt, hat unterschrieben | to sign | يوقّع
+=== en
+titel: Your first day at a German job: papers and people
+seo: First day at work in Germany: what to bring and say
+meta: Which documents to have ready on your first day at work in Germany, who is who in the company, whether to say du or Sie, and what HR will ask you.
+alt: A woman and a man shake hands across an office desk with a laptop and coffee
+---
+{Guten Morgen, mein Name ist Lina Haddad. Ich habe heute meinen ersten Arbeitstag.} That is all you need at the reception desk. Someone will be called, someone will collect you, and then the day mostly consists of papers, names and doors.
+
+## Papers to have ready
+Many companies ask for these details before you start. If yours has not, bring them along:
+
+- {der Ausweis} or {der Reisepass}, and if you need one, your residence permit with permission to work
+- {die Steuer-ID}, your eleven-digit tax number
+- {die Sozialversicherungsnummer}, your social insurance number
+- the name of your {Krankenkasse}
+- {die Bankverbindung}, the account for your salary
+
+You no longer need a paper certificate from a statutory health insurer. You name the insurer, and the employer and the {Krankenkasse} exchange the data electronically (as of 2026).
+
+Your employer has a duty too. By the first day at the latest you must be given proof of the most important points: names and addresses of both sides, pay and working hours. Usually they are in your contract. This article is language help, not legal advice.
+
+## Who is who?
+
+| Person | Go there for |
+| {die Personalabteilung} | contract, documents, holiday |
+| {der} or {die Vorgesetzte} | your tasks, sick calls |
+| {die IT} | laptop, password, printer |
+| {der Betriebsrat} | the staff's interests; not every company has one |
+
+You may also be given a {Patin} or {Paten}: a colleague who looks after you in the first weeks. That person is the right one for small questions like {Wo ist die Toilette?}
+
+## Du or Sie on day one
+Listen before you choose. If your manager writes {Hallo Lina} and uses {du}, answer in the same way. If you hear nothing clear, begin with {Sie}. Nobody will mind, and the offer of {du} may come before lunch: {Wir sagen hier alle Du. Ist das okay für dich?} The rules behind it are in [Du or Sie](tag:02-23).
+
+## Questions you will hear
+- {Haben Sie gut hergefunden?} Did you find us all right? {Ja, danke, ganz gut.}
+- {Können Sie hier bitte unterschreiben?} Could you sign here, please?
+- {Bei welcher Krankenkasse sind Sie versichert?} Which health insurer are you with?
+
+You may ask for time before you sign: {Kann ich das bitte in Ruhe lesen?} And ask one thing yourself: {Wen rufe ich an, wenn ich krank bin?} Write down the name, number and time.
+
+> Be there ten minutes early, and try the journey once beforehand.
+
+For the days that follow, there are [phrases for the first week](tag:05-02). When your first salary arrives, we explain [how to read the payslip](tag:05-21).
+
+quiz: HR asks: {Bei welcher Krankenkasse sind Sie versichert?} Which answer fits?
+- [ ] {Bei der Sparkasse.}
+- [x] {Bei der AOK.}
+- [ ] {Bei der Personalabteilung.}
+! The AOK is a health insurer. {Die Sparkasse} is a bank: the words look alike, but only one of them covers your doctor's visits.
+=== de
+titel: Der erste Arbeitstag: Unterlagen, Personen und Sätze
+seo: Erster Arbeitstag: Welche Unterlagen brauche ich?
+meta: Was bringst du am ersten Arbeitstag mit, wer ist in der Firma wofür da, und sagst du du oder Sie? Einfache Sätze und eine Liste für den Start.
+alt: Eine Frau und ein Mann geben sich im Büro am Schreibtisch die Hand
+---
+„Guten Morgen, mein Name ist Lina Haddad. Ich habe heute meinen ersten Arbeitstag.“ Diese zwei Sätze brauchst du am Empfang. Dann holt dich jemand ab.
+
+## Diese Unterlagen brauchst du
+Viele Firmen fragen schon vorher danach. Wenn nicht, bring das alles mit:
+
+- deinen Ausweis oder Reisepass und, wenn nötig, deinen Aufenthaltstitel
+- deine Steuer-ID
+- deine Sozialversicherungsnummer
+- den Namen deiner Krankenkasse
+- deine Bankverbindung für das Gehalt
+
+Bist du gesetzlich versichert? Dann brauchst du keine Bescheinigung auf Papier mehr. Die Firma und die Krankenkasse tauschen die Daten elektronisch aus (Stand 2026).
+
+Auch die Firma hat eine Pflicht: Spätestens am ersten Tag musst du einen Nachweis über dein Gehalt und deine Arbeitszeit bekommen. Meistens steht beides im Arbeitsvertrag. Dieser Text ist keine Rechtsberatung.
+
+## Wer macht was?
+
+| Person | Thema |
+| die Personalabteilung | Vertrag, Unterlagen, Urlaub |
+| der oder die Vorgesetzte | deine Aufgaben, Krankmeldung |
+| die IT | Laptop, Passwort, Drucker |
+| der Betriebsrat | Interessen der Mitarbeiter (nicht in jeder Firma) |
+
+## Du oder Sie?
+Hör zuerst zu. Sagt deine Chefin „du“ zu dir? Dann kannst du auch „du“ sagen. Bist du nicht sicher? Dann beginn mit „Sie“. Vielleicht hörst du bald: „Wir sagen hier alle Du. Ist das okay für dich?“ Mehr dazu steht im Text [Du oder Sie?](tag:02-23).
+
+## Das fragt man dich vielleicht
+- Haben Sie gut hergefunden?
+- Können Sie hier bitte unterschreiben?
+- Bei welcher Krankenkasse sind Sie versichert?
+
+Lies alles, bevor du unterschreibst. Du kannst sagen: „Kann ich das bitte in Ruhe lesen?“ Stell auch selbst eine wichtige Frage: „Wen rufe ich an, wenn ich krank bin?“
+
+> Komm zehn Minuten früher. Fahr den Weg vorher einmal zur Probe.
+
+Für die nächsten Tage gibt es [Sätze für die erste Woche](tag:05-02).
+
+quiz: Die Personalabteilung fragt: „Bei welcher Krankenkasse sind Sie versichert?“ Welche Antwort passt?
+- [ ] Bei der Sparkasse.
+- [x] Bei der AOK.
+- [ ] Bei der Personalabteilung.
+! Die AOK ist eine Krankenkasse. Die Sparkasse ist eine Bank.
+=== ar
+titel: يومك الأول في عمل ألماني: الأوراق والأشخاص والجمل
+seo: أول يوم عمل في ألمانيا: ماذا تحضر وماذا تقول؟
+meta: الأوراق المطلوبة في أول يوم عمل في ألمانيا، ومن المسؤول عن ماذا في الشركة، ومتى تقول du أو Sie، والأسئلة التي ستسمعها في قسم الموظفين.
+alt: امرأة ورجل يتصافحان في مكتب عليه حاسوب محمول وفنجانا قهوة
+---
+{Guten Morgen, mein Name ist Lina Haddad. Ich habe heute meinen ersten Arbeitstag.} صباح الخير، اسمي لينا حداد، واليوم أول يوم عمل لي. بهاتين الجملتين تبدأ عند الاستقبال، ثم يأتي من يأخذك إلى مكانك.
+
+## أوراق جهّزها مسبقًا
+تطلب شركات كثيرة هذه البيانات قبل بدء العمل. فإن لم تطلبها منك فأحضرها معك:
+
+- {der Ausweis} أو {der Reisepass}: الهوية أو جواز السفر، ومعه تصريح الإقامة الذي يسمح بالعمل إن كنت تحتاج إليه
+- {die Steuer-ID}: الرقم الضريبي المكوّن من إحدى عشرة خانة
+- {die Sozialversicherungsnummer}: رقم التأمين الاجتماعي
+- اسم صندوق التأمين الصحي {die Krankenkasse}
+- {die Bankverbindung}: بيانات الحساب الذي يصل إليه الراتب
+
+ولا يحتاج المؤمَّن عليه في التأمين الصحي القانوني إلى شهادة ورقية بعد الآن: تذكر اسم الصندوق، فتتبادل الشركة والصندوق البيانات إلكترونيًا (حتى عام 2026).
+
+وعلى صاحب العمل واجب أيضًا: أن تحصل في اليوم الأول على أبعد تقدير على ما يثبت أهم الشروط، ومنها الراتب وساعات العمل. وهي مذكورة عادة في العقد. هذا المقال للمساعدة اللغوية وليس استشارة قانونية.
+
+## من المسؤول عن ماذا؟
+
+| الجهة | تذهب إليها من أجل |
+| {die Personalabteilung} | العقد والأوراق والإجازات |
+| {der Vorgesetzte} أو {die Vorgesetzte} | مهامك والإبلاغ عن المرض |
+| {die IT} | الحاسوب وكلمة المرور والطابعة |
+| {der Betriebsrat} | مصالح العاملين، ولا يوجد في كل شركة |
+
+وقد يُكلَّف زميل بمرافقتك في الأسابيع الأولى، ويسمى {der Pate}، والزميلة {die Patin}. اسأله عن الأمور الصغيرة بلا حرج.
+
+## {du} أم {Sie}؟
+استمع قبل أن تختار. إن خاطبك مديرك بصيغة {du} فرُدّ بمثلها. وإن لم يتضح الأمر فابدأ بصيغة {Sie}، فهي الخيار الآمن. وقد تسمع بعد قليل: {Wir sagen hier alle Du. Ist das okay für dich?} والتفاصيل في مقال [متى نقول du ومتى نقول Sie](tag:02-23).
+
+## أسئلة ستسمعها
+- {Haben Sie gut hergefunden?} هل وصلت إلينا بسهولة؟ والجواب: {Ja, danke, ganz gut.}
+- {Können Sie hier bitte unterschreiben?} هل يمكنك التوقيع هنا؟
+- {Bei welcher Krankenkasse sind Sie versichert?} في أي صندوق تأمين صحي أنت؟
+
+لا توقّع على ما لم تقرأه: {Kann ich das bitte in Ruhe lesen?} هل يمكنني قراءته على مهل؟ واسأل أنت أيضًا سؤالًا مهمًا: {Wen rufe ich an, wenn ich krank bin?} بمن أتصل إذا مرضت؟ ثم دوّن الاسم والرقم.
+
+> احضر قبل الموعد بعشر دقائق، وجرّب الطريق مرة قبل ذلك اليوم.
+
+وللأيام التالية أعددنا [جمل الأسبوع الأول في العمل](tag:05-02)، وحين يصلك أول راتب اقرأ [كيف تفهم كشف الراتب](tag:05-21).
+
+quiz: يسألك قسم الموظفين: {Bei welcher Krankenkasse sind Sie versichert?} أي جواب مناسب؟
+- [ ] {Bei der Sparkasse.}
+- [x] {Bei der AOK.}
+- [ ] {Bei der Personalabteilung.}
+! {AOK} صندوق تأمين صحي. أما {die Sparkasse} فهي بنك، والكلمتان متشابهتان في الشكل فقط.

@@ -1,0 +1,146 @@
+tag: 11-08
+stufe: B1
+slug_de: lesen-in-der-deutschpruefung
+links: exams, reading, goethe, telc
+siehe: 08-06, 09-06, 05-18
+vokabeln:
+- das Leseverstehen | reading comprehension | فهم المقروء
+- die Aufgabe, -n | task | سؤال، تمرين
+- überfliegen, überfliegt, hat überflogen | to skim | يقرأ قراءة سريعة
+- markieren, markiert, hat markiert | to mark, to highlight | يضع علامة
+- die Überschrift, -en | heading | عنوان
+- der Antwortbogen, ¨- | answer sheet | ورقة الإجابات
+- spätestens | at the latest | في أقصى حد، على أبعد تقدير
+=== en
+titel: German reading exams: strategies that save time
+seo: German reading exam: strategies for A2 and B1
+meta: Read the task first, choose the right way of reading and watch small words such as nur or spätestens. Strategies for the reading part of German exams.
+alt: A woman in an exam room marks a line in a booklet with a yellow highlighter, two other people work behind her
+---
+Nobody in a reading exam asks whether you understood every word. The questions ask whether you found one fact, one opinion or one main idea. So the first decision is how to read, and it depends on the task.
+
+## Three ways of reading
+
+| Task | What you do |
+| match headings to texts | skim: What is the text about as a whole? |
+| find an advert for a person | scan: look only for the conditions |
+| answer {richtig} or {falsch}, a, b or c | read closely: one or two sentences, word by word |
+
+Many people read everything closely and run out of time. An advert that fails on the first condition needs no second look.
+
+## Task first, text second
+1. Read the task and mark what must be true: place, time, person, price.
+2. Read the text and look for that information.
+3. Put your finger on the sentence that proves your answer. No sentence, no proof.
+
+The words will rarely match. The task says {Der Eintritt ist kostenlos}, the text says {Sie zahlen nichts}. If an option repeats a word from the text exactly, check it twice.
+
+## Small words, big effect
+Wrong options often fail because of one short word:
+
+- {nur}: {Der Kurs ist nur für Frauen.}
+- {erst}: {Das Büro öffnet erst um zehn.} Not before ten.
+- {spätestens}: {Bitte melden Sie sich spätestens am Freitag an.} Friday is the last day.
+- {außer}: {täglich außer montags} means every day but Monday.
+- {kaum}: {Es gibt kaum Parkplätze.} Hardly any.
+
+> When you match people and adverts, sometimes no advert fits. The answer is then 0 or x, depending on the exam. Read in the instructions what applies to yours.
+
+## Divide the minutes
+In Goethe B1, reading takes 65 minutes for five parts, including the time to copy your answers to the {Antwortbogen}. In telc B1, reading shares 90 minutes with the language section {Sprachbausteine}. So decide before the exam how long each part may take.
+
+If you are stuck, mark your best guess, put a small sign beside it and go on. In its tips for B1 reading, the Goethe-Institut points out that wrong answers cost no points. An empty line is therefore the one answer that can never be right.
+
+An unknown word is no reason to stop either. Read on to the end of the sentence, because the next words often explain it.
+
+For the ear there are other tricks, which we collect in [listening exam strategies](tag:08-06). The whole plan for Goethe B1 is in [this guide](tag:09-06). Our own practice sets are independent of the exam providers. You find the official sample papers on the providers' websites.
+
+quiz: You read: {Der Kurs ist für Anfänger. Anmeldung bis spätestens Freitag, 12 Uhr.} What is true?
+- [ ] {Man kann sich am Freitagabend noch anmelden.}
+- [x] {Man muss für den Kurs noch nichts können.}
+- [ ] {Der Kurs beginnt am Freitag um 12 Uhr.}
+! {Für Anfänger} means that no earlier knowledge is needed. Friday at 12 is the end of registration, not the start of the course.
+=== de
+titel: Lesen in der Prüfung: So sparst du Zeit
+seo: Leseverstehen in der Deutschprüfung: Strategien
+meta: Erst die Aufgabe, dann der Text: Mit diesen Strategien für das Leseverstehen findest du Antworten schneller und erkennst typische Fallen.
+alt: Eine Frau markiert in einem Prüfungsraum eine Zeile mit einem gelben Textmarker
+---
+Im Leseverstehen musst du nicht jedes Wort verstehen. Du sollst bestimmte Informationen finden. Deshalb liest du nicht jeden Text gleich.
+
+## Drei Arten zu lesen
+
+| Aufgabe | So liest du |
+| Überschriften zuordnen | Überfliege den Text: Worum geht es? |
+| Anzeigen für Personen finden | Such nur die wichtigen Bedingungen. |
+| richtig oder falsch, a, b oder c | Lies ein oder zwei Sätze sehr genau. |
+
+## Zuerst die Aufgabe
+1. Lies die Aufgabe und markiere wichtige Wörter: Ort, Zeit, Person, Preis.
+2. Such diese Information im Text.
+3. Zeig auf den Satz, der deine Antwort beweist.
+
+Meistens benutzt der Text andere Wörter als die Aufgabe. In der Aufgabe steht zum Beispiel „Der Eintritt ist kostenlos“, im Text steht „Sie zahlen nichts“.
+
+## Kleine Wörter sind wichtig
+- nur: Der Kurs ist nur für Frauen.
+- erst: Das Büro öffnet erst um zehn.
+- spätestens: Bitte melden Sie sich spätestens am Freitag an.
+- außer: Wir haben täglich außer montags geöffnet.
+
+> Manchmal passt keine Anzeige zu einer Person. Dann schreibst du 0 oder x. Lies in der Anleitung, was in deiner Prüfung gilt.
+
+## Achte auf die Zeit
+Das Lesen dauert beim Goethe-Zertifikat B1 65 Minuten und hat fünf Teile. In dieser Zeit musst du auch die Antworten auf den Antwortbogen übertragen. Plan deshalb vor der Prüfung, wie lange du für jeden Teil brauchst.
+
+Du weißt eine Antwort nicht? Kreuz trotzdem etwas an und mach weiter. Das Goethe-Institut schreibt in seinen Tipps, dass es für falsche Antworten keinen Punktabzug gibt.
+
+Auch für das Hören gibt es eigene Tipps: [Strategien für das Hörverstehen](tag:08-06). Einen Lernplan findest du im Text über die [Goethe-Prüfung B1](tag:09-06).
+
+quiz: Du liest: Der Kurs ist für Anfänger. Anmeldung bis spätestens Freitag, 12 Uhr. Was ist richtig?
+- [ ] Man kann sich am Freitagabend noch anmelden.
+- [x] Man muss für den Kurs noch nichts können.
+- [ ] Der Kurs beginnt am Freitag um 12 Uhr.
+! „Für Anfänger“ bedeutet: Man braucht keine Vorkenntnisse. Am Freitag um 12 Uhr endet nur die Anmeldung.
+=== ar
+titel: القراءة في امتحان الألمانية: كيف توفّر الوقت؟
+seo: امتحان القراءة بالألمانية: استراتيجيات A2 وB1
+meta: ابدأ بالسؤال لا بالنص، واختر طريقة القراءة المناسبة، وانتبه إلى كلمات صغيرة مثل nur وspätestens. نصائح عملية لقسم القراءة في امتحانات الألمانية.
+alt: امرأة في قاعة امتحان تضع خطًا على نص بقلم تظليل أصفر، وخلفها شخصان يكتبان
+---
+لا يسألك امتحان القراءة إن كنت قد فهمت كل كلمة، بل إن كنت قد وجدت معلومة معينة أو رأيًا أو فكرة رئيسية. ومن يقرأ كل نص من أوله إلى آخره ببطء يخسر الوقت قبل أن يخسر الدرجات.
+
+## ثلاث طرائق للقراءة
+
+| المهمة | كيف تقرأ؟ |
+| اختيار عنوان لكل نص | قراءة سريعة: ما موضوع النص عمومًا؟ |
+| إيجاد إعلان يناسب شخصًا | ابحث عن الشروط فقط |
+| {richtig} أو {falsch}، أو a وb وc | اقرأ جملة أو جملتين بدقة شديدة |
+
+## السؤال أولًا
+1. اقرأ السؤال وعلّم ما يجب أن يتحقق: المكان، الوقت، الشخص، السعر.
+2. ابحث عن هذه المعلومة في النص.
+3. ضع إصبعك على الجملة التي تثبت إجابتك. إن لم تجد جملة فليس لديك دليل.
+
+نادرًا ما يستعمل النص كلمات السؤال نفسها. قد يقول السؤال {Der Eintritt ist kostenlos} ويقول النص {Sie zahlen nichts}. وإذا كرر أحد الخيارات كلمة من النص حرفيًا فراجعه مرتين.
+
+## كلمات صغيرة تقلب المعنى
+- {nur} فقط: {Der Kurs ist nur für Frauen.} الدورة للنساء فقط.
+- {erst} ليس قبل: {Das Büro öffnet erst um zehn.} لا يفتح المكتب قبل العاشرة.
+- {spätestens} في أقصى حد: {spätestens am Freitag}، أي إن الجمعة آخر يوم.
+- {außer} ما عدا: {täglich außer montags} كل يوم ما عدا الاثنين.
+
+> في مطابقة الأشخاص بالإعلانات قد لا يناسب أي إعلان أحدهم. عندها تكتب 0 أو x بحسب الامتحان، فاقرأ التعليمات جيدًا.
+
+## قسّم الدقائق
+مدة القراءة في امتحان {Goethe B1} هي 65 دقيقة لخمسة أجزاء، ويدخل فيها نقل الإجابات إلى {der Antwortbogen}. وفي {telc B1} تشترك القراءة مع قسم {Sprachbausteine} في 90 دقيقة. حدّد إذن قبل الامتحان كم دقيقة تعطي كل جزء.
+
+إذا لم تعرف الإجابة فاختر الأرجح، وضع علامة صغيرة، وتابع. يذكر معهد غوته في نصائحه لقراءة B1 أن الإجابة الخاطئة لا تُنقص درجاتك. وإذا صادفتك كلمة مجهولة فأكمل الجملة، فكثيرًا ما يشرحها ما بعدها.
+
+لقسم الاستماع حيل أخرى تجدها في [استراتيجيات امتحان الاستماع](tag:08-06)، وخطة التحضير كاملة في [دليل Goethe B1](tag:09-06).
+
+quiz: تقرأ: {Der Kurs ist für Anfänger. Anmeldung bis spätestens Freitag, 12 Uhr.} ما الصحيح؟
+- [ ] {Man kann sich am Freitagabend noch anmelden.}
+- [x] {Man muss für den Kurs noch nichts können.}
+- [ ] {Der Kurs beginnt am Freitag um 12 Uhr.}
+! {Für Anfänger} تعني أنك لا تحتاج إلى معرفة سابقة. أما الجمعة الساعة 12 فهي نهاية التسجيل لا بداية الدورة.

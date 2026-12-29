@@ -1,0 +1,172 @@
+tag: 09-30
+stufe: A2
+slug_de: ueber-plaene-sprechen
+links: speaking, a2, exercises
+siehe: 07-09, 07-21, 08-10
+vokabeln:
+- der Plan, ¨-e | plan | خطة
+- vorhaben, hat vor, hat vorgehabt | to have planned, to intend | ينوي
+- umziehen, zieht um, ist umgezogen | to move (house) | ينتقل إلى مسكن آخر
+- einrichten, richtet ein, hat eingerichtet | to furnish, to set up | يؤثّث
+- überlegen, überlegt, hat überlegt | to think about, to consider | يفكّر في
+- wahrscheinlich | probably | على الأرجح
+- klappen, klappt, hat geklappt | to work out | ينجح (الأمر)، يسير كما خُطّط له
+=== en
+titel: How to talk about plans in German
+seo: Talk about plans in German: vorhaben, wollen, mal sehen
+meta: Ask about plans, say how sure you are and change them politely: German phrases with vorhaben, wollen, überlegen and mal sehen, plus a short dialogue.
+alt: A bright room with a bed, a desk, an armchair and a guitar, open moving boxes on the floor
+---
+{Und, was hast du am Wochenende vor?} This question comes up on Thursdays by the coffee machine and on Fridays in class. It uses {vorhaben}, a verb that English does not really have: to have something planned.
+
+## Vorhaben: small verb, two habits
+{Vorhaben} is separable, so {vor} goes to the end:
+
+- {Ich habe am Samstag viel vor.} I have a lot planned for Saturday.
+- {Hast du heute Abend schon etwas vor?} Do you have plans for tonight?
+- {Nein, ich habe noch nichts vor.}
+
+To name the plan with a verb, add {zu} and an infinitive: {Ich habe vor, im Oktober umzuziehen.} With separable verbs the {zu} slips into the middle: {umzuziehen, einzukaufen, anzurufen}. There is more on this in [the infinitive with zu](tag:07-21).
+
+## How sure are you?
+
+| Certainty | What you say |
+| It is fixed. | {Am Montag ziehe ich um. Das steht fest.} |
+| You intend to. | {Ich will mein Zimmer neu einrichten.} |
+| Quite likely. | {Wahrscheinlich kaufe ich ein Regal.} |
+| You are considering it. | {Ich überlege, ob ich ein Sofa brauche.} |
+| Open. | {Mal sehen. Das weiß ich noch nicht.} |
+
+Notice the first line. German often uses the plain present for a fixed plan. When {werden} is the better choice is explained in [does the future need werden?](tag:07-09)
+
+{Ich will} is fine for your own plans among friends. When you order or ask for something, {ich möchte} sounds friendlier.
+
+## Moving in: a dialogue
+
+- {Was hast du am Samstag vor?}
+- {Ich will endlich meine Kartons auspacken. Und du?}
+- {Noch nichts. Soll ich dir helfen?}
+- {Das wäre toll! Danach können wir zusammen kochen.}
+- {Gern. Um wie viel Uhr soll ich kommen?}
+- {Passt dir elf Uhr?}
+- {Ja, das passt gut. Bis Samstag!}
+
+{Passt dir …?} asks whether a time suits someone. The person is in the dative: {Passt dir das? Passt Ihnen Dienstag?}
+
+## When the plan changes
+Plans fall through everywhere. These sentences keep things friendly:
+
+- {Es klappt am Samstag leider nicht.} Saturday won't work, unfortunately.
+- {Mir ist etwas dazwischengekommen.} Something has come up.
+- {Können wir das auf Sonntag verschieben?} Can we move it to Sunday?
+
+> Say it as early as you can, and offer a new date in the same message. Then nobody has to ask twice.
+
+Your turn: take the last three months of the year and write one fixed plan, one intention and one open idea. For example: {Im Oktober beginnt mein Kurs. Ich habe vor, jeden Tag zehn Minuten zu lesen. Vielleicht fahre ich im Dezember nach Köln.} On Monday you can then tell people [how your weekend really was](tag:08-10).
+
+quiz: Complete the sentence: {Ich habe vor, im Oktober ___.}
+- [ ] {zu umziehen}
+- [x] {umzuziehen}
+- [ ] {ziehe um}
+! After {Ich habe vor} you need an infinitive with {zu}. {Umziehen} is separable, so {zu} stands between {um} and {ziehen}.
+=== de
+titel: Über Pläne sprechen: Was hast du vor?
+seo: Über Pläne sprechen: Was hast du vor?
+meta: Was hast du am Wochenende vor? Lerne einfache Sätze über Pläne, sag, wie sicher du bist, und verschiebe einen Termin freundlich. Mit Dialog.
+alt: Ein helles Zimmer mit Bett, Schreibtisch, Sessel und Gitarre, auf dem Boden stehen offene Umzugskartons
+---
+„Was hast du am Wochenende vor?“ Das fragen Freunde und Kollegen oft. Das Verb heißt „vorhaben“. Es bedeutet: einen Plan haben.
+
+## Das Verb „vorhaben“
+„Vorhaben“ ist trennbar. Das Wort „vor“ steht am Ende:
+
+- Ich habe am Samstag viel vor.
+- Hast du heute Abend schon etwas vor?
+- Nein, ich habe noch nichts vor.
+
+Mit einem zweiten Verb brauchst du „zu“: Ich habe vor, im Oktober umzuziehen. Bei trennbaren Verben steht „zu“ in der Mitte: umzuziehen, einzukaufen, anzurufen. Mehr Beispiele findest du beim [Infinitiv mit zu](tag:07-21).
+
+## Wie sicher ist dein Plan?
+
+| So sicher ist es | Das sagst du |
+| ganz sicher | Am Montag ziehe ich um. Das steht fest. |
+| Du willst es. | Ich will mein Zimmer neu einrichten. |
+| ziemlich sicher | Wahrscheinlich kaufe ich ein Regal. |
+| Du denkst noch nach. | Ich überlege, ob ich ein Sofa brauche. |
+| offen | Mal sehen. Das weiß ich noch nicht. |
+
+Für einen sicheren Plan reicht oft das Präsens. Wann brauchst du „werden“? Das steht im Artikel über das [Futur](tag:07-09).
+
+## Ein Dialog
+- Was hast du am Samstag vor?
+- Ich will endlich meine Kartons auspacken. Und du?
+- Noch nichts. Soll ich dir helfen?
+- Das wäre toll! Danach können wir zusammen kochen.
+- Gern. Um wie viel Uhr soll ich kommen?
+- Passt dir elf Uhr?
+- Ja, das passt gut. Bis Samstag!
+
+## Der Plan ändert sich
+- Es klappt am Samstag leider nicht.
+- Mir ist etwas dazwischengekommen.
+- Können wir das auf Sonntag verschieben?
+
+> Sag früh Bescheid und nenne gleich einen neuen Termin.
+
+Schreib jetzt drei Sätze über deine Pläne bis Dezember. Ein Beispiel: „Im Oktober beginnt mein Kurs. Vielleicht fahre ich im Dezember nach Köln.“ Nach dem Wochenende kannst du dann [davon erzählen](tag:08-10).
+
+quiz: Ergänze: Ich habe vor, im Oktober ___.
+- [ ] zu umziehen
+- [x] umzuziehen
+- [ ] ziehe um
+! Nach „Ich habe vor“ steht der Infinitiv mit „zu“. „Umziehen“ ist trennbar. Deshalb steht „zu“ in der Mitte: umzuziehen.
+=== ar
+titel: كيف تتحدث عن خططك بالألمانية؟
+seo: التحدث عن الخطط بالألمانية: vorhaben وMal sehen
+meta: اسأل عن خطط غيرك، وعبّر عن درجة تأكدك، وأجّل موعدًا بلطف: جمل ألمانية بسيطة مع الفعل vorhaben وعبارة Mal sehen وحوار قصير عن الانتقال.
+alt: غرفة مضيئة فيها سرير ومكتب ومقعد وغيتار، وعلى الأرض صناديق انتقال مفتوحة
+---
+{Was hast du am Wochenende vor?} ما خططك لنهاية الأسبوع؟ ستسمع هذا السؤال من زملائك وأصدقائك كثيرًا، ونهاية الأسبوع في ألمانيا هي السبت والأحد. والفعل المستعمل هنا {vorhaben}، ومعناه «ينوي» أو «لديه خطة».
+
+## الفعل vorhaben
+هو فعل منفصل، فتذهب {vor} إلى آخر الجملة:
+
+- {Ich habe am Samstag viel vor.} لديّ خطط كثيرة يوم السبت.
+- {Hast du heute Abend schon etwas vor?} هل لديك خطة لهذا المساء؟
+- {Nein, ich habe noch nichts vor.} لا، ليس لديّ شيء بعد.
+
+ولتذكر ما تنوي فعله استعمل {zu} مع المصدر: {Ich habe vor, im Oktober umzuziehen.} أنوي الانتقال إلى مسكن آخر في أكتوبر. والعربية تقول «أنوي أن أنتقل»، فتقوم {zu} هنا بدور قريب من «أن». ومع الأفعال المنفصلة تدخل {zu} في وسط الكلمة: {umzuziehen, einzukaufen, anzurufen}. والمزيد في [المصدر مع zu](tag:07-21).
+
+## ما درجة تأكدك؟
+
+| الدرجة | ماذا تقول |
+| أمر محسوم | {Am Montag ziehe ich um. Das steht fest.} |
+| نية واضحة | {Ich will mein Zimmer neu einrichten.} |
+| على الأرجح | {Wahrscheinlich kaufe ich ein Regal.} |
+| ما زلت تفكر | {Ich überlege, ob ich ein Sofa brauche.} |
+| مفتوح | {Mal sehen. Das weiß ich noch nicht.} |
+
+لاحظ أن السطر الأول في زمن الحاضر مع أنه عن المستقبل. لا تحتاج الألمانية دائمًا إلى ما يقابل «سوف»، وتجد التفصيل في مقال [المستقبل وwerden](tag:07-09). أما {Mal sehen} فتشبه قولنا «سنرى».
+
+## حوار عن غرفة جديدة
+- {Was hast du am Samstag vor?} ماذا ستفعل يوم السبت؟
+- {Ich will endlich meine Kartons auspacken. Und du?} أريد أن أفرغ صناديقي أخيرًا. وأنت؟
+- {Noch nichts. Soll ich dir helfen?} لا شيء بعد. هل أساعدك؟
+- {Das wäre toll! Danach können wir zusammen kochen.} سيكون ذلك رائعًا! وبعدها يمكننا أن نطبخ معًا.
+- {Gern. Passt dir elf Uhr?} بكل سرور. هل تناسبك الساعة الحادية عشرة؟
+- {Ja, das passt gut. Bis Samstag!} نعم، تناسبني. إلى اللقاء يوم السبت!
+
+## إذا تغيّرت الخطة
+- {Es klappt am Samstag leider nicht.} للأسف لن ينجح الأمر يوم السبت.
+- {Mir ist etwas dazwischengekommen.} طرأ لي أمر.
+- {Können wir das auf Sonntag verschieben?} هل يمكننا تأجيل ذلك إلى الأحد؟
+
+> أبلغ الآخرين مبكرًا، واقترح موعدًا بديلًا في الرسالة نفسها.
+
+والآن اكتب ثلاث جمل عن خططك حتى نهاية العام: خطة محسومة، ونية، وفكرة مفتوحة. مثال: {Im Oktober beginnt mein Kurs. Vielleicht fahre ich im Dezember nach Köln.} وبعد العطلة يمكنك أن تحكي [كيف كانت نهاية الأسبوع](tag:08-10).
+
+quiz: أكمل الجملة: {Ich habe vor, im Oktober ___.}
+- [ ] {zu umziehen}
+- [x] {umzuziehen}
+- [ ] {ziehe um}
+! بعد {Ich habe vor} يأتي المصدر مع {zu}. ولأن {umziehen} فعل منفصل تقع {zu} بين {um} و{ziehen} وتُكتب الكلمة متصلة.

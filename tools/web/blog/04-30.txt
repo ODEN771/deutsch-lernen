@@ -1,0 +1,127 @@
+tag: 04-30
+stufe: B1
+slug_de: tanz-in-den-mai-walpurgisnacht
+links: b1, vocabulary, listening
+siehe: 05-01, 04-01, 03-10
+vokabeln:
+- die Walpurgisnacht (Sg.) | Walpurgis Night | ليلة فالبورغيس
+- die Hexe, -n | witch | ساحرة
+- der Brauch, ¨-e | custom | عادة، تقليد
+- das Feuer, - | fire, bonfire | نار
+- der Streich, -e | prank | مقلب
+- hineinfeiern, feiert hinein, hat hineingefeiert | to celebrate past midnight into (a new day) | يحتفل حتى دخول يوم جديد
+- der Feiertag, -e | public holiday | عطلة رسمية
+=== en
+titel: Tanz in den Mai and Walpurgis Night
+seo: Tanz in den Mai and Walpurgisnacht: 30 April explained
+meta: Why Germany dances on the evening of 30 April, how a saint and the witches ended up in the same night, and why it is in den Mai and not im Mai.
+alt: Two friends with shopping bags walk past a carousel at a town fair
+---
+The posters go up in mid-April: {Tanz in den Mai, 30. April, Beginn 20 Uhr}. Clubs, villages and dance schools invite people to dance from one month into the next. It works so well because 1 May is a public holiday in all of Germany, so most people can sleep in.
+
+## A saint lends her name
+The same night has an older name, {die Walpurgisnacht}. It goes back to Saint Walburga, an abbess who lived in the 8th century and led the monastery of Heidenheim, in what is now Bavaria. According to tradition, she was made a saint on 1 May, around the year 870. The night before her day became Walpurgis Night.
+
+She had nothing to do with witches. Popular belief said that they met on this night on the Brocken, the highest mountain in the Harz, to celebrate with the devil. In the 16th and 17th centuries, such ideas had terrible results: people were accused in witch trials and killed. Later, Goethe put the night on the Brocken into his play {Faust} and made it famous.
+
+Whether the customs are older than Christianity, as you often read, is not certain.
+
+## The Harz on 30 April
+Today it is mostly a costume party. More than 20 places in the Harz celebrate, among them Thale and Schierke. Visitors dress up as witches and devils, and there is music and a fire. In 2025 the police counted more than 45,000 guests in the region.
+
+## Elsewhere: fires, trees and pranks
+- In many places people light {ein Maifeuer} or {ein Hexenfeuer}.
+- In some regions, above all in the south, young people play pranks. A doormat or a garden gate may turn up somewhere else the next morning.
+- Villages put up a decorated tree. That story belongs to [1 May](tag:05-01).
+
+Many people do none of this and simply enjoy the long evening, for example at a spring fair.
+
+## In den Mai or im Mai?
+The name of the party is a small grammar lesson. {In} with the accusative shows a movement from one place, or here one month, into another:
+
+| Case | Example | Meaning |
+| accusative | {Wir tanzen **in den** Mai.} | from April into May |
+| dative | {Wir heiraten **im** Mai.} | at some time in May |
+
+You find the same pattern in {ins neue Jahr feiern} and in {jemanden in den April schicken}, playing an [April Fools joke](tag:04-01) on someone. If you want to repeat the rule, read about [two-way prepositions](tag:03-10).
+
+> Invitations for this evening are easy to answer: {Gehst du heute Abend zum Tanz in den Mai?} {Ja, gern! Um wie viel Uhr geht es los?}
+
+quiz: Complete the sentence: {Heute ist der 30. April. Heute Nacht feiern wir in ___ Mai hinein.}
+- [ ] {dem}
+- [x] {den}
+- [ ] {der}
+! {Hinein} shows the movement from April into May, so you need the accusative: {in den Mai}. {Im Mai} would mean "during May".
+=== de
+titel: Tanz in den Mai und Walpurgisnacht
+seo: Tanz in den Mai: Was feiert man am 30. April?
+meta: Am 30. April tanzen viele Menschen in den Mai. Lies, woher die Walpurgisnacht ihren Namen hat und warum es „in den Mai“ heißt und nicht „im Mai“.
+alt: Zwei Freundinnen mit Einkaufstaschen gehen auf einem Stadtfest an einem Karussell vorbei
+---
+„Tanz in den Mai, 30. April, Beginn 20 Uhr“: Solche Plakate siehst du im April in vielen Orten. Die Menschen tanzen am Abend vom April in den Mai. Der 1. Mai ist in ganz Deutschland ein Feiertag. Deshalb können die meisten am nächsten Morgen lange schlafen.
+
+## Woher kommt der Name Walpurgisnacht?
+Der Name erinnert an die heilige Walburga. Sie lebte im 8. Jahrhundert und leitete das Kloster Heidenheim im heutigen Bayern. Nach der Überlieferung wurde sie um das Jahr 870 an einem 1. Mai heiliggesprochen.
+
+Mit Hexen hatte sie nichts zu tun. Im Volksglauben trafen sich die Hexen in dieser Nacht auf dem Brocken im Harz. Im 16. und 17. Jahrhundert hatte der Glaube an Hexen schlimme Folgen: Viele unschuldige Menschen wurden angeklagt und getötet. Später machte Goethe die Nacht auf dem Brocken in seinem Drama „Faust“ berühmt.
+
+## Wie feiert man heute?
+- Im Harz feiern mehr als 20 Orte, zum Beispiel Thale und Schierke. Viele Gäste verkleiden sich als Hexen oder Teufel.
+- An vielen Orten gibt es ein Maifeuer.
+- In manchen Regionen, vor allem im Süden, machen junge Leute Streiche. Dann liegt die Fußmatte am Morgen vielleicht vor einer anderen Tür.
+
+Zum 1. Mai gehört in vielen Dörfern ein geschmückter Baum. Mehr darüber steht im Artikel über den [1. Mai](tag:05-01). Viele Menschen machen aber nichts davon und genießen einfach den freien Abend.
+
+## „In den Mai“ oder „im Mai“?
+
+| Fall | Beispiel | Bedeutung |
+| Akkusativ | Wir tanzen **in den** Mai. | vom April in den Mai |
+| Dativ | Wir heiraten **im** Mai. | irgendwann in diesem Monat |
+
+Der Akkusativ zeigt eine Bewegung, hier von einem Monat in den nächsten. So ist es auch bei „ins neue Jahr feiern“. Die Regel findest du im Text über [Wechselpräpositionen](tag:03-10).
+
+> Eine Einladung klingt so: „Gehst du heute Abend zum Tanz in den Mai?“ Du kannst antworten: „Ja, gern! Um wie viel Uhr geht es los?“
+
+quiz: Ergänze: Heute ist der 30. April. Heute Nacht feiern wir in ___ Mai hinein.
+- [ ] dem
+- [x] den
+- [ ] der
+! „Hinein“ zeigt die Bewegung vom April in den Mai. Deshalb steht der Akkusativ: in den Mai. „Im Mai“ bedeutet: während dieses Monats.
+=== ar
+titel: ليلة 30 أبريل في ألمانيا: Tanz in den Mai وليلة فالبورغيس
+seo: ليلة فالبورغيس وTanz in den Mai: ما قصة 30 أبريل؟
+meta: لماذا يحتفل كثيرون في ألمانيا مساء 30 أبريل؟ قصة القديسة فالبورغا وحكايات الساحرات على جبل بروكن، والفرق بين in den Mai وim Mai.
+alt: صديقتان تحملان أكياس تسوق وتمران بدوّامة خيل في مهرجان المدينة
+---
+في منتصف أبريل تظهر على الجدران ملصقات تقول {Tanz in den Mai}، أي «الرقص إلى داخل مايو». فالأول من مايو عطلة رسمية في ألمانيا كلها، ولذلك يسهر كثيرون في الليلة التي تسبقه ويستقبلون الشهر الجديد معًا.
+
+## قديسة لا علاقة لها بالساحرات
+لهذه الليلة اسم أقدم هو {die Walpurgisnacht}، نسبة إلى القديسة فالبورغا التي عاشت في القرن الثامن ورأست دير هايدنهايم في بافاريا الحالية. وتقول الرواية إنها أُعلنت قديسة في الأول من مايو نحو عام 870.
+
+أما الساحرات فجئن من المعتقدات الشعبية: زعم الناس أنهن يجتمعن في هذه الليلة على جبل بروكن، أعلى جبال هارتس. ولم تكن الحكاية بريئة دائمًا، ففي القرنين السادس عشر والسابع عشر حوكم أبرياء بتهمة السحر وقُتلوا. ثم خلّد غوته ليلة بروكن في مسرحيته {Faust}، فصارت من أشهر مشاهد الأدب الألماني.
+
+ويُقال كثيرًا إن أصل العادات أقدم من المسيحية، لكن ذلك غير مؤكد.
+
+## ماذا يحدث اليوم؟
+- في منطقة هارتس يحتفل أكثر من 20 بلدة، منها تاله وشيركه، ويتنكر الزوار بأزياء تشبه الحكايات. وقد أحصت الشرطة هناك عام 2025 أكثر من 45 ألف ضيف.
+- في أماكن كثيرة تُشعل نار كبيرة اسمها {das Maifeuer}.
+- في بعض المناطق، وخصوصًا في الجنوب، يدبّر الشبان مقالب خفيفة، كأن تجد ممسحة بابك أمام باب الجيران.
+
+وكثيرون لا يفعلون شيئًا من هذا، بل يستمتعون بمساء بلا عمل في الغد. أما الشجرة المزينة في ساحة القرية فقصتها في مقال [الأول من مايو](tag:05-01).
+
+## درس قواعد في اسم الحفلة
+لماذا {in den Mai} لا {im Mai}؟ لأن حرف الجر {in} يأتي مع {Akkusativ} عند الانتقال، ومع {Dativ} عند الوجود داخل الشيء:
+
+| الحالة | المثال | المعنى |
+| {Akkusativ} | {Wir tanzen in den Mai.} | ننتقل من أبريل إلى مايو |
+| {Dativ} | {Wir heiraten im Mai.} | سنتزوج في شهر مايو |
+
+في العربية نستعمل حرفين مختلفين، «إلى» و«في»، أما الألمانية فتبقي الحرف وتغيّر الحالة. راجع القاعدة في مقال [حروف الجر ذات الحالتين](tag:03-10).
+
+> إذا دعاك أحد بقوله {Gehst du heute Abend zum Tanz in den Mai?} فيمكنك أن تقبل: {Ja, gern! Um wie viel Uhr geht es los?} أو أن تعتذر بلطف: {Danke, aber heute Abend kann ich leider nicht.}
+
+quiz: أكمل الجملة: {Heute ist der 30. April. Heute Nacht feiern wir in ___ Mai hinein.}
+- [ ] {dem}
+- [x] {den}
+- [ ] {der}
+! كلمة {hinein} تدل على الانتقال من أبريل إلى مايو، فنحتاج إلى {Akkusativ}: {in den Mai}. أما {im Mai} فتعني «خلال شهر مايو».

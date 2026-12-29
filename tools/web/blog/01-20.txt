@@ -1,0 +1,147 @@
+tag: 01-20
+stufe: A1
+slug_de: deutsch-im-supermarkt-woerter
+links: vocabulary, a1, beginners
+siehe: 01-24, 01-08, 01-31
+vokabeln:
+- der Einkaufswagen, - | shopping trolley | عربة التسوق
+- das Gemüse (no plural) | vegetables | الخضروات
+- das Getränk, -e | drink | مشروب
+- die Dose, -n | tin, can | علبة معدنية
+- das Angebot, -e | special offer | عرض خاص
+- die Kasse, -n | checkout | صندوق الدفع
+- die Tüte, -n | bag | كيس
+- der Kassenbon, -s | till receipt | إيصال الشراء
+=== en
+titel: German supermarket vocabulary: 20 words you need
+seo: German supermarket vocabulary: 20 essential words
+meta: Learn 20 German supermarket words with their articles, from the trolley to the till, plus the short questions you will hear when you pay.
+alt: A man pushes a trolley past supermarket shelves
+---
+A supermarket is a free picture dictionary: every word sits next to the thing it names. Learn these 20 before your next shop and you can read most of the signs around you.
+
+## At the entrance: three words
+Take {der Einkaufswagen} (1), the trolley, or {der Einkaufskorb} (2), the basket. Many trolleys need a coin or a token, which you get back at the end. You go in through {der Eingang} (3).
+
+## On the shelves: food and packaging
+The left column is what you eat and drink. The right column is what it comes in.
+
+| Food | Packaging |
+| {das Obst} (4), fruit | {die Flasche} (12), bottle |
+| {das Gemüse} (5), vegetables | {die Dose} (13), tin or can |
+| {das Brot} (6), bread | {die Packung} (14), packet |
+| {die Milch} (7), milk | {das Glas} (15), jar |
+| {der Käse} (8), cheese | |
+| {das Ei} (9), egg | |
+| {das Fleisch} (10), meat | |
+| {das Getränk} (11), drink | |
+
+Put the two together without a word for "of": {eine Flasche Wasser}, {eine Dose Tomaten}, {zwei Packungen Reis}. At the counter you ask by weight: {200 Gramm Käse, bitte.} The word {Gramm} stays the same after any number.
+
+## If you cannot find something
+Goods stand on {das Regal} (16), the shelf. A sign with {das Angebot} (17) marks a special offer. If you are lost, one question is enough:
+
+- {Entschuldigung, wo finde ich Eier?} Excuse me, where do I find eggs?
+- {Im zweiten Gang links.} In the second aisle on the left.
+
+> Look at the small price on the shelf label, for example "1 kg = 3,98 €". This is {der Grundpreis}. It lets you compare a small packet with a large one.
+
+## At the till
+{Die Kasse} (18) is the fastest part of the visit, so know the questions in advance. You may hear {Haben Sie eine Kundenkarte?} (Do you have a loyalty card?) or {Brauchen Sie den Bon?} (Do you need the receipt?). You can say:
+
+- {Mit Karte, bitte.} By card, please.
+- {Eine Tüte, bitte.} A bag, please.
+
+{Die Tüte} (19) usually costs extra. {Der Kassenbon} (20), often just {der Bon}, is useful if you want to return something. Most supermarkets are closed on Sundays, so shop on Saturday. If the total goes past you too quickly, practise [German numbers and prices](tag:01-08). And the machine that takes your empty bottles has [its own story](tag:01-24).
+
+quiz: You want to buy tinned tomatoes. What do you write on your list?
+- [ ] {eine Flasche Tomaten}
+- [x] {eine Dose Tomaten}
+- [ ] {eine Dose von Tomaten}
+! {Die Dose} is the tin. German puts the food straight after the container, without a word for "of".
+=== de
+titel: Im Supermarkt: 20 wichtige Wörter
+seo: Deutsch im Supermarkt: 20 Wörter mit Artikel
+meta: 20 Wörter für den Supermarkt mit Artikel: vom Einkaufswagen bis zum Kassenbon. Dazu einfache Fragen und Antworten für die Kasse.
+alt: Ein Mann schiebt einen Einkaufswagen an Regalen vorbei
+---
+Du brauchst Brot, Milch und Käse? Dann brauchst du auch diese 20 Wörter. Lies sie zu Hause und such sie dann im Supermarkt.
+
+## Am Eingang
+Du nimmst **den Einkaufswagen** (1) oder **den Einkaufskorb** (2). Der Wagen braucht oft eine Münze. Du gehst durch **den Eingang** (3).
+
+## Essen, Trinken und Verpackung
+
+| Essen und Trinken | Verpackung |
+| das Obst (4) | die Flasche (12) |
+| das Gemüse (5) | die Dose (13) |
+| das Brot (6) | die Packung (14) |
+| die Milch (7) | das Glas (15) |
+| der Käse (8) | |
+| das Ei (9) | |
+| das Fleisch (10) | |
+| das Getränk (11) | |
+
+So sagst du die Menge: eine Flasche Wasser, eine Dose Tomaten, zwei Packungen Reis. An der Theke sagst du: „200 Gramm Käse, bitte.“
+
+## Wo finde ich …?
+Die Produkte stehen im **Regal** (16). **Das Angebot** (17) ist billiger als sonst.
+
+- Entschuldigung, wo finde ich Eier?
+- Im zweiten Gang links.
+
+> Auf dem Schild steht auch der Grundpreis, zum Beispiel „1 kg = 3,98 €“. So kannst du Preise vergleichen.
+
+## An der Kasse
+An **der Kasse** (18) geht es schnell. Diese Fragen hörst du oft: „Haben Sie eine Kundenkarte?“ „Brauchen Sie den Bon?“ Du sagst zum Beispiel: „Mit Karte, bitte.“
+
+**Die Tüte** (19) kostet meistens extra. **Der Kassenbon** (20) ist wichtig, wenn du etwas zurückgeben möchtest. Am Sonntag sind die meisten Supermärkte geschlossen. Sind die Zahlen noch schwer? Dann übe [Zahlen und Preise](tag:01-08).
+
+quiz: Du möchtest Tomaten in der Dose kaufen. Was schreibst du?
+- [ ] eine Flasche Tomaten
+- [x] eine Dose Tomaten
+- [ ] eine Dose von Tomaten
+! Nach „eine Dose“ kommt direkt das Produkt. Du brauchst kein „von“.
+=== ar
+titel: مفردات السوبرماركت بالألمانية: 20 كلمة تحتاجها
+seo: مفردات السوبرماركت بالألمانية: 20 كلمة أساسية
+meta: تعلّم 20 كلمة ألمانية للتسوق مع أدواتها، من عربة التسوق إلى إيصال الشراء، مع الأسئلة القصيرة التي ستسمعها عند صندوق الدفع في السوبرماركت.
+alt: رجل يدفع عربة تسوق بين رفوف السوبرماركت
+---
+في السوبرماركت ترى الكلمة بجانب الشيء نفسه، وهذا أسهل من أي قائمة تحفظها في البيت. احفظ هذه الكلمات العشرين قبل التسوق، ثم ابحث عنها على اللافتات.
+
+## عند المدخل
+خذ {der Einkaufswagen} (1) أي عربة التسوق، أو {der Einkaufskorb} (2) أي السلة. تحتاج عربات كثيرة إلى قطعة نقدية تستردها عندما تعيد العربة. أما المدخل فهو {der Eingang} (3).
+
+## الطعام والعبوات
+
+| الطعام والشراب | العبوة |
+| {das Obst} (4) الفاكهة | {die Flasche} (12) الزجاجة |
+| {das Gemüse} (5) الخضروات | {die Dose} (13) العلبة المعدنية |
+| {das Brot} (6) الخبز | {die Packung} (14) العبوة |
+| {die Milch} (7) الحليب | {das Glas} (15) المرطبان |
+| {der Käse} (8) الجبن | |
+| {das Ei} (9) البيضة | |
+| {das Fleisch} (10) اللحم | |
+| {das Getränk} (11) المشروب | |
+
+تقول بالعربية «زجاجة ماء» بلا حرف جر بين الكلمتين، والألمانية تفعل الشيء نفسه: {eine Flasche Wasser} و{eine Dose Tomaten} و{zwei Packungen Reis}. وعند قسم الأجبان تطلب بالوزن: {200 Gramm Käse, bitte.}
+
+## إذا لم تجد ما تبحث عنه
+البضائع موجودة على {das Regal} (16) أي الرف، وكلمة {das Angebot} (17) تعني عرضًا خاصًا. اسأل هكذا:
+
+- {Entschuldigung, wo finde ich Eier?} عفوًا، أين أجد البيض؟
+- {Im zweiten Gang links.} في الممر الثاني على اليسار.
+
+> انظر إلى السعر الصغير على بطاقة الرف، مثل "1 kg = 3,98 €". اسمه {der Grundpreis}، وبه تقارن بين العبوة الصغيرة والكبيرة.
+
+## عند صندوق الدفع
+يسير كل شيء بسرعة عند {die Kasse} (18)، فاعرف الأسئلة مسبقًا: {Haben Sie eine Kundenkarte?} هل لديك بطاقة زبون؟ و{Brauchen Sie den Bon?} هل تحتاج إلى الإيصال؟ وللدفع بالبطاقة قل: {Mit Karte, bitte.}
+
+الكيس {die Tüte} (19) له ثمن في العادة. واحتفظ بالإيصال {der Kassenbon} (20) إن كنت قد تعيد شيئًا. معظم المتاجر مغلقة يوم الأحد، فتسوّق يوم السبت. وإن كان المبلغ يُقال أسرع مما تفهم، فتدرّب على [الأرقام والأسعار بالألمانية](tag:01-08).
+
+quiz: تريد شراء طماطم معلبة. ماذا تكتب في قائمتك؟
+- [ ] {eine Flasche Tomaten}
+- [x] {eine Dose Tomaten}
+- [ ] {eine Dose von Tomaten}
+! كلمة {die Dose} هي العلبة المعدنية، ويأتي اسم الطعام بعدها مباشرة من دون {von}.

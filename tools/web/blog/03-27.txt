@@ -1,0 +1,142 @@
+tag: 03-27
+stufe: A2
+slug_de: zeitumstellung-sommerzeit-winterzeit
+links: vocabulary, a2, listening
+siehe: 01-08, 03-22, 01-12
+vokabeln:
+- die Zeitumstellung, -en | clock change | تغيير الساعة
+- die Sommerzeit | summer time | التوقيت الصيفي
+- die Winterzeit | winter time, standard time | التوقيت الشتوي
+- die Uhr, -en | clock, watch | الساعة
+- vorstellen, stellt vor, hat vorgestellt | to put forward | يقدّم (الساعة)
+- zurückstellen, stellt zurück, hat zurückgestellt | to put back | يؤخر (الساعة)
+- die Stunde, -n | hour | الساعة (60 دقيقة)
+=== en
+titel: Zeitumstellung: when Germany changes the clocks
+seo: When do the clocks change in Germany? Zeitumstellung
+meta: The clocks in Germany change on the last Sunday in March and October. Dates for 2027, a memory trick, how to tell the time and the EU debate.
+alt: A woman counts next to a wall clock, an abacus and number blocks
+---
+On the last Sunday in March, one hour disappears from the German night. At 2:00 the clocks jump to 3:00, and {die Sommerzeit} begins. In 2027 this happens on 28 March, which is also Easter Sunday.
+
+## Two dates a year
+
+| When | What happens | In 2027 |
+| last Sunday in March | 2:00 becomes 3:00 | 28 March |
+| last Sunday in October | 3:00 becomes 2:00 | 31 October |
+
+In spring you lose an hour of sleep, and it stays light longer in the evening. In autumn you get the hour back. All EU countries change their clocks at the same moment, so the time difference between Berlin and Madrid stays zero all year.
+
+Phones and computers normally change by themselves. The oven, the car and the clock on the wall often do not.
+
+## {Vor} or {zurück}?
+German has two verbs for it, both separable: {vorstellen} and {zurückstellen}.
+
+- {Im März stellen wir die Uhr eine Stunde vor.}
+- {Im Oktober stellen wir die Uhr eine Stunde zurück.}
+
+> A German memory trick uses garden furniture: in spring you put it {vor das Haus} (in front of the house), in autumn you put it {zurück in den Keller} (back in the cellar). The clock follows: first {vor}, then {zurück}.
+
+If you turn up late on that Sunday, one sentence explains it: {Entschuldigung, ich habe die Zeitumstellung vergessen!}
+
+## Saying the time without a trap
+The most common mix-up has nothing to do with summer. {Halb drei} is 2:30, not 3:30, because German looks ahead to the next full hour. {Viertel nach zwei} is 2:15 and {Viertel vor drei} is 2:45. In parts of the south and east you will also hear {viertel drei} for 2:15 and {drei viertel drei} for 2:45.
+
+Timetables use the 24-hour clock: {Der Zug fährt um 14 Uhr 30.} If the numbers themselves still slow you down, go back to [German numbers and prices](tag:01-08).
+
+## Will it be abolished?
+Germany tried summer time as early as 1916 and has used it every year since 1980. In 2018 the EU Commission proposed ending the clock changes, and in 2019 the European Parliament voted in favour. The member states have not agreed on a common position.
+
+As of December 2026, nothing has been decided. A study for the Commission was due by the end of 2026, and Lithuania, which chairs the EU Council in the first half of 2027, wants to put the subject back on the agenda. Until there is a decision, the two Sundays stay in the calendar. For words such as {übermorgen} and {nächste Woche}, see our article on [German time words](tag:03-22).
+
+quiz: {Es ist der 28. März 2027, 2 Uhr nachts. Die Sommerzeit beginnt. Wie spät ist es jetzt?}
+- [ ] {ein Uhr}
+- [x] {drei Uhr}
+- [ ] {halb drei}
+! In March the clock is put forward by one hour: {Die Uhr wird vorgestellt.} So 2:00 becomes 3:00. {Halb drei} would be 2:30.
+=== de
+titel: Zeitumstellung: Wann stellt man die Uhr um?
+seo: Zeitumstellung 2027: Sommerzeit und Winterzeit
+meta: Wann beginnt die Sommerzeit, und wann endet sie? Die Termine für 2027, ein einfacher Merksatz und die Uhrzeit auf Deutsch in kurzen Sätzen.
+alt: Eine Frau zählt neben einer Wanduhr, einem Abakus und Zahlenblöcken
+---
+Am letzten Sonntag im März ist die Nacht eine Stunde kürzer. Um 2 Uhr stellt man die Uhr auf 3 Uhr. Dann beginnt die Sommerzeit. Im Jahr 2027 ist das am 28. März. An diesem Tag ist auch Ostersonntag.
+
+## Zwei Termine im Jahr
+
+| Wann? | Was passiert? | 2027 |
+| letzter Sonntag im März | aus 2 Uhr wird 3 Uhr | 28. März |
+| letzter Sonntag im Oktober | aus 3 Uhr wird 2 Uhr | 31. Oktober |
+
+Alle Länder der EU machen das zur gleichen Zeit. Das Handy ändert die Uhrzeit normalerweise automatisch. Die Uhr am Backofen musst du oft selbst umstellen.
+
+## Vor oder zurück?
+- Im März stellen wir die Uhr eine Stunde vor.
+- Im Oktober stellen wir die Uhr eine Stunde zurück.
+
+> Merksatz: Im Frühling stelle ich die Gartenmöbel vor das Haus. Im Herbst stelle ich sie zurück in den Keller.
+
+Bist du an diesem Sonntag zu spät? Dann sag: Entschuldigung, ich habe die Zeitumstellung vergessen!
+
+## Die Uhrzeit
+- 2:15 Uhr: Viertel nach zwei
+- 2:30 Uhr: halb drei
+- 2:45 Uhr: Viertel vor drei
+
+Vorsicht: „Halb drei“ ist nicht 3:30 Uhr. In einigen Regionen im Süden und Osten hört man auch „viertel drei“. Das ist 2:15 Uhr. Die Zahlen kannst du mit dem Artikel über [Zahlen und Preise](tag:01-08) üben.
+
+## Bleibt die Zeitumstellung?
+Seit 1980 gibt es die Sommerzeit in Deutschland jedes Jahr. 2018 wollte die EU-Kommission die Zeitumstellung beenden. Das Europäische Parlament war 2019 auch dafür. Aber die Länder der EU haben sich nicht geeinigt. Im Dezember 2026 gibt es noch keine Entscheidung. Eine Studie sollte Ende 2026 fertig sein. Litauen leitet im ersten Halbjahr 2027 den Rat der EU und will wieder über das Thema sprechen.
+
+quiz: Es ist der 28. März 2027, 2 Uhr nachts. Die Sommerzeit beginnt. Wie spät ist es jetzt?
+- [ ] ein Uhr
+- [x] drei Uhr
+- [ ] halb drei
+! Im März stellt man die Uhr eine Stunde vor. Aus 2 Uhr wird 3 Uhr.
+=== ar
+titel: Zeitumstellung: متى تتغير الساعة في ألمانيا؟
+seo: متى يبدأ التوقيت الصيفي في ألمانيا؟ مواعيد 2027
+meta: تتغير الساعة في ألمانيا يوم الأحد الأخير من مارس ومن أكتوبر. إليك مواعيد عام 2027 وحيلة للتذكر وقراءة الوقت بالألمانية وموقف الاتحاد الأوروبي.
+alt: امرأة تعد بجانب ساعة حائط ومعداد ومكعبات أرقام
+---
+إذا كان لديك موعد في ألمانيا يوم الأحد 28 مارس 2027، فانتبه: في تلك الليلة تقفز الساعة من 2:00 إلى 3:00 ويبدأ التوقيت الصيفي {die Sommerzeit}. ويصادف اليوم نفسه أحد عيد الفصح.
+
+## موعدان كل عام
+
+| الموعد | ما يحدث | في 2027 |
+| الأحد الأخير من مارس | من 2:00 إلى 3:00 | 28 مارس |
+| الأحد الأخير من أكتوبر | من 3:00 إلى 2:00 | 31 أكتوبر |
+
+تتغير الساعة في دول الاتحاد الأوروبي كلها في اللحظة نفسها. أما الدول العربية فمعظمها لا يغير توقيته، وما يغيره منها له مواعيده الخاصة. لذلك قد يتبدل فرق التوقيت بينك وبين أهلك، فتأكد منه قبل الاتصال.
+
+الهاتف يضبط نفسه عادة، أما ساعة الفرن أو السيارة أو الحائط فكثيرًا ما تحتاج إلى يدك.
+
+## نقدّم الساعة أم نؤخرها؟
+للألمانية فعلان منفصلان: {vorstellen} للتقديم و{zurückstellen} للتأخير.
+
+- {Im März stellen wir die Uhr eine Stunde vor.}
+- {Im Oktober stellen wir die Uhr eine Stunde zurück.}
+
+> حيلة ألمانية للتذكر: في الربيع نضع أثاث الحديقة {vor das Haus} أي أمام البيت، وفي الخريف نعيده {zurück in den Keller} إلى القبو. والساعة مثله: {vor} ثم {zurück}.
+
+وإن تأخرت في ذلك اليوم فقل: {Entschuldigung, ich habe die Zeitumstellung vergessen!}
+
+## فخ {halb drei}
+في العربية نقول «الثانية والنصف»، أي نبدأ من الساعة التي مضت. أما الألمانية فتنظر إلى الساعة القادمة: {halb drei} حرفيًا «نصف الثالثة» وتعني 2:30. هذا الفرق يسبب مواعيد فائتة كثيرة، فتدرّب عليه:
+
+- {Viertel nach zwei} الثانية والربع
+- {halb drei} الثانية والنصف
+- {Viertel vor drei} الثالثة إلا ربعًا
+
+وفي بعض مناطق الجنوب والشرق تسمع {viertel drei} بمعنى 2:15. وإن كانت الأرقام نفسها صعبة، فراجع [الأرقام والأسعار](tag:01-08).
+
+## هل سيُلغى تغيير الساعة؟
+جربت ألمانيا التوقيت الصيفي منذ عام 1916، وتعمل به كل عام منذ 1980. وفي عام 2018 اقترحت المفوضية الأوروبية إلغاء تغيير الساعة، وأيده البرلمان الأوروبي في 2019، لكن الدول الأعضاء لم تتفق على موقف مشترك.
+
+حتى ديسمبر 2026 لا يوجد قرار. وكان من المقرر أن تكتمل دراسة للمفوضية مع نهاية 2026، وتريد ليتوانيا، التي ترأس مجلس الاتحاد في النصف الأول من 2027، أن تعيد طرح الموضوع. ولمزيد من التعبيرات اقرأ [كلمات الزمن بالألمانية](tag:03-22).
+
+quiz: {Es ist der 28. März 2027, 2 Uhr nachts. Die Sommerzeit beginnt. Wie spät ist es jetzt?}
+- [ ] {ein Uhr}
+- [x] {drei Uhr}
+- [ ] {halb drei}
+! في مارس نقدّم الساعة ساعة واحدة، فننتقل من 2:00 إلى 3:00. أما {halb drei} فتعني 2:30.

@@ -1,0 +1,175 @@
+tag: 01-01
+stufe: A2
+slug_de: neujahr-in-deutschland-wuensche
+links: a2, speaking, vocabulary
+siehe: 12-31, 01-06, 01-02
+vokabeln:
+- das Neujahr | New Year's Day | رأس السنة
+- der Glücksbringer, - | lucky charm | تميمة حظ
+- der Vorsatz, ¨-e | resolution | قرار، نية
+- der Wunsch, ¨-e | wish | أمنية
+- der Schornsteinfeger, - | chimney sweep | منظف المداخن
+- das Kleeblatt, ¨-er | cloverleaf | ورقة برسيم
+- die Gesundheit (no plural) | health | صحة
+- ausschlafen | to sleep in | ينام حتى يشبع
+=== en
+titel: New Year's Day in Germany: wishes, luck and a slow morning
+seo: German New Year traditions and wishes for Neujahr
+meta: How Neujahr is celebrated in Germany: a quiet public holiday, marzipan pigs and chimney sweeps for luck, and German New Year wishes you can copy.
+alt: Friends toast one another at a decorated table.
+---
+On 1 January German streets are unusually quiet. {Neujahr} is a public holiday in all 16 states, shops are closed, and many people have been up half the night. Plan your shopping for the day before.
+
+## Wishes you can use today
+
+**For friends and family**
+
+- {Frohes neues Jahr!}
+- {Ich wünsche dir viel Glück und Gesundheit!}
+- {Alles Gute für das neue Jahr!}
+
+**For colleagues, customers and neighbours**
+
+- {Ich wünsche Ihnen ein gutes neues Jahr.}
+- {Ein gesundes neues Jahr!}
+
+The version with {gesundes} is especially common in eastern Germany. Among friends you will also hear the short form {Frohes Neues!} To answer, say {Danke, dir auch!} or, more formally, {Danke, Ihnen auch!}
+
+You can still use these wishes when you meet someone for the first time in the new year. There is no fixed end date, but after the middle of January they start to sound late.
+
+## Pigs, clover and chimney sweeps
+
+Small presents are often given around the turn of the year. The best-known {Glücksbringer} are:
+
+- {das Glücksschwein}, often made of marzipan
+- {das vierblättrige Kleeblatt}, the four-leaf clover
+- {der Schornsteinfeger}, the chimney sweep
+- {der Glückscent}, a one-cent coin
+
+The pig also lives in the language. {Schwein haben} means to be lucky: {Ich habe den Zug noch bekommen. Da habe ich Schwein gehabt!} It is colloquial, so keep it for friends.
+
+## How the day goes
+
+Many people sleep in, have a late breakfast and go for a walk. On television you can watch the New Year's concert from Vienna or ski jumping from Garmisch-Partenkirchen. In parts of the south-west, families eat a large sweet pretzel called {Neujahrsbrezel}. In some places brave swimmers jump into a cold lake or river.
+
+## Talking about resolutions
+
+The word for a resolution is {der Vorsatz}. For plans, German often uses {wollen} or {möchten} with an infinitive at the end:
+
+- {Ich will mehr Sport machen.}
+- {Ich möchte jeden Tag Deutsch lernen.}
+- {Hast du gute Vorsätze?} – {Nein, dieses Jahr nicht.}
+
+> A small plan is easier to keep than a big one. {Jeden Tag zehn neue Wörter} is clearer than {mehr Deutsch lernen}.
+
+If words are your goal, start with our advice on [learning vocabulary faster](tag:01-03). The night before the holiday has its own customs, described in [Silvester in Germany](tag:12-31).
+
+quiz: Your boss, whom you address with {Sie}, wishes you a happy new year. What do you answer?
+- [ ] {Danke, dir auch!}
+- [x] {Danke, Ihnen auch!}
+- [ ] {Danke, Sie auch!}
+! The wish is {Ich wünsche Ihnen …}, with the dative. That is why the answer needs {Ihnen}, not {Sie}.
+=== de
+titel: Neujahr: Wünsche, Glücksbringer und gute Vorsätze
+seo: Neujahr in Deutschland: Wünsche und Traditionen
+meta: Frohes neues Jahr! Lerne Neujahrswünsche mit du und Sie, bekannte Glücksbringer und einfache Sätze über gute Vorsätze für das neue Jahr.
+alt: Freunde stoßen an einem festlich gedeckten Tisch an.
+---
+Am 1. Januar ist es auf der Straße sehr ruhig. Neujahr ist in ganz Deutschland ein Feiertag. Die Geschäfte sind zu, und viele Menschen schlafen lange.
+
+## Neujahrswünsche mit du und Sie
+
+Zu Freunden und Familie:
+
+- Frohes neues Jahr!
+- Ich wünsche dir viel Glück und Gesundheit!
+
+Zu Kollegen, Kunden und Nachbarn:
+
+- Ich wünsche Ihnen ein gutes neues Jahr.
+- Ein gesundes neues Jahr!
+
+Die Antwort ist kurz: „Danke, dir auch!“ oder „Danke, Ihnen auch!“ Unter Freunden sagt man auch: „Frohes Neues!“
+
+## Was bringt Glück?
+
+Zum neuen Jahr schenkt man oft kleine Glücksbringer. Typisch sind ein Schwein aus Marzipan, ein Kleeblatt mit vier Blättern, ein kleiner Schornsteinfeger oder ein Cent.
+
+Es gibt auch einen Ausdruck: „Schwein haben“. Er bedeutet „Glück haben“. Man benutzt ihn nur in der Umgangssprache.
+
+- Ich habe den Zug noch bekommen. Da habe ich Schwein gehabt!
+
+## Ein ruhiger Tag
+
+Viele frühstücken spät und gehen dann spazieren. Andere sehen im Fernsehen das Neujahrskonzert aus Wien oder Skispringen. Im Südwesten gibt es in manchen Familien eine große, süße Neujahrsbrezel.
+
+## Gute Vorsätze
+
+Ein Vorsatz ist ein Plan für das neue Jahr. Das zweite Verb steht am Ende:
+
+- Ich will mehr Sport machen.
+- Ich möchte jeden Tag Deutsch lernen.
+
+> Ein kleiner Plan ist besser als ein großer: „Jeden Tag zehn neue Wörter“ ist klar und leicht.
+
+Dabei hilft dir unser Artikel über [Wörter schneller lernen](tag:01-03). Du willst wissen, was am Abend vorher passiert? Lies über [Silvester und seine Bräuche](tag:12-31).
+
+quiz: Deine Chefin wünscht dir ein gutes neues Jahr. Ihr sagt „Sie“ zueinander. Was antwortest du?
+- [ ] Danke, dir auch!
+- [x] Danke, Ihnen auch!
+- [ ] Danke, Sie auch!
+! Man sagt: Ich wünsche Ihnen ein gutes neues Jahr. „Wünschen“ braucht hier den Dativ, deshalb heißt es „Ihnen“.
+=== ar
+titel: رأس السنة في ألمانيا: تهانٍ وتمائم وقرارات جديدة
+seo: تهنئة رأس السنة بالألمانية وعادات يوم Neujahr
+meta: عبارات تهنئة رأس السنة بالألمانية للأصدقاء ولزملاء العمل، مع الرد المناسب، وأشهر رموز الحظ في ألمانيا، وجمل للحديث عن قرارات العام الجديد.
+alt: أصدقاء يرفعون الكؤوس حول مائدة مزينة.
+---
+شوارع ألمانيا هادئة جدًا في الأول من يناير. فيوم {Neujahr} عطلة رسمية في كل الولايات، والمتاجر مغلقة، وكثير من الناس نائمون بعد سهرة طويلة. اشترِ ما تحتاجه في اليوم السابق.
+
+## تهانٍ جاهزة
+
+للأصدقاء والعائلة:
+
+- {Frohes neues Jahr!}
+- {Ich wünsche dir viel Glück und Gesundheit!}
+
+للزملاء والجيران ومن تخاطبه رسميًا:
+
+- {Ich wünsche Ihnen ein gutes neues Jahr.}
+- {Ein gesundes neues Jahr!}
+
+الرد قصير: {Danke, dir auch!} مع الأصدقاء، و{Danke, Ihnen auch!} في المواقف الرسمية. الفعل {wünschen} يأخذ الشخص في حالة {Dativ}، ولهذا نقول {dir} و{Ihnen}.
+
+ويمكنك قول هذه التهاني عند أول لقاء في السنة الجديدة، حتى لو مرّ أسبوع على بدايتها.
+
+## رموز تجلب الحظ
+
+يتبادل الناس هدايا صغيرة اسمها {Glücksbringer}. أشهرها ورقة البرسيم ذات الأوراق الأربع {das Kleeblatt}، ومنظف المداخن {der Schornsteinfeger}، وقطعة السنت، وخنزير صغير من المرزبان.
+
+قد يستغرب القارئ العربي أن يكون الخنزير رمزًا للحظ. لكنه دخل اللغة أيضًا، فعبارة {Schwein haben} تعني في الكلام الدارج «حالفه الحظ»:
+
+- {Ich habe den Zug noch bekommen. Da habe ich Schwein gehabt!}
+
+استعملها مع الأصدقاء لا في رسالة رسمية.
+
+## صباح بطيء
+
+يفطر كثيرون متأخرين ثم يخرجون للمشي. ويشاهد آخرون حفل رأس السنة الموسيقي من فيينا. وفي أجزاء من الجنوب الغربي تأكل بعض العائلات كعكة حلوة كبيرة اسمها {Neujahrsbrezel}.
+
+## قرارات السنة الجديدة
+
+القرار أو النية اسمه {der Vorsatz}. استعمل {wollen} أو {möchten} وضع الفعل الثاني في آخر الجملة:
+
+- {Ich will mehr Sport machen.}
+- {Ich möchte jeden Tag Deutsch lernen.}
+
+> الهدف الصغير الواضح أسهل من الهدف الكبير: {Jeden Tag zehn neue Wörter}.
+
+إذا كانت الكلمات هدفك فابدأ بمقالنا عن [حفظ الكلمات الألمانية بسرعة أكبر](tag:01-03). واقرأ أيضًا عما يجري في [الليلة السابقة](tag:12-31).
+
+quiz: مديرتك التي تخاطبها بصيغة {Sie} تهنئك بالسنة الجديدة. بماذا ترد؟
+- [ ] {Danke, dir auch!}
+- [x] {Danke, Ihnen auch!}
+- [ ] {Danke, Sie auch!}
+! أصل الجملة {Ich wünsche Ihnen …} في حالة {Dativ}، لذلك نستعمل {Ihnen} لا {Sie}.

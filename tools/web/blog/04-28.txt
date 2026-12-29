@@ -1,0 +1,129 @@
+tag: 04-28
+stufe: B1
+slug_de: vereine-in-deutschland
+links: b1, speaking, vocabulary
+siehe: 03-20, 02-23, 04-19
+vokabeln:
+- der Verein, -e | club, association | نادٍ، جمعية
+- das Mitglied, -er | member | عضو
+- der Beitrag, ¨-e | (membership) fee, contribution | رسم الاشتراك
+- der Vorstand, ¨-e | board | مجلس الإدارة
+- die Satzung, -en | statutes | النظام الأساسي
+- das Ehrenamt, ¨-er | voluntary post, volunteering | عمل تطوعي
+- beitreten (+ Dativ), tritt bei, ist beigetreten | to join | ينضم إلى
+- das Probetraining, -s | trial session | تدريب تجريبي
+=== en
+titel: Vereine: why so many people in Germany join a club
+seo: German Vereine explained: how clubs work and how to join
+meta: Germany has about 629,000 registered associations. Learn what e.V. means, what a trial session is, which words you need and how to join or leave a club.
+alt: A sports team in green shirts cheers with its coach
+---
+Seven people and a common interest are enough. That is the minimum number of members for registering a {Verein} in Germany. Once it is in the register, it may add two letters to its name: {e.V.}, short for {eingetragener Verein}, registered association.
+
+## 629,000 of them
+In March 2026 there were 628,992 registered associations in Germany, according to an analysis of the official register by the research organisation ZiviZ. Many people think of football first, but there are clubs for choirs, allotment gardens, chess, carnival, animal protection, or parents who run a nursery together. Among newly founded ones, culture is the most common field.
+
+Sport is still the giant. On 1 January 2026, sports clubs counted more than 30 million memberships. Someone who belongs to two clubs is counted twice, and plenty of people belong to none.
+
+## What people get out of it
+A {Verein} is often cheaper than a commercial studio, because much of the work is done by volunteers. Somebody trains the children, somebody washes the shirts, somebody sells cake at the summer party. Unpaid work of this kind is called {das Ehrenamt}.
+
+For learners there is another advantage. You meet the same people every week, and you do something together while you talk. In many clubs people say {du} from the first day, though not in all. If you are not sure, read [du or Sie](tag:02-23).
+
+## How to join
+Most clubs let you try before you decide. Write a short message:
+
+- {Ich interessiere mich für Ihre Volleyballgruppe. Kann ich zu einem Probetraining kommen?}
+- {Ich bin Anfängerin. Ist das ein Problem?}
+- {Wie hoch ist der Mitgliedsbeitrag?}
+
+If you like it, you fill in {der Aufnahmeantrag}, the membership form. Read how you can leave again before you sign. The notice period, {die Kündigungsfrist}, is written in the statutes, {die Satzung}, and often you can only leave at the end of a half-year or year.
+
+> Contribution, article, post: {der Beitrag} has several meanings. In a club it is the money you pay as a member.
+
+## Who decides?
+Once a year or so, the members are invited to {die Mitgliederversammlung}, the general meeting. They elect the board, {der Vorstand}, and vote on important questions. It can be long, and it is excellent listening practice.
+
+German even has a slightly mocking word for people who live for their club and its rules: {der Vereinsmeier}. One very German example of club life is the [Schrebergarten](tag:03-20). And if you do not know where to start, [ask your neighbours](tag:04-19) which clubs are nearby.
+
+quiz: You want to try a dance group once before you become a member. What do you ask?
+- [ ] {Kann ich den Vorstand wählen?}
+- [x] {Kann ich zu einem Probetraining kommen?}
+- [ ] {Kann ich meine Mitgliedschaft kündigen?}
+! {Ein Probetraining} is a trial session. {Kündigen} would mean ending a membership, and only members elect {den Vorstand}.
+=== de
+titel: Vereine in Deutschland: So machst du mit
+seo: Vereine in Deutschland: Was bedeutet e.V.?
+meta: Rund 629.000 Vereine gibt es in Deutschland. Lies, was e.V. bedeutet, wie ein Probetraining funktioniert und wie du Mitglied wirst.
+alt: Eine Sportmannschaft in grünen Trikots jubelt mit ihrem Trainer
+---
+Sieben Menschen mit einem gemeinsamen Interesse reichen aus. So viele Mitglieder braucht man mindestens, um einen Verein in das Vereinsregister eintragen zu lassen. Danach darf er „e.V.“ im Namen führen. Das bedeutet „eingetragener Verein“.
+
+## Wie viele gibt es?
+Im März 2026 waren in Deutschland 628.992 Vereine registriert. Das zeigt eine Auswertung von ZiviZ. Es gibt Vereine für Fußball, Chormusik, Schach, Kleingärten oder Tierschutz.
+
+Besonders groß ist der Sport. Am 1. Januar 2026 zählten die Sportvereine mehr als 30 Millionen Mitgliedschaften. Wer in zwei Vereinen ist, wird dabei zweimal gezählt. Viele Menschen sind aber in keinem Verein.
+
+## Warum machen Leute mit?
+In einem Verein trifft man jede Woche dieselben Menschen und macht etwas zusammen. Das ist auch gut für dein Deutsch. Oft ist ein Verein günstiger als ein privates Studio, denn viele arbeiten dort ohne Bezahlung. Diese freiwillige Arbeit heißt Ehrenamt.
+
+In vielen Vereinen sagt man gleich „du“. Bist du unsicher? Dann hilft dir der Text [Du oder Sie?](tag:02-23)
+
+## So wirst du Mitglied
+Schreib zuerst eine kurze Nachricht:
+
+- Ich interessiere mich für Ihre Volleyballgruppe. Kann ich zu einem Probetraining kommen?
+- Ich bin Anfängerin. Ist das ein Problem?
+- Wie hoch ist der Mitgliedsbeitrag?
+
+Gefällt es dir? Dann füllst du einen Aufnahmeantrag aus. Lies vorher, wie du wieder kündigen kannst. Die Kündigungsfrist steht in der Satzung. Oft endet die Mitgliedschaft erst am Ende eines halben oder ganzen Jahres.
+
+> „Der Beitrag“ hat mehrere Bedeutungen. Im Verein ist es das Geld, das du als Mitglied bezahlst.
+
+## Wer entscheidet?
+Die Mitglieder treffen sich regelmäßig zur Mitgliederversammlung. Dort wählen sie den Vorstand und stimmen über wichtige Fragen ab.
+
+Ein bekanntes Beispiel für das Vereinsleben ist der [Schrebergarten](tag:03-20). Welche Vereine es in deiner Nähe gibt, wissen oft auch deine [Nachbarn](tag:04-19).
+
+quiz: Du möchtest eine Tanzgruppe einmal ausprobieren, bevor du Mitglied wirst. Was fragst du?
+- [ ] Kann ich den Vorstand wählen?
+- [x] Kann ich zu einem Probetraining kommen?
+- [ ] Kann ich meine Mitgliedschaft kündigen?
+! Bei einem Probetraining kannst du etwas ausprobieren. Wer kündigt, beendet seine Mitgliedschaft. Den Vorstand wählen nur Mitglieder.
+=== ar
+titel: الجمعيات والنوادي في ألمانيا: كيف تنضم إلى Verein؟
+seo: ما هو Verein في ألمانيا؟ معنى e.V. وكيف تنضم
+meta: في ألمانيا نحو 629 ألف جمعية ونادٍ مسجل. تعرّف على معنى e.V. وكيف تطلب تدريبًا تجريبيًا وتصبح عضوًا، وما الذي تقرؤه قبل أن توقّع.
+alt: فريق رياضي بقمصان خضراء يهتف مع مدربه
+---
+كلمة {der Verein} تصعب ترجمتها بكلمة واحدة، فهي «النادي» إذا كان الحديث عن كرة القدم، و«الجمعية» إذا كان عن رعاية الحيوانات أو الغناء الجماعي. وراء الكلمتين فكرة واحدة: أشخاص لهم اهتمام مشترك ينظمون أنفسهم معًا.
+
+## سبعة أعضاء وحرفان
+يكفي سبعة أعضاء لتسجيل {Verein} في السجل الرسمي. بعدها يجوز له أن يضيف إلى اسمه {e.V.}، وهي اختصار {eingetragener Verein} أي «جمعية مسجلة».
+
+وفي مارس 2026 بلغ عدد الجمعيات المسجلة 628.992، بحسب تحليل للسجل أجرته مؤسسة ZiviZ البحثية. والرياضة هي الأكبر: في الأول من يناير 2026 تجاوز عدد العضويات في النوادي الرياضية 30 مليونًا. ومن كان عضوًا في ناديين يُحسب مرتين، وهناك كثيرون ليسوا أعضاء في أي نادٍ.
+
+## ماذا تستفيد؟
+ترى الأشخاص أنفسهم كل أسبوع، وتفعل شيئًا بيديك أو قدميك وأنت تتكلم، فلا يكون الحديث امتحانًا. ولمن انتقل حديثًا إلى مدينة جديدة قد يكون هذا أسهل طريق إلى التعارف.
+
+ثم إن الاشتراك غالبًا أقل من سعر المراكز التجارية، لأن كثيرًا من العمل يقوم به متطوعون. وهذا العمل بلا أجر اسمه {das Ehrenamt}.
+
+## خطوات الانضمام
+1. اطلب حصة تجريبية: {Ich interessiere mich für Ihre Volleyballgruppe. Kann ich zu einem Probetraining kommen?} أنا مهتم بمجموعة الكرة الطائرة، هل يمكنني حضور تدريب تجريبي؟
+2. اسأل عن الرسوم: {Wie hoch ist der Mitgliedsbeitrag?} كم رسم العضوية؟
+3. إذا أعجبك المكان فاملأ طلب العضوية {der Aufnahmeantrag}.
+
+> قبل التوقيع اقرأ شروط الخروج أيضًا. مهلة الإلغاء {die Kündigungsfrist} مكتوبة في النظام الأساسي {die Satzung}، وكثيرًا ما لا تنتهي العضوية إلا بنهاية نصف السنة أو السنة.
+
+وإن كانت لديك متطلبات خاصة في الملابس أو الطعام أو المواعيد فاذكرها في رسالتك الأولى، وستعرف سريعًا هل يناسبك المكان.
+
+## من يقرر؟
+يجتمع الأعضاء دوريًا في {die Mitgliederversammlung}، أي الجمعية العمومية، وينتخبون مجلس الإدارة {der Vorstand} ويصوّتون على الأمور المهمة. وفي كثير من النوادي يخاطب الناس بعضهم بصيغة {du}، لكن ليس في كلها، فراجع [متى نقول du ومتى Sie](tag:02-23).
+
+ومن أشهر الأمثلة على حياة الجمعيات [الحدائق الصغيرة Schrebergarten](tag:03-20).
+
+quiz: تريد أن تجرّب مجموعة رقص مرة واحدة قبل أن تصبح عضوًا. ماذا تسأل؟
+- [ ] {Kann ich den Vorstand wählen?}
+- [x] {Kann ich zu einem Probetraining kommen?}
+- [ ] {Kann ich meine Mitgliedschaft kündigen?}
+! {Das Probetraining} هو التدريب التجريبي. أما {kündigen} فتعني إنهاء العضوية، ومجلس الإدارة لا ينتخبه إلا الأعضاء.

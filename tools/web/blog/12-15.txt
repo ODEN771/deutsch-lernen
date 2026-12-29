@@ -1,0 +1,167 @@
+tag: 12-15
+stufe: A2
+slug_de: deutsch-lernen-jahresplan-in-einer-stunde
+links: courses, exams, b1
+siehe: 01-15, 06-18, 12-30
+vokabeln:
+- der Kalender, - | calendar | تقويم
+- das Ziel, -e | goal | هدف
+- die Prüfung, -en | exam | امتحان
+- der Termin, -e | appointment, fixed date | موعد
+- planen, plant, hat geplant | to plan | يخطّط
+- wiederholen, wiederholt, hat wiederholt | to repeat, to revise | يراجع، يكرّر
+- ab (+ Dativ) | from … on | ابتداءً من
+=== en
+titel: Plan next year's German in one hour
+seo: German study plan for next year: one hour, five steps
+meta: Take a calendar, a pen and 60 minutes. Five timed steps turn a vague wish into a German plan with quiet weeks, one goal per season and a date to begin.
+alt: A smiling woman ticks off a checklist and holds up a stopwatch, with a calendar on the wall behind her
+---
+Put next year's calendar on the table, set a timer for 60 minutes and close everything else. The plan you are about to make fits on one sheet of paper. If it needs a second sheet, it is too big.
+
+## The hour at a glance
+
+| Minutes | What you do | What you have afterwards |
+| 0–10 | mark the busy weeks | an honest calendar |
+| 10–25 | choose one goal per season | four short sentences |
+| 25–40 | fill a normal week | three or four fixed times |
+| 40–50 | choose your material | one main course, one extra |
+| 50–60 | write down the first two weeks | a date to begin |
+
+## Minutes 0 to 25: the year first, then the goals
+Start with what you cannot move: holidays, exams, a house move, the busy season at work. Colour those weeks. In them you only revise, and nobody expects more.
+
+If you want to take a language exam, find out the dates and the registration deadline from your test centre now. They differ from place to place.
+
+Then write one goal for each season. Name a situation, so that you can check it later:
+
+- {Im Frühling kann ich beim Arzt einen Termin machen.}
+- {Im Sommer lese ich ein leichtes Buch.}
+- {Im Herbst schreibe ich jede Woche eine E-Mail.}
+- {Im Winter mache ich die Prüfung.}
+
+Not sure how much fits into a year? Compare your hours with [these rough figures](tag:06-18) before you go on.
+
+## Minutes 25 to 50: one normal week
+Look at last week, not at a perfect one. Where were there really twenty free minutes? Write the times down as if they were appointments: {Montag, 7.30 Uhr: Wörter wiederholen.} Leave at least one day empty. It catches whatever went wrong.
+
+For the daily part you can borrow our [15-minute routine](tag:01-15). Then choose one main course or book and one thing you enjoy, such as a podcast. Put the other five apps away until summer.
+
+## Minutes 50 to 60: the first two weeks
+Only these two weeks get details. Write the lesson, the day and the time. The rest of the year stays rough, because you will change it anyway.
+
+Three small words help you write a plan in German:
+
+- {ab Januar}: from January on
+- {bis März}: until March, or by March
+- {von Januar bis März}: from January to March
+
+> Enter four review dates right now, one at the end of each season. Ten minutes are enough: What worked? What do I drop?
+
+A plan is no guarantee of a result. It does save you from deciding again every evening, and in summer you can check it with the [half-year review](tag:06-30).
+
+quiz: Your course starts in January and then continues for months. What do you write?
+- [ ] {Bis Januar gehe ich in einen Deutschkurs.}
+- [x] {Ab Januar gehe ich in einen Deutschkurs.}
+- [ ] {Vor Januar gehe ich in einen Deutschkurs.}
+! {Ab} names the starting point. {Bis Januar} would mean that the course ends then, and {vor Januar} means before that month.
+=== de
+titel: Dein Deutschjahr: ein Plan in 60 Minuten
+seo: Deutsch lernen mit Plan: das neue Jahr in 60 Minuten
+meta: Mit Kalender, Stift und einer Stunde Zeit planst du dein Deutschjahr: volle Wochen markieren, vier Ziele wählen und die ersten zwei Wochen festlegen.
+alt: Eine Frau hakt lächelnd eine Liste ab und hält eine Stoppuhr, hinter ihr hängt ein Kalender
+---
+Du brauchst einen Kalender, einen Stift, ein Blatt Papier und 60 Minuten Zeit. Mehr als ein Blatt soll dein Plan nicht haben. Dann ist er kurz genug für den Alltag.
+
+## Die Stunde in fünf Teilen
+
+| Minuten | Das machst du |
+| 0–10 | volle Wochen markieren |
+| 10–25 | vier Ziele aufschreiben |
+| 25–40 | eine normale Woche planen |
+| 40–50 | Material wählen |
+| 50–60 | die ersten zwei Wochen planen |
+
+## Zuerst das Jahr, dann die Ziele
+Wann hast du Urlaub? Wann hast du viel Arbeit? Markiere diese Wochen. Dort wiederholst du nur alte Wörter. Möchtest du eine Prüfung machen? Dann frag jetzt beim Prüfungszentrum nach den Terminen.
+
+Schreib danach für jede Jahreszeit ein Ziel:
+
+- Im Frühling kann ich beim Arzt einen Termin machen.
+- Im Sommer lese ich ein leichtes Buch.
+- Im Herbst schreibe ich jede Woche eine E-Mail.
+- Im Winter mache ich die Prüfung.
+
+Wie viel schaffst du in einem Jahr? [Diese Zahlen](tag:06-18) helfen dir.
+
+## Eine normale Woche
+Denk an die letzte Woche. Wann hattest du wirklich zwanzig Minuten Zeit? Schreib diese Zeiten wie Termine auf: Montag, 7.30 Uhr: Wörter wiederholen. Ein Tag bleibt frei. Für jeden Tag passt auch unser [Plan mit 15 Minuten](tag:01-15).
+
+Wähle dann einen Kurs oder ein Buch und etwas, was dir Spaß macht, zum Beispiel einen Podcast.
+
+## Die ersten zwei Wochen
+Nur diese zwei Wochen planst du genau: Lektion, Tag und Uhrzeit. Diese Wörter brauchst du oft:
+
+- ab Januar: Es beginnt im Januar und geht dann weiter.
+- bis März: Im März ist es fertig.
+- von Januar bis März: Du kennst Anfang und Ende.
+
+> Schreib vier Termine in den Kalender, immer einen am Ende einer Jahreszeit. Frag dich dann: Was war gut? Was lasse ich weg?
+
+quiz: Dein Kurs beginnt im Januar und geht dann viele Monate weiter. Was schreibst du?
+- [ ] Bis Januar gehe ich in einen Deutschkurs.
+- [x] Ab Januar gehe ich in einen Deutschkurs.
+- [ ] Vor Januar gehe ich in einen Deutschkurs.
+! „Ab“ zeigt den Anfang. „Bis Januar“ heißt: Der Kurs ist dann zu Ende. „Vor Januar“ heißt: Der Kurs ist früher.
+=== ar
+titel: خطة السنة الجديدة لتعلم الألمانية في ساعة واحدة
+seo: خطة تعلم الألمانية للسنة الجديدة في ساعة واحدة
+meta: تقويم وقلم وستون دقيقة: خمس خطوات محددة بالدقائق تحوّل رغبتك في تعلم الألمانية إلى خطة واقعية فيها هدف لكل فصل وموعد واضح للبداية.
+alt: امرأة مبتسمة تضع علامات على قائمة مهام وتمسك ساعة توقيت، وخلفها تقويم على الجدار
+---
+يكفيك تقويم السنة الجديدة وقلم وورقة واحدة وساعة بلا هاتف. وإذا احتجت إلى ورقة ثانية فالخطة أكبر مما تحتمل أيامك.
+
+## الساعة مقسمة إلى خمسة أجزاء
+
+| الدقائق | ماذا تفعل؟ | ما الذي يبقى معك؟ |
+| 0–10 | تضع علامة على الأسابيع المزدحمة | تقويم صادق |
+| 10–25 | تختار هدفًا لكل فصل | أربع جمل قصيرة |
+| 25–40 | ترتّب أسبوعًا عاديًا | ثلاثة مواعيد ثابتة أو أربعة |
+| 40–50 | تختار المواد | دورة أساسية وشيء واحد إضافي |
+| 50–60 | تكتب أول أسبوعين | موعد للبداية |
+
+## السنة أولًا ثم الأهداف
+ابدأ بما لا تستطيع تغييره: السفر، وامتحانات الجامعة، ومواسم ضغط العمل، وشهر رمضان والأعياد إن كانت تغيّر إيقاع يومك. في هذه الأسابيع تكتفي بمراجعة القديم.
+
+وإن كنت تنوي التقدم إلى امتحان لغة، فاسأل مركز الامتحان من الآن عن المواعيد وآخر يوم للتسجيل، لأنها تختلف من مركز إلى آخر.
+
+ثم اكتب لكل فصل هدفًا يصف موقفًا محددًا:
+
+- {Im Frühling kann ich beim Arzt einen Termin machen.} في الربيع أستطيع أن أحجز موعدًا عند الطبيب.
+- {Im Sommer lese ich ein leichtes Buch.} في الصيف أقرأ كتابًا سهلًا.
+- {Im Herbst schreibe ich jede Woche eine E-Mail.} في الخريف أكتب رسالة كل أسبوع.
+- {Im Winter mache ich die Prüfung.} في الشتاء أتقدم إلى الامتحان.
+
+هل الهدف أكبر من وقتك؟ قارن ساعاتك [بهذه الأرقام التقريبية](tag:06-18).
+
+## أسبوع عادي لا أسبوع مثالي
+تذكّر الأسبوع الماضي كما كان: متى توفرت لك عشرون دقيقة حقًا؟ اكتبها كأنها موعد مع شخص آخر: {Montag, 7.30 Uhr: Wörter wiederholen.} واترك يومًا فارغًا على الأقل لتعويض ما فات. وللموعد اليومي جرّب [خطة الخمس عشرة دقيقة](tag:01-15).
+
+بعد ذلك اختر دورة أو كتابًا واحدًا أساسيًا، ومعه شيئًا تستمتع به مثل بودكاست. أما بقية التطبيقات فتنتظر حتى الصيف.
+
+## أول أسبوعين بالتفصيل
+هذان الأسبوعان وحدهما يحتاجان إلى الدرس واليوم والساعة. وستفيدك ثلاث صيغ عند كتابة الخطة بالألمانية:
+
+- {ab Januar} ابتداءً من يناير
+- {bis März} حتى مارس
+- {von Januar bis März} من يناير إلى مارس
+
+> سجّل الآن أربعة مواعيد للمراجعة، واحدًا في نهاية كل فصل. عشر دقائق تكفي لتسأل نفسك: ما الذي نجح؟ وما الذي أتركه؟
+
+الخطة لا تضمن النتيجة، لكنها تريحك من اتخاذ القرار نفسه كل مساء.
+
+quiz: تبدأ دورتك في يناير وتستمر شهورًا. ماذا تكتب؟
+- [ ] {Bis Januar gehe ich in einen Deutschkurs.}
+- [x] {Ab Januar gehe ich in einen Deutschkurs.}
+- [ ] {Vor Januar gehe ich in einen Deutschkurs.}
+! تحدد {ab} نقطة البداية. أما {bis Januar} فتعني أن الدورة تنتهي عندئذ، و{vor Januar} تعني قبل ذلك الشهر.

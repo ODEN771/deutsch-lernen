@@ -1,0 +1,130 @@
+tag: 07-17
+stufe: B1
+slug_de: unesco-welterbe-in-deutschland
+links: reading, b1, vocabulary
+siehe: 02-13, 04-20, 06-29
+vokabeln:
+- das Welterbe | world heritage | التراث العالمي
+- die Stätte, -n | site | موقع
+- der Dom, -e | cathedral | كاتدرائية
+- das Fachwerkhaus, ¨-er | half-timbered house | بيت بهيكل خشبي ظاهر
+- die Zeche, -n | coal mine | منجم فحم
+- die Höhle, -n | cave | كهف
+- der Fund, -e | (archaeological) find | لُقية أثرية
+=== en
+titel: Remarkable UNESCO sites in Germany
+seo: UNESCO World Heritage in Germany: five sites
+meta: A cathedral, a coal mine, a town of timber houses, a fossil pit and caves with the oldest flutes: five UNESCO World Heritage sites in Germany.
+alt: A man with a backpack looks at a square with old gabled houses, a tram and a church in autumn
+---
+A coal mine, a hole in the ground and six caves stand on the same list as cathedrals and castles. Germany has 55 UNESCO World Heritage sites (as of 2026), and some of them look nothing like a postcard. These five show how wide the idea of heritage is.
+
+## Five sites at a glance
+
+| Site | State | Listed since |
+| {Aachener Dom} | {Nordrhein-Westfalen} | 1978 |
+| {Altstadt von Quedlinburg} | {Sachsen-Anhalt} | 1994 |
+| {Grube Messel} | {Hessen} | 1995 |
+| {Zeche Zollverein} in Essen | {Nordrhein-Westfalen} | 2001 |
+| {Höhlen der Schwäbischen Alb} | {Baden-Württemberg} | 2017 |
+
+## Emperors and timber
+**Aachen Cathedral** was the first German site on the list. Its heart is the palace chapel of Charlemagne, {Karl der Große}, built between 793 and 813. He was buried there in 814. For centuries, German kings were crowned in Aachen.
+
+**Quedlinburg**, at the edge of the Harz mountains, has more than 1,300 half-timbered houses from six centuries. Many were in poor condition by the 1980s. In autumn 1989, residents helped to prevent the demolition of a large part of the northern old town. The listing also includes the castle and the collegiate church on the hill.
+
+## Coal and fossils
+**Zollverein** was a working coal mine until 1986. Its Shaft XII, which opened in 1932, was often called the most beautiful colliery in the world because of its strict, clear lines. Today people come for museums, design and concerts instead of coal.
+
+**The Messel Pit** near Darmstadt was the first natural site in Germany to be listed. Oil shale was once dug here, and later the pit was meant to become a rubbish dump. Local people fought the plan. The stone holds fossils that are 47 million years old, among them small early horses. In some animals even the contents of the stomach are preserved.
+
+## Music from the Ice Age
+In six caves in the valleys of the Ach and the Lone, in the **Swabian Jura**, archaeologists found carved figures and flutes. The objects are between 33,000 and 43,000 years old. The flutes are the oldest musical instruments found anywhere so far.
+
+> Read the signs on site as language practice. Information boards love the passive: {Der Dom wurde … erbaut. Die Höhle wurde … entdeckt.}
+
+Other sites have their own articles here: [Cologne Cathedral](tag:02-13), and the {Speicherstadt} in our guide to [Hamburg](tag:04-20).
+
+quiz: Complete the sentence: {Der Aachener Dom ___ 1978 in die Liste aufgenommen.}
+- [ ] {würde}
+- [x] {wurde}
+- [ ] {worden}
+! {Wurde … aufgenommen} is the passive in the past. {Würde} is the Konjunktiv, and {worden} cannot stand alone in second position.
+=== de
+titel: Fünf besondere UNESCO-Welterbestätten in Deutschland
+seo: UNESCO-Welterbe in Deutschland: fünf Orte
+meta: Ein Dom, eine Zeche, eine Stadt aus Fachwerk, eine Grube und sechs Höhlen: Lerne fünf besondere Welterbestätten in Deutschland kennen.
+alt: Ein Mann mit Rucksack blickt im Herbst auf einen Platz mit alten Giebelhäusern, Straßenbahn und Kirche
+---
+Beim Wort „Welterbe“ denken viele an Schlösser und Kirchen. Auf der Liste stehen aber auch eine Zeche, eine Grube und sechs Höhlen. In Deutschland gibt es 55 Welterbestätten (Stand 2026). Fünf davon lernst du hier kennen.
+
+## Fünf Orte im Überblick
+
+| Ort | Bundesland | Welterbe seit |
+| Aachener Dom | Nordrhein-Westfalen | 1978 |
+| Quedlinburg | Sachsen-Anhalt | 1994 |
+| Grube Messel | Hessen | 1995 |
+| Zeche Zollverein in Essen | Nordrhein-Westfalen | 2001 |
+| Höhlen der Schwäbischen Alb | Baden-Württemberg | 2017 |
+
+## Dom und Fachwerk
+Der Aachener Dom war die erste deutsche Stätte auf der Liste. Karl der Große ließ seine Kapelle zwischen 793 und 813 bauen. Im Jahr 814 wurde er dort begraben.
+
+In Quedlinburg am Harz stehen über 1.300 Fachwerkhäuser aus sechs Jahrhunderten. Im Herbst 1989 sollten viele alte Häuser im Norden der Altstadt verschwinden. Die Bürger wehrten sich, und die Häuser blieben stehen.
+
+## Kohle und Fossilien
+In der Zeche Zollverein wurde bis 1986 Kohle gefördert. Schacht XII wurde 1932 eröffnet. Man nannte ihn oft „die schönste Zeche der Welt“. Heute gibt es dort Museen und Konzerte.
+
+Die Grube Messel sollte eine Mülldeponie werden. Viele Menschen aus der Gegend waren dagegen, und der Plan wurde aufgegeben. Im Stein liegen Fossilien, die 47 Millionen Jahre alt sind, zum Beispiel kleine Urpferde.
+
+## Musik aus der Eiszeit
+In sechs Höhlen der Schwäbischen Alb fand man Figuren und Flöten. Sie sind zwischen 33.000 und 43.000 Jahre alt. Ältere Musikinstrumente kennt man bis heute nicht.
+
+> Auf Schildern steht oft das Passiv: Der Dom wurde erbaut. Die Höhle wurde entdeckt.
+
+Über andere Stätten gibt es eigene Texte, zum Beispiel über den [Kölner Dom](tag:02-13) und die Speicherstadt in [Hamburg](tag:04-20).
+
+quiz: Ergänze: Der Aachener Dom ___ 1978 in die Liste aufgenommen.
+- [ ] würde
+- [x] wurde
+- [ ] worden
+! „Wurde … aufgenommen“ ist das Passiv in der Vergangenheit. „Würde“ ist der Konjunktiv II.
+=== ar
+titel: خمسة مواقع ألمانية مميزة على قائمة اليونسكو
+seo: التراث العالمي في ألمانيا: خمسة مواقع لليونسكو
+meta: كاتدرائية ومنجم فحم ومدينة بيوت خشبية وحفرة أحافير وكهوف فيها أقدم النايات: خمسة مواقع ألمانية على قائمة اليونسكو، مع كلمات ألمانية مفيدة.
+alt: رجل يحمل حقيبة ظهر ينظر إلى ساحة فيها بيوت قديمة وترام وكنيسة في الخريف
+---
+حين نسمع عبارة «التراث العالمي» نفكر في البتراء أو الأهرامات. وفي ألمانيا 55 موقعًا على قائمة اليونسكو (حتى عام 2026)، بينها ما لا يخطر على البال: منجم فحم، وحفرة كادت تصبح مكبًّا للنفايات، وكهوف سكنها صيادو العصر الجليدي. واسم هذا التراث بالألمانية {das Welterbe}.
+
+## المواقع الخمسة
+
+| الموقع | الولاية | سنة الإدراج |
+| {Aachener Dom} | {Nordrhein-Westfalen} | 1978 |
+| {Altstadt von Quedlinburg} | {Sachsen-Anhalt} | 1994 |
+| {Grube Messel} | {Hessen} | 1995 |
+| {Zeche Zollverein} | {Nordrhein-Westfalen} | 2001 |
+| {Höhlen der Schwäbischen Alb} | {Baden-Württemberg} | 2017 |
+
+## إمبراطور وبيوت خشبية
+**كاتدرائية آخن** أول موقع ألماني دخل القائمة. قلبها كنيسة قصر شارلمان {Karl der Große}، وقد بُنيت بين عامي 793 و813، ودُفن فيها عام 814. وشارلمان هو معاصر هارون الرشيد، وتذكر الحوليات الفرنجية أن الخليفة أهداه فيلًا.
+
+**كفيدلينبورغ** عند جبال الهارتس فيها أكثر من 1300 بيت من بيوت {Fachwerkhaus}، أي ذات الهيكل الخشبي الظاهر، بُنيت على مدى ستة قرون. وفي خريف 1989 ساعد السكان على منع هدم جزء كبير من شمال البلدة القديمة.
+
+## فحم وأحافير
+**منجم تسولفراين** في مدينة إسن ظل يعمل حتى عام 1986. وكثيرًا ما وُصفت منشأة البئر الثانية عشرة، التي بدأت العمل عام 1932، بأنها أجمل منجم في العالم. واليوم يقصده الناس من أجل المتاحف والحفلات الموسيقية.
+
+**حفرة ميسل** قرب دارمشتات أول موقع طبيعي ألماني على القائمة. كان من المقرر أن تتحول إلى مكب نفايات، فعارض الأهالي ذلك. وفي صخورها أحافير عمرها 47 مليون سنة، منها خيول بدائية صغيرة.
+
+## موسيقى من العصر الجليدي
+في ستة كهوف في **جبال الألب الشفابية** {Schwäbische Alb}، وهي منطقة مرتفعة في جنوب ألمانيا وليست جبال الألب المعروفة، عثر علماء الآثار على تماثيل صغيرة ونايات يتراوح عمرها بين 33 ألفًا و43 ألف سنة. ولم تُكتشف حتى الآن آلات موسيقية أقدم منها.
+
+> اقرأ اللوحات في هذه المواقع، ففيها كثير من المبني للمجهول: {Der Dom wurde … erbaut. Die Höhle wurde … entdeckt.}
+
+ولمواقع أخرى مقالات خاصة هنا، مثل [كاتدرائية كولونيا](tag:02-13) وحي المستودعات {Speicherstadt} في مقال [هامبورغ](tag:04-20).
+
+quiz: أكمل الجملة: {Der Aachener Dom ___ 1978 in die Liste aufgenommen.}
+- [ ] {würde}
+- [x] {wurde}
+- [ ] {worden}
+! {wurde … aufgenommen} هو المبني للمجهول في الماضي. أما {würde} فصيغة {Konjunktiv II}، و{worden} لا تأتي وحدها في الموقع الثاني.

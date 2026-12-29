@@ -1,0 +1,150 @@
+tag: 01-02
+stufe: A2
+slug_de: small-talk-auf-deutsch
+links: speaking, a2, listening
+siehe: 01-07, 01-14, 01-18
+vokabeln:
+- das Gespräch, -e | conversation | محادثة
+- erzählen | to tell | يحكي
+- stimmen | to be right, to be true | يكون صحيحًا
+- anstrengend | tiring, demanding | متعب، مرهق
+- los müssen | to have to go | يضطر إلى الذهاب
+- das Wochenende, -n | weekend | عطلة نهاية الأسبوع
+- der Nachbar, -n | neighbour | جار
+=== en
+titel: Five German phrases that keep small talk going
+seo: German small talk: 5 phrases for easy chats
+meta: Five short German phrases for small talk with neighbours and colleagues, with a sample dialogue, du and Sie forms, and safe topics to begin with.
+alt: A man and a woman chat over coffee at a street café.
+---
+Your neighbour says {Ganz schön kalt heute!} You say {Ja.} Then silence. The problem is rarely your vocabulary. You just need a short reaction that hands the conversation back.
+
+## The five phrases
+
+**1. {Und bei dir?}** – And how are things with you?
+Answer a question, then return it. With {Sie} it becomes {Und bei Ihnen?}
+
+**2. {Ach, echt?}** – Oh, really?
+This shows interest and gives you time to think. In a more formal chat, {Ach, wirklich?} is safer.
+
+**3. {Das kenne ich!}** – I know the feeling.
+Use it when somebody describes something you have experienced too: the late bus, a bad night, a full inbox.
+
+**4. {Erzähl mal!}** – Tell me about it!
+The little word {mal} makes the request friendly. The {Sie} form is {Erzählen Sie mal!}
+
+**5. {Ich muss dann mal los.}** – I should get going.
+A good ending matters as much as a good beginning. This one is polite and needs no excuse.
+
+## All five in one minute
+
+- **Jana:** {Hallo! Wie war dein Wochenende?}
+- **Sami:** {Schön, aber anstrengend. Ich bin umgezogen. Und bei dir?}
+- **Jana:** {Ach, echt? Ich war nur zu Hause. Erzähl mal, wie ist die neue Wohnung?}
+- **Sami:** {Toll! Aber überall stehen Kartons.}
+- **Jana:** {Das kenne ich! Oh, schon neun. Ich muss dann mal los.}
+- **Sami:** {Klar. Bis später!}
+
+Read it aloud twice, once in each role. Then change the topic from moving house to a trip or a new job.
+
+## What to talk about
+
+The weather, the weekend, food, travel and holiday plans work almost everywhere. With people you hardly know, be careful with questions about salary, religion or politics. Some people discuss them happily, but others find them too private for a first chat.
+
+{Wie geht's?} deserves a note of its own. In German it is a real question, though a short answer is enough: {Gut, danke. Und dir?} or {Es geht so, ich habe viel zu tun.}
+
+> Do not worry about a pause. Three seconds of silence are normal, and nobody is grading you.
+
+## Practise without a partner
+
+Record yourself answering the question {Wie war dein Wochenende?} in three sentences, and finish with {Und bei dir?} Our page on [speaking German](page:speaking) has more ideas for training alone. If you meet someone for the first time, you need a few other sentences: see [how to introduce yourself](tag:01-07).
+
+quiz: A colleague says: {Ich habe heute Nacht nur vier Stunden geschlafen.} Which reaction fits?
+- [ ] {Bis später!}
+- [x] {Das kenne ich! Ich bin auch müde.}
+- [ ] {Herzlichen Glückwunsch!}
+! {Das kenne ich!} shows that you understand the situation. The second sentence adds something of your own, so the chat can go on.
+=== de
+titel: Small Talk auf Deutsch: Fünf Sätze, die immer helfen
+seo: Small Talk auf Deutsch: 5 einfache Sätze
+meta: Mit fünf kurzen Sätzen läuft dein Gespräch weiter. Mit Dialog, Formen für du und Sie und guten Themen für Nachbarn, Kollegen und Bekannte.
+alt: Ein Mann und eine Frau unterhalten sich bei einem Kaffee in einem Straßencafé.
+---
+Dein Nachbar sagt: „Ganz schön kalt heute!“ Du sagst: „Ja.“ Und dann? Mit einer kurzen Reaktion geht das Gespräch weiter.
+
+## Diese fünf Sätze brauchst du
+
+1. **Und bei dir?** Du antwortest und fragst zurück. Mit „Sie“: Und bei Ihnen?
+2. **Ach, echt?** Du zeigst Interesse. Etwas formeller ist: Ach, wirklich?
+3. **Das kenne ich!** Du hast das auch schon erlebt.
+4. **Erzähl mal!** Du möchtest mehr hören. Mit „Sie“: Erzählen Sie mal!
+5. **Ich muss dann mal los.** So beendest du das Gespräch freundlich.
+
+## Ein Dialog am Morgen
+
+- **Jana:** Hallo! Wie war dein Wochenende?
+- **Sami:** Schön, aber anstrengend. Ich bin umgezogen. Und bei dir?
+- **Jana:** Ach, echt? Ich war nur zu Hause. Erzähl mal, wie ist die neue Wohnung?
+- **Sami:** Toll! Aber überall stehen Kartons.
+- **Jana:** Das kenne ich! Oh, schon neun. Ich muss dann mal los.
+- **Sami:** Klar. Bis später!
+
+Lies den Dialog zweimal laut. Danach nimmst du ein anderes Thema, zum Beispiel eine Reise.
+
+## Gute Themen
+
+Wetter, Wochenende, Essen und Urlaub passen fast immer. Bei Geld, Religion und Politik ist es anders. Manche Leute sprechen gern darüber, andere finden das am Anfang zu privat.
+
+> Eine kleine Pause ist kein Problem. Du musst nicht sofort antworten.
+
+## Allein üben
+
+Antworte laut auf die Frage: „Wie war dein Wochenende?“ Sag drei Sätze und dann: „Und bei dir?“ Mehr Ideen findest du auf der Seite zum [Sprechen üben](page:speaking). Du triffst jemanden zum ersten Mal? Dann lies, [wie man sich vorstellt](tag:01-07).
+
+quiz: Eine Kollegin sagt: „Ich habe heute Nacht nur vier Stunden geschlafen.“ Welche Reaktion passt?
+- [ ] Bis später!
+- [x] Das kenne ich! Ich bin auch müde.
+- [ ] Herzlichen Glückwunsch!
+! „Das kenne ich!“ zeigt: Du verstehst die Situation. Mit dem zweiten Satz geht das Gespräch weiter.
+=== ar
+titel: خمس عبارات ألمانية تُبقي الحديث مستمرًا
+seo: محادثة قصيرة بالألمانية: 5 عبارات مفيدة
+meta: خمس عبارات ألمانية قصيرة للحديث مع الجيران والزملاء، مع حوار كامل وصيغتي du وSie، ونصائح عن الموضوعات المناسبة للقاء الأول.
+alt: رجل وامرأة يتحدثان ويشربان القهوة في مقهى على الشارع.
+---
+يقول جارك: {Ganz schön kalt heute!} فترد: {Ja.} ثم يسود الصمت. ما ينقصك هنا ليس الكلمات الكثيرة، بل رد قصير يعيد الكلام إلى الطرف الآخر.
+
+## العبارات الخمس
+
+1. **{Und bei dir?}** «وأنت؟» تجيب ثم تعيد السؤال. وبالصيغة الرسمية: {Und bei Ihnen?}
+2. **{Ach, echt?}** «حقًا؟» تُظهر الاهتمام وتمنحك وقتًا للتفكير. والأكثر رسمية: {Ach, wirklich?}
+3. **{Das kenne ich!}** «أعرف هذا الشعور». تقولها حين تكون قد مررت بالموقف نفسه.
+4. **{Erzähl mal!}** «احكِ لي!» الكلمة الصغيرة {mal} تجعل الطلب ودودًا. وبصيغة {Sie}: {Erzählen Sie mal!}
+5. **{Ich muss dann mal los.}** «عليّ أن أذهب الآن». تنهي الحديث بلطف ولا تحتاج إلى عذر.
+
+## حوار من الحياة اليومية
+
+- **Jana:** {Hallo! Wie war dein Wochenende?}
+- **Sami:** {Schön, aber anstrengend. Ich bin umgezogen. Und bei dir?}
+- **Jana:** {Ach, echt? Ich war nur zu Hause. Erzähl mal, wie ist die neue Wohnung?}
+- **Sami:** {Toll! Aber überall stehen Kartons.}
+- **Jana:** {Das kenne ich! Oh, schon neun. Ich muss dann mal los.}
+- **Sami:** {Klar. Bis später!}
+
+اقرأ الحوار بصوت عالٍ مرتين، ثم غيّر الموضوع إلى رحلة أو عمل جديد.
+
+## عمّ تتحدث؟
+
+الطقس وعطلة نهاية الأسبوع والطعام والسفر موضوعات آمنة. أما الراتب والدين والسياسة فقد يراها بعض الناس خاصة في اللقاء الأول.
+
+وقد اعتدنا في العربية تحية طويلة نسأل فيها عن الصحة والأهل والأحوال. في الألمانية يكفي عادة سؤال واحد وجواب قصير: {Wie geht's?} – {Gut, danke. Und dir?} الاختصار هنا ليس برودًا.
+
+## تدرّب وحدك
+
+سجّل صوتك وأنت تجيب عن سؤال {Wie war dein Wochenende?} بثلاث جمل، واختم بعبارة {Und bei dir?} تجد أفكارًا أخرى في صفحة [التدرب على التحدث بالألمانية](page:speaking). وإذا كنت تلتقي شخصًا لأول مرة فاقرأ [كيف تقدّم نفسك](tag:01-07).
+
+quiz: تقول زميلتك: {Ich habe heute Nacht nur vier Stunden geschlafen.} ما الرد المناسب؟
+- [ ] {Bis später!}
+- [x] {Das kenne ich! Ich bin auch müde.}
+- [ ] {Herzlichen Glückwunsch!}
+! عبارة {Das kenne ich!} تُظهر أنك تفهم الموقف، والجملة الثانية تضيف شيئًا منك فيستمر الحديث.

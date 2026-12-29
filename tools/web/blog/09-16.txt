@@ -1,0 +1,170 @@
+tag: 09-16
+stufe: B1
+slug_de: mit-kollegen-deutsch-sprechen
+links: speaking, work, b1
+siehe: 05-02, 03-09, 06-13
+vokabeln:
+- der Kollege, -n / die Kollegin, -nen | colleague | زميل / زميلة
+- übernehmen, übernimmt, hat übernommen | to take on, take over | يتولى
+- die Rückmeldung, -en | feedback, reply | رد، ملاحظات
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- der Stand (Sg.) | (current) status | الوضع الحالي، آخر المستجدات
+- sich melden, meldet sich, hat sich gemeldet | to get in touch | يتواصل، يرد
+- unterstützen, unterstützt, hat unterstützt | to support | يدعم، يؤيد
+=== en
+titel: How to talk with German colleagues every day
+seo: Talking with colleagues in German: useful phrases
+meta: Ask for help, offer it, say no and give feedback at work in German: natural sentences for talking with colleagues, with a short dialogue and a du/Sie tip.
+alt: A man stands next to a blank flip chart and explains something to colleagues around a meeting table
+---
+The first week is over, everybody knows your name, and now comes the harder part: ordinary days. Between two meetings somebody needs a file, somebody has a bad morning, and somebody wants your opinion in ten seconds.
+
+## Getting help without a long speech
+Start with a small question that lets the other person choose the moment: {Hast du kurz Zeit?} or {Störe ich gerade?} Then say what you need and how long it takes.
+
+- {Kannst du mal kurz drüberschauen?} Can you take a quick look at this?
+- {Ich komme hier nicht weiter.} I'm stuck here.
+- {Wie habt ihr das bisher gemacht?} How have you done this so far?
+
+{Kurz} and {mal} make a request sound light. If you use {Sie} with a colleague, the same sentences work: {Haben Sie kurz Zeit?} Who offers the {du}, and when, is explained in [du or Sie](tag:02-23).
+
+## Offering help, and saying no
+{Soll ich das übernehmen?} is one of the most useful sentences in any office or workshop. You offer to do a task, and the other person only has to say yes.
+
+You may also have too much on your own desk. A clear no with a second half is easy to accept:
+
+- {Heute schaffe ich das leider nicht. Reicht dir morgen Mittag?}
+- {Das kann ich nicht übernehmen, aber frag mal Jonas.}
+
+## A conversation at the coffee machine
+- **Elif:** {Na, wie läuft's bei euch?}
+- **Omar:** {Ganz gut, aber die Präsentation macht mir noch Sorgen.}
+- **Elif:** {Was fehlt denn noch?}
+- **Omar:** {Die Zahlen vom letzten Monat. Ich warte auf eine Rückmeldung.}
+- **Elif:** {Ich sehe Frau Wolf gleich. Soll ich sie fragen?}
+- **Omar:** {Das wäre super, danke dir!}
+
+{Na, wie läuft's?} is informal. {Danke dir} is friendly, too, and slightly warmer than a simple {danke}.
+
+## Reacting in a meeting
+You do not need a speech to take part. One sentence shows that you are following:
+
+| You want to … | You can say |
+| support an idea | {Den Vorschlag finde ich gut.} |
+| add a doubt | {Da bin ich mir nicht sicher.} |
+| ask about progress | {Wie ist der aktuelle Stand?} |
+| promise an answer | {Ich kläre das und melde mich.} |
+
+{Ich melde mich} means "I'll get back to you". Say when, and it becomes a promise people can work with: {Ich melde mich bis Freitag.}
+
+If an answer sounds shorter than you expected, our article on [German directness](tag:06-13) may calm your nerves.
+
+> Praise in German can be short and specific: {Deine Übersicht hat mir sehr geholfen.} Say what helped. It sounds more honest than a big adjective.
+
+quiz: A colleague is very busy. You want to do a task for them. What do you say?
+- [ ] {Kannst du das übernehmen?}
+- [x] {Soll ich das übernehmen?}
+- [ ] {Hast du das übernommen?}
+! {Soll ich …?} offers your help. The first sentence asks the colleague to do it, and the third asks whether they have already taken it on.
+=== de
+titel: Gut mit Kolleginnen und Kollegen sprechen
+seo: Mit Kollegen Deutsch sprechen: Sätze für den Alltag
+meta: Um Hilfe bitten, Hilfe anbieten, höflich Nein sagen und in der Besprechung reagieren: einfache Sätze für den Alltag mit deinen Kolleginnen und Kollegen.
+alt: Ein Mann steht neben einem leeren Flipchart und erklärt den Kollegen am Besprechungstisch etwas
+---
+Die erste Woche ist vorbei, und alle kennen deinen Namen. Jetzt beginnt der normale Alltag: kurze Fragen, kleine Probleme und schnelle Antworten. Diese Sätze helfen dir dabei.
+
+## Um Hilfe bitten
+Frag zuerst, ob es gerade passt: „Hast du kurz Zeit?“ oder „Störe ich gerade?“ Dann sagst du, was du brauchst.
+
+- Kannst du mal kurz drüberschauen?
+- Ich komme hier nicht weiter.
+- Wie habt ihr das bisher gemacht?
+
+Mit „Sie“ geht das auch: „Haben Sie kurz Zeit?“ Mehr dazu steht im Artikel [Du oder Sie](tag:02-23).
+
+## Hilfe anbieten und Nein sagen
+„Soll ich das übernehmen?“ Mit dieser Frage bietest du deine Hilfe an. Aber manchmal hast du selbst zu viel Arbeit. Dann sag freundlich Nein und mach einen Vorschlag:
+
+- Heute schaffe ich das leider nicht. Reicht dir morgen Mittag?
+- Das kann ich nicht übernehmen, aber frag mal Jonas.
+
+## Ein Gespräch an der Kaffeemaschine
+- **Elif:** Na, wie läuft’s bei euch?
+- **Omar:** Ganz gut, aber die Präsentation macht mir noch Sorgen.
+- **Elif:** Was fehlt denn noch?
+- **Omar:** Die Zahlen vom letzten Monat. Ich warte auf eine Rückmeldung.
+- **Elif:** Ich sehe Frau Wolf gleich. Soll ich sie fragen?
+- **Omar:** Das wäre super, danke dir!
+
+## In der Besprechung reagieren
+
+| Du möchtest … | Du sagst |
+| eine Idee unterstützen | Den Vorschlag finde ich gut. |
+| einen Zweifel nennen | Da bin ich mir nicht sicher. |
+| nach dem Stand fragen | Wie ist der aktuelle Stand? |
+| später antworten | Ich kläre das und melde mich. |
+
+„Ich melde mich“ heißt: Ich antworte dir später. Sag am besten auch, wann: „Ich melde mich bis Freitag.“
+
+> Lob darf kurz und konkret sein: „Deine Übersicht hat mir sehr geholfen.“
+
+Eine Antwort klingt sehr kurz? Das muss nicht böse gemeint sein. Lies dazu den Artikel über [Direktheit](tag:06-13).
+
+quiz: Dein Kollege hat viel zu tun. Du möchtest eine Aufgabe für ihn machen. Was sagst du?
+- [ ] Kannst du das übernehmen?
+- [x] Soll ich das übernehmen?
+- [ ] Hast du das übernommen?
+! Mit „Soll ich …?“ bietest du Hilfe an. Mit dem ersten Satz bittest du den Kollegen, die Aufgabe zu machen.
+=== ar
+titel: كيف تتحدث مع زملائك في العمل بالألمانية كل يوم؟
+seo: الحديث مع الزملاء بالألمانية: جمل يومية للعمل
+meta: جمل ألمانية طبيعية لأيام العمل العادية: كيف تطلب مساعدة زميل وتعرض مساعدتك وتعتذر عن مهمة وتشارك في الاجتماع، مع حوار قصير مترجم إلى العربية.
+alt: رجل يقف بجانب لوح ورقي فارغ ويشرح شيئًا لزملائه حول طاولة الاجتماعات
+---
+انتهى أسبوعك الأول، وصار الجميع يعرف اسمك. ما يأتي بعده هو الجزء الأطول: أيام عادية، وأسئلة سريعة، ومشكلات صغيرة بين اجتماع وآخر. لهذه الأيام تكفيك بضع جمل ثابتة.
+
+## اطلب المساعدة بجملة قصيرة
+في بيئات عمل عربية كثيرة تسبق الطلبَ عبارات السؤال عن الحال. أما في ألمانيا فيكفي في الغالب أن تسأل أولًا إن كان الوقت مناسبًا: {Hast du kurz Zeit?} هل لديك دقيقة؟ أو {Störe ich gerade?} هل أزعجك الآن؟ ثم اذكر ما تحتاج إليه:
+
+- {Kannst du mal kurz drüberschauen?} هل تلقي نظرة سريعة على هذا؟
+- {Ich komme hier nicht weiter.} توقفت هنا ولا أعرف كيف أكمل.
+- {Wie habt ihr das bisher gemacht?} كيف كنتم تفعلون هذا حتى الآن؟
+
+كلمتا {kurz} و{mal} تخففان الطلب. وإذا كنت تخاطب الزميل بصيغة الاحترام فقل: {Haben Sie kurz Zeit?} وتجد التفاصيل في مقال [du أم Sie](tag:02-23).
+
+## اعرض مساعدتك، أو اعتذر
+{Soll ich das übernehmen?} أي: هل أتولى أنا هذا؟ جملة قصيرة تعرض بها المساعدة، ويكفي الآخر أن يقول نعم.
+
+وقد تكون أنت المشغول. عندها ارفض بوضوح، ثم أضف حلًّا:
+
+- {Heute schaffe ich das leider nicht. Reicht dir morgen Mittag?} لن ألحق اليوم للأسف. هل يناسبك ظهر الغد؟
+- {Das kann ich nicht übernehmen, aber frag mal Jonas.} لا أستطيع توليها، لكن اسأل يوناس.
+
+## حديث عند آلة القهوة
+- **Elif:** {Na, wie läuft's bei euch?} كيف تسير الأمور عندكم؟
+- **Omar:** {Ganz gut, aber die Präsentation macht mir noch Sorgen.} جيدة، لكن العرض ما زال يقلقني.
+- **Elif:** {Was fehlt denn noch?} ما الذي ينقص؟
+- **Omar:** {Die Zahlen vom letzten Monat. Ich warte auf eine Rückmeldung.} أرقام الشهر الماضي. أنتظر ردًّا.
+- **Elif:** {Ich sehe Frau Wolf gleich. Soll ich sie fragen?} سأرى السيدة فولف بعد قليل. هل أسألها؟
+- **Omar:** {Das wäre super, danke dir!} سيكون ذلك رائعًا، شكرًا لك!
+
+## في الاجتماع
+
+| تريد أن … | تقول |
+| تؤيد فكرة | {Den Vorschlag finde ich gut.} |
+| تبدي شكًّا | {Da bin ich mir nicht sicher.} |
+| تسأل عن آخر المستجدات | {Wie ist der aktuelle Stand?} |
+| تعد برد لاحق | {Ich kläre das und melde mich.} |
+
+{Ich melde mich} معناها «سأعود إليك بالجواب». أضف إليها موعدًا لتصبح وعدًا واضحًا: {Ich melde mich bis Freitag.} أي في موعد أقصاه يوم الجمعة.
+
+> ليكن المديح قصيرًا ومحددًا: {Deine Übersicht hat mir sehr geholfen.} أي: ملخصك ساعدني كثيرًا.
+
+وإذا بدا لك جواب زميلك مقتضبًا، فقد لا يقصد به شيئًا سيئًا. اقرأ عن ذلك في مقال [الصراحة في ألمانيا](tag:06-13).
+
+quiz: زميلك مشغول جدًّا، وتريد أن تنجز مهمة بدلًا منه. ماذا تقول؟
+- [ ] {Kannst du das übernehmen?}
+- [x] {Soll ich das übernehmen?}
+- [ ] {Hast du das übernommen?}
+! تعرض {Soll ich …?} مساعدتك. أما الجملة الأولى فتطلب من الزميل أن يتولى المهمة، والثالثة تسأله إن كان قد تولاها.

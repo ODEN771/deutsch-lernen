@@ -1,0 +1,139 @@
+tag: 10-07
+stufe: B1
+slug_de: die-ddr-in-zehn-punkten
+links: reading, b1, vocabulary
+siehe: 10-03, 08-13, 06-17
+vokabeln:
+- die DDR (Deutsche Demokratische Republik) | GDR, East Germany | ألمانيا الشرقية
+- der Staat, -en | state, country | الدولة
+- die Partei, -en | (political) party | الحزب
+- die Wahl, -en | election | الانتخاب
+- überwachen, überwacht, hat überwacht | to monitor, to spy on | يراقب
+- die Planwirtschaft | planned economy | الاقتصاد المخطط
+- die Krippe, -n | nursery for under-threes | حضانة للأطفال الصغار
+- der Bürger, - / die Bürgerin, -nen | citizen | المواطن / المواطنة
+=== en
+titel: The GDR in ten facts
+seo: What was the GDR? East Germany in ten facts
+meta: Ten facts about the GDR, the East German state from 1949 to 1990: party, elections, Stasi, travel, everyday life, the peaceful revolution and its end.
+alt: A man with a map on his phone stands in Berlin, with the television tower and the cathedral behind him
+---
+From 1949 to 1990 there were two German states. The eastern one was called {Deutsche Demokratische Republik}, in short {DDR}, in English GDR. It still appears in family stories, films and political debates.
+
+## The state
+**1. It was founded on 7 October 1949** in the Soviet occupation zone. The Federal Republic in the west had been founded in May of the same year.
+
+**2. About 16.4 million people lived there in 1989.** That was over two million fewer than at the beginning, partly because so many had left. East Berlin was the capital.
+
+**3. One party ruled.** The {SED} claimed the leading role in the state. Other parties existed, but they had to accept that role.
+
+**4. Elections offered no choice.** Voters received a single list, and the {SED} controlled who was on it.
+
+**5. The Ministry for State Security watched the population.** In October 1989 the {Stasi} had about 91,000 full-time staff. More than 100,000 unofficial informers worked for it as well.
+
+## Everyday life
+**6. Most people could not travel to the West.** Pensioners were allowed to visit relatives there from 1964. Others needed a permit, which was often refused. Why the border was closed is told in the article on [13 August 1961](tag:08-13).
+
+**7. The economy was planned by the state.** Rents and basic foods were cheap, but many goods were scarce. People commonly waited more than ten years for a new Trabant car.
+
+**8. Most women had a job.** In 1989 about 91 per cent of women of working age were employed, in training or studying. There was a dense network of nurseries. Housework was still mostly left to women, so many carried a double load.
+
+**9. The Berlin television tower is a building of the GDR.** It opened on 3 October 1969, shortly before the state's twentieth anniversary.
+
+## The end
+**10. Its own citizens brought the system down, peacefully.** On 9 October 1989 around 70,000 people demonstrated in Leipzig, and the security forces did not intervene. One month later the border opened. The first free election followed on 18 March 1990. On [3 October 1990](tag:10-03) the {DDR} joined the Federal Republic.
+
+## Talking about it in German
+Use the article: {die DDR}, and {in der DDR} for the place. {Sie ist in der DDR aufgewachsen} means that she grew up there.
+
+A few words have survived in the east. Ask for {ein Broiler} and you may get a roast chicken, which is called {Brathähnchen} elsewhere.
+
+> People remember this time very differently. A good open question is {Wie haben Sie die Zeit damals erlebt?}
+
+An earlier protest, [17 June 1953](tag:06-17), was crushed with tanks.
+
+quiz: Complete the sentence: {Mein Vater ist in ___ DDR geboren.}
+- [ ] {die}
+- [ ] {dem}
+- [x] {der}
+! {DDR} is feminine, because {die Republik} is feminine. After {in} for a place you need the dative: {in der DDR}.
+=== de
+titel: Die DDR in zehn Punkten
+seo: Was war die DDR? Zehn wichtige Fakten
+meta: Von 1949 bis 1990 gab es zwei deutsche Staaten. Zehn kurze Punkte über die DDR: Partei, Wahlen, Stasi, Alltag, Reisen und das Ende 1990.
+alt: Ein Mann mit einem Stadtplan auf dem Handy steht in Berlin, hinter ihm sieht man den Fernsehturm und den Dom
+---
+Von 1949 bis 1990 gab es zwei deutsche Staaten. Der Staat im Osten hieß Deutsche Demokratische Republik, kurz DDR. Viele Familien erzählen noch heute von dieser Zeit.
+
+## Der Staat
+**1.** Die DDR wurde am 7. Oktober 1949 gegründet, und zwar in der sowjetischen Besatzungszone.
+
+**2.** Im Jahr 1989 lebten dort etwa 16,4 Millionen Menschen. Die Hauptstadt war Ost-Berlin.
+
+**3.** Eine Partei hatte die Macht: die SED. Es gab auch andere Parteien, aber sie mussten das akzeptieren.
+
+**4.** Bei Wahlen gab es keine echte Auswahl. Die Menschen bekamen nur eine einzige Liste.
+
+**5.** Die Staatssicherheit, kurz Stasi, überwachte die Bevölkerung. Im Oktober 1989 hatte sie etwa 91.000 feste Mitarbeiter. Dazu kamen mehr als 100.000 inoffizielle.
+
+## Der Alltag
+**6.** Die meisten Menschen durften nicht in den Westen reisen. Rentner konnten ab 1964 ihre Verwandten besuchen.
+
+**7.** Der Staat plante die Wirtschaft. Die Mieten waren niedrig, aber viele Waren fehlten. Auf ein neues Auto wartete man oft mehr als zehn Jahre.
+
+**8.** Die meisten Frauen arbeiteten, und es gab viele Krippen für kleine Kinder. Den Haushalt machten aber meistens auch die Frauen.
+
+**9.** Der Berliner Fernsehturm wurde in der DDR gebaut. Er wurde am 3. Oktober 1969 eröffnet.
+
+## Das Ende
+**10.** Am 9. Oktober 1989 demonstrierten in Leipzig etwa 70.000 Menschen friedlich. Einen Monat später öffnete sich die Grenze. Im März 1990 gab es die erste freie Wahl, und am [3. Oktober 1990](tag:10-03) wurde Deutschland wieder ein Staat.
+
+Einen früheren Protest beschreibt der Text über den [17. Juni 1953](tag:06-17). Damals kamen sowjetische Panzer.
+
+> Menschen erinnern sich sehr unterschiedlich an die DDR. Du kannst offen fragen: Wie haben Sie die Zeit damals erlebt?
+
+quiz: Ergänze: Mein Vater ist in ___ DDR geboren.
+- [ ] die
+- [ ] dem
+- [x] der
+! „DDR“ ist feminin, weil es „die Republik“ heißt. Auf die Frage „Wo?“ steht nach „in“ der Dativ: in der DDR.
+=== ar
+titel: ألمانيا الشرقية DDR في عشر حقائق
+seo: ما هي ألمانيا الشرقية DDR؟ عشر حقائق مختصرة
+meta: من 1949 إلى 1990 كانت هناك دولتان ألمانيتان. عشر حقائق عن ألمانيا الشرقية: الحزب والانتخابات والشتازي والسفر والحياة اليومية ونهاية الدولة.
+alt: رجل يحمل هاتفًا عليه خريطة في برلين، وخلفه برج التلفزيون والكاتدرائية
+---
+بين عامي 1949 و1990 كانت هناك دولتان ألمانيتان. سُمّيت الشرقية منهما {Deutsche Demokratische Republik} واختصارها {DDR}. انتهت الدولة منذ زمن طويل، لكنها ما زالت حاضرة في حكايات العائلات والأفلام والنقاش السياسي.
+
+## الدولة
+**1.** تأسست في 7 أكتوبر 1949 في منطقة الاحتلال السوفييتي، بعد أشهر من تأسيس ألمانيا الاتحادية في الغرب.
+
+**2.** عاش فيها عام 1989 نحو 16.4 مليون إنسان، وكانت عاصمتها برلين الشرقية.
+
+**3.** حكمها حزب واحد هو {SED}. وُجدت أحزاب أخرى، لكنها اضطرت إلى قبول دوره القيادي.
+
+**4.** لم تكن الانتخابات تتيح اختيارًا حقيقيًا، إذ وُضعت أمام الناخبين قائمة واحدة يتحكم الحزب في أسمائها.
+
+**5.** راقب جهاز أمن الدولة {Stasi} السكان. وكان لديه في أكتوبر 1989 نحو 91 ألف موظف متفرغ، إضافة إلى أكثر من 100 ألف مخبر غير رسمي.
+
+## الحياة اليومية
+**6.** لم يكن بوسع معظم الناس السفر إلى الغرب. وسُمح للمتقاعدين منذ عام 1964 بزيارة أقاربهم هناك. أما سبب إغلاق الحدود فتجده في مقال [13 أغسطس 1961](tag:08-13).
+
+**7.** خططت الدولة للاقتصاد كله. كانت الإيجارات والأغذية الأساسية رخيصة، لكن سلعًا كثيرة كانت شحيحة، وكثيرًا ما انتظر الناس أكثر من عشر سنوات للحصول على سيارة ترابانت جديدة.
+
+**8.** كانت معظم النساء يعملن. ففي عام 1989 كان نحو 91 في المئة من النساء في سن العمل موظفات أو في مرحلة تأهيل أو دراسة، وانتشرت حضانات الأطفال. لكن أعمال المنزل ظلت في الغالب على عاتقهن أيضًا.
+
+**9.** برج التلفزيون في برلين بناء من عهد ألمانيا الشرقية، وقد افتُتح في 3 أكتوبر 1969.
+
+## النهاية
+**10.** أسقط المواطنون النظام سلميًا. في 9 أكتوبر 1989 تظاهر في لايبزيغ نحو 70 ألف إنسان ولم تتدخل قوات الأمن، وبعد شهر فُتحت الحدود. وجرت أول انتخابات حرة في 18 مارس 1990، ثم انضمت البلاد إلى ألمانيا الاتحادية في [3 أكتوبر 1990](tag:10-03).
+
+وكان احتجاج سابق، في [17 يونيو 1953](tag:06-17)، قد سُحق بالدبابات.
+
+> يتذكر الناس تلك الفترة بطرق مختلفة جدًا. اسأل سؤالًا مفتوحًا: {Wie haben Sie die Zeit damals erlebt?} كيف عشتم تلك الفترة؟
+
+quiz: أكمل الجملة: {Mein Vater ist in ___ DDR geboren.}
+- [ ] {die}
+- [ ] {dem}
+- [x] {der}
+! كلمة {DDR} مؤنثة لأن {die Republik} مؤنثة. وبعد {in} للدلالة على المكان يأتي {Dativ}: {in der DDR}.

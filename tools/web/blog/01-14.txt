@@ -1,0 +1,157 @@
+tag: 01-14
+stufe: A2
+slug_de: winterwetter-auf-deutsch
+links: vocabulary, a2, listening
+siehe: 01-02, 01-08, 01-10
+vokabeln:
+- der Schnee | snow | الثلج
+- das Eis | ice | الجليد
+- glatt | slippery | زلِق
+- der Frost, ¨-e | frost | الصقيع
+- der Nebel, - | fog | الضباب
+- die Temperatur, -en | temperature | درجة الحرارة
+- frieren | to be cold, to freeze | يشعر بالبرد، يتجمّد
+- der Handschuh, -e | glove | القفاز
+=== en
+titel: German words for winter weather: from Frost to Glatteis
+seo: German winter weather words: snow, ice, frost and fog
+meta: Glatteis, Schneematsch, Nieselregen: learn the German winter words that forecasts and neighbours really use, with example sentences and a quiz.
+alt: A tree shows all four seasons, from blossom to snow.
+---
+If you hear only one weather word on a January morning, make it {Glatteis}. It means a thin, often invisible layer of ice on the road or pavement, and it is the reason your bus is late and everyone walks like a penguin.
+
+## What falls from the sky
+
+German turns weather into verbs with {es}, just as English does with "it":
+
+- {Es schneit.} It is snowing.
+- {Es regnet.} It is raining.
+- {Es nieselt.} It is drizzling.
+- {Es hagelt.} It is hailing.
+- {Es taut.} It is thawing.
+
+The matching nouns are {der Schnee}, {der Regen}, {der Nieselregen} and {der Hagel}. All four are masculine, and so are {der Nebel} (fog), {der Frost} and {der Wind}. That pattern is worth remembering, although {das Gewitter} (thunderstorm) breaks it.
+
+## What waits on the ground
+
+Fresh powder is {der Pulverschnee}. After a day of traffic it becomes {der Schneematsch}, the grey slush that gets into your shoes. {Matsch} on its own is mud.
+
+{Glatt} is the adjective for slippery: {Vorsicht, es ist glatt!} A radio warning may sound like this: {Autofahrer müssen mit Glätte rechnen.} Drivers should expect icy roads.
+
+> You will see signs saying {Kein Winterdienst} or {Eingeschränkter Winterdienst}. Nobody clears or salts that path, or only part of it, so choose another one.
+
+## How cold is it?
+
+{Heute sind es minus fünf Grad.} Today it is minus five degrees. You can also say {fünf Grad unter null}.
+
+Between {kühl} (cool) and {eiskalt} (ice-cold) there is a whole scale: {kühl}, {kalt}, {sehr kalt}, {eiskalt}. Many people also say {bitterkalt}.
+
+For yourself, use one of these:
+
+- {Mir ist kalt.} I'm cold.
+- {Ich friere.} I'm freezing.
+- {Meine Hände sind eiskalt.} My hands are ice-cold.
+
+## Clearing snow has several names
+
+Before work, someone has to clear the pavement in front of the house. The neutral expression is {Schnee räumen}. In everyday speech you will also hear {Schnee schippen} or {Schnee schaufeln}, depending on the region. Who has to do it and from what time is set by the town and often by the rental contract, so tenants should look there.
+
+Weather is also the safest way into a chat at the bus stop: {Ganz schön kalt heute, oder?} You will find more openers in our article on [small talk](tag:01-02). To hear forecasts at your own pace, try the [listening page](page:listening).
+
+quiz: Your neighbour says: {Pass auf, draußen ist es glatt!} What does this mean?
+- [ ] It is very foggy outside.
+- [x] It is slippery outside.
+- [ ] It is getting warmer outside.
+! {Glatt} means smooth or slippery. On a road in winter the reason is usually ice.
+=== de
+titel: Winterwetter: Wörter für Schnee, Eis und Kälte
+seo: Winterwetter auf Deutsch: Wortschatz mit Beispielen
+meta: Schneematsch, Glatteis, Nebel und Frost: Mit diesen Wörtern verstehst du den Wetterbericht im Winter und kannst mit den Nachbarn über das Wetter reden.
+alt: Ein Baum zeigt alle vier Jahreszeiten, von der Blüte bis zum Schnee.
+---
+Im Januar ist ein Wort besonders wichtig: das Glatteis. Es liegt auf der Straße, man sieht es oft nicht, und man fällt leicht hin.
+
+## Das Wetter mit „es“
+
+- Es schneit.
+- Es regnet.
+- Es nieselt. (Es regnet nur ganz fein.)
+- Es hagelt. (Kleine Eisstücke fallen vom Himmel.)
+- Es taut. (Schnee und Eis werden zu Wasser.)
+
+Viele Wetterwörter sind maskulin: der Schnee, der Regen, der Nebel, der Frost, der Wind. Aber es heißt „das Gewitter“.
+
+## Schnee und Eis auf der Straße
+
+Neuer, trockener Schnee heißt **Pulverschnee**. Fahren viele Autos darüber, wird er grau und nass. Dann heißt er **Schneematsch**.
+
+Ist der Weg **glatt**, musst du langsam gehen. Im Radio hörst du vielleicht: „Autofahrer müssen mit Glätte rechnen.“
+
+> Auf manchen Schildern steht „Kein Winterdienst“. Hier räumt niemand den Schnee weg. Nimm lieber einen anderen Weg.
+
+## Wie kalt ist es?
+
+Heute sind es minus fünf Grad. Oder: Es sind fünf Grad unter null.
+
+So wird es immer kälter: kühl, kalt, sehr kalt, eiskalt.
+
+Über dich selbst sagst du: Mir ist kalt. Ich friere. Meine Hände sind eiskalt.
+
+## Wer räumt den Schnee?
+
+Vor dem Haus muss jemand den Gehweg frei machen. Das heißt „Schnee räumen“. Viele sagen auch „Schnee schippen“ oder „Schnee schaufeln“. Wer das machen muss, steht oft im Mietvertrag.
+
+Das Wetter ist auch ein gutes Thema für ein kurzes Gespräch: „Ganz schön kalt heute, oder?“ Mehr solche Sätze gibt es im Text über [Small Talk](tag:01-02). Wetterberichte verstehst du besser, wenn du oft [Hören übst](page:listening).
+
+quiz: Deine Nachbarin sagt: „Pass auf, draußen ist es glatt!“ Was heißt das?
+- [ ] Draußen ist viel Nebel.
+- [x] Man kann draußen leicht ausrutschen.
+- [ ] Draußen wird es wärmer.
+! Auf einem glatten Weg rutscht man leicht aus. Im Winter ist meistens Eis der Grund.
+=== ar
+titel: كلمات ألمانية عن طقس الشتاء: الثلج والجليد والصقيع
+seo: مفردات طقس الشتاء بالألمانية مع أمثلة وترجمة
+meta: الفرق بين Schnee وEis وGlatteis، وكيف تصف البرد وتقرأ النشرة الجوية وتفهم تحذيرات الشتاء في ألمانيا. مفردات مع جمل مترجمة واختبار قصير.
+alt: شجرة تُظهر الفصول الأربعة من الإزهار إلى الثلج.
+---
+نستعمل في العربية كلمة «ثلج» أحياناً لما ينزل من السماء ولمكعبات الثلج في الكوب معاً. الألمانية تفرّق بينهما: {der Schnee} هو الثلج المتساقط، و{das Eis} هو الجليد، وهو أيضاً المثلّجات التي نأكلها في الصيف.
+
+## أفعال الطقس تبدأ بـ {es}
+
+نقول بالعربية «تمطر» من دون فاعل ظاهر. أما الألمانية فتحتاج إلى الضمير {es} في هذا الموضع:
+
+- {Es schneit.} يتساقط الثلج.
+- {Es regnet.} تمطر.
+- {Es nieselt.} يهطل رذاذ خفيف.
+- {Es hagelt.} يتساقط البَرَد.
+- {Es taut.} يذوب الثلج والجليد.
+
+ومن المفيد أن تعرف أن كثيراً من أسماء الطقس مذكّر: {der Schnee}، {der Regen}، {der Nebel}، {der Frost}، {der Wind}. ومن الاستثناءات {das Gewitter}، أي العاصفة الرعدية.
+
+## أهم كلمة في يناير: {das Glatteis}
+
+هي طبقة رقيقة من الجليد على الطريق قد لا تراها. والصفة {glatt} تعني أملس أو زلقاً: {Vorsicht, es ist glatt!} وقد تسمع في الراديو: {Autofahrer müssen mit Glätte rechnen.} أي: على السائقين توقّع طرق زلقة.
+
+أما الثلج الذي داسته السيارات فأصبح رمادياً مبللاً فاسمه {der Schneematsch}.
+
+> إذا رأيت لافتة {Kein Winterdienst} فهذا يعني أن أحداً لا يزيل الثلج عن هذا الطريق ولا يرشّ الملح. اختر طريقاً آخر.
+
+## صف درجة البرد
+
+{Heute sind es minus fünf Grad.} درجة الحرارة اليوم خمس تحت الصفر.
+
+تدرّج البرد: {kühl} معتدل البرودة، {kalt} بارد، {sehr kalt} بارد جداً، {eiskalt} قارس.
+
+وعن نفسك تقول {Mir ist kalt} أو {Ich friere}، أي: أشعر بالبرد.
+
+## من يزيل الثلج أمام البيت؟
+
+يجب على أحدهم تنظيف الرصيف أمام البيت صباحاً، ويسمّى ذلك {Schnee räumen}، وفي الكلام اليومي {Schnee schippen} أو {Schnee schaufeln} حسب المنطقة. إن كنت مستأجراً فاقرأ عقد الإيجار، فقد تكون هذه مهمتك في بعض الأسابيع.
+
+والطقس مدخل سهل إلى حديث قصير: {Ganz schön kalt heute, oder?} تجد جملاً أخرى في مقال [الأحاديث القصيرة](tag:01-02)، ولتعتاد أذنك على النشرة الجوية تدرّب على [الاستماع](page:listening).
+
+quiz: تقول جارتك: {Pass auf, draußen ist es glatt!} ماذا تعني؟
+- [ ] الضباب كثيف في الخارج
+- [x] الأرض زلقة في الخارج
+- [ ] الجو يصبح أدفأ في الخارج
+! {glatt} تعني أملس أو زلقاً، والسبب في الشتاء هو الجليد غالباً.

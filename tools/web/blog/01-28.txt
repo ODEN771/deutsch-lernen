@@ -1,0 +1,129 @@
+tag: 01-28
+stufe: A2
+slug_de: artikel-lernen-sechs-tipps
+links: exercises, grammar, vocabulary
+siehe: 01-05, 01-03, 01-23
+vokabeln:
+- der Artikel, - | article | أداة التعريف
+- die Farbe, -n | colour | اللون
+- die Endung, -en | ending | نهاية الكلمة
+- der Zettel, - | slip of paper, note | ورقة صغيرة
+- sich merken, merkt sich, hat sich gemerkt | to memorise, keep in mind | يحفظ في ذاكرته
+- verwechseln, verwechselt, hat verwechselt | to mix up | يخلط بين
+- die Gewohnheit, -en | habit | العادة
+=== en
+titel: Six ways to remember der, die and das
+seo: Remember German articles: 6 methods that stick
+meta: Colours, endings, mini stories, whole phrases: six practical ways to remember der, die and das, with a short exercise you can do for each one.
+alt: A woman paints a rainbow with a roller, paint pots in front of her
+---
+{Löffel} is masculine, {Gabel} is feminine, {Messer} is neuter. No logic will give you the gender of a spoon, a fork and a knife, so your memory needs a hook. Here are six. Try them all once, then keep the two that suit you.
+
+## Give each word a picture
+**1. Paint it.** Choose three colours, for example blue for {der}, red for {die}, green for {das}. Write or underline every new noun in its colour. After a while you may see the colour before you recall the article.
+
+**2. Put it in a strange scene.** Pick one figure per gender: a lion for {der}, a queen for {die}, a robot for {das}. The lion eats with {der Löffel}. The queen combs her hair with {die Gabel}. The robot sharpens {das Messer}. The sillier the scene, the easier it is to recall.
+
+## Let the word help you
+**3. Read the ending.** Some endings decide the gender for you:
+
+| Ending | Article | Example |
+| -ung, -heit, -keit, -schaft | {die} | {die Wohnung, die Freiheit} |
+| -chen, -lein | {das} | {das Brötchen} |
+| -ling, -ismus | {der} | {der Frühling} |
+
+**4. Look at the last part.** A compound takes the gender of its final noun: {das Haus} + {die Tür} = {die Haustür}. If you know {die Tür}, you already know the front door, the car door and the kitchen door.
+
+## Never learn a noun alone
+**5. Store a phrase.** Learn {ein kalter Winter}, not only {der Winter}; {ein neues Handy}, not only {das Handy}. The adjective ending carries the gender with it, and you practise a phrase you can really use. A sentence with the accusative works just as well for masculine nouns: {Ich brauche einen Löffel.}
+
+**6. Test, do not reread.** Cover the article and say it aloud before you check. Come back to the word the next day, then a few days later. Sort the words you get wrong onto a separate list and look at that list first.
+
+> Write the article on the same line as the noun every time, even on your shopping list. It takes a second and builds the habit.
+
+## A ten-word experiment
+Take ten things from your kitchen. Learn five with colours and five with strange scenes. Test yourself tomorrow and again next week. You will know which method belongs to you.
+
+If you want the rules behind the endings, read [der, die, das explained](tag:01-05). For active recall, our Premium games include Artikel-Wischen, a 60-second round in which you sort nouns by article; the other types are listed under [German exercises](page:exercises).
+
+quiz: What is the article of {Haustürschlüssel}? ({das Haus, die Tür, der Schlüssel})
+- [x] {der}
+- [ ] {die}
+- [ ] {das}
+! In a compound the last noun decides. {Schlüssel} is masculine, so it is {der Haustürschlüssel}.
+=== de
+titel: Der, die, das merken: sechs Tipps
+seo: Artikel lernen: 6 Tipps für der, die und das
+meta: Mit Farben, Bildern, Endungen und ganzen Ausdrücken merkst du dir der, die und das besser. Sechs Tipps und ein kleiner Test mit zehn Wörtern.
+alt: Eine Frau malt mit einer Rolle einen Regenbogen, vor ihr stehen Farbtöpfe
+---
+Der Löffel, die Gabel, das Messer: Hier hilft keine Logik. Aber dein Gedächtnis mag Farben, Bilder und kleine Geschichten. Probier diese sechs Tipps aus.
+
+## Mit Bildern lernen
+**1. Farben:** Schreib „der“-Wörter blau, „die“-Wörter rot und „das“-Wörter grün. Bleib immer bei denselben Farben.
+
+**2. Lustige Szenen:** Nimm für jeden Artikel eine Figur: einen Löwen für „der“, eine Königin für „die“, einen Roboter für „das“. Der Löwe isst mit dem Löffel. Die Königin kämmt sich mit der Gabel. Der Roboter putzt das Messer.
+
+## Das Wort genau ansehen
+**3. Endungen:** Manche Endungen zeigen den Artikel.
+
+| Endung | Artikel | Beispiel |
+| -ung, -heit, -keit, -schaft | die | die Wohnung |
+| -chen, -lein | das | das Brötchen |
+| -ling, -ismus | der | der Frühling |
+
+**4. Das letzte Wort:** Bei langen Wörtern zählt der letzte Teil. Das Haus + die Tür = **die** Haustür.
+
+## Wörter nie allein lernen
+**5. Kleine Ausdrücke:** Lern „ein kalter Winter“ und „ein neues Handy“. So hörst du den Artikel in der Endung vom Adjektiv.
+
+**6. Testen:** Deck den Artikel zu und sag ihn laut. Wiederhole das Wort am nächsten Tag und ein paar Tage später noch einmal.
+
+> Schreib den Artikel immer dazu, auch auf den Einkaufszettel.
+
+## Dein Test mit zehn Wörtern
+Such zehn Dinge in deiner Küche. Lern fünf Wörter mit Farben und fünf mit lustigen Szenen. Teste dich morgen und nächste Woche. Welche Methode passt besser zu dir? Die Regeln findest du im Artikel [Der, die, das einfach erklärt](tag:01-05).
+
+quiz: Welcher Artikel passt zu „Haustürschlüssel“? (das Haus, die Tür, der Schlüssel)
+- [x] der
+- [ ] die
+- [ ] das
+! Das letzte Wort entscheidet: der Schlüssel, also der Haustürschlüssel.
+=== ar
+titel: ست طرق لحفظ der و die و das
+seo: حفظ أدوات التعريف الألمانية: ست طرق عملية
+meta: ألوان وقصص ونهايات كلمات وعبارات كاملة: ست طرق عملية تساعدك على تذكر أدوات der و die و das، مع تجربة صغيرة على عشر كلمات من مطبخك.
+alt: امرأة ترسم قوس قزح بأسطوانة طلاء وأمامها علب ألوان
+---
+الملعقة مؤنثة بالعربية ومذكرة بالألمانية: {der Löffel}. والسكين محايدة: {das Messer}. لا تعتمد إذن على جنس الكلمة في لغتك، بل أعطِ ذاكرتك شيئًا تتمسك به. جرّب الطرق الست كلها مرة، ثم احتفظ بأفضل اثنتين لك.
+
+## اربط الكلمة بصورة
+**1. لوّنها.** اختر لونًا ثابتًا لكل أداة: الأزرق لـ {der} والأحمر لـ {die} والأخضر لـ {das}. واكتب كل اسم جديد بلونه.
+
+**2. ضعها في مشهد غريب.** اختر شخصية لكل جنس: أسدًا لـ {der} وملكة لـ {die} وروبوتًا لـ {das}. الأسد يأكل بـ {der Löffel}، والملكة تمشط شعرها بـ {die Gabel}، والروبوت يلمّع {das Messer}. كلما كان المشهد أغرب، كان تذكره أسهل.
+
+## دع الكلمة تساعدك
+**3. انظر إلى النهاية.** تدلك التاء المربوطة في العربية غالبًا على المؤنث، وللألمانية نهايات تؤدي دورًا مشابهًا:
+
+| النهاية | الأداة | مثال |
+| {-ung, -heit, -keit, -schaft} | {die} | {die Wohnung} |
+| {-chen, -lein} | {das} | {das Brötchen} |
+| {-ling, -ismus} | {der} | {der Frühling} |
+
+**4. انظر إلى الجزء الأخير.** تأخذ الكلمة المركبة جنس آخر اسم فيها: {das Haus} مع {die Tür} تعطي {die Haustür}.
+
+## لا تحفظ الاسم وحده
+**5. احفظ عبارة.** قل {ein kalter Winter} بدلًا من {Winter} وحدها، و{ein neues Handy} بدلًا من {Handy}. فنهاية الصفة تحمل معها جنس الاسم.
+
+**6. اختبر نفسك.** غطِّ الأداة وقلها بصوت عالٍ قبل أن تتأكد. عد إلى الكلمة في اليوم التالي، ثم بعد بضعة أيام، واجمع الكلمات التي تخطئ فيها في قائمة منفصلة تبدأ بها كل مرة.
+
+> اكتب الأداة مع الاسم دائمًا، حتى في قائمة المشتريات.
+
+## تجربة على عشر كلمات
+اختر عشرة أشياء من مطبخك. احفظ خمسة منها بالألوان وخمسة بالمشاهد الغريبة، ثم اختبر نفسك غدًا وبعد أسبوع. ستعرف بنفسك أي الطريقتين تناسبك. ولمن يريد القواعد نفسها كتبنا [شرحًا مبسطًا لأدوات التعريف](tag:01-05).
+
+quiz: ما أداة كلمة {Haustürschlüssel}؟ ({das Haus, die Tür, der Schlüssel})
+- [x] {der}
+- [ ] {die}
+- [ ] {das}
+! الاسم الأخير هو الذي يقرر. {Schlüssel} مذكر، إذن نقول {der Haustürschlüssel}.

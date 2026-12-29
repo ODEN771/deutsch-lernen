@@ -1,0 +1,169 @@
+tag: 12-10
+stufe: A2
+slug_de: plaetzchen-backen-wortschatz
+links: vocabulary, a2, reading
+siehe: 08-14, 11-27, 12-14
+vokabeln:
+- der Teig, -e | dough | عجين
+- kneten, knetet, hat geknetet | to knead | يعجن
+- ausrollen, rollt aus, hat ausgerollt | to roll out | يفرد بالمرقاق
+- ausstechen, sticht aus, hat ausgestochen | to cut out (biscuits) | يقطّع بالقوالب
+- verzieren, verziert, hat verziert | to decorate | يزيّن
+- das Backblech, -e | baking tray | صينية الفرن
+- das Nudelholz, ¨-er | rolling pin | مرقاق العجين
+- die Ausstechform, -en | biscuit cutter | قالب تقطيع
+=== en
+titel: German baking words: knead, roll out, cut out
+seo: German baking vocabulary: Plätzchen words and verbs
+meta: Kneten, ausrollen, ausstechen, verzieren: learn German baking verbs with a simple biscuit dough, the right tools and the perfect tense for afterwards.
+alt: A baker with a tray of fresh rolls smiles at a woman on a bicycle outside his shop at sunrise
+---
+{Du hast Mehl an der Nase!} If you bake with German friends in December, you may well hear this. {Plätzchen} are small, flat biscuits, and making them takes a few verbs you will hardly meet outside the kitchen.
+
+## What lies on the table
+- {das Mehl, der Zucker, die Butter, das Ei}: flour, sugar, butter, egg
+- {die Schüssel}: the bowl
+- {das Nudelholz}: the rolling pin, literally "noodle wood"
+- {die Ausstechform}: the cutter, for example a star or a moon
+- {das Backblech} and {das Backpapier}: the tray and the baking paper
+
+## A dough you can remember
+One, two, three: 100 g sugar, 200 g butter, 300 g flour. Many recipes add an egg and a pinch of salt.
+
+1. {Alle Zutaten in eine Schüssel geben und den Teig kneten.}
+2. {Den Teig eine Stunde in den Kühlschrank stellen.}
+3. {Den Teig auf etwas Mehl ausrollen.}
+4. {Sterne ausstechen und auf das Backblech legen.}
+5. {Bei 180 Grad etwa zehn Minuten backen.}
+6. {Die Plätzchen abkühlen lassen und verzieren.}
+
+Ovens differ, so stay close: {Die Plätzchen sollen hellbraun sein.} Why the verb stands at the end is explained in [reading a recipe](tag:08-14).
+
+## The verbs split when you speak
+On paper it says {ausrollen}. In the kitchen, the small word {aus} moves to the end:
+
+| Recipe | You talk about it | Afterwards |
+| {den Teig kneten} | {Ich knete den Teig.} | {Ich habe den Teig geknetet.} |
+| {den Teig ausrollen} | {Ich rolle den Teig aus.} | {Ich habe den Teig ausgerollt.} |
+| {Sterne ausstechen} | {Lena sticht Sterne aus.} | {Lena hat Sterne ausgestochen.} |
+| {die Plätzchen verzieren} | {Wir verzieren die Plätzchen.} | {Wir haben die Plätzchen verziert.} |
+
+{Verzieren} does not split, and it has no {ge-} in the perfect. The reason is the prefix {ver-}, explained in [inseparable prefixes](tag:07-15).
+
+## Sentences for a full kitchen
+- {Der Teig klebt. Wir brauchen mehr Mehl.} The dough is sticking.
+- {Darf ich die Sterne ausstechen?}
+- {Vorsicht, das Blech ist heiß!}
+- {Sind da Nüsse drin?} Are there nuts in it?
+
+> A tin of home-made biscuits is a popular small gift. Write the ingredients on a note, so that people with allergies know what is inside.
+
+You do not need Christmas for this dough. Cut out moons, hearts or simple circles and practise the verbs at any time of the year.
+
+quiz: You have a rolling pin in your hand. What do you do with it?
+- [ ] {Ich steche den Teig aus.}
+- [x] {Ich rolle den Teig aus.}
+- [ ] {Ich verziere den Teig.}
+! {Ausrollen} means to make the dough flat with {dem Nudelholz}. For {ausstechen} you need a cutter, and you decorate with icing or sprinkles.
+=== de
+titel: Plätzchen backen: die wichtigsten Wörter
+seo: Plätzchen backen: Wortschatz und Verben A2
+meta: Teig kneten, ausrollen, Sterne ausstechen und verzieren: Lerne Wörter zum Backen mit einem einfachen Rezept, einer Tabelle und kurzen Sätzen.
+alt: Ein Bäcker mit einem Blech frischer Brötchen lächelt vor seinem Laden bei Sonnenaufgang eine Frau auf dem Fahrrad an
+---
+Mehl auf dem Tisch, Mehl auf dem Boden: Jetzt backen wir Plätzchen! Dafür brauchst du wenige Zutaten und ein paar besondere Verben.
+
+## Das liegt auf dem Tisch
+- das Mehl, der Zucker, die Butter, das Ei
+- die Schüssel
+- das Nudelholz: Damit machst du den Teig flach.
+- die Ausstechform: Sie sieht zum Beispiel aus wie ein Stern.
+- das Backblech und das Backpapier
+
+## Ein einfaches Rezept
+Du brauchst 100 g Zucker, 200 g Butter, 300 g Mehl, ein Ei und etwas Salz.
+
+1. Alle Zutaten in eine Schüssel geben und den Teig kneten.
+2. Den Teig eine Stunde in den Kühlschrank stellen.
+3. Den Teig auf etwas Mehl ausrollen.
+4. Sterne ausstechen und auf das Backblech legen.
+5. Bei 180 Grad etwa zehn Minuten backen.
+6. Die Plätzchen abkühlen lassen und verzieren.
+
+## So sprichst du darüber
+Im Rezept steht „ausrollen“. Im Satz geht „aus“ an das Ende.
+
+| Jetzt | Gestern |
+| Ich knete den Teig. | Ich habe den Teig geknetet. |
+| Ich rolle den Teig aus. | Ich habe den Teig ausgerollt. |
+| Lena sticht Sterne aus. | Lena hat Sterne ausgestochen. |
+| Wir verzieren die Plätzchen. | Wir haben die Plätzchen verziert. |
+
+„Verzieren“ kann man nicht trennen. Mehr Verben wie „ausrollen“ stehen bei den [trennbaren Verben](tag:01-29).
+
+## Sätze in der Küche
+- Der Teig klebt. Wir brauchen mehr Mehl.
+- Darf ich die Sterne ausstechen?
+- Vorsicht, das Blech ist heiß!
+- Sind da Nüsse drin?
+
+> Möchtest du Plätzchen verschenken? Schreib die Zutaten auf einen Zettel. Das hilft Menschen mit Allergien.
+
+Du kannst jetzt auch andere [Rezepte lesen](tag:08-14).
+
+quiz: Du hast ein Nudelholz in der Hand. Was machst du damit?
+- [ ] Ich steche den Teig aus.
+- [x] Ich rolle den Teig aus.
+- [ ] Ich verziere den Teig.
+! Mit dem Nudelholz wird der Teig flach: Du rollst ihn aus. Zum Ausstechen brauchst du eine Form.
+=== ar
+titel: كلمات الخَبز بالألمانية: من العجن إلى التزيين
+seo: كلمات الخَبز بالألمانية: بسكويت Plätzchen بالخطوات
+meta: تعلّم أفعال الخَبز الألمانية مثل kneten وausrollen وausstechen مع وصفة بسكويت سهلة وجدول للحاضر والماضي وجمل تقولها في المطبخ.
+alt: خبّاز يحمل صينية خبز طازج ويبتسم لامرأة على دراجة أمام مخبزه عند شروق الشمس
+---
+من أعدّ كعك العيد في بيت أهله يعرف هذا العمل: عجن وفرد وتقطيع وتزيين. البسكويت الألماني {Plätzchen} يمر بالخطوات نفسها تقريبًا، وتحتاج إلى أربعة أفعال لتشارك في إعداده.
+
+## ما الذي على الطاولة؟
+- {das Mehl, der Zucker, die Butter, das Ei}: الدقيق والسكر والزبدة والبيضة
+- {die Schüssel}: الوعاء
+- {das Nudelholz}: المرقاق أو الشوبك
+- {die Ausstechform}: القالب، على شكل نجمة أو هلال مثلًا
+- {das Backblech} و{das Backpapier}: الصينية وورق الخَبز
+
+## وصفة سهلة الحفظ
+واحد، اثنان، ثلاثة: 100 غرام سكر و200 غرام زبدة و300 غرام دقيق. وتضيف وصفات كثيرة بيضة ورشة ملح.
+
+1. {Alle Zutaten in eine Schüssel geben und den Teig kneten.} ضع المكونات في وعاء واعجنها.
+2. {Den Teig eine Stunde in den Kühlschrank stellen.} ضع العجين ساعة في الثلاجة.
+3. {Den Teig auf etwas Mehl ausrollen.} افرد العجين على قليل من الدقيق.
+4. {Sterne ausstechen und auf das Backblech legen.} قطّع نجومًا وضعها على الصينية.
+5. {Bei 180 Grad etwa zehn Minuten backen.} اخبزها نحو عشر دقائق على 180 درجة.
+6. {Die Plätzchen abkühlen lassen und verzieren.} اتركها تبرد ثم زيّنها.
+
+## الفعل ينقسم حين تتكلم
+في الوصفة تقرأ {ausrollen} كلمة واحدة. أما في الجملة فينتقل الجزء {aus} إلى آخرها:
+
+| الحاضر | الماضي {Perfekt} |
+| {Ich knete den Teig.} | {Ich habe den Teig geknetet.} |
+| {Ich rolle den Teig aus.} | {Ich habe den Teig ausgerollt.} |
+| {Lena sticht Sterne aus.} | {Lena hat Sterne ausgestochen.} |
+| {Wir verzieren die Plätzchen.} | {Wir haben die Plätzchen verziert.} |
+
+الفعل {verzieren} لا ينقسم ولا يأخذ {ge-}. والسبب هو البادئة {ver-}، وشرحها في مقال [البادئات غير المنفصلة](tag:07-15).
+
+## جمل للمطبخ
+- {Der Teig klebt. Wir brauchen mehr Mehl.} العجين يلتصق، نحتاج إلى دقيق أكثر.
+- {Darf ich die Sterne ausstechen?} هل يمكنني تقطيع النجوم؟
+- {Vorsicht, das Blech ist heiß!} انتبه، الصينية ساخنة!
+- {Sind da Nüsse drin?} هل فيها مكسرات؟
+
+> علبة بسكويت من صنع يدك هدية لطيفة للجيران. اكتب المكونات على ورقة من أجل من لديه حساسية.
+
+وإذا أردت قراءة وصفات أخرى فابدأ بمقال [قراءة وصفة ألمانية](tag:08-14).
+
+quiz: في يدك مرقاق العجين. ماذا تفعل به؟
+- [ ] {Ich steche den Teig aus.}
+- [x] {Ich rolle den Teig aus.}
+- [ ] {Ich verziere den Teig.}
+! {ausrollen} تعني فرد العجين بالمرقاق {das Nudelholz}. أما {ausstechen} فيحتاج إلى قالب، و{verzieren} تعني التزيين.

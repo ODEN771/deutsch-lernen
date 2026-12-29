@@ -1,0 +1,223 @@
+links: listening, beginners, exams
+=== en
+titel: German speaking practice: phrases and a daily routine
+seo: German speaking practice: phrases and self-study plan
+meta: German phrases for starting a conversation, asking again and giving your opinion, plus a 10-minute routine to practise speaking on your own at home.
+alt: Two people talk on a park bench
+---
+You can practise speaking German even when nobody is there to talk to. What you need is a small set of phrases that you can say without thinking, and ten minutes a day in which you really use your voice. Start with the phrases below and say each one aloud three times.
+
+## Starting a conversation
+The first sentence is easier if it fits the situation you are both in.
+
+| German | English | Where |
+| {Entschuldigung, ist hier noch frei?} | Excuse me, is this seat free? | train, café |
+| {Darf ich Sie kurz etwas fragen?} | May I ask you something? | street, office |
+| {Wir kennen uns noch nicht. Ich bin Sara.} | We haven't met yet. I'm Sara. | party, new job |
+| {Kommst du auch zum Deutschkurs?} | Are you coming to the German course too? | language school |
+| {Und du? / Und Sie?} | And you? | after every answer |
+
+The last one is small but powerful, because it gives the conversation back to the other person. Use {Sie} with adults you do not know and {du} with friends, children and, in many places, fellow students. For the first two minutes, read [how to introduce yourself in German](tag:01-07). To continue after that, try these [German phrases for small talk](tag:01-02).
+
+## Asking again when you did not understand
+Nobody understands everything. A clear question back is good communication, and it gives you time.
+
+- {Wie bitte?} (Pardon?)
+- {Können Sie das bitte wiederholen?} (Can you repeat that, please?)
+- {Könnten Sie bitte etwas langsamer sprechen?} (Could you speak a little more slowly, please?)
+- {Was bedeutet „Quittung“?} (What does {Quittung} mean?)
+- {Wie sagt man das auf Deutsch?} (How do you say that in German?)
+- {Also morgen um neun, richtig?} (So tomorrow at nine, right?)
+
+The last sentence is the most useful in offices and surgeries. You repeat what you understood, and the other person can correct you.
+
+quiz: A woman at the information desk says something and you do not understand. What is a polite reaction?
+- [ ] {Was?}
+- [x] {Wie bitte?}
+- [ ] {Wer bitte?}
+! {Wie bitte?} is the polite way to ask for a repetition. {Was?} alone can sound rude, and {Wer bitte?} asks for a person.
+
+## Giving your opinion
+From A2 on, you will often be asked what you think. Give an opinion, then one reason.
+
+| German | English |
+| {Ich finde das gut, weil …} | I think that's good because … |
+| {Ich glaube, dass …} | I believe that … |
+| {Meiner Meinung nach …} | In my opinion … |
+| {Das sehe ich auch so.} | I see it that way too. |
+| {Da bin ich anderer Meinung.} | I disagree. |
+| {Das kommt darauf an.} | It depends. |
+| {Was meinst du? / Was meinen Sie?} | What do you think? |
+
+quiz: Which sentence is correct?
+- [ ] {Meiner Meinung nach die Miete ist zu hoch.}
+- [ ] {Meiner Meinung nach die Miete zu hoch ist.}
+- [x] {Meiner Meinung nach ist die Miete zu hoch.}
+! {Meiner Meinung nach} fills the first position, so the verb comes next and the subject follows.
+
+## Winning time without silence
+Pauses are normal, but a short filler keeps your turn: {Also …}, {Moment, …}, {Wie soll ich sagen …}, {Das ist eine gute Frage.} If a word is missing, describe it. For a corkscrew you can say: {Das Ding, mit dem man eine Weinflasche aufmacht.}
+
+## Ten minutes of speaking practice alone
+1. **Repeat (3 minutes).** Play a short recording, stop after each sentence and copy the melody, not only the words.
+2. **Describe (2 minutes).** Say what you see or do: {Ich mache das Fenster auf. Draußen regnet es.}
+3. **Record (3 minutes).** Talk for one minute about a topic, for example your day, your flat or your last weekend. Listen, then record it a second time.
+4. **Answer (2 minutes).** Ask yourself three questions and answer in full sentences: {Was hast du gestern gemacht? Was isst du gern? Was machst du am Samstag?}
+
+> Listen for one thing only in your recording: today the verb position, tomorrow the endings, the day after the sounds {ü} and {ö}.
+
+After one or two weeks, take the same topic to a real person: a neighbour, a language partner or a conversation group.
+
+faq: Can I practise speaking with Deutsch Step by Step?
+The lessons include speaking tasks: you record yourself, listen, compare and assess your own result. There is no teacher and there are no live conversations, so a language partner is a good addition.
+
+faq: Does my accent matter?
+Being understood matters most. Work on long and short vowels first, because they can change the meaning: {Staat} (state) and {Stadt} (city), {Miete} (rent) and {Mitte} (middle).
+=== de
+titel: Sprechen üben: Redemittel und ein Plan für jeden Tag
+seo: Deutsch sprechen üben: Redemittel und Übungsplan
+meta: Sätze für den Gesprächsanfang, zum Nachfragen und für deine Meinung. Dazu ein Plan für zehn Minuten, mit dem du allein zu Hause sprechen übst.
+alt: Zwei Personen unterhalten sich auf einer Parkbank
+---
+Du kannst Sprechen auch allein üben. Du brauchst ein paar feste Sätze und zehn Minuten am Tag. Sprich jeden Satz auf dieser Seite dreimal laut.
+
+## Ein Gespräch beginnen
+Der erste Satz ist leichter, wenn er zur Situation passt.
+
+| Satz | Situation |
+| Entschuldigung, ist hier noch frei? | im Zug, im Café |
+| Darf ich Sie kurz etwas fragen? | auf der Straße, im Büro |
+| Wir kennen uns noch nicht. Ich bin Sara. | auf einer Party, bei der Arbeit |
+| Kommst du auch zum Deutschkurs? | in der Sprachschule |
+| Und du? / Und Sie? | nach jeder Antwort |
+
+„Und du?“ ist kurz, aber sehr nützlich: Die andere Person spricht weiter. Zu fremden Erwachsenen sagst du „Sie“, zu Freunden und Kindern „du“. Lies auch, wie du [dich auf Deutsch vorstellst](tag:01-07) und welche [Sätze beim Small Talk](tag:01-02) helfen.
+
+## Nachfragen
+Du verstehst etwas nicht? Dann frag nach. Das ist ganz normal.
+
+- Wie bitte?
+- Können Sie das bitte wiederholen?
+- Könnten Sie bitte etwas langsamer sprechen?
+- Was bedeutet „Quittung“?
+- Wie sagt man das auf Deutsch?
+- Also morgen um neun, richtig?
+
+Der letzte Satz hilft besonders beim Arzt und auf dem Amt. Du wiederholst die Information, und die andere Person kann dich korrigieren.
+
+quiz: Eine Frau an der Information sagt etwas. Du verstehst sie nicht. Was ist höflich?
+- [ ] Was?
+- [x] Wie bitte?
+- [ ] Wer bitte?
+! „Wie bitte?“ ist höflich. Nur „Was?“ klingt oft unhöflich. „Wer bitte?“ fragt nach einer Person.
+
+## Die eigene Meinung sagen
+Sag zuerst deine Meinung und dann einen Grund.
+
+| Satz | Bedeutung |
+| Ich finde das gut, weil … | Meinung mit Grund |
+| Ich glaube, dass … | Meinung |
+| Meiner Meinung nach … | Meinung |
+| Das sehe ich auch so. | Ja, du hast recht. |
+| Da bin ich anderer Meinung. | Nein, ich denke etwas anderes. |
+| Das kommt darauf an. | Manchmal ja, manchmal nein. |
+| Was meinst du? / Was meinen Sie? | Frage nach der Meinung |
+
+quiz: Welcher Satz ist richtig?
+- [ ] Meiner Meinung nach die Miete ist zu hoch.
+- [ ] Meiner Meinung nach die Miete zu hoch ist.
+- [x] Meiner Meinung nach ist die Miete zu hoch.
+! „Meiner Meinung nach“ steht auf Position 1. Dann kommt das Verb und danach das Subjekt.
+
+## Zeit gewinnen
+Du suchst ein Wort? Sag: Also …, Moment, … oder: Wie soll ich sagen … Du kannst das Wort auch erklären. Ein Korkenzieher ist „das Ding, mit dem man eine Weinflasche aufmacht“.
+
+## Zehn Minuten allein sprechen
+1. **Nachsprechen (3 Minuten).** Hör einen Satz, stopp und sprich ihn nach. Achte auf die Melodie.
+2. **Beschreiben (2 Minuten).** Sag, was du siehst oder machst: Ich mache das Fenster auf. Draußen regnet es.
+3. **Aufnehmen (3 Minuten).** Sprich eine Minute über deinen Tag oder deine Wohnung. Hör dir zu und nimm dich noch einmal auf.
+4. **Antworten (2 Minuten).** Stell dir drei Fragen und antworte in ganzen Sätzen: Was hast du gestern gemacht? Was isst du gern? Was machst du am Samstag?
+
+> Achte bei jeder Aufnahme nur auf eine Sache: heute auf das Verb, morgen auf die Endungen.
+
+Sprich nach ein bis zwei Wochen über das gleiche Thema mit einem Menschen, zum Beispiel mit einer Nachbarin oder einem Tandempartner.
+
+faq: Kann ich mit Deutsch Step by Step sprechen üben?
+Ja, in den Lektionen gibt es Sprechaufgaben. Du nimmst dich auf, hörst zu, vergleichst und bewertest dich selbst. Es gibt keine Lehrkraft und keine Live-Gespräche.
+
+faq: Ist mein Akzent ein Problem?
+Wichtig ist, dass man dich versteht. Übe zuerst lange und kurze Vokale. Sie ändern manchmal die Bedeutung: Staat und Stadt, Miete und Mitte.
+=== ar
+titel: تدريب المحادثة بالألمانية: عبارات وخطة يومية
+seo: المحادثة بالألمانية: عبارات جاهزة وخطة للتدريب
+meta: عبارات ألمانية لبدء الحديث وطلب التكرار والتعبير عن الرأي، مع خطة من عشر دقائق يوميًا للتدرب على المحادثة بمفردك في البيت ومن دون شريك.
+alt: شخصان يتحدثان على مقعد في حديقة
+---
+يمكنك أن تتدرب على التحدث بالألمانية حتى إن لم يكن معك أحد. تحتاج إلى مجموعة صغيرة من العبارات تقولها بلا تفكير، وإلى عشر دقائق يوميًا تستعمل فيها صوتك فعلًا. ابدأ بالعبارات التالية وقل كل واحدة منها ثلاث مرات بصوت مسموع.
+
+## كيف تبدأ الحديث
+الجملة الأولى أسهل عندما تناسب الموقف الذي يجمعكما.
+
+| بالألمانية | المعنى | أين |
+| {Entschuldigung, ist hier noch frei?} | عفوًا، هل هذا المكان شاغر؟ | القطار، المقهى |
+| {Darf ich Sie kurz etwas fragen?} | هل تسمح لي بسؤال قصير؟ | الشارع، المكتب |
+| {Wir kennen uns noch nicht. Ich bin Sara.} | لم نتعارف بعد، أنا سارة. | حفلة، عمل جديد |
+| {Kommst du auch zum Deutschkurs?} | هل تأتي أنت أيضًا إلى دورة الألمانية؟ | مدرسة اللغة |
+| {Und du? / Und Sie?} | وأنت؟ / وحضرتك؟ | بعد كل جواب |
+
+العبارة الأخيرة صغيرة لكنها مفيدة جدًا، لأنها تعيد الكلام إلى الطرف الآخر. استعمل {Sie} مع البالغين الذين لا تعرفهم، وهي قريبة من «حضرتك»، و{du} مع الأصدقاء والأطفال. وللدقائق الأولى اقرأ [كيف تعرّف بنفسك بالألمانية](tag:01-07)، ثم جرّب [عبارات الأحاديث القصيرة](tag:01-02).
+
+## كيف تطلب التكرار أو التوضيح
+لا أحد يفهم كل شيء. والسؤال الواضح جزء طبيعي من الحديث، ويمنحك وقتًا للتفكير.
+
+- {Wie bitte?} (عفوًا، ماذا قلت؟)
+- {Können Sie das bitte wiederholen?} (هل يمكنك أن تعيد ذلك من فضلك؟)
+- {Könnten Sie bitte etwas langsamer sprechen?} (هل يمكنك أن تتكلم أبطأ قليلًا من فضلك؟)
+- {Was bedeutet „Quittung“?} (ما معنى {Quittung}؟)
+- {Wie sagt man das auf Deutsch?} (كيف نقول ذلك بالألمانية؟)
+- {Also morgen um neun, richtig?} (إذن غدًا في التاسعة، صحيح؟)
+
+الجملة الأخيرة هي الأنفع في الدوائر الرسمية وعند الطبيب: تكرر ما فهمته، فيصحح لك الطرف الآخر إن أخطأت.
+
+quiz: موظفة الاستعلامات قالت شيئًا ولم تفهمه. ما الرد المهذب؟
+- [ ] {Was?}
+- [x] {Wie bitte?}
+- [ ] {Wer bitte?}
+! {Wie bitte?} هي الصيغة المهذبة لطلب التكرار. أما {Was?} وحدها فقد تبدو فظة، و{Wer bitte?} سؤال عن شخص.
+
+## كيف تعبّر عن رأيك
+ابتداءً من A2 ستُسأل كثيرًا عن رأيك. قل الرأي أولًا، ثم سببًا واحدًا.
+
+| بالألمانية | المعنى |
+| {Ich finde das gut, weil …} | أرى أن هذا جيد لأن … |
+| {Ich glaube, dass …} | أعتقد أن … |
+| {Meiner Meinung nach …} | في رأيي … |
+| {Das sehe ich auch so.} | أرى ذلك أيضًا. |
+| {Da bin ich anderer Meinung.} | لي رأي آخر. |
+| {Das kommt darauf an.} | هذا يتوقف على الظروف. |
+| {Was meinst du? / Was meinen Sie?} | ما رأيك؟ |
+
+quiz: أي جملة صحيحة؟
+- [ ] {Meiner Meinung nach die Miete ist zu hoch.}
+- [ ] {Meiner Meinung nach die Miete zu hoch ist.}
+- [x] {Meiner Meinung nach ist die Miete zu hoch.}
+! {Meiner Meinung nach} تشغل الموقع الأول، فيأتي الفعل بعدها مباشرة ثم الفاعل.
+
+## اكسب وقتًا بدل الصمت
+التوقف القصير طبيعي، ويمكنك ملؤه بعبارة مثل {Also …} أو {Moment, …} أو {Wie soll ich sagen …}. وإذا غابت عنك كلمة فاشرحها. فبدلًا من كلمة «فتّاحة العلب» قل: {Das Ding, mit dem man eine Dose aufmacht.}
+
+## عشر دقائق من التحدث بمفردك
+1. **كرّر (3 دقائق).** شغّل تسجيلًا قصيرًا، وتوقف بعد كل جملة، وقلّد النغمة لا الكلمات وحدها.
+2. **صف (دقيقتان).** قل ما تراه أو تفعله: {Ich mache das Fenster auf. Draußen regnet es.}
+3. **سجّل صوتك (3 دقائق).** تحدث دقيقة عن يومك أو شقتك أو عطلتك الأسبوعية الماضية. استمع إلى التسجيل ثم أعده.
+4. **أجب (دقيقتان).** اطرح على نفسك ثلاثة أسئلة وأجب بجمل كاملة: {Was hast du gestern gemacht? Was isst du gern? Was machst du am Samstag?}
+
+> ركّز في كل تسجيل على شيء واحد: اليوم على موقع الفعل، وغدًا على النهايات، وبعد غد على الصوتين {ü} و{ö}.
+
+وبعد أسبوع أو أسبوعين تحدث في الموضوع نفسه مع شخص حقيقي: جار أو شريك لغوي أو مجموعة محادثة.
+
+faq: هل يمكنني التدرب على التحدث في Deutsch Step by Step؟
+نعم، في الدروس مهام تحدث: تسجل صوتك وتستمع وتقارن وتقيّم نفسك بنفسك. لا يوجد معلم ولا محادثات مباشرة، لذلك يفيدك أن تجد شريكًا لغويًا أيضًا.
+
+faq: هل لكنتي مشكلة؟
+المهم أن يفهمك الآخرون. ابدأ بالفرق بين الحركات الطويلة والقصيرة، وأنت تعرفه من العربية كما في «كَتَبَ» و«كاتَبَ». فهو يغيّر المعنى في الألمانية أيضًا: {Staat} (دولة) و{Stadt} (مدينة)، و{Miete} (إيجار) و{Mitte} (وسط).

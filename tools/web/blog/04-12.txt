@@ -1,0 +1,136 @@
+tag: 04-12
+stufe: B1
+slug_de: spargelzeit-in-deutschland
+links: vocabulary, b1, reading
+siehe: 03-16, 01-20, 04-18
+vokabeln:
+- der Spargel, - | asparagus | هليون
+- die Stange, -n | stalk, stick | عود، ساق
+- schälen, schält, hat geschält | to peel | يقشّر
+- stechen, sticht, hat gestochen | to cut (asparagus); to prick | يقطع الهليون؛ يخز
+- die Ernte, -n | harvest | حصاد
+- der Stand, ¨-e | stall | كشك، بسطة
+- das Bund, -e | bunch, bundle | حزمة
+=== en
+titel: Spargelzeit: Germany's asparagus season
+seo: Spargelzeit: asparagus season in Germany explained
+meta: From mid-April to 24 June, asparagus is on many German menus. Why the season stops on a fixed day, how to buy it and which words you need.
+alt: People sort vegetables, fruit and bread into wooden crates
+---
+{Heute frisch gestochen!} Signs like this appear beside country roads and in car parks in April, next to small wooden stalls that were not there a week before. They sell {Spargel}, and for about ten weeks the vegetable gets its own page on many menus.
+
+## A season with a last day
+{Die Spargelzeit} usually begins around the middle of April. The exact start depends on the weather, because the soil has to be warm enough. The end is much clearer: by tradition it is 24 June, St John's Day, jokingly called {Spargelsilvester}, "asparagus New Year's Eve".
+
+There is a practical reason. After that the plants are left to grow tall and green, so that they can store energy in their roots for the next year. An old saying puts it in four words: {Kirschen rot, Spargel tot.} When the cherries are red, the asparagus is over.
+
+## White or green?
+It can be the same plant. White asparagus grows under a bank of earth, without light, and is cut below the surface. That is why the verb is {stechen} and not {pflücken}. Green asparagus grows above the ground and gets its colour from the sun.
+
+In the kitchen this makes a difference:
+
+- {Weißen Spargel muss man schälen.} Start just below the tip and peel downwards.
+- {Grünen Spargel muss man meistens nicht schälen.} It is often enough to cut off the lower end.
+
+The classic plate has white asparagus, potatoes, ham and melted butter or {Sauce hollandaise}. It works just as well without the ham.
+
+## Where it comes from
+Germany harvested about 103,900 tonnes in 2025. Well-known areas are Beelitz near Berlin, Schrobenhausen in Bavaria, Schwetzingen in the south-west and Nienburg in Lower Saxony. Many people are loyal to "their" region. Others shrug and wait for the strawberries, which also sell well at the same stalls.
+
+## At the stall
+- {Ein Kilo weißen Spargel, bitte.}
+- {Können Sie ihn schälen?} Some stalls have a machine for this.
+- {Wie lange muss er kochen?}
+- {Ein Bund grünen Spargel, bitte.} {Das Bund} is a bunch.
+- {Ich nehme ein Pfund.} In Germany {ein Pfund} means 500 grams.
+
+{Der Spargel} normally stays singular, even when you buy twenty stalks: {Der Spargel ist frisch}. To count, use {die Stange}: {fünf Stangen Spargel}.
+
+> A simple freshness test: rub two stalks together. Fresh asparagus squeaks.
+
+More kitchen verbs are in our [cooking vocabulary](tag:03-16). If you are invited to dinner, read about [table manners](tag:04-18) too.
+
+quiz: A sign says: {Spargel, 500 g: 6,00 €. Geschält: 1,00 € mehr pro 500 g.} You buy one kilo, peeled. What do you pay?
+- [ ] {zwölf Euro}
+- [ ] {dreizehn Euro}
+- [x] {vierzehn Euro}
+! One kilo is two times 500 g, so 12 euros. Peeling costs one euro for each 500 g, which makes 2 euros more.
+=== de
+titel: Spargelzeit: zehn Wochen für ein Gemüse
+seo: Spargelzeit: Wann sie beginnt und warum sie endet
+meta: Warum gibt es deutschen Spargel nur bis zum 24. Juni? Lies über weißen und grünen Spargel und lerne Sätze für den Einkauf am Stand.
+alt: Menschen sortieren Gemüse, Obst und Brot in Holzkisten
+---
+„Heute frisch gestochen!“ Solche Schilder stehen im April an vielen Landstraßen. Daneben ist ein kleiner Stand, und dort gibt es Spargel.
+
+## Vom April bis zum 24. Juni
+Die Spargelzeit beginnt meistens Mitte April. Der genaue Anfang hängt vom Wetter ab. Das Ende ist traditionell der 24. Juni, der Johannistag. Manche nennen ihn im Spaß „Spargelsilvester“.
+
+Danach dürfen die Pflanzen wachsen. Sie sammeln Kraft für das nächste Jahr. Ein altes Sprichwort sagt: Kirschen rot, Spargel tot.
+
+## Weiß oder grün?
+Weißer Spargel wächst unter der Erde, also ohne Licht. Man schneidet ihn im Boden ab. Deshalb sagt man „Spargel stechen“ und nicht „Spargel pflücken“. Grüner Spargel wächst über der Erde in der Sonne.
+
+Weißen Spargel muss man schälen, grünen meistens nicht. Klassisch isst man weißen Spargel mit Kartoffeln, Schinken und Butter oder Sauce hollandaise. Ohne Schinken schmeckt er auch.
+
+## Woher kommt der Spargel?
+2025 wurden in Deutschland rund 103.900 Tonnen geerntet. Bekannte Orte sind Beelitz bei Berlin, Schrobenhausen in Bayern, Schwetzingen in Baden-Württemberg und Nienburg in Niedersachsen. Viele Menschen freuen sich auf die Spargelzeit, andere warten lieber auf die Erdbeeren.
+
+## Am Stand
+- Ein Kilo weißen Spargel, bitte.
+- Können Sie ihn schälen?
+- Ein Bund grünen Spargel, bitte.
+- Ich nehme ein Pfund. (Das sind 500 Gramm.)
+
+„Der Spargel“ steht meistens im Singular: Der Spargel ist frisch. Wenn du zählen möchtest, sagst du: fünf Stangen Spargel.
+
+> Reib zwei Stangen aneinander. Frischer Spargel quietscht.
+
+Mehr Wörter zum Kochen findest du im [Küchenwortschatz](tag:03-16).
+
+quiz: Auf dem Schild steht: „Spargel, 500 g: 6,00 €. Geschält: 1,00 € mehr pro 500 g.“ Du kaufst ein Kilo geschälten Spargel. Was bezahlst du?
+- [ ] zwölf Euro
+- [ ] dreizehn Euro
+- [x] vierzehn Euro
+! Ein Kilo sind zweimal 500 Gramm, also 12 Euro. Das Schälen kostet zweimal einen Euro.
+=== ar
+titel: موسم الهليون في ألمانيا: خضار له يوم وداع
+seo: موسم الهليون في ألمانيا Spargelzeit: متى ولماذا؟
+meta: من منتصف أبريل إلى 24 يونيو يظهر الهليون في الأسواق وقوائم الطعام الألمانية. تعرّف على سبب انتهاء الموسم في يوم محدد وعلى جمل الشراء.
+alt: أشخاص يوزعون الخضراوات والفواكه والخبز على صناديق خشبية
+---
+كما ينتظر الناس في بلدان عربية موسم التمر أو البرتقال، ينتظر كثيرون في ألمانيا {der Spargel}، أي الهليون. في أبريل تظهر الأكشاك الخشبية على جوانب الطرق وعليها لافتة: {Heute frisch gestochen!} قُطع اليوم طازجًا.
+
+## موسم له يوم أخير
+يبدأ {die Spargelzeit} عادةً في منتصف أبريل، ويتقدم أو يتأخر بحسب الطقس. أما النهاية فهي بحسب التقليد يوم 24 يونيو، ويسميها بعضهم مازحين {Spargelsilvester}، أي «رأس سنة الهليون».
+
+والسبب عملي: بعد هذا اليوم تُترك النباتات لتنمو وتخزن الطاقة في جذورها للعام التالي. ويقول مثل قديم: {Kirschen rot, Spargel tot}، أي إذا احمرّ الكرز انتهى الهليون.
+
+## أبيض أم أخضر؟
+ينمو الهليون الأبيض تحت التراب بعيدًا عن الضوء، ويُقطع من داخل الأرض، ولذلك نستعمل الفعل {stechen} لا {pflücken} (يقطف). أما الأخضر فينمو فوق الأرض ويأخذ لونه من ضوء الشمس.
+
+- {Weißen Spargel muss man schälen.} الأبيض يجب تقشيره.
+- {Grünen Spargel muss man meistens nicht schälen.} الأخضر لا يحتاج غالبًا إلى تقشير.
+
+يُقدَّم الأبيض عادةً مع البطاطس والزبدة الذائبة أو {Sauce hollandaise}، ومعه في الغالب {Schinken}، وهو لحم مقدد يكون عادةً من الخنزير. إن كنت لا تأكله فاطلب: {Bitte ohne Schinken.}
+
+## من أين يأتي؟
+بلغ محصول ألمانيا نحو 103,900 طن في عام 2025. ومن المناطق المعروفة {Beelitz} قرب برلين، و{Schrobenhausen} في بافاريا، و{Schwetzingen} في الجنوب الغربي، و{Nienburg} في ساكسونيا السفلى. ومع ذلك ليس الجميع من محبيه، فبعض الناس ينتظر الفراولة أكثر.
+
+## جمل عند الكشك
+- {Ein Kilo weißen Spargel, bitte.} كيلو من الهليون الأبيض من فضلك.
+- {Können Sie ihn schälen?} هل يمكنكم تقشيره؟
+- {Ein Bund grünen Spargel, bitte.} حزمة من الهليون الأخضر من فضلك.
+- {Ich nehme ein Pfund.} آخذ نصف كيلو، فكلمة {Pfund} تعني في ألمانيا 500 غرام.
+
+تبقى {der Spargel} في صيغة المفرد غالبًا، مثل كلمة «هليون» العربية التي تدل على الجنس كله. وللعدّ نستعمل {die Stange}: {fünf Stangen Spargel}.
+
+> افرك عودين أحدهما بالآخر: الهليون الطازج يُصدر صريرًا.
+
+تجد أفعال الطبخ في مقال [كلمات المطبخ الألماني](tag:03-16).
+
+quiz: على اللافتة: {Spargel, 500 g: 6,00 €. Geschält: 1,00 € mehr pro 500 g.} اشتريت كيلو مقشرًا. كم تدفع؟
+- [ ] {zwölf Euro}
+- [ ] {dreizehn Euro}
+- [x] {vierzehn Euro}
+! الكيلو ضعف 500 غرام، أي 12 يورو. والتقشير يورو واحد لكل 500 غرام، فيصبح المجموع 14 يورو.

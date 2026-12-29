@@ -1,0 +1,158 @@
+tag: 04-05
+stufe: A2
+slug_de: komparativ-und-superlativ-einfach-erklaert
+links: grammar, a2, exercises
+siehe: 03-17, 04-10, 01-11
+vokabeln:
+- vergleichen, vergleicht, hat verglichen | to compare | يقارن
+- die Pflanze, -n | plant | نبتة
+- wachsen, wächst, ist gewachsen | to grow | ينمو
+- hoch, höher, am höchsten | high, higher, highest | عالٍ، أعلى، الأعلى
+- gern, lieber, am liebsten | gladly; preferably; most of all | بسرور؛ يفضّل؛ أكثر ما يحب
+- der Unterschied, -e | difference | الفرق
+- genauso … wie | just as … as | تمامًا مثل، بقدر
+=== en
+titel: Schneller, höher, besser: comparing in German
+seo: German comparative and superlative made simple
+meta: Klein, kleiner, am kleinsten: how German comparatives and superlatives work, which adjectives take an umlaut, and when to use als or wie. With a quiz.
+alt: A woman waters five plants, each one bigger than the last
+---
+Five plants stand in a row, and each is bigger than the one before. {Die erste Pflanze ist klein. Die zweite ist größer. Die letzte ist am größten.} That is the whole system: basic form, {-er}, {am …-sten}.
+
+## One pattern for long and short words
+English has two ways: "faster", but "more interesting". German uses only the first, however long the adjective is.
+
+- {schnell, schneller, am schnellsten}
+- {interessant, interessanter, am interessantesten}
+
+So {mehr interessant} does not work here. After {-d, -t, -s, -ß, -z} and {-sch} most adjectives take an extra {-e-} in the last form, because it is easier to say: {am heißesten, am kürzesten, am lautesten}. {Am größten} is the exception. Words with {-el} and {-er} often lose an {-e-} in the middle form: {dunkel, dunkler} and {teuer, teurer}.
+
+## Short words like an umlaut
+Many common adjectives of one syllable change their vowel: {alt, älter}, {jung, jünger}, {warm, wärmer}, {kalt, kälter}, {lang, länger}, {kurz, kürzer}, {groß, größer}. Others do not, for example {voll, voller} and {schlank, schlanker}. Learn the umlaut together with the word.
+
+Five words need a separate look:
+
+| Basic | Comparative | Superlative |
+| {gut} | {besser} | {am besten} |
+| {viel} | {mehr} | {am meisten} |
+| {gern} | {lieber} | {am liebsten} |
+| {hoch} | {höher} | {am höchsten} |
+| {nah} | {näher} | {am nächsten} |
+
+{Gern} is the most useful of them. {Ich trinke gern Tee, aber ich trinke lieber Kaffee.} This is how German says "I prefer".
+
+## Als or wie?
+Different: comparative plus {als}. Equal: {so} or {genauso} plus the basic form and {wie}.
+
+- {Der Kaktus ist kleiner als die Palme.}
+- {Der Kaktus ist genauso alt wie die Palme.}
+- {Die Palme ist nicht so teuer wie der Kaktus.}
+
+You will hear {größer wie} in some regions. In exams and in writing, use {als}.
+
+> To make a difference bigger or smaller, put a word in front: {viel größer} (much bigger), {etwas größer} (a bit bigger). {Sehr} does not go with the comparative.
+
+## Before a noun
+In front of a noun, both forms also take the normal adjective ending: {eine größere Pflanze}, {die größte Pflanze}. {Am} disappears here. If the endings are new to you, read the [introduction to adjective endings](tag:03-17) first.
+
+For practice, choose three things on your desk and write five sentences about them. Then compare two cities, two meals and two people you like. You will find more topics on our [grammar page](page:grammar).
+
+quiz: Which sentence is correct in standard German?
+- [ ] {Der Zug ist mehr schnell als der Bus.}
+- [x] {Der Zug ist schneller als der Bus.}
+- [ ] {Der Zug ist schneller wie der Bus.}
+! The comparative takes {-er}, never {mehr}, and a difference needs {als}. {Wie} is for things that are equal: {so schnell wie}.
+=== de
+titel: Größer, besser, am liebsten: So vergleichst du
+seo: Komparativ und Superlativ: Regeln mit Beispielen
+meta: Klein, kleiner, am kleinsten: Lerne die Formen von Komparativ und Superlativ, die wichtigsten Ausnahmen und den Unterschied zwischen als und wie.
+alt: Eine Frau gießt fünf Pflanzen, jede ist größer als die vorige
+---
+Fünf Pflanzen stehen in einer Reihe. Die erste ist klein. Die zweite ist größer. Die letzte ist am größten. So einfach ist das System: klein, kleiner, am kleinsten.
+
+## Die Formen
+Der Komparativ hat die Endung -er. Der Superlativ hat „am“ und die Endung -sten.
+
+- schnell, schneller, am schnellsten
+- interessant, interessanter, am interessantesten
+
+Das gilt auch für lange Wörter. „Mehr interessant“ ist hier falsch.
+
+Viele kurze Adjektive bekommen einen Umlaut: alt, älter – warm, wärmer – groß, größer – kurz, kürzer. Lern den Umlaut gleich mit.
+
+## Besondere Wörter
+
+| Grundform | Komparativ | Superlativ |
+| gut | besser | am besten |
+| viel | mehr | am meisten |
+| gern | lieber | am liebsten |
+| hoch | höher | am höchsten |
+| nah | näher | am nächsten |
+
+Mit „lieber“ sagst du, was dir besser gefällt: Ich trinke gern Tee, aber ich trinke lieber Kaffee.
+
+## Als oder wie?
+Zwei Dinge sind verschieden? Dann nimmst du „als“: Der Kaktus ist kleiner als die Palme.
+
+Zwei Dinge sind gleich? Dann nimmst du „so … wie“: Der Kaktus ist genauso alt wie die Palme.
+
+In manchen Regionen hörst du „größer wie“. In der Prüfung schreibst du aber „größer als“.
+
+> Der Unterschied ist groß? Dann sag „viel größer“. Er ist klein? Dann sag „etwas größer“.
+
+Vor einem Nomen kommt noch eine Endung dazu: eine größere Pflanze, die größte Pflanze. Das erklärt der Text über [Adjektivendungen](tag:03-17).
+
+Schreib jetzt fünf Sätze über drei Dinge auf deinem Tisch. Was ist älter, was ist leichter, was ist am schönsten?
+
+quiz: Welcher Satz ist im Standarddeutschen richtig?
+- [ ] Der Zug ist mehr schnell als der Bus.
+- [x] Der Zug ist schneller als der Bus.
+- [ ] Der Zug ist schneller wie der Bus.
+! Der Komparativ hat die Endung -er, und nach dem Komparativ steht „als“. „Wie“ benutzt du, wenn zwei Dinge gleich sind.
+=== ar
+titel: المقارنة في الألمانية: أكبر وأفضل والأحب إليّ
+seo: المقارنة والتفضيل في الألمانية: القاعدة بأمثلة
+meta: كيف تقارن بالألمانية: klein ثم kleiner ثم am kleinsten، ومتى تظهر النقطتان فوق الحرف، والكلمات الشاذة، والفرق بين als وwie مع اختبار قصير.
+alt: امرأة تسقي خمس نباتات كل واحدة أكبر من التي قبلها
+---
+«أكبر من» و«الأكبر» و«بحجم»: هذه الصيغ الثلاث تكفيك للمقارنة في العربية، ولكل منها مقابل ثابت في الألمانية. انظر إلى النباتات الخمس في الصورة: {Die erste Pflanze ist klein. Die zweite ist größer. Die letzte ist am größten.}
+
+## من الصفة إلى التفضيل
+تغيّر العربية وزن الكلمة: كبير، أكبر. أما الألمانية فتضيف نهاية: {-er} للمقارنة، و{am …-sten} لأعلى درجة.
+
+- {schnell, schneller, am schnellsten} سريع، أسرع، الأسرع
+- {interessant, interessanter, am interessantesten} مثير للاهتمام، أكثر إثارة، الأكثر إثارة
+
+في العربية نقول «أكثر إثارة» مع بعض الصفات، أما الألمانية فتستعمل النهاية نفسها مهما طالت الكلمة. لذلك فإن {mehr interessant} خطأ هنا.
+
+وبعد أحرف مثل {-t} و{-z} و{-ß} تضاف {-e-} في الصيغة الثالثة لتسهيل النطق: {am kürzesten, am heißesten}، وتُستثنى {am größten}.
+
+## صفات قصيرة يتغير حرفها
+تأخذ صفات كثيرة ذات مقطع واحد نقطتين فوق حرف العلة: {alt, älter} و{warm, wärmer} و{groß, größer} و{kurz, kürzer}. احفظ هذا التغيير مع الكلمة منذ البداية.
+
+وهذه الكلمات الخمس تحتاج إلى حفظ خاص:
+
+| الأصل | المقارنة | التفضيل |
+| {gut} | {besser} | {am besten} |
+| {viel} | {mehr} | {am meisten} |
+| {gern} | {lieber} | {am liebsten} |
+| {hoch} | {höher} | {am höchsten} |
+| {nah} | {näher} | {am nächsten} |
+
+وأكثرها فائدة {gern}، فبها تقول «أفضّل»: {Ich trinke gern Tee, aber ich trinke lieber Kaffee.} أحب الشاي، لكنني أفضّل القهوة.
+
+## als أم wie؟
+إذا اختلف الشيئان فاستعمل {als}، وهي تقابل «من». وإذا تساويا فاستعمل {so … wie} مع الصفة في أصلها:
+
+- {Der Kaktus ist kleiner als die Palme.} الصبّار أصغر من النخلة.
+- {Der Kaktus ist genauso alt wie die Palme.} الصبّار في عمر النخلة تمامًا.
+
+> لتكبير الفرق قل {viel größer} أي أكبر بكثير، ولتصغيره قل {etwas größer} أي أكبر قليلًا. ولا تضع {sehr} قبل صيغة المقارنة.
+
+وإذا جاءت الصفة قبل الاسم أخذت نهايتها المعتادة أيضًا: {eine größere Pflanze, die größte Pflanze}. راجع [نهايات الصفات](tag:03-17) إن كانت جديدة عليك.
+
+quiz: أي جملة صحيحة في الألمانية الفصحى؟
+- [ ] {Der Zug ist mehr schnell als der Bus.}
+- [x] {Der Zug ist schneller als der Bus.}
+- [ ] {Der Zug ist schneller wie der Bus.}
+! تأخذ صيغة المقارنة النهاية {-er} لا كلمة {mehr}، ويأتي بعدها {als}. أما {wie} فللتساوي: {so schnell wie}.

@@ -1,0 +1,145 @@
+tag: 04-23
+stufe: B1
+slug_de: reinheitsgebot-1516-einfach-erklaert
+links: b1, reading, vocabulary
+siehe: 02-05, 04-18, 03-13
+vokabeln:
+- das Gebot, -e | rule, commandment | أمر، قاعدة ملزمة
+- die Reinheit (Sg.) | purity | نقاء
+- der Herzog, ¨-e | duke | دوق
+- die Gerste (Sg.) | barley | شعير
+- der Hopfen, - | hops | نبات الجنجل
+- die Hefe, -n | yeast | خميرة
+- das Gesetz, -e | law | قانون
+- alkoholfrei | alcohol-free | خالٍ من الكحول
+=== en
+titel: 23 April: the beer purity law of 1516
+seo: German beer purity law of 1516: Reinheitsgebot facts
+meta: What the Bavarian beer rule of April 1516 said, why the word Reinheitsgebot is much younger, what a European court decided in 1987 and the grammar.
+alt: People sit at long tables under trees in a beer garden
+---
+In 1516 nobody spoke of a {Reinheitsgebot}. The word only appeared in the early 20th century, about 400 years after the rule it describes. Behind the famous name there is a short passage in a long list of regulations, and a good lesson in how German builds words.
+
+## What the text of 1516 said
+The Bavarian dukes Wilhelm IV and Ludwig X issued a set of rules for their duchy in Ingolstadt. One passage was about beer: only barley, hops and water were to be used. The same passage also limited prices. The date usually given is 23 April, though the Historical Lexicon of Bavaria dates the document to 24 April.
+
+Why did they do this? Historians name several possible reasons. One is bread: if brewers used only barley, more of the other grain was left for bakers. Another is the protection of buyers from bad ingredients.
+
+The text does not mention yeast, although beer cannot ferment without it. Why it is missing is still debated.
+
+## From Bavaria to a European court
+
+| Year | What happened |
+| 1516 | the rule for the Duchy of Bavaria |
+| 1906 | a version of it becomes law in the whole German Empire |
+| early 20th century | the word {Reinheitsgebot} comes into use |
+| 1987 | ruling of the European Court of Justice |
+
+In 1987 the court decided that Germany could not keep out beer from other member states only because it was brewed differently. German brewers still follow national rules. These are more detailed than the sentence of 1516, and they do mention yeast.
+
+## One word, three building blocks
+{Rein} means pure or clean. With {-heit} the adjective becomes a noun, and nouns in {-heit} are always feminine: {die Reinheit, die Freiheit, die Krankheit}. The {-s-} is only a link. {Das Gebot} is a rule that tells you what to do.
+
+Its opposite is {das Verbot}, which tells you what not to do: {das Rauchverbot, das Parkverbot}. The last part decides the gender, so it is {das Reinheitsgebot}.
+
+## If you do not drink alcohol
+Many people in Germany do not, for religious, health or other reasons, and you do not have to explain it. These sentences are enough:
+
+- {Ich trinke keinen Alkohol.} I don't drink alcohol.
+- {Was haben Sie ohne Alkohol?} What do you have without alcohol?
+
+> In Germany, a drink labelled {alkoholfrei} may still contain up to 0.5 percent alcohol. The label {0,0 %} is stricter. If you avoid alcohol completely, water or juice is the simplest choice.
+
+For another food with a long history, read about [German bread](tag:02-05). What to say when others raise a glass is part of our article on [table manners](tag:04-18).
+
+quiz: Which word names a rule that says what you must not do?
+- [ ] {das Gebot}
+- [x] {das Verbot}
+- [ ] {das Angebot}
+! {Ein Verbot} forbids something. {Ein Gebot} says what you should do, and {ein Angebot} is an offer, for example in a shop.
+=== de
+titel: 23. April 1516: Was ist das Reinheitsgebot?
+seo: Reinheitsgebot von 1516: Geschichte einfach erklärt
+meta: Was stand 1516 in der bayerischen Regel, warum ist das Wort Reinheitsgebot viel jünger und was entschied der Europäische Gerichtshof 1987?
+alt: Menschen sitzen an langen Tischen unter Bäumen in einem Biergarten
+---
+Das Reinheitsgebot stammt aus dem Jahr 1516. Damals hieß es aber noch nicht so. Das Wort ist rund 400 Jahre jünger als die Regel.
+
+## Was stand in dem Text?
+Die bayerischen Herzöge Wilhelm IV. und Ludwig X. erließen in Ingolstadt Regeln für ihr Land. Ein Abschnitt handelte vom Bier. Man sollte dafür nur Gerste, Hopfen und Wasser verwenden. Auch Preise wurden dort festgelegt. Als Datum nennt man meistens den 23. April. Im Historischen Lexikon Bayerns steht der 24. April.
+
+Über die Gründe diskutieren Historiker noch. Vielleicht sollte genug anderes Getreide für Brot übrig bleiben. Vielleicht wollte man die Käufer auch vor schlechten Zutaten schützen. Die Hefe fehlt im Text, obwohl man sie zum Brauen braucht.
+
+## Von Bayern nach Europa
+
+| Jahr | Ereignis |
+| 1516 | Regel für das Herzogtum Bayern |
+| 1906 | Eine Form davon gilt im ganzen Deutschen Reich. |
+| Anfang des 20. Jahrhunderts | Das Wort „Reinheitsgebot“ kommt auf. |
+| 1987 | Urteil des Europäischen Gerichtshofs |
+
+Seit dem Urteil von 1987 muss Deutschland auch Bier aus anderen EU-Staaten zulassen, das nach anderen Regeln gebraut wurde. Für Brauereien in Deutschland gelten weiterhin nationale Vorschriften. Sie sind genauer als der Satz von 1516.
+
+## Das Wort in drei Teilen
+„Rein“ ist ein Adjektiv und bedeutet sauber oder ohne fremde Stoffe. Mit „-heit“ wird daraus ein Nomen. Solche Nomen sind immer feminin: die Reinheit, die Freiheit, die Krankheit.
+
+Ein Gebot sagt, was man tun soll. Ein Verbot sagt, was man nicht tun darf, zum Beispiel das Rauchverbot. Der letzte Teil bestimmt den Artikel. Deshalb heißt es: das Reinheitsgebot.
+
+## Ohne Alkohol
+Viele Menschen in Deutschland trinken keinen Alkohol. Du musst das nicht erklären. Sag einfach:
+
+- Ich trinke keinen Alkohol.
+- Was haben Sie ohne Alkohol?
+
+> Ein „alkoholfreies“ Getränk darf in Deutschland bis zu 0,5 Prozent Alkohol enthalten. Die Angabe „0,0 %“ ist strenger. Möchtest du gar keinen Alkohol? Dann nimm am besten Wasser oder Saft.
+
+Mehr über ein anderes altes Lebensmittel liest du im Artikel über [Brot in Deutschland](tag:02-05). Um Höflichkeit am Tisch geht es im Text über [Tischmanieren](tag:04-18).
+
+quiz: Welches Wort nennt eine Regel, die sagt, was man nicht tun darf?
+- [ ] das Gebot
+- [x] das Verbot
+- [ ] das Angebot
+! Ein Verbot verbietet etwas. Ein Gebot sagt, was man tun soll. Ein Angebot bekommt man zum Beispiel in einem Geschäft.
+=== ar
+titel: 23 أبريل 1516: ما هو «قانون النقاء» الألماني؟
+seo: قانون النقاء الألماني 1516: التاريخ ومعنى الكلمة
+meta: ماذا نصّت عليه القاعدة البافارية عام 1516، ولماذا ظهرت كلمة Reinheitsgebot بعد أربعة قرون، وماذا قررت محكمة العدل الأوروبية عام 1987.
+alt: أشخاص يجلسون إلى طاولات طويلة تحت الأشجار في حديقة مطعم
+---
+قد تصادف كلمة {das Reinheitsgebot} في كتاب عن تاريخ ألمانيا أو على ملصق في متجر. إنها قاعدة بافارية تعود إلى أبريل 1516 وتحدد مكونات البيرة. ويفيدك فهمها في أمرين: صفحة من تاريخ التشريع في ألمانيا، ودرس واضح في تركيب الكلمات.
+
+## ماذا ورد في النص؟
+أصدر الدوقان فيلهلم الرابع ولودفيغ العاشر في مدينة إنغولشتات مجموعة قواعد لدوقية بافاريا. ونصّت إحدى الفقرات على استعمال الشعير والجنجل والماء فقط، وحددت الأسعار أيضًا. والتاريخ الشائع هو 23 أبريل، غير أن المعجم التاريخي لبافاريا يؤرخ الوثيقة في 24 أبريل.
+
+ويذكر المؤرخون أكثر من سبب محتمل. منها أن يبقى ما يكفي من الحبوب الأخرى للخبز، ومنها حماية المشترين من المواد الرديئة. أما الخميرة فلم يذكرها النص، وما زال سبب ذلك موضع نقاش.
+
+## من بافاريا إلى محكمة أوروبية
+
+| السنة | الحدث |
+| 1516 | قاعدة خاصة بدوقية بافاريا |
+| 1906 | تطبيق صيغة منها في الإمبراطورية الألمانية كلها |
+| أوائل القرن العشرين | ظهور كلمة {Reinheitsgebot} |
+| 1987 | حكم محكمة العدل الأوروبية |
+
+قضى حكم عام 1987 بأنه لا يجوز لألمانيا منع منتج من دولة عضو أخرى لمجرد أنه صُنع وفق قواعد مختلفة. ولهذا يُدرَس الحكم مثالًا على حرية انتقال البضائع. أما المنتجون في ألمانيا فما زالوا يخضعون لقواعد وطنية أكثر تفصيلًا من جملة عام 1516.
+
+## كلمة من ثلاث قطع
+{rein} صفة معناها «نقي». تضيف إليها {-heit} فتصبح اسمًا: {die Reinheit}، أي النقاء. وهذه النهاية تشبه المصدر الصناعي في العربية، كما في «حر» و«حرية»: {frei} ثم {die Freiheit}. وكل اسم ينتهي بـ {-heit} مؤنث.
+
+أما {das Gebot} فهو أمر بفعل شيء، وعكسه {das Verbot} وهو المنع: {das Rauchverbot} منع التدخين، و{das Parkverbot} منع الوقوف. والجزء الأخير هو الذي يحدد الجنس، لذلك نقول {das Reinheitsgebot}.
+
+## إذا كنت لا تشرب الكحول
+كثيرون في ألمانيا لا يشربونه لأسباب دينية أو صحية أو غيرها، ولست مضطرًا إلى التبرير. تكفي جملة واحدة:
+
+- {Ich trinke keinen Alkohol.} أنا لا أشرب الكحول.
+- {Was haben Sie ohne Alkohol?} ماذا لديكم من دون كحول؟
+
+> انتبه إلى الملصق: المشروب المكتوب عليه {alkoholfrei} قد يحتوي في ألمانيا على كحول بنسبة تصل إلى 0,5 في المئة. إن أردت مشروبًا بلا كحول إطلاقًا فاختر الماء أو العصير، أو اسأل عن المكونات.
+
+وللاطلاع على غذاء آخر له تاريخ طويل اقرأ عن [الخبز في ألمانيا](tag:02-05).
+
+quiz: أي كلمة تدل على قاعدة تمنعك من فعل شيء؟
+- [ ] {das Gebot}
+- [x] {das Verbot}
+- [ ] {das Angebot}
+! {Das Verbot} هو المنع. أما {das Gebot} فيأمرك بفعل شيء، و{das Angebot} هو العرض، في متجر مثلًا.

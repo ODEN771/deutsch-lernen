@@ -1,0 +1,159 @@
+tag: 02-15
+stufe: A1
+slug_de: plural-im-deutschen-fuenf-muster
+links: grammar, a1, exercises
+siehe: 01-05, 01-28, 01-20
+vokabeln:
+- der Plural, -e | plural | الجمع
+- die Endung, -en | ending | النهاية
+- der Apfel, ¨- | apple | تفاحة
+- die Katze, -n | cat | قطة
+- das Buch, ¨-er | book | كتاب
+- der Stuhl, ¨-e | chair | كرسي
+- das Auto, -s | car | سيارة
+=== en
+titel: The German plural: five patterns that help
+seo: German plural forms: five patterns with examples
+meta: Äpfel, Katzen, Bücher: German nouns form the plural in five main ways. Learn the patterns, the endings you can trust and how to read a dictionary entry.
+alt: A woman compares one apple, one cat and one book with several of each
+---
+One apple is {ein Apfel}, two are {zwei Äpfel}. One cat is {eine Katze}, two are {zwei Katzen}. One book is {ein Buch}, two are {zwei Bücher}. Three nouns, three different plurals, and none of them simply adds an -s as English does.
+
+## The five patterns
+
+| Ending | One | More than one |
+| {-e} (often with umlaut) | {der Tisch, der Stuhl} | {die Tische, die Stühle} |
+| {-n / -en} | {die Katze, die Frau} | {die Katzen, die Frauen} |
+| {-er} (umlaut if possible) | {das Kind, das Buch} | {die Kinder, die Bücher} |
+| {-s} | {das Auto, das Hotel} | {die Autos, die Hotels} |
+| no ending (sometimes umlaut) | {der Lehrer, der Apfel} | {die Lehrer, die Äpfel} |
+
+The good news is the article. In the plural it is {die} for all three genders: {der Tisch, die Lampe, das Buch} become {die Tische, die Lampen, die Bücher}.
+
+## Rules you can trust
+- Nouns in {-ung, -heit, -keit, -schaft} add {-en}: {die Wohnung, die Wohnungen}.
+- Feminine nouns in {-e} add {-n}: {die Lampe, die Lampen}.
+- Female forms in {-in} double the n: {die Lehrerin, die Lehrerinnen}.
+- Nouns in {-chen} and {-lein} stay the same: {das Brötchen, die Brötchen}.
+- Many short words from other languages, and most nouns that end in {-a, -i} or {-o}, take {-s}: {das Sofa, die Sofas}.
+
+There are also tendencies. Many short masculine nouns take {-e}: {der Tag, die Tage}. Masculine and neuter nouns in {-er, -el, -en} usually add nothing: {das Fenster, die Fenster}. For the rest, learn the plural together with the word.
+
+## How to read the dictionary
+Dictionaries save space. Next to the noun you find a short code:
+
+- {die Katze, -n} → {die Katzen}
+- {der Stuhl, ¨-e} → {die Stühle}
+- {das Buch, ¨-er} → {die Bücher}
+- {der Lehrer, -} → {die Lehrer}
+
+The two dots mean: change {a, o, u} to {ä, ö, ü}. Say them clearly, because in {der Apfel, die Äpfel} the umlaut is the only difference inside the word.
+
+> Learn three things in one breath: article, word, plural. {Der Stuhl, die Stühle.} It takes two seconds more and saves you from guessing later.
+
+Some words live in one number only. {Die Eltern} (parents) and {die Leute} (people) are plural. {Der Hunger} and {die Milch} normally stay singular.
+
+## Practise in your kitchen
+Count what you see: {ein Teller, zwei Teller; eine Tasse, zwei Tassen; ein Glas, zwei Gläser}. Then do the same with the products in our [supermarket list](tag:01-20). If the singular article is still shaky, go back to [der, die and das](tag:01-05) first.
+
+quiz: What is the plural of {das Kind}?
+- [ ] {die Kinds}
+- [ ] {die Kinden}
+- [x] {die Kinder}
+! {Kind} belongs to the {-er} group: {das Kind, die Kinder}. There is no umlaut, because the word contains neither a, o nor u.
+=== de
+titel: Der Plural im Deutschen: fünf Muster
+seo: Plural im Deutschen: Endungen und Beispiele
+meta: Ein Apfel, zwei Äpfel, eine Katze, zwei Katzen: Lerne die fünf Muster für den Plural mit einer Tabelle, einfachen Regeln und vielen Beispielen.
+alt: Eine Frau vergleicht einen Apfel, eine Katze und ein Buch mit mehreren davon
+---
+Ein Apfel, zwei Äpfel. Eine Katze, zwei Katzen. Ein Buch, zwei Bücher. Im Deutschen hat der Plural viele Formen. Fünf Muster helfen dir.
+
+## Die fünf Muster
+
+| Endung | Singular | Plural |
+| -e | der Tisch, der Stuhl | die Tische, die Stühle |
+| -n / -en | die Katze, die Frau | die Katzen, die Frauen |
+| -er | das Kind, das Buch | die Kinder, die Bücher |
+| -s | das Auto, das Hotel | die Autos, die Hotels |
+| keine Endung | der Lehrer, der Apfel | die Lehrer, die Äpfel |
+
+Der Artikel ist einfach. Im Plural heißt er immer „die“.
+
+Manchmal kommt ein Umlaut dazu. Aus a, o, u wird dann ä, ö, ü: der Stuhl, die Stühle.
+
+## Gute Regeln
+- Wörter mit -ung, -heit, -keit und -schaft: die Wohnung, die Wohnungen
+- feminine Wörter mit -e: die Lampe, die Lampen
+- Frauen mit -in: die Lehrerin, die Lehrerinnen
+- Wörter mit -chen: das Brötchen, die Brötchen
+- viele Wörter mit -a, -i, -o: das Sofa, die Sofas
+
+## Was steht im Wörterbuch?
+Im Wörterbuch steht nur die Endung. Zwei Punkte bedeuten: Umlaut. Du liest zum Beispiel:
+
+- die Katze, -n: die Katzen
+- der Stuhl, ¨-e: die Stühle
+- das Buch, ¨-er: die Bücher
+- der Lehrer, -: die Lehrer
+
+> Lerne immer drei Dinge zusammen: Artikel, Wort und Plural. Der Stuhl, die Stühle.
+
+## Übe in der Küche
+Was siehst du dort? Zähle laut: ein Teller, zwei Teller, eine Tasse, zwei Tassen, ein Glas, zwei Gläser. Danach übst du mit den [Wörtern im Supermarkt](tag:01-20). Ist der Artikel noch schwer? Hier lernst du mehr über [der, die und das](tag:01-05).
+
+quiz: Wie ist der Plural von „das Kind“?
+- [ ] die Kinds
+- [ ] die Kinden
+- [x] die Kinder
+! Das Wort „Kind“ hat im Plural die Endung -er: das Kind, die Kinder.
+=== ar
+titel: الجمع في الألمانية: خمسة أنماط تسهّل عليك الحفظ
+seo: الجمع في اللغة الألمانية Plural: القواعد والأمثلة
+meta: كيف تجمع الأسماء بالألمانية؟ خمسة أنماط واضحة في جدول، ونهايات يمكنك الاعتماد عليها، وطريقة قراءة رموز الجمع في القاموس، مع سؤال للتدريب.
+alt: امرأة تقارن تفاحة وقطة وكتابًا بعدد أكبر من كل منها
+---
+أنت تعرف جمع التكسير من العربية: «كتاب» تصبح «كتب»، و«باب» تصبح «أبواب»، ولا تكفي قاعدة واحدة. الجمع الألماني يشبه ذلك: {das Buch} يصبح {die Bücher}، و{der Apfel} يصبح {die Äpfel}. لكن أنماطه الأساسية خمسة فقط.
+
+## الأنماط الخمسة
+
+| النهاية | المفرد | الجمع |
+| {-e} | {der Tisch, der Stuhl} | {die Tische, die Stühle} |
+| {-n / -en} | {die Katze, die Frau} | {die Katzen, die Frauen} |
+| {-er} | {das Kind, das Buch} | {die Kinder, die Bücher} |
+| {-s} | {das Auto, das Hotel} | {die Autos, die Hotels} |
+| بلا نهاية | {der Lehrer, der Apfel} | {die Lehrer, die Äpfel} |
+
+قد يتغير حرف العلة أيضًا داخل الكلمة، فتصبح {a, o, u} على الترتيب {ä, ö, ü}، كما في {der Stuhl, die Stühle}.
+
+وهناك أمران أسهل من العربية. الأول أن أداة الجمع هي {die} لكل الأجناس. والثاني أن الألمانية لا تعرف المثنى، فالجمع يبدأ من اثنين: {zwei Katzen}، وتبقى صيغته كما هي بعد كل الأعداد الأكبر: {elf Katzen, hundert Katzen}.
+
+## نهايات تعتمد عليها
+- الأسماء المنتهية بـ {-ung, -heit, -keit, -schaft} تأخذ {-en}: {die Wohnung, die Wohnungen}
+- المؤنث المنتهي بـ {-e} يأخذ {-n}: {die Lampe, die Lampen}
+- المؤنث المنتهي بـ {-in} يضاعف حرف n: {die Lehrerin, die Lehrerinnen}
+- الأسماء المنتهية بـ {-chen} لا تتغير: {das Brötchen, die Brötchen}
+- كثير من الأسماء المنتهية بـ {-a, -i, -o} يأخذ {-s}: {das Sofa, die Sofas}
+
+أما بقية الأسماء فاحفظ جمعها مع المفرد.
+
+## رموز القاموس
+يكتب القاموس الجمع مختصرًا بعد الاسم:
+
+- {die Katze, -n} ← {die Katzen}
+- {der Stuhl, ¨-e} ← {die Stühle}
+- {das Buch, ¨-er} ← {die Bücher}
+- {der Lehrer, -} ← {die Lehrer}
+
+النقطتان تعنيان أن حرف العلة يتغير، والشرطة وحدها تعني أن الكلمة تبقى كما هي.
+
+> احفظ الأداة والمفرد والجمع معًا كأنها عبارة واحدة: {der Stuhl, die Stühle}.
+
+## تدريب في المطبخ
+عُدّ بصوت مسموع ما تراه أمامك: {ein Teller, zwei Teller, eine Tasse, zwei Tassen, ein Glas, zwei Gläser}. ثم أكمل مع [كلمات السوبرماركت](tag:01-20). وإن كانت أداة المفرد ما زالت صعبة عليك فراجع [شرح der و die و das](tag:01-05).
+
+quiz: ما جمع {das Kind}؟
+- [ ] {die Kinds}
+- [ ] {die Kinden}
+- [x] {die Kinder}
+! كلمة {Kind} من مجموعة {-er}: {das Kind, die Kinder}. ولا يتغير حرف العلة فيها، لأن التغيير يخص {a, o, u} فقط.

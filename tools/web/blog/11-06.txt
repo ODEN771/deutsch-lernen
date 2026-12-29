@@ -1,0 +1,144 @@
+tag: 11-06
+stufe: B1
+slug_de: feiertage-nach-bundesland
+links: b1, work, reading
+siehe: 08-15, 09-20, 01-04
+vokabeln:
+- der Feiertag, -e | public holiday | عطلة رسمية
+- das Bundesland, ¨-er | federal state | ولاية اتحادية
+- bundesweit | nationwide | على مستوى ألمانيا كلها
+- gesetzlich | statutory, by law | بموجب القانون
+- der Brückentag, -e | day off between a holiday and the weekend | يوم إجازة بين العطلة ونهاية الأسبوع
+- gelten, gilt, hat gegolten | to apply, to be valid | يسري، ينطبق
+- freihaben, hat frei, hat freigehabt | to have the day off | يكون في إجازة
+=== en
+titel: Why public holidays in Germany differ by state
+seo: Public holidays in Germany by state: who has a day off?
+meta: Nine public holidays apply in all of Germany, the rest depend on the state. See which days are regional, why that is so and how to ask about them.
+alt: A wall calendar with coloured squares hangs beside a window, with an open diary and a mug on the desk below
+---
+When 31 October falls on a weekday, the shops in Hamburg are closed and those in Cologne are open. On 1 November it is the other way round. Both cities are in the same country, but not in the same {Bundesland}, and that makes the difference.
+
+## Nine days for everyone
+These holidays apply in all 16 states (as of 2026): New Year's Day, Good Friday, Easter Monday, 1 May, Ascension Day, Whit Monday, 3 October, and 25 and 26 December.
+
+Only one of them, the {Tag der Deutschen Einheit} on 3 October, is fixed by federal law. The other eight are nationwide because every state has written them into its own holiday act.
+
+## The regional days
+
+| Holiday | Where |
+| {Heilige Drei Könige}, 6 January | Baden-Württemberg, Bavaria, Saxony-Anhalt |
+| {Internationaler Frauentag}, 8 March | Berlin, Mecklenburg-Western Pomerania |
+| {Fronleichnam}, a Thursday in May or June | six states in the west and south, some places in Saxony and Thuringia |
+| {Weltkindertag}, 20 September | Thuringia |
+| {Reformationstag}, 31 October | nine states in the north and east |
+| {Allerheiligen}, 1 November | Baden-Württemberg, Bavaria, North Rhine-Westphalia, Rhineland-Palatinate, Saarland |
+| {Buß- und Bettag}, a Wednesday in November | Saxony |
+
+One more, {Mariä Himmelfahrt}, even changes from village to village in Bavaria. That has [its own article](tag:08-15). Brandenburg also names Easter Sunday and Whit Sunday in its law.
+
+Berlin, Hamburg, Bremen, Hesse, Lower Saxony and Schleswig-Holstein have ten holidays a year. Most of Bavaria has thirteen, and the city of Augsburg adds a fourteenth on 8 August, its own peace festival.
+
+## Why there is no single list
+Holidays are a matter for the [16 states](tag:01-04). Many of the regional days are religious, and here history shows. {Fronleichnam} and {Allerheiligen} are Catholic feasts and are holidays mainly where many Catholics have lived. {Reformationstag} is Protestant and belongs to the north and east.
+
+But the map is not frozen. Hamburg, Bremen, Lower Saxony and Schleswig-Holstein only made 31 October a regular holiday in 2018, and Thuringia added [Weltkindertag](tag:09-20) in 2019.
+
+## Ask before you plan
+Colleagues in another state may be free when you are not. These sentences help:
+
+- {Ist der 1. November bei euch ein Feiertag?}
+- {Gilt das bundesweit oder nur in Bayern?}
+- {Am Donnerstag ist Feiertag, und am Freitag nehme ich einen Brückentag.}
+
+> {Wir haben frei} means that you do not have to work. {Wir haben geschlossen} is what a shop says.
+
+If you live in one state and work in another, the place of work usually decides. Your employer can tell you what applies to you. This is language help, not legal advice.
+
+quiz: Which day is a public holiday in all 16 states?
+- [ ] {Allerheiligen}
+- [ ] {Fronleichnam}
+- [x] {der Tag der Deutschen Einheit}
+! 3 October is a holiday everywhere. {Allerheiligen} and {Fronleichnam} only apply in some states.
+=== de
+titel: Warum hat Bayern mehr Feiertage als Berlin?
+seo: Feiertage nach Bundesland: Wer hat wann frei?
+meta: Neun Feiertage gelten in ganz Deutschland, andere nur in einigen Bundesländern. Hier findest du die Übersicht, die Gründe und nützliche Sätze.
+alt: Ein Wandkalender mit bunten Feldern hängt neben einem Fenster, auf dem Tisch liegt ein offener Terminplaner
+---
+Fällt der 31. Oktober auf einen Werktag, sind die Geschäfte in Hamburg geschlossen und in Köln geöffnet. Am 1. November ist es umgekehrt. Der Grund ist einfach: Die beiden Städte liegen in verschiedenen Bundesländern.
+
+## Neun Tage für alle
+In allen 16 Bundesländern gelten neun Feiertage (Stand 2026): Neujahr, Karfreitag, Ostermontag, der 1. Mai, Christi Himmelfahrt, Pfingstmontag, der 3. Oktober und die beiden Weihnachtstage am 25. und 26. Dezember.
+
+Nur der Tag der Deutschen Einheit am 3. Oktober ist durch ein Bundesgesetz festgelegt. Die anderen Feiertage stehen in den Gesetzen der Länder.
+
+## Diese Tage sind regional
+
+| Feiertag | Wo? |
+| Heilige Drei Könige, 6. Januar | Baden-Württemberg, Bayern, Sachsen-Anhalt |
+| Internationaler Frauentag, 8. März | Berlin, Mecklenburg-Vorpommern |
+| Weltkindertag, 20. September | Thüringen |
+| Reformationstag, 31. Oktober | neun Länder im Norden und Osten |
+| Allerheiligen, 1. November | Baden-Württemberg, Bayern, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland |
+| Buß- und Bettag, ein Mittwoch im November | Sachsen |
+
+Dazu kommen Fronleichnam und [Mariä Himmelfahrt](tag:08-15). In Brandenburg sind auch der Ostersonntag und der Pfingstsonntag gesetzliche Feiertage. In Berlin, Hamburg, Bremen, Hessen, Niedersachsen und Schleswig-Holstein gibt es zehn Feiertage im Jahr. In den meisten Orten in Bayern sind es dreizehn. Die Stadt Augsburg hat sogar noch einen eigenen Feiertag am 8. August.
+
+## Warum ist das so?
+Über Feiertage entscheiden die [Bundesländer](tag:01-04). Viele regionale Feiertage sind religiös. Allerheiligen ist ein katholischer Tag, der Reformationstag ist evangelisch. Deshalb spielt die Geschichte einer Region eine große Rolle. Aber die Länder können auch neue Feiertage einführen: In Thüringen ist der [Weltkindertag](tag:09-20) erst seit 2019 ein Feiertag.
+
+## So fragst du nach
+- Ist der 1. November bei euch ein Feiertag?
+- Gilt das bundesweit oder nur in Bayern?
+- Am Donnerstag ist Feiertag, und am Freitag nehme ich einen Brückentag.
+
+> Du wohnst in einem Bundesland und arbeitest in einem anderen? Dann zählt meistens der Arbeitsort. Frag am besten in deiner Firma nach. Dieser Text ist keine Rechtsberatung.
+
+quiz: Welcher Tag ist in allen 16 Bundesländern ein Feiertag?
+- [ ] Allerheiligen
+- [ ] Fronleichnam
+- [x] der Tag der Deutschen Einheit
+! Der 3. Oktober ist überall ein Feiertag. Allerheiligen und Fronleichnam gelten nur in einigen Bundesländern.
+=== ar
+titel: لماذا تختلف العطل الرسمية في ألمانيا بين ولاية وأخرى؟
+seo: العطل الرسمية في ألمانيا حسب الولاية
+meta: تسع عطل تشمل ألمانيا كلها، والباقي يختلف من ولاية إلى أخرى. تعرّف إلى العطل الإقليمية وأسباب اختلافها وجمل ألمانية تسأل بها عنها.
+alt: تقويم حائط بمربعات ملونة إلى جانب نافذة، وتحته مفكرة مفتوحة وفنجان على المكتب
+---
+إذا صادف 31 أكتوبر يوم عمل أغلقت المتاجر في هامبورغ وفتحت في كولونيا، وفي الأول من نوفمبر ينعكس الأمر تمامًا. السبب أن المدينتين تقعان في ولايتين مختلفتين، ولكل ولاية ألمانية قانونها الخاص بالعطل.
+
+## تسعة أيام للجميع
+هناك تسع عطل تسري في الولايات الست عشرة كلها (حتى عام 2026): رأس السنة، والجمعة العظيمة، واثنين الفصح، والأول من مايو، وخميس الصعود، واثنين العنصرة، والثالث من أكتوبر، ويوما عيد الميلاد 25 و26 ديسمبر.
+
+والثالث من أكتوبر، {Tag der Deutschen Einheit}، هو العطلة الوحيدة التي يحددها قانون اتحادي. أما الثماني الأخرى فقد أدرجتها كل ولاية في قانونها.
+
+## العطل الإقليمية
+
+| العطلة | أين؟ |
+| {Heilige Drei Könige}، 6 يناير | بادن فورتمبيرغ وبافاريا وساكسونيا أنهالت |
+| {Internationaler Frauentag}، 8 مارس | برلين ومكلنبورغ فوربومرن |
+| {Weltkindertag}، 20 سبتمبر | تورينغن |
+| {Reformationstag}، 31 أكتوبر | تسع ولايات في الشمال والشرق |
+| {Allerheiligen}، 1 نوفمبر | بادن فورتمبيرغ وبافاريا وشمال الراين وستفاليا وراينلاند بفالتس وسارلاند |
+| {Buß- und Bettag}، يوم أربعاء في نوفمبر | ساكسونيا |
+
+ويضاف إليها {Fronleichnam}، وكذلك {Mariä Himmelfahrt} التي قد تختلف في بافاريا [من بلدة إلى أخرى](tag:08-15). ويعدّ قانون براندنبورغ أحد الفصح وأحد العنصرة عطلتين رسميتين أيضًا. في برلين وهامبورغ وبريمن وهيسن وساكسونيا السفلى وشليسفيغ هولشتاين عشر عطل في السنة، وفي معظم أنحاء بافاريا ثلاث عشرة، ولمدينة أوغسبورغ عطلة خاصة بها في 8 أغسطس.
+
+## من أين جاء هذا الاختلاف؟
+تحديد العطل من اختصاص [الولايات](tag:01-04). وكثير من العطل الإقليمية ديني الأصل: {Allerheiligen} مناسبة كاثوليكية، و{Reformationstag} مناسبة بروتستانتية، فيظهر تاريخ كل منطقة في تقويمها. ومع ذلك تستطيع الولايات إضافة عطل جديدة، كما فعلت تورينغن عام 2019 حين جعلت [يوم الطفل العالمي](tag:09-20) عطلة رسمية.
+
+## اسأل قبل أن تخطط
+- {Ist der 1. November bei euch ein Feiertag?} هل الأول من نوفمبر عطلة عندكم؟
+- {Gilt das bundesweit oder nur in Bayern?} هل يسري ذلك في ألمانيا كلها أم في بافاريا فقط؟
+- {Am Freitag nehme ich einen Brückentag.} سآخذ يوم الجمعة إجازة.
+
+و{Brückentag} تعني حرفيًا «يوم الجسر»: يوم إجازة يصل بين العطلة ونهاية الأسبوع.
+
+> إذا كنت تسكن في ولاية وتعمل في أخرى، فالعبرة عادةً بمكان العمل. اسأل جهة عملك، فهذا المقال للمساعدة اللغوية وليس استشارة قانونية.
+
+quiz: أي يوم عطلة رسمية في الولايات الست عشرة كلها؟
+- [ ] {Allerheiligen}
+- [ ] {Fronleichnam}
+- [x] {der Tag der Deutschen Einheit}
+! الثالث من أكتوبر عطلة في كل مكان، أما {Allerheiligen} و{Fronleichnam} فعطلتان في بعض الولايات فقط.

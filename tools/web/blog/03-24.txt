@@ -1,0 +1,144 @@
+tag: 03-24
+stufe: A2
+slug_de: lesen-auf-deutsch-fuer-anfaenger
+links: reading, a2, b1
+siehe: 01-03, 01-21, 03-18
+vokabeln:
+- lesen, liest, hat gelesen | to read | يقرأ
+- die Seite, -n | page | الصفحة
+- das Schild, -er | sign | اللافتة
+- der Ruhetag, -e | closing day (of a restaurant) | يوم الإغلاق الأسبوعي
+- nachschlagen, schlägt nach, hat nachgeschlagen | to look up | يبحث عن كلمة في القاموس
+- verstehen, versteht, hat verstanden | to understand | يفهم
+- leicht | easy | سهل
+=== en
+titel: What to read as a German beginner
+seo: German reading for beginners: what to read at A1 to B1
+meta: Signs, graded readers, simple news: what you can really read in German at A1, A2 and B1, why children's books can be hard, and how to use a text well.
+alt: A reader in an armchair while pictures rise from the open book
+---
+Count the unknown words before you start a new text. If there are more than about five in a short, simple text, choose something easier and keep the book for later. Reading gets you further when you can follow the story without stopping at every line.
+
+## Start with texts that are not books
+At A1, a whole page can be too much. Short texts from daily life have a clear purpose and repeat the same words:
+
+- signs and notices: {Eingang, Ausgang, Bitte nicht rauchen}
+- menus and opening times: {Montag Ruhetag}
+- shopping lists, recipes with pictures, short messages
+
+Take a photo of a sign you do not understand and look it up at home. You will probably meet it again the next day.
+
+## What fits which level
+
+| Level | Good choice |
+| A1 | notices, very short dialogues, picture stories |
+| A2 | graded readers for learners, simple messages and emails |
+| B1 | news in simple German, short articles about things you know |
+
+Graded readers, in German often called {Lektüren}, are stories written for learners, with the level printed on the cover. Many public libraries have a shelf for {Deutsch als Fremdsprache}, often shortened to {DaF}.
+
+For news, {nachrichtenleicht.de} by the radio station Deutschlandfunk uses simple language and explains difficult words. {Top-Thema} by Deutsche Welle is made for B1 and comes with a word list. Both are free as of 2026.
+
+## The trap with children's books
+A picture book for toddlers works well. Many other children's books are harder than they look. They are often written in the simple past, {er ging, sie sah, es rief}, and full of words such as {der Zwerg} (dwarf) or {plumpsen} (to fall with a thud). If you know the story in your own language, try one anyway. If not, a graded reader is kinder.
+
+## Read the same text three times
+1. **For the topic.** Look at the title and pictures and read without a dictionary. Who? Where? What happens?
+2. **For the details.** Look up only the words that appear more than once or block the meaning.
+3. **Aloud.** Read one paragraph with your voice. It shows you where the sentences breathe.
+
+> Write down no more than five words per text, each with its sentence. What to do with them afterwards is explained in [how to memorise vocabulary](tag:01-03).
+
+After reading, close the book and say two sentences about it: {Der Text ist über … . Ich finde ihn … .} On our platform every lesson has a reading text for its level; the [German reading page](page:reading) shows how the texts are built up.
+
+quiz: On a restaurant door you read {Montag Ruhetag}. When is it closed?
+- [x] {am Montag}
+- [ ] {am Dienstag}
+- [ ] {am Sonntag}
+! {Der Ruhetag} is the day of the week on which a restaurant does not open. Here it is Monday.
+=== de
+titel: Was kann ich als Anfänger auf Deutsch lesen?
+seo: Deutsch lesen für Anfänger: Texte für A1, A2 und B1
+meta: Schilder, Lektüren, einfache Nachrichten: Welche deutschen Texte passen zu deinem Niveau, und wie liest du sie richtig? Mit Tabelle und drei Schritten.
+alt: Eine Person liest im Sessel, aus dem offenen Buch steigen Bilder auf
+---
+Lies einen kurzen Text und zähl die neuen Wörter. Sind es mehr als fünf? Dann nimm lieber einen leichteren Text. Lesen hilft dir mehr, wenn du die Geschichte verstehst.
+
+## Fang klein an
+Ein Buch ist am Anfang oft zu lang. Kurze Texte gibt es überall:
+
+- Schilder: Eingang, Ausgang, Bitte nicht rauchen
+- Speisekarten und Öffnungszeiten: Montag Ruhetag
+- Einkaufszettel, Rezepte und kurze Nachrichten
+
+## Texte für dein Niveau
+
+| Niveau | Das passt gut |
+| A1 | Schilder, kurze Dialoge, Bildergeschichten |
+| A2 | Lektüren für Deutschlernende, einfache E-Mails |
+| B1 | Nachrichten in einfacher Sprache, kurze Artikel |
+
+Lektüren sind einfache Geschichten für Lernende. Oft steht das Niveau auf dem Buch. In der Bibliothek findest du sie oft unter „Deutsch als Fremdsprache“ oder „DaF“.
+
+Einfache Nachrichten liest du auf nachrichtenleicht.de vom Deutschlandfunk. Das „Top-Thema“ der Deutschen Welle ist für B1 und hat eine Wörterliste. Beides ist kostenlos (Stand 2026).
+
+## Kinderbücher sind nicht immer leicht
+Viele Kinderbücher stehen im Präteritum: er ging, sie sah. Sie haben auch seltene Wörter, zum Beispiel „der Zwerg“. Kennst du die Geschichte schon? Dann probier es trotzdem.
+
+## Lies den Text dreimal
+1. Lies ohne Wörterbuch. Wer? Wo? Was passiert?
+2. Lies noch einmal und schlag nur wichtige Wörter nach.
+3. Lies einen Absatz laut.
+
+> Schreib höchstens fünf Wörter pro Text auf, immer mit dem ganzen Satz. So kannst du sie [besser behalten](tag:01-03).
+
+quiz: An der Tür eines Restaurants steht: Montag Ruhetag. Wann ist es geschlossen?
+- [x] am Montag
+- [ ] am Dienstag
+- [ ] am Sonntag
+! Am Ruhetag öffnet ein Restaurant nicht. Hier ist das der Montag.
+=== ar
+titel: ماذا تقرأ بالألمانية وأنت مبتدئ؟
+seo: القراءة بالألمانية للمبتدئين: نصوص من A1 إلى B1
+meta: لافتات وقصص مبسطة وأخبار بلغة سهلة: ما الذي يناسبك في كل مستوى من A1 إلى B1؟ ولماذا قد تكون كتب الأطفال صعبة؟ مع طريقة قراءة من ثلاث خطوات.
+alt: شخص يقرأ على كرسي مريح، وتتصاعد صور من الكتاب المفتوح
+---
+الكتاب المناسب لك هو الذي تفهم قصته من دون أن تفتح القاموس في كل سطر. جرّب نصًا قصيرًا وعُدّ الكلمات الجديدة، فإن زادت على خمس كلمات تقريبًا فاختر نصًا أسهل واترك هذا لوقت لاحق.
+
+## ابدأ بما تراه حولك
+في مستوى A1 قد تكون الصفحة الكاملة كثيرة عليك. أما النصوص القصيرة في الحياة اليومية فهدفها واضح وكلماتها تتكرر:
+
+- اللافتات: {Eingang} مدخل، {Ausgang} مخرج، {Bitte nicht rauchen} الرجاء عدم التدخين
+- قوائم الطعام ومواعيد العمل: {Montag Ruhetag}
+- قوائم التسوق والوصفات المصورة والرسائل القصيرة
+
+والقراءة هنا تدريب مفيد على الحروف أيضًا: الألمانية تُكتب من اليسار إلى اليمين وتظهر فيها حروف العلة كلها، فتستطيع نطق كلمة جديدة حتى قبل أن تعرف معناها.
+
+## نصوص لكل مستوى
+
+| المستوى | ما يناسبه |
+| A1 | لافتات، حوارات قصيرة جدًا، قصص مصورة |
+| A2 | قصص مبسطة للمتعلمين، رسائل بسيطة |
+| B1 | أخبار بلغة سهلة، مقالات قصيرة عن موضوع تعرفه |
+
+القصص المبسطة، وتسمى غالبًا {Lektüren}، تُكتب خصيصًا للمتعلمين ويُذكر المستوى على غلافها. وتجدها في كثير من المكتبات العامة تحت عنوان {Deutsch als Fremdsprache} أو اختصاره {DaF}.
+
+أما الأخبار فيقدمها موقع {nachrichtenleicht.de} التابع لإذاعة {Deutschlandfunk} بلغة بسيطة مع شرح الكلمات الصعبة. و{Top-Thema} من {Deutsche Welle} مخصص لمستوى B1 ومعه قائمة مفردات. وكلاهما مجاني حتى عام 2026.
+
+## كتب الأطفال ليست سهلة دائمًا
+كثير منها مكتوب بصيغة الماضي {Präteritum}، مثل {er ging} و{sie sah}، وفيه كلمات نادرة مثل {der Zwerg} (القزم). والأمر نفسه في العربية، فقصص الأطفال مليئة بكلمات لا يسمعها المتعلم الأجنبي في الشارع. لكن إن كنت تعرف القصة بلغتك فجرّبها.
+
+## اقرأ النص ثلاث مرات
+1. اقرأ من دون قاموس: من؟ أين؟ ماذا يحدث؟
+2. اقرأ ثانية وابحث فقط عن الكلمات المتكررة أو التي تمنع الفهم.
+3. اقرأ فقرة واحدة بصوت مسموع.
+
+> لا تكتب أكثر من خمس كلمات من كل نص، وكل كلمة مع جملتها. ثم راجعها بطريقة [حفظ المفردات](tag:01-03).
+
+ولترى كيف تتدرج النصوص في دروسنا، زر صفحة [القراءة بالألمانية](page:reading).
+
+quiz: قرأت على باب مطعم: {Montag Ruhetag}. متى يكون مغلقًا؟
+- [x] {am Montag}
+- [ ] {am Dienstag}
+- [ ] {am Sonntag}
+! {Der Ruhetag} هو اليوم الذي لا يفتح فيه المطعم خلال الأسبوع، وهو هنا الاثنين.

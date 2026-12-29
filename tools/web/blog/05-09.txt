@@ -1,0 +1,134 @@
+tag: 05-09
+stufe: B1
+slug_de: europatag-deutschland-und-die-eu
+links: reading, b1, vocabulary
+siehe: 05-08, 03-13, 01-04
+vokabeln:
+- der Europatag, -e | Europe Day | يوم أوروبا
+- das Mitglied, -er | member | عضو
+- der Mitgliedstaat, -en | member state | دولة عضو
+- gründen, gründet, hat gegründet | to found | يؤسّس
+- die Wahl, -en | election; choice | انتخابات؛ اختيار
+- der Vertrag, ¨-e | treaty, contract | معاهدة، عقد
+- gemeinsam | common, joint | مشترك
+=== en
+titel: Germany and Europe Day
+seo: Europe Day on 9 May: Germany and the EU
+meta: Why 9 May is Europe Day, what Robert Schuman proposed in 1950, which part Germany plays in the EU and how to use the word EU in a German sentence.
+alt: Three friends talk in front of a European parliament building with flags
+---
+The European Union began with coal and steel. On 9 May 1950 the French foreign minister Robert Schuman proposed that France and Germany should place their production of both under a joint authority. The idea was simple: countries that share the raw materials of war cannot secretly prepare one against each other.
+
+## Why 9 May?
+Schuman's speech came five years after the end of the war. The plan was open to other countries, and in 1951 six states signed the first treaty: Belgium, France, Italy, Luxembourg, the Netherlands and the Federal Republic of Germany. Later treaties turned this community into today's EU.
+
+In 1985 the heads of state and government chose 9 May as {der Europatag}. It is not a public holiday in Germany. Schools and shops are open, and many towns, schools and institutions organise talks, festivals or open days around the date.
+
+The Council of Europe, a separate organisation with its seat in Strasbourg, celebrates its own Europe Day on 5 May.
+
+## Germany in the EU
+- West Germany was a founding member. The area of the former GDR joined with German reunification on 3 October 1990.
+- Germany has 96 of the 720 seats in the European Parliament, more than any other country (as of 2026).
+- The European Central Bank has its seat in Frankfurt am Main.
+- In the 2024 European election, people in Germany could vote from the age of 16 for the first time.
+- Citizens of other EU countries who live in Germany may vote in local elections, but not for the {Bundestag}.
+
+How much the EU should decide, and how much its member states, is a question on which parties and people in Germany disagree. This article only explains the basics.
+
+## How to talk about the EU
+In German {die EU} is feminine and always has an article: {in der EU, aus der EU, Mitglied der EU}. {Europa}, on the other hand, normally stands alone: {in Europa, nach Europa}. The two are not the same. Switzerland lies in {Europa}, but it is not in {der EU}.
+
+| German | English |
+| {der Mitgliedstaat} | member state |
+| {die Europawahl} | European election |
+| {das Europäische Parlament} | European Parliament |
+| {europäisch} | European (adjective) |
+
+{Eu} is pronounced like "oy" in "boy": {Europa, Euro, neun, heute}. In {EU} you say the two letters separately.
+
+> Learn the preposition with the noun: {Ich lebe in der EU. Ich reise nach Europa.}
+
+How power is shared inside the country is the subject of [Bund, Länder and Gemeinden](tag:03-13). The day before, 8 May, recalls [the end of the war](tag:05-08).
+
+quiz: Complete the sentence: {Deutschland ist Mitglied ___ EU.}
+- [ ] {die}
+- [ ] {dem}
+- [x] {der}
+! {Mitglied} is followed by the genitive here, and {die EU} is feminine: {Mitglied der EU}.
+=== de
+titel: Europatag: Deutschland und die EU
+seo: Europatag am 9. Mai: Deutschland und die EU
+meta: Warum ist am 9. Mai Europatag? Lies, was Robert Schuman 1950 vorschlug, welche Rolle Deutschland in der EU hat und wann man „die EU“ sagt.
+alt: Drei Freunde unterhalten sich vor einem europäischen Parlamentsgebäude mit Fahnen
+---
+Am Anfang ging es um Kohle und Stahl. Am 9. Mai 1950 machte der französische Außenminister Robert Schuman einen Vorschlag: Frankreich und Deutschland sollten beides gemeinsam verwalten. So sollte ein neuer Krieg zwischen den Ländern unmöglich werden.
+
+## Vom Vorschlag zur EU
+1951 unterschrieben sechs Staaten den ersten Vertrag: Belgien, die Bundesrepublik Deutschland, Frankreich, Italien, Luxemburg und die Niederlande. Aus dieser Gemeinschaft wurde später die Europäische Union.
+
+Seit einem Beschluss von 1985 ist der 9. Mai der Europatag. In Deutschland ist er kein Feiertag. Viele Städte, Schulen und Institutionen organisieren aber in dieser Zeit Veranstaltungen.
+
+## Deutschland in der EU
+- Die Bundesrepublik gehörte zu den Gründern. Das Gebiet der DDR kam am 3. Oktober 1990 mit der Wiedervereinigung dazu.
+- Im Europäischen Parlament sitzen 96 Abgeordnete aus Deutschland. Insgesamt gibt es 720 Sitze (Stand 2026).
+- Die Europäische Zentralbank hat ihren Sitz in Frankfurt am Main.
+- Bei der Europawahl 2024 durfte man in Deutschland zum ersten Mal ab 16 Jahren wählen.
+- Wer aus einem anderen EU-Land kommt und in Deutschland wohnt, darf bei Kommunalwahlen wählen, aber nicht bei der Bundestagswahl.
+
+Wie viel soll die EU entscheiden und wie viel die einzelnen Staaten? Darüber haben die Menschen und Parteien in Deutschland verschiedene Meinungen.
+
+## Mit oder ohne Artikel?
+„Die EU“ hat immer einen Artikel: in der EU, aus der EU, Mitglied der EU. „Europa“ steht normalerweise ohne Artikel: in Europa, nach Europa. Beides ist nicht dasselbe. Die Schweiz liegt in Europa, aber sie ist nicht in der EU.
+
+Achte auch auf die Aussprache. „Eu“ klingt wie in „heute“ und „neun“. Bei „EU“ sagst du die Buchstaben einzeln.
+
+> Lerne ganze Sätze: Ich lebe in der EU. Ich reise nach Europa.
+
+Wie die Aufgaben in Deutschland verteilt sind, erklärt der Text über [Bund, Länder und Gemeinden](tag:03-13).
+
+quiz: Ergänze: Deutschland ist Mitglied ___ EU.
+- [ ] die
+- [ ] dem
+- [x] der
+! Nach „Mitglied“ steht hier der Genitiv. „Die EU“ ist feminin, also: Mitglied der EU.
+=== ar
+titel: يوم أوروبا: ألمانيا والاتحاد الأوروبي
+seo: يوم أوروبا في 9 مايو: ألمانيا والاتحاد الأوروبي
+meta: لماذا يوافق يوم أوروبا التاسع من مايو؟ ما اقترحه روبير شومان عام 1950، ومكانة ألمانيا في الاتحاد الأوروبي، والفرق بين Europa وdie EU.
+alt: ثلاثة أصدقاء يتحدثون أمام مبنى برلمان أوروبي تصطف أمامه الأعلام
+---
+بدأت قصة الاتحاد الأوروبي بالفحم والفولاذ. ففي 9 مايو 1950 اقترح وزير الخارجية الفرنسي روبير شومان أن تضع فرنسا وألمانيا إنتاجهما من المادتين تحت إدارة مشتركة، حتى تصبح الحرب بينهما مستحيلة.
+
+## من الاقتراح إلى الاتحاد
+في عام 1951 وقّعت ست دول المعاهدة الأولى: بلجيكا وفرنسا وإيطاليا ولوكسمبورغ وهولندا وجمهورية ألمانيا الاتحادية. ثم تحولت هذه الجماعة عبر معاهدات لاحقة إلى الاتحاد الأوروبي الحالي.
+
+وفي عام 1985 اختار قادة الدول الأعضاء 9 مايو يومًا لأوروبا، واسمه بالألمانية {der Europatag}. وهو ليس عطلة رسمية في ألمانيا، لكن مدنًا ومدارس ومؤسسات كثيرة تنظم في هذه الفترة فعاليات وأيامًا مفتوحة.
+
+## ألمانيا في الاتحاد الأوروبي
+- كانت ألمانيا الغربية من الدول المؤسسة، وانضمت أراضي ألمانيا الشرقية السابقة مع إعادة توحيد البلاد في 3 أكتوبر 1990.
+- لألمانيا 96 مقعدًا من أصل 720 في البرلمان الأوروبي، وهو أكبر عدد بين الدول الأعضاء (حتى عام 2026).
+- يقع مقر البنك المركزي الأوروبي في مدينة فرانكفورت.
+- في الانتخابات الأوروبية عام 2024 سُمح في ألمانيا بالتصويت من سن 16 عامًا لأول مرة.
+- يحق لمواطني دول الاتحاد الأخرى المقيمين في ألمانيا التصويت في الانتخابات المحلية، لا في انتخابات {Bundestag}.
+
+أما مقدار ما يقرره الاتحاد وما تقرره الدول نفسها فمسألة تختلف فيها الأحزاب والناس في ألمانيا، وهذا المقال يكتفي بشرح الأساسيات.
+
+## كيف تستخدم {EU} و{Europa} في الجملة؟
+{die EU} مؤنثة ولا تأتي بلا أداة، مثل كلمة «الاتحاد» في العربية: {in der EU, aus der EU, Mitglied der EU}. أما {Europa} فتأتي عادةً بلا أداة، مثل «أوروبا» تمامًا: {in Europa, nach Europa}. وليس المعنى واحدًا، فسويسرا في أوروبا لكنها ليست في الاتحاد.
+
+| بالألمانية | بالعربية |
+| {der Mitgliedstaat} | الدولة العضو |
+| {die Europawahl} | الانتخابات الأوروبية |
+| {das Europäische Parlament} | البرلمان الأوروبي |
+
+وانتبه إلى النطق: {eu} في {Europa} و{Euro} تُلفظ «أُوي» كما في {heute} و{neun}، بينما تُنطق {EU} حرفًا حرفًا.
+
+> احفظ حرف الجر مع الاسم: {Ich lebe in der EU. Ich reise nach Europa.}
+
+ولمعرفة توزيع الصلاحيات داخل البلاد اقرأ عن [الاتحاد والولايات والبلديات](tag:03-13).
+
+quiz: أكمل الجملة: {Deutschland ist Mitglied ___ EU.}
+- [ ] {die}
+- [ ] {dem}
+- [x] {der}
+! يأتي بعد {Mitglied} هنا المضاف إليه {Genitiv}، و{die EU} مؤنثة، فتصبح {Mitglied der EU}.

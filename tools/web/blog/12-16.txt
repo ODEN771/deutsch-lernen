@@ -1,0 +1,131 @@
+tag: 12-16
+stufe: B1
+slug_de: ludwig-van-beethoven-aus-bonn
+links: reading, b1, vocabulary
+siehe: 03-21, 09-21, 08-28
+vokabeln:
+- der Komponist, -en | composer | مؤلف موسيقي
+- die Taufe, -n | baptism | معمودية
+- die Sinfonie, -n | symphony | سيمفونية
+- das Gehör (nur Singular) | (sense of) hearing | حاسة السمع
+- taub | deaf | أصمّ
+- der Schüler, - | pupil, student | تلميذ
+- komponieren, komponiert, hat komponiert | to compose | يؤلف موسيقى
+- berühmt | famous | مشهور
+=== en
+titel: Ludwig van Beethoven from Bonn
+seo: Ludwig van Beethoven: Bonn, Vienna and his deafness
+meta: Why nobody knows Beethoven's exact birthday, how he came from Bonn to Vienna, and how he kept composing while he lost his hearing. With German words.
+alt: Visitors queue at a counter and climb a curved staircase in the foyer of an old opera house
+---
+Beethoven's birthday is missing. The church register in Bonn records that he was baptised on 17 December 1770, but nobody wrote down the day he was born. Children were usually baptised very soon after birth, so it was probably the 16th or the 17th.
+
+## The boy from the Bonngasse
+Bonn was then the seat of a prince, the Elector of Cologne, and his court employed musicians. Ludwig became a pupil of the court organist Christian Gottlob Neefe when he was about ten. In 1782 his first composition was printed, a set of piano variations. Two years later he was a court organist himself.
+
+In 1792 he moved to Vienna to study with Joseph Haydn. He planned to come back, but French troops occupied the Rhineland. He stayed in Vienna for the rest of his life.
+
+## A composer who could not hear
+In the middle of the 1790s, when he was a successful pianist, his hearing began to fail. For a long time he kept it secret. In 1802, in Heiligenstadt near Vienna, he wrote a despairing letter to his brothers that is now called {das Heiligenstädter Testament}. He never sent it.
+
+From 1818 visitors wrote their questions in small notebooks, {die Konversationshefte}. Beethoven usually answered aloud. The cause of his deafness is still unknown.
+
+## Four titles you will meet
+
+| German | What it is |
+| {die neunte Sinfonie} | first performed in Vienna on 7 May 1824, with a choir in the last movement |
+| {die Mondscheinsonate} | the "Moonlight" piano sonata |
+| {Für Elise} | a short piano piece that many beginners learn |
+| {Fidelio} | his only opera |
+
+The words of the Ninth come from Friedrich Schiller's poem {An die Freude}. The melody became the anthem of the Council of Europe in 1972 and was later adopted by the European Union. The official anthem has no words.
+
+Beethoven stood on stage at the first performance. According to several accounts, one of the singers had to turn him round so that he could see the applause.
+
+## Visiting him
+He died in Vienna on 26 March 1827. In Bonn, the house at Bonngasse 20, regarded as his birthplace, is a museum. As of 2026 it is open from 10 a.m. to 6 p.m. and closed on Tuesdays; check for closing days around the holidays.
+
+> Spoken German reads the name as BAYT-ho-fen, with a long {e}, an {h} you can hear and an {f} sound for the {v}.
+
+For another musician with a complicated birthday, meet [Bach in Leipzig](tag:03-21). Instruments and concert words are in [German music words](tag:09-21).
+
+quiz: Complete the sentence: {Ludwig van Beethoven ___ am 17. Dezember 1770 getauft.}
+- [ ] {hat}
+- [x] {wurde}
+- [ ] {werden}
+! Somebody else baptised the child, so you need the passive: {wurde getauft}. {Hat getauft} would mean that he baptised someone, and {werden} does not fit one person.
+=== de
+titel: Ludwig van Beethoven: ein Musiker aus Bonn
+seo: Ludwig van Beethoven: Leben, Werke und Taubheit
+meta: Warum kennt niemand Beethovens Geburtstag? Und wie komponierte er, als er kaum noch hörte? Ein kurzer Lesetext auf dem Niveau B1 mit wichtigen Wörtern.
+alt: Menschen stehen an einem Schalter und gehen eine Treppe im Foyer eines alten Opernhauses hinauf
+---
+Beethovens genauer Geburtstag ist nicht bekannt. Im Kirchenbuch steht nur der Tag der Taufe: der 17. Dezember 1770. Kinder wurden damals meist kurz nach der Geburt getauft. Wahrscheinlich kam er also am 16. oder am 17. Dezember zur Welt.
+
+## Von Bonn nach Wien
+In Bonn lebte damals ein Kurfürst, der an seinem Hof Musiker beschäftigte. Mit ungefähr zehn Jahren wurde Ludwig Schüler des Hoforganisten Christian Gottlob Neefe. 1782 wurde sein erstes Werk gedruckt, und zwei Jahre später war er selbst Hoforganist.
+
+1792 ging er nach Wien, weil er bei Joseph Haydn lernen wollte. Dann besetzten französische Truppen das Rheinland. Beethoven kehrte nicht zurück und blieb bis zu seinem Tod in Wien.
+
+## Musik ohne Gehör
+Als er schon ein erfolgreicher Pianist war, wurde sein Gehör schlechter. Lange sprach er mit fast niemandem darüber. 1802 schrieb er einen verzweifelten Brief an seine Brüder, das Heiligenstädter Testament. Er schickte ihn nie ab.
+
+Ab 1818 schrieben seine Besucher ihre Fragen in kleine Hefte, die Konversationshefte. Trotzdem komponierte er weiter. Warum er taub wurde, weiß man bis heute nicht.
+
+## Vier bekannte Werke
+- die neunte Sinfonie: Man hörte sie zum ersten Mal am 7. Mai 1824 in Wien. Im letzten Teil singt ein Chor.
+- die Mondscheinsonate: ein Stück für Klavier
+- „Für Elise“: ein kurzes Klavierstück, das viele Anfänger lernen
+- „Fidelio“: seine einzige Oper
+
+Die Melodie aus der neunten Sinfonie ist heute die Europahymne. Die offizielle Hymne hat keinen Text.
+
+Beethoven starb am 26. März 1827. Sein Geburtshaus in der Bonngasse 20 ist heute ein Museum. Dienstags ist es geschlossen (Stand 2026).
+
+> „Wurde geboren“, „wurde getauft“, „starb“: Diese Formen findest du in fast jeder Biografie, auch in der von [Johann Sebastian Bach](tag:03-21).
+
+quiz: Ergänze: Ludwig van Beethoven ___ am 17. Dezember 1770 getauft.
+- [ ] hat
+- [x] wurde
+- [ ] werden
+! Ein Pfarrer taufte das Kind. Deshalb steht hier das Passiv: „wurde getauft“. „Hat getauft“ bedeutet, dass er selbst jemanden taufte. „Werden“ passt nicht zu einer Person.
+=== ar
+titel: بيتهوفن ابن مدينة بون: موسيقي فقد سمعه
+seo: بيتهوفن: حياته بين بون وفيينا وقصة فقدان سمعه
+meta: لماذا لا يعرف أحد يوم ميلاد بيتهوفن بدقة؟ وكيف واصل التأليف وهو يفقد سمعه؟ قصة قصيرة مع كلمات ألمانية تفيدك في قراءة السير الذاتية.
+alt: زوار يقفون عند شباك ويصعدون درجًا منحنيًا في بهو دار أوبرا قديمة
+---
+في سجل كنيسة بمدينة بون سطر يقول إن لودفيغ فان بيتهوفن عُمّد يوم 17 ديسمبر 1770. أما يوم ولادته فلم يدوّنه أحد. ولأن الأطفال كانوا يُعمّدون عادة بعد الولادة بوقت قصير جدًا، يُرجَّح أنه وُلد في السادس عشر أو السابع عشر.
+
+## من بون إلى فيينا
+كانت بون آنذاك مقر أمير يعمل في بلاطه موسيقيون. تتلمذ بيتهوفن وهو في نحو العاشرة على يد عازف الأرغن في البلاط كريستيان غوتلوب نيفه، وطُبع أول أعماله عام 1782، ثم صار هو نفسه عازف أرغن في البلاط بعد عامين.
+
+وفي عام 1792 سافر إلى فيينا ليدرس عند {Joseph Haydn}. كان ينوي العودة، لكن القوات الفرنسية احتلت منطقة الراين، فبقي في فيينا حتى وفاته.
+
+## مؤلف لا يسمع موسيقاه
+بدأ سمعه يضعف في منتصف تسعينيات القرن الثامن عشر، وهو عازف بيانو ناجح، فأخفى الأمر زمنًا طويلًا. وفي عام 1802 كتب إلى أخويه رسالة يائسة لم يرسلها قط، تُعرف اليوم باسم {das Heiligenstädter Testament}.
+
+ومنذ عام 1818 صار زواره يكتبون له أسئلتهم في دفاتر صغيرة اسمها {die Konversationshefte}. وما زال سبب صممه مجهولًا، لكنه لم يتوقف عن التأليف.
+
+## أربعة عناوين ستصادفها
+
+| بالألمانية | ما هو؟ |
+| {die neunte Sinfonie} | السيمفونية التاسعة، عُزفت أول مرة في فيينا يوم 7 مايو 1824 |
+| {die Mondscheinsonate} | «سوناتا ضوء القمر» للبيانو |
+| {Für Elise} | «من أجل إليزه»، قطعة قصيرة يتعلمها كثير من المبتدئين |
+| {Fidelio} | أوبراه الوحيدة |
+
+في الحركة الأخيرة من التاسعة تغني جوقة كلمات من قصيدة شيلر {An die Freude}، أي «إلى الفرح». وقد أصبح اللحن نشيد أوروبا الرسمي، لكن من دون كلمات. وتذكر عدة روايات أن إحدى المغنيات أدارت بيتهوفن نحو الجمهور ليرى التصفيق الذي لم يسمعه.
+
+## زيارة بيته
+توفي بيتهوفن في فيينا يوم 26 مارس 1827. أما البيت رقم 20 في شارع {Bonngasse} في بون، ويُعدّ مسقط رأسه، فهو اليوم متحف يغلق أيام الثلاثاء (حتى عام 2026)، فراجع المواعيد قبل الزيارة.
+
+> نكتب في العربية «بيتهوفن» بالفاء، وهذا هو النطق الألماني فعلًا: حرف {v} هنا يُنطق {f}. لكن {th} ليست ثاءً، بل تاء تليها هاء مسموعة.
+
+وللمقارنة اقرأ عن [باخ في لايبزيغ](tag:03-21)، أو راجع [كلمات الموسيقى](tag:09-21).
+
+quiz: أكمل الجملة: {Ludwig van Beethoven ___ am 17. Dezember 1770 getauft.}
+- [ ] {hat}
+- [x] {wurde}
+- [ ] {werden}
+! الجملة مبنية للمجهول: عُمِّد الطفل، أي {wurde getauft}. أما {hat getauft} فتعني أنه هو من عمّد شخصًا آخر، و{werden} لا تناسب المفرد هنا.

@@ -1,0 +1,142 @@
+tag: 09-29
+stufe: B1
+slug_de: steuer-id-und-sozialversicherungsnummer
+links: work, b1, reading
+siehe: 09-24, 05-21, 06-08
+vokabeln:
+- die Steuer-ID, -s | tax identification number | رقم التعريف الضريبي
+- die Steuernummer, -n | tax number (from the tax office) | الرقم الضريبي لدى مكتب الضرائب
+- die Rentenversicherung, -en | pension insurance | تأمين التقاعد
+- der Nachweis, -e | proof, certificate | إثبات، وثيقة
+- der Arbeitgeber, - | employer | صاحب العمل
+- der Briefkasten, ¨- | letterbox | صندوق البريد
+- weitergeben, gibt weiter, hat weitergegeben | to pass on | يعطي (معلومة) لغيره
+- lebenslang | lifelong | مدى الحياة
+=== en
+titel: Tax ID, Steuernummer, pension number: which is which?
+seo: German tax ID and social security number explained
+meta: Tax ID, Steuernummer and social security number are three different things. Learn who sends each one, how to get it again and how to keep it safe.
+alt: A woman works at a computer in an office, an older colleague stands beside her with a cup of coffee
+---
+{„Wir brauchen noch Ihre Steuer-ID und Ihre Sozialversicherungsnummer.“} You have a new job, and personnel wants two numbers. A third, {die Steuernummer}, sounds almost the same as the first.
+
+## Three numbers side by side
+
+| Number | Who gives it | What it looks like |
+| {die Steuer-ID} | {Bundeszentralamt für Steuern} | 11 digits |
+| {die Steuernummer} | your local {Finanzamt} | differs by state |
+| {die Sozialversicherungsnummer} | {Deutsche Rentenversicherung} | 12 characters, one of them a letter |
+
+## The tax ID: one letter, one life
+{Die Steuer-ID} is short for {steuerliche Identifikationsnummer}. When you register an address in Germany for the first time, the town passes on your data, and the {Bundeszentralamt für Steuern} sends the number by post. The number stays the same for life, even if you move or marry.
+
+Make sure your name is on the letterbox. If nothing has arrived three months after you registered, ask for the number yourself.
+
+Lost the letter? The number is usually on your payslip and your tax assessment. Otherwise use the form on the website of the {Bundeszentralamt für Steuern}. For data protection reasons the answer comes only by letter, not by phone or e-mail. It can take several weeks and costs nothing (as of 2026).
+
+{Die Steuernummer} is something else. The tax office gives it to you when it opens a file for you, for example for a tax return. It can change, for instance when another tax office becomes responsible.
+
+## The social security number
+This number has many names: {Sozialversicherungsnummer}, {Rentenversicherungsnummer} or simply {Versicherungsnummer}. It identifies your pension account and normally stays with you for good. It contains your date of birth and the first letter of your birth name.
+
+If you have never worked in Germany, you may not have one yet. Your employer can apply for it when you start your first job. The proof arrives by post. Since 2023 it has been called {Versicherungsnummernachweis} and has replaced the old {Sozialversicherungsausweis}. Old cards remain valid. A new copy from the {Deutsche Rentenversicherung} is free, although some private websites charge for it.
+
+## Keep them private
+Fake job offers often aim at exactly these data. Never send the numbers, or a photo of your ID, by chat or to people you do not know. Check that the company exists and that you really have a contract with it. Then ask:
+
+- {Wofür brauchen Sie die Nummer?} What do you need the number for?
+- {Wie kann ich Ihnen die Daten sicher schicken?} How can I send you the data securely?
+
+> Keep both letters in one folder at home, not in your wallet.
+
+This article is language help, not tax or legal advice. Read more about [the Bürgeramt](tag:09-24) and [the lines on your payslip](tag:05-21).
+
+quiz: You need your 11-digit tax ID again. Who sends it to you?
+- [ ] {die Krankenkasse}
+- [x] {das Bundeszentralamt für Steuern}
+- [ ] {die Deutsche Rentenversicherung}
+! The {Bundeszentralamt für Steuern} assigns the tax ID and sends it by post. The {Deutsche Rentenversicherung} is responsible for the social security number.
+=== de
+titel: Steuer-ID, Steuernummer, Versicherungsnummer: der Unterschied
+seo: Steuer-ID und Sozialversicherungsnummer erklärt
+meta: Wer schickt dir die Steuer-ID, was ist die Steuernummer und wo bekommst du die Sozialversicherungsnummer? Drei Nummern einfach erklärt.
+alt: Eine Frau arbeitet im Büro am Computer, ein älterer Kollege steht mit einer Tasse Kaffee neben ihr
+---
+„Wir brauchen noch Ihre Steuer-ID und Ihre Sozialversicherungsnummer.“ Diesen Satz hörst du vielleicht, wenn du eine neue Arbeit beginnst. Dann gibt es noch die Steuernummer. Was ist was?
+
+## Drei Nummern im Vergleich
+
+| Nummer | Von wem? | Wie sieht sie aus? |
+| Steuer-ID | Bundeszentralamt für Steuern | 11 Ziffern |
+| Steuernummer | Finanzamt | je nach Bundesland verschieden |
+| Sozialversicherungsnummer | Deutsche Rentenversicherung | 12 Stellen, davon ein Buchstabe |
+
+## Die Steuer-ID
+Nach deiner ersten Anmeldung in Deutschland bekommst du die Steuer-ID automatisch mit der Post. Sie gilt ein Leben lang. Auch nach einem Umzug oder einer Hochzeit bleibt sie gleich. Wichtig: Dein Name muss am Briefkasten stehen. Ist nach drei Monaten kein Brief da, dann frag selbst nach.
+
+Du findest die Nummer nicht mehr? Sieh zuerst auf deiner Gehaltsabrechnung nach. Sonst kannst du sie auf der Internetseite des Bundeszentralamts für Steuern neu anfordern. Die Antwort kommt nur als Brief. Das kann einige Wochen dauern und kostet nichts (Stand 2026).
+
+Die Steuernummer bekommst du vom Finanzamt, zum Beispiel für deine Steuererklärung. Sie kann sich ändern, etwa wenn ein anderes Finanzamt zuständig wird.
+
+## Die Sozialversicherungsnummer
+Sie heißt auch Rentenversicherungsnummer oder Versicherungsnummer. In der Nummer stehen dein Geburtsdatum und der erste Buchstabe deines Geburtsnamens.
+
+Du arbeitest zum ersten Mal in Deutschland und hast noch keine Nummer? Dann kann dein Arbeitgeber sie beantragen. Du bekommst danach den Versicherungsnummernachweis. Er ersetzt seit 2023 den alten Sozialversicherungsausweis. Alte Ausweise bleiben gültig. Ein neuer Nachweis ist bei der Deutschen Rentenversicherung kostenlos.
+
+## Vorsicht mit deinen Daten
+Falsche Jobangebote sollen oft nur persönliche Daten sammeln. Schick diese Nummern nie per Chat und nie an unbekannte Personen. Prüfe zuerst, ob es die Firma wirklich gibt. Du kannst fragen:
+
+- Wofür brauchen Sie die Nummer?
+- Wie kann ich Ihnen die Daten sicher schicken?
+
+> Bewahre beide Briefe zu Hause in einem Ordner auf.
+
+Dieser Text ist keine Steuer- oder Rechtsberatung. Mehr über die Anmeldung liest du im Artikel [Im Bürgeramt](tag:09-24). Die Wörter auf deiner Abrechnung erklärt der Text über die [Gehaltsabrechnung](tag:05-21).
+
+quiz: Du brauchst deine Steuer-ID mit 11 Ziffern noch einmal. Wer schickt sie dir?
+- [ ] die Krankenkasse
+- [x] das Bundeszentralamt für Steuern
+- [ ] die Deutsche Rentenversicherung
+! Das Bundeszentralamt für Steuern vergibt die Steuer-ID und schickt sie mit der Post. Die Deutsche Rentenversicherung ist für die Sozialversicherungsnummer zuständig.
+=== ar
+titel: الرقم الضريبي ورقم التأمين الاجتماعي في ألمانيا: ما الفرق؟
+seo: الرقم الضريبي ورقم التأمين الاجتماعي في ألمانيا
+meta: ثلاثة أرقام يخلط الناس بينها في ألمانيا: Steuer-ID وSteuernummer ورقم التأمين الاجتماعي. من يرسل كل رقم، وكيف تطلبه مرة أخرى، وكيف تحميه؟
+alt: امرأة تعمل على حاسوب في مكتب، وزميل أكبر سنًا يقف بجانبها وفي يده فنجان قهوة
+---
+{„Wir brauchen noch Ihre Steuer-ID und Ihre Sozialversicherungsnummer.“} هكذا قد يكتب إليك قسم شؤون الموظفين قبل بدء عملك: نحتاج أيضًا إلى رقمك الضريبي ورقم تأمينك الاجتماعي. وهناك رقم ثالث يشبه اسمه الأول. لنفصل بينها.
+
+## ثلاثة أرقام جنبًا إلى جنب
+
+| الرقم | من يمنحه؟ | شكله |
+| {die Steuer-ID} | {Bundeszentralamt für Steuern} المكتب الاتحادي المركزي للضرائب | 11 رقمًا |
+| {die Steuernummer} | {Finanzamt} مكتب الضرائب في منطقتك | يختلف بحسب الولاية |
+| {die Sozialversicherungsnummer} | {Deutsche Rentenversicherung} هيئة تأمين التقاعد | 12 خانة، إحداها حرف |
+
+## الرقم الضريبي الدائم
+عندما تسجل عنوانك في ألمانيا أول مرة، تصلك {die Steuer-ID} تلقائيًا بالبريد. وتبقى صالحة مدى الحياة ولا تتغير بالانتقال أو الزواج. فتأكد من أن اسمك مكتوب على صندوق البريد كما سجّلته. وإن لم يصل شيء بعد ثلاثة أشهر من التسجيل فاطلب الرقم بنفسك.
+
+وإن ضاعت الرسالة فابحث أولًا في كشف راتبك أو في شهادة ضريبة الأجور السنوية. وإلا فاطلبه من جديد عبر نموذج في موقع {Bundeszentralamt für Steuern}. يأتي الرد برسالة بريدية فقط حمايةً لبياناتك، وقد يستغرق أسابيع، والخدمة مجانية (حتى عام 2026).
+
+أما {die Steuernummer} فيمنحك إياها {Finanzamt} حين يفتح لك ملفًا، عند تقديم الإقرار الضريبي مثلًا. وقد تتغير إذا أصبح ملفك لدى مكتب آخر.
+
+## رقم التأمين الاجتماعي
+له أسماء عدة: {Sozialversicherungsnummer} و{Rentenversicherungsnummer} و{Versicherungsnummer}. وهو رقم حسابك التقاعدي، ويتضمن تاريخ ميلادك والحرف الأول من اسم عائلتك عند الولادة.
+
+إذا لم يسبق لك العمل في ألمانيا فقد لا يكون لديك هذا الرقم. لا تقلق، فصاحب العمل يستطيع أن يطلبه عند بدء أول وظيفة. ثم تصلك وثيقة اسمها {Versicherungsnummernachweis}، وقد حلّت منذ عام 2023 محل البطاقة القديمة {Sozialversicherungsausweis}، مع بقاء البطاقات القديمة صالحة. ونسخة جديدة منها مجانية لدى {Deutsche Rentenversicherung}، فاحذر المواقع الخاصة التي تتقاضى مالًا مقابلها.
+
+## احمِ أرقامك
+كثير من عروض العمل الوهمية هدفها جمع هذه البيانات. لا ترسل هذه الأرقام أو صورة هويتك عبر تطبيقات المحادثة، ولا إلى أشخاص لا تعرفهم. تأكد أولًا من وجود الشركة ومن أن بينكما عقدًا حقيقيًا، ثم اسأل:
+
+- {Wofür brauchen Sie die Nummer?} لماذا تحتاجون إلى الرقم؟
+- {Wie kann ich Ihnen die Daten sicher schicken?} كيف أرسل إليكم البيانات بأمان؟
+
+> احفظ الرسالتين في ملف واحد في البيت، لا في محفظتك.
+
+هذا المقال للمساعدة اللغوية وليس استشارة ضريبية أو قانونية. وتقرأ عن التسجيل نفسه في مقال [مكتب المواطنين](tag:09-24)، وعن بنود الراتب في [شرح كشف الراتب](tag:05-21).
+
+quiz: تحتاج مرة أخرى إلى رقمك الضريبي المكوّن من 11 رقمًا. من يرسله إليك؟
+- [ ] {die Krankenkasse}
+- [x] {das Bundeszentralamt für Steuern}
+- [ ] {die Deutsche Rentenversicherung}
+! {Bundeszentralamt für Steuern} هو الجهة التي تمنح هذا الرقم وترسله بالبريد. أما {Deutsche Rentenversicherung} فمسؤولة عن رقم التأمين الاجتماعي.

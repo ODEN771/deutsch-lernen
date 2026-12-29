@@ -1,0 +1,149 @@
+tag: 07-09
+stufe: B1
+slug_de: futur-mit-werden-oder-praesens
+links: grammar, b1, exercises
+siehe: 01-17, 02-03, 03-22
+vokabeln:
+- die Zukunft (Singular) | future | المستقبل
+- werden, wird, ist geworden | to become; will | يصبح؛ سوف
+- die Vermutung, -en | assumption, guess | تخمين، ظن
+- das Versprechen, - | promise | وعد
+- wohl | probably | على الأرجح
+- die Treppe, -n | stairs | درج
+- anfangen, fängt an, hat angefangen | to begin | يبدأ
+=== en
+titel: Does the German future need werden?
+seo: German future tense: werden or the present tense?
+meta: German often talks about the future in the present tense. When a time word is enough, when werden fits better and why werden can also express a guess.
+alt: A long flight of stone steps with trainers and a backpack at the bottom, at sunrise
+---
+{Morgen fange ich an.} Tomorrow I'm starting. The shoes stand at the bottom of the steps, the sun is rising, and the verb is in the present tense. In German this is a perfectly normal sentence about the future.
+
+## A time word is often enough
+If the time is clear, everyday German takes the present:
+
+- {Morgen fahre ich nach Bonn.}
+- {Nächste Woche beginnt der Kurs.}
+- {In zwei Jahren bin ich fertig.}
+
+English does this too, in "The course starts next week". German does it far more often. {Ich rufe dich später an} is what you say where English needs "I'll call you later".
+
+## When werden fits
+The Futur I is built with {werden} in position two and an infinitive at the end:
+
+| Person | Form |
+| {ich} | {werde … anfangen} |
+| {du} | {wirst … anfangen} |
+| {er, sie, es} | {wird … anfangen} |
+| {wir, sie, Sie} | {werden … anfangen} |
+| {ihr} | {werdet … anfangen} |
+
+It is useful in three situations:
+
+1. **Forecasts:** {In den nächsten Tagen wird es regnen.}
+2. **Promises and firm intentions:** {Ich werde dir helfen.} This sounds more serious than {Ich helfe dir.}
+3. **No time word:** {Ich werde viel üben.} Without {werden}, {Ich übe viel} would describe a habit you already have.
+
+## The surprise: werden for a guess about now
+{„Wo ist Jonas?“ – „Er wird wohl im Bus sitzen.“} This is not about the future at all. The speaker supposes that Jonas is on the bus at this moment. Little words such as {wohl} or {wahrscheinlich} often show that it is a guess. English can do the same: "That will be the postman."
+
+## Three things that get mixed up
+- **{Ich will} is not "I will".** {Ich will kochen} means "I want to cook". It comes from {wollen}, one of the [modal verbs](tag:02-03).
+- **{Werden} alone means "to become":** {Sie wird Ärztin. Es wird dunkel.}
+- **{Werden} with a participle is the passive:** {Das Haus wird gebaut.} The future has an infinitive: {Er wird ein Haus bauen.} More about this in [the German passive](tag:06-10).
+
+> A simple rule for speaking: say when, and use the present. Keep {werden} for promises, forecasts and guesses.
+
+Try it with three plans for this month. Write each one with a time word and the present tense: {Am Samstag räume ich den Keller auf.} Then turn one of them into a promise with {werden}.
+
+quiz: {„Warum kommt Omar nicht?“ – „Er wird wohl noch arbeiten.“} What does the answer mean?
+- [ ] Omar will start a new job.
+- [x] The speaker supposes that Omar is still working.
+- [ ] Omar wants to work more.
+! {Werden} with {wohl} expresses an assumption about the present here. "He wants to work" would be {Er will arbeiten}.
+=== de
+titel: Futur: Brauchst du wirklich „werden“?
+seo: Futur I oder Präsens? Zukunft auf Deutsch einfach
+meta: Morgen fahre ich oder ich werde fahren? Lerne, wann das Präsens für die Zukunft reicht, wann „werden“ passt und wie du damit etwas vermutest.
+alt: Eine lange Steintreppe bei Sonnenaufgang, unten stehen Turnschuhe und ein Rucksack
+---
+Morgen fange ich an. Dieser Satz spricht über die Zukunft, aber das Verb steht im Präsens. Das ist im Deutschen ganz normal.
+
+## Präsens mit Zeitangabe
+Ist die Zeit klar? Dann reicht im Alltag das Präsens:
+
+- Morgen fahre ich nach Bonn.
+- Nächste Woche beginnt der Kurs.
+- In zwei Jahren bin ich fertig.
+
+## Futur I mit „werden“
+„Werden“ steht auf Position zwei, der Infinitiv am Ende: Ich werde morgen anfangen. Du wirst anfangen, er wird anfangen, wir werden anfangen, ihr werdet anfangen.
+
+Diese Form passt gut in drei Situationen:
+
+1. Prognose: In den nächsten Tagen wird es regnen.
+2. Versprechen oder feste Absicht: Ich werde dir helfen.
+3. Es gibt keine Zeitangabe: Ich werde viel üben. („Ich übe viel“ bedeutet: Ich mache das schon jetzt.)
+
+## „Werden“ für eine Vermutung
+„Wo ist Jonas?“ – „Er wird wohl im Bus sitzen.“ Hier geht es nicht um die Zukunft. Die Person vermutet, dass Jonas jetzt im Bus sitzt. Wörter wie „wohl“ und „wahrscheinlich“ zeigen das.
+
+## Nicht verwechseln
+- Ich will kochen. Das ist ein Wunsch. „Will“ kommt von „wollen“, einem [Modalverb](tag:02-03).
+- Sie wird Ärztin. Hier ist „werden“ das einzige Verb und beschreibt eine Veränderung.
+- Das Haus wird gebaut. Mit dem Partizip ist es [Passiv](tag:06-10).
+- Er wird ein Haus bauen. Mit dem Infinitiv ist es Futur.
+
+> Beim Sprechen hilft diese Regel: Nenn die Zeit und benutz das Präsens. „Werden“ nimmst du für Versprechen, Prognosen und Vermutungen.
+
+quiz: „Warum kommt Omar nicht?“ – „Er wird wohl noch arbeiten.“ Was bedeutet die Antwort?
+- [ ] Omar beginnt bald eine neue Arbeit.
+- [x] Die Person vermutet, dass Omar noch arbeitet.
+- [ ] Omar möchte mehr arbeiten.
+! „Werden“ und „wohl“ zeigen hier eine Vermutung über die Gegenwart. Ein Wunsch wäre: Er will arbeiten.
+=== ar
+titel: المستقبل في الألمانية: متى تحتاج إلى werden؟
+seo: المستقبل في الألمانية: werden أم المضارع؟
+meta: تعبّر الألمانية عن المستقبل بالمضارع في أحيان كثيرة. متى تكفي كلمة زمنية، ومتى تستعمل werden، وكيف تعبّر بها عن التخمين؟ مع أمثلة.
+alt: درج حجري طويل عند شروق الشمس وفي أسفله حذاء رياضي وحقيبة ظهر
+---
+تقول بالعربية «أسافر غدًا» كما تقول «سأسافر غدًا»، والمعنى مفهوم في الحالتين. الألمانية قريبة من ذلك: {Morgen fange ich an.} غدًا أبدأ. الفعل في المضارع والكلام عن المستقبل، وهذا هو الشائع في الحديث اليومي.
+
+## كلمة زمنية تكفي
+- {Morgen fahre ich nach Bonn.} أسافر غدًا إلى بون.
+- {Nächste Woche beginnt der Kurs.} تبدأ الدورة الأسبوع القادم.
+- {In zwei Jahren bin ich fertig.} أنتهي بعد سنتين.
+
+فلا تبحث عن مقابل للسين و«سوف» في كل جملة.
+
+## متى تفيدك werden؟
+يأتي {werden} مصرّفًا في الموقع الثاني، والمصدر في آخر الجملة:
+
+| الضمير | الصيغة |
+| {ich} | {werde … anfangen} |
+| {du} | {wirst … anfangen} |
+| {er, sie, es} | {wird … anfangen} |
+| {wir, sie, Sie} | {werden … anfangen} |
+| {ihr} | {werdet … anfangen} |
+
+وتناسب هذه الصيغة ثلاث حالات:
+
+1. **التوقع:** {In den nächsten Tagen wird es regnen.} ستمطر في الأيام القادمة.
+2. **الوعد والعزم:** {Ich werde dir helfen.} سأساعدك، وهي أقوى من {Ich helfe dir}.
+3. **غياب كلمة زمنية:** {Ich werde viel üben.} سأتدرب كثيرًا. أما {Ich übe viel} فتعني أنك تتدرب كثيرًا الآن.
+
+## تخمين عن الحاضر
+{„Wo ist Jonas?“ – „Er wird wohl im Bus sitzen.“} لا حديث هنا عن المستقبل، بل المعنى: لعله في الحافلة الآن. وكثيرًا ما ترافق هذا الاستعمال كلمة مثل {wohl} أو {wahrscheinlich}، كما نقول بالعربية «لعل» أو «على الأرجح».
+
+## ثلاثة أمور تختلط على المتعلم
+- {Ich will kochen} تعني «أريد أن أطبخ»، لا «سأطبخ» كما توحي الإنجليزية. فالفعل {wollen} واحد من [أفعال Modalverben](tag:02-03).
+- {Werden} وحده يعني «يصبح»: {Sie wird Ärztin.} ستصبح طبيبة.
+- {Werden} مع اسم المفعول مبني للمجهول: {Das Haus wird gebaut.} يُبنى البيت. ومع المصدر مستقبل: {Er wird ein Haus bauen.} سيبني بيتًا. راجع [المبني للمجهول](tag:06-10).
+
+> قاعدة سهلة للكلام: اذكر الوقت واستعمل المضارع، واحتفظ بـ{werden} للوعد والتوقع والتخمين.
+
+quiz: {„Warum kommt Omar nicht?“ – „Er wird wohl noch arbeiten.“} ماذا يعني الجواب؟
+- [ ] سيبدأ عمر عملًا جديدًا.
+- [x] يظن المتكلم أن عمر ما زال يعمل.
+- [ ] يريد عمر أن يعمل أكثر.
+! تعبّر {werden} مع {wohl} هنا عن تخمين حول الحاضر. أما الرغبة فهي {Er will arbeiten}.

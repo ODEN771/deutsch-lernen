@@ -1,0 +1,168 @@
+tag: 11-03
+stufe: B1
+slug_de: woerter-fuer-eine-gute-diskussion
+links: speaking, vocabulary, b1, work
+siehe: 09-10, 06-13, 09-22
+vokabeln:
+- der Vorschlag, ¨-e | suggestion, proposal | اقتراح
+- der Einwand, ¨-e | objection | اعتراض
+- der Kompromiss, -e | compromise | حل وسط
+- die Mehrheit, -en | majority | أغلبية
+- abstimmen, stimmt ab, hat abgestimmt (über + Akk.) | to vote (on) | يصوّت (على)
+- zustimmen, stimmt zu, hat zugestimmt (+ Dat.) | to agree | يوافق
+- ablehnen, lehnt ab, hat abgelehnt | to reject, to decline | يرفض
+- sich einigen, einigt sich, hat sich geeinigt (auf + Akk.) | to agree on something, to reach an agreement | يتفقون (على)
+=== en
+titel: German words for a good discussion, from idea to vote
+seo: German discussion words: propose, object and vote
+meta: Propose, object, compromise, vote: the German words for each step of a discussion, the difference between zustimmen and abstimmen, and phrases for the chair.
+alt: Colleagues raise their hands in a bright room while a woman with a clipboard looks on
+---
+Ten colleagues, one question: new coffee machine or longer lunch break? Every discussion like this follows a path. Somebody makes a proposal, somebody sees a problem, the group looks for a way out, and at the end there is a decision. Learn the words along this path and you always know where you are.
+
+## Four steps and their words
+
+| Step | Noun | Sentence |
+| idea | {der Vorschlag} | {Ich mache einen Vorschlag.} |
+| reason | {das Argument} | {Dafür spricht, dass wir Zeit sparen.} |
+| doubt | {der Einwand} | {Ich habe einen Einwand.} |
+| solution | {der Kompromiss} | {Können wir einen Kompromiss finden?} |
+
+{Dafür spricht} and {dagegen spricht} are a useful pair. They point to the arguments and not to the person: {Dagegen spricht der Preis.}
+
+## One root, four verbs
+{Die Stimme} is the voice, and also the vote. A small prefix changes everything:
+
+- {Das stimmt.} That's right.
+- {Ich stimme dir zu.} I agree with you. (with the dative)
+- {Wir stimmen über den Vorschlag ab.} We are voting on the proposal.
+- {Wer bestimmt das?} Who decides that?
+
+{Zustimmen} is about your opinion. {Abstimmen} is what the whole group does when hands go up. {Bestimmen} means to decide for others, and it does not separate.
+
+## The moment of the vote
+The person leading the meeting asks three short questions:
+
+1. {Wer ist dafür?} Who is in favour?
+2. {Wer ist dagegen?} Who is against?
+3. {Wer enthält sich?} Who abstains?
+
+Then comes the result: {Der Vorschlag ist angenommen} or {Der Vorschlag ist abgelehnt}. If everyone says yes, it is {einstimmig}, unanimous. Sometimes no vote is necessary: {Wir haben uns auf Freitag geeinigt.} We have agreed on Friday. Note {sich einigen auf} with the accusative.
+
+## Keep a discussion fair
+If you lead the round, or simply want to help, these sentences are worth more than another argument:
+
+- {Lassen wir sie bitte ausreden.} Let's let her finish.
+- {Wir kommen vom Thema ab.} We're getting off the subject.
+- {Was meinen die anderen?} What do the others think?
+- {Fassen wir kurz zusammen.} Let's sum up briefly.
+
+> Criticise the idea, not the person. {Der Plan ist mir noch nicht klar} keeps the door open. {Du verstehst das nicht} closes it.
+
+How to begin a sentence with your own view is shown in [giving your opinion](tag:09-10). If a clear "no" surprises you, read about [German directness](tag:06-13).
+
+quiz: Six people are in favour, three are against, one abstains. Which sentence is true?
+- [ ] {Alle stimmen dem Vorschlag zu.}
+- [ ] {Der Vorschlag ist einstimmig angenommen.}
+- [x] {Die Mehrheit ist für den Vorschlag.}
+! Six of ten people are a majority, {die Mehrheit}. {Alle} and {einstimmig} would need every single person.
+=== de
+titel: Wörter für eine gute Diskussion
+seo: Diskutieren auf Deutsch: Wörter und Sätze
+meta: Vorschlag, Einwand, Kompromiss, Abstimmung: Lerne die Wörter für jeden Schritt einer Diskussion und Sätze für eine faire Runde.
+alt: Kolleginnen und Kollegen heben in einem hellen Raum die Hand, eine Frau mit Klemmbrett schaut zu
+---
+Neue Kaffeemaschine oder längere Mittagspause? Zehn Kollegen diskutieren. Fast jede Diskussion hat die gleichen Schritte: Jemand hat eine Idee, jemand hat Zweifel, und am Ende gibt es eine Entscheidung.
+
+## Vier Schritte
+
+| Schritt | Nomen | Beispiel |
+| Idee | der Vorschlag | Ich mache einen Vorschlag. |
+| Grund | das Argument | Dafür spricht, dass wir Zeit sparen. |
+| Zweifel | der Einwand | Ich habe einen Einwand. |
+| Lösung | der Kompromiss | Können wir einen Kompromiss finden? |
+
+Das Gegenteil von „dafür spricht“ ist „dagegen spricht“: Dagegen spricht der Preis.
+
+## Stimmen, zustimmen, abstimmen
+- Das **stimmt**. = Das ist richtig.
+- Ich **stimme** dir **zu**. = Ich habe die gleiche Meinung wie du.
+- Wir **stimmen** über den Vorschlag **ab**. = Jeder sagt Ja oder Nein, und wir zählen.
+- Wer **bestimmt** das? = Wer entscheidet das?
+
+Nach „zustimmen“ steht der Dativ. „Bestimmen“ kann man nicht trennen.
+
+## Die Abstimmung
+1. Wer ist dafür?
+2. Wer ist dagegen?
+3. Wer enthält sich?
+
+Wer sich enthält, sagt weder Ja noch Nein. Danach heißt es: „Der Vorschlag ist angenommen“ oder „Der Vorschlag ist abgelehnt“. Sagen alle Ja, ist das Ergebnis einstimmig.
+
+Oft geht es auch ohne Abstimmung: Wir haben uns auf Freitag geeinigt.
+
+## So bleibt es fair
+- Lassen wir sie bitte ausreden.
+- Wir kommen vom Thema ab.
+- Was meinen die anderen?
+- Fassen wir kurz zusammen.
+
+> Kritisiere die Idee, nicht den Menschen. „Der Plan ist mir noch nicht klar“ ist besser als „Du verstehst das nicht“.
+
+Wie du einen Satz mit deiner Meinung beginnst, steht im Artikel [Meinung sagen](tag:09-10).
+
+quiz: Sechs Personen sind dafür, drei sind dagegen, eine enthält sich. Welcher Satz stimmt?
+- [ ] Alle stimmen dem Vorschlag zu.
+- [ ] Der Vorschlag ist einstimmig angenommen.
+- [x] Die Mehrheit ist für den Vorschlag.
+! Sechs von zehn Personen sind die Mehrheit. „Alle“ und „einstimmig“ passen nur, wenn jede Person Ja sagt.
+=== ar
+titel: مفردات النقاش بالألمانية: من الاقتراح إلى التصويت
+seo: مفردات النقاش بالألمانية: اقتراح واعتراض وتصويت
+meta: اقتراح ثم اعتراض ثم حل وسط ثم تصويت: مفردات ألمانية لكل خطوة في النقاش، والفرق بين zustimmen وabstimmen، وجمل لإدارة حوار منصف.
+alt: زملاء يرفعون أيديهم في غرفة مضيئة وأمامهم امرأة تحمل لوح كتابة
+---
+آلة قهوة جديدة أم استراحة أطول؟ عشرة زملاء حول الطاولة، ولكل منهم رأي. تسير معظم النقاشات في الطريق نفسه: يقترح أحدهم فكرة، ويرى آخر مشكلة، ثم يبحث الجميع عن مخرج. فإذا عرفت كلمات هذا الطريق عرفت دائمًا أين وصل الحديث.
+
+## أربع خطوات وكلماتها
+
+| الخطوة | الاسم | مثال |
+| الفكرة | {der Vorschlag} اقتراح | {Ich mache einen Vorschlag.} |
+| السبب | {das Argument} حجة | {Dafür spricht, dass wir Zeit sparen.} |
+| الشك | {der Einwand} اعتراض | {Ich habe einen Einwand.} |
+| الحل | {der Kompromiss} حل وسط | {Können wir einen Kompromiss finden?} |
+
+احفظ {dafür spricht} مع {dagegen spricht}: «ما يؤيد ذلك هو…» و«ما يعارضه هو…». فهما يوجهان الكلام إلى الحجة لا إلى الشخص: {Dagegen spricht der Preis.} السعر حجة ضد الفكرة.
+
+## جذر واحد وأربعة أفعال
+كلمة {die Stimme} تعني الصوت بمعنييه كما في العربية: صوت المتكلم وصوت الناخب. ومنها أفعال تفرّق بينها السوابق:
+
+- {Das stimmt.} هذا صحيح.
+- {Ich stimme dir zu.} أوافقك الرأي. (مع {Dativ})
+- {Wir stimmen über den Vorschlag ab.} نصوّت على الاقتراح.
+- {Wer bestimmt das?} من يقرر ذلك؟
+
+{zustimmen} رأيك أنت، و{abstimmen} ما تفعله المجموعة حين ترفع الأيدي. أما {bestimmen} فمعناه أن يقرر شخص للآخرين، وهو فعل لا ينفصل.
+
+## لحظة التصويت
+1. {Wer ist dafür?} من مع؟
+2. {Wer ist dagegen?} من ضد؟
+3. {Wer enthält sich?} من يمتنع؟
+
+ثم تأتي النتيجة: {Der Vorschlag ist angenommen} قُبل الاقتراح، أو {abgelehnt} رُفض. وإن قال الجميع نعم فالقرار {einstimmig}، أي بالإجماع. وقد لا تحتاج المجموعة إلى التصويت: {Wir haben uns auf Freitag geeinigt.} اتفقنا على يوم الجمعة.
+
+## كي يبقى الحوار منصفًا
+- {Lassen wir sie bitte ausreden.} لندعها تكمل كلامها.
+- {Wir kommen vom Thema ab.} نحن نبتعد عن الموضوع.
+- {Was meinen die anderen?} ما رأي الآخرين؟
+- {Fassen wir kurz zusammen.} لنلخص بإيجاز.
+
+> انقد الفكرة لا صاحبها. جملة {Der Plan ist mir noch nicht klar}، أي «الخطة غير واضحة لي بعد»، تبقي الباب مفتوحًا. أما {Du verstehst das nicht}، أي «أنت لا تفهم هذا»، فتغلقه.
+
+ولكي تبدأ جملتك برأيك الخاص، اقرأ مقال [التعبير عن الرأي](tag:09-10). وإن فاجأتك كلمة «لا» الصريحة، ففي مقال [الصراحة الألمانية](tag:06-13) تفسير لها.
+
+quiz: ستة أشخاص مع الاقتراح وثلاثة ضده وواحد ممتنع. أي جملة صحيحة؟
+- [ ] {Alle stimmen dem Vorschlag zu.}
+- [ ] {Der Vorschlag ist einstimmig angenommen.}
+- [x] {Die Mehrheit ist für den Vorschlag.}
+! ستة من عشرة أغلبية {die Mehrheit}. أما {alle} و{einstimmig} فتعنيان أن الجميع وافقوا بلا استثناء.

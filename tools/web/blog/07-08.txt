@@ -1,0 +1,166 @@
+tag: 07-08
+stufe: A2
+slug_de: strand-see-und-berge-wortschatz
+links: vocabulary, a2, exercises
+siehe: 05-29, 06-23, 07-29
+vokabeln:
+- der Strand, ¨-e | beach | شاطئ
+- die Welle, -n | wave | موجة
+- der See, -n | lake | بحيرة
+- die See (Singular) | sea | بحر
+- das Ufer, - | shore, bank | ضفة
+- das Tal, ¨-er | valley | وادٍ
+- die Hütte, -n | hut | كوخ
+- die Aussicht, -en | view | إطلالة، منظر
+=== en
+titel: German words for beach, lake and mountains
+seo: German nature words: beach, lake and mountains
+meta: German words for the beach, the lake and the mountains, the difference between der See and die See, and the right preposition for each place.
+alt: Two hikers wave in front of a lake, snowy mountains and a red train on a bridge, beside a Swiss flag
+---
+{Ans Meer oder in die Berge?} In many families this is the big holiday question. The words around it belong to three places, and each place has its own prepositions. Learn them together, and you can say where you are as well as what you see.
+
+## Am Strand
+- {der Sand} is hot at midday.
+- {die Welle, -n}: {Heute sind die Wellen hoch.}
+- {die Muschel, -n}: a shell to take home
+- {die Düne, -n}: a hill of sand
+- {die Ebbe} and {die Flut}: the tide going out and the tide coming in
+
+## Am See
+- {das Ufer, -}: the edge of the lake
+- {das Boot, -e}: {Wir mieten ein Boot.}
+- {der Steg, -e}: a wooden walkway over the water
+- {das Schilf}: reeds
+
+You will see a sign at some lakes: {Baden verboten!} It has nothing to do with a bath at home. {Baden} also means to swim or splash about outdoors.
+
+## In den Bergen
+- {der Gipfel, -}: the top
+- {das Tal, ¨-er}: the valley
+- {die Hütte, -n}: a hut where hikers can often eat, and sometimes sleep
+- {die Seilbahn, -en}: the cable car, good for tired legs
+- {die Aussicht}: {Die Aussicht ist toll!}
+
+## One word, two articles
+{Der See} is a lake. {Die See} is the sea. {Das Meer} also means the sea, and it is the more common word in everyday speech. You find {die See} in names such as {die Nordsee} and {die Ostsee}, so those are seas. {Der Bodensee} is a lake. [North Sea or Baltic Sea?](tag:06-23) compares the two coasts.
+
+## Where are you? Where are you going?
+
+| Place | {Wo?} | {Wohin?} |
+| sea | {am Meer} | {ans Meer} |
+| beach | {am Strand} | {an den Strand} |
+| lake | {am See} | {an den See} |
+| mountains | {in den Bergen} | {in die Berge} |
+
+Water takes {an}, because you are beside it. In the water it changes: {Ich schwimme im See.} And on top of a mountain it is {auf}: {Wir stehen auf dem Gipfel.}
+
+> Take one holiday photo and describe it in four sentences: {Ich bin am See. Das Wasser ist klar. Im Hintergrund sieht man Berge. Am Ufer liegt ein Boot.}
+
+If you prefer forests and quiet paths, continue with [Germany's national parks](tag:05-29).
+
+quiz: Lena writes: {Ich mache Urlaub an der See.} Where is she?
+- [ ] by a lake
+- [x] by the sea
+- [ ] in the mountains
+! {Die See} is the sea, and after {an} for a position it becomes {an der See}. By a lake would be {am See}, because it is {der See}.
+=== de
+titel: Strand, See und Berge: Wörter für den Urlaub
+seo: Wortschatz Natur: Strand, See und Berge
+meta: Welle, Ufer, Gipfel: Lerne Wörter für das Meer, den See und die Berge, den Unterschied zwischen „der See“ und „die See“ und die Präpositionen.
+alt: Zwei Wanderer winken vor einem See, Bergen mit Schnee und einem roten Zug auf einer Brücke, daneben hängt eine Schweizer Fahne
+---
+Ans Meer oder in die Berge? Das ist in vielen Familien eine wichtige Frage. Hier sind die Wörter für beide Antworten.
+
+## Am Strand
+- der Sand
+- die Welle, -n: Heute sind die Wellen hoch.
+- die Muschel, -n
+- die Düne, -n: Das ist ein Berg aus Sand.
+- die Ebbe und die Flut: Bei Ebbe geht das Wasser zurück, bei Flut kommt es wieder.
+
+## Am See
+- das Ufer, -: Am Ufer liegt ein Boot.
+- das Boot, -e: Wir mieten ein Boot.
+- der Steg, -e: Auf dem Steg kann man über das Wasser gehen.
+
+An manchen Seen steht ein Schild: „Baden verboten!“ Dann darfst du dort nicht schwimmen.
+
+## In den Bergen
+- der Gipfel, -: Das ist der höchste Punkt.
+- das Tal, ¨-er: Unten im Tal ist ein Dorf.
+- die Hütte, -n: Dort machen Wanderer eine Pause.
+- die Seilbahn, -en: Sie bringt dich nach oben.
+- die Aussicht: Die Aussicht ist toll!
+
+## Der See oder die See?
+Der See hat Land auf allen Seiten, zum Beispiel der Bodensee. Die See ist das Meer. Du kennst sie aus Namen wie die Nordsee und die Ostsee. Im Alltag sagt man meistens „das Meer“. Mehr liest du im Text über [Nordsee und Ostsee](tag:06-23).
+
+## Wo und wohin?
+
+| Ort | Wo? | Wohin? |
+| das Meer | am Meer | ans Meer |
+| der Strand | am Strand | an den Strand |
+| der See | am See | an den See |
+| die Berge | in den Bergen | in die Berge |
+
+> Nimm ein Foto aus dem Urlaub und beschreib es: Ich bin am See. Das Wasser ist klar. Im Hintergrund sieht man Berge.
+
+Magst du lieber Wälder? Dann lies den Text über [die Nationalparks](tag:05-29).
+
+quiz: Lena schreibt: „Ich mache Urlaub an der See.“ Wo ist sie?
+- [ ] an einem See
+- [x] am Meer
+- [ ] in den Bergen
+! „Die See“ ist das Meer. Bei „der See“ heißt es: am See.
+=== ar
+titel: كلمات الطبيعة بالألمانية: الشاطئ والبحيرة والجبال
+seo: كلمات الطبيعة بالألمانية: البحر والبحيرة والجبل
+meta: مفردات البحر والبحيرة والجبال بالألمانية مع أدوات التعريف، والفرق بين der See وdie See، وحرف الجر المناسب لكل مكان مع اختبار قصير.
+alt: متنزهان يلوّحان أمام بحيرة وجبال ثلجية وقطار أحمر على جسر وإلى جانبهما علم سويسرا
+---
+{Ans Meer oder in die Berge?} إلى البحر أم إلى الجبال؟ سؤال تعرفه عائلات كثيرة قبل كل صيف. وتستطيع كلمة ألمانية واحدة أن ترسلك إلى المكان الخطأ إذا أخطأت أداة تعريفها، وسنصل إليها بعد قليل.
+
+## على الشاطئ
+- {der Sand} الرمل
+- {die Welle, -n} الموجة: {Heute sind die Wellen hoch.} الأمواج عالية اليوم.
+- {die Muschel, -n} الصدفة
+- {die Düne, -n} الكثيب الرملي
+- {die Ebbe} الجزر و{die Flut} المد
+
+## عند البحيرة
+- {das Ufer, -} الضفة
+- {das Boot, -e} القارب: {Wir mieten ein Boot.} نستأجر قاربًا.
+- {der Steg, -e} ممشى خشبي فوق الماء
+
+وقد ترى لافتة تقول {Baden verboten!} أي: السباحة ممنوعة. فالفعل {baden} يعني الاستحمام، ويعني أيضًا النزول إلى الماء في الهواء الطلق.
+
+## في الجبال
+- {der Gipfel, -} القمة
+- {das Tal, ¨-er} الوادي
+- {die Hütte, -n} كوخ يستريح فيه المتنزهون
+- {die Seilbahn, -en} التلفريك
+- {die Aussicht} الإطلالة: {Die Aussicht ist toll!} المنظر رائع!
+
+## der See أم die See؟
+هذه هي الكلمة الموعودة. {Der See} بالمذكر بحيرة، و{die See} بالمؤنث بحر. وتجد المؤنثة في أسماء مثل {die Nordsee} بحر الشمال و{die Ostsee} بحر البلطيق، أما {der Bodensee} فبحيرة. وفي الكلام اليومي يقول الناس غالبًا {das Meer} للبحر. ولمقارنة الساحلين اقرأ [بحر الشمال أم بحر البلطيق؟](tag:06-23)
+
+## أين أنت؟ وإلى أين تذهب؟
+
+| المكان | {Wo?} أين؟ | {Wohin?} إلى أين؟ |
+| البحر | {am Meer} | {ans Meer} |
+| الشاطئ | {am Strand} | {an den Strand} |
+| البحيرة | {am See} | {an den See} |
+| الجبال | {in den Bergen} | {in die Berge} |
+
+مع الماء نستعمل {an} لأنك تقف بجانبه. فإذا نزلت فيه قلت: {Ich schwimme im See.} أسبح في البحيرة. وعلى القمة نقول {auf}: {Wir stehen auf dem Gipfel.}
+
+> اختر صورة من رحلة وصفها بجمل قصيرة: {Ich bin am See. Das Wasser ist klar. Im Hintergrund sieht man Berge.}
+
+وإذا كنت تفضّل الغابات فاقرأ عن [الحدائق الوطنية في ألمانيا](tag:05-29).
+
+quiz: تكتب {Lena}: {Ich mache Urlaub an der See.} أين هي؟
+- [ ] عند بحيرة
+- [x] على البحر
+- [ ] في الجبال
+! {Die See} هي البحر، وتصبح بعد {an} للدلالة على المكان {an der See}. أما «عند البحيرة» فهي {am See} لأن الكلمة {der See}.

@@ -1,0 +1,143 @@
+tag: 01-23
+stufe: A2
+slug_de: akkusativ-oder-dativ
+links: grammar, a2, exercises
+siehe: 01-05, 01-28, 01-11
+vokabeln:
+- der Akkusativ, -e | accusative | حالة المفعول به المباشر
+- der Dativ, -e | dative | حالة المفعول به غير المباشر
+- das Geschenk, -e | present, gift | هدية
+- der Gastgeber, - | host | المضيف
+- schenken, schenkt, hat geschenkt | to give as a present | يُهدي
+- helfen, hilft, hat geholfen (+ Dativ) | to help | يساعد
+- mitbringen, bringt mit, hat mitgebracht | to bring along | يُحضر معه
+=== en
+titel: Akkusativ or Dativ? The difference made clear
+seo: Akkusativ or Dativ: the difference with examples
+meta: Who gives what to whom? One small scene makes the German accusative and dative clear, with a table of articles and the prepositions to know.
+alt: A man arrives at a party with flowers and chocolates, and a woman opens the door
+---
+Picture a door on a Saturday evening. A guest arrives at a party and hands his host a bunch of flowers. In German this scene has three roles, and each role has its own case.
+
+{Der Gast gibt dem Gastgeber einen Blumenstrauß.} The guest gives the host a bunch of flowers.
+
+## Three roles in one sentence
+- **Who does it?** {Der Gast}. This is the nominative, the subject.
+- **What is given?** {Einen Blumenstrauß}. This is the accusative. The thing changes hands.
+- **Who receives it?** {Dem Gastgeber}. This is the dative. The person is on the receiving end.
+
+So ask {wen oder was?} for the accusative and {wem?} for the dative. English mostly shows this with word order or "to". German shows it in the article.
+
+## The table to learn by heart
+
+| Gender | Accusative | Dative |
+| masculine | {den / einen} | {dem / einem} |
+| feminine | {die / eine} | {der / einer} |
+| neuter | {das / ein} | {dem / einem} |
+| plural | {die / –} | {den / –} (+ n) |
+
+Two shortcuts save time. In the accusative only the masculine changes. In the dative everything changes, and the plural noun usually adds an -n: {mit den Kindern}.
+
+## When the verb or preposition decides
+Most verbs with one object take the accusative: {Ich kaufe einen Kuchen. Ich sehe den Gastgeber.} A small group takes the dative, although English shows no difference: {Ich helfe dem Gastgeber. Ich danke der Nachbarin.} Learn these verbs with {mir} or {dir}: {Hilfst du mir?}
+
+Prepositions can decide too:
+
+- Always accusative: {durch, für, gegen, ohne, um}. {Das Buch ist für den Gastgeber.}
+- Always dative: {aus, bei, mit, nach, seit, von, zu}. {Ich komme mit dem Bus.}
+- Either one: {in, an, auf} and six more. Movement to a place takes the accusative, {Ich gehe in die Küche}; a position takes the dative, {Ich bin in der Küche}.
+
+> When a sentence confuses you, find the verb first. Then ask what it needs. The case follows from the verb or the preposition, never from the noun alone.
+
+## A quick test on yourself
+Describe the last present you gave. Start with {Ich habe … geschenkt} and fill in the person and the thing: {Ich habe meiner Schwester einen Schal geschenkt.} If the gender of the thing is your weak point, these [ways to remember der, die and das](tag:01-28) come first. More forms wait on our [German grammar page](page:grammar).
+
+quiz: Complete the sentence: {Ich schenke ___ Freundin einen Schal.}
+- [ ] {meine}
+- [x] {meiner}
+- [ ] {meinen}
+! The friend receives the scarf, so she is in the dative: {meiner Freundin}. {Einen Schal} is the thing and stays in the accusative.
+=== de
+titel: Akkusativ oder Dativ? So siehst du den Unterschied
+seo: Akkusativ oder Dativ? Regeln, Tabelle, Beispiele
+meta: Wer gibt wem was? Mit einer kleinen Szene, einer Tabelle und den wichtigsten Präpositionen verstehst du den Akkusativ und den Dativ.
+alt: Ein Mann kommt mit Blumen und Pralinen zu einer Party, eine Frau öffnet die Tür
+---
+Ein Gast kommt zu einer Party. Er hat ein Geschenk dabei: Der Gast gibt dem Gastgeber einen Blumenstrauß. In diesem Satz findest du drei Fälle.
+
+## Wer, was und wem?
+- **Wer** gibt etwas? Der Gast. Das ist der Nominativ.
+- **Was** gibt er? Einen Blumenstrauß. Das ist der Akkusativ.
+- **Wem** gibt er es? Dem Gastgeber. Das ist der Dativ.
+
+Der Dativ ist oft die Person, die etwas bekommt.
+
+## Die Artikel
+
+| | Akkusativ | Dativ |
+| maskulin | den / einen | dem / einem |
+| feminin | die / eine | der / einer |
+| neutral | das / ein | dem / einem |
+| Plural | die / – | den / – (+ n) |
+
+Im Akkusativ ändert sich nur der maskuline Artikel. Im Dativ ändern sich alle Artikel.
+
+## Verben und Präpositionen
+Viele Verben haben den Akkusativ: Ich kaufe einen Kuchen. Einige Verben haben den Dativ: Ich helfe dem Gastgeber. Ich danke der Nachbarin.
+
+- Immer Akkusativ: durch, für, gegen, ohne, um. Das Buch ist für den Gastgeber.
+- Immer Dativ: aus, bei, mit, nach, seit, von, zu. Ich komme mit dem Bus.
+- Beides ist möglich, zum Beispiel bei in, an und auf. Wohin? Ich gehe in die Küche. Wo? Ich bin in der Küche.
+
+> Such zuerst das Verb. Dann frag: Wen oder was? Wem?
+
+## Jetzt du
+Was hast du zuletzt verschenkt? Schreib einen Satz: Ich habe meiner Schwester einen Schal geschenkt. Ist der Artikel noch schwer? Dann lies die [Tipps zu der, die und das](tag:01-28). Mehr Regeln stehen auf der Seite [Grammatik](page:grammar).
+
+quiz: Ergänze: Ich schenke ___ Freundin einen Schal.
+- [ ] meine
+- [x] meiner
+- [ ] meinen
+! Die Freundin bekommt den Schal. Deshalb steht sie im Dativ: meiner Freundin.
+=== ar
+titel: Akkusativ أم Dativ؟ الفرق بمثال واضح
+seo: الفرق بين Akkusativ و Dativ بالألمانية مع أمثلة
+meta: من يعطي ماذا ولمن؟ مشهد صغير يوضح لك الفرق بين Akkusativ و Dativ، مع جدول أدوات التعريف وأهم حروف الجر والأفعال التي تحدد الحالة.
+alt: رجل يصل إلى حفلة ومعه زهور وشوكولاتة، وامرأة تفتح له الباب
+---
+تخيل ضيفًا يصل إلى حفلة ويقدم لصاحب البيت باقة زهور: {Der Gast gibt dem Gastgeber einen Blumenstrauß.} في هذه الجملة ثلاثة أدوار، ولكل دور حالته.
+
+## من؟ ماذا؟ لمن؟
+- {Der Gast} هو من يعطي، أي الفاعل، وحالته {Nominativ}.
+- {einen Blumenstrauß} هو الشيء المُعطى، وحالته {Akkusativ}. اسأل عنه: {wen oder was?}
+- {dem Gastgeber} هو من يستلم، وحالته {Dativ}. اسأل عنه: {wem?}
+
+في العربية نقول «أعطى الضيفُ المضيفَ باقةَ زهور»، فيكون المفعولان كلاهما منصوبين. أما الألمانية ففصلت بينهما: الشيء في {Akkusativ} والشخص المستلم في {Dativ}. وتظهر العلامة غالبًا على الأداة، لا على آخر الاسم كما في الإعراب العربي.
+
+## جدول الأدوات
+
+| الجنس | {Akkusativ} | {Dativ} |
+| المذكر | {den / einen} | {dem / einem} |
+| المؤنث | {die / eine} | {der / einer} |
+| المحايد | {das / ein} | {dem / einem} |
+| الجمع | {die / –} | {den / –} (+ n) |
+
+في {Akkusativ} لا يتغير إلا المذكر. وفي {Dativ} تتغير الأدوات كلها، ويأخذ الاسم الجمع عادة حرف n: {mit den Kindern}.
+
+## عندما يقرر الفعل أو حرف الجر
+معظم الأفعال ذات المفعول الواحد تأخذ {Akkusativ}: {Ich kaufe einen Kuchen.} وهناك أفعال قليلة تأخذ {Dativ}، مثل {helfen} و{danken}: {Ich helfe dem Gastgeber.} احفظها مع الضمير: {Hilfst du mir?}
+
+- مع {Akkusativ} دائمًا: {durch, für, gegen, ohne, um}، مثل {Das Buch ist für den Gastgeber.}
+- مع {Dativ} دائمًا: {aus, bei, mit, nach, seit, von, zu}، مثل {Ich komme mit dem Bus.}
+- مع الحالتين: {in, an, auf} وستة أحرف أخرى. الاتجاه يأخذ {Akkusativ}: {Ich gehe in die Küche}، والمكان الثابت يأخذ {Dativ}: {Ich bin in der Küche}.
+
+> ابحث عن الفعل أولًا، ثم اسأل عما يحتاج إليه. بهذا تصل إلى الحالة الصحيحة أسرع.
+
+## جرّب بنفسك
+صف آخر هدية قدمتها: {Ich habe meiner Schwester einen Schal geschenkt.} وإن كان جنس الاسم هو ما يربكك، فابدأ بهذه [الطرق لحفظ أدوات التعريف](tag:01-28)، ثم انتقل إلى صفحة [قواعد الألمانية](page:grammar).
+
+quiz: أكمل الجملة: {Ich schenke ___ Freundin einen Schal.}
+- [ ] {meine}
+- [x] {meiner}
+- [ ] {meinen}
+! الصديقة هي التي تستلم الوشاح، فتأتي في {Dativ}: {meiner Freundin}. أما {einen Schal} فهو الشيء المُهدى.

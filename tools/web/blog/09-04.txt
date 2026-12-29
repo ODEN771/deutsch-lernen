@@ -1,0 +1,174 @@
+tag: 09-04
+stufe: B1
+slug_de: vorstellungsgespraech-auf-deutsch
+links: work, speaking, b1
+siehe: 03-25, 06-08, 05-24
+vokabeln:
+- das Vorstellungsgespräch, -e | job interview | مقابلة عمل
+- die Stelle, -n | position, job | وظيفة
+- die Stärke, -n | strength | نقطة قوة
+- die Schwäche, -n | weakness | نقطة ضعف
+- die Erfahrung, -en | experience | خبرة
+- sich vorstellen, stellt sich vor, hat sich vorgestellt | to introduce oneself | يقدّم نفسه
+- die Aufgabe, -n | task | مهمة
+- die Zusage, -n | acceptance, job offer | قبول
+=== en
+titel: A job interview in German: questions and answers
+seo: Job interview in German: questions and answers
+meta: Prepare for a German job interview: how to introduce yourself, answer common questions, ask your own, and which questions you need not answer.
+alt: A man hands a folder to a woman across an office desk, and both are smiling
+---
+{Erzählen Sie doch mal etwas über sich.} Very often the interview begins with this request, and it is the part you can prepare best. The company has already read your papers. Now it wants to hear how you talk about your work.
+
+## Two minutes about you
+Do not start with your childhood. Three steps are enough: now, before, why here.
+
+1. {Ich arbeite zurzeit als Köchin in einem Hotel.}
+2. {Davor habe ich drei Jahre in einer Bäckerei gearbeitet.}
+3. {Jetzt suche ich eine Stelle, in der ich mehr Verantwortung habe.}
+
+Say it aloud at home until it takes one to two minutes. Learn the steps, not every word, or it will sound like a poem.
+
+## Questions you can expect
+
+| Question | A good beginning |
+| {Warum möchten Sie bei uns arbeiten?} | {Mir gefällt, dass …} |
+| {Was sind Ihre Stärken?} | {Ich arbeite sehr genau. Zum Beispiel …} |
+| {Wo sehen Sie Ihre Schwächen?} | {Ich bin manchmal zu … Deshalb …} |
+| {Wann können Sie anfangen?} | {Ab dem ersten Oktober.} |
+
+A strength needs an example. A weakness needs a second sentence that says what you do about it: {Am Telefon bin ich noch unsicher. Deshalb übe ich jede Woche.}
+
+If you miss a question, that is no disaster: {Könnten Sie die Frage bitte wiederholen?} or {Meinen Sie meine Arbeit im Hotel?}
+
+## Now you ask
+Near the end you will probably hear {Haben Sie noch Fragen an uns?} Have two ready:
+
+- {Wie sieht ein typischer Arbeitstag aus?}
+- {Wer arbeitet mich ein?} Who will train me?
+- {Bis wann bekomme ich eine Rückmeldung?} By when will I hear from you?
+
+## Questions that go too far
+An employer may ask about things that matter for the job. As a rule, private matters are off limits (as of 2026):
+
+- pregnancy, wish for children or family planning
+- religion; religious employers may ask for a certain faith if the particular job really requires it
+- as a rule also a disability or trade union membership
+
+Allowed, for example, is {Sind Sie bereit, Dienstreisen zu machen?} If a question surprises you, you can stay friendly and ask back: {Ist das für die Stelle wichtig?} The federal anti-discrimination agency, {Antidiskriminierungsstelle des Bundes}, offers advice. This section is general information, not legal advice.
+
+> Use {Sie} from the first word to the last, unless the company offers you {du}.
+
+The papers that come before the interview are explained in [applying for a job](tag:03-25). If it goes well, read about [your first day](tag:06-08).
+
+quiz: The interviewer asks: {Haben Sie noch Fragen an uns?} What is the best reply?
+- [ ] {Ja, ich habe drei Jahre Erfahrung.}
+- [x] {Ja. Wie groß ist das Team?}
+- [ ] {Ja, ab dem ersten Oktober.}
+! You are invited to ask something. The other two sentences answer different questions, about your experience and your starting date.
+=== de
+titel: Das Vorstellungsgespräch: Fragen und Antworten
+seo: Vorstellungsgespräch auf Deutsch: Fragen und Sätze
+meta: So bereitest du dich auf ein Vorstellungsgespräch vor: Selbstvorstellung, typische Fragen, eigene Fragen und Themen, die privat bleiben dürfen.
+alt: Ein Mann gibt einer Frau am Schreibtisch eine Mappe, beide lächeln
+---
+„Erzählen Sie doch mal etwas über sich.“ So beginnt ein Vorstellungsgespräch oft. Auf diesen Teil kannst du dich sehr gut vorbereiten.
+
+## Zwei Minuten über dich
+Drei Schritte reichen: jetzt, früher, Zukunft.
+
+1. Ich arbeite zurzeit als Köchin in einem Hotel.
+2. Davor habe ich drei Jahre in einer Bäckerei gearbeitet.
+3. Jetzt suche ich eine Stelle, in der ich mehr Verantwortung habe.
+
+Übe diesen Teil zu Hause laut. Lern aber nicht jedes Wort auswendig, sonst klingt es wie ein Gedicht.
+
+## Typische Fragen
+
+| Frage | So kannst du anfangen |
+| Warum möchten Sie bei uns arbeiten? | Mir gefällt, dass … |
+| Was sind Ihre Stärken? | Ich arbeite sehr genau. Zum Beispiel … |
+| Wo sehen Sie Ihre Schwächen? | Ich bin manchmal zu … Deshalb … |
+| Wann können Sie anfangen? | Ab dem ersten Oktober. |
+
+Nenne zu jeder Stärke ein Beispiel. Bei einer Schwäche sagst du auch, was du dagegen tust: „Am Telefon bin ich noch unsicher. Deshalb übe ich jede Woche.“
+
+Du hast etwas nicht verstanden? Frag: „Könnten Sie die Frage bitte wiederholen?“
+
+## Deine eigenen Fragen
+Am Ende hörst du oft: „Haben Sie noch Fragen an uns?“ Bereite zwei Fragen vor:
+
+- Wie sieht ein typischer Arbeitstag aus?
+- Wer arbeitet mich ein?
+- Bis wann bekomme ich eine Rückmeldung?
+
+## Fragen, die zu privat sind
+Der Arbeitgeber darf nach Dingen fragen, die für die Arbeit wichtig sind. Private Themen sind normalerweise nicht erlaubt (Stand 2026):
+
+- Schwangerschaft, Kinderwunsch und Familienplanung
+- Religion; ein religiöser Arbeitgeber darf eine bestimmte Religion nur verlangen, wenn sie für die Stelle wirklich nötig ist
+- in der Regel auch eine Behinderung oder die Mitgliedschaft in einer Gewerkschaft
+
+Erlaubt ist zum Beispiel: „Sind Sie bereit, Dienstreisen zu machen?“ Bei einer seltsamen Frage kannst du freundlich zurückfragen: „Ist das für die Stelle wichtig?“ Beratung bekommst du bei der Antidiskriminierungsstelle des Bundes. Dieser Text ist keine Rechtsberatung.
+
+> Bleib beim „Sie“, bis die Firma dir das „Du“ anbietet.
+
+Vor dem Gespräch kommen die [Bewerbungsunterlagen](tag:03-25). Wenn es klappt, hilft dir der Text über den [ersten Arbeitstag](tag:06-08).
+
+quiz: Die Chefin fragt: „Haben Sie noch Fragen an uns?“ Was passt am besten?
+- [ ] Ja, ich habe drei Jahre Erfahrung.
+- [x] Ja. Wie groß ist das Team?
+- [ ] Ja, ab dem ersten Oktober.
+! Jetzt darfst du etwas fragen. Die anderen Sätze sind Antworten auf Fragen nach deiner Erfahrung und nach dem Termin.
+=== ar
+titel: مقابلة العمل بالألمانية: أسئلة وأجوبة جاهزة
+seo: مقابلة العمل بالألمانية: أسئلة وأجوبة وجمل مفيدة
+meta: استعد لمقابلة عمل بالألمانية: كيف تقدّم نفسك في دقيقتين، وما الأسئلة المتوقعة، وماذا تسأل أنت، وما الأسئلة الشخصية التي لا يحق طرحها عادة.
+alt: رجل يسلّم ملفًا إلى امرأة عبر مكتب وكلاهما يبتسم
+---
+{Erzählen Sie doch mal etwas über sich.} أي: حدّثنا قليلًا عن نفسك. كثيرًا ما تبدأ المقابلة بهذا الطلب، وهو الجزء الذي تستطيع أن تحضّره أفضل من غيره.
+
+## دقيقتان عنك
+لا تبدأ بمكان ولادتك وطفولتك. تكفي ثلاث خطوات: الآن، ثم من قبل، ثم لماذا هنا.
+
+1. {Ich arbeite zurzeit als Köchin in einem Hotel.} أعمل حاليًا طاهية في فندق.
+2. {Davor habe ich drei Jahre in einer Bäckerei gearbeitet.} وقبل ذلك عملت ثلاث سنوات في مخبز.
+3. {Jetzt suche ich eine Stelle, in der ich mehr Verantwortung habe.} وأبحث الآن عن وظيفة أتحمل فيها مسؤولية أكبر.
+
+تدرّب عليها بصوت مسموع، واحفظ الخطوات لا الكلمات، كي لا تبدو كمن يلقي قصيدة.
+
+## أسئلة متوقعة
+
+| السؤال | بداية جيدة للجواب |
+| {Warum möchten Sie bei uns arbeiten?} لماذا تريد العمل عندنا؟ | {Mir gefällt, dass …} |
+| {Was sind Ihre Stärken?} ما نقاط قوتك؟ | {Ich arbeite sehr genau. Zum Beispiel …} |
+| {Wo sehen Sie Ihre Schwächen?} ما نقاط ضعفك؟ | {Ich bin manchmal zu … Deshalb …} |
+| {Wann können Sie anfangen?} متى يمكنك أن تبدأ؟ | {Ab dem ersten Oktober.} |
+
+ادعم كل نقطة قوة بمثال، وأتبع نقطة الضعف بما تفعله لتحسينها: {Am Telefon bin ich noch unsicher. Deshalb übe ich jede Woche.} وإن لم تفهم السؤال فقل: {Könnten Sie die Frage bitte wiederholen?}
+
+## دورك في السؤال
+في النهاية تسمع غالبًا: {Haben Sie noch Fragen an uns?} حضّر سؤالين على الأقل:
+
+- {Wie sieht ein typischer Arbeitstag aus?} كيف يبدو يوم العمل المعتاد؟
+- {Wer arbeitet mich ein?} من سيدرّبني في البداية؟
+- {Bis wann bekomme ich eine Rückmeldung?} متى يصلني ردكم؟
+
+## أسئلة تتجاوز الحد
+يحق لصاحب العمل أن يسأل عما يهم الوظيفة. أما الأمور الشخصية فلا يُسمح بالسؤال عنها عادة (حتى عام 2026):
+
+- الحمل والرغبة في الأطفال وتنظيم الأسرة
+- الدين، ولا يجوز لصاحب عمل ديني أن يشترط دينًا معينًا إلا إذا كانت الوظيفة نفسها تتطلبه فعلًا
+- الإعاقة والعضوية في نقابة، كقاعدة عامة
+
+ومن الأسئلة المسموح بها: {Sind Sie bereit, Dienstreisen zu machen?} أي: هل أنت مستعد للسفر من أجل العمل؟ وإذا فاجأك سؤال شخصي فاسأل بلطف: {Ist das für die Stelle wichtig?} أي: هل هذا مهم للوظيفة؟ وتقدّم الهيئة الاتحادية لمكافحة التمييز {Antidiskriminierungsstelle des Bundes} المشورة. هذه معلومات عامة وليست استشارة قانونية.
+
+> استعمل {Sie} من أول كلمة إلى آخرها، إلا إذا عرضت عليك الشركة صيغة {du}.
+
+اقرأ قبل المقابلة عن [وثائق التقديم](tag:03-25)، وبعد القبول عن [اليوم الأول في العمل](tag:06-08).
+
+quiz: تسألك المديرة: {Haben Sie noch Fragen an uns?} ما الرد الأنسب؟
+- [ ] {Ja, ich habe drei Jahre Erfahrung.}
+- [x] {Ja. Wie groß ist das Team?}
+- [ ] {Ja, ab dem ersten Oktober.}
+! هنا يُطلب منك أن تسأل. أما الجملتان الأخريان فجوابان عن الخبرة وعن موعد البدء.

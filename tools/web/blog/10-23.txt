@@ -1,0 +1,164 @@
+tag: 10-23
+stufe: B1
+slug_de: adjektivendungen-nach-der-die-das
+links: grammar, b1, exercises
+siehe: 03-17, 09-09, 06-28
+vokabeln:
+- die Tür, -en | door | باب
+- die Zielscheibe, -n | target | لوحة تصويب
+- der Pfeil, -e | arrow | سهم
+- treffen, trifft, hat getroffen | to hit; to meet | يصيب؛ يلتقي
+- bestimmt | definite; certain | معرَّف؛ محدد
+- sich verändern, verändert sich, hat sich verändert | to change | يتغيّر
+- welcher, welche, welches | which | أيّ، أيّة
+=== en
+titel: Adjective endings after der, die, das
+seo: Adjective endings after der, die, das: full table
+meta: Only two endings exist after der, die, das: -e in five places, -en everywhere else. The full table with all cases, dieser and jeder, and tricky adjectives.
+alt: A blue, a red and a green door with a target in front of them and three arrows in its centre
+---
+Two endings, sixteen places. After {der, die, das} an adjective can only end in {-e} or {-en}, so you never have to choose between five forms. You only need to know where the {-e} lives.
+
+## The five places with -e
+
+| | masculine | feminine | neuter | plural |
+| nominative | {der rot**e** Pfeil} | {die blau**e** Tür} | {das alt**e** Haus} | {die grün**en** Türen} |
+| accusative | {den rot**en** Pfeil} | {die blau**e** Tür} | {das alt**e** Haus} | {die grün**en** Türen} |
+| dative | {dem rot**en** Pfeil} | {der blau**en** Tür} | {dem alt**en** Haus} | {den grün**en** Türen} |
+| genitive | {des rot**en** Pfeils} | {der blau**en** Tür} | {des alt**en** Hauses} | {der grün**en** Türen} |
+
+Read the table as a shape. Three singular forms in the nominative have {-e}, and so do feminine and neuter in the accusative. All the rest is {-en}.
+
+A shortcut: if the article still looks like the dictionary form ({der} masculine, {die} feminine, {das}), the ending is {-e}. As soon as the article changes, or the noun is plural, it is {-en}.
+
+## Two questions before you speak
+1. Is it plural? Then {-en}.
+2. Has the article changed from {der}, {die} or {das}? Then {-en}. If not, {-e}.
+
+Try it: {Karim steht vor ___ blau___ Tür.} The verb {stehen} asks {wo?}, so the case is dative. {Die Tür} becomes {der Tür}. The article has changed: {vor der blauen Tür}.
+
+Be careful, because this {der} is the feminine dative and not the masculine nominative. The noun tells you which one it is.
+
+## Words that behave like der
+The same endings follow {dieser, jeder, jener} and {welcher}, and in the plural {alle} and {beide}:
+
+- {Welche rote Tür meinst du?}
+- {Jedes alte Haus hat eine Geschichte.}
+- {Alle grünen Türen sind offen.}
+
+Several adjectives in a row all take the same ending: {der kleine rote Pfeil}, {mit dem kleinen roten Pfeil}.
+
+## Adjectives that change their body
+A few lose a letter when they take an ending:
+
+- {dunkel}: {die dunkle Tür}
+- {teuer}: {das teure Haus}
+- {hoch}: {der hohe Turm}
+
+{Hoch} is only used without an ending: {Der Turm ist hoch.}
+
+> Colours that end in {-a} stay as they are: {die lila Tür, mit der rosa Farbe}.
+
+If you are at the very beginning, take [the calm introduction](tag:03-17) first. When there is no article at all, the adjective has more work to do, as you can see in [frisches Brot, heißer Kaffee](tag:09-09).
+
+quiz: Complete the sentence: {Er wohnt hinter der ___ Tür.}
+- [ ] {grüne}
+- [x] {grünen}
+- [ ] {grüner}
+! {Wohnen} answers {wo?}, so {hinter} takes the dative. {Die Tür} has become {der Tür}, and after a changed article the ending is {-en}.
+=== de
+titel: Adjektivendungen nach der, die, das: die ganze Tabelle
+seo: Adjektivendungen nach der, die, das: Tabelle
+meta: Nach der, die, das gibt es nur -e und -en. Mit der ganzen Tabelle, zwei einfachen Fragen und Beispielen mit dieser, jeder und welcher übst du sicher.
+alt: Eine blaue, eine rote und eine grüne Tür, davor steht eine Zielscheibe mit drei Pfeilen
+---
+Nach der, die, das hat ein Adjektiv nur zwei mögliche Endungen: -e oder -en. Du musst nur wissen, wo das -e steht.
+
+## Fünfmal -e, sonst -en
+
+| | maskulin | feminin | neutral | Plural |
+| Nominativ | der rot**e** Pfeil | die blau**e** Tür | das alt**e** Haus | die grün**en** Türen |
+| Akkusativ | den rot**en** Pfeil | die blau**e** Tür | das alt**e** Haus | die grün**en** Türen |
+| Dativ | dem rot**en** Pfeil | der blau**en** Tür | dem alt**en** Haus | den grün**en** Türen |
+| Genitiv | des rot**en** Pfeils | der blau**en** Tür | des alt**en** Hauses | der grün**en** Türen |
+
+## Zwei Fragen helfen dir
+1. Steht das Nomen im Plural? Dann ist die Endung -en.
+2. Hat sich der Artikel verändert? Dann ist die Endung auch -en. Sonst ist sie -e.
+
+Ein Beispiel: Karim steht vor der blauen Tür. Man fragt „wo?“, deshalb steht hier der Dativ. Aus „die Tür“ wird „der Tür“. Der Artikel ist anders, also heißt es „blauen“.
+
+Pass auf: Dieses „der“ ist nicht maskulin. Es ist der Dativ von „die“.
+
+## Auch nach dieser, jeder, welcher
+Nach diesen Wörtern sind die Endungen gleich:
+
+- Welche rote Tür meinst du?
+- Jedes alte Haus hat eine Geschichte.
+- Alle grünen Türen sind offen.
+
+Stehen zwei Adjektive vor dem Nomen, bekommen beide die gleiche Endung: der kleine rote Pfeil, mit dem kleinen roten Pfeil.
+
+## Besondere Adjektive
+- dunkel: die dunkle Tür
+- teuer: das teure Haus
+- hoch: der hohe Turm
+
+> Lila und rosa bleiben gleich: die lila Tür.
+
+Ist das noch zu schwer? Dann beginne mit dem [ruhigen Anfang](tag:03-17). Wie es ohne Artikel geht, liest du unter [frisches Brot, heißer Kaffee](tag:09-09).
+
+quiz: Ergänze: Er wohnt hinter der ___ Tür.
+- [ ] grüne
+- [x] grünen
+- [ ] grüner
+! Man fragt „wo?“, deshalb steht nach „hinter“ der Dativ. Aus „die Tür“ wird „der Tür“, und die Endung ist -en.
+=== ar
+titel: نهايات الصفات بعد der وdie وdas: الجدول الكامل
+seo: نهايات الصفات بعد der وdie وdas: جدول كامل وشرح
+meta: نهايتان فقط بعد أداة التعريف الألمانية: ‎-e في خمسة مواضع و‎-en في الباقي. جدول بكل الحالات وسؤالان يحسمان الاختيار، مع dieser وjeder.
+alt: باب أزرق وباب أحمر وباب أخضر وأمامها لوحة تصويب في وسطها ثلاثة أسهم
+---
+في العربية تتبع الصفة موصوفها في التعريف والجنس والعدد والإعراب: «البابُ الأزرقُ»، «أمامَ البابِ الأزرقِ». والألمانية أرحم هنا مما تظن: بعد {der, die, das} ليس أمام الصفة إلا نهايتان، {-e} أو {-en}.
+
+## خمسة مواضع للنهاية -e
+
+| الحالة | مذكر | مؤنث | محايد |
+| {Nominativ} | {der rot**e** Pfeil} | {die blau**e** Tür} | {das alt**e** Haus} |
+| {Akkusativ} | {den rot**en** Pfeil} | {die blau**e** Tür} | {das alt**e** Haus} |
+| {Dativ} | {dem rot**en** Pfeil} | {der blau**en** Tür} | {dem alt**en** Haus} |
+| {Genitiv} | {des rot**en** Pfeils} | {der blau**en** Tür} | {des alt**en** Hauses} |
+
+أما الجمع فنهايته {-en} في الحالات الأربع كلها: {die grünen Türen, den grünen Türen, der grünen Türen}.
+
+## سؤالان يكفيان
+1. هل الاسم جمع؟ إذن {-en}.
+2. هل تغيّرت الأداة عن شكلها في القاموس؟ إذن {-en}. وإن لم تتغير فالنهاية {-e}.
+
+لنجرّب: {Karim steht vor der blauen Tür.} يقف كريم أمام الباب الأزرق. السؤال هنا {wo?} «أين؟»، فالحالة {Dativ}. صارت {die Tür} في هذه الحالة {der Tür}، أي تغيّرت الأداة، فالنهاية {-en}.
+
+لا تخدعك {der} هنا، فهي ليست للمذكر بل صيغة المؤنث في {Dativ}. وكلمة {die Tür} مؤنثة في الألمانية، مع أن «الباب» مذكر عندنا.
+
+## كلمات تعامَل معاملة der
+النهايات نفسها تأتي بعد {dieser, jeder, welcher}، وبعد {alle} و{beide} في الجمع:
+
+- {Welche rote Tür meinst du?} أي باب أحمر تقصد؟
+- {Jedes alte Haus hat eine Geschichte.} لكل بيت قديم حكاية.
+- {Alle grünen Türen sind offen.} كل الأبواب الخضراء مفتوحة.
+
+وإذا تتابعت الصفات أخذت النهاية نفسها: {der kleine rote Pfeil} ثم {mit dem kleinen roten Pfeil}.
+
+## صفات يتغير شكلها
+- {dunkel}: {die dunkle Tür} الباب الداكن
+- {teuer}: {das teure Haus} البيت الغالي
+- {hoch}: {der hohe Turm} البرج العالي
+
+> الألوان المنتهية بحرف {-a} لا تتغير: {die lila Tür}.
+
+إن كانت هذه بدايتك مع الموضوع فاقرأ أولًا [المقدمة الهادئة](tag:03-17). وإن غابت الأداة تمامًا حملت الصفة عبئًا أكبر، كما في مقال [الصفات من دون أداة](tag:09-09).
+
+quiz: أكمل الجملة: {Er wohnt hinter der ___ Tür.}
+- [ ] {grüne}
+- [x] {grünen}
+- [ ] {grüner}
+! يجيب {wohnen} عن السؤال {wo?}، فيأخذ {hinter} حالة {Dativ}. صارت {die Tür} بذلك {der Tür}، ومع تغيّر الأداة تكون النهاية {-en}.

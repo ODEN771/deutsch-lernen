@@ -1,0 +1,178 @@
+tag: 11-27
+stufe: A1
+slug_de: weihnachten-wortschatz-a1
+links: vocabulary, a1, beginners
+siehe: 11-26, 11-30, 07-22
+vokabeln:
+- das Geschenk, -e | present | هدية
+- der Weihnachtsbaum, ¨-e | Christmas tree | شجرة عيد الميلاد
+- die Kerze, -n | candle | شمعة
+- der Stern, -e | star | نجمة
+- das Plätzchen, - | Christmas biscuit | بسكويت العيد
+- schenken, schenkt, hat geschenkt | to give as a present | يُهدي
+- feiern, feiert, hat gefeiert | to celebrate | يحتفل
+- der Feiertag, -e | public holiday | عطلة رسمية
+=== en
+titel: German Christmas words for beginners
+seo: German Christmas words with articles for beginners (A1)
+meta: Baum, Kerze, Stern, Geschenk: learn the most useful German Christmas words with their articles, simple sentences and the right wish for each day.
+alt: A man with flowers and a box of chocolates arrives at a party, the host welcomes him at the open door
+---
+Learn {Weihnachten} first and you get ten more words almost free. German puts {Weihnachts-} in front of another noun, and the new word is ready: {der Weihnachtsbaum, das Weihnachtslied, die Weihnachtskarte}. The article always comes from the last part.
+
+## Things you can see
+
+| German | English |
+| {der Baum, ¨-e} | tree |
+| {der Stern, -e} | star |
+| {die Kerze, -n} | candle |
+| {die Kugel, -n} | bauble, ball |
+| {das Licht, -er} | light |
+| {das Plätzchen, -} | biscuit |
+
+Now add {Weihnachts-} to {Baum}, {Stern} and {Kugel}. All three are real words.
+
+Two simple sentences to start with: {Der Baum ist grün. Die Kerzen sind rot.} And one with a verb: {Wir backen Plätzchen.} In the south people often say {Plätzle} or {Platzerl}, and in some regions {Kekse}.
+
+## Giving and getting
+The verb is {schenken}. The person is in the dative, the present is in the accusative:
+
+- {Ich schenke dir ein Buch.}
+- {Ich schenke meiner Mutter Blumen.}
+- {Was schenkst du deinem Bruder?}
+
+When someone gives you something, say {Danke, das ist sehr nett!} When you hand something over, say {Das ist für dich.}
+
+Who brings the presents? In many families it is {der Weihnachtsmann}, in others {das Christkind}. {Das Christkind} is more common in the south and west. {Der Nikolaus} is a third figure and comes on 6 December.
+
+## Three days, three names
+- 24 December: {der Heiligabend}. Many families open their presents in the evening.
+- 25 December: {der erste Weihnachtstag}
+- 26 December: {der zweite Weihnachtstag}
+
+The last two are public holidays in all of Germany. Heiligabend is not a full public holiday, but shops close early or stay closed.
+
+## What do you say?
+- {Frohe Weihnachten!} Merry Christmas!
+- {Schöne Feiertage!} Happy holidays! It works for everyone, also if you do not know whether the person celebrates.
+- {Danke, gleichfalls!} Thank you, the same to you!
+
+And if you do not celebrate yourself, a friendly sentence is enough: {Ich feiere nicht Weihnachten, aber ich habe frei.}
+
+> Learn the words with real things. Put small notes on a candle, a star and a biscuit. The third note will not last long.
+
+You can use many of these words at the [Christmas market](tag:11-26). If you are invited to someone's home, read what to say when [visiting friends](tag:07-22).
+
+quiz: Complete the sentence: {Es ist dunkel. Ich zünde eine ___ an.}
+- [ ] {Kugel}
+- [x] {Kerze}
+- [ ] {Karte}
+! {Anzünden} means to light. You light a candle, {eine Kerze}. {Die Kugel} hangs on the tree, and you write {eine Karte}.
+=== de
+titel: Weihnachten: die ersten Wörter auf Deutsch
+seo: Weihnachtswörter auf Deutsch: Wortschatz A1
+meta: Baum, Stern, Kerze, Geschenk: Lerne einfache Weihnachtswörter mit Artikel, kurze Sätze und die richtigen Wünsche für die Feiertage.
+alt: Ein Mann kommt mit Blumen und Pralinen zu einer Party, die Gastgeberin begrüßt ihn an der offenen Tür
+---
+Weihnachten + Baum = der Weihnachtsbaum. So einfach ist das! Auch „der Weihnachtsstern“ und „die Weihnachtskarte“ funktionieren so. Der Artikel kommt vom letzten Wort: **der** Baum, also **der** Weihnachtsbaum.
+
+## Das siehst du
+
+| Singular | Plural |
+| der Baum | die Bäume |
+| der Stern | die Sterne |
+| die Kerze | die Kerzen |
+| die Kugel | die Kugeln |
+| das Licht | die Lichter |
+| das Plätzchen | die Plätzchen |
+
+Der Baum ist grün. Die Kerzen sind rot. Wir backen Plätzchen.
+
+## Schenken
+- Ich schenke dir ein Buch.
+- Ich schenke meiner Mutter Blumen.
+- Was schenkst du deinem Bruder?
+
+Du gibst ein Geschenk. Dann sagst du: „Das ist für dich.“ Du bekommst ein Geschenk. Dann sagst du: „Danke, das ist sehr nett!“
+
+Wer bringt die Geschenke? In vielen Familien ist es der Weihnachtsmann. In anderen Familien ist es das Christkind. Der Nikolaus kommt am 6. Dezember.
+
+## Drei Tage
+- 24. Dezember: der Heiligabend. Viele Familien öffnen am Abend die Geschenke.
+- 25. Dezember: der erste Weihnachtstag
+- 26. Dezember: der zweite Weihnachtstag
+
+Am 25. und am 26. Dezember ist Feiertag. Die meisten Geschäfte sind zu.
+
+## Was sagst du?
+- Frohe Weihnachten!
+- Schöne Feiertage! (Das passt immer.)
+- Danke, gleichfalls!
+
+Du feierst nicht? Dann kannst du sagen: „Ich feiere nicht Weihnachten, aber ich habe frei.“
+
+> Schreib die Wörter auf kleine Zettel. Leg die Zettel zu den Dingen: zur Kerze, zum Stern und zu den Plätzchen.
+
+Viele Wörter hörst du auch auf dem [Weihnachtsmarkt](tag:11-26).
+
+quiz: Ergänze: Es ist dunkel. Ich zünde eine ___ an.
+- [ ] Kugel
+- [x] Kerze
+- [ ] Karte
+! Eine Kerze zündet man an, dann gibt sie Licht. Die Kugel hängt am Baum, und eine Karte schreibt man.
+=== ar
+titel: كلمات عيد الميلاد بالألمانية للمبتدئين
+seo: كلمات عيد الميلاد بالألمانية مع أدوات التعريف (A1)
+meta: شجرة ونجمة وشمعة وهدية: تعلّم أهم كلمات عيد الميلاد بالألمانية مع أدواتها وجمل بسيطة، واعرف ماذا تقول لزملائك وجيرانك في أيام العيد.
+alt: رجل يحمل زهورًا وعلبة شوكولاتة يصل إلى حفلة، والمضيفة ترحب به عند الباب المفتوح
+---
+سواء كنت تحتفل بعيد الميلاد أم لا، ستسمع كلماته في العمل والمدرسة والمتجر طوال ديسمبر. ابدأ بكلمة {Weihnachten}، فهي تفتح لك بابًا لكلمات أخرى: ضع {Weihnachts-} قبل اسم آخر تحصل على كلمة جديدة، مثل {der Weihnachtsbaum} و{die Weihnachtskarte}. والأداة تتبع الجزء الأخير دائمًا.
+
+## أشياء تراها حولك
+
+| بالألمانية | بالعربية |
+| {der Baum, ¨-e} | شجرة |
+| {der Stern, -e} | نجمة |
+| {die Kerze, -n} | شمعة |
+| {die Kugel, -n} | كرة زينة |
+| {das Licht, -er} | ضوء |
+| {das Plätzchen, -} | بسكويتة |
+
+لاحظ اختلاف الجنس عن العربية: الشجرة والنجمة مؤنثتان عندنا، أما {der Baum} و{der Stern} فمذكران. والشمعة مؤنثة في اللغتين: {die Kerze}.
+
+جرّب جملًا قصيرة: {Der Baum ist grün.} الشجرة خضراء. {Die Kerzen sind rot.} الشموع حمراء. {Wir backen Plätzchen.} نخبز البسكويت.
+
+## كيف تُهدي؟
+الفعل هو {schenken}. الشخص يأتي في {Dativ} والهدية في {Akkusativ}:
+
+- {Ich schenke dir ein Buch.} أهديك كتابًا.
+- {Ich schenke meiner Mutter Blumen.} أهدي أمي زهورًا.
+- {Was schenkst du deinem Bruder?} ماذا تهدي أخاك؟
+
+عند تقديم الهدية قل {Das ist für dich}، أي: هذه لك. وعند استلامها قل {Danke, das ist sehr nett!}
+
+ومن يحضر الهدايا للأطفال؟ في عائلات كثيرة {der Weihnachtsmann}، أي بابا نويل، وفي أخرى {das Christkind}، وهو أكثر شيوعًا في الجنوب والغرب. أما {der Nikolaus} فيأتي في 6 ديسمبر.
+
+## ثلاثة أيام وأسماؤها
+- 24 ديسمبر: {der Heiligabend}، وفي مسائه تفتح عائلات كثيرة الهدايا
+- 25 ديسمبر: {der erste Weihnachtstag}
+- 26 ديسمبر: {der zweite Weihnachtstag}
+
+اليومان الأخيران عطلة رسمية في ألمانيا كلها، فاشترِ حاجاتك قبلهما.
+
+## ماذا تقول للناس؟
+- {Frohe Weihnachten!} عيد ميلاد سعيد!
+- {Schöne Feiertage!} عطلة سعيدة! وهي تناسب الجميع.
+- {Danke, gleichfalls!} شكرًا، ولك أيضًا!
+
+وإن لم تكن تحتفل فيمكنك أن تقول ببساطة: {Ich feiere nicht Weihnachten, aber ich habe frei.} لا أحتفل بعيد الميلاد، لكنني في إجازة.
+
+> اكتب الكلمات على أوراق صغيرة وضعها بجانب الأشياء نفسها: شمعة ونجمة وبسكويتة.
+
+ستسمع كثيرًا من هذه الكلمات في [سوق عيد الميلاد](tag:11-26). وإذا دُعيت إلى بيت أحدهم فاقرأ [زيارة الأصدقاء في ألمانيا](tag:07-22).
+
+quiz: أكمل الجملة: {Es ist dunkel. Ich zünde eine ___ an.}
+- [ ] {Kugel}
+- [x] {Kerze}
+- [ ] {Karte}
+! {anzünden} تعني إشعال النار أو الضوء، وما نشعله هنا هو الشمعة {die Kerze}. أما {die Kugel} فتُعلَّق على الشجرة، و{die Karte} نكتبها.

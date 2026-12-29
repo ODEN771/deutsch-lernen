@@ -1,0 +1,162 @@
+tag: 07-10
+stufe: A2
+slug_de: notruf-112-und-110-auf-deutsch
+links: speaking, a2, vocabulary
+siehe: 04-07, 01-13, 02-18
+vokabeln:
+- der Notruf, -e | emergency call | مكالمة طوارئ
+- die Feuerwehr, -en | fire brigade | الإطفاء
+- der Rettungswagen, - | ambulance | سيارة إسعاف
+- der Unfall, ¨-e | accident | حادث
+- verletzt | injured | مصاب، جريح
+- bewusstlos | unconscious | فاقد الوعي
+- brennen, brennt, hat gebrannt | to burn | يحترق
+- auflegen, legt auf, hat aufgelegt | to hang up | ينهي المكالمة
+=== en
+titel: Emergency calls in German: 112 and 110
+seo: Emergency calls in Germany: 112, 110 and what to say
+meta: Which number to call in Germany for fire, ambulance, police, a doctor at night or poisoning, and the short German sentences that help you on the phone.
+alt: A doctor speaks to an older woman in a hospital corridor at night
+---
+**If this is an emergency right now, stop reading and call 112.** This article is for a quiet moment, so that the numbers and a few sentences are already in your head when you need them.
+
+## Which number?
+
+| Number | For what |
+| **112** | fire, accidents, danger to life: {Feuerwehr} and {Rettungsdienst} |
+| **110** | police: a crime or a threat |
+| **116117** | a doctor when practices are closed and it cannot wait, but life is not in danger |
+
+All three calls are free, by day and night, and no area code is needed. 112 works across the EU. If you cannot rule out danger to life or lasting harm, choose 112.
+
+If someone has swallowed something poisonous, a poison centre ({Giftnotruf}) gives advice around the clock. These centres are regional, so look up the number for your state and save it now. If the person is unconscious, has trouble breathing or has a seizure, call 112.
+
+## What to say
+Start with the place. Help can only come if they know where.
+
+1. **{Wo?}** {Ich bin in Köln, Gartenstraße 12, dritter Stock.}
+2. **{Was?}** {Es brennt. / Es gab einen Unfall. / Mein Vater ist bewusstlos.}
+3. **{Wie viele?}** {Zwei Personen sind verletzt.}
+4. **{Wer?}** {Mein Name ist Rana Haddad.}
+
+Then wait for questions. The person on the line may tell you what to do until help comes. **Do not hang up until they say that the call is over.**
+
+## Sentences for the call
+- {Hilfe! Wir brauchen einen Rettungswagen!} Help! We need an ambulance!
+- {Er atmet nicht.} He is not breathing.
+- {Sie blutet stark.} She is bleeding heavily.
+- {Ich weiß nicht genau, wo ich bin.} I don't know exactly where I am.
+- {Ich spreche wenig Deutsch. Sprechen Sie Englisch?} I speak little German. Do you speak English?
+
+Mistakes in grammar do not matter here. {Unfall! Gartenstraße 12! Zwei Verletzte!} is enough to begin.
+
+## If you cannot speak or hear
+The official app {nora} sends an emergency call without speaking. It is free, passes on your location and lets you write with the control centre. Register before you need it. The emergency fax to 112 and 110 also still exists (as of 2026).
+
+> Put a note by the door with your full address, the floor and the name on the bell. Under stress, even your own address can slip your mind.
+
+To explain an illness calmly in a practice, use [describing symptoms](tag:04-07). For ordinary calls, there is [phoning in German](tag:02-18). This is language help and does not replace a first-aid course or medical advice.
+
+quiz: Your neighbour is lying on the floor. She is {bewusstlos}. Which number do you call?
+- [ ] 116117
+- [x] 112
+- [ ] 110
+! {Bewusstlos} means unconscious. This can be a danger to life, so you call 112. 116117 is for problems that are not life-threatening, and 110 is the police.
+=== de
+titel: Notruf auf Deutsch: 112, 110 und die richtigen Sätze
+seo: Notruf 112 und 110: Was sage ich am Telefon?
+meta: Welche Nummer ist für Feuer, Unfall, Polizei oder Arzt? Lerne die wichtigsten Nummern in Deutschland und einfache Sätze für den Notruf.
+alt: Eine Ärztin spricht nachts in einem Krankenhausflur mit einer älteren Frau
+---
+**Ist jetzt gerade ein Notfall? Dann lies nicht weiter und ruf die 112 an.** Dieser Text ist für einen ruhigen Moment. Lerne die Nummern, bevor du sie brauchst.
+
+## Welche Nummer?
+
+| Nummer | Wann? |
+| **112** | Feuer, Unfall, Lebensgefahr: Feuerwehr und Rettungsdienst |
+| **110** | Polizei: zum Beispiel, wenn dich jemand bedroht |
+| **116117** | Du brauchst schnell einen Arzt, die Praxen sind zu, und es ist nicht lebensgefährlich. |
+
+Die Anrufe sind kostenlos, am Tag und in der Nacht. Kann es lebensgefährlich sein? Dann nimm die 112.
+
+Hat jemand etwas Giftiges geschluckt? Dann hilft der Giftnotruf. Die Nummer ist je nach Region anders. Such sie heute und speichere sie. Ist die Person bewusstlos, hat sie einen Krampfanfall oder bekommt sie schlecht Luft? Dann ruf die 112 an.
+
+## Das sagst du
+1. **Wo?** Ich bin in Köln, Gartenstraße 12, dritter Stock.
+2. **Was?** Es brennt. / Es gab einen Unfall. / Mein Vater ist bewusstlos.
+3. **Wie viele?** Zwei Personen sind verletzt.
+4. **Wer?** Mein Name ist Rana Haddad.
+
+Warte dann auf Fragen. **Leg nicht auf.** Die Person am Telefon sagt dir, wann das Gespräch zu Ende ist.
+
+## Wichtige Sätze
+- Hilfe! Wir brauchen einen Rettungswagen!
+- Er atmet nicht.
+- Sie blutet stark.
+- Ich weiß nicht genau, wo ich bin.
+- Ich spreche wenig Deutsch. Sprechen Sie Englisch?
+
+Fehler sind hier egal. „Unfall! Gartenstraße 12! Zwei Verletzte!“ reicht für den Anfang.
+
+## Notruf ohne Sprechen
+Du kannst nicht hören oder nicht sprechen? Mit der offiziellen App nora kannst du einen Notruf schreiben. Sie ist kostenlos und sendet auch deinen Standort. Registriere dich vorher. Es gibt auch noch das Notruf-Fax an 112 und 110 (Stand 2026).
+
+> Schreib deine Adresse und das Stockwerk auf einen Zettel und häng ihn an die Tür.
+
+Beschwerden in der Arztpraxis kannst du mit [diesen Sätzen](tag:04-07) erklären. Dieser Text hilft dir bei der Sprache. Er ersetzt keinen Erste-Hilfe-Kurs und keinen medizinischen Rat.
+
+quiz: Deine Nachbarin liegt auf dem Boden. Sie ist bewusstlos. Welche Nummer rufst du an?
+- [ ] 116117
+- [x] 112
+- [ ] 110
+! „Bewusstlos“ heißt: Sie ist nicht wach und reagiert nicht. Das kann lebensgefährlich sein, also 112. Die 110 ist die Polizei.
+=== ar
+titel: مكالمة الطوارئ في ألمانيا: 112 و110 وماذا تقول
+seo: أرقام الطوارئ في ألمانيا: 112 و110 وجمل بالألمانية
+meta: أي رقم تتصل به في ألمانيا عند الحريق أو الحادث أو الخطر أو المرض ليلًا أو التسمم، وجمل ألمانية قصيرة تقولها على الهاتف بالترتيب الصحيح.
+alt: طبيبة تتحدث مع امرأة مسنة في ممر مستشفى ليلًا
+---
+**إذا كنت الآن في حالة طارئة فلا تكمل القراءة، بل اتصل فورًا بالرقم 112.** كُتب هذا المقال لوقت هادئ، لتكون الأرقام والجمل حاضرة في ذهنك حين تحتاج إليها.
+
+## أي رقم؟
+
+| الرقم | متى؟ |
+| **112** | حريق أو حادث أو خطر على الحياة: الإطفاء والإسعاف |
+| **110** | الشرطة: جريمة أو تهديد |
+| **116117** | تحتاج إلى طبيب والعيادات مغلقة ولا يمكن الانتظار، لكن الحياة ليست في خطر |
+
+الاتصال بها مجاني ليلًا ونهارًا ومن دون رمز المنطقة، والرقم 112 يعمل في دول الاتحاد الأوروبي كلها. وإذا لم تستطع استبعاد الخطر على الحياة أو ضرر دائم فاختر 112.
+
+وإذا ابتلع أحد مادة سامة فهناك مراكز للسموم ({Giftnotruf}) تقدّم المشورة على مدار الساعة. لكل منطقة مركزها، فابحث اليوم عن رقم ولايتك واحفظه في هاتفك. أما إذا فقد المصاب وعيه أو صعب تنفسه أو أصيب بتشنجات فاتصل بالرقم 112.
+
+## ماذا تقول؟
+ابدأ بالمكان، فلا يمكن أن تصل المساعدة من دونه.
+
+1. **{Wo?} أين؟** {Ich bin in Köln, Gartenstraße 12, dritter Stock.} أنا في كولونيا، شارع {Gartenstraße} رقم 12، الطابق الثالث.
+2. **{Was?} ماذا حدث؟** {Es brennt.} هناك حريق. {Es gab einen Unfall.} وقع حادث. {Mein Vater ist bewusstlos.} أبي فاقد الوعي.
+3. **{Wie viele?} كم المصابون؟** {Zwei Personen sind verletzt.} شخصان مصابان.
+4. **{Wer?} من المتصل؟** {Mein Name ist Rana Haddad.}
+
+ثم انتظر الأسئلة، فقد يرشدك الموظف إلى ما تفعله حتى تصل المساعدة. **لا تغلق الخط قبل أن يخبرك بأن المكالمة انتهت.**
+
+## جمل للمكالمة
+- {Hilfe! Wir brauchen einen Rettungswagen!} النجدة! نحتاج إلى سيارة إسعاف!
+- {Er atmet nicht.} إنه لا يتنفس.
+- {Sie blutet stark.} إنها تنزف بشدة.
+- {Ich weiß nicht genau, wo ich bin.} لا أعرف مكاني بالضبط.
+- {Ich spreche wenig Deutsch. Sprechen Sie Englisch?} أتكلم القليل من الألمانية. هل تتكلم الإنجليزية؟
+
+لا تشغل نفسك بالقواعد هنا. تكفي للبداية كلمات متفرقة: {Unfall! Gartenstraße 12! Zwei Verletzte!}
+
+## إذا كنت لا تسمع أو لا تستطيع الكلام
+يتيح لك التطبيق الرسمي {nora} طلب النجدة كتابةً من دون كلام، ويرسل موقعك إلى مركز الطوارئ. وهو مجاني، لكن سجّل فيه مسبقًا. وما زال فاكس الطوارئ إلى 112 و110 متاحًا أيضًا (حتى عام 2026).
+
+> علّق قرب الباب ورقة عليها عنوانك الكامل والطابق والاسم المكتوب على الجرس. فقد ينسى المرء عنوانه تحت الضغط.
+
+لوصف المرض بهدوء عند الطبيب اقرأ [وصف الأعراض](tag:04-07)، وللمكالمات العادية [الهاتف بالألمانية](tag:02-18). هذا المقال مساعدة لغوية، ولا يغني عن دورة إسعافات أولية ولا عن نصيحة طبية.
+
+quiz: جارتك ممددة على الأرض وهي {bewusstlos}. بأي رقم تتصل؟
+- [ ] 116117
+- [x] 112
+- [ ] 110
+! {Bewusstlos} تعني فاقدة الوعي، وقد يكون ذلك خطرًا على الحياة، فالرقم هو 112. أما 116117 فللحالات التي لا تهدد الحياة، و110 رقم الشرطة.

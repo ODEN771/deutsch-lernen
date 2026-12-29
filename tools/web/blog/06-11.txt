@@ -1,0 +1,130 @@
+tag: 06-11
+stufe: B1
+slug_de: fussball-in-deutschland-mehr-als-bundesliga
+links: b1, vocabulary, speaking
+siehe: 04-28, 04-19, 06-20
+vokabeln:
+- der Verein, -e | club | نادٍ
+- die Mannschaft, -en | team | فريق
+- das Tor, -e | goal | هدف، مرمى
+- der Schiedsrichter, - / die Schiedsrichterin, -nen | referee | حكم / حَكَمة
+- die Mehrheit, -en | majority | أغلبية
+- absteigen, steigt ab, ist abgestiegen | to be relegated | يهبط إلى درجة أدنى
+- unentschieden | drawn (match) | متعادل
+- anfeuern, feuert an, hat angefeuert | to cheer on | يشجّع
+=== en
+titel: German football: more than the Bundesliga
+seo: German football culture: clubs, 50+1 and key words
+meta: How football works in Germany beyond the Bundesliga: small clubs, the long ban on women's football, the 50+1 rule and the words you hear at the pitch.
+alt: A player shoots at the goal while a fan with a red and white scarf cheers from a bench
+---
+A bench, a goalkeeper, one loud fan with a scarf: most German football looks more like our picture than like a stadium. In the 2025/26 season more than 1.42 million matches were played under the German football association, the {DFB}. Only a tiny part of them was on television.
+
+## The game around the corner
+The {DFB} counted about 8.2 million memberships and 23,713 clubs in its statistics of July 2026. Around 144,000 teams were registered, from small children to senior players. Many members never play. They pay their fee, sell sausages or simply belong.
+
+The lowest leagues often have names like {Kreisliga} or {Kreisklasse}, depending on the region. {Der Kreis} is the district, so your opponents live a few villages away. Anyone who wants to join usually starts with a trial session, as described in the article on [German clubs](tag:04-28).
+
+## Fifteen years without women
+In 1955 the {DFB} decided that its clubs must not allow women's football. Women played anyway, outside the association. On 31 October 1970 the ban was lifted, after players had thought about founding their own federation. In 2025/26 there were 6,662 girls' teams, about ten per cent more than in the year before.
+
+## What 50+1 means
+You will see {50+1} on banners in many stadiums. Most professional teams are run by a company that was once part of the club. The rule says: the club, and so its members, must keep the majority of the **votes** in that company. Investors may put in money, but they may not take over the decisions.
+
+Leverkusen and Wolfsburg have had an exception, because one company had supported each of them for a very long time. In December 2026 the professional clubs voted clearly to keep the rule and to apply it in the same way to everyone. How this will work in detail was still open then.
+
+## Words for the edge of the pitch
+
+| German | English |
+| {Es steht zwei zu eins.} | It's two–one. |
+| {Das war Abseits!} | That was offside! |
+| {Sie haben unentschieden gespielt.} | They drew. |
+| {Wir sind aufgestiegen.} | We've been promoted. |
+| {Schiri} | ref (short for {Schiedsrichter}) |
+
+> {Am Ball bleiben} also works without a ball. It means to keep at something: {Bleib am Ball!}
+
+A safe question for the person next to you is {Für wen sind Sie?} More openers are in the text on [talking to neighbours](tag:04-19).
+
+quiz: What does the 50+1 rule protect?
+- [ ] the number of players in a team
+- [x] the club's majority of votes
+- [ ] the price of tickets
+! The club keeps more than half of the votes in the company that runs the professional team. {Die Stimme} means both "voice" and "vote".
+=== de
+titel: Fußball in Deutschland: mehr als die Bundesliga
+seo: Fußball in Deutschland: Vereine, 50+1 und Wörter
+meta: Kleine Vereine, das lange Verbot für Frauen, die 50+1-Regel und wichtige Wörter am Spielfeld: So funktioniert Fußball in Deutschland.
+alt: Ein Spieler schießt auf das Tor, eine Frau mit rot-weißem Schal jubelt auf einer Bank
+---
+Eine Bank, ein Torwart und eine Frau mit Schal: So sieht Fußball in Deutschland meistens aus. In der Saison 2025/26 gab es beim Deutschen Fußball-Bund (DFB) mehr als 1,42 Millionen Spiele. Nur wenige davon kamen im Fernsehen.
+
+## Fußball um die Ecke
+Der DFB zählte im Juli 2026 rund 8,2 Millionen Mitgliedschaften und 23.713 Vereine. Etwa 144.000 Mannschaften waren gemeldet. Viele Mitglieder spielen gar nicht selbst. Sie helfen beim Sommerfest oder gehören einfach dazu.
+
+Die unteren Ligen heißen je nach Region zum Beispiel Kreisliga oder Kreisklasse. Die Gegner kommen dann aus der Nähe. Wie du Mitglied wirst, liest du im Text über [Vereine](tag:04-28).
+
+## Das Verbot für Frauen
+1955 beschloss der DFB, dass seine Vereine keinen Frauenfußball erlauben dürfen. Viele Frauen spielten trotzdem, aber außerhalb des Verbands. Erst am 31. Oktober 1970 wurde das Verbot aufgehoben. In der Saison 2025/26 gab es 6.662 Mannschaften für Mädchen.
+
+## Was bedeutet 50+1?
+Die meisten Profimannschaften gehören zu einer Firma, die früher ein Teil des Vereins war. Die Regel sagt: Der Verein muss in dieser Firma die Mehrheit der Stimmen behalten. Investoren dürfen Geld geben, aber sie dürfen nicht allein entscheiden.
+
+Für Leverkusen und Wolfsburg gab es eine Ausnahme, weil dort jeweils ein Unternehmen den Verein sehr lange unterstützt hatte. Im Dezember 2026 stimmten die Profivereine klar dafür, die Regel zu behalten und für alle gleich anzuwenden. Die Einzelheiten waren damals noch offen.
+
+## Wörter am Spielfeld
+
+| Satz | Bedeutung |
+| Es steht zwei zu eins. | Eine Mannschaft hat zwei Tore, die andere eins. |
+| Sie haben unentschieden gespielt. | Niemand hat gewonnen. |
+| Wir sind aufgestiegen. | Wir spielen jetzt in einer höheren Liga. |
+| Wir sind abgestiegen. | Wir spielen jetzt in einer tieferen Liga. |
+
+> „Am Ball bleiben“ heißt auch: nicht aufhören und weitermachen. Bleib am Ball!
+
+Du stehst neben jemandem am Spielfeld? Frag einfach: „Für wen sind Sie?“ Mehr Ideen findest du im Text über [Gespräche mit Nachbarn](tag:04-19).
+
+quiz: Was schützt die 50+1-Regel?
+- [ ] die Zahl der Spieler in einer Mannschaft
+- [x] die Mehrheit der Stimmen für den Verein
+- [ ] den Preis der Eintrittskarten
+! Der Verein behält mehr als die Hälfte der Stimmen in der Firma, zu der die Profimannschaft gehört.
+=== ar
+titel: كرة القدم في ألمانيا: ما وراء البوندسليغا
+seo: كرة القدم في ألمانيا: الأندية وقاعدة 50+1 وكلمات
+meta: كيف تعمل كرة القدم في ألمانيا خارج البوندسليغا: أندية الأحياء، وحظر كرة القدم النسائية حتى 1970، ومعنى قاعدة 50+1، وكلمات تسمعها عند الملعب.
+alt: لاعب يسدد الكرة نحو المرمى ومشجعة تحمل وشاحًا أحمر وأبيض على مقعد
+---
+مقعد خشبي وحارس مرمى ومشجعة ترفع وشاحها: هذه هي كرة القدم التي تراها في معظم أحياء ألمانيا، بعيدًا عن الملاعب الكبيرة. ففي موسم 2025/26 أقيمت تحت مظلة الاتحاد الألماني {DFB} أكثر من 1.42 مليون مباراة، ولم يصل إلى الشاشات منها إلا القليل.
+
+## ملعب الحي
+أحصى الاتحاد في يوليو 2026 نحو 8.2 ملايين عضوية و23,713 ناديًا، وسُجّل نحو 144 ألف فريق من الأطفال إلى كبار السن. وكثير من الأعضاء لا يلعبون أصلًا، بل يدفعون الاشتراك أو يساعدون في حفل النادي.
+
+تحمل الدرجات الدنيا أسماء مثل {Kreisliga} أو {Kreisklasse} بحسب المنطقة. و{der Kreis} هنا هي الدائرة الإدارية، أي إن خصومك يأتون من بلدات قريبة. وطريقة الانضمام مشروحة في مقال [الأندية الألمانية](tag:04-28).
+
+## خمسة عشر عامًا من المنع
+قرر الاتحاد عام 1955 ألا تسمح أنديته بكرة القدم النسائية. واصلت نساء كثيرات اللعب خارج الاتحاد، ثم فكّرن في تأسيس اتحاد خاص بهن. وفي 31 أكتوبر 1970 أُلغي المنع. وفي موسم 2025/26 بلغ عدد فرق الفتيات 6,662 فريقًا، بزيادة تقارب عشرة في المئة عن العام السابق.
+
+## ما معنى 50+1؟
+تدير معظم فرق المحترفين شركة كانت في الأصل قسمًا من النادي. وتقول القاعدة إن النادي، أي أعضاءه، يجب أن يحتفظ بأغلبية **الأصوات** في هذه الشركة. يستطيع المستثمر أن يقدّم المال، لكنه لا يستطيع أن ينفرد بالقرار.
+
+كان لناديي ليفركوزن وفولفسبورغ استثناء، لأن شركة واحدة دعمت كلًّا منهما زمنًا طويلًا جدًا. وفي ديسمبر 2026 صوّتت أندية المحترفين بأغلبية واضحة على الإبقاء على القاعدة وتطبيقها على الجميع بالتساوي، ولم تكن التفاصيل قد حُسمت حينها.
+
+## كلمات عند خط الملعب
+
+| بالألمانية | المعنى |
+| {Es steht zwei zu eins.} | النتيجة اثنان لواحد. |
+| {Das war Abseits!} | كان ذلك تسللًا! |
+| {Sie haben unentschieden gespielt.} | تعادلوا. |
+| {Wir sind aufgestiegen.} | صعدنا إلى درجة أعلى. |
+| {Schiri} | الحكم، اختصار {Schiedsrichter} |
+
+> عبارة {am Ball bleiben} تعني حرفيًا «أن تبقى عند الكرة»، وتقال لمن يواصل عمله ولا يتوقف: {Bleib am Ball!}
+
+ولتبدأ حديثًا مع من يقف بجانبك اسأل: {Für wen sind Sie?} أي: من تشجع؟ وتجد جملًا أخرى في مقال [الحديث مع الجيران](tag:04-19).
+
+quiz: ماذا تحمي قاعدة 50+1؟
+- [ ] عدد اللاعبين في الفريق
+- [x] أغلبية الأصوات للنادي
+- [ ] سعر التذاكر
+! يحتفظ النادي بأكثر من نصف الأصوات في الشركة التي تدير فريق المحترفين. وكلمة {die Stimme} تعني «الصوت» بمعنييه: صوت الإنسان وصوت الناخب.

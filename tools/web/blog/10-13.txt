@@ -1,0 +1,146 @@
+tag: 10-13
+stufe: B1
+slug_de: frankfurter-buchmesse-und-gutenberg
+links: reading, b1, vocabulary
+siehe: 02-07, 08-28, 10-25
+vokabeln:
+- die Buchmesse, -n | book fair | معرض الكتاب
+- der Verlag, -e | publishing house | دار نشر
+- der Buchdruck (nur Singular) | (book) printing | طباعة الكتب
+- drucken, druckt, hat gedruckt | to print | يطبع
+- der Buchstabe, -n | letter (of the alphabet) | حرف
+- der Stand, ¨-e | stand, booth | جناح في معرض
+- erscheinen, erscheint, ist erschienen | to be published | يصدر
+- der Ehrengast, ¨-e | guest of honour | ضيف الشرف
+=== en
+titel: The Frankfurt Book Fair and Gutenberg
+seo: Frankfurt Book Fair: history, Gutenberg, visitors
+meta: Why the book world meets in Frankfurt every October, what Gutenberg in nearby Mainz has to do with it, and which German words help you at the fair.
+alt: Three friends look at books at a table in a large hall with full shelves and coloured banners
+---
+For five days every October, publishers from all over the world sit at small tables in Frankfurt and talk about books that often do not exist yet. They sell translation rights, look for new authors and plan the next season. At the weekend the readers take over.
+
+## A workshop in Mainz
+Mainz is only about 40 kilometres from Frankfurt. There, in the middle of the 15th century, Johannes Gutenberg developed a way of printing with movable metal letters. A page was put together from single letters, printed many times and taken apart again. The letters could then be used for the next page.
+
+His most famous work is a Bible in Latin, made between about 1452 and 1455. Around 180 copies were produced, and 49 are known today, some of them incomplete. Two belong to the Gutenberg Museum in Mainz.
+
+Printing itself was older. In East Asia people had printed books for centuries, and movable type was known there too. Gutenberg's method made it possible to produce large numbers of books in Europe.
+
+## The fair today
+The modern fair began in September 1949, four years after the war. 205 German exhibitors met in the {Paulskirche}, a former church in the city centre. Today the event fills halls on the exhibition grounds.
+
+- **The first days** are for people who work with books: publishers, agents, booksellers.
+- **From Friday to Sunday** private visitors can come too (as of 2026). They need a ticket bought online in advance.
+- **A guest country** presents its literature every year. It is called {der Ehrengast}.
+- **On Sunday** the {Friedenspreis des Deutschen Buchhandels}, a peace prize, is awarded in the {Paulskirche}.
+
+Dates and ticket rules change, so check the official website before you travel.
+
+## Words for the stands
+
+| German | Meaning |
+| {der Verlag} | the company that publishes books |
+| {die Neuerscheinung} | a book that has just come out |
+| {die Lesung} | an author reads aloud |
+| {die Übersetzung} | translation |
+
+Three questions open many conversations: {Worum geht es in dem Buch? Gibt es das auch in einfacher Sprache? Wann erscheint die Übersetzung?}
+
+> {Verlegen} is a tricky verb. {Der Verlag verlegt Romane} means it publishes novels. {Ich habe meine Brille verlegt} means I cannot remember where I put my glasses.
+
+You do not need a trip to Frankfurt to begin. How to choose a first text at your level is explained in [reading for beginners](tag:03-24). More about the city itself, and about its banks, is in the article on [Frankfurt](tag:10-25).
+
+quiz: At a stand you read: {Der Roman erscheint im März.} What does that mean?
+- [ ] The novel is set in March.
+- [x] The novel will be published in March.
+- [ ] The novel was sold out in March.
+! {Erscheinen} means to appear. With books and newspapers it means to be published.
+=== de
+titel: Die Frankfurter Buchmesse und Johannes Gutenberg
+seo: Frankfurter Buchmesse und Gutenberg einfach erklärt
+meta: Jeden Oktober kommt die Welt der Bücher nach Frankfurt. Was passiert dort, was hat Gutenberg aus Mainz damit zu tun und welche Wörter helfen dir?
+alt: Drei Freunde sehen sich in einer großen Halle mit vollen Regalen und bunten Fahnen Bücher an
+---
+Jedes Jahr im Oktober treffen sich in Frankfurt Verlage aus der ganzen Welt. Fünf Tage lang sprechen sie über neue Bücher, Übersetzungen und Autoren. Am Wochenende kommen auch viele Leserinnen und Leser.
+
+## Eine Werkstatt in Mainz
+Mainz liegt nur etwa 40 Kilometer von Frankfurt entfernt. Dort entwickelte Johannes Gutenberg im 15. Jahrhundert den Druck mit beweglichen Buchstaben aus Metall. Man setzte eine Seite aus einzelnen Buchstaben zusammen und druckte sie viele Male. Danach konnte man die Buchstaben wieder benutzen.
+
+Berühmt ist seine lateinische Bibel. Sie entstand ungefähr zwischen 1452 und 1455. Es gab etwa 180 Exemplare, und 49 kennt man heute noch. Zwei davon gehören dem Gutenberg-Museum in Mainz.
+
+In Ostasien druckte man schon viel früher Bücher. In Europa konnte man aber erst mit Gutenbergs Methode große Mengen herstellen.
+
+## Die Messe heute
+Die moderne Buchmesse begann im September 1949 in der Paulskirche. Damals kamen 205 deutsche Aussteller.
+
+- Die ersten Tage sind für Menschen, die beruflich mit Büchern arbeiten.
+- Von Freitag bis Sonntag dürfen auch private Besucher kommen (Stand 2026). Sie kaufen ihr Ticket vorher online.
+- Jedes Jahr stellt ein Land als Ehrengast seine Literatur vor.
+- Am Sonntag wird in der Paulskirche der Friedenspreis des Deutschen Buchhandels verliehen.
+
+Termine und Regeln können sich ändern. Schau deshalb vorher auf die offizielle Internetseite.
+
+## Wörter für den Messestand
+
+| Wort | Bedeutung |
+| der Verlag | die Firma, die Bücher herausbringt |
+| die Neuerscheinung | ein ganz neues Buch |
+| die Lesung | eine Autorin oder ein Autor liest vor |
+| die Übersetzung | der Text in einer anderen Sprache |
+
+Frag zum Beispiel: Worum geht es in dem Buch? Wann erscheint die Übersetzung?
+
+> „Verlegen“ hat zwei Bedeutungen. Der Verlag verlegt Romane. Und: Ich habe meine Brille verlegt. Ich weiß also nicht mehr, wo sie ist.
+
+Suchst du dein erstes deutsches Buch? Tipps findest du unter [Lesen für Anfänger](tag:03-24). Mehr über die Stadt steht im Text über [Frankfurt](tag:10-25).
+
+quiz: Du liest am Stand: Der Roman erscheint im März. Was bedeutet das?
+- [ ] Die Geschichte spielt im März.
+- [x] Man kann das Buch ab März kaufen.
+- [ ] Das Buch war im März ausverkauft.
+! „Erscheinen“ heißt bei Büchern und Zeitungen: Sie werden veröffentlicht.
+=== ar
+titel: معرض فرانكفورت للكتاب وحكاية غوتنبرغ
+seo: معرض فرانكفورت للكتاب: تاريخه وغوتنبرغ والزيارة
+meta: لماذا يجتمع عالم الكتب في فرانكفورت كل أكتوبر؟ تعرّف على غوتنبرغ وطباعته في ماينتس، وعلى نظام المعرض اليوم، وكلمات ألمانية تنفعك بين الأجنحة.
+alt: ثلاثة أصدقاء يتصفحون الكتب في قاعة كبيرة فيها رفوف ممتلئة ورايات ملونة
+---
+إذا زرت يومًا معرض الكتاب في القاهرة أو الرياض أو الشارقة، فأنت تعرف متعة التجول بين الأجنحة وحقيبتك تزداد ثقلًا. معرض فرانكفورت مختلف قليلًا: أيامه الأولى سوق للمهنيين، تُباع فيه حقوق الترجمة والنشر أكثر مما تُباع الكتب نفسها.
+
+## ورشة في ماينتس
+على بعد نحو 40 كيلومترًا من فرانكفورت تقع مدينة ماينتس. هناك طوّر يوهانس غوتنبرغ في منتصف القرن الخامس عشر الطباعة بحروف معدنية متحركة: تُصفّ الصفحة حرفًا حرفًا، وتُطبع مرات كثيرة، ثم تُفكّ وتُستعمل حروفها من جديد.
+
+أشهر أعماله كتاب مقدس باللاتينية أُنجز بين عامي 1452 و1455 تقريبًا. طُبع منه نحو 180 نسخة، وما زالت 49 نسخة معروفة اليوم، بعضها ناقص، ومنها نسختان في متحف غوتنبرغ في ماينتس.
+
+ولم تبدأ الطباعة عنده، فقد عرفها شرق آسيا قبله بقرون، وعرف الحروف المتحركة أيضًا. لكن طريقته هي التي أتاحت إنتاج الكتب بأعداد كبيرة في أوروبا.
+
+## المعرض اليوم
+بدأ المعرض الحديث في سبتمبر 1949 في {Paulskirche} وسط المدينة، بمشاركة 205 عارضين ألمان. وهو يقام الآن في أرض المعارض كل أكتوبر ويستمر خمسة أيام:
+
+- الأيام الأولى للعاملين في عالم الكتاب من ناشرين ووكلاء وبائعي كتب.
+- من الجمعة إلى الأحد يُفتح للجمهور أيضًا، بتذكرة تُشترى مسبقًا عبر الإنترنت (حتى عام 2026).
+- كل عام يقدّم بلد أدبه بصفة ضيف الشرف {der Ehrengast}.
+- يوم الأحد تُسلَّم جائزة السلام لتجارة الكتب الألمانية {Friedenspreis des Deutschen Buchhandels}.
+
+المواعيد وشروط الدخول تتغير، فراجع الموقع الرسمي قبل السفر.
+
+## كلمات بين الأجنحة
+
+| بالألمانية | المعنى |
+| {der Verlag} | دار النشر |
+| {die Neuerscheinung} | إصدار جديد |
+| {die Lesung} | قراءة يقدّمها كاتب أمام الجمهور |
+| {die Übersetzung} | الترجمة |
+
+ابدأ الحديث بسؤال بسيط: {Worum geht es in dem Buch?} عمّ يتحدث الكتاب؟ أو {Wann erscheint die Übersetzung?} متى تصدر الترجمة؟
+
+> انتبه إلى الفعل {verlegen}. جملة {Der Verlag verlegt Romane} تعني أن الدار تنشر روايات، أما {Ich habe meine Brille verlegt} فتعني: وضعت نظارتي في مكان ما ونسيته.
+
+لا تحتاج إلى السفر كي تبدأ القراءة. تجد نصائح لاختيار أول نص في مقال [القراءة للمبتدئين](tag:03-24)، وتقرأ عن المدينة وبنوكها في مقال [فرانكفورت](tag:10-25).
+
+quiz: قرأت في أحد الأجنحة: {Der Roman erscheint im März.} ما المعنى؟
+- [ ] تدور أحداث الرواية في مارس.
+- [x] تصدر الرواية في مارس.
+- [ ] نفدت الرواية في مارس.
+! معنى {erscheinen} في الأصل «يظهر»، ومع الكتب والصحف يعني «يصدر».

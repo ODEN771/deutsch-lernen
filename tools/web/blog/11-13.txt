@@ -1,0 +1,139 @@
+tag: 11-13
+stufe: A2
+slug_de: muelltrennung-zahlen-und-sonderfaelle
+links: a2, vocabulary, reading
+siehe: 02-17, 01-24, 03-15
+vokabeln:
+- die Verpackung, -en | packaging | عبوة، تغليف
+- der Wertstoffhof, ¨-e | recycling centre | مركز إعادة التدوير
+- das Altgerät, -e | old (electrical) device | جهاز كهربائي قديم
+- der Akku, -s | rechargeable battery | بطارية قابلة للشحن
+- der Sperrmüll | bulky waste | نفايات كبيرة الحجم
+- entsorgen, entsorgt, hat entsorgt | to dispose of | يتخلص من (النفايات)
+- zurückgeben, gibt zurück, hat zurückgegeben | to give back, to return | يعيد، يُرجع
+=== en
+titel: Mülltrennung in practice: numbers and special cases
+seo: German recycling numbers and where old things go
+meta: What do 05 PP or 21 PAP on packaging mean? And where do old phones, lamps, clothes, paint and medicines go in Germany? A practical guide with phrases.
+alt: A person with a basket drops something into an open bin in a courtyard, beside bins with blue, yellow and brown lids and parked bicycles
+---
+Turn a yoghurt pot over and you find a triangle with a 5 in it. It looks like an instruction, but it is only a name tag. It tells you the material, not the bin.
+
+## What the numbers mean
+
+| Code | Material |
+| 01 PET | the plastic of many drinks bottles |
+| 02 PE-HD, 04 PE-LD | plastic for shampoo bottles, plastic film |
+| 05 PP | plastic for many pots and lids |
+| 20 to 22 PAP | cardboard and paper |
+| 40 FE, 41 ALU | steel, aluminium |
+| 70 to 72 GL | glass |
+
+Printing the code is voluntary. It helps with recognising a material, but take care: a bottle with 01 may have a deposit and go [back to the shop](tag:01-24). The basic rules for paper, packaging, organic waste and glass, and why the colours of the bins change from town to town, are in [Mülltrennung explained](tag:02-17).
+
+## Things that belong in no bin at home
+**Electrical devices.** Phones, kettles and broken LED lamps must not go in the {Restmüll}. Small ones, up to 25 cm long, can be returned free of charge to large electrical shops and to large supermarkets that regularly sell such devices, even if you buy nothing. Shops that sell e-cigarettes have had to take old ones back since 1 July 2026. Take out batteries first, if you can do so without breaking the device.
+
+**Clothes.** Since 2025, textiles have to be collected separately. Things that can still be worn go into a clothes container. For torn or dirty pieces, ask your town, because the answers differ.
+
+**Paint, solvents, pesticides.** These go to the hazardous waste collection, often at the {Wertstoffhof} or in a van called {Schadstoffmobil}.
+
+**Medicines.** Never down the toilet or the sink. In many places they may go in the {Restmüll}, in others not. The page {arzneimittelentsorgung.de} shows the rule for your area.
+
+**Mattresses and broken furniture.** This is {Sperrmüll}. You usually have to book a collection. Do not simply put things on the pavement.
+
+All this is as of 2026.
+
+## Three questions that help
+- {Wo kann ich mein altes Handy abgeben?}
+- {Nehmen Sie auch alte Lampen zurück?}
+- {Ich möchte Sperrmüll anmelden. Wann ist der nächste Termin?}
+
+> Search the website of your town for {Abfall-ABC}. Many towns have such a list, from A for {Akku} to Z for {Zahnbürste}.
+
+quiz: Your LED lamp is broken. What is right?
+- [ ] {Ich werfe sie in den Glascontainer.}
+- [ ] {Ich werfe sie in den Restmüll.}
+- [x] {Ich bringe sie zum Wertstoffhof.}
+! An LED lamp counts as an electrical device. You can take it to the {Wertstoffhof} or to certain shops, but not put it in a bin or a glass container.
+=== de
+titel: Müll trennen: Zahlen, alte Handys und kaputte Lampen
+seo: Mülltrennung in Deutschland: Zahlen und Sonderfälle
+meta: Was bedeutet 05 PP auf einer Verpackung? Wohin kommen alte Handys, Lampen, Kleidung und Medikamente? Einfache Antworten und nützliche Sätze.
+alt: Eine Person mit einem Korb steht im Hof an einer offenen Mülltonne, daneben stehen weitere Tonnen und Fahrräder
+---
+Auf vielen Verpackungen siehst du ein Dreieck mit einer Zahl. Die Zahl nennt das Material. Sie sagt dir aber nicht, in welche Tonne die Verpackung kommt.
+
+## Die Zahlen
+
+| Zahl | Material |
+| 01 PET | Plastik, zum Beispiel für Flaschen |
+| 05 PP | Plastik, zum Beispiel für Becher |
+| 20 bis 22 PAP | Pappe und Papier |
+| 40 FE, 41 ALU | Stahl und Aluminium |
+| 70 bis 72 GL | Glas |
+
+Die normalen Tonnen erklären wir im Text [Warum trennt man Müll?](tag:02-17). Flaschen mit Pfand gibst du [im Geschäft zurück](tag:01-24).
+
+## Das kommt nicht in den Restmüll
+- **Handys, Lampen und andere Elektrogeräte:** Kleine Geräte bis 25 cm kannst du kostenlos in großen Elektromärkten abgeben. Auch viele große Supermärkte nehmen sie zurück. Du musst nichts kaufen. Nimm vorher die Batterien heraus.
+- **Farben und starke Chemikalien:** Bring sie zum Wertstoffhof oder zum Schadstoffmobil.
+- **Kleidung:** Gute Kleidung kommt in den Altkleidercontainer. Ist die Kleidung kaputt? Dann frag deine Stadt.
+
+## Medikamente und Möbel
+Medikamente darfst du nie in die Toilette werfen. An vielen Orten kommen sie in den Restmüll, aber nicht überall. Auf der Seite arzneimittelentsorgung.de findest du die Regel für deinen Ort.
+
+Alte Möbel und Matratzen sind Sperrmüll. Meistens musst du einen Termin machen. Stell die Sachen nicht einfach auf die Straße. (Stand 2026)
+
+## Diese Sätze helfen dir
+- Wo kann ich mein altes Handy abgeben?
+- Nehmen Sie auch alte Lampen zurück?
+- Ich möchte Sperrmüll anmelden. Wann ist der nächste Termin?
+
+> Viele Städte haben im Internet ein „Abfall-ABC“. Dort findest du die richtige Tonne für fast alles.
+
+quiz: Deine LED-Lampe ist kaputt. Was ist richtig?
+- [ ] Ich werfe sie in den Glascontainer.
+- [ ] Ich werfe sie in den Restmüll.
+- [x] Ich bringe sie zum Wertstoffhof.
+! Eine LED-Lampe ist ein Elektrogerät. Du bringst sie zum Wertstoffhof oder gibst sie in bestimmten Geschäften ab.
+=== ar
+titel: فرز النفايات في ألمانيا: معنى الأرقام والحالات الخاصة
+seo: أرقام إعادة التدوير في ألمانيا وفرز النفايات
+meta: ماذا يعني 05 PP على العبوة؟ وأين تضع الهاتف القديم والمصباح المكسور والملابس والأدوية في ألمانيا؟ دليل عملي مع جمل ألمانية سهلة.
+alt: شخص يحمل سلة ويقف عند حاوية مفتوحة في فناء، وإلى جانبه حاويات أخرى ودراجات
+---
+اقلب علبة اللبن وستجد مثلثًا في داخله رقم 5. يظنه كثيرون دليلًا إلى الحاوية المناسبة، لكنه يذكر اسم المادة فقط ولا يخبرك أين ترميها.
+
+## معنى الأرقام
+
+| الرمز | المادة |
+| 01 PET | بلاستيك كثير من زجاجات المشروبات |
+| 05 PP | بلاستيك كثير من العلب والأغطية |
+| 20 إلى 22 PAP | كرتون وورق |
+| 40 FE و41 ALU | فولاذ وألمنيوم |
+| 70 إلى 72 GL | زجاج |
+
+كتابة الرمز اختيارية للشركات. وقد يكون على الزجاجة ذات الرقم 01 مبلغ تأمين {Pfand}، فتعيدها [إلى المتجر](tag:01-24). أما قواعد الحاويات الأساسية، ولماذا تختلف ألوانها بين مدينة وأخرى، فتجدها في [مقال فرز النفايات](tag:02-17).
+
+## أشياء لا مكان لها في حاويات البيت
+- **الأجهزة الكهربائية:** الهاتف القديم ومصباح LED المكسور لا يوضعان في {Restmüll}. الأجهزة الصغيرة حتى 25 سم تعيدها مجانًا إلى متاجر الإلكترونيات الكبيرة وإلى المتاجر الغذائية الكبيرة التي تبيع مثل هذه الأجهزة بانتظام، حتى إن لم تشترِ شيئًا. وأخرج البطارية أولًا إن أمكن.
+- **الملابس:** تُجمع المنسوجات منفصلة منذ عام 2025. ما يصلح للبس يوضع في حاوية الملابس، أما الممزق أو المتسخ فاسأل عنه مدينتك.
+- **الدهانات والمذيبات:** تأخذها إلى {der Wertstoffhof} أو إلى سيارة جمع المواد الضارة {das Schadstoffmobil}.
+- **الأدوية:** لا ترمها أبدًا في المرحاض أو المغسلة. في أماكن كثيرة يُسمح بوضعها في {Restmüll}، وليس في كلها. ابحث عن منطقتك في موقع {arzneimittelentsorgung.de}.
+- **الأثاث والمراتب:** اسمها {Sperrmüll}، وتحتاج عادةً إلى حجز موعد لنقلها، فلا تتركها على الرصيف.
+
+هذه المعلومات صالحة حتى عام 2026.
+
+## جمل تحتاج إليها
+- {Wo kann ich mein altes Handy abgeben?} أين أسلّم هاتفي القديم؟
+- {Nehmen Sie auch alte Lampen zurück?} هل تستردون المصابيح القديمة أيضًا؟
+- {Ich möchte Sperrmüll anmelden.} أود حجز موعد لنقل نفايات كبيرة.
+
+> ابحث في موقع مدينتك عن {Abfall-ABC}، وهي قائمة أبجدية تبيّن أين يذهب كل شيء.
+
+quiz: تعطّل مصباح LED لديك. ما الصحيح؟
+- [ ] {Ich werfe sie in den Glascontainer.}
+- [ ] {Ich werfe sie in den Restmüll.}
+- [x] {Ich bringe sie zum Wertstoffhof.}
+! يُعدّ مصباح LED جهازًا كهربائيًا، فتأخذه إلى {Wertstoffhof} أو إلى متاجر معينة. والضمير {sie} يعود على {die Lampe}.

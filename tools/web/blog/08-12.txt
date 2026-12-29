@@ -1,0 +1,156 @@
+tag: 08-12
+stufe: A2
+slug_de: woerter-in-wortfamilien-lernen
+links: vocabulary, a2, exercises
+siehe: 01-03, 02-26, 07-15
+vokabeln:
+- die Wortfamilie, -n | word family | عائلة كلمات (من جذر واحد)
+- das Thema, die Themen | topic | موضوع
+- die Biene, -n | bee | نحلة
+- der Honig (Sg.) | honey | عسل
+- die Fahrt, -en | trip, ride | رحلة، سفرة
+- der Fahrer, - / die Fahrerin, -nen | driver | سائق / سائقة
+- die Gefahr, -en | danger | خطر
+- sammeln, sammelt, hat gesammelt | to collect | يجمع
+=== en
+titel: Learn German words in families, not in lists
+seo: German word families: learn vocabulary by theme
+meta: One root, many words: use German word families and small scenes to learn vocabulary that sticks together, with a table, a method and a quiz.
+alt: Bees around a honeycomb and a dripping honey dipper on a dark green background
+---
+Learn {fahren} and you already hold a piece of {die Fahrt}, {der Fahrer}, {die Fahrkarte} and {abfahren}. German builds many words from the same root. A list in alphabetical order hides this. A family shows it.
+
+## Families: one root, many jobs
+Write the root in the middle of a page and collect what grows out of it.
+
+| Word | Type | Meaning |
+| {fahren} | verb | to go, to drive |
+| {der Fahrer, die Fahrerin} | person | driver |
+| {die Fahrt} | noun | trip, ride |
+| {die Fahrkarte} | compound | ticket |
+| {abfahren} | verb with prefix | to depart |
+
+The endings help you with other families too. Many people who do something end in {-er}: {lehren – der Lehrer}, {backen – der Bäcker}. Nouns in {-ung} are feminine: {wohnen – die Wohnung}. Sometimes the vowel changes, as in {backen} and {Bäcker}.
+
+Not every similar word is a relative. {Die Gefahr} means danger and has nothing to do with driving. Check the meaning before you add a word.
+
+## Scenes: words that meet in real life
+The second kind of group is a small scene. Take bees:
+
+- {Die Biene fliegt zur Blume.}
+- {Sie sammelt Nektar.}
+- {Im Bienenstock macht sie daraus Honig.}
+- {Der Imker holt den Honig.} The beekeeper takes the honey.
+
+There are nouns and verbs in it, and each sentence leads to the next. This is different from a list of twenty insects. Some studies suggest that very similar new words, all learned at once, are easily mixed up, while words from one scene support each other. Researchers do not fully agree on this. So try both and see what stays in your head.
+
+## Ten minutes, one group
+1. Choose a word from your last lesson.
+2. Find three relatives in a dictionary, or three words from the same scene.
+3. Write one sentence for each word.
+4. Put the page away and draw the group again from memory.
+5. Repeat it two days later.
+
+> Four to six words per group are enough. A family with twenty members is a list again.
+
+You still need repetition, and [learning vocabulary faster](tag:01-03) explains how to space it. When the words in your family get longer and longer, read how [German compounds](tag:02-26) work. For topics that suit your level, look at the [vocabulary page](page:vocabulary).
+
+quiz: Which word does not belong to the family of {fahren}?
+- [ ] {die Abfahrt}
+- [x] {die Gefahr}
+- [ ] {der Fahrer}
+! {Die Gefahr} only looks similar. It means danger and has another origin. {Die Abfahrt} is the departure, {der Fahrer} the driver.
+=== de
+titel: Wörter in Familien lernen, nicht in Listen
+seo: Wortfamilien im Deutschen: Wörter leichter lernen
+meta: Fahren, Fahrer, Fahrkarte: Mit Wortfamilien und kleinen Szenen lernst du deutsche Wörter zusammen. Mit Tabelle, Methode und kurzem Quiz.
+alt: Bienen, eine Honigwabe und ein Honiglöffel vor einem dunkelgrünen Hintergrund
+---
+Du kennst das Wort „fahren“? Dann verstehst du auch „der Fahrer“ und „die Fahrkarte“ leichter. Diese Wörter sind verwandt. Sie sind eine Wortfamilie.
+
+## Eine Familie: fahren
+
+| Wort | Bedeutung |
+| fahren | Ich fahre mit dem Bus. |
+| der Fahrer, die Fahrerin | Diese Person fährt. |
+| die Fahrt | Die Fahrt dauert eine Stunde. |
+| die Fahrkarte | Du kaufst sie vor der Fahrt. |
+| abfahren | Der Zug fährt um acht Uhr ab. |
+
+Viele Personen haben die Endung -er: der Lehrer, der Bäcker. Nomen mit -ung sind feminin: die Wohnung, die Übung.
+
+Aber Achtung: „Die Gefahr“ sieht ähnlich aus. Das Wort gehört nicht zu dieser Familie.
+
+## Eine Szene: die Bienen
+Du kannst auch Wörter aus einer kleinen Szene lernen:
+
+- Die Biene fliegt zur Blume.
+- Sie sammelt Nektar.
+- Im Bienenstock macht sie daraus Honig.
+- Der Imker holt den Honig.
+
+Die Sätze sind wie eine kurze Geschichte. Das hilft vielen Menschen mehr als eine Liste mit zwanzig Tieren.
+
+## So geht es in zehn Minuten
+1. Nimm ein Wort aus deiner letzten Lektion.
+2. Such drei Wörter aus der gleichen Familie oder Szene.
+3. Schreib zu jedem Wort einen Satz.
+4. Leg das Blatt weg und schreib alles noch einmal.
+5. Wiederhole die Wörter nach zwei Tagen.
+
+> Vier bis sechs Wörter pro Gruppe sind genug.
+
+Wie oft du wiederholen sollst, steht im Text [Vokabeln schneller lernen](tag:01-03). Lange Wörter wie „Bienenstock“ verstehst du besser mit dem Text über [zusammengesetzte Wörter](tag:02-26).
+
+quiz: Welches Wort gehört nicht zur Familie von „fahren“?
+- [ ] die Abfahrt
+- [x] die Gefahr
+- [ ] der Fahrer
+! „Die Gefahr“ sieht nur ähnlich aus. Das Wort hat eine andere Bedeutung und eine andere Herkunft. Bei der Abfahrt fährt ein Zug oder Bus los.
+=== ar
+titel: تعلّم الكلمات الألمانية عائلاتٍ لا قوائم
+seo: عائلات الكلمات الألمانية: طريقة لحفظ المفردات
+meta: من fahren إلى Fahrer وFahrkarte: كيف تستفيد من فكرة الجذر التي تعرفها في العربية لتحفظ الكلمات الألمانية في مجموعات صغيرة مترابطة.
+alt: نحل حول قرص عسل وملعقة عسل خشبية على خلفية خضراء داكنة
+---
+كتب، كاتب، كتاب، مكتبة: العربي يعرف منذ طفولته أن الكلمات عائلات. وفي الألمانية شيء شبيه بذلك. من {fahren} (يسافر بمركبة أو يقود) تأتي {der Fahrer} و{die Fahrt} و{die Fahrkarte}. فلماذا تحفظها متفرقة في قائمة؟
+
+## عائلة واحدة وأدوار كثيرة
+
+| الكلمة | نوعها | المعنى |
+| {fahren} | فعل | يقود، يذهب بمركبة |
+| {der Fahrer, die Fahrerin} | شخص | سائق، سائقة |
+| {die Fahrt} | اسم | رحلة |
+| {die Fahrkarte} | اسم مركّب | تذكرة |
+| {abfahren} | فعل بسابقة | ينطلق، يغادر |
+
+الفرق أن العربية تغيّر الوزن داخل الجذر، أما الألمانية فتضيف غالبًا في أول الكلمة أو آخرها. وقد يتغيّر حرف العلة أيضًا: {backen – der Bäcker}. وتفيدك النهايات في عائلات أخرى: {-er} كثيرًا ما تدل على من يقوم بالعمل، مثل {der Lehrer}، والأسماء المنتهية بـ{-ung} مؤنثة، مثل {die Wohnung}.
+
+وليس كل تشابه قرابة: {die Gefahr} معناها الخطر، ولا علاقة لها بالقيادة.
+
+## مشهد صغير بدل عشرين اسمًا
+المجموعة الثانية كلمات تلتقي في الحياة الواقعية. خذ النحل مثلًا:
+
+- {Die Biene fliegt zur Blume.} تطير النحلة إلى الزهرة.
+- {Sie sammelt Nektar.} تجمع الرحيق.
+- {Im Bienenstock macht sie daraus Honig.} وفي الخلية تصنع منه العسل.
+- {Der Imker holt den Honig.} يأخذ النحّال العسل.
+
+تشير بعض الدراسات إلى أن الكلمات الجديدة الشديدة التشابه تختلط علينا إذا حفظناها دفعة واحدة، بينما تساند كلمات المشهد الواحد بعضها بعضًا. لكن الباحثين غير متفقين تمامًا، فجرّب الطريقتين واحكم بنفسك.
+
+## عشر دقائق لمجموعة واحدة
+1. اختر كلمة من درسك الأخير.
+2. ابحث عن ثلاث كلمات من عائلتها أو من المشهد نفسه.
+3. اكتب جملة لكل كلمة.
+4. أخفِ الورقة وارسم المجموعة من ذاكرتك.
+5. كرّرها بعد يومين.
+
+> تكفي أربع إلى ست كلمات في المجموعة. وإذا صارت عشرين فقد عدت إلى القائمة.
+
+تبقى المراجعة ضرورية، ومواعيدها مشروحة في مقال [حفظ المفردات أسرع](tag:01-03). وإذا طالت الكلمات أمامك فاقرأ عن [الكلمات المركّبة](tag:02-26).
+
+quiz: أي كلمة لا تنتمي إلى عائلة {fahren}؟
+- [ ] {die Abfahrt}
+- [x] {die Gefahr}
+- [ ] {der Fahrer}
+! {Die Gefahr} تشبهها في الشكل فقط، ومعناها الخطر وأصلها مختلف. أما {die Abfahrt} فهي موعد الانطلاق، و{der Fahrer} هو السائق.

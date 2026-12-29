@@ -1,0 +1,143 @@
+tag: 05-10
+stufe: A2
+slug_de: praepositionen-mit-dativ-aus-bei-mit-nach
+links: grammar, a2, exercises
+siehe: 05-16, 03-10, 03-23
+vokabeln:
+- aus (+ Dat.) | from, out of | من (من داخل، من بلد)
+- bei (+ Dat.) | at, near, at somebody's place | عند، لدى
+- seit (+ Dat.) | since, for (time) | منذ
+- die Vorlesung, -en | lecture | محاضرة
+- nach Hause | (to) home | إلى البيت
+- zu Hause | at home | في البيت
+- die Mensa, Mensen | university canteen | مطعم الجامعة
+=== en
+titel: Aus, bei, mit, nach: dative prepositions
+seo: German dative prepositions: aus, bei, mit, nach
+meta: Aus, bei, mit, nach, seit, von, zu always take the dative. Follow one student through a day and learn when to use nach or zu, aus or von.
+alt: A student with books and a planner hurries away from a university building
+---
+Seven little words, one case. After {aus, bei, mit, nach, seit, von} and {zu} the dative follows, whatever the verb is and whether anybody moves or not. You can forget the question {Wo?} or {Wohin?} here; it belongs to the [two-way prepositions](tag:03-10).
+
+The harder question is which of the seven you need. Let us follow Karim through a day.
+
+## Karim's day
+- {Um acht Uhr geht er aus dem Haus.} At eight he leaves the house.
+- {Er fährt mit dem Bus zur Universität.} He takes the bus to the university.
+- {Nach der Vorlesung isst er in der Mensa.} After the lecture he eats in the canteen.
+- {Seit einem Jahr arbeitet er auch bei einer Bank.} For a year he has also been working at a bank.
+- {Um sechs kommt er von der Arbeit.} At six he comes home from work.
+
+The articles are always the dative ones: {dem} or {einem} for masculine and neuter, {der} or {einer} for feminine. In the plural it is {den} plus -n: {mit den Freunden}.
+
+## Nach or zu?
+Both can mean "to".
+
+| Use | For | Example |
+| {nach} | cities, countries without an article | {nach Köln, nach Ägypten} |
+| {zu} | people, shops, many places and events | {zu Mia, zum Arzt, zur Arbeit} |
+
+Home is special: {Ich gehe nach Hause}, but {Ich bin zu Hause}. Countries with an article take {in}: {in die Schweiz}.
+
+## Aus or von?
+{Aus} is about the inside or about origin: {aus der Tasche, aus Marokko}. {Von} is about a starting point or a person: {vom Bahnhof, von meiner Schwester}. So {Ich komme aus Berlin} usually says where you are from, and {Ich komme gerade von Berlin} normally describes a trip.
+
+## Bei and seit: two small traps
+{Bei} is used for people and companies: {Ich wohne bei meinen Eltern. Sie arbeitet bei der Post.} Do not say {mit} for a company.
+
+{Seit} goes with the present tense when something is still going on: {Ich lerne seit zwei Jahren Deutsch.} English says "have been learning".
+
+> Four short forms are normal: {bei dem} becomes {beim}, {von dem} becomes {vom}, {zu dem} becomes {zum} and {zu der} becomes {zur}. There is no short form for {mit dem}.
+
+## Practise with your own day
+Write five sentences about yesterday or tomorrow, one with each of {aus, mit, zu, nach} and {bei}. Then read them aloud. The other fixed group, with the accusative, comes in [durch, für, gegen, ohne, um](tag:05-16). Exercises for each level are listed on the page [German exercises](page:exercises).
+
+quiz: Complete the sentence: {Nach der Vorlesung geht Karim ___ Bahnhof.}
+- [ ] {nach}
+- [x] {zum}
+- [ ] {zur}
+! The station is a place, not a city, so you need {zu}. {Der Bahnhof} is masculine: {zu dem} becomes {zum}.
+=== de
+titel: Aus, bei, mit, nach: Präpositionen mit Dativ
+seo: Präpositionen mit Dativ: aus, bei, mit, nach, zu
+meta: Nach oder zu? Aus oder von? Lerne sieben Präpositionen mit Dativ mit einem ganzen Tag von Karim und vielen kurzen Beispielen.
+alt: Ein Student mit Büchern und einem Kalender läuft eilig von der Universität weg
+---
+Aus, bei, mit, nach, seit, von, zu: Nach diesen sieben Präpositionen steht immer der Dativ. Die Frage „Wo oder wohin?“ ist hier nicht wichtig. Aber welche Präposition passt?
+
+## Ein Tag mit Karim
+- Um acht Uhr geht er aus dem Haus.
+- Er fährt mit dem Bus zur Universität.
+- Nach der Vorlesung isst er in der Mensa.
+- Seit einem Jahr arbeitet er auch bei einer Bank.
+- Um sechs kommt er von der Arbeit.
+
+Die Artikel im Dativ sind: dem (maskulin und neutral), der (feminin) und den (Plural).
+
+## Nach oder zu?
+
+| Präposition | Wofür? | Beispiel |
+| nach | Städte, Länder ohne Artikel | nach Köln, nach Ägypten |
+| zu | Personen, Geschäfte, viele Orte | zu Mia, zum Arzt, zur Arbeit |
+
+Zwei Sätze musst du auswendig lernen: Ich gehe nach Hause. Ich bin zu Hause.
+
+## Aus oder von?
+„Aus“ benutzt du für innen und für die Herkunft: Ich nehme das Buch aus der Tasche. Ich komme aus Marokko. „Von“ benutzt du für einen Startpunkt oder eine Person: Ich komme vom Bahnhof. Das Geschenk ist von meiner Schwester.
+
+## Bei und seit
+„Bei“ steht oft mit Personen und Firmen: Ich wohne bei meinen Eltern. Sie arbeitet bei der Post.
+
+„Seit“ steht mit dem Präsens, wenn etwas noch dauert: Ich lerne seit zwei Jahren Deutsch.
+
+> Kurze Formen sind normal: beim (bei dem), vom (von dem), zum (zu dem), zur (zu der).
+
+Schreib nun fünf Sätze über deinen Tag. Danach kannst du mit den [Präpositionen mit Akkusativ](tag:05-16) weitermachen. Oder du wiederholst die [Wechselpräpositionen](tag:03-10).
+
+quiz: Ergänze: Nach der Vorlesung geht Karim ___ Bahnhof.
+- [ ] nach
+- [x] zum
+- [ ] zur
+! Der Bahnhof ist ein Ort, keine Stadt. Deshalb brauchst du „zu“. „Der Bahnhof“ ist maskulin: zu dem = zum.
+=== ar
+titel: حروف الجر مع Dativ: aus و bei و mit و nach
+seo: حروف الجر مع Dativ في الألمانية: شرح وأمثلة
+meta: سبعة حروف جر ألمانية يأتي بعدها Dativ دائمًا. تعلّم الفرق بين nach و zu وبين aus و von من خلال يوم كامل في حياة طالب جامعي.
+alt: طالب يحمل كتبًا ودفتر مواعيد يغادر الجامعة مسرعًا
+---
+في العربية يجرّ حرف الجر الاسم الذي بعده دائمًا، ولا تسأل عن السبب. وفي الألمانية سبعة حروف تتصرف بالثبات نفسه، ويأتي بعدها {Dativ} في كل الأحوال: {aus, bei, mit, nach, seit, von, zu}. أما السؤال {Wo?} أو {Wohin?} فيخص مجموعة أخرى هي [حروف الجر ذات الحالتين](tag:03-10).
+
+## يوم مع كريم
+- {Um acht Uhr geht er aus dem Haus.} يخرج من البيت في الثامنة.
+- {Er fährt mit dem Bus zur Universität.} يذهب إلى الجامعة بالحافلة.
+- {Nach der Vorlesung isst er in der Mensa.} يأكل بعد المحاضرة في مطعم الجامعة.
+- {Seit einem Jahr arbeitet er auch bei einer Bank.} يعمل أيضًا في بنك منذ عام.
+- {Um sechs kommt er von der Arbeit.} يعود من العمل في السادسة.
+
+أدوات التعريف هي نفسها كل مرة: {dem} للمذكر والمحايد، و{der} للمؤنث، و{den} للجمع.
+
+## «إلى»: {nach} أم {zu}؟
+
+| الحرف | متى؟ | مثال |
+| {nach} | المدن والدول التي بلا أداة | {nach Köln, nach Ägypten} |
+| {zu} | الأشخاص والمتاجر وكثير من الأماكن | {zu Mia, zum Arzt, zur Arbeit} |
+
+واحفظ هاتين الجملتين كما هما: {Ich gehe nach Hause} أي أذهب إلى البيت، و{Ich bin zu Hause} أي أنا في البيت.
+
+## «من»: {aus} أم {von}؟
+{aus} للخروج من داخل شيء وللأصل: {aus der Tasche} من الحقيبة، و{aus Marokko} من المغرب. و{von} لنقطة الانطلاق أو للشخص: {vom Bahnhof} من المحطة، و{von meiner Schwester} من أختي.
+
+## ملاحظات على {mit} و{bei} و{seit}
+- {mit} تعني «مع» وتعني أيضًا الباء في «بالحافلة»: {mit Mia, mit dem Bus}.
+- {bei} قريبة من «عند»: {Ich wohne bei meinen Eltern.} وتُستخدم كذلك مع الشركات: {Sie arbeitet bei der Post.}
+- {seit} تعني «منذ»، ويبقى الفعل في المضارع إذا كان الأمر مستمرًا، كما في العربية: {Ich lerne seit zwei Jahren Deutsch.} أتعلم الألمانية منذ سنتين.
+
+> تُدمج بعض الحروف مع الأداة: {bei dem} تصبح {beim}، و{von dem} تصبح {vom}، و{zu dem} تصبح {zum}، و{zu der} تصبح {zur}.
+
+اكتب الآن خمس جمل عن يومك، ثم انتقل إلى [حروف الجر مع Akkusativ](tag:05-16). وتجد تدريبات لكل مستوى في صفحة [تمارين الألمانية](page:exercises).
+
+quiz: أكمل الجملة: {Nach der Vorlesung geht Karim ___ Bahnhof.}
+- [ ] {nach}
+- [x] {zum}
+- [ ] {zur}
+! المحطة مكان وليست مدينة، لذلك نحتاج إلى {zu}. و{der Bahnhof} مذكر، فتصبح {zu dem} كلمة واحدة: {zum}.

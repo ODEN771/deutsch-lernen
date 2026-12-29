@@ -1,0 +1,278 @@
+links: exams, grammar, b1
+=== en
+titel: German writing practice: model e-mails and phrases
+seo: German writing practice: model e-mails and phrases
+meta: Learn to write German e-mails with one informal and one formal model text, a table of useful phrases, a checklist and practice tasks from A1 to B1.
+alt: A woman writes a letter at her desk
+---
+Most German texts you write in daily life are short messages: you accept an invitation, move an appointment or ask for information. They all follow the same plan. Learn two models by heart and you can adapt them to many situations.
+
+## Model 1: an informal e-mail
+Anna has invited you to her birthday party. You accept, explain that you will be late and offer to bring something.
+
+{Liebe Anna,}
+
+{vielen Dank für deine Einladung. Ich komme sehr gern zu deiner Geburtstagsfeier am Samstag. Leider muss ich bis 18 Uhr arbeiten. Deshalb bin ich erst um halb acht bei dir.}
+
+{Soll ich etwas mitbringen? Ich kann zum Beispiel einen Salat machen.}
+
+{Bis Samstag und liebe Grüße}
+
+{Samir}
+
+Write {Liebe} to a woman and {Lieber} to a man. {Hallo Anna,} is also fine. After the comma, the text continues with a small letter, unless the first word is a noun, a name or the polite {Sie}.
+
+## Model 2: a formal e-mail
+You cannot keep an appointment and need a new one.
+
+{Betreff: Termin am 12. März}
+
+{Sehr geehrte Frau Berger,}
+
+{am 12. März habe ich um 10 Uhr einen Termin bei Ihnen. Leider kann ich an diesem Tag nicht kommen, weil ich eine Prüfung habe.}
+
+{Könnten Sie mir bitte einen neuen Termin geben? Nachmittags habe ich immer Zeit.}
+
+{Vielen Dank im Voraus.}
+
+{Mit freundlichen Grüßen}
+
+{Nour Haddad}
+
+The structure is easy to copy: why you write, what the problem is, what you want, thanks. There is no comma after {Mit freundlichen Grüßen}. If you do not know a name, write {Sehr geehrte Damen und Herren,}.
+
+quiz: How does the e-mail continue correctly after {Sehr geehrte Frau Berger,}?
+- [ ] {Ich schreibe ihnen, weil ich eine Frage habe.}
+- [ ] {ich schreibe Ihnen, weil ich habe eine Frage.}
+- [x] {ich schreibe Ihnen, weil ich eine Frage habe.}
+! After the comma you start with a small letter, polite {Ihnen} has a capital letter, and after {weil} the verb goes to the end.
+
+## Useful phrases for e-mails
+Keep to one column. Mixing {du} and {Sie} in one text is one of the most noticeable mistakes.
+
+| Purpose | Informal ({du}) | Formal ({Sie}) |
+| Greeting | {Liebe Anna, / Lieber Tom,} | {Sehr geehrte Frau Berger, / Sehr geehrter Herr Klein,} |
+| Thanks | {Danke für deine Nachricht.} | {Vielen Dank für Ihre Nachricht.} |
+| Reason | {Ich schreibe dir, weil …} | {Ich schreibe Ihnen, weil …} |
+| Request | {Kannst du mir bitte helfen?} | {Könnten Sie mir bitte helfen?} |
+| Apology | {Tut mir leid, dass ich so spät antworte.} | {Bitte entschuldigen Sie die späte Antwort.} |
+| Reply | {Schreib mir bald.} | {Ich freue mich auf Ihre Antwort.} |
+| Closing | {Liebe Grüße / Bis bald} | {Mit freundlichen Grüßen} |
+
+{Viele Grüße} is a friendly middle way, for example to a colleague or a teacher.
+
+## Check your text in one minute
+1. Have I answered every point of the task?
+2. Is the verb in second position, and at the end after {weil}, {dass} and {wenn}?
+3. Do all nouns start with a capital letter?
+4. Is there a comma before {weil}, {dass}, {wenn} and {aber}?
+5. Do I use {du} or {Sie} from beginning to end?
+
+The rule behind point 2 is explained in [German word order: the verb is always second](tag:01-11).
+
+quiz: Which sentence is written correctly?
+- [x] {Ich kann nicht kommen, weil mein Kind krank ist.}
+- [ ] {Ich kann nicht kommen weil mein kind krank ist.}
+- [ ] {Ich kann nicht kommen, weil mein Kind ist krank.}
+! You need a comma before {weil}, a capital letter for the noun {Kind} and the verb {ist} at the end.
+
+## Practice tasks from A1 to B1
+Write by hand or on screen, set a timer, then use the checklist.
+
+- **A1, about 30 words:** You cannot come to your German course tomorrow. Write to your teacher: why, for how long, and ask about the homework.
+- **A2, about 40 words:** A friend is moving house on Saturday. Offer help, ask about the time and suggest what you can bring.
+- **B1, about 80 words:** You have visited a new café. Tell a friend about it, say what you liked and did not like, and suggest a meeting there.
+
+The lengths are similar to those in the exams of the Goethe-Institut. On the [exams page](page:exams) you can see which kinds of text each test asks for.
+
+> Put your text away for a day before you correct it. You will find mistakes that you did not see before.
+
+faq: Does somebody correct my texts on Deutsch Step by Step?
+No. The lessons contain writing tasks with a model solution, and you compare and assess your own text. For individual corrections you need a teacher or a language partner.
+
+faq: Do I have to write by hand?
+Practise the way you will need it. For daily life, typing is enough. If you take a paper-based exam, write by hand regularly so that the time is enough.
+=== de
+titel: Schreiben üben: E-Mails auf Deutsch mit Mustertexten
+seo: Deutsch schreiben üben: Muster-E-Mails und Redemittel
+meta: Schreibe deutsche E-Mails mit einem privaten und einem formellen Mustertext, einer Tabelle mit Redemitteln, einer Checkliste und drei Aufgaben.
+alt: Eine Frau schreibt an ihrem Schreibtisch einen Brief
+---
+Im Alltag schreibst du meistens kurze Nachrichten. Du sagst zu, du änderst einen Termin oder du fragst nach Informationen. Lerne zwei Mustertexte gut. Dann kannst du sie für viele Situationen ändern.
+
+## Muster 1: eine private E-Mail
+Anna hat dich zum Geburtstag eingeladen. Du kommst, aber etwas später.
+
+Liebe Anna,
+
+vielen Dank für deine Einladung. Ich komme sehr gern zu deiner Geburtstagsfeier am Samstag. Leider muss ich bis 18 Uhr arbeiten. Deshalb bin ich erst um halb acht bei dir.
+
+Soll ich etwas mitbringen? Ich kann zum Beispiel einen Salat machen.
+
+Bis Samstag und liebe Grüße
+
+Samir
+
+An eine Frau schreibst du „Liebe“, an einen Mann „Lieber“. Nach dem Komma geht es klein weiter. Nomen, Namen und das höfliche „Sie“ schreibst du aber immer groß.
+
+## Muster 2: eine formelle E-Mail
+Du kannst zu einem Termin nicht kommen und brauchst einen neuen.
+
+Betreff: Termin am 12. März
+
+Sehr geehrte Frau Berger,
+
+am 12. März habe ich um 10 Uhr einen Termin bei Ihnen. Leider kann ich an diesem Tag nicht kommen, weil ich eine Prüfung habe.
+
+Könnten Sie mir bitte einen neuen Termin geben? Nachmittags habe ich immer Zeit.
+
+Vielen Dank im Voraus.
+
+Mit freundlichen Grüßen
+
+Nour Haddad
+
+Nach „Mit freundlichen Grüßen“ steht kein Komma. Du kennst den Namen nicht? Dann schreib: Sehr geehrte Damen und Herren,
+
+quiz: Wie geht die E-Mail nach „Sehr geehrte Frau Berger,“ richtig weiter?
+- [ ] Ich schreibe ihnen, weil ich eine Frage habe.
+- [ ] ich schreibe Ihnen, weil ich habe eine Frage.
+- [x] ich schreibe Ihnen, weil ich eine Frage habe.
+! Nach dem Komma beginnst du klein. Das höfliche „Ihnen“ ist groß. Nach „weil“ steht das Verb am Ende.
+
+## Redemittel für E-Mails
+Bleib immer in einer Spalte. Benutze in einem Text nicht „du“ und „Sie“ zusammen.
+
+| Was? | privat (du) | formell (Sie) |
+| Anrede | Liebe Anna, / Lieber Tom, | Sehr geehrte Frau Berger, / Sehr geehrter Herr Klein, |
+| Dank | Danke für deine Nachricht. | Vielen Dank für Ihre Nachricht. |
+| Grund | Ich schreibe dir, weil … | Ich schreibe Ihnen, weil … |
+| Bitte | Kannst du mir bitte helfen? | Könnten Sie mir bitte helfen? |
+| Entschuldigung | Tut mir leid, dass ich so spät antworte. | Bitte entschuldigen Sie die späte Antwort. |
+| Antwort | Schreib mir bald. | Ich freue mich auf Ihre Antwort. |
+| Gruß | Liebe Grüße / Bis bald | Mit freundlichen Grüßen |
+
+„Viele Grüße“ passt oft zwischen privat und formell, zum Beispiel an eine Kollegin oder einen Lehrer.
+
+## Prüfe deinen Text
+1. Habe ich alle Punkte der Aufgabe geschrieben?
+2. Steht das Verb auf Position 2, und nach „weil“, „dass“ und „wenn“ am Ende?
+3. Sind alle Nomen groß?
+4. Steht ein Komma vor „weil“, „dass“, „wenn“ und „aber“?
+5. Benutze ich immer „du“ oder immer „Sie“?
+
+Die Regel zu Punkt 2 findest du bei [das Verb steht auf Position 2](tag:01-11).
+
+quiz: Welcher Satz ist richtig geschrieben?
+- [x] Ich kann nicht kommen, weil mein Kind krank ist.
+- [ ] Ich kann nicht kommen weil mein kind krank ist.
+- [ ] Ich kann nicht kommen, weil mein Kind ist krank.
+! Vor „weil“ steht ein Komma, das Nomen „Kind“ ist groß und das Verb „ist“ steht am Ende.
+
+## Aufgaben von A1 bis B1
+- **A1, etwa 30 Wörter:** Du kannst morgen nicht zum Deutschkurs kommen. Schreib deiner Lehrerin: Warum? Wie lange? Was sind die Hausaufgaben?
+- **A2, etwa 40 Wörter:** Ein Freund zieht am Samstag um. Biete Hilfe an und frag nach der Uhrzeit. Was kannst du mitbringen?
+- **B1, etwa 80 Wörter:** Du warst in einem neuen Café. Erzähle einer Freundin davon. Was war gut, was nicht? Schlag ein Treffen dort vor.
+
+Welche Texte in einer Prüfung vorkommen, siehst du auf der [Seite über Deutschprüfungen](page:exams).
+
+> Korrigiere deinen Text erst am nächsten Tag. Dann siehst du mehr Fehler.
+
+faq: Korrigiert jemand meine Texte bei Deutsch Step by Step?
+Nein. In den Lektionen gibt es Schreibaufgaben mit einer Musterlösung. Du vergleichst und bewertest deinen Text selbst. Für eine persönliche Korrektur brauchst du eine Lehrkraft oder einen Tandempartner.
+
+faq: Muss ich mit der Hand schreiben?
+Für den Alltag reicht das Tippen. Machst du eine Prüfung auf Papier? Dann übe regelmäßig mit der Hand.
+=== ar
+titel: تعلّم الكتابة بالألمانية: نماذج رسائل وعبارات جاهزة
+seo: الكتابة بالألمانية: نماذج رسائل رسمية وشخصية
+meta: تدرّب على كتابة الرسائل بالألمانية: نموذج شخصي وآخر رسمي، وجدول عبارات مفيدة، وقائمة مراجعة سريعة، ومهام كتابة من مستوى A1 إلى B1.
+alt: امرأة تكتب رسالة على مكتبها
+---
+معظم ما تكتبه بالألمانية في حياتك اليومية رسائل قصيرة: تقبل دعوة، أو تؤجل موعدًا، أو تطلب معلومة. وكلها تتبع الخطة نفسها. احفظ نموذجين جيدًا وستتمكن من تعديلهما لمواقف كثيرة.
+
+## النموذج الأول: رسالة شخصية
+دعتك {Anna} إلى عيد ميلادها. تقبل الدعوة، وتوضح أنك ستتأخر، وتعرض أن تحضر شيئًا.
+
+{Liebe Anna,}
+
+{vielen Dank für deine Einladung. Ich komme sehr gern zu deiner Geburtstagsfeier am Samstag. Leider muss ich bis 18 Uhr arbeiten. Deshalb bin ich erst um halb acht bei dir.}
+
+{Soll ich etwas mitbringen? Ich kann zum Beispiel einen Salat machen.}
+
+{Bis Samstag und liebe Grüße}
+
+{Samir}
+
+اكتب {Liebe} للمرأة و{Lieber} للرجل، ويصح أيضًا {Hallo Anna,}. وبعد الفاصلة يبدأ النص بحرف صغير، إلا إذا كانت الكلمة الأولى اسمًا أو ضمير الاحترام {Sie}. وانتبه: {halb acht} تعني السابعة والنصف، لا الثامنة والنصف.
+
+## النموذج الثاني: رسالة رسمية
+لا تستطيع الحضور إلى موعد وتحتاج إلى موعد جديد.
+
+{Betreff: Termin am 12. März}
+
+{Sehr geehrte Frau Berger,}
+
+{am 12. März habe ich um 10 Uhr einen Termin bei Ihnen. Leider kann ich an diesem Tag nicht kommen, weil ich eine Prüfung habe.}
+
+{Könnten Sie mir bitte einen neuen Termin geben? Nachmittags habe ich immer Zeit.}
+
+{Vielen Dank im Voraus.}
+
+{Mit freundlichen Grüßen}
+
+{Nour Haddad}
+
+البنية سهلة التقليد: سبب الكتابة، ثم المشكلة، ثم الطلب، ثم الشكر. والرسالة الألمانية تدخل في الموضوع مباشرة، من غير مقدمة تحيات طويلة كما في كثير من الرسائل العربية. ولا توضع فاصلة بعد {Mit freundlichen Grüßen}. وإذا كنت لا تعرف الاسم فاكتب {Sehr geehrte Damen und Herren,}.
+
+quiz: كيف تكمل الرسالة بشكل صحيح بعد {Sehr geehrte Frau Berger,}؟
+- [ ] {Ich schreibe ihnen, weil ich eine Frage habe.}
+- [ ] {ich schreibe Ihnen, weil ich habe eine Frage.}
+- [x] {ich schreibe Ihnen, weil ich eine Frage habe.}
+! بعد الفاصلة نبدأ بحرف صغير، ونكتب {Ihnen} للاحترام بحرف كبير، وبعد {weil} يذهب الفعل إلى آخر الجملة.
+
+## عبارات مفيدة للرسائل
+التزم بعمود واحد. فالخلط بين {du} و{Sie} في نص واحد من أكثر الأخطاء وضوحًا.
+
+| الغرض | شخصي ({du}) | رسمي ({Sie}) |
+| التحية | {Liebe Anna, / Lieber Tom,} | {Sehr geehrte Frau Berger, / Sehr geehrter Herr Klein,} |
+| الشكر | {Danke für deine Nachricht.} | {Vielen Dank für Ihre Nachricht.} |
+| السبب | {Ich schreibe dir, weil …} | {Ich schreibe Ihnen, weil …} |
+| الطلب | {Kannst du mir bitte helfen?} | {Könnten Sie mir bitte helfen?} |
+| الاعتذار | {Tut mir leid, dass ich so spät antworte.} | {Bitte entschuldigen Sie die späte Antwort.} |
+| انتظار الرد | {Schreib mir bald.} | {Ich freue mich auf Ihre Antwort.} |
+| الختام | {Liebe Grüße / Bis bald} | {Mit freundlichen Grüßen} |
+
+أما {Viele Grüße} فهي حل وسط ودود، مثلًا لزميلة أو لمعلم.
+
+## راجع نصك في دقيقة
+1. هل أجبت عن كل نقاط المهمة؟
+2. هل الفعل في الموقع الثاني، وفي آخر الجملة بعد {weil} و{dass} و{wenn}؟
+3. هل تبدأ كل الأسماء بحرف كبير؟
+4. هل توجد فاصلة قبل {weil} و{dass} و{wenn} و{aber}؟
+5. هل استعملت {du} أو {Sie} من البداية إلى النهاية؟
+
+النقطة الثالثة جديدة على من يكتب بالعربية، إذ لا توجد فيها حروف كبيرة، فامنحها قراءة منفصلة. أما قاعدة النقطة الثانية فتجدها في [ترتيب الجملة والفعل في الموقع الثاني](tag:01-11).
+
+quiz: أي جملة مكتوبة بشكل صحيح؟
+- [x] {Ich kann nicht kommen, weil mein Kind krank ist.}
+- [ ] {Ich kann nicht kommen weil mein kind krank ist.}
+- [ ] {Ich kann nicht kommen, weil mein Kind ist krank.}
+! نحتاج إلى فاصلة قبل {weil}، وحرف كبير في الاسم {Kind}، والفعل {ist} في آخر الجملة.
+
+## مهام كتابة من A1 إلى B1
+اكتب مع ضبط الوقت، ثم استعمل قائمة المراجعة.
+
+- **A1، نحو 30 كلمة:** لا تستطيع الحضور غدًا إلى دورة الألمانية. اكتب لمعلمتك: السبب، والمدة، واسأل عن الواجب.
+- **A2، نحو 40 كلمة:** صديق لك ينتقل إلى بيت جديد يوم السبت. اعرض المساعدة، واسأل عن الوقت، واقترح ما يمكنك إحضاره.
+- **B1، نحو 80 كلمة:** زرت مقهى جديدًا. حدّث صديقة عنه، واذكر ما أعجبك وما لم يعجبك، واقترح لقاءً هناك.
+
+هذه الأطوال قريبة من المطلوب في امتحانات معهد غوته. وتعرض صفحة [امتحانات الألمانية](page:exams) أنواع النصوص المطلوبة في كل امتحان.
+
+> اترك نصك يومًا كاملًا قبل أن تصححه، فستجد أخطاء لم ترها من قبل.
+
+faq: هل يصحح أحد نصوصي في Deutsch Step by Step؟
+لا. في الدروس مهام كتابة مع حل نموذجي، وأنت تقارن نصك وتقيّمه بنفسك. وللتصحيح الشخصي تحتاج إلى معلم أو شريك لغوي.
+
+faq: هل يجب أن أكتب بخط اليد؟
+تدرّب بالطريقة التي ستحتاج إليها. للحياة اليومية تكفي الكتابة على لوحة المفاتيح. أما إذا كان امتحانك على الورق فاكتب بخط اليد بانتظام حتى يكفيك الوقت.

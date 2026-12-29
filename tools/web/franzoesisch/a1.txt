@@ -1,0 +1,59 @@
+name: Allemand A1
+adresse: cours-allemand-a1
+links: beginners, goethe, b1, courses
+=== fr
+titel: Cours d’allemand A1 : tes premières conversations
+seo: Cours d’allemand A1 en ligne : leçons et exercices
+meta: Le niveau A1 en allemand expliqué aux francophones : verbe en deuxième position, accusatif, verbes séparables, les huit leçons et deux exercices corrigés.
+alt: Un homme avec un café fait signe de la main dans une gare
+---
+Au niveau A1, tu apprends à te débrouiller dans des situations simples : faire connaissance, commander à manger, demander l’heure. Le cours compte huit leçons. Si tu ne connais pas encore les lettres et les nombres, commence par les [dix leçons gratuites](page:beginners).
+
+## Ce que tu sais faire après A1
+- te présenter et poser des questions sur le nom, l’origine et le métier
+- faire des achats et commander au restaurant
+- prendre rendez-vous avec le jour et l’heure
+- décrire ta chambre, tes vêtements et ta famille
+- raconter simplement ton week-end
+
+A1 est aussi le niveau demandé en général pour rejoindre un époux ou une épouse en Allemagne. Vérifie les exceptions auprès de l’ambassade.
+
+## Quatre points où l’allemand n’est pas le français
+**Le verbe est toujours en deuxième position.** En français : « Aujourd’hui, je cuisine. » En allemand, le sujet passe derrière le verbe : {Heute koche ich.}
+
+**L’article masculin change.** {Der Kaffee ist heiß.} Mais : {Ich nehme den Kaffee.} C’est l’accusatif. Le féminin, le neutre et le pluriel ne changent pas.
+
+**Le verbe se coupe en deux.** {Einkaufen} donne {Ich kaufe heute ein.} La première partie va à la fin.
+
+**L’adjectif après {sein} ne s’accorde pas.** « Elle est grande » se dit {Sie ist groß}, sans terminaison.
+
+quiz: Quelle phrase est correcte ?
+- [ ] {Am Montag ich habe einen Termin.}
+- [x] {Am Montag habe ich einen Termin.}
+- [ ] {Am Montag habe ich ein Termin.}
+! {Am Montag} occupe la première position, donc le verbe {habe} vient juste après. {Termin} est masculin : à l’accusatif, {einen}.
+
+## Les huit leçons
+| Leçon | Titre | Thèmes |
+| 1 | {Ich und die anderen} | saluer, origine, langues |
+| 2 | {Menschen und Dinge} | famille, objets, restaurant |
+| 3 | {Studentenleben} | heure, rendez-vous, supermarché |
+| 4 | {Wirtschaft trifft Kultur} | vivre et travailler en ville |
+| 5 | {Spiel und Spaß} | loisirs, sport, passé |
+| 6 | {Endlich ein Zimmer} | chercher une chambre, meubles |
+| 7 | {Kleider machen Freunde} | vêtements, couleurs, propositions |
+| 8 | {Grüezi in der Schweiz} | Berne, une fête, le chemin |
+
+## À quoi ressemble un texte A1 ?
+{Hallo, ich heiße Samira. Ich bin 29 Jahre alt und komme aus Tunesien. Jetzt wohne ich in Leipzig. Am Samstag kaufe ich auf dem Markt ein, und am Abend koche ich mit meinem Bruder.}
+
+Attention à l’âge : on dit {ich bin 29 Jahre alt}, avec « être », et non avec « avoir ». Écris maintenant le même texte sur toi.
+
+quiz: Comment dis-tu « J’ai vingt ans » ?
+- [ ] {Ich habe zwanzig Jahre.}
+- [x] {Ich bin zwanzig Jahre alt.}
+- [ ] {Ich bin zwanzig Jahre.}
+! L’allemand utilise {sein} et ajoute {alt} : {Ich bin zwanzig Jahre alt.}
+
+## Prix et préparation à l’examen
+Les leçons A1 font partie de [Premium](page:pricing), tout comme les simulations d’examen : trois séries au format Goethe, trois au format telc et trois au format ÖSD. Ce sont nos propres exercices, pas des sujets officiels. La page sur l’[examen Goethe](page:goethe) montre les épreuves et les points.

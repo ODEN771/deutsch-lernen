@@ -1,0 +1,156 @@
+tag: 03-25
+stufe: B1
+slug_de: bewerbungsunterlagen-in-deutschland
+links: work, writing, b1
+siehe: 01-22, 03-09, 01-13
+vokabeln:
+- die Bewerbung, -en | application | طلب التوظيف
+- der Lebenslauf, ¨-e | CV, résumé | السيرة الذاتية
+- das Anschreiben, - | cover letter | خطاب التقديم
+- das Zeugnis, -se | certificate, school report | الشهادة
+- das Arbeitszeugnis, -se | written reference from an employer | شهادة العمل
+- die Stelle, -n | position, job | الوظيفة
+- der Anhang, ¨-e | attachment | المرفق
+- sich bewerben um (+ Akkusativ), bewirbt sich, hat sich beworben | to apply for | يتقدم إلى وظيفة
+=== en
+titel: Applying for a job in Germany: the documents
+seo: German job application: CV, cover letter, references
+meta: What goes into a German job application: Lebenslauf, Anschreiben and Zeugnisse, why the photo is optional, and useful sentences for your email.
+alt: A man hands his application folder to a woman in an office
+---
+Many German job adverts end with the same request: {Bitte senden Sie uns Ihre vollständigen Bewerbungsunterlagen.} They mean a small package, usually a CV, a cover letter and copies of certificates. Read the advert closely, because some companies now ask for less, or only for an online form.
+
+## {Der Lebenslauf}: your CV
+A German CV is a table with short entries, not a text. Start with the most recent job and work backwards. One or two pages are common.
+
+Typical sections are {Persönliche Daten}, {Berufserfahrung}, {Ausbildung}, {Sprachkenntnisse} and {EDV-Kenntnisse} (computer skills). Write dates as month and year, and state your language levels: {Deutsch: B1, Arabisch: Muttersprache}.
+
+**The photo is optional.** No law requires one, and you may leave it out. Many applicants still add one and some employers are used to it, so it is your decision. If you use a photo, choose a recent, professional one.
+
+## {Das Anschreiben}: the cover letter
+Keep it to one page. Answer two questions: why this job, and what do you bring? Name one or two concrete examples instead of a list of qualities.
+
+- {Sehr geehrte Frau Weber,} Dear Ms Weber,
+- {hiermit bewerbe ich mich um die Stelle als Koch.} I am applying for the position of cook.
+- {Über eine Einladung zu einem Gespräch freue ich mich.} I look forward to an invitation to an interview.
+- {Mit freundlichen Grüßen} Yours sincerely
+
+After the comma in the greeting, the next line starts with a small letter, unless the word is a noun or a polite {Sie}.
+
+## {Die Zeugnisse}: certificates and references
+Send copies or scans, never originals. Choose the papers that matter for this job. If a certificate is in neither German nor English, add a translation.
+
+In place of a list of people to call, German employers know {das Arbeitszeugnis}, a written reference. When a job in Germany ends, employees have a legal right to one. It must be truthful and benevolent, which has led to a language of its own:
+
+| Phrase in the reference | Usual meaning |
+| {stets zu unserer vollsten Zufriedenheit} | very good |
+| {zu unserer vollen Zufriedenheit} | average |
+
+## The email
+Put everything into one PDF if the advert does not say otherwise, and give the file a clear name: {Bewerbung_Nora_Adel.pdf}. Two sentences are enough: {Im Anhang finden Sie meine Bewerbungsunterlagen. Für Fragen stehe ich Ihnen gern zur Verfügung.}
+
+> Ask someone to read your letter before you send it. A second pair of eyes finds the wrong company name you copied from the last application.
+
+If you are looking for a training place, read [what an Ausbildung is](tag:01-22) first. More language for the job is waiting on [German for work](page:work).
+
+quiz: Which document does a former employer write about you?
+- [ ] {der Lebenslauf}
+- [ ] {das Anschreiben}
+- [x] {das Arbeitszeugnis}
+! {Das Arbeitszeugnis} is the written reference from an employer. You write {den Lebenslauf} and {das Anschreiben} yourself.
+=== de
+titel: Bewerbung in Deutschland: Diese Unterlagen brauchst du
+seo: Bewerbungsunterlagen: Lebenslauf, Anschreiben, Zeugnis
+meta: Lebenslauf, Anschreiben, Zeugnisse: So stellst du deine Bewerbung zusammen. Mit nützlichen Sätzen und Tipps zum Foto und zum Arbeitszeugnis.
+alt: Ein Mann gibt einer Frau im Büro seine Bewerbungsmappe
+---
+„Bitte senden Sie uns Ihre vollständigen Bewerbungsunterlagen.“ Dieser Satz steht in vielen Stellenanzeigen. Gemeint sind meistens drei Dinge: der Lebenslauf, das Anschreiben und Kopien von Zeugnissen. Lies die Anzeige aber genau, denn manche Firmen wollen weniger oder nur ein Online-Formular.
+
+## Der Lebenslauf
+Ein deutscher Lebenslauf ist eine Tabelle mit kurzen Angaben. Die letzte Stelle steht oben. Üblich sind ein bis zwei Seiten. Diese Teile gehören dazu:
+
+- Persönliche Daten
+- Berufserfahrung
+- Ausbildung
+- Sprachkenntnisse, zum Beispiel: Deutsch B1
+
+Ein Foto ist freiwillig. Kein Gesetz verlangt es. Viele Bewerber schicken trotzdem eins mit. Du entscheidest selbst.
+
+## Das Anschreiben
+Schreib höchstens eine Seite. Erkläre, warum du diese Stelle möchtest und was du gut kannst. Diese Sätze helfen dir:
+
+- Sehr geehrte Frau Weber,
+- hiermit bewerbe ich mich um die Stelle als Koch.
+- Über eine Einladung zu einem Gespräch freue ich mich.
+- Mit freundlichen Grüßen
+
+## Die Zeugnisse
+Schick nur Kopien oder Scans, keine Originale. Ist ein Zeugnis weder auf Deutsch noch auf Englisch, dann leg eine Übersetzung dazu.
+
+Wenn ein Arbeitsverhältnis in Deutschland endet, hast du das Recht auf ein Arbeitszeugnis. Es muss wahr und wohlwollend sein. Deshalb klingen viele Sätze besser, als sie sind:
+
+| Satz im Zeugnis | Bedeutung |
+| stets zu unserer vollsten Zufriedenheit | sehr gut |
+| zu unserer vollen Zufriedenheit | durchschnittlich |
+
+## Die E-Mail
+Pack alles in eine PDF-Datei, wenn in der Anzeige nichts anderes steht. In die E-Mail schreibst du zum Beispiel: Im Anhang finden Sie meine Bewerbungsunterlagen.
+
+> Lass eine andere Person deine Bewerbung lesen. Sie findet Fehler, die du nicht mehr siehst.
+
+Suchst du einen Ausbildungsplatz? Dann lies zuerst, [was eine Ausbildung ist](tag:01-22).
+
+quiz: Welches Dokument schreibt ein früherer Arbeitgeber über dich?
+- [ ] der Lebenslauf
+- [ ] das Anschreiben
+- [x] das Arbeitszeugnis
+! Das Arbeitszeugnis kommt vom Arbeitgeber. Den Lebenslauf und das Anschreiben schreibst du selbst.
+=== ar
+titel: التقديم على وظيفة في ألمانيا: ما الوثائق المطلوبة؟
+seo: وثائق التقديم على عمل في ألمانيا: السيرة والخطاب
+meta: السيرة الذاتية وخطاب التقديم والشهادات: ماذا تتوقع الشركات الألمانية؟ وهل الصورة إلزامية؟ وما معنى Arbeitszeugnis؟ مع جمل جاهزة لرسالتك.
+alt: رجل يسلّم ملف طلب التوظيف إلى امرأة في مكتب
+---
+إذا قرأت في إعلان وظيفة عبارة {vollständige Bewerbungsunterlagen}، فالمقصود عادة ثلاثة أشياء: السيرة الذاتية وخطاب التقديم ونسخ من الشهادات. لكن اقرأ الإعلان بعناية، فبعض الشركات تكتفي بأقل من ذلك أو بنموذج على الإنترنت.
+
+## {Der Lebenslauf}: السيرة الذاتية
+السيرة الألمانية جدول ببيانات قصيرة وليست نصًا متصلًا. ابدأ بأحدث وظيفة ثم عد إلى الأقدم، والشائع صفحة أو صفحتان. ومن أقسامها المعتادة:
+
+- {Persönliche Daten} البيانات الشخصية
+- {Berufserfahrung} الخبرة المهنية
+- {Ausbildung} التعليم والتدريب
+- {Sprachkenntnisse} اللغات، مثل {Deutsch: B1, Arabisch: Muttersprache}
+
+**الصورة اختيارية.** لا يوجد قانون يلزمك بها. ما زال كثير من المتقدمين يرفقونها، وبعض أصحاب العمل معتادون عليها، لكن القرار لك. وإن اخترت إرفاقها فلتكن حديثة ومهنية.
+
+## {Das Anschreiben}: خطاب التقديم
+اكتفِ بصفحة واحدة تجيب عن سؤالين: لماذا هذه الوظيفة؟ وماذا تقدم أنت؟ والأسلوب الألماني هنا مباشر، فلا حاجة إلى مقدمة طويلة.
+
+- {Sehr geehrte Frau Weber,} السيدة فيبر المحترمة،
+- {hiermit bewerbe ich mich um die Stelle als Koch.} أتقدم بهذا الخطاب لوظيفة طباخ.
+- {Über eine Einladung zu einem Gespräch freue ich mich.} يسعدني أن تدعوني إلى مقابلة.
+- {Mit freundlichen Grüßen} مع أطيب التحيات
+
+بعد فاصلة التحية يبدأ السطر التالي بحرف صغير، ما لم تكن الكلمة اسمًا أو ضمير الاحترام {Sie}.
+
+## الشهادات و{Arbeitszeugnis}
+أرسل نسخًا لا أصولًا، واختر ما يخص الوظيفة. وإذا كانت شهادتك بالعربية فأرفق ترجمة إلى الألمانية أو الإنجليزية.
+
+عند انتهاء علاقة العمل في ألمانيا يحق للموظف قانونًا أن يحصل على {das Arbeitszeugnis}، وهي شهادة مكتوبة تقيّم عمله. ويجب أن تكون صادقة وبصيغة إيجابية، ولهذا نشأت لها لغة خاصة:
+
+| العبارة | معناها المعتاد |
+| {stets zu unserer vollsten Zufriedenheit} | جيد جدًا |
+| {zu unserer vollen Zufriedenheit} | متوسط |
+
+## رسالة البريد الإلكتروني
+اجمع الوثائق في ملف PDF واحد ما لم يطلب الإعلان غير ذلك، واكتب جملة قصيرة: {Im Anhang finden Sie meine Bewerbungsunterlagen.} تجدون وثائقي في المرفقات.
+
+> اطلب من شخص آخر أن يقرأ خطابك قبل إرساله، فقد يلاحظ اسم شركة أخرى بقي من طلب سابق.
+
+إذا كنت تبحث عن مكان للتدريب المهني، فابدأ بمقال [ما هو Ausbildung](tag:01-22)، ثم زر صفحة [الألمانية للعمل](page:work).
+
+quiz: أي وثيقة يكتبها عنك صاحب عمل سابق؟
+- [ ] {der Lebenslauf}
+- [ ] {das Anschreiben}
+- [x] {das Arbeitszeugnis}
+! {Das Arbeitszeugnis} يكتبه صاحب العمل. أما السيرة الذاتية وخطاب التقديم فتكتبهما بنفسك.

@@ -1,0 +1,169 @@
+tag: 05-07
+stufe: A2
+slug_de: fahrrad-woerter-auf-deutsch
+links: vocabulary, a2, speaking
+siehe: 05-17, 01-25, 04-26
+vokabeln:
+- das Fahrrad, ¨-er | bicycle | دراجة هوائية
+- der Radweg, -e | cycle path | مسار الدراجات
+- der Lenker, - | handlebars | مقود الدراجة
+- die Bremse, -n | brake | مكابح، فرامل
+- der Reifen, - | tyre | إطار
+- das Schloss, ¨-er | lock | قفل
+- schieben, schiebt, hat geschoben | to push | يدفع
+- aufpumpen, pumpt auf, hat aufgepumpt | to pump up | ينفخ (الإطار)
+=== en
+titel: German bicycle words
+seo: German bicycle words: parts, signs and repairs
+meta: German words for your bicycle: from Lenker to Klingel, the verbs you need on the road, signs for cyclists and the sentences for the repair shop.
+alt: A man with a helmet stands with his bicycle beside a cycle lane, a tram and an electric car
+---
+{Das Rad} means "wheel", and it is also the everyday word for the whole bicycle. So {Mein Rad ist kaputt} may be about one wheel or about your entire ride to work. If it matters, say {das Fahrrad}. In Switzerland you will hear {das Velo}.
+
+## From front to back
+
+| German | English |
+| {der Lenker} | handlebars |
+| {die Klingel} | bell |
+| {die Bremse} | brake |
+| {der Sattel} | saddle |
+| {das Pedal} | pedal |
+| {die Kette} | chain |
+| {der Reifen} | tyre |
+| {das Licht} | light |
+| {der Gepäckträger} | luggage rack |
+
+{Der Gepäckträger} is easy to take apart: {das Gepäck} is luggage, and {tragen} means to carry.
+
+## Verbs for the road
+- {Ich fahre mit dem Rad zur Arbeit.} I cycle to work. You can also say {Ich fahre Rad.}
+- {Hier musst du das Rad schieben.} You have to push your bike here.
+- {Ich schließe mein Rad am Zaun an.} I'm locking my bike to the fence.
+- {Er biegt links ab.} He is turning left.
+
+{Abschließen} means to lock something, and {anschließen} means to lock it to something fixed. A thief can carry away a bike that is only {abgeschlossen}.
+
+## Signs you will meet
+A round blue sign with a white bicycle marks a {Radweg} that cyclists must normally use. {Radfahrer frei} under another sign means that bikes are allowed there as well. {Radfahrer absteigen} asks you to get off.
+
+Adults may not ride on the pavement unless a sign allows it. Children under eight must ride there or on a separate cycle path. A helmet is recommended but not required by law. This is the position as of 2026; the article teaches words and does not replace the traffic rules.
+
+## At the repair shop
+Three sentences solve most problems:
+
+- {Ich habe einen Platten.} I have a flat tyre.
+- {Die Bremse funktioniert nicht richtig.} The brake doesn't work properly.
+- {Wann kann ich das Rad abholen?} When can I pick up the bike?
+
+You may be asked {Vorne oder hinten?} That means the front or the back wheel. If only air is missing, you need {die Luftpumpe}: {Kann ich hier meinen Reifen aufpumpen?}
+
+> Stick small labels on your bike for a week, or name five parts every time you unlock it. {Der Lenker, der Sattel, die Kette, die Bremse, das Schloss.}
+
+Why so many people choose this way of getting around is the subject of [cycling in Germany](tag:05-17). If you lose your way, use the questions from [asking for directions](tag:01-25).
+
+quiz: There is no air left in your tyre. What do you say at the repair shop?
+- [ ] {Ich habe einen Lenker.}
+- [x] {Ich habe einen Platten.}
+- [ ] {Ich habe einen Sattel.}
+! {Der Platten} is the everyday word for a flat tyre. {Der Lenker} is the handlebars, and {der Sattel} is the saddle.
+=== de
+titel: Rund ums Fahrrad: Wörter und Sätze
+seo: Fahrrad auf Deutsch: Teile, Schilder, Reparatur
+meta: Lenker, Sattel, Kette und Klingel: Lerne die wichtigsten Wörter für dein Fahrrad, für den Radweg und für die Fahrradwerkstatt.
+alt: Ein Mann mit Helm steht mit seinem Fahrrad neben einem Radweg, einer Straßenbahn und einem Elektroauto
+---
+„Mein Rad ist kaputt.“ Was ist kaputt? Vielleicht nur ein Rad, vielleicht das ganze Fahrrad. Im Alltag sagt man oft kurz „das Rad“. In der Schweiz sagt man „das Velo“.
+
+## Die Teile
+
+| Teil | Wofür? |
+| der Lenker | Damit lenkst du nach links und rechts. |
+| der Sattel | Darauf sitzt du. |
+| die Bremse | Damit hältst du an. |
+| die Klingel | Damit warnst du andere. |
+| das Licht | Damit sieht man dich im Dunkeln. |
+| der Gepäckträger | Darauf transportierst du eine Tasche. |
+
+Auch wichtig sind das Pedal, die Kette und der Reifen.
+
+## Unterwegs
+- Ich fahre mit dem Rad zur Arbeit.
+- Hier musst du das Rad schieben.
+- Er biegt links ab.
+- Ich schließe mein Rad am Zaun an.
+
+„Abschließen“ heißt: Das Schloss ist zu. „Anschließen“ heißt: Das Rad ist auch an etwas fest, zum Beispiel an einem Zaun.
+
+## Schilder
+Ein rundes blaues Schild mit einem weißen Fahrrad zeigt einen Radweg. Normalerweise musst du ihn dann benutzen. „Radfahrer frei“ bedeutet: Hier dürfen auch Fahrräder fahren. „Radfahrer absteigen“ bedeutet: Steig bitte ab.
+
+Erwachsene dürfen nicht auf dem Gehweg fahren, wenn kein Schild es erlaubt. Ein Helm ist keine Pflicht, aber er ist eine gute Idee (Stand 2026). Dieser Text hilft dir bei den Wörtern. Er ersetzt nicht die Verkehrsregeln.
+
+## In der Werkstatt
+- Ich habe einen Platten. (Im Reifen ist keine Luft.)
+- Die Bremse funktioniert nicht richtig.
+- Wann kann ich das Rad abholen?
+
+Vielleicht fragt man dich: „Vorne oder hinten?“ Fehlt nur ein bisschen Luft? Dann frag: „Kann ich hier meinen Reifen aufpumpen?“
+
+> Nenne jeden Tag fünf Teile von deinem Fahrrad. Sag immer auch den Artikel.
+
+Warum fahren so viele Menschen Rad? Das liest du im Text über das [Radfahren in Deutschland](tag:05-17). Wörter für den Weg findest du bei der [Wegbeschreibung](tag:01-25).
+
+quiz: In deinem Reifen ist keine Luft mehr. Was sagst du in der Werkstatt?
+- [ ] Ich habe einen Lenker.
+- [x] Ich habe einen Platten.
+- [ ] Ich habe einen Sattel.
+! „Der Platten“ ist das Alltagswort für einen Reifen ohne Luft. Am Lenker hältst du dich fest, auf dem Sattel sitzt du.
+=== ar
+titel: الدراجة بالألمانية: الأجزاء واللافتات والتصليح
+seo: كلمات الدراجة بالألمانية: الأجزاء واللافتات
+meta: تعلّم أسماء أجزاء الدراجة بالألمانية مع أدواتها، والأفعال التي تحتاج إليها في الطريق، ومعنى لافتات الدراجات، وثلاث جمل تكفيك عند المصلّح.
+alt: رجل يرتدي خوذة يقف مع دراجته قرب مسار للدراجات وترام وسيارة كهربائية
+---
+كلمة {das Rad} تعني «العجلة»، لكنها في الكلام اليومي تعني الدراجة كلها أيضًا. فإذا قال زميلك {Mein Rad ist kaputt} فالأرجح أن دراجته تعطلت. والاسم الكامل {das Fahrrad}، أما في سويسرا فستسمع {das Velo}.
+
+## أجزاء الدراجة
+
+| بالألمانية | بالعربية |
+| {der Lenker} | المقود |
+| {die Klingel} | الجرس |
+| {die Bremse} | المكابح |
+| {der Sattel} | المقعد |
+| {das Pedal} | الدواسة |
+| {die Kette} | السلسلة |
+| {der Reifen} | الإطار |
+| {das Licht} | الضوء |
+| {der Gepäckträger} | حامل الأمتعة |
+
+الكلمة الأخيرة طويلة لكنها منطقية: {das Gepäck} الأمتعة، و{tragen} يحمل.
+
+## في الطريق
+- {Ich fahre mit dem Rad zur Arbeit.} أذهب إلى العمل بالدراجة.
+- {Hier musst du das Rad schieben.} هنا عليك أن تنزل وتدفع الدراجة.
+- {Er biegt links ab.} ينعطف يسارًا.
+- {Ich schließe mein Rad am Zaun an.} أربط دراجتي بالسياج.
+
+لاحظ الفرق: {abschließen} تعني إغلاق القفل، و{anschließen} تعني ربط الدراجة بشيء ثابت. والثانية أكثر أمانًا، لأن الدراجة المقفلة وحدها يمكن حملها.
+
+## لافتات تهمّك
+اللافتة الزرقاء المستديرة التي عليها دراجة بيضاء تدل على {Radweg}، وعلى راكب الدراجة أن يستخدمه عادةً. وعبارة {Radfahrer frei} تعني أن الدراجات مسموح بها هنا أيضًا، أما {Radfahrer absteigen} فتطلب منك النزول عن الدراجة.
+
+ولا يجوز للكبار ركوب الدراجة على الرصيف إلا إذا سمحت بذلك لافتة. والخوذة غير إلزامية قانونًا، لكن يُنصح بها (حتى عام 2026). هذا المقال يعلّمك الكلمات ولا يغني عن قواعد المرور.
+
+## عند مصلّح الدراجات
+- {Ich habe einen Platten.} إطار دراجتي مثقوب أو فارغ.
+- {Die Bremse funktioniert nicht richtig.} المكابح لا تعمل جيدًا.
+- {Wann kann ich das Rad abholen?} متى أستطيع استلام الدراجة؟
+
+وقد يسألك: {Vorne oder hinten?} أي: الأمامي أم الخلفي؟ وإذا كان الإطار يحتاج إلى هواء فقط فاسأل: {Kann ich hier meinen Reifen aufpumpen?}
+
+> سمِّ خمسة أجزاء مع أدواتها كلما فتحت قفل دراجتك: {der Lenker, der Sattel, die Kette, die Bremse, das Schloss}.
+
+ولمعرفة سبب انتشار الدراجات اقرأ عن [ركوب الدراجات في ألمانيا](tag:05-17)، وإن ضللت الطريق فستفيدك [جمل السؤال عن الطريق](tag:01-25).
+
+quiz: لم يبقَ هواء في إطار دراجتك. ماذا تقول للمصلّح؟
+- [ ] {Ich habe einen Lenker.}
+- [x] {Ich habe einen Platten.}
+- [ ] {Ich habe einen Sattel.}
+! {Der Platten} هي الكلمة اليومية للإطار الفارغ. أما {der Lenker} فهو المقود، و{der Sattel} هو المقعد.

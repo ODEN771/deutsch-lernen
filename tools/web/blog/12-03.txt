@@ -1,0 +1,153 @@
+tag: 12-03
+stufe: B1
+slug_de: barrierefreiheit-in-deutschland
+links: b1, vocabulary, speaking
+siehe: 05-23, 01-10, 09-24
+vokabeln:
+- die Behinderung, -en | disability | إعاقة
+- die Barriere, -n | barrier | حاجز، عائق
+- barrierefrei | accessible | مهيّأ للجميع، بلا عوائق
+- der Rollstuhl, ¨-e | wheelchair | كرسي متحرك
+- der Aufzug, ¨-e | lift, elevator | مصعد
+- die Rampe, -n | ramp | منحدر (بدل الدرج)
+- die Gebärdensprache, -n | sign language | لغة إشارة
+- der Schwerbehindertenausweis, -e | severely disabled person's pass | بطاقة الإعاقة الشديدة
+=== en
+titel: Barrierefreiheit: German words for an accessible country
+seo: Accessibility in Germany: words, rights and phrases
+meta: Barrierefrei, Behinderung, Schwerbehindertenausweis: respectful German terms, useful questions and what the accessibility law covers since 2025.
+alt: A city crossing seen from above with a tram, a bus, a car, cyclists and people on foot
+---
+{Ist der Eingang stufenlos?} For someone in a wheelchair, the answer decides whether an evening out is possible at all. Parents with a pram ask it too. 3 December is the International Day of Persons with Disabilities, {der Internationale Tag der Menschen mit Behinderungen}. The United Nations proclaimed it in 1992.
+
+At the end of 2025 about 7.8 million people in Germany were officially recognised as severely disabled, 9.4 percent of the population. In just over 91 percent of cases the cause was an illness. Many disabilities cannot be seen.
+
+## Words that respect people
+Both {Menschen mit Behinderung} and {behinderte Menschen} are in use. If you know the person, use the word they choose.
+
+| Better avoid | Say instead |
+| {der Behinderte} | {der Mensch mit Behinderung} |
+| {an den Rollstuhl gefesselt} | {Sie benutzt einen Rollstuhl.} |
+| {taubstumm} | {gehörlos} or {taub} |
+
+A wheelchair does not tie anyone down, it gets people around. And deaf people are not mute: {die Deutsche Gebärdensprache} is recognised by law as a language of its own.
+
+## Questions you can use
+- {Gibt es hier einen Aufzug?} Is there a lift here?
+- {Der Aufzug ist außer Betrieb.} The lift is out of order.
+- {Haben Sie eine barrierefreie Toilette?} Do you have an accessible toilet?
+- {Ich höre schlecht. Können Sie das bitte aufschreiben?} I am hard of hearing. Could you write that down, please?
+
+If you would like to help, ask first: {Kann ich Ihnen helfen? Wenn ja, wie?} A {Nein, danke} is a complete answer.
+
+## What the law says
+The constitution says: {Niemand darf wegen seiner Behinderung benachteiligt werden.} Nobody may be disadvantaged because of a disability.
+
+By law, a place or a service is {barrierefrei} when people with disabilities can find it, reach it and use it in the usual way, without particular difficulty and generally without help.
+
+Since 28 June 2025 the {Barrierefreiheitsstärkungsgesetz} also covers many private businesses. It applies to new computers and e-book readers, for example, and to online shops and banking services for consumers. There are transition periods, and very small companies that provide services are exempt (as of 2026).
+
+## The pass
+{Der Schwerbehindertenausweis} is proof for certain rights, for instance at work or on public transport. You have to apply for it. It is for people whose {Grad der Behinderung} (GdB), the degree of disability, is at least 50. Letters show particular needs: B means that the person may bring a companion. The responsible office depends on where you live and is often called {Versorgungsamt}.
+
+> This article helps with the language and is not legal advice.
+
+If you need to make an appointment, look at the phrases for the [Bürgeramt](tag:09-24). For tickets, start with [public transport](tag:01-10).
+
+quiz: You want to know whether there are steps at the café door. What do you ask?
+- [ ] {Ist der Eingang kostenlos?}
+- [x] {Ist der Eingang stufenlos?}
+- [ ] {Ist der Eingang geöffnet?}
+! {Die Stufe} is a step, and {-los} means "without". {Kostenlos} means free of charge, {geöffnet} means open.
+=== de
+titel: Barrierefrei: Wörter, Rechte und nützliche Fragen
+seo: Barrierefreiheit in Deutschland: Wörter und Rechte
+meta: Wie spricht man respektvoll über Behinderung? Was bedeutet barrierefrei, und wofür ist der Schwerbehindertenausweis? Mit Fragen für den Alltag.
+alt: Eine Straßenkreuzung von oben mit Straßenbahn, Bus, Auto, Radfahrern und Fußgängern
+---
+„Ist der Eingang stufenlos?“ Diese Frage ist wichtig, wenn jemand einen Rollstuhl benutzt. Sie hilft aber auch Eltern mit einem Kinderwagen. Am 3. Dezember ist der Internationale Tag der Menschen mit Behinderungen. Die Vereinten Nationen haben ihn 1992 eingeführt.
+
+Ende 2025 waren in Deutschland rund 7,8 Millionen Menschen als schwerbehindert anerkannt. Das sind 9,4 Prozent der Bevölkerung. Die häufigste Ursache ist eine Krankheit. Viele Behinderungen sieht man nicht.
+
+## Respektvoll sprechen
+Man sagt „Menschen mit Behinderung“ oder „behinderte Menschen“. Am besten benutzt du das Wort, das die Person selbst benutzt.
+
+| Lieber nicht | Besser |
+| der Behinderte | der Mensch mit Behinderung |
+| an den Rollstuhl gefesselt | Sie benutzt einen Rollstuhl. |
+| taubstumm | gehörlos oder taub |
+
+Gehörlose Menschen sind nicht stumm. Die Deutsche Gebärdensprache ist gesetzlich als eigene Sprache anerkannt.
+
+## Fragen für den Alltag
+- Gibt es hier einen Aufzug?
+- Haben Sie eine barrierefreie Toilette?
+- Ich höre schlecht. Können Sie das bitte aufschreiben?
+- Kann ich Ihnen helfen? Wenn ja, wie?
+
+Frag immer zuerst, bevor du jemandem hilfst. Auch „Nein, danke“ ist eine gute Antwort.
+
+## Was im Gesetz steht
+Im Grundgesetz steht: „Niemand darf wegen seiner Behinderung benachteiligt werden.“ Barrierefrei ist ein Ort oder ein Angebot, wenn Menschen mit Behinderung es ohne besondere Schwierigkeiten und grundsätzlich ohne fremde Hilfe nutzen können.
+
+Seit dem 28. Juni 2025 gibt es auch für viele private Firmen neue Pflichten. Das Gesetz gilt zum Beispiel für neue Computer, für Onlineshops und für Bankdienstleistungen. Es gibt aber Übergangsfristen und Ausnahmen, zum Beispiel für sehr kleine Firmen, die Dienstleistungen anbieten (Stand 2026).
+
+## Der Schwerbehindertenausweis
+Mit diesem Ausweis kann man bestimmte Rechte nachweisen, zum Beispiel bei der Arbeit oder in Bus und Bahn. Man muss ihn beantragen. Der Grad der Behinderung (GdB) muss mindestens 50 sein. Der Buchstabe B bedeutet: Die Person darf eine Begleitperson mitnehmen. Welches Amt zuständig ist, hängt vom Wohnort ab. Oft heißt es Versorgungsamt.
+
+> Dieser Text hilft dir bei der Sprache. Er ist keine Rechtsberatung.
+
+Sätze für Termine findest du im Artikel über das [Bürgeramt](tag:09-24).
+
+quiz: Du möchtest wissen, ob es am Eingang vom Café Stufen gibt. Was fragst du?
+- [ ] Ist der Eingang kostenlos?
+- [x] Ist der Eingang stufenlos?
+- [ ] Ist der Eingang geöffnet?
+! „-los“ bedeutet „ohne“. Stufenlos heißt also: ohne Stufen. „Kostenlos“ heißt: Es kostet nichts.
+=== ar
+titel: كلمة barrierefrei: لغة تحترم الجميع وأسئلة مفيدة
+seo: ذوو الإعاقة في ألمانيا: كلمات وحقوق وجمل بالألمانية
+meta: كيف تتحدث عن الإعاقة بالألمانية باحترام؟ ما معنى barrierefrei، وما بطاقة Schwerbehindertenausweis، وأي أسئلة تفيدك عند المدخل والمصعد؟
+alt: تقاطع في مدينة يُرى من الأعلى، فيه ترام وحافلة وسيارة ودراجات ومشاة
+---
+{Ist der Eingang stufenlos?} هل المدخل بلا درج؟ على جواب هذا السؤال قد يتوقف دخول شخص يستعمل كرسيًا متحركًا إلى مقهى أو عيادة، وهو يفيد أيضًا من يدفع عربة أطفال. وفي 3 ديسمبر يحل اليوم الدولي للأشخاص ذوي الإعاقة، وقد أعلنته الأمم المتحدة عام 1992.
+
+في نهاية عام 2025 كان في ألمانيا نحو 7.8 مليون شخص معترف رسميًا بأن لديهم إعاقة شديدة، أي 9.4 في المئة من السكان. والسبب في أكثر من 91 في المئة من الحالات هو المرض. وكثير من الإعاقات لا تراه العين.
+
+## كلمات فيها احترام
+تُستعمل عبارتا {Menschen mit Behinderung} و{behinderte Menschen}، والأفضل أن تستعمل الكلمة التي يختارها الشخص لنفسه.
+
+| الأفضل تجنبه | البديل |
+| {der Behinderte} | {der Mensch mit Behinderung} |
+| {an den Rollstuhl gefesselt} | {Sie benutzt einen Rollstuhl.} |
+| {taubstumm} | {gehörlos} أو {taub} |
+
+العبارة الثانية معناها «مقيّد إلى الكرسي المتحرك»، والكرسي في الواقع وسيلة للحركة لا قيد. والصم ليسوا بُكمًا، فلغة الإشارة الألمانية {die Deutsche Gebärdensprache} معترف بها في القانون لغة قائمة بذاتها. وكما يُفضَّل في العربية أن نقول «الأشخاص ذوو الإعاقة»، تضع العبارة الألمانية الإنسان أولًا: {Menschen mit Behinderung}.
+
+## أسئلة تحتاج إليها
+- {Gibt es hier einen Aufzug?} هل يوجد مصعد هنا؟
+- {Der Aufzug ist außer Betrieb.} المصعد معطّل.
+- {Haben Sie eine barrierefreie Toilette?} هل لديكم مرحاض مهيّأ لذوي الإعاقة؟
+- {Ich höre schlecht. Können Sie das bitte aufschreiben?} سمعي ضعيف، هل يمكنكم كتابة ذلك من فضلكم؟
+
+وإذا أردت المساعدة فاسأل أولًا وانتظر الجواب: {Kann ich Ihnen helfen? Wenn ja, wie?} وإن سمعت {Nein, danke} فهذا جواب كافٍ.
+
+## ماذا يقول القانون؟
+في الدستور الألماني جملة واضحة: {Niemand darf wegen seiner Behinderung benachteiligt werden.} أي: لا يجوز الإضرار بأحد أو التمييز ضده بسبب إعاقته.
+
+ويكون المكان أو الخدمة {barrierefrei} في نظر القانون إذا استطاع الأشخاص ذوو الإعاقة الوصول إليه واستعماله بالطريقة المعتادة، بلا صعوبة خاصة ومن دون مساعدة الآخرين من حيث المبدأ.
+
+ومنذ 28 يونيو 2025 يشمل قانون {Barrierefreiheitsstärkungsgesetz} شركات خاصة كثيرة، مثل المتاجر الإلكترونية والخدمات المصرفية للمستهلكين، وكذلك الحواسيب الجديدة. وفيه فترات انتقالية، وتُستثنى منه الشركات الصغيرة جدًا التي تقدم خدمات (حتى عام 2026).
+
+## البطاقة
+{Der Schwerbehindertenausweis} بطاقة تثبت الحق في تسهيلات معينة، في العمل أو في وسائل النقل مثلًا. ولا تصدر إلا بطلب، وشرطها أن تكون درجة الإعاقة {Grad der Behinderung (GdB)} خمسين على الأقل. والحرف B عليها يعني أن لصاحبها أن يصطحب مرافقًا. أما الدائرة المختصة فتختلف حسب مكان السكن، وكثيرًا ما تسمى {Versorgungsamt}.
+
+> هذا المقال يساعدك في اللغة وليس استشارة قانونية. اسأل الدائرة المختصة أو مركز استشارة عن حالتك.
+
+ولحجز موعد تفيدك جمل [دائرة خدمات المواطنين Bürgeramt](tag:09-24)، وللتنقل ابدأ بمقال [التذاكر والمواصلات](tag:01-10).
+
+quiz: تريد أن تعرف هل عند مدخل المقهى درجات. ماذا تسأل؟
+- [ ] {Ist der Eingang kostenlos?}
+- [x] {Ist der Eingang stufenlos?}
+- [ ] {Ist der Eingang geöffnet?}
+! {Die Stufe} هي الدرجة، واللاحقة {-los} تعني «بلا». أما {kostenlos} فمعناها مجاني، و{geöffnet} معناها مفتوح.

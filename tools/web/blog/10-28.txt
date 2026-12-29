@@ -1,0 +1,158 @@
+tag: 10-28
+stufe: B1
+slug_de: woerter-fuer-krimis-und-geschichten
+links: vocabulary, reading, b1
+siehe: 10-08, 08-10, 08-27
+vokabeln:
+- der Krimi, -s | crime novel, crime film | رواية أو فيلم بوليسي
+- der Täter, - | culprit, offender (m.) | الجاني
+- der Zeuge, -n | witness (m.) | الشاهد
+- der Verdacht (meist Singular) | suspicion | شبهة، اشتباه
+- die Spur, -en | trace, clue | أثر، خيط يقود إلى الجاني
+- die Handlung, -en | plot | حبكة، أحداث القصة
+- spannend | exciting, gripping | مشوّق
+- verraten, verrät, hat verraten | to reveal, to give away | يفشي، يكشف
+=== en
+titel: German words for telling a story, with a small crime
+seo: German story words: tell a crime story step by step
+meta: Culprit, clue, suspicion, suddenly, shortly after: German words for crime stories and storytelling, a mini mystery and phrases for talking about books.
+alt: An older man in an armchair reads from a book to a small audience in a room full of bookshelves
+---
+{Eines Abends steht die Tür der Buchhandlung offen.} You want to know why, and that is all a story has to achieve in its first sentence. Crime stories are a good place to collect words, because they need people, places, a clear order of events and a reason to go on reading.
+
+## Who is who in a {Krimi}
+
+| German | English |
+| {der Täter, die Täterin} | the culprit |
+| {das Opfer} | the victim |
+| {der Zeuge, die Zeugin} | the witness |
+| {der Kommissar, die Kommissarin} | the police inspector |
+
+{Das Opfer} is neuter for men and women alike. {Der Zeuge} takes an extra {-n} in every form except the nominative singular: {Ich habe den Zeugen gesehen.}
+
+The police follow {eine Spur}, a clue or trail. They have {einen Verdacht}, a suspicion. In the end, somebody makes {ein Geständnis}, a confession.
+
+## Words that move time
+A story becomes easy to follow when the listener always knows how much time has passed.
+
+- Beginning: {eines Abends}, {eines Tages}
+- Surprise: {plötzlich}, {auf einmal}, {in diesem Moment}
+- Next step: {kurz darauf}, {wenig später}, {am nächsten Morgen}
+- End: {schließlich}, {am Ende}
+
+These expressions often stand first, and the verb follows at once: {Plötzlich ging das Licht aus.} One curiosity: it is {eines Nachts}, although {die Nacht} is feminine. It copies {eines Tages}.
+
+## A mini mystery
+{Eines Abends ging Frau Adler noch einmal in ihre Buchhandlung. Die Tür war offen. Plötzlich hörte sie ein Geräusch. In diesem Moment ging das Licht aus. Kurz darauf lief jemand auf die Straße. Am nächsten Morgen fehlte nur ein einziges Buch: der Krimi, den sie selbst geschrieben hatte.}
+
+Who was it? Write three more sentences. Use {der Verdacht}, {der Zeuge} and {schließlich}. The verb forms are the [Präteritum](tag:04-16), the usual tense for written stories. {Geschrieben hatte} lies one step further back, in the [Plusquamperfekt](tag:08-27).
+
+## Talking about a book or film
+- {Es geht um einen Diebstahl.} It is about a theft.
+- {Die Handlung spielt in Leipzig.} The story is set in Leipzig.
+- {Das Ende hat mich überrascht.} The ending surprised me.
+- {Verrat mir bitte nicht den Schluss!} Please don't tell me the ending.
+
+> Do not mix these up: {Das Buch ist spannend} means it is gripping. {Ich bin gespannt} means I am curious to see what happens.
+
+If you prefer watching to reading, begin with the [Sunday crime series Tatort](tag:10-08).
+
+quiz: Which word fits? {Ich konnte nicht aufhören zu lesen. Das Buch war so ___.}
+- [ ] {gespannt}
+- [x] {spannend}
+- [ ] {Spannung}
+! A book is {spannend}, gripping. {Gespannt} describes a curious person, and {die Spannung} is a noun, so it cannot follow {so} here.
+=== de
+titel: Eine Geschichte erzählen: Wörter aus dem Krimi
+seo: Wörter für Krimis und Geschichten: Täter, Spur …
+meta: Täter, Zeuge, Spur und Verdacht: Lerne Wörter für spannende Geschichten, lies einen kurzen Krimi und sprich über Bücher und Filme.
+alt: Ein älterer Mann sitzt in einem Sessel und liest einer kleinen Gruppe in einem Raum voller Bücher vor
+---
+Eines Abends steht die Tür der Buchhandlung offen. Warum? Schon möchte man weiterlesen. In einem Krimi lernst du viele Wörter, die du auch für andere Geschichten brauchst.
+
+## Die Personen
+- **Der Täter** oder **die Täterin** hat etwas Verbotenes getan.
+- **Das Opfer** ist die Person, der etwas Schlimmes passiert ist. Das Wort ist immer neutral.
+- **Der Zeuge** oder **die Zeugin** hat etwas gesehen oder gehört.
+- **Der Kommissar** oder **die Kommissarin** arbeitet bei der Polizei.
+
+Die Polizei findet eine Spur und hat einen Verdacht. Am Ende gibt es oft ein Geständnis: Der Täter sagt, dass er es war.
+
+## Wörter für die Zeit
+
+| Teil der Geschichte | Wörter |
+| Anfang | eines Abends, eines Tages |
+| Überraschung | plötzlich, auf einmal, in diesem Moment |
+| nächster Schritt | kurz darauf, wenig später, am nächsten Morgen |
+| Ende | schließlich, am Ende |
+
+Diese Wörter stehen oft auf Position 1. Danach kommt sofort das Verb: Plötzlich ging das Licht aus.
+
+## Ein kleiner Krimi
+Eines Abends ging Frau Adler noch einmal in ihre Buchhandlung. Die Tür war offen. Plötzlich hörte sie ein Geräusch. In diesem Moment ging das Licht aus. Kurz darauf lief jemand auf die Straße. Am nächsten Morgen fehlte nur ein einziges Buch: der Krimi, den sie selbst geschrieben hatte.
+
+Wer war es? Schreib drei Sätze weiter. Geschriebene Geschichten stehen meistens im [Präteritum](tag:04-16).
+
+## Über ein Buch oder einen Film sprechen
+- Es geht um einen Diebstahl.
+- Die Handlung spielt in Leipzig.
+- Das Ende hat mich überrascht.
+- Verrat mir bitte nicht den Schluss!
+
+> Das Buch ist spannend. Aber: Ich bin gespannt, wie es endet.
+
+Du siehst lieber fern? Dann lies den Artikel über den [Tatort](tag:10-08).
+
+quiz: Welches Wort passt? Ich konnte nicht aufhören zu lesen. Das Buch war so ___.
+- [ ] gespannt
+- [x] spannend
+- [ ] Spannung
+! Ein Buch ist spannend. Gespannt ist eine Person, die neugierig ist. „Die Spannung“ ist ein Nomen.
+=== ar
+titel: كلمات ألمانية لرواية قصة مشوّقة: من الشاهد إلى الجاني
+seo: كلمات القصص البوليسية بالألمانية مع قصة قصيرة
+meta: الجاني والشاهد والأثر والشبهة، ثم «فجأة» و«بعد قليل»: كلمات ألمانية لسرد القصص، مع لغز قصير وجمل للحديث عن كتاب أو فيلم من دون كشف نهايته.
+alt: رجل متقدم في السن يجلس على كرسي ويقرأ من كتاب أمام مجموعة صغيرة في غرفة مليئة بالكتب
+---
+{Eines Abends steht die Tür der Buchhandlung offen.} ذات مساء كان باب المكتبة مفتوحًا. لماذا؟ ما دمت تسأل، فقد نجحت الجملة الأولى. والقصة البوليسية {der Krimi} كنز لمتعلم اللغة، ففيها أشخاص وأماكن وأحداث مرتبة وسبب يدفعك إلى متابعة القراءة.
+
+## شخصيات القصة
+
+| بالألمانية | المعنى |
+| {der Täter, die Täterin} | الجاني، الجانية |
+| {das Opfer} | الضحية |
+| {der Zeuge, die Zeugin} | الشاهد، الشاهدة |
+| {der Kommissar, die Kommissarin} | مفتش الشرطة، المفتشة |
+
+كلمة {das Opfer} محايدة سواء كانت الضحية رجلًا أم امرأة، تمامًا كما نقول «الضحية» بالتأنيث للاثنين. وتتبع الشرطة {eine Spur} أي أثرًا، ولديها {ein Verdacht} أي شبهة، وفي النهاية يأتي غالبًا الاعتراف {das Geständnis}.
+
+## كلمات تحرّك الزمن
+- البداية: {eines Abends} ذات مساء، {eines Tages} ذات يوم
+- المفاجأة: {plötzlich} فجأة، {in diesem Moment} في تلك اللحظة
+- الخطوة التالية: {kurz darauf} بعد قليل، {am nächsten Morgen} في صباح اليوم التالي
+- النهاية: {schließlich} أخيرًا
+
+كثيرًا ما تتصدر هذه الكلمات الجملة، ويأتي الفعل بعدها مباشرة ثم الفاعل: {Plötzlich ging das Licht aus.} وهذا قريب من قولنا «فجأة انطفأ الضوء».
+
+## لغز قصير
+{Eines Abends ging Frau Adler noch einmal in ihre Buchhandlung. Die Tür war offen. Plötzlich hörte sie ein Geräusch. In diesem Moment ging das Licht aus. Kurz darauf lief jemand auf die Straße. Am nächsten Morgen fehlte nur ein einziges Buch: der Krimi, den sie selbst geschrieben hatte.}
+
+عادت السيدة أدلر ذات مساء إلى مكتبتها فوجدت الباب مفتوحًا. سمعت صوتًا، وانطفأ الضوء، ثم ركض شخص إلى الشارع. وفي الصباح لم ينقص سوى كتاب واحد: الرواية البوليسية التي كتبتها بنفسها.
+
+من الفاعل؟ أكمل القصة بثلاث جمل ألمانية فيها {der Verdacht} و{der Zeuge} و{schließlich}. أما زمن السرد المكتوب فتجده في مقال [Präteritum](tag:04-16).
+
+## الحديث عن كتاب أو فيلم
+- {Es geht um einen Diebstahl.} يدور الأمر حول سرقة.
+- {Die Handlung spielt in Leipzig.} تجري الأحداث في لايبزيغ.
+- {Das Ende hat mich überrascht.} فاجأتني النهاية.
+- {Verrat mir bitte nicht den Schluss!} لا تكشف لي النهاية من فضلك.
+
+> لا تخلط بينهما: {Das Buch ist spannend} الكتاب مشوّق، أما {Ich bin gespannt} فتعني أنا متشوق لأعرف ما سيحدث.
+
+وإن كنت تفضل المشاهدة على القراءة، فابدأ بمسلسل الأحد البوليسي [Tatort](tag:10-08).
+
+quiz: أي كلمة تناسب الفراغ؟ {Ich konnte nicht aufhören zu lesen. Das Buch war so ___.}
+- [ ] {gespannt}
+- [x] {spannend}
+- [ ] {Spannung}
+! الكتاب {spannend} أي مشوّق. أما {gespannt} فتصف شخصًا متشوقًا، و{die Spannung} اسم لا صفة.

@@ -1,0 +1,146 @@
+tag: 12-24
+stufe: A2
+slug_de: heiligabend-in-deutschland
+links: a2, reading, vocabulary
+siehe: 12-25, 11-27, 12-07
+vokabeln:
+- der Heiligabend, -e | Christmas Eve | ليلة عيد الميلاد
+- die Bescherung, -en | giving out of Christmas presents | توزيع هدايا العيد
+- das Christkind (singular) | Christ Child (brings presents) | الطفل يسوع (يحضر الهدايا)
+- das Krippenspiel, -e | nativity play | تمثيلية ميلاد المسيح
+- der Gottesdienst, -e | church service | قداس، صلاة في الكنيسة
+- der Kartoffelsalat, -e | potato salad | سلطة البطاطس
+- schmücken, schmückt, hat geschmückt | to decorate | يزيّن
+=== en
+titel: Heiligabend: how Christmas Eve works in Germany
+seo: Heiligabend: Christmas Eve in Germany explained
+meta: Until when are shops open on 24 December, when do families open presents, and what does Bescherung mean? Customs, words and sentences for Heiligabend.
+alt: Many people hold candles in the evening in a square in front of a lit church, under trees with autumn leaves
+---
+Buy your milk in the morning. On 24 December, {Heiligabend}, the day starts like any other working day and then slows down. By late afternoon many streets are quiet.
+
+## Not a public holiday, but a short day
+
+{Heiligabend} is not a public holiday in Germany. Many people work in the morning, others have taken the day off.
+
+Shop hours are a matter for the federal states. If 24 December falls on a weekday or a Saturday, shops in Bavaria, Berlin, North Rhine-Westphalia and Baden-Württemberg, for example, must close by 2 p.m. (as of 2026). Many close earlier. If the day is a Sunday, the rules differ more from state to state. Petrol stations, pharmacies on duty and shops in large railway stations have rules of their own.
+
+- {Wie lange haben Sie an Heiligabend geöffnet?}
+- {Wir schließen heute um 13 Uhr.}
+
+In the evening buses and trains may run less often, so check the timetable for your way home.
+
+## From afternoon to evening
+
+There is no single programme, and every family has its own order. These parts are common:
+
+- {den Baum schmücken}: some families decorate the tree only on this day.
+- {in die Kirche gehen}: many churches offer a service with a {Krippenspiel}, a nativity play, in the afternoon and another service late at night.
+- {zusammen essen}: potato salad with sausages is a classic because it is quick to prepare. Others cook a big meal.
+- {die Bescherung}: this is the moment when people give each other their presents.
+
+For children, the wait before the {Bescherung} is long. In some homes a small bell rings when they may come in. Whether {das Christkind} or {der Weihnachtsmann} has been there depends on the region and the family.
+
+## Not everyone celebrates
+
+Some people celebrate without any religious meaning, and others do not celebrate at all. They meet friends, watch films or work, for example in hospitals. In many towns churches and associations invite people who do not want to be alone.
+
+A friendly question is fine: {Was machst du an Heiligabend?} And possible answers are:
+
+- {Wir feiern mit der Familie.}
+- {Ich muss arbeiten.}
+- {Ich feiere nicht, aber ich genieße die Ruhe.}
+
+> The word {Bescherung} has a second, ironic use. {Das ist ja eine schöne Bescherung!} means "What a mess!"
+
+The two days that follow are real public holidays. Read what happens on the [first and second Christmas days](tag:12-25), or learn the basic words with [Christmas vocabulary for beginners](tag:11-27).
+
+quiz: Complete the sentence: {Was macht ihr ___ Heiligabend?}
+- [ ] {in}
+- [x] {an}
+- [ ] {um}
+! With days, German uses {an}: {an Heiligabend}, {am Montag}. {Um} goes with clock times: {um 18 Uhr}.
+=== de
+titel: Heiligabend: Was passiert am 24. Dezember?
+seo: Heiligabend in Deutschland: Bräuche und Wörter
+meta: Wie lange sind die Geschäfte am 24. Dezember offen, und was ist die Bescherung? Einfach erklärt, mit Wörtern und Sätzen für den Abend.
+alt: Viele Menschen halten am Abend Kerzen vor einer beleuchteten Kirche, die Bäume haben Herbstblätter
+---
+Kauf deine Milch am besten am Morgen. Der 24. Dezember heißt Heiligabend. Am Vormittag arbeiten viele Menschen noch, aber am Nachmittag wird es ruhig.
+
+## Kein Feiertag, aber ein kurzer Tag
+Heiligabend ist kein gesetzlicher Feiertag. Die Geschäfte schließen aber früh. Die Regeln macht jedes Bundesland selbst. In Bayern, Berlin, Nordrhein-Westfalen und Baden-Württemberg müssen die Läden zum Beispiel spätestens um 14 Uhr schließen (Stand 2026). Viele machen schon früher zu. Ist der 24. Dezember ein Sonntag, gelten andere Regeln.
+
+- Wie lange haben Sie an Heiligabend geöffnet?
+- Wir schließen heute um 13 Uhr.
+
+Am Abend fahren oft weniger Busse und Bahnen. Sieh vorher in den Fahrplan.
+
+## Der Nachmittag und der Abend
+Jede Familie feiert anders. Das machen viele:
+
+- Sie schmücken den Baum.
+- Sie gehen in die Kirche. Dort gibt es oft ein Krippenspiel: Kinder spielen die Geschichte von der Geburt von Jesus.
+- Sie essen zusammen, zum Beispiel Kartoffelsalat mit Würstchen.
+- Sie geben sich Geschenke. Das ist die Bescherung.
+
+Wer bringt den Kindern die Geschenke? In manchen Familien ist es das Christkind, in anderen der Weihnachtsmann.
+
+## Nicht alle feiern
+Manche Menschen feiern ohne Religion, andere feiern gar nicht. Einige müssen arbeiten, zum Beispiel im Krankenhaus. Frag einfach: „Was machst du an Heiligabend?“ Mögliche Antworten sind:
+
+- Wir feiern mit der Familie.
+- Ich muss arbeiten.
+- Ich feiere nicht, aber ich genieße die Ruhe.
+
+> „Das ist ja eine schöne Bescherung!“ ist ironisch. Es bedeutet: Hier ist etwas schiefgegangen.
+
+Danach kommen zwei richtige Feiertage: [der erste und der zweite Weihnachtstag](tag:12-25). Einfache Wörter zum Fest findest du im [Wortschatz zu Weihnachten](tag:11-27).
+
+quiz: Ergänze: Was macht ihr ___ Heiligabend?
+- [ ] in
+- [x] an
+- [ ] um
+! Bei Tagen steht „an“: an Heiligabend, am Montag. „Um“ steht bei der Uhrzeit: um 18 Uhr.
+=== ar
+titel: ليلة عيد الميلاد في ألمانيا: ماذا يعني Heiligabend؟
+seo: ليلة عيد الميلاد في ألمانيا Heiligabend: عادات وكلمات
+meta: متى تغلق المتاجر في ألمانيا يوم 24 ديسمبر؟ وما معنى Bescherung؟ عادات ليلة عيد الميلاد وكلماتها وجمل قصيرة تسأل بها زملاءك وجيرانك.
+alt: أشخاص كثيرون يحملون الشموع مساءً في ساحة أمام كنيسة مضاءة وتظهر أشجار بأوراق خريفية
+---
+إن كنت تحتاج إلى خبز أو حليب فاشترِه صباحًا. يوم 24 ديسمبر، واسمه {der Heiligabend}، يبدأ كأي يوم عمل ثم تهدأ الشوارع بعد الظهر.
+
+## ليس عطلة رسمية، لكنه يوم قصير
+لا يُعد هذا اليوم عطلة رسمية في ألمانيا، فكثيرون يعملون صباحًا وآخرون يأخذون إجازة. أما مواعيد المتاجر فتحددها كل ولاية. فإذا لم يكن اليوم يوم أحد، وجب على المتاجر في بافاريا وبرلين وشمال الراين-وستفاليا وبادن-فورتمبيرغ مثلًا أن تغلق في الثانية ظهرًا على الأكثر (حتى عام 2026)، ويغلق كثير منها قبل ذلك. وإذا وافق يوم أحد اختلفت القواعد أكثر بين الولايات.
+
+- {Wie lange haben Sie an Heiligabend geöffnet?} إلى متى تفتحون ليلة العيد؟
+- {Wir schließen heute um 13 Uhr.} نغلق اليوم في الواحدة ظهرًا.
+
+وقد تقل الحافلات والقطارات في المساء، فراجع المواعيد قبل أن تخرج.
+
+## من العصر إلى المساء
+لكل عائلة ترتيبها، لكن هذه عادات منتشرة:
+
+- {den Baum schmücken} تزيين الشجرة، وبعض العائلات تتركه لهذا اليوم.
+- {in die Kirche gehen} الذهاب إلى الكنيسة، وفيها كثيرًا ما يقدم الأطفال تمثيلية عن ميلاد المسيح اسمها {das Krippenspiel}.
+- {zusammen essen} العشاء معًا، ومن أشهر أطباقه سلطة البطاطس مع النقانق لأنها سهلة التحضير.
+- {die Bescherung} لحظة تبادل الهدايا.
+
+والأطفال ينتظرون هذه اللحظة طوال اليوم. ومن يحضر الهدايا؟ {das Christkind} أو {der Weihnachtsmann}، بحسب المنطقة والعائلة. ولعلك تلاحظ الشبه بالعيد في بلادنا: زيارات وطعام وأطفال ينتظرون، مع اختلاف المناسبة.
+
+## من لا يحتفل
+يحتفل بعض الناس من دون معنى ديني، وبعضهم لا يحتفل أبدًا أو يعمل، كما في المستشفيات. وفي مدن كثيرة تدعو الكنائس والجمعيات من لا يريد أن يبقى وحده. اسأل زميلك: {Was machst du an Heiligabend?} وإن سألك فيمكنك أن تجيب:
+
+- {Wir feiern mit der Familie.} نحتفل مع العائلة.
+- {Ich muss arbeiten.} عليّ أن أعمل.
+- {Ich feiere nicht, aber ich genieße die Ruhe.} لا أحتفل، لكنني أستمتع بالهدوء.
+
+> لكلمة {Bescherung} استعمال ساخر: {Das ist ja eine schöne Bescherung!} أي: يا لها من ورطة!
+
+بعد هذا اليوم تأتي عطلتان رسميتان، اقرأ عنهما في [يومي عيد الميلاد الأول والثاني](tag:12-25). ولأساسيات المفردات راجع [كلمات عيد الميلاد](tag:11-27).
+
+quiz: أكمل الجملة: {Was macht ihr ___ Heiligabend?}
+- [ ] {in}
+- [x] {an}
+- [ ] {um}
+! مع الأيام نستعمل {an}: {an Heiligabend} و{am Montag}. أما {um} فمع الساعة: {um 18 Uhr}.

@@ -1,0 +1,156 @@
+tag: 03-12
+stufe: B1
+slug_de: bankkonto-in-deutschland-eroeffnen
+links: speaking, b1, work, vocabulary
+siehe: 02-12, 01-08, 02-01
+vokabeln:
+- das Girokonto, -konten | current account | حساب جارٍ
+- ein Konto eröffnen, eröffnet, hat eröffnet | to open an account | يفتح حسابًا
+- die Überweisung, -en | bank transfer | حوالة مصرفية
+- der Dauerauftrag, ¨-e | standing order | أمر دفع دائم
+- die Lastschrift, -en | direct debit | خصم مباشر
+- der Kontoauszug, ¨-e | bank statement | كشف حساب
+- abheben, hebt ab, hat abgehoben | to withdraw (money) | يسحب (نقودًا)
+- die Gebühr, -en | fee | رسم
+=== en
+titel: Opening a bank account in German
+seo: Open a bank account in Germany: words and phrases
+meta: Which German words you need at the bank, what to ask before you sign, which documents to bring and what the right to a Basiskonto means.
+alt: A woman talks to a bank clerk at the counter
+---
+{Ich möchte gern ein Girokonto eröffnen.} With this sentence the conversation at the counter can begin. A {Girokonto} is an everyday account for your salary, your rent and your card. What comes next is mostly a matter of ten words and four good questions.
+
+## What to bring
+Always bring a valid passport or identity card. The bank must check who you are. Many banks want more than that, for example proof of your address or your residence permit, so ask when you make the appointment:
+
+- {Welche Unterlagen soll ich mitbringen?} Which documents should I bring?
+- {Reicht mein Reisepass, oder brauchen Sie auch eine Meldebescheinigung?} Is my passport enough, or do you also need a registration certificate?
+
+You receive the {Meldebescheinigung} from the town office where you [register your address](tag:02-12).
+
+## Four questions before you sign
+1. {Was kostet das Konto im Monat?}
+2. {Gibt es Bedingungen, zum Beispiel einen Mindesteingang?} Some accounts are only free if a certain sum comes in each month.
+3. {An welchen Automaten kann ich kostenlos Geld abheben?}
+4. {Hat das Konto einen Dispo?} {Der Dispo} is an agreed overdraft. You pay interest as soon as you use it.
+
+You do not have to sign on the same day. {Ich möchte mir das in Ruhe durchlesen} is a perfectly polite sentence.
+
+## Words on your screen
+
+| German | What happens |
+| {die Überweisung} | you send money once |
+| {der Dauerauftrag} | the same amount goes out regularly, such as rent |
+| {die Lastschrift} | a company collects the money with your permission |
+| {der Kontoauszug} | the list of everything that came in and went out |
+
+Do not be surprised at the doctor's: {die Überweisung} is also the word for a referral to a specialist.
+
+## If a bank says no
+Consumers who are legally resident in the EU generally have a right to a basic account, {das Basiskonto}. This includes asylum seekers, people with a {Duldung} and people without a fixed address (as of 2026). You can pay in money, withdraw it, make transfers and pay by card. The bank does not have to offer an overdraft, and it may charge a reasonable fee.
+
+Ask for the form {Antrag auf Abschluss eines Basiskontovertrags}. Once your application is complete, the bank has ten business days to make you an offer. It may refuse only for certain legal reasons, for instance because you already have a usable account in Germany. If you think a refusal is wrong, the financial regulator BaFin checks the case free of charge.
+
+> Never give your PIN or TAN to anyone, on the phone, by e-mail or in a chat.
+
+This article helps with the language and is not financial advice. If the sums are still too fast for you, practise [numbers and prices](tag:01-08) first.
+
+quiz: Your bank should send the same rent to your landlord every month. What do you set up?
+- [ ] {einen Kontoauszug}
+- [x] {einen Dauerauftrag}
+- [ ] {eine Geheimzahl}
+! With a {Dauerauftrag} you tell the bank once, and it then sends the same amount regularly. {Der Kontoauszug} only shows the payments, and {die Geheimzahl} is your PIN.
+=== de
+titel: Ein Konto eröffnen: So sprichst du mit der Bank
+seo: Konto eröffnen in Deutschland: Wörter und Sätze
+meta: Welche Unterlagen brauchst du, welche Fragen sind wichtig und was ist ein Basiskonto? Wörter und Sätze für dein Gespräch bei der Bank.
+alt: Eine Frau spricht am Schalter mit einem Bankangestellten
+---
+„Ich möchte gern ein Girokonto eröffnen.“ So kannst du das Gespräch am Schalter beginnen. Ein Girokonto brauchst du im Alltag, zum Beispiel für dein Gehalt, deine Miete und deine Karte.
+
+## Was du mitbringst
+Du brauchst einen gültigen Reisepass oder Personalausweis, denn die Bank muss deine Identität prüfen. Manche Banken möchten weitere Unterlagen sehen. Frag deshalb vor dem Termin:
+
+- Welche Unterlagen soll ich mitbringen?
+- Reicht mein Reisepass, oder brauchen Sie auch eine Meldebescheinigung?
+
+Die Meldebescheinigung bekommst du bei der [Anmeldung](tag:02-12).
+
+## Vier Fragen vor der Unterschrift
+1. Was kostet das Konto im Monat?
+2. Gibt es Bedingungen, zum Beispiel einen Mindesteingang?
+3. An welchen Automaten kann ich kostenlos Geld abheben?
+4. Hat das Konto einen Dispo?
+
+Mit einem Dispo kannst du mehr Geld ausgeben, als auf dem Konto ist. Dafür bezahlst du aber Zinsen. Du musst nicht sofort unterschreiben. Sag einfach: „Ich möchte mir das in Ruhe durchlesen.“
+
+## Wichtige Wörter
+
+| Wort | Bedeutung |
+| die Überweisung | Du schickst einmal Geld. |
+| der Dauerauftrag | Die Bank schickt regelmäßig den gleichen Betrag. |
+| die Lastschrift | Eine Firma bucht mit deiner Erlaubnis Geld ab. |
+| der Kontoauszug | Du siehst alle Einnahmen und Ausgaben. |
+
+## Das Recht auf ein Basiskonto
+Wer sich legal in der EU aufhält, hat in der Regel ein Recht auf ein Basiskonto. Das gilt auch für Asylsuchende, für Menschen mit einer Duldung und für Menschen ohne festen Wohnsitz (Stand 2026). Mit diesem Konto kannst du Geld einzahlen, abheben und überweisen und mit Karte bezahlen. Die Bank darf dafür eine angemessene Gebühr verlangen. Einen Dispo muss sie nicht anbieten.
+
+Nach dem vollständigen Antrag hat die Bank zehn Geschäftstage Zeit. Ablehnen darf sie nur aus bestimmten Gründen, zum Beispiel wenn du schon ein nutzbares Konto in Deutschland hast. Bei einer Ablehnung kannst du dich an die BaFin wenden. Sie prüft den Fall kostenlos.
+
+> Gib deine PIN und deine TAN niemals weiter, auch nicht am Telefon.
+
+Dieser Text hilft dir bei der Sprache. Er ist keine Finanzberatung.
+
+quiz: Deine Bank soll jeden Monat die gleiche Miete an deinen Vermieter schicken. Was richtest du ein?
+- [ ] einen Kontoauszug
+- [x] einen Dauerauftrag
+- [ ] eine Geheimzahl
+! Beim Dauerauftrag schickt die Bank regelmäßig den gleichen Betrag. Auf dem Kontoauszug siehst du die Zahlungen, und die Geheimzahl ist deine PIN.
+=== ar
+titel: فتح حساب بنكي في ألمانيا: ماذا تقول وماذا تسأل؟
+seo: فتح حساب بنكي في ألمانيا: كلمات وجمل بالألمانية
+meta: الوثائق التي تحضرها إلى البنك، وأربعة أسئلة قبل التوقيع، ومعنى Überweisung وDauerauftrag، وما هو الحق في الحساب الأساسي Basiskonto.
+alt: امرأة تتحدث مع موظف بنك عند الشباك
+---
+{Ich möchte gern ein Girokonto eröffnen.} أي: أود فتح حساب جارٍ. بهذه الجملة تبدأ الحديث عند الشباك. و{das Girokonto} هو حساب الحياة اليومية: يصل إليه راتبك وتدفع منه الإيجار وترتبط به بطاقتك.
+
+## ماذا تحضر معك؟
+أحضر دائمًا جواز سفر أو هوية سارية، فالبنك ملزم بالتحقق من شخصيتك. وقد تطلب بعض البنوك وثائق أخرى، مثل إثبات العنوان أو تصريح الإقامة. لذلك اسأل عند حجز الموعد:
+
+- {Welche Unterlagen soll ich mitbringen?} ما الوثائق التي أحضرها؟
+- {Reicht mein Reisepass, oder brauchen Sie auch eine Meldebescheinigung?} هل يكفي جواز سفري أم تحتاجون أيضًا إلى شهادة تسجيل السكن؟
+
+تحصل على {Meldebescheinigung} من دائرة المدينة عند [تسجيل عنوانك](tag:02-12).
+
+## أربعة أسئلة قبل التوقيع
+1. {Was kostet das Konto im Monat?} كم يكلف الحساب شهريًا؟
+2. {Gibt es Bedingungen, zum Beispiel einen Mindesteingang?} هل من شروط، مثل حد أدنى من المال يدخل الحساب شهريًا؟
+3. {An welchen Automaten kann ich kostenlos Geld abheben?} من أي أجهزة أسحب النقود مجانًا؟
+4. {Hat das Konto einen Dispo?} هل يسمح الحساب بالسحب على المكشوف؟ تذكّر أنك تدفع فوائد عندما تستعمل {der Dispo}.
+
+لست مضطرًا إلى التوقيع في اليوم نفسه. قل بهدوء: {Ich möchte mir das in Ruhe durchlesen.} أي: أود أن أقرأ هذا على مهل.
+
+## كلمات تراها في تطبيق البنك
+
+| الكلمة | معناها عمليًا |
+| {die Überweisung} | ترسل مبلغًا مرة واحدة |
+| {der Dauerauftrag} | يرسل البنك المبلغ نفسه بانتظام، كالإيجار |
+| {die Lastschrift} | تسحب شركة المبلغ من حسابك بإذنك |
+| {der Kontoauszug} | كشف بكل ما دخل وما خرج |
+
+في العربية تفرّق بين «حوالة» و«إحالة» مع أن الأصل واحد. أما الألمانية فتستعمل {die Überweisung} للاثنتين: حوالة البنك، والإحالة التي يكتبها الطبيب إلى اختصاصي.
+
+## إذا رفض البنك
+لمن يقيم إقامة قانونية في الاتحاد الأوروبي حق عام في حساب أساسي اسمه {das Basiskonto}. ويشمل ذلك طالبي اللجوء وحاملي {Duldung} ومن ليس لهم سكن ثابت (حتى عام 2026). يتيح لك هذا الحساب الإيداع والسحب والتحويل والدفع بالبطاقة. ويجوز للبنك أن يطلب رسومًا معقولة، وليس ملزمًا بالسماح لك بالسحب على المكشوف.
+
+اطلب النموذج {Antrag auf Abschluss eines Basiskontovertrags}. بعد تقديمه كاملًا، أمام البنك عشرة أيام عمل ليعرض عليك العقد. ولا يجوز له الرفض إلا لأسباب محددة في القانون، كأن يكون لديك حساب صالح للاستعمال في ألمانيا. وإذا رأيت أن الرفض غير مبرر، فإن هيئة الرقابة المالية BaFin تراجع الحالة مجانًا.
+
+> لا تعطِ رقمك السري PIN أو رمز TAN لأي شخص، لا بالهاتف ولا بالبريد الإلكتروني.
+
+هذا المقال يساعدك في اللغة وليس استشارة مالية. وإذا كانت المبالغ تُقال أسرع مما تفهم، فتدرّب على [الأرقام والأسعار](tag:01-08).
+
+quiz: تريد أن يرسل البنك الإيجار نفسه إلى المالك كل شهر. ماذا تطلب؟
+- [ ] {einen Kontoauszug}
+- [x] {einen Dauerauftrag}
+- [ ] {eine Geheimzahl}
+! {Der Dauerauftrag} أمر واحد يرسل البنك بموجبه المبلغ نفسه بانتظام. أما {der Kontoauszug} فيعرض الحركات فقط، و{die Geheimzahl} هي الرقم السري.

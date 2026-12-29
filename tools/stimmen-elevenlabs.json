@@ -1,0 +1,79 @@
+{
+ "model": "eleven_v4",
+ "language_code": "de",
+ "note": "No API key is stored here. Recordings are made once through the owner's ElevenLabs account and shipped as files; the site never calls ElevenLabs.",
+ "dialogues (suffix e, levels in STUDIO_NIVEAUS of js/sprechplan.js)": {
+  "F1e": {
+   "name": "Luisa",
+   "voice_id": "z0gdR3nhVl1Ig2kiEigL",
+   "used_for": "Lena and other young women"
+  },
+  "F2e": {
+   "name": "Carla",
+   "voice_id": "rKiu7lQ4c5P3az3745s3",
+   "used_for": "Frau Brandt, officials"
+  },
+  "F3e": {
+   "name": "Leonie",
+   "voice_id": "uvysWDLbKpA4XvpD3GI6",
+   "used_for": "staff, announcements"
+  },
+  "F4e": {
+   "name": "Lucy",
+   "voice_id": "KXxZd16DiBqt82nbarJx",
+   "used_for": "Elif"
+  },
+  "F5e": {
+   "name": "Ava",
+   "voice_id": "AnvlJBAqSLDzEevYr9Ap",
+   "used_for": "Mia"
+  },
+  "M1e": {
+   "name": "Otto",
+   "voice_id": "FTNCalFNG5bRnkkaP5Ug",
+   "used_for": "older men, officials"
+  },
+  "M2e": {
+   "name": "Marc Weber",
+   "voice_id": "gGjaVIGkCSfKUIBYtNT2",
+   "used_for": "staff, moderators"
+  },
+  "M3e": {
+   "name": "Christian Plasa",
+   "voice_id": "z1EhmmPwF0ENGYE8dBE6",
+   "used_for": "Jonas"
+  },
+  "M4e": {
+   "name": "Stephan",
+   "voice_id": "IWm8DnJ4NGjFI7QAM5lM",
+   "used_for": "Omar"
+  },
+  "M5e": {
+   "name": "Ben",
+   "voice_id": "aTTiK3YzK3dXETpuDE2h",
+   "used_for": "Karim"
+  }
+ },
+ "stories": {
+  "name": "Annika",
+  "voice_id": "ViKqgJNeCiWZlYgHiAOO",
+  "used_for": "stories"
+ },
+ "factual texts": {
+  "name": "Marc Weber",
+  "voice_id": "gGjaVIGkCSfKUIBYtNT2",
+  "used_for": "factual texts"
+ },
+ "sentences and words (alternating)": [
+  {
+   "name": "Petra",
+   "voice_id": "lzvBSKYbNWDD0a6BaJSK",
+   "used_for": "female"
+  },
+  {
+   "name": "Otto",
+   "voice_id": "FTNCalFNG5bRnkkaP5Ug",
+   "used_for": "male"
+  }
+ ]
+}

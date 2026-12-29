@@ -1,0 +1,162 @@
+tag: 04-11
+stufe: B1
+slug_de: e-mails-auf-deutsch-schreiben
+links: writing, b1, work, goethe
+siehe: 02-23, 03-25, 02-18
+vokabeln:
+- der Betreff, -e | subject line | موضوع الرسالة
+- die Anrede, -n | greeting (in a letter) | صيغة المخاطبة
+- die Grußformel, -n | closing phrase | عبارة الختام
+- der Anhang, ¨-e | attachment | مرفق
+- das Anliegen, - | request, concern | طلب، غرض
+- sich bedanken, bedankt sich, hat sich bedankt | to say thank you | يشكر
+- weiterleiten, leitet weiter, hat weitergeleitet | to forward | يعيد توجيه (رسالة)
+=== en
+titel: How to write a good German email
+seo: How to write an email in German: greeting to closing
+meta: Subject line, greeting, comma, closing: build a German email step by step, with formal and informal versions and the small mistakes that people notice.
+alt: A woman writes at an office computer while a male colleague looks in at the door
+---
+Most German emails have the same five parts, so you only have to invent the middle. Learn the frame once, and your next message to an office, a school or a landlord is half finished before you start.
+
+## The frame
+1. **Subject:** {Terminverschiebung am 14. April}. Name the topic and, if there is one, the date or customer number.
+2. **Greeting:** see the table below.
+3. **Reason:** one sentence that says why you are writing.
+4. **Request:** one clear question or wish.
+5. **Closing** and your full name.
+
+## Greeting and closing belong together
+
+| Situation | Greeting | Closing |
+| formal, no name | {Sehr geehrte Damen und Herren,} | {Mit freundlichen Grüßen} |
+| formal, with name | {Sehr geehrte Frau Berger, / Sehr geehrter Herr Kaya,} | {Mit freundlichen Grüßen} |
+| polite, less stiff | {Guten Tag, Frau Berger,} | {Freundliche Grüße} |
+| friends, close colleagues | {Liebe Mia, / Lieber Jonas, / Hallo Elif,} | {Viele Grüße / Liebe Grüße} |
+
+If you do not know whether to write {Frau} or {Herr}, use the full name: {Guten Tag, Alex Berger,}. The choice between [du and Sie](tag:02-23) must stay the same from the first line to the last.
+
+## Two commas, one capital letter
+After the greeting there is a comma, and the next line begins with a **small** letter, unless the first word is a noun or the polite {Sie}:
+
+- {Sehr geehrte Frau Berger,}
+- {vielen Dank für Ihre Nachricht.}
+
+After {Mit freundlichen Grüßen} there is no comma in Germany. English does both of these things differently, so check them last.
+
+## Sentences for the middle
+- {Ich schreibe Ihnen, weil ich eine Frage zu meiner Rechnung habe.}
+- {Leider kann ich am Dienstag nicht kommen.}
+- {Könnten Sie mir bitte einen neuen Termin vorschlagen?}
+- {Im Anhang finden Sie das Formular.}
+- {Vielen Dank im Voraus!}
+
+A complete message can be this short:
+
+{Sehr geehrter Herr Kaya, leider bin ich am Dienstag krank und kann nicht zum Kurs kommen. Könnten Sie mir bitte die Hausaufgaben schicken? Vielen Dank im Voraus! Mit freundlichen Grüßen, Samir Haddad}
+
+In a real email each part gets its own line, and then the comma before the name disappears.
+
+> Avoid {MfG} in formal mail. It is short for {Mit freundlichen Grüßen} and can look as if you were in a hurry.
+
+## Before you press send
+Is the attachment really there? Is the name spelled correctly? Does every {Sie}, {Ihnen} and {Ihr} have a capital letter? Then read the text aloud once. For more training, see our page on [writing in German](page:writing). In the Goethe B1 exam, one of the three writing tasks is a short formal message of about 40 words.
+
+quiz: Your email begins with {Sehr geehrte Frau Berger,}. Which next line is correct?
+- [ ] {Ich habe eine Frage zu meinem Kurs.}
+- [x] {ich habe eine Frage zu meinem Kurs.}
+- [ ] {ich habe eine Frage an dich.}
+! After the comma you continue with a small letter. {Dich} does not fit, because {Sehr geehrte Frau Berger} needs {Sie}: {eine Frage an Sie}.
+=== de
+titel: So schreibst du eine gute E-Mail auf Deutsch
+seo: E-Mail auf Deutsch schreiben: Anrede, Text, Gruß
+meta: Betreff, Anrede, Anliegen, Gruß: So baust du eine E-Mail auf. Mit formellen und privaten Beispielen und einer kurzen Liste zum Prüfen.
+alt: Eine Frau schreibt am Computer im Büro, ein Kollege schaut zur Tür herein
+---
+Fast jede E-Mail hat fünf Teile: Betreff, Anrede, Grund, Bitte und Gruß. Wenn du diesen Rahmen kennst, musst du nur noch die Mitte neu schreiben.
+
+## Anrede und Gruß passen zusammen
+
+| Situation | Anrede | Gruß |
+| formell, ohne Namen | Sehr geehrte Damen und Herren, | Mit freundlichen Grüßen |
+| formell, mit Namen | Sehr geehrte Frau Berger, / Sehr geehrter Herr Kaya, | Mit freundlichen Grüßen |
+| höflich, etwas lockerer | Guten Tag, Frau Berger, | Freundliche Grüße |
+| privat | Liebe Mia, / Lieber Jonas, | Viele Grüße / Liebe Grüße |
+
+Weißt du nicht, ob du „Frau“ oder „Herr“ schreiben sollst? Dann nimm den ganzen Namen: Guten Tag, Alex Berger. Und bleib in der ganzen E-Mail bei [du oder Sie](tag:02-23).
+
+## Kommas und Großbuchstaben
+Nach der Anrede steht ein Komma. Danach schreibst du klein weiter, außer das erste Wort ist ein Nomen oder das höfliche „Sie“:
+
+- Sehr geehrte Frau Berger,
+- vielen Dank für Ihre Nachricht.
+
+Nach „Mit freundlichen Grüßen“ steht in Deutschland kein Komma.
+
+## Sätze für die Mitte
+- Ich schreibe Ihnen, weil ich eine Frage zu meiner Rechnung habe.
+- Leider kann ich am Dienstag nicht kommen.
+- Könnten Sie mir bitte einen neuen Termin vorschlagen?
+- Im Anhang finden Sie das Formular.
+- Vielen Dank im Voraus!
+
+> Schreib in formellen E-Mails nicht „MfG“. Die Abkürzung wirkt schnell unhöflich.
+
+## Vor dem Senden
+Ist der Anhang dabei? Ist der Name richtig geschrieben? Sind „Sie“, „Ihnen“ und „Ihr“ großgeschrieben? Lies den Text dann einmal laut. Mehr zum Üben findest du auf der Seite [Schreiben](page:writing).
+
+quiz: Deine E-Mail beginnt mit „Sehr geehrte Frau Berger,“. Welche nächste Zeile ist richtig?
+- [ ] Ich habe eine Frage zu meinem Kurs.
+- [x] ich habe eine Frage zu meinem Kurs.
+- [ ] ich habe eine Frage an dich.
+! Nach dem Komma schreibst du klein weiter. „Dich“ passt nicht, denn zu „Sehr geehrte Frau Berger“ gehört „Sie“: eine Frage an Sie.
+=== ar
+titel: كيف تكتب بريدًا إلكترونيًا جيدًا بالألمانية؟
+seo: كتابة إيميل بالألمانية: من التحية إلى الختام
+meta: هيكل الرسالة الإلكترونية بالألمانية خطوة بخطوة: الموضوع والتحية والطلب والختام، مع صيغ رسمية وودية وأخطاء صغيرة يلاحظها القارئ فورًا.
+alt: امرأة تكتب على الحاسوب في المكتب وزميل يطل من الباب
+---
+تبدأ الرسالة الرسمية بالعربية غالبًا بالتحية والسؤال عن الحال، ثم نصل إلى الموضوع. أما الرسالة الألمانية فتذكر سبب الكتابة في الجملة الأولى أو الثانية، ولا يُعدّ ذلك جفاءً بل احترامًا لوقت القارئ.
+
+## خمسة أجزاء ثابتة
+1. **الموضوع** {der Betreff}: قصير ومحدد، مثل {Terminverschiebung am 14. April}.
+2. **التحية** {die Anrede}.
+3. **السبب**: جملة واحدة.
+4. **الطلب**: سؤال أو رغبة واضحة.
+5. **الختام** {die Grußformel} ثم اسمك الكامل.
+
+## لكل تحية ختامها
+
+| الموقف | التحية | الختام |
+| رسمي بلا اسم | {Sehr geehrte Damen und Herren,} | {Mit freundlichen Grüßen} |
+| رسمي مع الاسم | {Sehr geehrte Frau Berger, / Sehr geehrter Herr Kaya,} | {Mit freundlichen Grüßen} |
+| مهذب وأقل رسمية | {Guten Tag, Frau Berger,} | {Freundliche Grüße} |
+| للأصدقاء | {Liebe Mia, / Lieber Jonas,} | {Viele Grüße / Liebe Grüße} |
+
+لاحظ أن الصفة تتبع جنس الشخص: {geehrte} و{liebe} للمؤنث، و{geehrter} و{lieber} للمذكر. وبعد {Frau} و{Herr} يأتي اسم العائلة لا الاسم الأول. وإذا اخترت {Sie} فحافظ عليها حتى آخر سطر، وللتفاصيل اقرأ [متى نقول du ومتى نقول Sie](tag:02-23).
+
+## فاصلة وحرف صغير
+بعد التحية نضع فاصلة، ثم نبدأ السطر التالي بحرف **صغير**، إلا إذا كانت الكلمة الأولى اسمًا أو الضمير المهذب {Sie}:
+
+- {Sehr geehrte Frau Berger,}
+- {vielen Dank für Ihre Nachricht.}
+
+وبعد {Mit freundlichen Grüßen} لا نضع فاصلة في ألمانيا.
+
+## جمل جاهزة لوسط الرسالة
+- {Ich schreibe Ihnen, weil ich eine Frage zu meiner Rechnung habe.} أكتب إليكم لأن لدي سؤالًا عن فاتورتي.
+- {Leider kann ich am Dienstag nicht kommen.} للأسف لا أستطيع الحضور يوم الثلاثاء.
+- {Könnten Sie mir bitte einen neuen Termin vorschlagen?} هل يمكنكم أن تقترحوا عليّ موعدًا جديدًا؟
+- {Im Anhang finden Sie das Formular.} تجدون الاستمارة في المرفق.
+- {Vielen Dank im Voraus!} شكرًا جزيلًا مقدمًا.
+
+> لا تكتب {MfG} في رسالة رسمية. هي اختصار {Mit freundlichen Grüßen} وقد توحي بأنك مستعجل.
+
+## قبل الإرسال
+هل أرفقت الملف؟ هل كتبت الاسم صحيحًا؟ هل تبدأ {Sie} و{Ihnen} و{Ihr} بحرف كبير؟ اقرأ النص بعد ذلك مرة بصوت مسموع. وتجد أفكارًا أخرى للتدريب في صفحة [الكتابة بالألمانية](page:writing).
+
+quiz: تبدأ رسالتك بعبارة {Sehr geehrte Frau Berger,}. أي سطر تالٍ صحيح؟
+- [ ] {Ich habe eine Frage zu meinem Kurs.}
+- [x] {ich habe eine Frage zu meinem Kurs.}
+- [ ] {ich habe eine Frage an dich.}
+! بعد الفاصلة نتابع بحرف صغير. أما {dich} فلا تناسب التحية الرسمية التي تحتاج إلى {Sie}، فنقول {eine Frage an Sie}.

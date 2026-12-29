@@ -1,0 +1,139 @@
+links: courses, beginners, pricing, contact
+=== en
+titel: About Deutsch Step by Step
+seo: About Deutsch Step by Step: self-study German
+meta: What Deutsch Step by Step is, who it suits, how a German lesson is built from A1 to C1, and what the platform does not offer.
+alt: Three friends wave in front of an old town with a bridge
+---
+Deutsch Step by Step is a website for learning German on your own, from the first letter to level C1. You work in the browser, at your own time and speed, in English, German, Arabic or French. This page tells you how it works and where its limits are.
+
+## Who it is for
+It suits you if you like to study independently and want a clear order. Some people start with the alphabet. Others already speak some German and want to repeat grammar or prepare for an exam at A1, A2 or B1.
+
+Arabic speakers can use the whole interface in Arabic. Vocabulary, dialogues and word help have both English and Arabic translations. There is also a page about [German for Arabic speakers](page:arabic).
+
+## How a lesson is built
+There are 54 lessons from A1 to C1, and a basic course for complete beginners comes before them. Each lesson trains the same six areas:
+
+- **Grammar:** a rule with examples, then exercises
+- **Vocabulary:** in A1 to B1 about 56 to 114 words per lesson
+- **Reading and listening:** texts and dialogues with questions
+- **Writing:** a task with a model solution
+- **Speaking:** record yourself, listen and compare
+- **Test:** a check at the end of the lesson
+
+Nine types of exercise give you an answer immediately, with an explanation. A story runs through the course: you meet Lena, Karim, Mia, Jonas, Elif and Omar again and again, so new words appear in situations you already know.
+
+> Short and regular works better than long and rare. Set a small daily goal and repeat old words before you learn new ones.
+
+## Tools for repeating
+Repeating is where words really stay. For this there are flashcards with spaced repetition, a mistake notebook, dictation and eight learning games. A placement test helps you find your first lesson. These tools belong to Premium; the [price page](page:pricing) shows what is free.
+
+## What the platform does not do
+- **No teacher:** There are no live lessons, and nobody corrects your texts or your pronunciation. You judge writing and speaking yourself with a model.
+- **No official certificate:** You can print a certificate after a level test, but it is our own. For a visa or a university you need the exam of a recognised provider.
+- **No human speakers:** The audio uses several male and female AI voices. They are clear and you can change the speed. Listen to real conversations as well.
+- **No C2 course:** The lessons end with C1. Exam simulations exist for A1, A2 and B1 only.
+
+Deutsch Step by Step is independent and not affiliated with Goethe-Institut, telc or ÖSD.
+
+## How to begin
+You can try the first ten basic lessons as a guest, without an account. If you already know some German, look at the [course overview](page:courses) and compare the levels with what you can do.
+
+quiz: How do you say in German that you study on your own?
+- [ ] {Ich lerne allein Deutsch zu.}
+- [x] {Ich lerne allein Deutsch.}
+- [ ] {Ich allein Deutsch lerne.}
+! The verb {lerne} is in second position. {allein} means without other people.
+=== de
+titel: Über Deutsch Step by Step
+seo: Über Deutsch Step by Step: Deutsch selbst lernen
+meta: Was ist Deutsch Step by Step? Hier liest du, für wen die Plattform passt, wie eine Lektion aufgebaut ist und was es bei uns nicht gibt.
+alt: Drei Freunde winken vor einer Altstadt mit einer Brücke
+---
+Mit Deutsch Step by Step lernst du allein Deutsch, vom ersten Buchstaben bis C1. Du lernst im Browser, wann du willst. Die Menüs gibt es auf Deutsch, Englisch, Arabisch und Französisch.
+
+## Für wen ist die Plattform?
+Sie passt zu dir, wenn du gern selbstständig lernst und eine klare Reihenfolge möchtest. Manche beginnen mit dem Alphabet. Andere können schon etwas Deutsch und üben für eine Prüfung.
+
+Sprichst du Arabisch? Dann lies auch die Seite [Deutsch für Arabischsprachige](page:arabic).
+
+## So ist eine Lektion aufgebaut
+Es gibt 54 Lektionen von A1 bis C1. Davor gibt es einen Grundkurs für Anfänger. In jeder Lektion übst du:
+
+- **Grammatik:** eine Regel, Beispiele und Übungen
+- **Wortschatz:** in A1 bis B1 etwa 56 bis 114 Wörter pro Lektion
+- **Lesen und Hören:** Texte und Dialoge mit Fragen
+- **Schreiben:** eine Aufgabe mit Musterlösung
+- **Sprechen:** aufnehmen, anhören, vergleichen
+- **Test:** am Ende der Lektion
+
+Es gibt neun Arten von Übungen. Du siehst sofort, ob deine Antwort stimmt, und liest eine Erklärung. In den Lektionen triffst du immer wieder Lena, Karim, Mia, Jonas, Elif und Omar.
+
+> Lerne lieber jeden Tag kurz als einmal in der Woche sehr lange.
+
+## Wörter und Regeln wiederholen
+Zum Wiederholen gibt es Karteikarten, ein Fehlerheft, Diktate und acht Lernspiele. Ein Einstufungstest hilft dir beim Start. Diese Teile gehören zu Premium. Was kostenlos ist, steht bei den [Preisen](page:pricing).
+
+## Das gibt es hier nicht
+- **Keinen Lehrer:** Es gibt keinen Live-Unterricht. Niemand korrigiert deine Texte.
+- **Kein offizielles Zertifikat:** Du kannst ein Zertifikat der Plattform drucken. Für ein Visum brauchst du eine anerkannte Prüfung.
+- **Keine menschlichen Sprecher:** Du hörst KI-Stimmen. Hör deshalb auch echten Gesprächen zu.
+- **Keinen C2-Kurs:** Die Lektionen gehen bis C1. Prüfungssimulationen gibt es nur für A1, A2 und B1.
+
+Deutsch Step by Step ist unabhängig. Die Plattform gehört nicht zum Goethe-Institut, zu telc oder zum ÖSD.
+
+## So fängst du an
+Probiere die ersten zehn Lektionen im Grundkurs als Gast. Du kannst schon etwas Deutsch? Dann vergleiche die Niveaus in der [Übersicht der Kurse](page:courses).
+
+quiz: Du lernst ohne andere Menschen. Welcher Satz ist richtig?
+- [ ] Ich lerne allein Deutsch zu.
+- [x] Ich lerne allein Deutsch.
+- [ ] Ich allein Deutsch lerne.
+! Das Verb „lerne“ steht auf Position 2. „Allein“ bedeutet: ohne andere Menschen.
+=== ar
+titel: عن منصة Deutsch Step by Step
+seo: عن Deutsch Step by Step: تعلم الألمانية ذاتيًا
+meta: ما منصة Deutsch Step by Step ولمن تصلح؟ تعرّف على بناء الدرس من A1 إلى C1 وأدوات المراجعة، وعلى ما لا تقدمه المنصة بصراحة.
+alt: ثلاثة أصدقاء يلوّحون أمام مدينة قديمة فيها جسر
+---
+منصة Deutsch Step by Step موقع تتعلم فيه الألمانية بنفسك، من الحرف الأول حتى المستوى C1. تعمل في المتصفح في الوقت والسرعة اللذين يناسبانك، بالعربية أو الفرنسية أو الألمانية أو الإنجليزية. تشرح هذه الصفحة طريقة عملها وحدودها أيضًا.
+
+## لمن هذه المنصة؟
+تناسبك إن كنت تحب الدراسة المستقلة وتريد ترتيبًا واضحًا. بعض المتعلمين يبدأ بالحروف، وبعضهم يعرف شيئًا من الألمانية ويريد مراجعة القواعد أو التحضير لامتحان A1 أو A2 أو B1.
+
+يمكنك استعمال الواجهة كلها بالعربية، وللمفردات والحوارات ومساعدة الكلمات ترجمة عربية. وكتبنا كذلك صفحة خاصة عن [الألمانية للناطقين بالعربية](page:arabic).
+
+## كيف بُني الدرس؟
+يوجد 54 درسًا من A1 إلى C1، تسبقها دورة أساسية للمبتدئين تمامًا. ويدرّبك كل درس على المجالات نفسها:
+
+- **القواعد:** قاعدة مع أمثلة ثم تمارين
+- **المفردات:** نحو 56 إلى 114 كلمة في الدرس في مستويات A1 إلى B1
+- **القراءة والاستماع:** نصوص وحوارات مع أسئلة
+- **الكتابة:** مهمة مع حل نموذجي
+- **التحدث:** سجّل صوتك واستمع وقارن
+- **الاختبار:** في نهاية كل درس
+
+هناك تسعة أنواع من التمارين تُصحَّح فورًا مع شرح. وترافقك في الدورة قصة شخصياتها لينا وكريم وميا ويوناس وإليف وعمر، فتظهر الكلمات الجديدة في مواقف تعرفها.
+
+> القليل المنتظم أنفع من الكثير المتقطع. حدّد هدفًا يوميًا صغيرًا وراجع الكلمات القديمة قبل الجديدة.
+
+## أدوات المراجعة
+بالمراجعة تثبت الكلمات. لذلك توجد بطاقات بالتكرار المتباعد ودفتر للأخطاء وإملاء وثماني ألعاب تعليمية، واختبار لتحديد المستوى يساعدك على اختيار درسك الأول. هذه الأدوات جزء من Premium، وتوضح [صفحة الأسعار](page:pricing) ما هو مجاني.
+
+## ما لا تقدمه المنصة
+- **لا معلم:** لا توجد دروس مباشرة، ولا أحد يصحح نصوصك أو نطقك. تقيّم كتابتك وتحدثك بنفسك بالمقارنة مع نموذج.
+- **لا شهادة رسمية:** يمكنك طباعة شهادة بعد اختبار المستوى، لكنها شهادة المنصة. للتأشيرة أو الجامعة تحتاج إلى امتحان من جهة معترف بها.
+- **لا متحدثين بشريين:** الأصوات أصوات ذكاء اصطناعي، رجالية ونسائية، ويمكنك تغيير سرعتها. استمع إلى محادثات حقيقية أيضًا.
+- **لا دورة C2:** تنتهي الدروس عند C1، ومحاكاة الامتحانات متوفرة لمستويات A1 وA2 وB1 فقط.
+
+المنصة مستقلة ولا تتبع Goethe-Institut ولا telc ولا ÖSD.
+
+## كيف تبدأ؟
+جرّب الدروس الأساسية العشرة الأولى ضيفًا دون حساب. وإن كنت تعرف شيئًا من الألمانية، فاطلع على [صفحة الدورات](page:courses) وقارن المستويات بما تستطيع فعله.
+
+quiz: كيف تقول بالألمانية إنك تتعلم وحدك؟
+- [ ] {Ich lerne allein Deutsch zu.}
+- [x] {Ich lerne allein Deutsch.}
+- [ ] {Ich allein Deutsch lerne.}
+! الفعل {lerne} في الموضع الثاني. وكلمة {allein} تعني «وحدي»، ولا تتغير نهايتها هنا.

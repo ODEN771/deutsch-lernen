@@ -1,0 +1,164 @@
+tag: 11-04
+stufe: B2
+slug_de: indirekte-rede-konjunktiv-1
+links: grammar, b2, reading
+siehe: 05-24, 07-27, 11-12
+vokabeln:
+- die indirekte Rede | reported speech | الكلام المنقول
+- behaupten, behauptet, hat behauptet | to claim | يزعم، يدّعي
+- berichten, berichtet, hat berichtet | to report | يروي، يفيد
+- betonen, betont, hat betont | to stress, to emphasise | يؤكد، يشدد
+- die Aussage, -n | statement | تصريح، قول
+- der Sprecher, - / die Sprecherin, -nen | spokesperson | متحدث / متحدثة
+- angeblich | allegedly, supposedly | كما يُزعم
+- laut (+ Dativ) | according to | بحسب، وفقًا لـ
+=== en
+titel: German reported speech: er sagt, er sei krank
+seo: German reported speech and Konjunktiv I explained
+meta: Why the news says er sei and sie habe: how to form Konjunktiv I, when hätten or würden takes over, and which version you need in everyday conversation.
+alt: A radio reporter with headphones holds a microphone out to a woman, coloured speech bubbles above them
+---
+Two newspapers print the same fact. One writes {Der Minister ist krank}. The other writes {Der Minister sagt, er sei krank}. The second paper has only passed on his words. It does not say whether they are true. German has a verb form for exactly this distance: {Konjunktiv I}.
+
+## In conversation you hardly need it
+When you tell a friend what somebody said, the normal present tense is fine, with or without {dass}:
+
+- {Lena sagt, dass sie keine Zeit hat.}
+- {Lena sagt, sie hat keine Zeit.}
+
+{Konjunktiv I} belongs to news, reports, minutes and academic texts. So first learn to recognise it. Use it when you write formally.
+
+## The form that matters: er, sie, es
+Take the infinitive, remove {-n} or {-en} and add {-e}. In practice the third person singular does most of the work:
+
+| Infinitive | Fact | Reported |
+| {haben} | {sie hat} | {sie habe} |
+| {können} | {er kann} | {er könne} |
+| {kommen} | {sie kommt} | {sie komme} |
+| {sein} | {er ist} | {er sei} |
+
+{Sein} is the only irregular one: {er sei} has no {-e} at the end. The plural is {sie seien}.
+
+For the past, German uses one single pattern, whether the speaker used {Perfekt} or {Präteritum}: {Sie sagte, sie habe den Brief nicht bekommen. Er sagte, er sei zu Hause geblieben.}
+
+## When the form is invisible
+In the plural, {sie haben} looks the same as the ordinary present. Nobody could hear the distance. Then {Konjunktiv II} steps in:
+
+- unclear: {Die Nachbarn sagen, sie haben nichts gehört.}
+- clearly reported: {Die Nachbarn sagen, sie **hätten** nichts gehört.}
+
+If that form is unclear or old-fashioned as well, use {würden}: {Sie sagen, sie würden morgen abreisen.} You know both forms from [polite requests](tag:05-24).
+
+## Questions, requests and moving words
+Questions keep their question word or take {ob}: {Er fragte, ob das Museum geöffnet sei.} Requests use {sollen}: {Sie sagte, wir sollten warten.} More on the first type is in [indirect questions](tag:07-27).
+
+Remember to change the point of view. {„Ich rufe dich morgen an“} becomes {Er sagte, er rufe mich am nächsten Tag an}.
+
+> Other signs of distance: {laut} ({Laut der Polizei gab es keine Verletzten}), {angeblich} and {sollen} ({Das Hotel soll sehr gut sein}).
+
+Try it with the next news report you read. Underline every {sei} and {habe}, and ask: who said this? Our article on [talking about the news](tag:11-12) gives you topics.
+
+quiz: The coach says: {„Ich bin zufrieden.“} Which form fits in the newspaper? {Der Trainer sagt, er ___ zufrieden.}
+- [ ] {seien}
+- [x] {sei}
+- [ ] {bin}
+! The subject {er} needs the singular {sei}. {Seien} is plural, and {bin} belongs only to {ich}.
+=== de
+titel: Indirekte Rede: Er sagt, er sei krank
+seo: Indirekte Rede und Konjunktiv I einfach erklärt
+meta: Warum schreibt die Zeitung „er sei“ und „sie habe“? Wie bildest du den Konjunktiv I, und wann brauchst du „hätten“ oder „würden“?
+alt: Ein Radioreporter mit Kopfhörern hält einer Frau ein Mikrofon hin, über ihnen sind bunte Sprechblasen
+---
+„Der Minister ist krank.“ – „Der Minister sagt, er sei krank.“ Im ersten Satz teilt die Zeitung eine Tatsache mit. Im zweiten gibt sie nur weiter, was der Minister gesagt hat. Ob es stimmt, lässt sie offen. Für diesen Abstand gibt es den Konjunktiv I.
+
+## Gesprochen und geschrieben
+Im Gespräch reicht meistens der Indikativ:
+
+- Lena sagt, dass sie keine Zeit hat.
+- Lena sagt, sie hat keine Zeit.
+
+Der Konjunktiv I steht vor allem in Nachrichten, Berichten, Protokollen und wissenschaftlichen Texten.
+
+## Die wichtigste Form
+Du nimmst den Stamm des Verbs und hängst in der dritten Person Singular ein -e an:
+
+| Infinitiv | Indikativ | Konjunktiv I |
+| haben | sie hat | sie habe |
+| können | er kann | er könne |
+| kommen | sie kommt | sie komme |
+| sein | er ist | er sei |
+
+Nur „sein“ ist unregelmäßig: er sei, sie seien.
+
+Für die Vergangenheit gibt es nur ein Muster, mit „habe“ oder „sei“ und Partizip: Sie sagte, sie habe den Brief nicht bekommen. Er sagte, er sei zu Hause geblieben.
+
+## Wenn man den Konjunktiv I nicht erkennt
+Im Plural ist der Konjunktiv I von „haben“ genauso wie der Indikativ: sie haben. Deshalb nimmt man hier den Konjunktiv II:
+
+- Die Nachbarn sagen, sie **hätten** nichts gehört.
+
+Ist auch diese Form nicht eindeutig oder klingt sie veraltet, hilft „würden“: Sie sagen, sie würden morgen abreisen. Beide Formen kennst du von den [höflichen Bitten](tag:05-24).
+
+## Fragen, Bitten und andere Signale
+Eine Ja-Nein-Frage beginnt mit „ob“: Er fragte, ob das Museum geöffnet sei. Bei Bitten steht „sollen“: Sie sagte, wir sollten warten.
+
+Achte auf die Perspektive. Aus „Ich rufe dich morgen an“ wird: Er sagte, er rufe mich am nächsten Tag an.
+
+> Abstand zeigen auch „laut“, „angeblich“ und „sollen“: Das Hotel soll sehr gut sein.
+
+Unterstreiche in der nächsten [Nachricht](tag:11-12), die du liest, jedes „sei“ und „habe“. Frag dich dabei: Wer hat das gesagt?
+
+quiz: Der Trainer sagt: „Ich bin zufrieden.“ Was steht in der Zeitung? Der Trainer sagt, er ___ zufrieden.
+- [ ] seien
+- [x] sei
+- [ ] bin
+! Zu „er“ passt der Singular „sei“. „Seien“ ist Plural, und „bin“ steht nur mit „ich“.
+=== ar
+titel: نقل كلام الآخرين بالألمانية: متى نقول er sei؟
+seo: الكلام المنقول في الألمانية وصيغة Konjunktiv I
+meta: لماذا تكتب الصحف الألمانية er sei بدل er ist؟ شرح صيغة Konjunktiv I في الكلام المنقول، ومتى تحل hätten أو würden محلها، وما يكفي في الحديث.
+alt: مذيع يضع سماعات على رأسه ويمد ميكروفونًا إلى امرأة وفوقهما فقاعات كلام ملونة
+---
+تفرّق العربية بين «أكّد أنه مريض» و«زعم أنه مريض»، فيتحمل فعل القول مسؤولية الخبر. أما الألمانية فلديها وسيلة أخرى: تغيّر صيغة الفعل المنقول نفسه. تكتب الصحيفة {Der Minister sagt, er sei krank}، فنفهم أنها تنقل كلام الوزير ولا تضمن صحته. واسم هذه الصيغة {Konjunktiv I}.
+
+## في الحديث اليومي لا تكاد تحتاج إليها
+حين تخبر صديقًا بما قاله شخص آخر يكفي المضارع العادي، مع {dass} أو من دونها:
+
+- {Lena sagt, dass sie keine Zeit hat.} تقول لينا إنه ليس لديها وقت.
+- {Lena sagt, sie hat keine Zeit.}
+
+مكان {Konjunktiv I} هو الأخبار والتقارير والمحاضر والنصوص العلمية. فتعلّم أولًا أن تتعرف إليها عند القراءة، ثم استعملها في الكتابة الرسمية.
+
+## أهم صيغة: الغائب المفرد
+احذف {-en} أو {-n} من المصدر وأضف {-e}:
+
+| المصدر | خبر عادي | كلام منقول |
+| {haben} | {sie hat} | {sie habe} |
+| {können} | {er kann} | {er könne} |
+| {kommen} | {sie kommt} | {sie komme} |
+| {sein} | {er ist} | {er sei} |
+
+الفعل {sein} وحده شاذ، وجمعه {sie seien}. وللماضي نمط واحد مهما كان زمن الكلام الأصلي: {Sie sagte, sie habe den Brief nicht bekommen.} قالت إنها لم تتسلم الرسالة. {Er sagte, er sei zu Hause geblieben.} قال إنه بقي في البيت.
+
+## حين لا تظهر الصيغة
+في الجمع تتطابق {sie haben} مع المضارع العادي، فلا يلاحظ القارئ أن الكلام منقول. عندها نستعير {Konjunktiv II}:
+
+- {Die Nachbarn sagen, sie **hätten** nichts gehört.} يقول الجيران إنهم لم يسمعوا شيئًا.
+
+وإن بقي الالتباس فاستعمل {würden}: {Sie sagen, sie würden morgen abreisen.} يقولون إنهم سيغادرون غدًا. وقد عرفت الصيغتين من [الطلب المهذب](tag:05-24).
+
+## السؤال والطلب وتغيّر الضمير
+- السؤال: {Er fragte, ob das Museum geöffnet sei.} سأل هل المتحف مفتوح. والتفاصيل في [الأسئلة غير المباشرة](tag:07-27).
+- الطلب: {Sie sagte, wir sollten warten.} قالت إن علينا أن ننتظر.
+
+ويتغير الضمير والزمن كما في العربية. فقوله «سأتصل بك غدًا» {„Ich rufe dich morgen an“} يصبح: {Er sagte, er rufe mich am nächsten Tag an.} قال إنه سيتصل بي في اليوم التالي.
+
+> كلمات أخرى تترك المسؤولية لصاحب الخبر: {laut} بحسب، و{angeblich} كما يُزعم، و{sollen} بمعنى «يُقال إن»: {Das Hotel soll sehr gut sein.} يُقال إن الفندق جيد جدًا.
+
+ضع خطًا تحت كل {sei} و{habe} في الخبر القادم الذي تقرؤه، واسأل نفسك: من قال هذا؟
+
+quiz: يقول المدرب: {„Ich bin zufrieden.“} ماذا تكتب الصحيفة؟ {Der Trainer sagt, er ___ zufrieden.}
+- [ ] {seien}
+- [x] {sei}
+- [ ] {bin}
+! الضمير {er} مفرد فيناسبه {sei}. أما {seien} فللجمع، و{bin} لا تأتي إلا مع {ich}.

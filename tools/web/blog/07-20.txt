@@ -1,0 +1,137 @@
+tag: 07-20
+stufe: B1
+slug_de: umgangssprache-im-alltag
+links: vocabulary, b1, listening
+siehe: 02-23, 06-27, 02-10
+vokabeln:
+- die Umgangssprache | colloquial language | اللغة الدارجة
+- cool | cool, great | رائع
+- krass | extreme, unbelievable | مذهل، شديد
+- chillen, chillt, hat gechillt | to relax, to hang out | يسترخي
+- der Quatsch | nonsense | هراء، كلام فارغ
+- keinen Bock haben (auf + Akk.) | not to feel like (doing) sth. | لا رغبة له في
+- klappen, klappt, hat geklappt | to work out | ينجح (الأمر)
+=== en
+titel: Everyday German slang that is safe to use
+seo: German slang words that are safe to use every day
+meta: Cool, krass, mega, chillen: harmless German slang with its meaning, who uses it and where you should leave it out. With natural example sentences.
+alt: Young people swap clothes and laugh together at a party
+---
+{Na?} – {Na!} That can be a complete German conversation. The first {Na?} asks how you are, the second answers that all is well. Friends use it all the time, and you will not find it in many first lessons.
+
+## Colloquial and used by nearly everyone
+These words are informal, but adults of all ages say them.
+
+- {Das klappt.} It works out. {Hat es geklappt?} Did it work?
+- {Passt.} That's fine. {Um acht? – Passt.}
+- {Quatsch!} Nonsense! Among friends it can even be kind: {Störe ich? – Quatsch, komm rein!} To a stranger it sounds rude.
+- {Das ist mir egal.} I don't mind. Be careful with the tone, since it can sound cold.
+
+## Younger, but widely understood
+
+| Word | Meaning | Example |
+| {cool} | great | {Coole Jacke!} |
+| {mega} | very, really good | {Das Konzert war mega.} |
+| {krass} | extreme, good or bad | {Krass, schon so spät?} |
+| {chillen} | to relax | {Wir chillen heute am See.} |
+| {keinen Bock haben} | not to feel like it | {Ich habe keinen Bock auf Hausaufgaben.} |
+
+{Krass} is a word for surprise. Whether it is praise depends on the voice. {Keinen Bock haben} is blunt, so say it about homework and not about an invitation. A softer version is {Ich habe heute keine Lust}.
+
+Grammar still applies. {Chillen} is a regular verb: {ich habe gechillt}. {Mega} does not take an ending: {eine mega Party}.
+
+## Understand it, but do not copy it yet
+{Digga} is a way of saying "mate" among young people, known from Hamburg and now heard in many places. From a learner to an older neighbour it would be odd. The same goes for the newest words from the internet. Every year there is a vote on the {Jugendwort des Jahres}, the youth word of the year. In 2026 it was {Ragebait}, a post that is meant to make people angry. By the time such words reach a textbook, many teenagers have dropped them.
+
+## Where slang stops
+Leave these words out of job applications, exams and letters to an office. The rough rule is simple: where you say {Sie}, you speak without slang. If you are not sure which form fits, read about [du and Sie](tag:02-23).
+
+> Listen first, then use. Take one word that you have heard from three different people, and try it with someone you know well.
+
+Slang often comes together with small words like {halt} and {mal}. You will find them in the article on [filler words](tag:06-27).
+
+quiz: Your boss, whom you call {Sie}, suggests a date for a meeting. Which answer fits?
+- [ ] {Krass, Digga!}
+- [ ] {Kein Bock.}
+- [x] {Ja, das passt mir gut.}
+! {Das passt mir gut} is friendly and neutral. The other two belong among close friends, and {Kein Bock} would be a rude refusal.
+=== de
+titel: Umgangssprache im Alltag: Diese Wörter kannst du benutzen
+seo: Deutsche Umgangssprache: cool, krass, mega
+meta: Cool, krass, chillen, kein Bock: Was bedeuten diese Wörter, wer benutzt sie und wo passen sie nicht? Harmlose Umgangssprache mit Beispielen.
+alt: Junge Leute tauschen auf einer Party Kleidung und lachen
+---
+„Na?“ – „Na!“ Das kann ein ganzes Gespräch sein. Es bedeutet ungefähr: „Wie geht’s?“ – „Gut, und dir?“ So sprechen Freunde miteinander.
+
+## Das sagen fast alle
+- Das klappt. (Es funktioniert.)
+- Passt. (Ich bin einverstanden.)
+- Quatsch! (Das stimmt nicht.) Unter Freunden kann das auch nett sein: „Störe ich?“ – „Quatsch, komm rein!“ Zu fremden Menschen sagt man es besser nicht.
+- Das ist mir egal. (Es ist für mich nicht wichtig.) Achte auf den Ton, denn der Satz kann kalt klingen.
+
+## Eher jung, aber bekannt
+
+| Wort | Bedeutung | Beispiel |
+| cool | sehr gut | Coole Jacke! |
+| mega | sehr, super | Das Konzert war mega. |
+| krass | extrem, gut oder schlecht | Krass, schon so spät? |
+| chillen | sich ausruhen | Wir chillen heute am See. |
+| keinen Bock haben | keine Lust haben | Ich habe keinen Bock auf Hausaufgaben. |
+
+„Keinen Bock haben“ ist sehr direkt. Höflicher ist: „Ich habe heute keine Lust.“ Auch für diese Wörter gibt es Grammatik: Ich habe gechillt. Das ist eine coole Idee.
+
+## Verstehen, aber nicht gleich benutzen
+„Digga“ sagen vor allem junge Leute zu Freunden. Zu deiner Nachbarin passt es nicht. Auch das „Jugendwort des Jahres“ ist oft schnell wieder alt. 2026 war es „Ragebait“. So nennt man einen Beitrag im Internet, der andere wütend machen soll.
+
+## Wo passt Umgangssprache nicht?
+In einer Bewerbung, in einer Prüfung und in einem Brief an ein Amt benutzt du diese Wörter nicht. Eine einfache Hilfe: Wo du „Sie“ sagst, sprichst du neutral. Mehr dazu steht im Text über [du und Sie](tag:02-23).
+
+> Hör erst zu. Benutze ein neues Wort, wenn du es schon von mehreren Personen gehört hast.
+
+Kleine Wörter wie „halt“ und „mal“ gehören auch zur gesprochenen Sprache. Du findest sie im Artikel über [Füllwörter](tag:06-27).
+
+quiz: Du sagst zu deiner Chefin „Sie“. Sie schlägt einen Termin vor. Welche Antwort passt?
+- [ ] Krass, Digga!
+- [ ] Kein Bock.
+- [x] Ja, das passt mir gut.
+! „Das passt mir gut“ ist freundlich und neutral. Die anderen Antworten passen nur unter guten Freunden.
+=== ar
+titel: كلمات ألمانية دارجة يمكنك استعمالها بأمان
+seo: كلمات ألمانية عامية: cool وkrass وchillen
+meta: كلمات دارجة غير مسيئة يستعملها الألمان يوميًا، مع معناها ومن يقولها وأين لا تصلح، وأمثلة طبيعية مثل Das klappt وkeinen Bock haben.
+alt: شبان وشابات يتبادلون الملابس ويضحكون في حفلة
+---
+يعرف كل عربي الفرق بين لغة الأخبار ولغة البيت. والألمانية فيها فرق كهذا، وإن كان أصغر: ما تتعلمه في الكتاب يفهمه الجميع، لكن الأصدقاء يقولون أيضًا كلمات لا تجدها فيه. مثال ذلك {Na?} التي تعني «كيف الحال؟»، وقد يكون جوابها {Na!} فحسب.
+
+## كلمات يقولها الجميع تقريبًا
+- {Das klappt.} الأمر ينجح. {Hat es geklappt?} هل نجح الأمر؟
+- {Passt.} مناسب، موافق.
+- {Quatsch!} كلام فارغ! وقد تكون لطيفة بين الأصدقاء: {Störe ich? – Quatsch, komm rein!} هل أزعجك؟ أبدًا، ادخل! لكنها فظة مع الغرباء.
+- {Das ist mir egal.} لا فرق عندي. انتبه إلى نبرتك، فقد تبدو الجملة باردة.
+
+## كلمات شبابية مفهومة للجميع
+
+| الكلمة | المعنى | مثال |
+| {cool} | رائع | {Coole Jacke!} |
+| {mega} | جدًا، ممتاز | {Das Konzert war mega.} |
+| {krass} | شديد أو مذهل، إيجابًا أو سلبًا | {Krass, schon so spät?} |
+| {chillen} | يسترخي | {Wir chillen heute am See.} |
+| {keinen Bock haben} | لا رغبة له | {Ich habe keinen Bock auf Hausaufgaben.} |
+
+المعنى الحرفي لكلمة {der Bock} هو التيس، فلا تترجم العبارة كلمة بكلمة. وهي مباشرة جدًا، فلا تقلها ردًا على دعوة. والأخف منها: {Ich habe heute keine Lust.} لا رغبة لي اليوم.
+
+## افهمها ولا تقلّدها الآن
+{Digga} كلمة ينادي بها الشباب أصدقاءهم، مثل «يا صاحبي». ولن تبدو طبيعية إذا قلتها لجارتك المسنّة. وهناك أيضًا كلمات تأتي من الإنترنت وتختفي سريعًا. ففي كل عام تُختار «كلمة الشباب» {das Jugendwort des Jahres}، وكانت في عام 2026 {Ragebait}، أي المنشور الذي يُكتب لإثارة الغضب.
+
+## أين تتوقف العامية؟
+لا تستعمل هذه الكلمات في طلب وظيفة أو امتحان أو رسالة إلى دائرة رسمية. والقاعدة التقريبية: حيث تقول {Sie} تتكلم بلغة محايدة. وللتفريق بين الصيغتين اقرأ مقال [du أم Sie](tag:02-23).
+
+> استمع أولًا ثم استعمل. اختر كلمة سمعتها من ثلاثة أشخاص مختلفين، وجرّبها مع شخص تعرفه جيدًا.
+
+وترافق العامية كلمات صغيرة مثل {halt} و{mal}، وتجد شرحها في مقال [الكلمات الصغيرة ذات الأثر الكبير](tag:06-27).
+
+quiz: تقترح مديرتك موعدًا لاجتماع، وأنت تخاطبها بصيغة {Sie}. أي جواب مناسب؟
+- [ ] {Krass, Digga!}
+- [ ] {Kein Bock.}
+- [x] {Ja, das passt mir gut.}
+! {Das passt mir gut} جواب لطيف ومحايد. أما الجوابان الآخران فمكانهما بين الأصدقاء المقربين.

@@ -1,0 +1,143 @@
+tag: 04-17
+stufe: A2
+slug_de: deutsch-lernen-in-bus-und-bahn
+links: listening, vocabulary, a2, exercises
+siehe: 01-15, 01-10, 04-06
+vokabeln:
+- die Fahrt, -en | journey, ride | رحلة
+- die Haltestelle, -n | stop | موقف
+- die Durchsage, -n | announcement | إعلان صوتي
+- aussteigen, steigt aus, ist ausgestiegen | to get off | ينزل (من وسيلة نقل)
+- umsteigen, steigt um, ist umgestiegen | to change (trains) | يبدّل (القطار أو الحافلة)
+- die Verspätung, -en | delay | تأخير
+- der Kopfhörer, - | headphones | سماعة رأس
+=== en
+titel: How to learn German on your commute
+seo: Learn German on your commute: a plan for bus and train
+meta: Turn a bus or train ride into German practice: one task for the way there, one for the way back, plus the announcements you hear at every stop.
+alt: A woman sits in a bus with a coffee and looks at her phone
+---
+A commute has something your desk does not: it starts and ends without your decision. If the bus takes twelve minutes, you have a lesson of twelve minutes. The trick is to know before you get on what you will do.
+
+## One task there, one task back
+Do not plan five things. Give each direction its own job:
+
+- **In the morning, listen.** Take one short dialogue and play it two or three times. The first time, catch the topic. The second time, wait for three words you know. The third time, move your lips along without a sound.
+- **In the evening, repeat.** Go through your flashcards or the sentences from the morning. You are tired, so choose something you have already seen.
+
+Prepare the evening before: choose the dialogue, open the page and pack your headphones. Searching for material can eat half the ride.
+
+## The bus is talking to you
+If you live in a German-speaking place, the announcements are free listening practice. They use the same words every day:
+
+| You hear | It means |
+| {Nächster Halt: Rathaus.} | The next stop is the town hall. |
+| {Ausstieg in Fahrtrichtung links.} | Get off on the left, seen in the direction of travel. |
+| {Bitte alle aussteigen.} | Everybody has to get off. |
+| {Dieser Zug hat zehn Minuten Verspätung.} | This train is ten minutes late. |
+
+Say the name of the next stop in your head before the voice does. It is a small game, and place names stop sounding strange.
+
+## No seat, no sound, no signal
+**Standing with one hand free?** Look around and name things silently, with the article: {die Tür, der Sitz, das Fenster}. Then build a sentence: {Der Mann neben der Tür liest eine Zeitung.}
+
+**Forgotten your headphones?** Read instead. One short text or ten word cards are enough. Please do not play audio through the loudspeaker.
+
+**No connection?** Write three sentences in your notes about what you will do next: {Um neun Uhr habe ich einen Termin.}
+
+If you drive or cycle, keep your eyes and hands for the traffic and save the exercises for later.
+
+## When not to study
+Some mornings you just want to look out of the window. That is fine. Decide on three rides a week and leave the others free. A small plan that survives a bad week is worth more than a big one that does not.
+
+> Link the task to a place, not to a time: "after the second stop I press play".
+
+On Deutsch Step by Step the audio speed can be set between 0.75× and 1.5×, which helps in a noisy carriage. For the rest of the day, there is our [15-minute routine](tag:01-15). Which [ticket](tag:01-10) you need is another story.
+
+quiz: On the train you hear: {Ausstieg in Fahrtrichtung rechts.} What does it mean?
+- [ ] {Der Zug fährt jetzt nach rechts.}
+- [x] {Die Türen öffnen sich auf der rechten Seite.}
+- [ ] {Alle müssen den Zug verlassen.}
+! {Der Ausstieg} is the way out, and {in Fahrtrichtung} means "in the direction of travel". Only {Bitte alle aussteigen} would tell everyone to leave.
+=== de
+titel: Deutsch lernen in Bus und Bahn
+seo: Deutsch lernen unterwegs: Ideen für Bus und Bahn
+meta: Zwölf Minuten im Bus sind genug für eine kleine Übung. Mit einem Plan für den Hinweg und den Rückweg und wichtigen Durchsagen.
+alt: Eine Frau sitzt mit einem Kaffee im Bus und schaut auf ihr Handy
+---
+Fährst du jeden Tag mit dem Bus oder mit der Bahn? Dann hast du Zeit für Deutsch. Überlege schon vor der Fahrt, was du machen möchtest.
+
+## Hinweg: hören
+Wähle einen kurzen Dialog und hör ihn drei Mal:
+
+1. Was ist das Thema?
+2. Welche Wörter kennst du?
+3. Sprich leise mit. Du kannst auch nur die Lippen bewegen.
+
+## Rückweg: wiederholen
+Am Abend bist du vielleicht müde. Nimm deshalb nichts Neues. Wiederhole deine Wortkarten oder die Sätze vom Morgen.
+
+## Durchsagen verstehen
+
+| Du hörst | Das bedeutet |
+| Nächster Halt: Rathaus. | Der Bus hält gleich am Rathaus. |
+| Ausstieg in Fahrtrichtung links. | Die Türen öffnen sich links. |
+| Bitte alle aussteigen. | Alle müssen den Bus oder den Zug verlassen. |
+| Der Zug hat zehn Minuten Verspätung. | Der Zug kommt zehn Minuten später. |
+
+## Ohne Kopfhörer oder ohne Internet
+Schau dich um und nenne Dinge mit Artikel: die Tür, der Sitz, das Fenster. Dann mach einen Satz: Der Mann neben der Tür liest eine Zeitung. Oder schreib drei Sätze über deinen Tag.
+
+Fährst du selbst Auto oder Fahrrad? Dann achte auf den Verkehr und lerne später.
+
+> Du musst nicht auf jeder Fahrt lernen. Drei Fahrten pro Woche sind ein guter Anfang.
+
+Hast du zu Hause noch etwas Zeit? Dann probier die [Routine für 15 Minuten](tag:01-15). Kurze Hörtexte findest du auf der Seite [Hören](page:listening).
+
+quiz: Im Zug hörst du: „Ausstieg in Fahrtrichtung rechts.“ Was bedeutet das?
+- [ ] Der Zug fährt jetzt nach rechts.
+- [x] Die Türen öffnen sich auf der rechten Seite.
+- [ ] Alle müssen den Zug verlassen.
+! Der Ausstieg ist der Weg nach draußen. „In Fahrtrichtung“ heißt: Du schaust in die Richtung, in die der Zug fährt.
+=== ar
+titel: تعلّم الألمانية في الحافلة والقطار
+seo: تعلم الألمانية في الطريق: خطة للحافلة والقطار
+meta: اجعل طريقك اليومي درسًا قصيرًا: استماع في الذهاب ومراجعة في العودة، مع شرح إعلانات القطار والحافلة وأفكار لمن نسي السماعات أو انقطع اتصاله.
+alt: امرأة تجلس في الحافلة ومعها قهوة وتنظر إلى هاتفها
+---
+كم دقيقة يستغرق طريقك إلى العمل أو الدورة؟ إذا كانت اثنتي عشرة دقيقة، فهذا طول درسك. ولأن الرحلة تبدأ وتنتهي وحدها، فلن تحتاج إلى قرار جديد كل يوم. المهم أن تعرف قبل الصعود ماذا ستفعل.
+
+## مهمة للذهاب ومهمة للعودة
+**في الذهاب: استمع.** اختر حوارًا قصيرًا واسمعه ثلاث مرات. في الأولى افهم الموضوع، وفي الثانية التقط ثلاث كلمات تعرفها، وفي الثالثة حرّك شفتيك مع المتحدث بلا صوت.
+
+**في العودة: راجع.** أنت متعب، فلا تبدأ شيئًا جديدًا. مرّ على بطاقات الكلمات أو على جمل الصباح.
+
+جهّز المادة في المساء السابق، فالبحث عنها في الحافلة قد يأكل نصف الوقت.
+
+## الحافلة تكلّمك
+إذا كنت تعيش في بلد يتحدث الألمانية، فالإعلانات تمرين استماع مجاني يتكرر كل يوم:
+
+| ما تسمعه | معناه |
+| {Nächster Halt: Rathaus.} | الموقف التالي: مبنى البلدية |
+| {Ausstieg in Fahrtrichtung links.} | النزول من جهة اليسار باتجاه السير |
+| {Bitte alle aussteigen.} | على الجميع النزول |
+| {Dieser Zug hat zehn Minuten Verspätung.} | هذا القطار متأخر عشر دقائق |
+
+الأفعال الثلاثة {einsteigen} و{aussteigen} و{umsteigen} من أصل واحد: يصعد وينزل ويبدّل. تغيّر المقطع الأول فتغيّر المعنى، وهذا يشبه ما تفعله حروف الجر العربية في «رغب في» و«رغب عن».
+
+## بلا سماعات أو بلا إنترنت
+- سمِّ في سرّك ما تراه مع أداة التعريف: {die Tür, der Sitz, das Fenster}.
+- كوّن جملة: {Der Mann neben der Tür liest eine Zeitung.} الرجل بجانب الباب يقرأ جريدة.
+- اكتب في هاتفك ثلاث جمل عن يومك: {Um neun Uhr habe ich einen Termin.}
+
+أما إذا كنت تقود سيارة أو دراجة، فانتبه إلى الطريق ودع التمارين لوقت آخر.
+
+> لا تدرس في كل رحلة. ثلاث رحلات في الأسبوع بداية جيدة، والباقي للنظر من النافذة.
+
+يمكنك في موقعنا ضبط سرعة الصوت بين 0.75 و1.5، وهذا مفيد في عربة صاخبة. وإن بقي لديك وقت في البيت فجرّب [روتين الخمس عشرة دقيقة](tag:01-15).
+
+quiz: تسمع في القطار: {Ausstieg in Fahrtrichtung rechts.} ما المقصود؟
+- [ ] {Der Zug fährt jetzt nach rechts.}
+- [x] {Die Türen öffnen sich auf der rechten Seite.}
+- [ ] {Alle müssen den Zug verlassen.}
+! {der Ausstieg} هو مكان النزول، و{in Fahrtrichtung} تعني باتجاه سير القطار. فالأبواب تُفتح من الجهة اليمنى.

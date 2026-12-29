@@ -1,0 +1,136 @@
+tag: 10-25
+stufe: B1
+slug_de: frankfurt-am-main-skyline-flughafen-apfelwein
+links: vocabulary, reading, b1
+siehe: 10-13, 04-20, 05-15
+vokabeln:
+- der Wolkenkratzer, - | skyscraper | ناطحة سحاب
+- die Bank, -en | bank | بنك، مصرف
+- die Aussicht, -en | view | إطلالة، منظر
+- der Flughafen, ¨- | airport | مطار
+- umsteigen, steigt um, ist umgestiegen | to change (planes, trains) | يبدّل (الطائرة أو القطار)
+- der Fluggast, ¨-e | air passenger | مسافر بالطائرة
+- der Krug, ¨-e | jug | إبريق
+- das Kraut, ¨-er | herb | عشبة
+=== en
+titel: Frankfurt am Main: skyline, airport and apple wine
+seo: Frankfurt am Main: skyline, banks and apple wine
+meta: Which Frankfurt tower you can go up, why there are two plurals of Bank, what to know about the airport and how to order apple wine, or something without alcohol.
+alt: A traveller with two suitcases stands at an airport window while a plane takes off
+---
+Book a ticket to the wrong Frankfurt and you end up at the Polish border. There are two cities with this name: {Frankfurt am Main} in Hesse and the much smaller {Frankfurt (Oder)} in Brandenburg. The words after the name are rivers. This article is about the one on the Main.
+
+## Towers on the river
+Most German cities have few very tall buildings, so Frankfurt's skyline stands out. People play with the river's name and call it {Mainhattan}. The highest building is the {Commerzbank Tower}: 259 metres without its antenna, the tallest skyscraper in Germany (as of 2026).
+
+You can go up a different one. The {Main Tower} is 200 metres high and has a viewing platform that is open to the public. An adult ticket costs 9 euros (as of 2026).
+
+- {Zwei Karten für die Aussichtsplattform, bitte.}
+- {Wann fährt der letzte Aufzug nach oben?}
+
+## A city of money
+The European Central Bank, {die Europäische Zentralbank} or {EZB}, has its headquarters here. So does the {Bundesbank}, Germany's central bank. In front of the stock exchange, {die Börse}, stand two bronze animals: the bull is a symbol of rising prices, the bear of falling ones.
+
+German needs two plurals here. Banks with money are {die Banken}. Benches in the park are {die Bänke}. Other words of this kind are in [words with two meanings](tag:09-02).
+
+## Changing planes
+Frankfurt has Germany's largest airport. In 2025 it counted about 63.2 million passengers, and in April 2026 a third terminal opened. Before you leave home, check which terminal is on your ticket. Useful sentences:
+
+| German | English |
+| {Von welchem Terminal fliege ich ab?} | Which terminal does my flight leave from? |
+| {Ich muss in Frankfurt umsteigen.} | I have to change in Frankfurt. |
+| {Mein Koffer ist nicht angekommen.} | My suitcase has not arrived. |
+
+More phrases are in our list for [travelling](tag:05-27).
+
+## A blue-grey jug and seven herbs
+The local drink is {Apfelwein}, in dialect {Ebbelwoi}: apple juice that has fermented, so it contains alcohol and tastes rather sour. It comes in a stoneware jug, {der Bembel}, and you drink it from a glass with a diamond pattern, {das Gerippte}. Mixed with sparkling water it is {ein Sauergespritzter}, with lemonade {ein Süßgespritzter}. If you do not drink alcohol, ask for {eine Apfelschorle}.
+
+The best-known dish is {Grüne Soße}, a cold sauce with seven herbs, often served with potatoes and boiled eggs. {Handkäs mit Musik} is a small sour-milk cheese. The "music" is the raw onion on top.
+
+> Order politely with {Ich hätte gern …}: {Ich hätte gern die Grüne Soße mit Kartoffeln.}
+
+quiz: Someone in Frankfurt orders {einen Sauergespritzten}. What do they get?
+- [ ] apple juice without alcohol
+- [x] apple wine with sparkling water
+- [ ] a cold sauce with herbs
+! {Gespritzt} means mixed with something fizzy. {Sauer} stands for water, {süß} for lemonade. The herb sauce is {Grüne Soße}.
+=== de
+titel: Frankfurt am Main: Hochhäuser, Flughafen und Apfelwein
+seo: Frankfurt am Main: Skyline, Flughafen, Apfelwein
+meta: Warum heißt Frankfurt auch Mainhattan, von welchem Turm hat man eine schöne Aussicht und was ist ein Sauergespritzter? Ein kurzer Stadtbesuch.
+alt: Ein Reisender mit zwei Koffern steht am Fenster eines Flughafens, draußen startet ein Flugzeug
+---
+In Deutschland gibt es zwei Städte mit dem Namen Frankfurt. Frankfurt am Main liegt in Hessen, Frankfurt (Oder) liegt in Brandenburg an der Grenze zu Polen. Main und Oder sind Flüsse. Achte also beim Ticketkauf auf den ganzen Namen.
+
+## Hochhäuser am Main
+Frankfurt ist für seine Skyline bekannt. Manche nennen die Stadt deshalb „Mainhattan“. Der Commerzbank Tower ist 259 Meter hoch und damit das höchste Hochhaus in Deutschland (Stand 2026).
+
+Eine Aussichtsplattform für Besucher gibt es auf dem Main Tower. Er ist 200 Meter hoch. Erwachsene zahlen 9 Euro (Stand 2026). An der Kasse sagst du: „Zwei Karten für die Aussichtsplattform, bitte.“
+
+## Die Stadt der Banken
+Die Europäische Zentralbank und die Deutsche Bundesbank haben hier ihren Sitz. Vor der Börse stehen ein Bulle und ein Bär. Der Bulle steht für steigende Kurse, der Bär für fallende.
+
+Achtung beim Plural: Auf den Banken liegt Geld, auf den Bänken im Park sitzen Menschen. Mehr davon findest du bei den [Wörtern mit zwei Bedeutungen](tag:09-02).
+
+## Der größte Flughafen des Landes
+2025 zählte der Flughafen rund 63,2 Millionen Fluggäste. Im April 2026 wurde ein drittes Terminal eröffnet. Diese Sätze helfen dir:
+
+- Von welchem Terminal fliege ich ab?
+- Ich muss in Frankfurt umsteigen.
+- Mein Koffer ist nicht angekommen.
+
+Weitere Sätze stehen im Artikel über das [Reisen](tag:05-27).
+
+## Apfelwein und Grüne Soße
+Apfelwein ist ein saures Getränk mit Alkohol. Man serviert ihn in einem Krug, dem Bembel, und trinkt ihn aus einem Glas mit Rautenmuster, dem Gerippten. Mit Mineralwasser heißt er Sauergespritzter, mit Limonade Süßgespritzter. Ohne Alkohol ist zum Beispiel eine Apfelschorle.
+
+Die Grüne Soße ist kalt und wird aus sieben Kräutern gemacht. Dazu gibt es oft Kartoffeln und gekochte Eier. Handkäs mit Musik ist ein kleiner Käse mit rohen Zwiebeln. Die Zwiebeln sind die „Musik“.
+
+> So bestellst du höflich: „Ich hätte gern die Grüne Soße mit Kartoffeln.“
+
+quiz: Jemand bestellt in Frankfurt einen Sauergespritzten. Was bekommt er?
+- [ ] Apfelsaft ohne Alkohol
+- [x] Apfelwein mit Mineralwasser
+- [ ] eine kalte Soße mit Kräutern
+! „Gespritzt“ heißt hier: gemischt mit Mineralwasser oder Limonade. „Sauer“ steht für Wasser, „süß“ für Limonade.
+=== ar
+titel: فرانكفورت على نهر الماين: الأبراج والمطار والمطبخ المحلي
+seo: فرانكفورت على الماين: الأبراج والبنوك والمطار
+meta: لماذا تشتهر فرانكفورت بأبراجها وبنوكها، ومن أي برج ترى المدينة، وماذا تقول في المطار، وماذا تطلب في المطعم إن كنت لا تشرب الكحول؟
+alt: مسافر معه حقيبتان يقف أمام نافذة المطار بينما تقلع طائرة في الخارج
+---
+قبل أن تشتري تذكرة إلى فرانكفورت، اقرأ الاسم كاملًا. ففي ألمانيا مدينتان بهذا الاسم: {Frankfurt am Main} في ولاية هيسن، و{Frankfurt (Oder)} الأصغر منها بكثير عند الحدود البولندية. وما يأتي بعد الاسم في الحالتين هو اسم النهر. حديثنا هنا عن الأولى.
+
+## أبراج على ضفة النهر
+ناطحات السحاب قليلة في معظم المدن الألمانية، ولذلك يلفت أفق فرانكفورت النظر. ويمزح بعضهم فيسميها {Mainhattan}، جمعًا بين اسم النهر ومانهاتن. أعلى أبراجها {Commerzbank Tower} بارتفاع 259 مترًا من دون الهوائي، وهو أعلى ناطحة سحاب في ألمانيا (حتى عام 2026).
+
+أما المنصة المفتوحة للزوار فهي على برج آخر اسمه {Main Tower}، وارتفاعه 200 متر. ثمن تذكرة الكبار 9 يورو (حتى عام 2026). قل عند الصندوق: {Zwei Karten für die Aussichtsplattform, bitte.} أي: تذكرتان لمنصة المشاهدة من فضلك.
+
+## مدينة المال
+هنا مقر البنك المركزي الأوروبي {die Europäische Zentralbank}، ومقر البنك المركزي الألماني {die Bundesbank}. وأمام البورصة تمثالان لثور ودب: يرمز الثور إلى صعود الأسعار، والدب إلى هبوطها.
+
+ولكلمة {die Bank} معنيان يفرّق بينهما الجمع: {die Banken} هي المصارف، و{die Bänke} هي مقاعد الحدائق. تجد أمثلة أخرى في مقال [الكلمات ذات المعنيين](tag:09-02).
+
+## أكبر مطار في ألمانيا
+استقبل المطار نحو 63,2 مليون مسافر عام 2025، وافتُتح فيه مبنى ثالث للركاب في أبريل 2026. لذلك تحقق من رقم المبنى المكتوب في تذكرتك.
+
+| بالألمانية | المعنى |
+| {Von welchem Terminal fliege ich ab?} | من أي مبنى تقلع طائرتي؟ |
+| {Ich muss in Frankfurt umsteigen.} | عليّ أن أبدّل الطائرة في فرانكفورت. |
+| {Mein Koffer ist nicht angekommen.} | لم تصل حقيبتي. |
+
+وفي مقال [عبارات السفر](tag:05-27) جمل أخرى تفيدك في الطريق.
+
+## ماذا يُقدَّم على المائدة؟
+أشهر الأطباق {Grüne Soße}: صلصة باردة من سبعة أعشاب، تؤكل غالبًا مع البطاطس والبيض المسلوق. وهناك {Handkäs mit Musik}، وهو جبن صغير من اللبن الحامض، و«الموسيقى» في اسمه هي البصل النيء.
+
+أما الشراب المحلي {Apfelwein} فهو عصير تفاح مخمّر، أي أنه يحتوي على الكحول. ويسمى {Sauergespritzter} إذا مُزج بالماء الغازي، و{Süßgespritzter} إذا مُزج بالليمونادة، وكلاهما فيه كحول. فإن كنت لا تشربه فاطلب {eine Apfelschorle}، وهي عصير تفاح بالماء الغازي.
+
+> اطلب بأدب: {Ich hätte gern die Grüne Soße mit Kartoffeln.} أود الصلصة الخضراء مع البطاطس.
+
+quiz: طلب شخص في فرانكفورت {einen Sauergespritzten}. ماذا سيصله؟
+- [ ] عصير تفاح بلا كحول
+- [x] نبيذ تفاح ممزوج بالماء الغازي
+- [ ] صلصة باردة بالأعشاب
+! كلمة {gespritzt} تعني هنا «ممزوج بشراب غازي»: {sauer} مع الماء و{süß} مع الليمونادة. أما صلصة الأعشاب فاسمها {Grüne Soße}.

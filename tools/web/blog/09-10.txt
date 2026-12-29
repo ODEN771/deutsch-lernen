@@ -1,0 +1,168 @@
+tag: 09-10
+stufe: B1
+slug_de: meinung-sagen-auf-deutsch
+links: speaking, b1, writing
+siehe: 06-13, 05-20, 08-19
+vokabeln:
+- die Meinung, -en | opinion | رأي
+- der Vorteil, -e | advantage | ميزة، إيجابية
+- der Nachteil, -e | disadvantage | عيب، سلبية
+- zustimmen (+ Dativ), stimmt zu, hat zugestimmt | to agree | يوافق
+- überzeugt sein, ist überzeugt, war überzeugt | to be convinced | يكون مقتنعًا
+- unterbrechen, unterbricht, hat unterbrochen | to interrupt | يقاطع
+- dafür / dagegen sein | to be for / against it | يؤيد / يعارض
+- der Grund, ¨-e | reason | سبب
+=== en
+titel: How to give your opinion in German
+seo: How to give your opinion in German: useful phrases
+meta: Ich finde, ich glaube, meiner Meinung nach: how strong each phrase is, where the verb goes, and how to join a discussion without interrupting.
+alt: Four people with microphones sit on a stage and discuss in front of an audience
+---
+Should shops open on Sundays? You have an opinion at once. In German it often gets stuck, because the first two words are missing. Learn a handful of openings and the rest follows more easily.
+
+## From careful to certain
+The phrases are not equally strong. Choose the one that fits how sure you are.
+
+| Strength | Phrase |
+| careful | {Ich bin nicht sicher, aber ich glaube, …} |
+| normal | {Ich finde, …} or {Ich denke, …} |
+| more formal | {Meiner Meinung nach …} |
+| certain | {Ich bin überzeugt, dass …} |
+
+{Ich finde} is the workhorse of everyday talk. It is for judgements: {Ich finde die Idee gut.} {Ich glaube} is for things you suppose: {Ich glaube, der Laden hat zu.}
+
+## Watch the verb
+Three patterns cover nearly everything:
+
+1. **No dass, normal order:** {Ich finde, die Geschäfte sollten sonntags geschlossen bleiben.}
+2. **With dass, verb at the end:** {Ich finde, dass die Geschäfte sonntags geschlossen bleiben sollten.}
+3. **Meiner Meinung nach fills place one:** {Meiner Meinung nach brauchen wir einen freien Tag.}
+
+In number three the verb comes directly after {nach}. And one opinion marker is enough. {Meiner Meinung nach finde ich} says it twice.
+
+## Give a reason, then the other side
+An opinion without a reason ends a conversation. With a reason it begins one:
+
+- {Ich bin dafür, weil viele Leute unter der Woche keine Zeit haben.}
+- {Ich bin dagegen, denn auch Verkäuferinnen brauchen ein Wochenende.}
+- {Ein Vorteil ist, dass … Ein Nachteil ist aber, dass …}
+- {Einerseits ist das praktisch, andererseits wird der Sonntag dann ein normaler Arbeitstag.}
+
+## Joining in and keeping your turn
+In a lively round the pauses are short. These sentences help you in, and help you stay in:
+
+- {Darf ich dazu etwas sagen?} May I say something about that?
+- {Ich möchte noch einen Punkt ergänzen.} I'd like to add a point.
+- {Einen Moment bitte, ich bin gleich fertig.} One moment, I'm nearly done.
+- {Und wie siehst du das?} And what do you think?
+
+Agreeing is short: {Das stimmt. Genau. Da hast du recht.} How to disagree kindly is a topic of its own, and you find it in [German directness](tag:06-13).
+
+> You need no opinion on everything. {Dazu kann ich nichts sagen} and {Darüber muss ich erst nachdenken} are complete, polite answers.
+
+Take one question a day and answer it aloud in four sentences: opinion, reason, other side, conclusion. {Sollten Kinder ein Handy haben? Ist das Leben auf dem Land besser?} The linking words are in [useful connectors](tag:05-20), and more ideas for talking are on our [speaking page](page:speaking).
+
+quiz: Which sentence has the correct word order?
+- [ ] {Meiner Meinung nach das ist zu teuer.}
+- [x] {Meiner Meinung nach ist das zu teuer.}
+- [ ] {Meiner Meinung nach das zu teuer ist.}
+! {Meiner Meinung nach} stands in first place, so the verb {ist} must come second.
+=== de
+titel: So sagst du auf Deutsch deine Meinung
+seo: Meinung sagen auf Deutsch: Sätze und Beispiele
+meta: Ich finde, ich glaube, meiner Meinung nach: Lerne Sätze für Diskussionen, die richtige Position vom Verb und höfliche Reaktionen. Mit Quiz.
+alt: Vier Personen mit Mikrofonen sitzen auf einer Bühne und diskutieren vor Publikum
+---
+Sollen Geschäfte am Sonntag öffnen? Du hast sofort eine Meinung. Aber wie fängst du den Satz an? Mit ein paar festen Anfängen geht es leichter.
+
+## Wie sicher bist du?
+
+| Stärke | Satzanfang |
+| vorsichtig | Ich bin nicht sicher, aber ich glaube, … |
+| normal | Ich finde, … / Ich denke, … |
+| formeller | Meiner Meinung nach … |
+| sehr sicher | Ich bin überzeugt, dass … |
+
+„Ich finde“ passt fast immer: Ich finde die Idee gut. Mit „Ich glaube“ sagst du, was du vermutest: Ich glaube, der Laden hat zu.
+
+## Wo steht das Verb?
+1. Ohne „dass“ bleibt die normale Reihenfolge: Ich finde, die Geschäfte sollten sonntags geschlossen bleiben.
+2. Mit „dass“ steht das Verb am Ende: Ich finde, dass die Geschäfte sonntags geschlossen bleiben sollten.
+3. „Meiner Meinung nach“ steht auf Platz 1. Danach kommt sofort das Verb: Meiner Meinung nach brauchen wir einen freien Tag.
+
+Sag nicht „Meiner Meinung nach finde ich …“. Das ist doppelt.
+
+## Einen Grund nennen
+Mit einem Grund wird das Gespräch interessanter:
+
+- Ich bin dafür, weil viele Leute unter der Woche keine Zeit haben.
+- Ich bin dagegen, denn auch Verkäuferinnen brauchen ein Wochenende.
+- Ein Vorteil ist, dass … Ein Nachteil ist aber, dass …
+- Einerseits ist das praktisch, andererseits wird der Sonntag dann ein normaler Arbeitstag.
+
+## In der Diskussion
+- Darf ich dazu etwas sagen?
+- Ich möchte noch einen Punkt ergänzen.
+- Einen Moment bitte, ich bin gleich fertig.
+- Und wie siehst du das?
+
+Du bist der gleichen Meinung? Dann sag: „Das stimmt“, „Genau“ oder „Da hast du recht“. Wie du freundlich widersprichst, liest du im Text über [Direktheit](tag:06-13).
+
+> Du musst nicht zu allem eine Meinung haben. Sag dann: „Darüber muss ich erst nachdenken.“
+
+Übe jeden Tag mit einer Frage und vier Sätzen: Meinung, Grund, andere Seite, Schluss. Zum Beispiel: Sollten Kinder ein Handy haben? Passende [Verbindungswörter](tag:05-20) findest du in einem eigenen Text.
+
+quiz: Welcher Satz hat die richtige Wortstellung?
+- [ ] Meiner Meinung nach das ist zu teuer.
+- [x] Meiner Meinung nach ist das zu teuer.
+- [ ] Meiner Meinung nach das zu teuer ist.
+! „Meiner Meinung nach“ steht auf Platz 1. Deshalb steht das Verb „ist“ auf Platz 2.
+=== ar
+titel: كيف تعبّر عن رأيك بالألمانية؟
+seo: التعبير عن الرأي بالألمانية: جمل جاهزة وأمثلة
+meta: من Ich finde إلى Meiner Meinung nach: عبارات للتعبير عن رأيك بالألمانية ودرجة قوة كل منها وموقع الفعل بعدها، وجمل للمشاركة في النقاش بأدب.
+alt: أربعة أشخاص معهم ميكروفونات يجلسون على منصة ويتناقشون أمام جمهور
+---
+هل ينبغي أن تفتح المتاجر أيام الأحد؟ لديك رأي بالتأكيد، لكن الجملة الألمانية قد تتعثر عند كلمتها الأولى. احفظ بضع بدايات ثابتة، وسيأتي الباقي بسهولة أكبر.
+
+## من التردد إلى اليقين
+تختلف العبارات في قوتها كما تختلف عندنا «أظن» و«أرى» و«أنا على يقين»:
+
+| الدرجة | العبارة |
+| حذر | {Ich bin nicht sicher, aber ich glaube, …} |
+| عادي | {Ich finde, …} أو {Ich denke, …} |
+| أقرب إلى الرسمي | {Meiner Meinung nach …} |
+| اقتناع تام | {Ich bin überzeugt, dass …} |
+
+عبارة {Ich finde} للحكم على الأشياء: {Ich finde die Idee gut.} أرى الفكرة جيدة. أما {Ich glaube} فلما تظنه من غير تأكد: {Ich glaube, der Laden hat zu.} أظن أن المتجر مغلق.
+
+## أين يقف الفعل؟
+1. من دون {dass} يبقى الترتيب عاديًا: {Ich finde, die Geschäfte sollten sonntags geschlossen bleiben.}
+2. مع {dass} يذهب الفعل المصرّف إلى النهاية: {Ich finde, dass die Geschäfte sonntags geschlossen bleiben sollten.}
+3. بعد {Meiner Meinung nach} يأتي الفعل مباشرة: {Meiner Meinung nach brauchen wir einen freien Tag.}
+
+في العربية نقول «في رأيي، نحن نحتاج…» فنضع الفاعل بعد الفاصلة، وهنا يقع الخطأ الشائع. لا فاصلة في الألمانية بعد {Meiner Meinung nach}، ولا يأتي الفاعل قبل الفعل. ولا تجمع بين {Meiner Meinung nach} و{finde ich}، فالمعنى واحد.
+
+## اذكر سببًا ثم انظر إلى الجهة الأخرى
+- {Ich bin dafür, weil viele Leute unter der Woche keine Zeit haben.} أؤيد ذلك لأن كثيرين لا وقت لديهم خلال الأسبوع.
+- {Ich bin dagegen, denn auch Verkäuferinnen brauchen ein Wochenende.} أعارض ذلك، فالبائعات أيضًا يحتجن إلى عطلة.
+- {Ein Vorteil ist, dass … Ein Nachteil ist aber, dass …} من الميزات أن… لكن من العيوب أن…
+- {Einerseits ist das praktisch, andererseits wird der Sonntag dann ein normaler Arbeitstag.} هذا عملي من جهة، ومن جهة أخرى يصبح الأحد يوم عمل عاديًا.
+
+## خذ دورك في الكلام
+- {Darf ich dazu etwas sagen?} هل تسمحون لي بتعليق على ذلك؟
+- {Ich möchte noch einen Punkt ergänzen.} أود أن أضيف نقطة.
+- {Einen Moment bitte, ich bin gleich fertig.} لحظة من فضلك، أكاد أنتهي.
+- {Und wie siehst du das?} وما رأيك أنت؟
+
+وللموافقة يكفي {Das stimmt} أو {Genau} أو {Da hast du recht}. أما الاعتراض بلطف فتجده في مقال [الصراحة الألمانية](tag:06-13).
+
+> لست مطالبًا برأي في كل شيء. جملة {Darüber muss ich erst nachdenken}، أي «عليّ أن أفكر في الأمر أولًا»، جواب مهذب وكامل.
+
+أجب كل يوم عن سؤال واحد بصوت مسموع في أربع جمل: رأي، ثم سبب، ثم الجهة الأخرى، ثم خلاصة. جرّب مثلًا: {Sollten Kinder ein Handy haben?} وستفيدك [أدوات الربط](tag:05-20).
+
+quiz: أي جملة ترتيبها صحيح؟
+- [ ] {Meiner Meinung nach das ist zu teuer.}
+- [x] {Meiner Meinung nach ist das zu teuer.}
+- [ ] {Meiner Meinung nach das zu teuer ist.}
+! تحتل {Meiner Meinung nach} الموقع الأول، فيجب أن يأتي الفعل {ist} في الموقع الثاني.

@@ -1,0 +1,151 @@
+tag: 05-13
+stufe: B1
+slug_de: mit-lehrern-sprechen-elterngespraech
+links: speaking, b1, vocabulary, writing
+siehe: 01-16, 02-18, 04-11
+vokabeln:
+- der Elternabend, -e | parents' evening (whole class) | اجتماع أولياء الأمور المسائي
+- der Elternsprechtag, -e | day of individual parent-teacher talks | يوم اللقاءات الفردية مع المعلمين
+- die Klassenlehrerin, -nen / der Klassenlehrer, - | class teacher | مربية الصف / مربي الصف
+- der Unterricht (no plural) | lessons, teaching | الدرس، التدريس
+- sich beteiligen, beteiligt sich, hat sich beteiligt | to take part | يشارك
+- die Hausaufgabe, -n | homework | واجب منزلي
+- der Fortschritt, -e | progress | تقدّم
+- dolmetschen, dolmetscht, hat gedolmetscht | to interpret | يترجم شفهيًا
+=== en
+titel: Talking to your child's teacher in German
+seo: Parent-teacher talks in German: useful phrases
+meta: German phrases for talking to your child's teacher: asking for an appointment, good questions, what typical teacher sentences mean and how to follow up.
+alt: A teacher stands in front of her class while a man with a toolbox walks past the open classroom door
+---
+{Haben Sie kurz Zeit?} is a natural question at the classroom door. For anything longer than a minute, it is better to ask for an appointment. German has an expression for rushed conversations: {zwischen Tür und Angel}, literally "between door and hinge".
+
+## Three kinds of meeting
+- {Der Elternabend} is for all parents of a class. You hear about trips, dates and rules. It is not the place for questions about your own child.
+- {Der Elternsprechtag} is a day with short individual talks. You usually book a time in advance, and you often have only a few minutes.
+- {Die Sprechstunde} is an individual appointment with one teacher. Choose this when you need more time.
+
+What the different schools and marks mean is explained in our article on [the German school system](tag:01-16).
+
+## Asking for an appointment
+A short message is enough:
+
+{Sehr geehrte Frau Krüger, ich möchte gern mit Ihnen über meinen Sohn Sami sprechen. Wann haben Sie Zeit für ein Gespräch? Mit freundlichen Grüßen, Rana Haddad}
+
+If you would like language support, say so early: {Gibt es die Möglichkeit, dass jemand dolmetscht?} Some schools and cities offer this free of charge, but not all of them. An adult is a better choice than your child, who should not have to translate a talk about their own marks.
+
+## Four questions that open a conversation
+1. {Wie kommt meine Tochter in der Klasse zurecht?} How is my daughter getting on in class?
+2. {Wo sehen Sie Fortschritte?} Where do you see progress?
+3. {In welchem Fach braucht er noch Hilfe?} In which subject does he still need help?
+4. {Was können wir zu Hause üben?} What can we practise at home?
+
+## What teachers say, and what it means
+
+| You hear | It means |
+| {Sie beteiligt sich gut.} | She often takes part in the lesson. |
+| {Er ist noch sehr zurückhaltend.} | He is quiet and does not say much yet. |
+| {Er lässt sich leicht ablenken.} | He loses his concentration quickly. |
+| {Da sollten wir dranbleiben.} | We should keep working on this. |
+
+If a sentence is unclear, stop politely: {Können Sie mir dafür ein Beispiel geben?} An example is often easier to understand than the general word.
+
+> Finish by saying what you have understood: {Also: Wir lesen jeden Tag zehn Minuten zusammen, und wir sprechen im Juni noch einmal. Richtig?}
+
+Write down the date and the plan straight after the talk. For the follow-up, the [guide to German emails](tag:04-11) shows greetings and endings.
+
+quiz: The teacher says: {Ihre Tochter sollte sich im Unterricht mehr beteiligen.} What does she want?
+- [ ] Your daughter should talk less to her neighbour.
+- [x] Your daughter should take part in lessons more often.
+- [ ] Your daughter should do more homework.
+! {Sich beteiligen} means to take part, for example by answering questions. Homework would be {die Hausaufgaben}.
+=== de
+titel: Elterngespräch: So sprichst du mit der Lehrerin deines Kindes
+seo: Elterngespräch in der Schule: Sätze und Fragen
+meta: Termin vereinbaren, gute Fragen stellen und typische Sätze von Lehrkräften verstehen: So bereitest du dich auf das Gespräch in der Schule vor.
+alt: Eine Lehrerin steht vor ihrer Klasse, ein Mann mit Werkzeugkasten geht an der offenen Tür vorbei
+---
+„Haben Sie kurz Zeit?“ Das kannst du an der Tür des Klassenzimmers fragen. Für ein längeres Gespräch brauchst du aber einen Termin. Ein eiliges Gespräch nennt man auf Deutsch ein Gespräch „zwischen Tür und Angel“.
+
+## Drei Arten von Treffen
+- **Der Elternabend** ist für alle Eltern der Klasse. Es geht um Ausflüge, Termine und Regeln, nicht um einzelne Kinder.
+- **Der Elternsprechtag** ist ein Tag mit kurzen Einzelgesprächen. Meistens muss man vorher eine Uhrzeit reservieren.
+- **Die Sprechstunde** ist ein eigener Termin mit einer Lehrkraft. Hier hast du mehr Zeit.
+
+Mehr über Schularten und Noten steht im Text über das [Schulsystem](tag:01-16).
+
+## Um einen Termin bitten
+„Sehr geehrte Frau Krüger, ich möchte gern mit Ihnen über meinen Sohn Sami sprechen. Wann haben Sie Zeit für ein Gespräch? Mit freundlichen Grüßen, Rana Haddad“
+
+Brauchst du Hilfe mit der Sprache? Frag früh: „Gibt es die Möglichkeit, dass jemand dolmetscht?“ Manche Schulen und Städte bieten das kostenlos an, aber nicht alle. Dein Kind sollte bei einem Gespräch über seine eigenen Noten nicht übersetzen müssen.
+
+## Vier gute Fragen
+1. Wie kommt meine Tochter in der Klasse zurecht?
+2. Wo sehen Sie Fortschritte?
+3. In welchem Fach braucht er noch Hilfe?
+4. Was können wir zu Hause üben?
+
+## Was Lehrkräfte oft sagen
+
+| Satz | Bedeutung |
+| Sie beteiligt sich gut. | Sie macht im Unterricht oft mit. |
+| Er ist noch sehr zurückhaltend. | Er ist ruhig und sagt noch wenig. |
+| Er lässt sich leicht ablenken. | Er kann sich nicht lange konzentrieren. |
+| Da sollten wir dranbleiben. | Wir sollten daran weiterarbeiten. |
+
+Hast du etwas nicht verstanden? Dann bitte um ein Beispiel: „Können Sie mir dafür ein Beispiel geben?“
+
+> Wiederhole am Ende das Wichtigste: „Also: Wir lesen jeden Tag zehn Minuten zusammen, und wir sprechen im Juni noch einmal. Richtig?“
+
+Möchtest du danach noch schreiben? Hier findest du Tipps für [E-Mails auf Deutsch](tag:04-11).
+
+quiz: Die Lehrerin sagt: „Ihre Tochter sollte sich im Unterricht mehr beteiligen.“ Was wünscht sie sich?
+- [ ] Die Tochter soll weniger mit anderen Kindern reden.
+- [x] Die Tochter soll im Unterricht öfter mitmachen.
+- [ ] Die Tochter soll mehr Hausaufgaben machen.
+! „Sich beteiligen“ bedeutet mitmachen, zum Beispiel Fragen beantworten.
+=== ar
+titel: كيف تتحدث مع معلمة طفلك بالألمانية؟
+seo: التحدث مع معلم طفلك بالألمانية: جمل وأسئلة
+meta: جمل ألمانية للحديث مع معلمي أطفالك: طلب موعد، وأربعة أسئلة مفيدة، ومعنى العبارات التي يكررها المعلمون، وكيف تختم اللقاء باتفاق واضح.
+alt: معلمة تقف أمام صفها ورجل يحمل صندوق أدوات يمر أمام باب الصف المفتوح
+---
+{Haben Sie kurz Zeit?} أي: هل لديكِ دقيقة؟ سؤال مناسب عند باب الصف. أما إذا كان الموضوع يحتاج إلى أكثر من دقيقة فاطلب موعدًا. وللحديث المستعجل تعبير ألماني لطيف: {zwischen Tür und Angel}، وترجمته الحرفية «بين الباب ومفصلته».
+
+## ثلاثة أنواع من اللقاءات
+- {der Elternabend}: اجتماع مسائي لأولياء أمور الصف جميعًا، يدور حول الرحلات والمواعيد والقواعد، وليس مكانًا للحديث عن طفلك وحده.
+- {der Elternsprechtag}: يوم للقاءات فردية قصيرة. تحجز وقتك مسبقًا في العادة، وغالبًا لا يتجاوز اللقاء بضع دقائق.
+- {die Sprechstunde}: موعد فردي مع معلم واحد، وهو الأنسب إذا احتجت إلى وقت أطول.
+
+لا يعني طلب الموعد أن هناك مشكلة. يمكنك أن تسأل أيضًا حين تسير الأمور جيدًا. وإذا كانت أنواع المدارس والدرجات جديدة عليك، فاقرأ أولًا عن [النظام المدرسي في ألمانيا](tag:01-16).
+
+## رسالة لطلب موعد
+{Sehr geehrte Frau Krüger, ich möchte gern mit Ihnen über meinen Sohn Sami sprechen. Wann haben Sie Zeit für ein Gespräch? Mit freundlichen Grüßen, Rana Haddad}
+
+وإذا أردت مترجمًا فاسأل مبكرًا: {Gibt es die Möglichkeit, dass jemand dolmetscht?} تقدم بعض المدارس والمدن هذه الخدمة مجانًا، لكن ليس كلها. والأفضل ألا يترجم طفلك حديثًا يدور حول درجاته هو.
+
+## أربعة أسئلة تفتح الحديث
+1. {Wie kommt meine Tochter in der Klasse zurecht?} كيف حال ابنتي في الصف؟
+2. {Wo sehen Sie Fortschritte?} أين ترون تقدمًا؟
+3. {In welchem Fach braucht er noch Hilfe?} في أي مادة ما زال يحتاج إلى مساعدة؟
+4. {Was können wir zu Hause üben?} على ماذا نتدرب في البيت؟
+
+## ماذا يقصد المعلم؟
+
+| تسمع | المعنى |
+| {Sie beteiligt sich gut.} | تشارك في الدرس كثيرًا |
+| {Er ist noch sehr zurückhaltend.} | هادئ ولا يتكلم كثيرًا بعد |
+| {Er lässt sich leicht ablenken.} | يفقد تركيزه بسرعة |
+| {Da sollten wir dranbleiben.} | علينا أن نواصل العمل على هذا |
+
+إذا لم تفهم فاطلب مثالًا: {Können Sie mir dafür ein Beispiel geben?} فالمثال أوضح في الغالب من الكلام العام.
+
+> اختم بتلخيص ما اتفقتم عليه: {Also: Wir lesen jeden Tag zehn Minuten zusammen, und wir sprechen im Juni noch einmal. Richtig?}
+
+وإذا أردت أن تكتب للمعلمة بعد اللقاء، فستجد التحيات والخواتيم في مقال [كتابة البريد الإلكتروني بالألمانية](tag:04-11).
+
+quiz: تقول المعلمة: {Ihre Tochter sollte sich im Unterricht mehr beteiligen.} ماذا تريد؟
+- [ ] أن تقلل ابنتك من الحديث مع زميلاتها.
+- [x] أن تشارك ابنتك في الدرس أكثر.
+- [ ] أن تحل ابنتك واجبات أكثر.
+! {Sich beteiligen} معناه المشاركة، كالإجابة عن الأسئلة. أما الواجبات فهي {die Hausaufgaben}.

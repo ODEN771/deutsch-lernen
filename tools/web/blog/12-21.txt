@@ -1,0 +1,141 @@
+tag: 12-21
+stufe: B1
+slug_de: kuerzester-tag-und-winter-in-deutschland
+links: reading, b1, vocabulary
+siehe: 01-14, 09-23, 03-01
+vokabeln:
+- die Wintersonnenwende, -n | winter solstice | الانقلاب الشتوي
+- der Sonnenaufgang, ¨-e | sunrise | شروق الشمس
+- der Sonnenuntergang, ¨-e | sunset | غروب الشمس
+- der Winterdienst, -e | clearing of snow and ice | إزالة الثلج والجليد
+- die Schneedecke, -n | snow cover | غطاء ثلجي
+- der Winterreifen, - | winter tyre | إطار شتوي
+- streuen, streut, hat gestreut | to grit, to scatter | يرشّ (رملًا أو حصى)
+- der Gehweg, -e | pavement | رصيف
+=== en
+titel: The shortest day and winter in Germany
+seo: Winter in Germany: shortest day, snow and tyre rules
+meta: How long is the shortest day in Flensburg and in Munich, how likely is snow at Christmas, and what do the rules say about tyres and icy pavements?
+alt: A person writes at a desk by lamplight, with a lit old town and a church tower outside the window
+---
+On the shortest day of the year, the sun sets in Flensburg before four in the afternoon. After that the days grow again, by seconds at first and later by minutes. The German name for this turning point is {die Wintersonnenwende}, and it falls on 21 or 22 December: on the 22nd in 2027, on the 21st in 2028.
+
+## North and south are not equally dark
+The further north you are, the shorter the winter day. Approximate times around the solstice:
+
+| City | Sunrise | Sunset | Daylight |
+| Flensburg | 8.43 | 15.56 | 7 h 13 min |
+| Munich | 8.01 | 16.22 | 8 h 21 min |
+
+In summer it is the other way round, and the north has the longer days.
+
+One detail surprises many people. The evenings start getting lighter before the solstice, but the mornings keep getting darker until around New Year.
+
+For calendars, winter begins with the solstice. For weather statistics it begins on 1 December.
+
+## Will it snow?
+Do not count on it. The German weather service, {der Deutsche Wetterdienst}, speaks of a white Christmas when at least one centimetre of snow lies on all three days from 24 to 26 December. Based on the years 1991 to 2020, the chance is up to 20 per cent in large parts of the country and at most 10 per cent in the northern lowlands. High in the Alps it is far better.
+
+- {Es liegt Schnee.} There is snow on the ground.
+- {Der Schnee bleibt nicht liegen.} The snow does not settle.
+- {Es wird früh dunkel.} It gets dark early.
+
+## Tyres: the road decides, not the date
+Germany has no fixed season for winter tyres. The rule is tied to conditions: on ice, packed snow, slush or frost, cars need suitable tyres. Since October 2024 only tyres with the Alpine symbol count, a mountain with a snowflake. "M+S" alone is no longer enough (as of 2026).
+
+If you rent a car, ask: {Hat das Auto Winterreifen?}
+
+## Who clears the pavement?
+Towns set the details, and in many places the owner of the building is responsible. Tenants have to do it only if this has been properly agreed in the contract. A list in the stairwell is not enough, says the city of Munich. There, pavements must be clear by 7 a.m. on working days and by 8 a.m. on Sundays and public holidays (as of 2025). When it is icy, sand or grit must also be scattered ({streuen}), and salt is forbidden there. Your town may have other rules and times.
+
+> Useful question for your landlord: {Wer ist bei uns für den Winterdienst zuständig?}
+
+This is general information, not legal advice. More words, from {Pulverschnee} to {Glatteis}, are in [winter weather](tag:01-14). When the light returns, read [when spring begins](tag:03-01).
+
+quiz: What happens after the winter solstice?
+- [ ] {Die Tage werden kürzer.}
+- [x] {Die Tage werden länger.}
+- [ ] {Die Nächte werden länger.}
+! The solstice is the shortest day. From then on there is a little more daylight every day, and the nights get shorter.
+=== de
+titel: Der kürzeste Tag: Winter in Deutschland
+seo: Winter in Deutschland: kürzester Tag und Schnee
+meta: Wie lang ist der kürzeste Tag in Flensburg und in München? Schneit es an Weihnachten? Und wer muss den Gehweg räumen? Ein Lesetext für B1.
+alt: Ein Mensch schreibt abends am Schreibtisch, draußen leuchtet eine Altstadt mit Kirchturm
+---
+Am kürzesten Tag des Jahres geht die Sonne in Flensburg schon vor 16 Uhr unter. Dieser Tag heißt Wintersonnenwende und fällt auf den 21. oder 22. Dezember. 2027 ist es der 22., 2028 der 21. Dezember. Danach werden die Tage langsam wieder länger.
+
+## Im Norden ist es früher dunkel
+
+| Stadt | Sonnenaufgang | Sonnenuntergang | Tageslänge |
+| Flensburg | 8.43 Uhr | 15.56 Uhr | 7 Std. 13 Min. |
+| München | 8.01 Uhr | 16.22 Uhr | 8 Std. 21 Min. |
+
+Die Zeiten sind ungefähre Werte. Im Sommer ist es umgekehrt: Dann sind die Tage im Norden länger.
+
+Im Kalender beginnt der Winter mit der Sonnenwende. Für die Wetterstatistik beginnt er schon am 1. Dezember.
+
+## Gibt es weiße Weihnachten?
+Der Deutsche Wetterdienst spricht von weißen Weihnachten, wenn vom 24. bis zum 26. Dezember an allen drei Tagen mindestens ein Zentimeter Schnee liegt. In großen Teilen des Landes liegt die Chance nur bei höchstens 20 Prozent, im norddeutschen Tiefland bei höchstens 10 Prozent. Hoch in den Alpen ist sie viel größer.
+
+- Es liegt Schnee.
+- Der Schnee bleibt nicht liegen.
+- Es wird früh dunkel.
+
+## Winterreifen
+Ein festes Datum gibt es nicht. Bei Eis, Schnee, Schneematsch oder Reif auf der Straße braucht das Auto aber passende Reifen. Man erkennt sie am Alpine-Symbol, einem Berg mit Schneeflocke (Stand 2026). Frag beim Mietwagen: Hat das Auto Winterreifen?
+
+## Wer räumt den Gehweg?
+Die Regeln macht die Stadt oder die Gemeinde. Oft ist der Eigentümer des Hauses verantwortlich. Mieter müssen nur räumen, wenn das im Mietvertrag richtig vereinbart ist. In München muss der Gehweg an Werktagen bis 7 Uhr frei sein, an Sonn- und Feiertagen bis 8 Uhr (Stand 2025). Bei Glätte muss man auch streuen, zum Beispiel Sand.
+
+> Frag deine Vermieterin oder deinen Vermieter: Wer ist bei uns für den Winterdienst zuständig?
+
+Dieser Text ist keine Rechtsberatung. Mehr Wörter findest du beim [Winterwetter](tag:01-14).
+
+quiz: Was passiert nach der Wintersonnenwende?
+- [ ] Die Tage werden kürzer.
+- [x] Die Tage werden länger.
+- [ ] Die Nächte werden länger.
+! Die Wintersonnenwende ist der kürzeste Tag. Danach ist es jeden Tag ein bisschen länger hell, und die Nächte werden kürzer.
+=== ar
+titel: أقصر يوم في السنة والشتاء في ألمانيا
+seo: الشتاء في ألمانيا: أقصر يوم والثلج وقواعد الطرق
+meta: كم ساعة يدوم النهار في أقصر أيام السنة في ألمانيا؟ وهل يتساقط الثلج في عيد الميلاد حقًا؟ ومن ينظف الرصيف؟ معلومات عملية مع كلمات ألمانية.
+alt: شخص يكتب على مكتبه في ضوء مصباح، وخلف النافذة مدينة قديمة مضاءة وبرج كنيسة
+---
+إذا كان هذا أول شتاء لك في ألمانيا فقد تفاجئك العتمة أكثر من البرد. ففي مدينة فلنسبورغ شمالًا تغرب الشمس قبل الرابعة عصرًا في أقصر أيام السنة. اسم هذا اليوم {die Wintersonnenwende}، أي الانقلاب الشتوي، ويقع في 21 أو 22 ديسمبر: في الثاني والعشرين عام 2027، وفي الحادي والعشرين عام 2028.
+
+## النهار بين الشمال والجنوب
+
+| المدينة | الشروق | الغروب | طول النهار |
+| {Flensburg} | 8:43 | 15:56 | 7 ساعات و13 دقيقة |
+| {München} | 8:01 | 16:22 | 8 ساعات و21 دقيقة |
+
+هذه أوقات تقريبية. وكلما اتجهت جنوبًا طال نهار الشتاء، ولذلك يبدو الفرق كبيرًا لمن اعتاد الشتاء في البلاد العربية. أما في الصيف فينعكس الأمر ويصبح نهار الشمال الألماني هو الأطول.
+
+ومن يصلّي أو يصوم يلاحظ ذلك في مواقيته أيضًا: الفجر متأخر والمغرب مبكر.
+
+يبدأ الشتاء في التقويم مع الانقلاب الشتوي، لكن خبراء الأرصاد يحسبونه من الأول من ديسمبر.
+
+## هل يتساقط الثلج في عيد الميلاد؟
+الصور توحي بذلك، والأرقام أكثر تواضعًا. تتحدث هيئة الأرصاد الألمانية {Deutscher Wetterdienst} عن عيد ميلاد أبيض إذا غطى الأرض سنتيمتر واحد من الثلج على الأقل في الأيام الثلاثة من 24 إلى 26 ديسمبر. وبحسب بيانات 1991–2020 لا يتجاوز الاحتمال 20 في المئة في أجزاء واسعة من البلاد، و10 في المئة في سهول الشمال، وهو أعلى بكثير في مرتفعات الألب.
+
+- {Es liegt Schnee.} الثلج يغطي الأرض.
+- {Der Schnee bleibt nicht liegen.} الثلج لا يتراكم.
+- {Es wird früh dunkel.} يحلّ الظلام باكرًا.
+
+## إطارات الشتاء
+لا يحدد القانون موعدًا ثابتًا، بل يربط الأمر بحالة الطريق: عند الجليد أو الثلج أو الصقيع تحتاج السيارة إلى إطارات مناسبة. والعلامة المعتمدة منذ أكتوبر 2024 هي رمز جبل داخله ندفة ثلج، ولا يكفي الرمز {M+S} وحده (حتى عام 2026). وعند استئجار سيارة اسأل: {Hat das Auto Winterreifen?}
+
+## من ينظف الرصيف؟
+تضع كل مدينة قواعدها، والمسؤول في أماكن كثيرة هو مالك المبنى. ولا يُلزم المستأجر بذلك إلا إذا اتُّفق عليه بوضوح في عقد الإيجار، ولا تكفي ورقة معلقة على الدرج بحسب مدينة ميونخ. وفيها يجب أن يكون الرصيف نظيفًا قبل السابعة صباحًا في أيام العمل، وقبل الثامنة في الآحاد والعطل الرسمية (حتى عام 2025).
+
+> سؤال مفيد للمؤجر: {Wer ist bei uns für den Winterdienst zuständig?} أي: من المسؤول عندنا عن إزالة الثلج؟
+
+هذه معلومات عامة وليست استشارة قانونية. ولمزيد من المفردات اقرأ [كلمات طقس الشتاء](tag:01-14)، ثم انتظر الضوء مع [بداية الربيع](tag:03-01).
+
+quiz: ماذا يحدث بعد الانقلاب الشتوي؟
+- [ ] {Die Tage werden kürzer.}
+- [x] {Die Tage werden länger.}
+- [ ] {Die Nächte werden länger.}
+! الانقلاب الشتوي هو أقصر يوم في السنة. بعده يزداد ضوء النهار قليلًا كل يوم وتقصر الليالي.

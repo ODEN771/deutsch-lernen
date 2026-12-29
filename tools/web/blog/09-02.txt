@@ -1,0 +1,176 @@
+tag: 09-02
+stufe: B1
+slug_de: teekesselchen-woerter-mit-zwei-bedeutungen
+links: vocabulary, exercises, b1
+siehe: 02-26, 02-15, 09-12
+vokabeln:
+- das Schloss, ¨-er | lock; castle | قفل؛ قصر
+- die Bank, ¨-e | bench | مقعد طويل
+- die Bank, -en | bank | بنك
+- die Birne, -n | pear; light bulb | كمثرى؛ مصباح كهربائي
+- das Schild, -er | sign | لافتة
+- der Schild, -e | shield | درع
+- die Bedeutung, -en | meaning | معنى
+- verwechseln, verwechselt, hat verwechselt | to mix up | يخلط بين شيئين
+=== en
+titel: Bank, Schloss, Birne: German words with two meanings
+seo: German words with two meanings: Bank, Schloss, Birne
+meta: A Schloss can be a castle or a lock, a Bank a bench or a bank. Learn how plural, article and context tell you which one is meant, and play a game.
+alt: A woman works at a laptop, a large shield with a padlock in front of her
+---
+{Das Schloss ist kaputt.} Has a castle fallen down, or will the bicycle not lock? The sentence alone does not tell you. German has many such pairs, and there is a children's game for them: {Teekesselchen}, the little tea kettle.
+
+## Same article, same word
+With these nouns only the situation helps.
+
+| Word | Meaning 1 | Meaning 2 |
+| {das Schloss} | castle | lock |
+| {die Birne} | pear | light bulb |
+| {der Hahn} | rooster | tap |
+| {die Decke} | blanket | ceiling |
+| {der Ball} | ball | formal dance |
+
+Usually one neighbour in the sentence is enough: {Ich habe das Schloss am Fahrrad vergessen. Wir haben das Schloss am See besichtigt.} So never learn the word alone. Learn it with a partner: {die Birne schälen} (to peel the pear), {die Birne wechseln} (to change the bulb).
+
+## The plural gives it away
+Some pairs look the same in the singular and separate in the plural.
+
+- {die Bank, die Bänke}: benches in the park
+- {die Bank, die Banken}: banks with accounts
+- {die Mutter, die Mütter}: mothers
+- {die Mutter, die Muttern}: nuts for screws
+
+This is one more reason to write the plural in your word list. If the endings are still new, begin with [five plural patterns](tag:02-15).
+
+## The article gives it away
+In a third group, {der}, {die} or {das} makes the difference.
+
+- {der See} is a lake, {die See} is the sea.
+- {der Leiter} is a manager, {die Leiter} is a ladder.
+- {das Steuer} is a steering wheel, {die Steuer} is a tax.
+- {das Schild} is a sign, {der Schild} is a shield.
+
+Our picture shows the last pair at work: the woman has {einen Schild} in front of her, with {einem Schloss} on it. On the door of an office you would find {ein Schild}.
+
+## Play Teekesselchen
+Two players choose a word with two meanings and keep it secret. They take turns describing it, each with one meaning, and always say {mein Teekesselchen} instead of the word:
+
+1. {Mein Teekesselchen ist süß und wächst am Baum.}
+2. {Mein Teekesselchen macht Licht.}
+
+The others guess: {die Birne}. It is good practice for descriptions, and you only need simple sentences.
+
+> If a sentence makes no sense, do not doubt your grammar first. Ask: {Hat das Wort noch eine andere Bedeutung?} Then look at the second entry in the dictionary.
+
+How to find the right entry quickly is explained in [using a German dictionary](tag:09-12).
+
+quiz: {Im Park stehen drei neue ___.} You want to sit down. Which word fits?
+- [ ] {Banken}
+- [x] {Bänke}
+- [ ] {Birnen}
+! For sitting, the plural of {die Bank} is {die Bänke}. {Die Banken} look after your money.
+=== de
+titel: Bank, Schloss, Birne: Wörter mit zwei Bedeutungen
+seo: Teekesselchen: deutsche Wörter mit zwei Bedeutungen
+meta: Ein Schloss am Fahrrad oder ein Schloss am See? So erkennst du mit Plural, Artikel und Kontext, was ein Wort bedeutet. Mit Spiel und Quiz.
+alt: Eine Frau arbeitet am Laptop, vor ihr ist ein großer Schild mit einem Schloss
+---
+„Das Schloss ist kaputt.“ Ist ein altes Gebäude kaputt oder das Fahrradschloss? Das weißt du erst, wenn du die Situation kennst. Solche Wörter heißen in einem Kinderspiel „Teekesselchen“.
+
+## Gleicher Artikel, gleiches Wort
+
+| Wort | Bedeutung 1 | Bedeutung 2 |
+| das Schloss | Haus für Könige | Damit schließt man etwas ab. |
+| die Birne | Obst | Lampe |
+| der Hahn | Tier | Dort kommt Wasser heraus. |
+| die Decke | liegt auf dem Bett | der obere Teil vom Zimmer |
+
+Hier hilft dir der Kontext. Lern das Wort deshalb nicht allein, sondern mit einem Verb: die Birne schälen, die Birne wechseln.
+
+## Der Plural hilft
+- die Bank, die Bänke: Man sitzt darauf.
+- die Bank, die Banken: Dort hat man ein Konto.
+- die Mutter, die Mütter: Sie haben Kinder.
+- die Mutter, die Muttern: Man braucht sie für Schrauben.
+
+Mehr dazu liest du im Text über [den Plural](tag:02-15).
+
+## Der Artikel hilft
+- der See (im Land), die See (das Meer)
+- der Leiter (der Chef), die Leiter (Man steigt hinauf.)
+- das Steuer (im Auto), die Steuer (Geld für den Staat)
+- das Schild (an der Straße), der Schild (Er schützt dich.)
+
+Auf unserem Bild siehst du einen Schild mit einem Schloss. An einer Bürotür hängt dagegen ein Schild.
+
+## So spielt man Teekesselchen
+Zwei Personen wählen ein Wort mit zwei Bedeutungen und verraten es nicht. Jede Person beschreibt eine Bedeutung:
+
+1. Mein Teekesselchen ist süß und wächst am Baum.
+2. Mein Teekesselchen macht Licht.
+
+Die anderen raten: die Birne! Du brauchst nur einfache Sätze und übst das Beschreiben.
+
+> Ein Satz ergibt keinen Sinn? Dann frag: Hat das Wort noch eine andere Bedeutung?
+
+Oft steht sie als Nummer 2 im [Wörterbuch](tag:09-12).
+
+quiz: Im Park stehen drei neue ___. Du möchtest dich setzen. Welches Wort passt?
+- [ ] Banken
+- [x] Bänke
+- [ ] Birnen
+! Zum Sitzen gibt es die Bänke. In den Banken liegt Geld, und Birnen kann man essen.
+=== ar
+titel: كلمات ألمانية بمعنيين: Bank وSchloss وBirne
+seo: كلمات ألمانية لها معنيان: Bank وSchloss وBirne
+meta: قد تعني Schloss قصرًا أو قفلًا، وقد تعني Bank مقعدًا أو بنكًا. تعلّم كيف يكشف الجمع أو أداة التعريف أو السياق المعنى المقصود، مع لعبة واختبار.
+alt: امرأة تعمل على حاسوب محمول وأمامها درع كبير عليه قفل
+---
+كلمة «عين» في العربية قد تعني عين الإنسان أو عين الماء، والسياق هو الذي يفصل. وفي الألمانية كلمات كثيرة من هذا النوع. فجملة {Das Schloss ist kaputt} قد تتحدث عن قصر متهدم أو عن قفل دراجة معطل.
+
+## الأداة نفسها والكلمة نفسها
+هنا لا يساعدك إلا السياق:
+
+| الكلمة | المعنى الأول | المعنى الثاني |
+| {das Schloss} | قصر | قفل |
+| {die Birne} | كمثرى | مصباح كهربائي |
+| {der Hahn} | ديك | صنبور |
+| {die Decke} | بطانية | سقف الغرفة |
+
+لا تحفظ الكلمة وحدها، بل مع فعل يوضحها: {die Birne schälen} تقشير الكمثرى، و{die Birne wechseln} تغيير المصباح.
+
+## عندما يكشف الجمع المعنى
+بعض الكلمات تتطابق في المفرد وتفترق في الجمع:
+
+- {die Bank, die Bänke}: مقاعد في الحديقة
+- {die Bank, die Banken}: بنوك فيها حسابات
+- {die Mutter, die Mütter}: أمهات
+- {die Mutter, die Muttern}: صواميل للبراغي
+
+ويشبه هذا في العربية «عامل»: فجمعها «عمّال» للأشخاص و«عوامل» للأسباب. لذلك اكتب الجمع دائمًا في دفتر كلماتك، وراجع [أنماط الجمع الخمسة](tag:02-15).
+
+## عندما تكشف الأداة المعنى
+- {der See} بحيرة، و{die See} بحر.
+- {der Leiter} مدير، و{die Leiter} سلّم.
+- {das Steuer} مقود السيارة، و{die Steuer} ضريبة.
+- {das Schild} لافتة، و{der Schild} درع.
+
+في الصورة ترى {einen Schild} أي درعًا، وعليه {ein Schloss} أي قفل. أما على باب المكتب فتجد {ein Schild}، أي لافتة.
+
+## لعبة {Teekesselchen}
+معنى الاسم حرفيًا «إبريق الشاي الصغير». يختار لاعبان كلمة لها معنيان ويخفيانها عن الآخرين، ثم يصف كل منهما معنى واحدًا، ويقول {mein Teekesselchen} بدل الكلمة:
+
+1. {Mein Teekesselchen ist süß und wächst am Baum.} حلو وينمو على الشجرة.
+2. {Mein Teekesselchen macht Licht.} يعطي ضوءًا.
+
+والجواب: {die Birne}. تكفيك جمل بسيطة، وتتدرب بها على الوصف.
+
+> إذا بدت لك جملة بلا معنى فاسأل: {Hat das Wort noch eine andere Bedeutung?} أي: هل للكلمة معنى آخر؟
+
+وغالبًا تجد هذا المعنى في الرقم الثاني داخل [القاموس](tag:09-12).
+
+quiz: {Im Park stehen drei neue ___.} تريد أن تجلس. أي كلمة تناسب؟
+- [ ] {Banken}
+- [x] {Bänke}
+- [ ] {Birnen}
+! جمع {die Bank} بمعنى المقعد هو {die Bänke}. أما {die Banken} فهي البنوك التي تحفظ المال.

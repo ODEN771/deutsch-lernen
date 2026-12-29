@@ -1,0 +1,151 @@
+tag: 05-22
+stufe: A2
+slug_de: grillen-in-deutschland
+links: a2, vocabulary, speaking
+siehe: 05-14, 03-15, 05-05
+vokabeln:
+- grillen, grillt, hat gegrillt | to barbecue, to grill | يشوي
+- der Grill, -s | barbecue, grill | شواية
+- die Bratwurst, ¨-e | sausage for frying or grilling | نقانق مشوية
+- die Kohle (usually singular) | charcoal | فحم
+- der Spieß, -e | skewer | سيخ
+- das Schweinefleisch (singular) | pork | لحم خنزير
+- mitbringen, bringt mit, hat mitgebracht | to bring along | يُحضر معه
+- der Rauch (singular) | smoke | دخان
+=== en
+titel: Grillen: how a German barbecue works
+seo: German barbecue: Grillen, what to bring and to say
+meta: Invited to a Grillabend? What people put on the grill, what guests bring, how to say you eat no pork, and why the balcony has rules of its own.
+alt: Friends eat grilled sausages at an open-air festival
+---
+{Wir grillen am Samstag. Kommst du?} The invitation is short, and it leaves out the interesting part: who brings the food? At many German barbecues the answer is everybody.
+
+## A shared table
+The host often provides the grill, the charcoal and some drinks. Guests bring what they want to grill, or a salad for all. It is not a fixed rule, so ask:
+
+- {Was soll ich mitbringen?} What should I bring?
+- {Ich mache einen Nudelsalat.} I'll make a pasta salad.
+- {Habt ihr genug Kohle?} Do you have enough charcoal?
+
+{Der Nudelsalat} and {der Kartoffelsalat} turn up again and again. Potato salad is a small regional debate: in the north it often comes with mayonnaise, in the south with broth and vinegar.
+
+## What lies on the grill
+{Die Bratwurst} is a classic, and many regions are proud of their own, for example Thuringia. Marinated pork neck, {das Nackensteak}, is common too. But plenty of people eat no pork, or no meat at all, for religious, health or other reasons. Vegetable skewers, corn on the cob, chicken, fish and {der Grillkäse}, a cheese that keeps its shape, are normal guests on the grill.
+
+Ask or explain directly. Nobody has to give a reason:
+
+- {Ist da Schweinefleisch drin?} Is there pork in it?
+- {Ich esse kein Schweinefleisch.} I don't eat pork.
+- {Können wir das Gemüse auf eine extra Schale legen?} Can we put the vegetables on a separate tray?
+
+More sentences of this kind are in the article on [allergies and diets](tag:05-14).
+
+## Balcony, park, garden
+There is no single law for the balcony. The German Tenants' Association says that grilling there is generally allowed, unless the rental contract forbids it, and that smoke must not drift into the neighbours' flats (as of 2026). So look at the contract and the house rules first. An electric grill makes less smoke, but a ban can cover it as well.
+
+In parks, each town decides. Some have marked barbecue areas, others allow no fires at all. Look for a sign with {Grillen verboten} or {Grillplatz}.
+
+> Tell the neighbours before you light the charcoal: {Wir grillen heute Abend. Ich hoffe, der Rauch stört Sie nicht.} Better still, invite them.
+
+## At the grill
+You will hear short, practical sentences: {Das Fleisch ist gleich fertig. Wer möchte noch eine Wurst? Vorsicht, heiß!} Whoever does the grilling is happy about {Das schmeckt super!}
+
+Quiet hours still count after dark. When they usually begin is in our text about [house rules](tag:03-15).
+
+quiz: You do not eat pork. What do you ask?
+- [x] {Ist da Schweinefleisch drin?}
+- [ ] {Ist das Schweinefleisch schon fertig?}
+- [ ] {Wer bringt das Schweinefleisch mit?}
+! {Ist da … drin?} asks what something contains. The other two ask whether the pork is ready and who will bring it.
+=== de
+titel: Grillen in Deutschland: Wer bringt was mit?
+seo: Grillen in Deutschland: Wörter, Sätze und Regeln
+meta: Eine Einladung zum Grillen: Was bringst du mit, was liegt auf dem Grill, und darf man auf dem Balkon grillen? Einfache Sätze für den Abend.
+alt: Freunde essen gegrillte Würste auf einem Fest im Freien
+---
+„Wir grillen am Samstag. Kommst du?“ Das ist eine typische Einladung im Sommer. Jetzt hast du eine wichtige Frage: Was soll ich mitbringen?
+
+## Jeder bringt etwas mit
+Oft haben die Gastgeber den Grill, die Kohle und Getränke. Die Gäste bringen Fleisch, Gemüse oder einen Salat mit. Das ist aber nicht immer so. Frag also vorher:
+
+- Was soll ich mitbringen?
+- Ich mache einen Nudelsalat. Ist das okay?
+- Habt ihr genug Kohle?
+
+## Was liegt auf dem Grill?
+Viele Menschen essen gern Bratwurst oder Steak. Aber nicht alle essen Schweinefleisch, und manche essen gar kein Fleisch. Es gibt auch Hähnchen, Fisch, Mais, Gemüsespieße und Grillkäse.
+
+Diese Sätze helfen dir:
+
+- Ist da Schweinefleisch drin?
+- Ich esse kein Schweinefleisch.
+- Ich esse kein Fleisch. Hast du auch Gemüse?
+
+Mehr Sätze findest du im Artikel über [Allergien und Diäten](tag:05-14).
+
+## Darf man auf dem Balkon grillen?
+Das ist nicht überall gleich. Der Deutsche Mieterbund sagt: Grillen auf dem Balkon ist grundsätzlich erlaubt. Aber im Mietvertrag kann ein Verbot stehen. Und der Rauch darf nicht in die Wohnungen der Nachbarn ziehen (Stand 2026). Lies also zuerst deinen Vertrag und die [Hausordnung](tag:03-15).
+
+Im Park entscheidet die Stadt. Manchmal gibt es einen Grillplatz. Manchmal steht auf einem Schild: Grillen verboten.
+
+> Sprich vorher mit den Nachbarn: „Wir grillen heute Abend. Ich hoffe, der Rauch stört Sie nicht.“
+
+## Am Grill
+Das hörst du oft:
+
+- Das Fleisch ist gleich fertig.
+- Wer möchte noch eine Wurst?
+- Vorsicht, der Grill ist heiß!
+- Das schmeckt super!
+
+quiz: Du isst kein Schweinefleisch. Was fragst du?
+- [x] Ist da Schweinefleisch drin?
+- [ ] Ist das Schweinefleisch schon fertig?
+- [ ] Wer bringt das Schweinefleisch mit?
+! Mit „Ist da … drin?“ fragst du nach dem Inhalt. Die anderen Fragen passen nicht zu deiner Situation.
+=== ar
+titel: الشواء في ألمانيا: من يُحضر ماذا؟
+seo: الشواء في ألمانيا Grillen: عادات وجمل مفيدة
+meta: دعاك زملاؤك إلى حفلة شواء؟ ماذا تُحضر معك، وكيف تقول إنك لا تأكل لحم الخنزير، وهل يجوز الشواء على الشرفة؟ عادات وجمل ألمانية جاهزة.
+alt: أصدقاء يأكلون نقانق مشوية في مهرجان في الهواء الطلق
+---
+في كثير من البيوت العربية يتكفل صاحب الدعوة باللحم والفحم وكل شيء، ويُحرج إن أحضر الضيف طعامه. أما في ألمانيا فقد تصلك دعوة قصيرة: {Wir grillen am Samstag. Kommst du?}، ويكون من الطبيعي أن يأتي كل ضيف بما يريد أن يشويه.
+
+## سفرة يشترك فيها الجميع
+كثيرًا ما يوفر المضيف الشواية والفحم وبعض المشروبات، ويُحضر الضيوف اللحم أو الخضار أو سلطة للجميع. ليست هذه قاعدة ثابتة، ولا تدل على بخل. لذلك اسأل قبل الموعد:
+
+- {Was soll ich mitbringen?} ماذا أُحضر معي؟
+- {Ich mache einen Nudelsalat.} سأعدّ سلطة معكرونة.
+- {Habt ihr genug Kohle?} هل عندكم ما يكفي من الفحم؟
+
+وستصادف كثيرًا سلطة البطاطس {der Kartoffelsalat}: غالبًا بالمايونيز في الشمال، وبالمرق والخل في الجنوب.
+
+## ماذا على الشواية؟
+من الأصناف المعروفة {die Bratwurst}، وهي نقانق كثيرًا ما تحتوي على لحم الخنزير، و{das Nackensteak} وهو شريحة من رقبة الخنزير عادة. لكن كثيرين في ألمانيا لا يأكلون لحم الخنزير أو لا يأكلون اللحم أصلًا. وستجد كذلك الدجاج والسمك والذرة وأسياخ الخضار وجبن الشواء {der Grillkäse}.
+
+اسأل بصراحة، فالسؤال عادي ولا يحتاج إلى تبرير:
+
+- {Ist da Schweinefleisch drin?} هل فيه لحم خنزير؟
+- {Ich esse kein Schweinefleisch.} أنا لا آكل لحم الخنزير.
+- {Können wir das auf eine extra Schale legen?} هل يمكن أن نضع هذا في صينية منفصلة؟
+
+وفي مقال [الحساسية والحميات](tag:05-14) جمل أخرى من هذا النوع.
+
+## الشرفة والحديقة العامة
+لا يوجد قانون واحد للشواء على الشرفة. يقول اتحاد المستأجرين الألماني {Deutscher Mieterbund} إنه مسموح من حيث المبدأ، ما لم يمنعه عقد الإيجار، وبشرط ألا يدخل الدخان إلى شقق الجيران (حتى عام 2026). فاقرأ عقدك و[نظام البناية](tag:03-15) أولًا. والشواية الكهربائية أقل دخانًا، لكن المنع قد يشملها أيضًا.
+
+أما في الحدائق العامة فالقرار للمدينة. ابحث عن لافتة: {Grillplatz} تعني مكانًا مخصصًا للشواء، و{Grillen verboten} تعني أن الشواء ممنوع.
+
+> أخبر جيرانك قبل إشعال الفحم: {Wir grillen heute Abend. Ich hoffe, der Rauch stört Sie nicht.} والأجمل أن تدعوهم.
+
+## جمل تسمعها حول الشواية
+- {Das Fleisch ist gleich fertig.} سينضج اللحم بعد قليل.
+- {Wer möchte noch eine Wurst?} من يريد قطعة نقانق أخرى؟
+- {Vorsicht, heiß!} انتبه، ساخن!
+- {Das schmeckt super!} طعمه رائع! وهي جملة تُسعد من يقف عند النار.
+
+quiz: أنت لا تأكل لحم الخنزير. ماذا تسأل؟
+- [x] {Ist da Schweinefleisch drin?}
+- [ ] {Ist das Schweinefleisch schon fertig?}
+- [ ] {Wer bringt das Schweinefleisch mit?}
+! الصيغة {Ist da … drin?} تسأل عن المكونات. أما السؤالان الآخران فعن نضج اللحم وعمّن سيُحضره.

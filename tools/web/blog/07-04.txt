@@ -1,0 +1,134 @@
+tag: 07-04
+stufe: A2
+slug_de: im-hotel-einchecken-auf-deutsch
+links: a2, speaking, vocabulary
+siehe: 05-27, 05-26, 05-24
+vokabeln:
+- die Übernachtung, -en | overnight stay | مبيت
+- das Einzelzimmer, - | single room | غرفة مفردة
+- das Doppelzimmer, - | double room | غرفة مزدوجة
+- der Meldeschein, -e | registration form | استمارة تسجيل النزيل
+- die Kurtaxe, -n | visitor's tax | رسم الإقامة السياحي
+- inbegriffen | included | مشمول في السعر
+- auschecken, checkt aus, hat ausgecheckt | to check out | يغادر الفندق
+=== en
+titel: Checking in at a hotel in German
+seo: Hotel check-in in German: phrases and the Meldeschein
+meta: Arrive at a German hotel with the right sentences: your booking, breakfast and keys, who still signs a Meldeschein and what the Kurtaxe is.
+alt: A woman hands a key to a man with a box and a backpack in a room with a bed
+---
+{Guten Abend, ich habe ein Zimmer reserviert. Mein Name ist Haddad.} You have now said everything the receptionist needs for the first minute. The rest is a short exchange of questions, and most of them are the same in every hotel or guest house.
+
+## What you hear at reception
+- {Auf welchen Namen haben Sie reserviert?} Which name is the booking under?
+- {Sie bleiben zwei Nächte, richtig?} You are staying two nights, right?
+- {Können Sie das bitte hier unterschreiben?} Could you sign here, please?
+- {Ihr Zimmer ist im dritten Stock.} Your room is on the third floor.
+- {Der Aufzug ist gleich links.} The lift is just on the left.
+
+No booking? Then ask: {Haben Sie noch ein Zimmer frei?} Say what you need: {ein Einzelzimmer} for one person, {ein Doppelzimmer} for two, {für eine Nacht} or {bis Sonntag}.
+
+## The form and your passport
+{Der Meldeschein} is a registration form. Since January 2025, German citizens no longer have to fill it in. Guests with another nationality still sign it on the day of arrival and show a valid passport or another accepted identity document (as of 2026). Some hotels do this electronically. A husband, wife or child under 18 who travels with you is only counted on your form.
+
+This is a legal duty of the hotel, not a sign of mistrust. Youth hostels and mountain huts, among others, are exempt.
+
+## Kurtaxe: a small extra on the bill
+At the sea, in the mountains and in spa towns you often pay {die Kurtaxe}, also called {der Gästebeitrag}. The amount is set by the town, usually per person and night, and you may receive a guest card in return. Some cities charge a tax on overnight stays instead. Ask before you pay: {Ist die Kurtaxe schon im Preis inbegriffen?}
+
+## Questions worth asking
+1. {Wann gibt es Frühstück?}
+2. {Ist das Frühstück inbegriffen?}
+3. {Wie ist das WLAN-Passwort?}
+4. {Bis wann muss ich auschecken?}
+5. {Kann ich mein Gepäck nach dem Auschecken hierlassen?}
+
+If something is missing, name it and add a request: {In meinem Zimmer fehlt ein Handtuch. Könnte ich bitte noch eins bekommen?} For bigger problems, see [how to complain politely](tag:05-26).
+
+> {WLAN} is the German word for Wi-Fi. Say the letters: we, el, a, en, or simply "weh-lahn", as most people do.
+
+When you leave, one sentence is enough: {Ich möchte bitte auschecken. Zimmer 214.} The way there, by plane and train, is covered in our [travel phrases](tag:05-27).
+
+quiz: The receptionist says: {Das Frühstück ist nicht inbegriffen.} What does that mean?
+- [ ] There is no breakfast in this hotel.
+- [x] Breakfast costs extra.
+- [ ] Breakfast has already finished.
+! {Inbegriffen} means that something is part of the price. If breakfast is not {inbegriffen}, you can have it, but you pay for it separately.
+=== de
+titel: Im Hotel: So checkst du auf Deutsch ein
+seo: Im Hotel einchecken: Sätze, Meldeschein, Kurtaxe
+meta: Zimmer reserviert? Lerne einfache Sätze für die Rezeption, Fragen zum Frühstück und zum Gepäck und die Wörter Meldeschein und Kurtaxe.
+alt: Eine Frau gibt einem Mann mit Karton und Rucksack einen Schlüssel, im Zimmer steht ein Bett
+---
+„Guten Abend, ich habe ein Zimmer reserviert. Mein Name ist Haddad.“ Mit diesen zwei Sätzen beginnst du an der Rezeption. Danach kommen meistens die gleichen Fragen.
+
+## Das hörst du an der Rezeption
+- Auf welchen Namen haben Sie reserviert?
+- Sie bleiben zwei Nächte, richtig?
+- Können Sie das bitte hier unterschreiben?
+- Ihr Zimmer ist im dritten Stock.
+
+Du hast nicht reserviert? Dann frag: „Haben Sie noch ein Zimmer frei?“ Ein Einzelzimmer ist für eine Person, ein Doppelzimmer für zwei.
+
+## Der Meldeschein
+Der Meldeschein ist ein Formular mit deinen Daten. Deutsche Gäste brauchen ihn seit Januar 2025 nicht mehr. Gäste mit einer anderen Staatsangehörigkeit unterschreiben ihn am Tag der Ankunft und zeigen ihren Pass oder ein anderes gültiges Dokument (Stand 2026). In manchen Hotels geht das auch digital. Das Gesetz schreibt es so vor. In Jugendherbergen gilt diese Regel nicht.
+
+## Die Kurtaxe
+Am Meer, in den Bergen und in Kurorten bezahlst du oft eine Kurtaxe. Sie heißt auch Gästebeitrag. Jeder Ort bestimmt selbst, wie viel sie kostet. Manche Städte haben eine andere Steuer für Übernachtungen. Frag einfach: „Ist die Kurtaxe schon im Preis inbegriffen?“
+
+## Gute Fragen
+1. Wann gibt es Frühstück?
+2. Wie ist das WLAN-Passwort?
+3. Bis wann muss ich auschecken?
+4. Kann ich mein Gepäck nach dem Auschecken hierlassen?
+
+Fehlt etwas? Dann sag: „In meinem Zimmer fehlt ein Handtuch. Könnte ich bitte noch eins bekommen?“ Bei größeren Problemen hilft dir der Text über [höfliche Beschwerden](tag:05-26).
+
+> Am letzten Tag sagst du: „Ich möchte bitte auschecken. Zimmer 214.“
+
+Sätze für den Flughafen findest du bei den [Reisesätzen](tag:05-27).
+
+quiz: An der Rezeption hörst du: „Das Frühstück ist nicht inbegriffen.“ Was bedeutet das?
+- [ ] In diesem Hotel gibt es kein Frühstück.
+- [x] Das Frühstück kostet extra.
+- [ ] Das Frühstück ist schon vorbei.
+! „Inbegriffen“ heißt: Es gehört zum Preis. Ist das Frühstück nicht inbegriffen, bezahlst du es extra.
+=== ar
+titel: في الفندق: جمل الاستقبال بالألمانية من الوصول إلى المغادرة
+seo: جمل الفندق بالألمانية: الحجز والاستقبال والمغادرة
+meta: ماذا تقول عند الاستقبال في فندق ألماني، ومن يوقّع استمارة Meldeschein حتى عام 2026، وما هي Kurtaxe، مع أسئلة مفيدة عن الفطور والأمتعة.
+alt: امرأة تسلّم مفتاحًا لرجل يحمل صندوقًا وحقيبة ظهر في غرفة فيها سرير
+---
+تصل متعبًا في المساء وتقف أمام موظفة الاستقبال. تكفيك جملتان: {Guten Abend, ich habe ein Zimmer reserviert. Mein Name ist Haddad.} مساء الخير، حجزت غرفة، واسمي حداد. ثم تأتي أسئلة تتشابه في معظم الفنادق.
+
+## ما ستسمعه عند الاستقبال
+- {Auf welchen Namen haben Sie reserviert?} بأي اسم حجزت؟
+- {Sie bleiben zwei Nächte, richtig?} ستبقى ليلتين، صحيح؟
+- {Können Sie das bitte hier unterschreiben?} هل يمكنك التوقيع هنا من فضلك؟
+- {Ihr Zimmer ist im dritten Stock.} غرفتك في الطابق الثالث.
+
+وإن لم تحجز فاسأل: {Haben Sie noch ein Zimmer frei?} هل بقيت لديكم غرفة شاغرة؟ ثم حدّد: {ein Einzelzimmer} لشخص واحد، أو {ein Doppelzimmer} لشخصين.
+
+## استمارة Meldeschein وجواز السفر
+لا يحتاج المواطنون الألمان إلى هذه الاستمارة منذ يناير 2025. أما من يحمل جنسية أخرى فيوقّعها يوم الوصول ويُظهر جواز سفر ساريًا أو وثيقة هوية معترفًا بها (حتى عام 2026)، وإن كان مقيمًا في ألمانيا. وفي بعض الفنادق يتم ذلك إلكترونيًا. وإذا رافقك زوجك أو أطفالك القاصرون فيُكتب عددهم فقط في استمارتك.
+
+فلا تقلق حين يُطلب منك الجواز: إنه واجب قانوني على الفندق. وتُستثنى منه بيوت الشباب وأكواخ الجبال وغيرها.
+
+## رسم صغير اسمه Kurtaxe
+على البحر وفي الجبال ومدن الاستشفاء تدفع غالبًا {die Kurtaxe}، وتسمى أيضًا {der Gästebeitrag}. تحدد البلدة قيمتها، وتُحسب عادة لكل شخص عن كل ليلة. وفي بعض المدن ضريبة على المبيت بدلًا منها. اسأل قبل الدفع: {Ist die Kurtaxe schon im Preis inbegriffen?} هل الرسم مشمول في السعر؟
+
+## أسئلة تستحق أن تطرحها
+1. {Wann gibt es Frühstück?} متى يُقدَّم الفطور؟
+2. {Wie ist das WLAN-Passwort?} ما كلمة مرور الإنترنت؟
+3. {Bis wann muss ich auschecken?} حتى أي ساعة يجب أن أغادر الغرفة؟
+4. {Kann ich mein Gepäck nach dem Auschecken hierlassen?} هل يمكنني ترك أمتعتي هنا بعد المغادرة؟
+
+> إذا نقص شيء فسمِّه ثم اطلب بلطف: {In meinem Zimmer fehlt ein Handtuch. Könnte ich bitte noch eins bekommen?} تنقص منشفة في غرفتي، فهل لي بواحدة؟
+
+أما المشكلات الأكبر فلها مقال عن [الشكوى المهذبة](tag:05-26)، وللمطار والرحلة تجد ما يلزمك في [جمل السفر](tag:05-27).
+
+quiz: تقول موظفة الاستقبال: {Das Frühstück ist nicht inbegriffen.} ماذا يعني ذلك؟
+- [ ] لا يوجد فطور في هذا الفندق.
+- [x] للفطور ثمن إضافي.
+- [ ] انتهى وقت الفطور.
+! {Inbegriffen} تعني أن الشيء جزء من السعر. فإذا لم يكن الفطور مشمولًا دفعت ثمنه على حدة.

@@ -1,0 +1,161 @@
+tag: 09-21
+stufe: A2
+slug_de: woerter-rund-um-musik
+links: vocabulary, a2, listening
+siehe: 02-22, 06-20, 07-25
+vokabeln:
+- das Instrument, -e | instrument | آلة موسيقية
+- das Klavier, -e | piano | بيانو
+- die Geige, -n | violin | كمان
+- das Schlagzeug, -e | drum kit | طقم الطبول
+- die Stimme, -n | voice | صوت (الإنسان)
+- proben, probt, hat geprobt | to rehearse | يتدرّب مع الفرقة قبل العرض
+- der Takt, -e | beat, bar | إيقاع، وزن موسيقي
+- leise | quiet, soft | خافت، منخفض الصوت
+=== en
+titel: German words for music, from the first note to the encore
+seo: German music words: instruments, sound and idioms
+meta: Learn German music vocabulary: instruments with their articles, üben or proben, Ton, Klang and Stimme, the odd note H, and three musical idioms.
+alt: A man plays the guitar on a sofa while a woman paints at an easel and another holds a camera
+---
+{Spielst du ein Instrument?} Someone in your class will ask this sooner or later. The answer needs a verb, an instrument and no article at all: {Ja, ich spiele Gitarre.}
+
+## Instruments and their articles
+After {spielen} you leave the article out: {Sie spielt Klavier. Er spielt Geige.} As soon as you talk about the object itself, the article comes back: {Die Gitarre ist neu. Das Klavier steht im Wohnzimmer.}
+
+Here a pattern helps. Instruments that end in {-e} are usually feminine:
+
+- **die:** {die Geige, die Gitarre, die Flöte, die Trompete, die Trommel}
+- **das:** {das Klavier, das Schlagzeug, das Cello, das Saxofon}
+- **der:** {der Bass}
+
+{Die Trommel} is a single drum, {das Schlagzeug} the whole kit. {Die Laute}, the lute, has travelled far: its name goes back to Arabic al-ʿūd.
+
+## Üben, proben, auftreten
+Three verbs follow a musician from home to the stage.
+
+1. {Ich übe jeden Tag zwanzig Minuten.} You practise, often alone, to get better.
+2. {Die Band probt am Donnerstag.} A group rehearses for a performance.
+3. {Der Chor tritt im Oktober auf.} The choir performs. {Auftreten} is separable.
+
+If the audience wants more, it calls for {eine Zugabe}, an encore.
+
+## Four words for what you hear
+
+| German | Used for |
+| {der Ton} | a single musical sound, a note |
+| {der Klang} | the quality of a sound: {ein warmer Klang} |
+| {die Stimme} | the human voice |
+| {das Geräusch} | any noise: a door, a car, the rain |
+
+You can read notes too: {Kannst du Noten lesen?} Be careful with one letter. The note called B in English is {H} in German, and the German {B} is B flat. Major is {Dur} and minor is {Moll}.
+
+> For the volume, use {laut} and {leise}: {Kannst du die Musik bitte etwas leiser machen?} Your neighbours may ask you exactly this.
+
+## Three idioms with music in them
+- {Sie gibt den Ton an.} She sets the tone, so the others follow her.
+- {Er will immer die erste Geige spielen.} He always wants to be the most important person.
+- {Das ist noch Zukunftsmusik.} That lies in the future and is not real yet.
+
+To say what you like, {gern} is enough: {Ich höre gern Jazz.} More sentences of this kind are in [talking about hobbies](tag:06-20). And if you want to use a song as a lesson, we have [a method for four short sessions](tag:02-22).
+
+quiz: A colleague says: {„Ein neues Büro? Das ist noch Zukunftsmusik.“} What does that mean?
+- [ ] The new office will have music.
+- [x] The new office is only an idea for later.
+- [ ] The new office opened last week.
+! {Zukunftsmusik} describes something that may happen one day but is not real yet. It has nothing to do with playing music.
+=== de
+titel: Wörter rund um Musik: Instrument, Ton und Stimme
+seo: Musik auf Deutsch: Wörter und Redewendungen
+meta: Spielst du ein Instrument? Lerne Wörter für Instrumente mit Artikel, den Unterschied zwischen üben und proben und drei Redewendungen mit Musik.
+alt: Ein Mann spielt auf dem Sofa Gitarre, eine Frau malt ein Bild und eine andere hält eine Kamera
+---
+Spielst du ein Instrument? Die Antwort ist kurz: „Ja, ich spiele Gitarre.“ Nach „spielen“ brauchst du hier keinen Artikel.
+
+## Instrumente und ihre Artikel
+Sprichst du über das Instrument selbst, dann kommt der Artikel zurück: „Die Gitarre ist neu.“ Instrumente mit -e am Ende sind meistens feminin.
+
+- die: die Geige, die Gitarre, die Flöte, die Trompete, die Trommel
+- das: das Klavier, das Schlagzeug, das Cello, das Saxofon
+- der: der Bass
+
+Eine Trommel ist ein einzelnes Instrument. Zu einem Schlagzeug gehören mehrere Trommeln.
+
+## Üben, proben, auftreten
+1. Ich übe jeden Tag zwanzig Minuten. Ich will besser werden.
+2. Die Band probt am Donnerstag. Sie bereitet ein Konzert vor.
+3. Der Chor tritt im Oktober auf. Das Publikum hört zu.
+
+Das Publikum möchte am Ende noch ein Lied hören? Dann ruft es: „Zugabe!“
+
+## Was hörst du?
+
+| Wort | Bedeutung |
+| der Ton | ein einzelner Ton in der Musik |
+| der Klang | So klingt etwas: ein warmer Klang. |
+| die Stimme | Damit sprichst und singst du. |
+| das Geräusch | zum Beispiel eine Tür, ein Auto oder Regen |
+
+Musik kann laut oder leise sein. Eine nützliche Frage ist: „Kannst du die Musik bitte etwas leiser machen?“
+
+> Achtung bei den Noten: Der englische Ton B heißt auf Deutsch H.
+
+## Drei Redewendungen
+- Sie gibt den Ton an. Das heißt: Die anderen folgen ihr.
+- Er will immer die erste Geige spielen. Das heißt: Er möchte der Wichtigste sein.
+- Das ist noch Zukunftsmusik. Das heißt: Das gibt es noch nicht.
+
+Mehr Sätze über deine Freizeit findest du bei den [Hobbys](tag:06-20). Möchtest du mit einem Lied lernen? Dann lies, [wie du mit Liedern Deutsch lernst](tag:02-22).
+
+quiz: Eine Kollegin sagt: „Ein neues Büro? Das ist noch Zukunftsmusik.“ Was bedeutet das?
+- [ ] Im neuen Büro gibt es Musik.
+- [x] Das neue Büro ist nur eine Idee für später.
+- [ ] Das neue Büro ist seit letzter Woche offen.
+! „Zukunftsmusik“ ist etwas, das vielleicht später kommt. Mit Musik hat es nichts zu tun.
+=== ar
+titel: كلمات الموسيقى بالألمانية: الآلات والأصوات والتعابير
+seo: كلمات الموسيقى بالألمانية: الآلات وأدوات التعريف
+meta: مفردات الموسيقى بالألمانية: أسماء الآلات مع أدواتها، والفرق بين üben وproben، ومتى تقول Ton أو Stimme، وثلاثة تعابير مأخوذة من عالم الموسيقى.
+alt: رجل يعزف على الغيتار جالسًا على أريكة، وامرأة ترسم لوحة، وأخرى تمسك بكاميرا
+---
+في العربية «نعزف على العود» و«نلعب كرة القدم». أما الألمانية فتستعمل للاثنين فعلًا واحدًا هو {spielen}: {Ich spiele Gitarre.} ولاحظ أن اسم الآلة جاء هنا بلا أداة تعريف.
+
+## الآلات وأدواتها
+تعود الأداة عندما تتحدث عن الآلة نفسها: {Die Gitarre ist neu.} الغيتار جديد. والآلات المنتهية بحرف {-e} مؤنثة في الغالب:
+
+- **die:** {die Geige} الكمان، {die Gitarre} الغيتار، {die Flöte} الفلوت، {die Trompete} البوق، {die Trommel} الطبل
+- **das:** {das Klavier} البيانو، {das Schlagzeug} طقم الطبول، {das Cello} التشيلو
+- **der:** {der Bass} الباص
+
+وهناك آلة ستعرف أصل اسمها فورًا: {die Laute}. فالكلمة مأخوذة من «العود» العربية، ووصلت إلى الألمانية عبر لغات أخرى.
+
+## من البيت إلى المسرح
+1. {Ich übe jeden Tag zwanzig Minuten.} أتدرب كل يوم عشرين دقيقة كي أتحسن.
+2. {Die Band probt am Donnerstag.} تجري الفرقة تدريبًا جماعيًا يوم الخميس استعدادًا لحفل.
+3. {Der Chor tritt im Oktober auf.} تقدّم الجوقة عرضها في أكتوبر. والفعل {auftreten} من الأفعال المنفصلة.
+
+وإذا أراد الجمهور أغنية إضافية في نهاية الحفل نادى: {Zugabe!}
+
+## كلمة «صوت» لها أربع ترجمات
+هنا يخطئ كثير من المتعلمين العرب، لأن كلمة واحدة عندنا تقابلها عدة كلمات:
+
+| الألمانية | تُستعمل لـ |
+| {der Ton} | نغمة موسيقية واحدة |
+| {der Klang} | طابع الصوت: {ein warmer Klang} صوت دافئ |
+| {die Stimme} | صوت الإنسان |
+| {das Geräusch} | صوت باب أو سيارة أو مطر |
+
+> عن شدة الصوت قل {laut} عالٍ و{leise} منخفض: {Kannst du die Musik bitte etwas leiser machen?} هل يمكنك خفض الموسيقى قليلًا من فضلك؟
+
+## ثلاثة تعابير موسيقية
+- {Sie gibt den Ton an.} هي صاحبة الكلمة، والآخرون يتبعونها.
+- {Er will immer die erste Geige spielen.} يريد دائمًا أن يكون الأهم بين الجميع.
+- {Das ist noch Zukunftsmusik.} ما زال هذا فكرة للمستقبل ولم يتحقق بعد.
+
+لتقول ما تحب سماعه يكفيك {gern}: {Ich höre gern Jazz.} وتجد جملًا أخرى في مقال [الحديث عن الهوايات](tag:06-20). وإن أردت أن تجعل من أغنيتك المفضلة درسًا، فجرّب [طريقة التعلم بالأغاني](tag:02-22).
+
+quiz: تقول زميلة: {„Ein neues Büro? Das ist noch Zukunftsmusik.“} ماذا تقصد؟
+- [ ] ستكون في المكتب الجديد موسيقى.
+- [x] المكتب الجديد مجرد فكرة لوقت لاحق.
+- [ ] افتُتح المكتب الجديد الأسبوع الماضي.
+! كلمة {Zukunftsmusik} تصف شيئًا قد يحدث يومًا ما لكنه لم يصبح واقعًا بعد، ولا علاقة لها بالعزف.

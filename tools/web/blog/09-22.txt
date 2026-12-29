@@ -1,0 +1,162 @@
+tag: 09-22
+stufe: A2
+slug_de: vorschlaege-machen-lass-uns
+links: grammar, a2, speaking
+siehe: 08-22, 05-05, 02-27
+vokabeln:
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- vorschlagen, schlägt vor, hat vorgeschlagen | to suggest | يقترح
+- die Ausstellung, -en | exhibition | معرض
+- der Eingang, ¨-e | entrance | مدخل
+- einverstanden | agreed, in agreement | موافق
+- lieber | rather, preferably | يفضّل أن، بالأحرى
+- die Idee, -n | idea | فكرة
+=== en
+titel: Lass uns …: how to make suggestions in German
+seo: Lass uns in German: how to say "let's" correctly
+meta: Say "let's" in German: lass uns, lasst uns or lassen Sie uns, plus softer suggestions with wollen wir and wie wäre es mit, and polite ways to say no.
+alt: Visitors look at large abstract paintings, a woman in a green coat writes in a notebook
+---
+Rain outside, a free Sunday, and nobody decides anything. One short sentence gets things moving: {Lass uns ins Museum gehen!} Let's go to the museum. {Lass uns} is the closest German relative of English "let's", with one difference. It changes with the people you talk to.
+
+## Three forms for three situations
+
+| You speak to … | German |
+| one friend | {Lass uns anfangen!} |
+| several friends | {Lasst uns anfangen!} |
+| someone you call {Sie} | {Lassen Sie uns anfangen!} |
+
+The rest is easy. The second verb goes to the end as a plain infinitive, without {zu}: {Lass uns morgen zusammen die Ausstellung ansehen.}
+
+{Lassen} can do many other jobs, for example in {Ich lasse mein Fahrrad reparieren}. Those are collected in [the many uses of lassen](tag:08-22).
+
+## A question sounds softer
+{Lass uns} already pushes a little. If you want to leave the other person more room, ask:
+
+- {Wollen wir uns am Eingang treffen?} Shall we meet at the entrance?
+- {Sollen wir eine Pause machen?} Shall we take a break?
+- {Wie wäre es mit einem Kaffee?} How about a coffee?
+- {Wir könnten auch zu Fuß gehen.} We could also walk.
+
+After {Wie wäre es mit} comes the dative: {mit einem Kaffee, mit einer Pause, mit dem Museum}. {Wollen wir …?} does not ask about deep wishes. It is simply a normal way to suggest something.
+
+There is also a very short version, with the verb in first place: {Gehen wir!} Let's go.
+
+## Saying yes, saying no
+A suggestion needs an answer, and a bare {nein} can sound cold. Add a reason or another idea.
+
+- **Yes:** {Gute Idee! Einverstanden. Ja, gern.}
+- **Perhaps:** {Von mir aus.} I don't mind. The tone decides whether this sounds friendly or bored.
+- **No, but:** {Heute lieber nicht, ich bin müde. Wie wäre es mit Samstag?}
+
+> {Lieber} is a useful word for polite disagreement: {Ich würde lieber ins Kino gehen.}
+
+## A small plan in four lines
+- {Lass uns am Sonntag etwas zusammen machen.}
+- {Gern! Wollen wir ins Museum gehen?}
+- {Ich möchte lieber draußen sein. Lass uns wandern.}
+- {Einverstanden. Treffen wir uns um zehn?}
+
+If you want to invite someone and pay as well, other sentences fit better. You will find them in [how to invite someone](tag:05-05). For commands such as {Komm!} or {Kommen Sie!}, read [the imperative](tag:02-27).
+
+quiz: You are talking to two friends. Complete the sentence: {___ uns zusammen kochen!}
+- [ ] {Lass}
+- [x] {Lasst}
+- [ ] {Lassen}
+! Two friends are {ihr}, so you need {Lasst uns}. {Lass uns} is for one friend, and {Lassen} would need {Sie}: {Lassen Sie uns zusammen kochen!}
+=== de
+titel: Lass uns …: Vorschläge machen auf Deutsch
+seo: Vorschläge machen auf Deutsch: Lass uns …
+meta: Lass uns, lasst uns oder lassen Sie uns? Lerne die drei Formen, freundliche Fragen mit „Wollen wir …?“ und gute Antworten auf einen Vorschlag.
+alt: Besucher sehen große abstrakte Bilder an, eine Frau im grünen Mantel schreibt in ein Notizbuch
+---
+Es regnet, und ihr habt frei. Was macht ihr jetzt? Mit einem kurzen Satz machst du einen Vorschlag: „Lass uns ins Museum gehen!“
+
+## Drei Formen
+
+| Du sprichst mit … | So sagst du es |
+| einer Freundin oder einem Freund | Lass uns anfangen! |
+| mehreren Freunden | Lasst uns anfangen! |
+| einer Person mit „Sie“ | Lassen Sie uns anfangen! |
+
+Das zweite Verb steht am Ende. Es ist ein Infinitiv ohne „zu“: Lass uns morgen zusammen die Ausstellung ansehen.
+
+Das Verb „lassen“ hat noch andere Bedeutungen. Sie stehen im Artikel über [lassen](tag:08-22).
+
+## Eine Frage klingt weicher
+- Wollen wir uns am Eingang treffen?
+- Sollen wir eine Pause machen?
+- Wie wäre es mit einem Kaffee?
+- Wir könnten auch zu Fuß gehen.
+
+Nach „Wie wäre es mit“ steht der Dativ: mit einem Kaffee, mit einer Pause. Ganz kurz geht es auch: „Gehen wir!“
+
+## So kannst du antworten
+- Ja: Gute Idee! Einverstanden. Ja, gern.
+- Vielleicht: Von mir aus.
+- Nein: Heute lieber nicht, ich bin müde. Wie wäre es mit Samstag?
+
+> Sag nicht nur „nein“. Nenne einen Grund oder mach einen neuen Vorschlag.
+
+## Ein kleiner Dialog
+- Lass uns am Sonntag etwas zusammen machen.
+- Gern! Wollen wir ins Museum gehen?
+- Ich möchte lieber draußen sein. Lass uns wandern.
+- Einverstanden. Treffen wir uns um zehn?
+
+Möchtest du jemanden zum Essen oder zu einer Party einladen? Dann helfen dir die [Sätze für Einladungen](tag:05-05).
+
+quiz: Du sprichst mit zwei Freunden. Ergänze: ___ uns zusammen kochen!
+- [ ] Lass
+- [x] Lasst
+- [ ] Lassen
+! Zu zwei Freunden sagst du „ihr“. Deshalb heißt es „Lasst uns“. Bei „Lassen“ fehlt das Wort „Sie“: Lassen Sie uns zusammen kochen!
+=== ar
+titel: كيف تقترح شيئًا بالألمانية؟ Lass uns وأخواتها
+seo: تقديم الاقتراحات بالألمانية: Lass uns وWollen wir
+meta: كيف تقول «هيا بنا» بالألمانية؟ الفرق بين lass uns وlasst uns وlassen Sie uns، وأسئلة ألطف مثل Wollen wir، وطرق مهذبة للقبول أو الرفض.
+alt: زوار ينظرون إلى لوحات تجريدية كبيرة، وامرأة بمعطف أخضر تكتب في دفتر
+---
+«هيا نذهب إلى المتحف» أو «دعنا نذهب إلى المتحف»: بالألمانية تقول {Lass uns ins Museum gehen!} والتركيب قريب من «دعنا» العربية، حتى إن الفعل يتغير بحسب من تخاطبه، كما في «دعنا» و«دعونا».
+
+## ثلاث صيغ بحسب المخاطَب
+
+| تخاطب | الصيغة |
+| صديقًا أو صديقة | {Lass uns anfangen!} |
+| عدة أصدقاء | {Lasst uns anfangen!} |
+| شخصًا بصيغة الاحترام {Sie} | {Lassen Sie uns anfangen!} |
+
+ثم يأتي الفعل الثاني في آخر الجملة مصدرًا بلا {zu}: {Lass uns morgen zusammen die Ausstellung ansehen.} دعنا نشاهد المعرض معًا غدًا. في العربية يأتي الفعل بعد «دعنا» مباشرة، أما هنا فعليك أن تنتظر حتى النهاية.
+
+وللفعل {lassen} معانٍ أخرى كثيرة تجدها في مقال [استعمالات lassen](tag:08-22).
+
+## السؤال ألطف من الطلب
+إذا أردت أن تترك للآخر حرية أكبر فاسأل:
+
+- {Wollen wir uns am Eingang treffen?} هل نلتقي عند المدخل؟
+- {Sollen wir eine Pause machen?} هل نأخذ استراحة؟
+- {Wie wäre es mit einem Kaffee?} ما رأيك في فنجان قهوة؟
+- {Wir könnten auch zu Fuß gehen.} يمكننا أيضًا أن نذهب مشيًا.
+
+بعد {Wie wäre es mit} يأتي {Dativ}: {mit einem Kaffee, mit einer Pause}. وأقصر اقتراح على الإطلاق كلمتان: {Gehen wir!} هيا بنا.
+
+## كيف ترد؟
+- **القبول:** {Gute Idee!} فكرة جيدة. {Einverstanden.} موافق. {Ja, gern.} نعم، بكل سرور.
+- **لا مانع:** {Von mir aus.} ونبرة الصوت تحدد هنا إن كان الرد وديًا أم فاترًا.
+- **الرفض بلطف:** {Heute lieber nicht, ich bin müde. Wie wäre es mit Samstag?} ليس اليوم، أنا متعب. ما رأيك في يوم السبت؟
+
+> كلمة {nein} وحدها قد تبدو جافة. أضف سببًا أو اقترح بديلًا، واستعن بكلمة {lieber}: {Ich würde lieber ins Kino gehen.} أفضّل الذهاب إلى السينما.
+
+## حوار قصير
+- {Lass uns am Sonntag etwas zusammen machen.} لنفعل شيئًا معًا يوم الأحد.
+- {Gern! Wollen wir ins Museum gehen?} بكل سرور! هل نذهب إلى المتحف؟
+- {Ich möchte lieber draußen sein. Lass uns wandern.} أفضّل أن أكون في الهواء الطلق. لنذهب في نزهة طويلة على الأقدام.
+- {Einverstanden. Treffen wir uns um zehn?} موافق. هل نلتقي في العاشرة؟
+
+أما إذا كنت تدعو شخصًا إلى طعام أو حفلة، فاقرأ [عبارات الدعوة بالألمانية](tag:05-05).
+
+quiz: تتحدث إلى صديقين. أكمل الجملة: {___ uns zusammen kochen!}
+- [ ] {Lass}
+- [x] {Lasst}
+- [ ] {Lassen}
+! الصديقان يقابلهما الضمير {ihr}، لذلك نقول {Lasst uns}. أما {Lass uns} فلصديق واحد، و{Lassen} تحتاج إلى {Sie}: {Lassen Sie uns zusammen kochen!}

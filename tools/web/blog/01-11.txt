@@ -1,0 +1,165 @@
+tag: 01-11
+stufe: A1
+slug_de: wortstellung-verb-auf-position-zwei
+links: grammar, a1, exercises
+siehe: 12-30, 01-17, 01-29
+vokabeln:
+- das Verb, -en | verb | الفعل
+- der Satz, ¨-e | sentence | الجملة
+- das Subjekt, -e | subject | الفاعل
+- heute | today | اليوم
+- morgen | tomorrow | غداً
+- am Abend | in the evening | في المساء
+- arbeiten | to work | يعمل
+=== en
+titel: German word order: why the verb comes second
+seo: German word order: the verb-second rule explained
+meta: In a German statement the verb takes position two, whatever comes first. Learn the rule with clear tables, typical mistakes and a short quiz.
+alt: A woman joins coloured puzzle pieces on a table.
+---
+Move one word in a German sentence and another has to move too. {Ich arbeite heute} can become {Heute arbeite ich}, but never {Heute ich arbeite}. The verb holds position two, and everything else arranges itself around it.
+
+## One sentence, three versions
+
+| Position 1 | Position 2 | Rest |
+| {Ich} | {trinke} | {am Morgen Kaffee.} |
+| {Am Morgen} | {trinke} | {ich Kaffee.} |
+| {Kaffee} | {trinke} | {ich am Morgen.} |
+
+All three are correct. The first is neutral. The second sets the time. The third puts weight on the coffee: that is what you drink in the morning, not tea. Look at the middle column, which never changes.
+
+When something other than the subject takes first place, the subject goes directly after the verb in simple sentences like these. English does this only rarely ("Never have I seen…"). In German it happens all day long.
+
+## Position two is not word two
+
+A position can hold several words, as long as they belong together as one piece of information:
+
+- **{Mein Bruder}** {wohnt} {in Köln.}
+- **{Am nächsten Montag}** {beginnt} {der Kurs.}
+- **{In der Küche}** {steht} {ein Tisch.}
+
+Ask yourself: does this block answer one question, such as who, when or where? Then it counts as one position.
+
+> A good test: the block can be replaced by one word. {Am nächsten Montag} → {dann}. {In der Küche} → {dort}.
+
+## And if there are two verbs?
+
+The conjugated verb stays in position two. The other part goes to the very end:
+
+- {Ich kann heute nicht kommen.}
+- {Morgen will Lena einkaufen.}
+- {Wir haben gestern Pizza gegessen.}
+
+The words between the two verbs sit inside a frame. Verbs like {aufstehen} do something similar: {Ich stehe um sieben Uhr auf.} More on them in [separable verbs](tag:01-29).
+
+## Where the rule stops
+
+"Always second" is true for statements and for questions with a question word: {Wo wohnst du?} In yes/no questions and commands the verb moves to the front: {Kommst du mit?} {Komm bitte!} After words like {weil} or {dass} it goes to the end, but that can wait until A2.
+
+The words {und}, {aber}, {oder} and {denn} do not count as a position: {Ich bin müde, aber ich lerne noch.}
+
+To practise, write one sentence about your day and start it three times with a different block. Five minutes of this helps more than reading the rule again. You will find more topics on our [German grammar page](page:grammar).
+
+quiz: Which sentence is correct?
+- [ ] {Am Abend wir kochen zusammen.}
+- [x] {Am Abend kochen wir zusammen.}
+- [ ] {Am Abend zusammen wir kochen.}
+! {Am Abend} fills position 1. The verb {kochen} follows in position 2, and the subject {wir} comes right after it.
+=== de
+titel: Wortstellung: Das Verb steht auf Position 2
+seo: Wortstellung im Deutschen: Verb auf Position 2
+meta: Heute ich arbeite oder heute arbeite ich? Lerne die wichtigste Regel für den deutschen Satz mit einer einfachen Tabelle, vielen Beispielen und einem Quiz.
+alt: Eine Frau setzt auf einem Tisch bunte Puzzleteile zusammen.
+---
+„Ich arbeite heute.“ ist richtig. „Heute arbeite ich.“ ist auch richtig. Aber „Heute ich arbeite“ ist falsch. Warum? Das Verb braucht seinen Platz.
+
+## Die Regel
+
+Im Aussagesatz steht das Verb auf Position 2.
+
+| Position 1 | Position 2 | Rest |
+| Ich | trinke | am Morgen Kaffee. |
+| Am Morgen | trinke | ich Kaffee. |
+| Kaffee | trinke | ich am Morgen. |
+
+Position 1 kann das Subjekt sein, aber auch die Zeit, der Ort oder das Objekt. Steht das Subjekt nicht auf Position 1? Dann kommt es hier direkt nach dem Verb.
+
+## Position 1 kann lang sein
+
+Mehrere Wörter können zusammen eine Position sein:
+
+- **Mein Bruder** wohnt in Köln.
+- **Am nächsten Montag** beginnt der Kurs.
+- **In der Küche** steht ein Tisch.
+
+> Frag: Wer? Wann? Wo? Die Antwort ist ein Block. Ein Block ist eine Position.
+
+## Zwei Verben im Satz
+
+Ein Verb steht auf Position 2, das andere steht am Ende:
+
+- Ich **kann** heute nicht **kommen**.
+- Morgen **will** Lena **einkaufen**.
+- Wir **haben** gestern Pizza **gegessen**.
+
+## Fragen und Bitten
+
+Mit Fragewort steht das Verb auch auf Position 2: Wo **wohnst** du? Ohne Fragewort steht es am Anfang: **Kommst** du mit? Auch bei einer Bitte steht es am Anfang: **Komm** bitte!
+
+Jetzt du: Schreib einen Satz über deinen Tag. Beginne ihn dreimal anders. Mehr Regeln findest du auf der Seite [Grammatik](page:grammar). Und bei Verben wie „aufstehen“ hilft dir der Text über [trennbare Verben](tag:01-29).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Am Abend wir kochen zusammen.
+- [x] Am Abend kochen wir zusammen.
+- [ ] Am Abend zusammen wir kochen.
+! „Am Abend“ ist Position 1. Das Verb „kochen“ steht auf Position 2. Dann kommt das Subjekt „wir“.
+=== ar
+titel: ترتيب الجملة الألمانية: الفعل في الموضع الثاني
+seo: ترتيب الجملة في الألمانية: قاعدة الفعل الثاني
+meta: لماذا نقول Heute arbeite ich ولا نقول Heute ich arbeite؟ شرح قاعدة الفعل في الموضع الثاني مع مقارنة بالجملة العربية وجدول وأمثلة واختبار قصير.
+alt: امرأة تركّب قطع أحجية ملوّنة على طاولة.
+---
+في العربية يمكنك أن تبدأ بالفعل: «يشرب أحمد القهوة»، أو بالاسم: «أحمد يشرب القهوة». الألمانية أكثر صرامة في أمر واحد: في الجملة الخبرية يقف الفعل المصرَّف في الموضع الثاني، مهما كان ما قبله.
+
+## جملة واحدة بثلاث بدايات
+
+| الموضع 1 | الموضع 2 | البقية |
+| {Ich} | {trinke} | {am Morgen Kaffee.} |
+| {Am Morgen} | {trinke} | {ich Kaffee.} |
+| {Kaffee} | {trinke} | {ich am Morgen.} |
+
+الجمل الثلاث صحيحة، ويختلف ما نركّز عليه فقط. انظر إلى العمود الأوسط: لم يتحرك الفعل. وإذا بدأت بالزمان أو المكان، انتقل الفاعل إلى ما بعد الفعل مباشرة.
+
+الخطأ المعتاد هو {Heute ich arbeite}، لأن «اليوم أنا أعمل» مقبولة في العربية. الصحيح: {Heute arbeite ich.} ويمكنك أن تتذكرها عبر الجملة العربية «اليوم أعمل أنا»، فالترتيب هنا متطابق.
+
+## الموضع الثاني ليس الكلمة الثانية
+
+قد يتكون الموضع الأول من عدة كلمات تؤدي معنى واحداً:
+
+- **{Mein Bruder}** {wohnt} {in Köln.}
+- **{Am nächsten Montag}** {beginnt} {der Kurs.}
+- **{In der Küche}** {steht} {ein Tisch.}
+
+> اسأل نفسك: هل تجيب هذه الكلمات معاً عن سؤال واحد مثل من؟ أو متى؟ أو أين؟ إذن هي موضع واحد.
+
+## إذا كان في الجملة فعلان
+
+يبقى الفعل المصرَّف في الموضع الثاني، ويذهب الفعل الآخر إلى آخر الجملة:
+
+- {Ich kann heute nicht kommen.} لا أستطيع المجيء اليوم.
+- {Morgen will Lena einkaufen.} تريد لينا التسوق غداً.
+- {Wir haben gestern Pizza gegessen.} أكلنا البيتزا أمس.
+
+لذلك أصغِ إلى الجملة حتى نهايتها، فقد يأتي المعنى الأساسي في الكلمة الأخيرة. وللأفعال مثل {aufstehen} مقال خاص عن [الأفعال المنفصلة](tag:01-29).
+
+## متى لا تنطبق القاعدة؟
+
+في سؤال «هل» يأتي الفعل أولاً: {Kommst du mit?} وكذلك في الأمر: {Komm bitte!} أما مع أدوات الاستفهام فيبقى ثانياً: {Wo wohnst du?} ولا تُحسب {und} و{aber} و{oder} و{denn} موضعاً: {Ich bin müde, aber ich lerne noch.}
+
+للتدريب اكتب جملة عن يومك وابدأها ثلاث مرات بكلمة مختلفة. وتجد موضوعات أخرى في صفحة [قواعد الألمانية](page:grammar).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Am Abend wir kochen zusammen.}
+- [x] {Am Abend kochen wir zusammen.}
+- [ ] {Am Abend zusammen wir kochen.}
+! {Am Abend} تشغل الموضع الأول، ثم يأتي الفعل {kochen} في الموضع الثاني، وبعده الفاعل {wir}.

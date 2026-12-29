@@ -1,0 +1,149 @@
+tag: 10-16
+stufe: B1
+slug_de: deutsche-woerter-aus-der-wissenschaft
+links: vocabulary, b1, reading
+siehe: 02-07, 03-14, 11-21
+vokabeln:
+- die Wissenschaft, -en | science, scholarship | علم
+- die Forschung, -en | research | بحث علمي
+- der Versuch, -e | experiment; attempt | تجربة؛ محاولة
+- untersuchen, untersucht, hat untersucht | to examine, to investigate | يفحص، يدرس
+- das Ergebnis, -se | result | نتيجة
+- der Stoff, -e | substance; fabric | مادة؛ قماش
+- der Sauerstoff (nur Singular) | oxygen | أكسجين
+- beweisen, beweist, hat bewiesen | to prove | يثبت
+=== en
+titel: German words from science
+seo: German science words: from Sauerstoff to Röntgen
+meta: Oxygen is a sour substance and cobalt was named after a goblin: German science words that explain themselves, plus the verbs you need for an experiment.
+alt: Two researchers in white coats work in a laboratory with a microscope, a robot arm and young plants
+---
+{Sauerstoff} looks harmless until you take it apart: {sauer} is sour, {der Stoff} is a substance. Chemists once believed that every acid contained oxygen. The theory was wrong, the name stayed.
+
+## Elements you can read
+Many languages use Greek or Latin names for the elements. German has its own for some of the most common ones.
+
+| German | Parts | English |
+| {der Wasserstoff} | water + substance | hydrogen |
+| {der Sauerstoff} | sour + substance | oxygen |
+| {der Kohlenstoff} | coal + substance | carbon |
+| {der Stickstoff} | suffocate + substance | nitrogen |
+
+The first part of {Stickstoff} belongs to {ersticken}, to suffocate, because a flame goes out in pure nitrogen. All four words are masculine, like {der Stoff}. In a clothes shop {der Stoff} means fabric, and at school it is the material you have to learn.
+
+## Names with a story
+- **{Kobalt}:** Miners named a troublesome ore after the {Kobold}, a goblin. They blamed him when it gave them no silver.
+- **{Röntgenstrahlen}:** Wilhelm Conrad Röntgen discovered them in Würzburg in November 1895 and called them {X-Strahlen}. English kept the X. German uses his name and even made a verb: {Der Arm wird geröntgt.}
+- **{Ökologie}:** The zoologist Ernst Haeckel coined this word in 1866, from Greek parts.
+
+Some words have travelled into English unchanged or half translated. Physicists say {Gedankenexperiment} and {Bremsstrahlung}, and mathematicians say "eigenvalue", from {der Eigenwert}. German has borrowed as well: {Algebra} and {Alkohol} go back to Arabic. There is more on that in [words from French and Arabic](tag:11-21).
+
+## Wissenschaft is wider than science
+{Die Wissenschaft} includes history, literature and law as well as physics. To be precise, use {die Naturwissenschaften} for physics, chemistry and biology, and {die Geisteswissenschaften} for the humanities. A historian is therefore {eine Wissenschaftlerin} or {ein Wissenschaftler} too.
+
+## From question to result
+1. {Wir stellen eine Frage.}
+2. {Wir führen einen Versuch durch.}
+3. {Wir untersuchen die Pflanzen.}
+4. {Wir vergleichen die Ergebnisse.}
+5. {Die Daten zeigen, dass die Pflanzen mehr Licht brauchen.}
+
+Be careful with {beweisen}. One experiment rarely proves something. Researchers prefer {Die Ergebnisse deuten darauf hin, dass …}, the results suggest that.
+
+> {Der Versuch} is an experiment and also an attempt: {Das war nur ein Versuch.} The context decides.
+
+If long words like {Naturwissenschaftlerin} frighten you, read [how German compounds work](tag:02-26) and cut them into pieces.
+
+quiz: Which gas do people need to breathe?
+- [ ] {der Wasserstoff}
+- [ ] {der Stickstoff}
+- [x] {der Sauerstoff}
+! {Sauerstoff} is oxygen. Air consists mostly of {Stickstoff}, but our bodies use the oxygen.
+=== de
+titel: Wörter aus der Wissenschaft: Sauerstoff, Kobalt, Röntgen
+seo: Wissenschaft auf Deutsch: Wörter einfach erklärt
+meta: Was steckt in Sauerstoff, woher kommt das Wort Kobalt und wie beschreibst du einen Versuch? Wörter aus der Wissenschaft mit einfachen Beispielen.
+alt: Zwei Forschende in weißen Kitteln arbeiten im Labor mit Mikroskop, Roboterarm und jungen Pflanzen
+---
+Im Wort „Sauerstoff“ stecken zwei einfache Wörter: sauer und Stoff. Früher dachten Chemiker, dass in jeder Säure Sauerstoff ist. Das war falsch, aber der Name ist geblieben.
+
+## Namen, die man lesen kann
+
+| Wort | Teile |
+| der Wasserstoff | Wasser + Stoff |
+| der Sauerstoff | sauer + Stoff |
+| der Kohlenstoff | Kohle + Stoff |
+| der Stickstoff | ersticken + Stoff |
+
+In reinem Stickstoff geht eine Flamme aus, sie „erstickt“. Alle vier Wörter sind maskulin, denn es heißt der Stoff. Im Kleidergeschäft hat „der Stoff“ eine andere Bedeutung: Daraus macht man Hosen und Hemden.
+
+## Namen mit einer Geschichte
+- **Kobalt:** Bergleute ärgerten sich über ein Erz, denn sie bekamen daraus kein Silber. Sie gaben einem Kobold die Schuld, einem kleinen Geist.
+- **Röntgenstrahlen:** Wilhelm Conrad Röntgen entdeckte sie im November 1895 in Würzburg. Er selbst nannte sie X-Strahlen. Heute gibt es sogar ein Verb: Der Arm wird geröntgt.
+- **Ökologie:** Dieses Wort benutzte der Zoologe Ernst Haeckel 1866 zum ersten Mal.
+
+Auch Algebra und Alkohol haben eine Geschichte: Sie gehen auf arabische Wörter zurück. Mehr davon findest du unter [Wörter aus dem Französischen und Arabischen](tag:11-21).
+
+## Was ist Wissenschaft?
+Physik, Chemie und Biologie sind Naturwissenschaften. Geschichte und Literatur gehören zu den Geisteswissenschaften. Eine Historikerin ist also auch eine Wissenschaftlerin.
+
+## Einen Versuch beschreiben
+1. Wir stellen eine Frage.
+2. Wir führen einen Versuch durch.
+3. Wir untersuchen die Pflanzen.
+4. Wir vergleichen die Ergebnisse.
+5. Die Daten zeigen, dass die Pflanzen mehr Licht brauchen.
+
+> „Der Versuch“ hat zwei Bedeutungen: ein Experiment im Labor oder etwas, was man probiert.
+
+Lange Wörter kannst du in Teile zerlegen. Wie das geht, steht im Text über [zusammengesetzte Wörter](tag:02-26).
+
+quiz: Welches Gas brauchen Menschen zum Atmen?
+- [ ] den Wasserstoff
+- [ ] den Stickstoff
+- [x] den Sauerstoff
+! Die Luft besteht zum größten Teil aus Stickstoff. Unser Körper braucht aber den Sauerstoff.
+=== ar
+titel: كلمات ألمانية من عالم العلوم
+seo: كلمات علمية بالألمانية: من Sauerstoff إلى Röntgen
+meta: الأكسجين في الألمانية «مادة حامضة» والكوبالت سُمّي باسم عفريت: كلمات علمية تشرح نفسها، مع الأفعال التي تحتاجها لوصف تجربة خطوة بخطوة.
+alt: باحثان بمعطفين أبيضين يعملان في مختبر فيه مجهر وذراع آلية ونباتات صغيرة
+---
+أخذت العربية كلمة «أكسجين» كما هي، أما الألمانية فترجمتها إلى {Sauerstoff}: من {sauer} أي حامض، و{Stoff} أي مادة. كان الكيميائيون يظنون أن كل حمض يحتوي على الأكسجين. تبيّن خطأ الفكرة، وبقي الاسم.
+
+## عناصر تقرأ معناها
+
+| الكلمة | أجزاؤها | بالعربية |
+| {der Wasserstoff} | ماء + مادة | الهيدروجين |
+| {der Sauerstoff} | حامض + مادة | الأكسجين |
+| {der Kohlenstoff} | فحم + مادة | الكربون |
+| {der Stickstoff} | اختناق + مادة | النيتروجين |
+
+الجزء الأول من {Stickstoff} قريب من الفعل {ersticken} أي «يختنق»، لأن اللهب ينطفئ في النيتروجين الخالص. والكلمات الأربع مذكرة لأن {der Stoff} مذكر. وفي محل الملابس تعني {der Stoff} القماش.
+
+## أسماء وراءها حكاية
+- **{Kobalt}:** أزعج أحدُ المعادن الخام عمالَ المناجم لأنهم لم يستخرجوا منه فضة، فاتهموا عفريتًا صغيرًا اسمه {Kobold}.
+- **{Röntgenstrahlen}:** اكتشف فيلهلم كونراد رونتغن هذه الأشعة في فورتسبورغ في نوفمبر 1895 وسمّاها {X-Strahlen}. نقول في العربية «الأشعة السينية»، أما الألمان فيستعملون اسمه، بل صاغوا منه فعلًا: {Der Arm wird geröntgt.} أي: تُصوَّر الذراع بالأشعة.
+- **{Ökologie}:** صاغ عالم الحيوان إرنست هيكل هذه الكلمة عام 1866 من أصل يوناني.
+
+وللعربية نصيبها أيضًا: {Algebra} من «الجبر»، و{Alkohol} من «الكحل». تجد المزيد في مقال [كلمات من الفرنسية والعربية](tag:11-21).
+
+## معنى أوسع من «العلوم»
+تشمل {die Wissenschaft} التاريخ والأدب والقانون كما تشمل الفيزياء، وهي بهذا أقرب إلى كلمة «علم» في العربية. وللتحديد نقول {die Naturwissenschaften} للعلوم الطبيعية، و{die Geisteswissenschaften} للعلوم الإنسانية.
+
+## من السؤال إلى النتيجة
+1. {Wir stellen eine Frage.} نطرح سؤالًا.
+2. {Wir führen einen Versuch durch.} نجري تجربة.
+3. {Wir untersuchen die Pflanzen.} نفحص النباتات.
+4. {Wir vergleichen die Ergebnisse.} نقارن النتائج.
+5. {Die Daten zeigen, dass die Pflanzen mehr Licht brauchen.} تبيّن البيانات أن النباتات تحتاج إلى ضوء أكثر.
+
+> كلمة {der Versuch} تعني «تجربة» وتعني «محاولة» أيضًا، والسياق هو الذي يحدد.
+
+وإذا أخافتك كلمة طويلة فقسّمها إلى أجزائها، كما يشرح مقال [الكلمات المركبة](tag:02-26).
+
+quiz: أي غاز يحتاج إليه الإنسان ليتنفس؟
+- [ ] {der Wasserstoff}
+- [ ] {der Stickstoff}
+- [x] {der Sauerstoff}
+! {Sauerstoff} هو الأكسجين. صحيح أن معظم الهواء نيتروجين {Stickstoff}، لكن الجسم يستفيد من الأكسجين.

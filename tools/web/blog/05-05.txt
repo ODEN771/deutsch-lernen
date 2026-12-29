@@ -1,0 +1,139 @@
+tag: 05-05
+stufe: A2
+slug_de: jemanden-auf-deutsch-einladen
+links: speaking, a2, writing
+siehe: 02-18, 05-22, 04-11
+vokabeln:
+- die Einladung, -en | invitation | دعوة
+- einladen, lädt ein, hat eingeladen | to invite; to treat (pay for) | يدعو؛ يدفع عن غيره
+- zusagen, sagt zu, hat zugesagt | to accept | يقبل الدعوة
+- absagen, sagt ab, hat abgesagt | to cancel, to decline | يعتذر عن الحضور، يلغي
+- mitbringen, bringt mit, hat mitgebracht | to bring along | يُحضر معه
+- die Decke, -n | blanket | بطانية
+- das Picknick, -s | picnic | نزهة مع طعام
+=== en
+titel: How to invite someone in German
+seo: How to invite someone in German: phrases to use
+meta: Invite friends, colleagues or neighbours in German, answer yes or no politely, and learn why Ich lade dich ein can mean that someone else pays.
+alt: Three friends have a picnic with sandwiches and strawberries in a park
+---
+{Hast du am Samstag Zeit?} is a tricky way to start. The other person does not know yet whether you want to have a picnic or need help moving a wardrobe. A good invitation says straight away what, when and where.
+
+## Three ways, from relaxed to polite
+- {Hast du Lust auf ein Picknick am Samstag?} Do you feel like a picnic on Saturday?
+- {Wir machen am Samstag ein Picknick. Kommst du mit?} We're having a picnic on Saturday. Will you come along?
+- {Ich möchte Sie gern zum Kaffee einladen.} I would like to invite you for coffee.
+
+{Einladen} is separable, and the person is in the accusative: {Ich lade dich ein.} The occasion follows with {zu}: {zum Essen, zum Geburtstag, zur Party}.
+
+## A message you can copy
+{Hallo ihr zwei! Am Samstag machen wir ein Picknick im Stadtpark, ab drei Uhr an der großen Wiese. Habt ihr Lust? Wir bringen Getränke und eine Decke mit. Bei Regen treffen wir uns bei mir. Sagt mir bitte bis Donnerstag Bescheid. Liebe Grüße, Karim}
+
+It contains everything guests want to know: day, time, place, what is already there, what happens in bad weather and when you need an answer. {Ab drei Uhr} means that people may arrive from three onwards. {Um drei Uhr} means at three.
+
+## Saying yes, no and maybe
+
+| Answer | German |
+| yes | {Sehr gern! Soll ich etwas mitbringen?} |
+| no | {Danke für die Einladung! Leider kann ich am Samstag nicht.} |
+| maybe | {Ich weiß es noch nicht. Kann ich dir morgen Bescheid geben?} |
+| later | {Diesmal klappt es leider nicht. Vielleicht nächste Woche?} |
+
+You do not have to give a reason for a no. A thank-you and the word {leider} are enough. If you would like to meet another time, suggest something, because a bare no can sound like a lack of interest.
+
+If you said yes and something comes up, write as early as you can: {Es tut mir leid, ich muss für morgen absagen.}
+
+## Who pays?
+At home the meaning of {einladen} is clear. In a café or restaurant it has a second one: {Ich lade dich ein} usually means "It's on me". If you only want company, say {Wollen wir zusammen essen gehen?} Then it is normal that everyone pays for themselves, unless someone offers.
+
+> Asked {Soll ich etwas mitbringen?}, hosts often say {Nein, nur gute Laune!} Many guests still bring something small, for example fruit or a drink to share.
+
+How to ask by phone is covered in [German phone calls](tag:02-18). If the picnic turns into a barbecue, continue with [Grillen](tag:05-22). Short messages like the one above are also typical tasks for [writing practice](page:writing).
+
+quiz: You are in a café with Jonas. He says: {Ich lade dich ein.} What does he mean?
+- [x] {Jonas bezahlt.}
+- [ ] {Du bezahlst.}
+- [ ] {Jonas muss gehen.}
+! In a café or restaurant {jemanden einladen} means to pay for that person. A good answer is {Danke, das ist nett von dir!}
+=== de
+titel: Jemanden einladen: Sätze für Freunde und Nachbarn
+seo: Auf Deutsch einladen: Sätze, Zusage und Absage
+meta: So lädst du Freunde, Nachbarn oder Kollegen auf Deutsch ein. Mit einer Nachricht zum Kopieren und Sätzen für Ja, Nein und Vielleicht.
+alt: Drei Freunde machen im Park ein Picknick mit Broten und Erdbeeren
+---
+Eine gute Einladung sagt sofort: Was machen wir? Wann und wo? „Hast du am Samstag Zeit?“ ist nicht genug. Vielleicht musst du ja nur einen Schrank tragen.
+
+## So kannst du fragen
+- Hast du Lust auf ein Picknick am Samstag?
+- Wir machen am Samstag ein Picknick. Kommst du mit?
+- Ich möchte Sie gern zum Kaffee einladen.
+
+Das Verb „einladen“ ist trennbar: Ich lade dich ein. Danach sagst du oft „zum“ oder „zur“: zum Essen, zum Geburtstag, zur Party.
+
+## Eine Nachricht
+Hallo ihr zwei! Am Samstag machen wir ein Picknick im Stadtpark, ab drei Uhr an der großen Wiese. Habt ihr Lust? Wir bringen Getränke und eine Decke mit. Bei Regen treffen wir uns bei mir. Sagt mir bitte bis Donnerstag Bescheid. Liebe Grüße, Karim
+
+„Ab drei Uhr“ heißt: Die Gäste können um drei oder später kommen.
+
+## Ja, nein, vielleicht
+
+| Antwort | Satz |
+| ja | Sehr gern! Soll ich etwas mitbringen? |
+| nein | Danke für die Einladung! Leider kann ich am Samstag nicht. |
+| vielleicht | Ich weiß es noch nicht. Kann ich dir morgen Bescheid geben? |
+
+Du musst bei einem Nein keinen Grund sagen. „Danke“ und „leider“ sind höflich genug. Du möchtest die Person ein anderes Mal treffen? Dann frag: „Vielleicht nächste Woche?“
+
+## Wer bezahlt?
+Ihr seid im Café, und jemand sagt: „Ich lade dich ein.“ Das heißt meistens: Diese Person bezahlt für dich. Möchtest du nur zusammen essen? Dann sag lieber: „Wollen wir zusammen essen gehen?“
+
+> Viele Gäste bringen eine Kleinigkeit mit, zum Beispiel Obst oder ein Getränk.
+
+Du möchtest lieber anrufen? Dann hilft dir der Text über das [Telefonieren](tag:02-18). Und wenn ihr im Park grillen wollt, lies weiter beim Thema [Grillen](tag:05-22).
+
+quiz: Du bist mit Jonas im Café. Er sagt: „Ich lade dich ein.“ Was meint er?
+- [x] Jonas bezahlt.
+- [ ] Du bezahlst.
+- [ ] Jonas muss gehen.
+! Im Café oder Restaurant heißt „jemanden einladen“: für diese Person bezahlen. Du kannst antworten: „Danke, das ist nett von dir!“
+=== ar
+titel: كيف تدعو شخصًا باللغة الألمانية؟
+seo: الدعوة بالألمانية: كيف تدعو وتقبل وتعتذر؟
+meta: جمل ألمانية لدعوة الأصدقاء والجيران، ورسالة جاهزة يمكنك نسخها، وطرق مهذبة للقبول والاعتذار، ومن الذي يدفع حين تسمع Ich lade dich ein.
+alt: ثلاثة أصدقاء في نزهة في الحديقة مع شطائر وفراولة
+---
+إذا بدأت بسؤال {Hast du am Samstag Zeit?} فقد يحتار صديقك: أهي نزهة أم تريده أن يساعدك في حمل خزانة؟ الدعوة الجيدة تذكر فورًا ماذا ومتى وأين.
+
+## ثلاث صيغ، من الودية إلى الرسمية
+- {Hast du Lust auf ein Picknick am Samstag?} هل ترغب في نزهة يوم السبت؟
+- {Wir machen am Samstag ein Picknick. Kommst du mit?} سنخرج في نزهة يوم السبت، هل تأتي معنا؟
+- {Ich möchte Sie gern zum Kaffee einladen.} أود أن أدعوك إلى فنجان قهوة. (صيغة الاحترام)
+
+الفعل {einladen} منفصل: {Ich lade dich ein.} وتأتي المناسبة بعد {zu}: {zum Essen, zum Geburtstag, zur Party}. وهذا قريب من قولنا «أدعوك إلى».
+
+## رسالة جاهزة
+{Hallo ihr zwei! Am Samstag machen wir ein Picknick im Stadtpark, ab drei Uhr an der großen Wiese. Habt ihr Lust? Wir bringen Getränke und eine Decke mit. Bei Regen treffen wir uns bei mir. Sagt mir bitte bis Donnerstag Bescheid. Liebe Grüße, Karim}
+
+فيها كل ما يحتاج إليه الضيف: اليوم والساعة والمكان، وما هو متوفر، وما يحدث إذا أمطرت، وآخر موعد للرد. وانتبه: {ab drei Uhr} تعني من الثالثة فصاعدًا، و{um drei Uhr} تعني في الثالثة تمامًا.
+
+## نعم أو لا أو ربما
+
+| الرد | بالألمانية |
+| القبول | {Sehr gern! Soll ich etwas mitbringen?} |
+| الاعتذار | {Danke für die Einladung! Leider kann ich am Samstag nicht.} |
+| التردد | {Ich weiß es noch nicht. Kann ich dir morgen Bescheid geben?} |
+
+لست مضطرًا إلى ذكر السبب عند الاعتذار، فالشكر وكلمة {leider} (للأسف) يكفيان. والمهم أن يكون ردك واضحًا. وإذا قبلت ثم طرأ شيء فاكتب مبكرًا: {Es tut mir leid, ich muss für morgen absagen.}
+
+## من يدفع؟
+للفعل {einladen} في المقهى أو المطعم معنى ثانٍ. فإذا قال لك أحدهم {Ich lade dich ein} فهو يعني غالبًا أنه سيدفع عنك. أما إذا أردت الصحبة فقط فقل: {Wollen wir zusammen essen gehen?} وعندها من المعتاد أن يدفع كل واحد عن نفسه، ما لم يعرض أحد غير ذلك.
+
+> كثير من الضيوف يحضرون شيئًا بسيطًا، كالفاكهة أو مشروب للجميع، حتى لو قال المضيف إنه لا يحتاج إلى شيء.
+
+وإذا فضّلت الاتصال فاقرأ مقال [المكالمات الهاتفية بالألمانية](tag:02-18)، وإن تحولت النزهة إلى حفلة شواء فتابع مع [الشواء في ألمانيا](tag:05-22).
+
+quiz: أنت في مقهى مع يوناس، فقال لك: {Ich lade dich ein.} ماذا يقصد؟
+- [x] {Jonas bezahlt.}
+- [ ] {Du bezahlst.}
+- [ ] {Jonas muss gehen.}
+! في المقهى أو المطعم تعني {jemanden einladen} أن تدفع عن الشخص. ويمكنك أن ترد: {Danke, das ist nett von dir!}

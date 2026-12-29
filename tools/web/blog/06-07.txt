@@ -1,0 +1,164 @@
+tag: 06-07
+stufe: A2
+slug_de: freibad-in-deutschland-regeln-woerter
+links: a2, vocabulary, speaking
+siehe: 06-03, 04-22, 07-08
+vokabeln:
+- das Freibad, ¨-er | outdoor pool | مسبح مكشوف
+- das Schwimmbecken, - | swimming pool, basin | حوض السباحة
+- die Liegewiese, -n | sunbathing lawn | مرج للاستلقاء
+- die Umkleide, -n | changing room | غرفة تبديل الملابس
+- der Bademeister, - / die Bademeisterin, -nen | pool attendant, lifeguard | المشرف على المسبح
+- der Nichtschwimmer, - / die Nichtschwimmerin, -nen | non-swimmer | من لا يجيد السباحة
+- der Eintritt (Sg.) | admission | رسم الدخول
+- das Gewitter, - | thunderstorm | عاصفة رعدية
+=== en
+titel: Freibad: summer at the German outdoor pool
+seo: Freibad: German outdoor pools, rules and words
+meta: What to expect at a German Freibad: the lawn, the pools, the bathing rules, the words on the signs and what to do when you hear thunder.
+alt: Someone reads on a picnic blanket on a summer meadow, a dog lies beside them
+---
+A blanket on the grass, a book, something to eat: a day at the {Freibad} looks a lot like a picnic, only with a pool next to it. {Frei} here means "in the open air", not "free of charge". You do pay {Eintritt}.
+
+Germany has well over 2,000 of these outdoor pools, and many small towns have their own. The season usually starts in May and ends in September, depending on the place and the weather.
+
+## Finding your way around
+
+| Sign | What it is |
+| {Umkleiden} | changing rooms |
+| {Schwimmerbecken} | the deep pool, for swimmers |
+| {Nichtschwimmerbecken} | the shallow pool |
+| {Liegewiese} | the lawn for your blanket |
+| {Sprungturm} | the diving tower |
+
+At the ticket desk you say: {Zwei Erwachsene und ein Kind, bitte.} For many regular visitors, a portion of chips, {Pommes}, is part of the day too.
+
+## Rules that keep people safe
+Every pool has its own {Badeordnung}, usually on a board at the entrance. It tells you, for example, which swimwear is allowed and whether you may bring glass bottles. If you are unsure, ask: {Ist diese Badekleidung hier erlaubt?}
+
+Some rules apply everywhere. They come from the bathing rules of the water rescue services:
+
+- Shower and cool down before you go in.
+- Do not run at the edge and do not push anyone.
+- Jump only where the water is deep and clear of people.
+- Never call {Hilfe!} as a joke.
+- In a thunderstorm, get out of the water at once. It is dangerous to life.
+
+## Children and swimming badges
+Armbands and inflatable animals do not protect a child from drowning. Stay close and keep watching, even if a lifeguard is on duty.
+
+Many children in Germany wear a small seahorse on their swimsuit, {das Seepferdchen}. It is a beginner's badge. According to the lifesaving association DLRG, it does not yet show that a child can swim safely; that starts with the bronze badge. Adults can take swimming courses too: {Gibt es hier einen Schwimmkurs für Erwachsene?}
+
+## Sentences for the lawn
+- {Ist hier noch frei?} Is this spot free?
+- {Können Sie bitte kurz auf unsere Sachen aufpassen?} Could you keep an eye on our things for a moment?
+- {Wie tief ist das Becken?} How deep is the pool?
+- {Kommst du mit ins Wasser?} Are you coming in?
+
+> {Baden} and {schwimmen} are not quite the same. {Schwimmen} is the movement, {baden} means being in the water for fun, or taking a bath at home.
+
+For sun cream, shade and ice cream, see our [summer words](tag:06-03).
+
+quiz: You hear over the loudspeaker: {Achtung, ein Gewitter! Bitte verlassen Sie sofort das Becken!} What do you do?
+- [x] {Ich gehe sofort aus dem Wasser.}
+- [ ] {Ich schwimme noch eine Runde.}
+- [ ] {Ich springe vom Sprungturm.}
+! {Verlassen} means to leave, and {sofort} means immediately. In a thunderstorm everyone must get out of the water.
+=== de
+titel: Im Freibad: Wörter und Regeln für den Sommer
+seo: Freibad in Deutschland: Wörter, Regeln und Sätze
+meta: Becken, Liegewiese, Umkleide: Lerne die wichtigsten Wörter für einen Tag im Freibad und die Baderegeln, die du kennen musst.
+alt: Jemand liest auf einer Decke auf einer Sommerwiese, daneben liegt ein Hund
+---
+Eine Decke auf der Wiese, ein Buch und etwas zu essen: So sieht für viele Menschen ein Sommertag im Freibad aus. „Frei“ bedeutet hier „draußen“. Kostenlos ist das Freibad meistens nicht, denn du bezahlst Eintritt. In Deutschland gibt es weit über 2.000 Freibäder. Viele sind von Mai bis September geöffnet.
+
+## Was ist wo?
+
+| Schild | Bedeutung |
+| Umkleiden | Hier ziehst du dich um. |
+| Schwimmerbecken | Das Wasser ist tief. |
+| Nichtschwimmerbecken | Das Wasser ist nicht tief. |
+| Liegewiese | Hier kannst du deine Decke hinlegen. |
+| Sprungturm | Von hier springt man ins Wasser. |
+
+An der Kasse sagst du: „Zwei Erwachsene und ein Kind, bitte.“
+
+## Wichtige Regeln
+Jedes Freibad hat eine Badeordnung. Dort steht zum Beispiel, welche Badekleidung erlaubt ist. Diese Regeln gelten überall:
+
+- Dusch dich, bevor du ins Wasser gehst.
+- Renn nicht am Becken und schubs niemanden.
+- Spring nur ins Wasser, wenn es tief genug und frei ist.
+- Ruf nie zum Spaß „Hilfe!“.
+- Geh bei Gewitter sofort aus dem Wasser. Es ist lebensgefährlich.
+
+## Mit Kindern im Freibad
+Schwimmflügel schützen ein Kind nicht vor dem Ertrinken. Bleib immer in der Nähe und schau hin. Viele Kinder haben das Seepferdchen. Das ist ein Abzeichen für Anfänger. Ein Kind mit Seepferdchen kann aber noch nicht sicher schwimmen, sagt die DLRG. Das zeigt erst das Abzeichen in Bronze.
+
+## Sätze für die Liegewiese
+- Ist hier noch frei?
+- Können Sie bitte kurz auf unsere Sachen aufpassen?
+- Wie tief ist das Becken?
+- Kommst du mit ins Wasser?
+
+> Auch Erwachsene können schwimmen lernen. Frag im Bad: „Gibt es hier einen Schwimmkurs für Erwachsene?“
+
+Wörter wie Sonnencreme und Schatten findest du bei den [Sommerwörtern](tag:06-03).
+
+quiz: Du hörst: „Achtung, ein Gewitter! Bitte verlassen Sie sofort das Becken!“ Was machst du?
+- [x] Ich gehe sofort aus dem Wasser.
+- [ ] Ich schwimme noch eine Runde.
+- [ ] Ich springe vom Sprungturm.
+! „Das Becken verlassen“ heißt: aus dem Wasser gehen. Bei Gewitter müssen das alle sofort machen.
+=== ar
+titel: يوم في المسبح المكشوف: الكلمات والقواعد في ألمانيا
+seo: المسبح المكشوف في ألمانيا Freibad: قواعد وكلمات
+meta: ماذا ينتظرك في Freibad الألماني؟ كلمات اللافتات، وقواعد السلامة، وملابس السباحة، وشارة فرس البحر للأطفال، وماذا تفعل عند سماع الرعد.
+alt: شخص يقرأ على بطانية في مرج صيفي وبجانبه كلب
+---
+بطانية على العشب وكتاب وشيء من الطعام، وعلى بعد خطوات حوض سباحة: هكذا تقضي أسر كثيرة يومًا صيفيًا في {das Freibad}. ولا تنخدع بكلمة {frei}، فهي هنا «في الهواء الطلق» لا «مجاني»، إذ تدفع عند الباب رسم دخول {Eintritt}.
+
+في ألمانيا أكثر من 2000 مسبح مكشوف، وكثير من البلدات الصغيرة لها مسبحها. ويمتد الموسم عادة من مايو إلى سبتمبر بحسب المكان والطقس.
+
+## اقرأ اللافتات
+
+| اللافتة | معناها |
+| {Umkleiden} | غرف تبديل الملابس |
+| {Schwimmerbecken} | الحوض العميق لمن يجيد السباحة |
+| {Nichtschwimmerbecken} | الحوض الضحل |
+| {Liegewiese} | المرج الذي تفرش عليه بطانيتك |
+| {Sprungturm} | برج القفز |
+
+وعند شباك التذاكر تقول: {Zwei Erwachsene und ein Kind, bitte.} بالغان وطفل من فضلك.
+
+## قواعد تحمي الأرواح
+لكل مسبح نظام خاص اسمه {Badeordnung}، معلّق غالبًا عند المدخل، ومنه تعرف مثلًا ملابس السباحة المسموح بها. والأمر يختلف من مسبح إلى آخر، فإن كنتِ ترتدين البوركيني فاسألي قبل الزيارة: {Ist ein Burkini hier erlaubt?}
+
+وهناك قواعد عامة تنشرها هيئات الإنقاذ المائي:
+
+- استحم وبرّد جسمك قبل دخول الماء.
+- لا تركض عند الحافة ولا تدفع أحدًا.
+- لا تقفز إلا حيث الماء عميق وخالٍ من الناس.
+- لا تنادِ {Hilfe!} «النجدة» مازحًا أبدًا.
+- اخرج من الماء فورًا عند العاصفة الرعدية، فالبقاء فيه خطر على الحياة.
+
+## الأطفال وشارة فرس البحر
+العوامات وأجنحة السباحة لا تحمي الطفل من الغرق. ابقَ قريبًا منه ولا ترفع عينك عنه، حتى مع وجود مشرف.
+
+وسترى على ملابس سباحة بعض الأطفال فرس بحر صغيرًا: {das Seepferdchen}. هذه شارة للمبتدئين، وتقول جمعية الإنقاذ {DLRG} إنها لا تعني أن الطفل يسبح بأمان بعد، فذلك يبدأ مع الشارة البرونزية. وللكبار دورات أيضًا: {Gibt es hier einen Schwimmkurs für Erwachsene?}
+
+## جمل للمرج
+- {Ist hier noch frei?} هل هذا المكان خالٍ؟
+- {Können Sie bitte kurz auf unsere Sachen aufpassen?} هل يمكنكم الانتباه إلى أغراضنا قليلًا؟
+- {Wie tief ist das Becken?} ما عمق الحوض؟
+- {Kommst du mit ins Wasser?} هل تأتي معي إلى الماء؟
+
+> الفعل {schwimmen} هو السباحة نفسها، أما {baden} فهو النزول إلى الماء للمتعة، أو الاستحمام في حوض البيت.
+
+وكلمات الشمس والظل والمثلجات تجدها في [كلمات الصيف](tag:06-03).
+
+quiz: تسمع عبر مكبر الصوت: {Achtung, ein Gewitter! Bitte verlassen Sie sofort das Becken!} ماذا تفعل؟
+- [x] {Ich gehe sofort aus dem Wasser.}
+- [ ] {Ich schwimme noch eine Runde.}
+- [ ] {Ich springe vom Sprungturm.}
+! {Verlassen} تعني يغادر، و{sofort} تعني فورًا. وعند العاصفة الرعدية يجب أن يخرج الجميع من الماء.

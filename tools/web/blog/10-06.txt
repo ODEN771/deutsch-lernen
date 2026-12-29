@@ -1,0 +1,171 @@
+tag: 10-06
+stufe: A2
+slug_de: gebraucht-kaufen-auf-deutsch
+links: speaking, a2, writing, vocabulary
+siehe: 03-31, 01-08, 04-21
+vokabeln:
+- gebraucht | used, second-hand | مستعمل
+- die Anzeige, -n | ad, listing | إعلان
+- der Verkäufer, - / die Verkäuferin, -nen | seller | البائع / البائعة
+- der Festpreis, -e | fixed price | سعر ثابت
+- abholen, holt ab, hat abgeholt | to pick up | يستلم بنفسه
+- der Kratzer, - | scratch | خدش
+- der Flohmarkt, ¨-e | flea market | سوق الأشياء المستعملة
+- verschenken, verschenkt, hat verschenkt | to give away | يعطي مجانًا
+=== en
+titel: How to buy second-hand in German
+seo: Buying second-hand in German: ads, messages, prices
+meta: Read German classified ads, write a friendly first message, ask about faults and negotiate the price. With abbreviations, a dialogue and safety tips.
+alt: Young people look at second-hand clothes together and laugh, with folded clothes on a table in front
+---
+{Schreibtisch, gut erhalten, 40 € VB, nur Abholung.} Four short pieces of information, and you know nearly everything: a desk in good condition, forty euros or a little less, and you have to collect it yourself.
+
+## Reading the ad
+
+| In the ad | Meaning |
+| {VB} ({Verhandlungsbasis}) | the price is open to negotiation |
+| {Festpreis} | the price is fixed |
+| {nur Abholung / an Selbstabholer} | no delivery |
+| {zu verschenken} | free |
+| {neuwertig} | almost like new |
+| {mit Gebrauchsspuren} | shows signs of use |
+| {für Bastler} | probably broken, for people who like repairing |
+
+## The first message
+A greeting, one question and a suggested time are enough. It stands out from messages that only say {Noch da?}
+
+{Hallo, ist der Schreibtisch noch zu haben? Ich könnte ihn morgen ab 17 Uhr abholen. Viele Grüße, Karim}
+
+Wait with the price until you have seen the item or asked a real question about it. {Was ist der letzte Preis?} as an opening line annoys many sellers.
+
+## At the door
+- {Guten Tag, ich komme wegen des Schreibtischs.}
+- {Kommen Sie herein. Hier steht er.}
+- {Darf ich ihn mir genauer ansehen? Hat er Kratzer?}
+- {Ja, hier an der Seite. Sonst ist alles in Ordnung.}
+- {Können Sie am Preis noch etwas machen?}
+- {Sagen wir 35 Euro.}
+- {Einverstanden. Ich nehme ihn.}
+
+For electrical things, add {Kann ich das Gerät kurz testen?} At a flea market it is quicker: {Was kostet die Jacke? – Zwölf Euro. – Nehmen Sie auch zehn?} If the figures come too fast, practise [prices in German](tag:01-08).
+
+## Before you pay
+Private sellers may exclude liability for faults, and many ads say so: {Privatverkauf, keine Gewährleistung}. They must not hide a fault they know about. In a second-hand shop you have more rights, although the period for used goods can be shorter than for new ones.
+
+The consumer advice centres recommend meeting in person and paying in cash. Some more advice from them (as of 2026):
+
+- Do not follow payment links or QR codes that a stranger sends you.
+- Do not use a "friends and family" payment for a purchase. It comes without buyer protection.
+- Never pass on passwords or a {TAN}.
+
+> If somebody puts you under time pressure, you can always say {Ich überlege es mir noch.} I'll think about it.
+
+This is general information and not legal advice. What applies to goods from a shop is explained under [returning something](tag:03-31). And what do Germans call it when you buy without looking? The answer is a [cat in a sack](tag:04-21).
+
+quiz: The ad says {60 € VB}. What can you do?
+- [x] politely offer 50 euros
+- [ ] only pay exactly 60 euros
+- [ ] take the item for free
+! {VB} stands for {Verhandlungsbasis}: the seller is ready to talk about the price. A fixed price would be {Festpreis}, and free things are {zu verschenken}.
+=== de
+titel: Gebraucht kaufen: So sprichst du mit dem Verkäufer
+seo: Gebraucht kaufen auf Deutsch: Anzeige und Gespräch
+meta: Was bedeutet VB in einer Anzeige? Was schreibst du dem Verkäufer? Einfache Sätze für den Kauf von gebrauchten Sachen, mit Dialog und Tipps.
+alt: Junge Leute sehen sich zusammen gebrauchte Kleidung an und lachen, vorne liegen gefaltete Kleider auf einem Tisch
+---
+„Schreibtisch, gut erhalten, 40 € VB, nur Abholung.“ Diese Anzeige ist kurz, aber sie sagt viel. Der Tisch ist noch gut, der Preis ist nicht fest, und du musst ihn selbst holen.
+
+## Wörter in der Anzeige
+
+| In der Anzeige | Bedeutung |
+| VB (Verhandlungsbasis) | Du kannst über den Preis sprechen. |
+| Festpreis | Der Preis bleibt so. |
+| nur Abholung | Du musst die Sache selbst holen. |
+| zu verschenken | Es kostet nichts. |
+| neuwertig | fast wie neu |
+
+## Die erste Nachricht
+Schreib kurz und freundlich:
+
+Hallo, ist der Schreibtisch noch zu haben? Ich könnte ihn morgen ab 17 Uhr abholen. Viele Grüße, Karim
+
+Frag nicht sofort nach dem letzten Preis. Das finden viele Verkäufer unhöflich.
+
+## Beim Verkäufer
+- Guten Tag, ich komme wegen des Schreibtischs.
+- Kommen Sie herein. Hier steht er.
+- Hat er Kratzer?
+- Ja, hier an der Seite. Sonst ist alles in Ordnung.
+- Können Sie am Preis noch etwas machen?
+- Sagen wir 35 Euro.
+- Einverstanden. Ich nehme ihn.
+
+Bei einem elektrischen Gerät fragst du: Kann ich das Gerät kurz testen?
+
+## Sicher bezahlen
+Die Verbraucherzentralen raten: Triff den Verkäufer persönlich und bezahl bar. Öffne keine Links zum Bezahlen von fremden Personen. Gib nie dein Passwort oder eine TAN weiter (Stand 2026).
+
+In privaten Anzeigen steht oft „keine Gewährleistung“. Das heißt: Bei einem Problem bekommst du meistens kein Geld zurück. Schau also alles gut an. Dieser Text ist keine Rechtsberatung.
+
+> Du bist nicht sicher? Sag einfach: Ich überlege es mir noch.
+
+Im Geschäft hast du mehr Rechte. Lies dazu den Text über [Umtausch und Reklamation](tag:03-31).
+
+quiz: In der Anzeige steht „60 € VB“. Was kannst du machen?
+- [x] höflich 50 Euro anbieten
+- [ ] nur genau 60 Euro bezahlen
+- [ ] die Sache kostenlos mitnehmen
+! VB heißt Verhandlungsbasis. Du kannst über den Preis sprechen. „Festpreis“ heißt: Der Preis bleibt gleich. Kostenlose Sachen sind „zu verschenken“.
+=== ar
+titel: شراء الأشياء المستعملة بالألمانية
+seo: شراء المستعمل في ألمانيا: كلمات الإعلانات والتفاوض
+meta: ماذا تعني VB في الإعلان؟ كيف تكتب رسالتك الأولى إلى البائع وتسأل عن العيوب وتفاوض على السعر بلباقة؟ جمل ألمانية وحوار ونصائح للدفع الآمن.
+alt: شبان وشابات يتفحصون ملابس مستعملة ويضحكون، وأمامهم ملابس مطوية على طاولة
+---
+{Schreibtisch, gut erhalten, 40 € VB, nur Abholung.} إعلان من سطر واحد يخبرك بكل شيء تقريبًا: مكتب بحالة جيدة، سعره أربعون يورو قابلة للتفاوض، وعليك أن تأخذه بنفسك.
+
+## لغة الإعلانات
+
+| في الإعلان | المعنى |
+| {VB (Verhandlungsbasis)} | السعر قابل للتفاوض |
+| {Festpreis} | السعر ثابت |
+| {nur Abholung} | الاستلام باليد، لا توصيل |
+| {zu verschenken} | مجانًا |
+| {neuwertig} | كالجديد تقريبًا |
+| {mit Gebrauchsspuren} | عليه آثار استعمال |
+
+## الرسالة الأولى
+تحية وسؤال وموعد مقترح، وهذا يكفي:
+
+{Hallo, ist der Schreibtisch noch zu haben? Ich könnte ihn morgen ab 17 Uhr abholen. Viele Grüße, Karim}
+
+المساومة مألوفة في أسواقنا منذ اللحظة الأولى. أما هنا فالأفضل أن تؤجلها حتى ترى الشيء أو تسأل عنه، لأن سؤال «آخر سعر؟» في أول رسالة يزعج كثيرًا من البائعين.
+
+## عند البائع
+- {Guten Tag, ich komme wegen des Schreibtischs.} مرحبًا، جئت من أجل المكتب.
+- {Hat er Kratzer?} هل فيه خدوش؟
+- {Ja, hier an der Seite. Sonst ist alles in Ordnung.} نعم، هنا على الجانب، وما عدا ذلك فهو سليم.
+- {Können Sie am Preis noch etwas machen?} هل يمكن أن تخفض السعر قليلًا؟
+- {Sagen wir 35 Euro.} لنقل 35 يورو.
+- {Einverstanden. Ich nehme ihn.} موافق، سآخذه.
+
+وللأجهزة الكهربائية أضف: {Kann ich das Gerät kurz testen?} هل يمكنني تجربة الجهاز؟ وإذا كانت الأرقام تُقال بسرعة فتدرّب على [الأسعار بالألمانية](tag:01-08).
+
+## قبل أن تدفع
+يحق للبائع الخاص أن يستبعد مسؤوليته عن العيوب، وتقرأ ذلك في الإعلان: {Privatverkauf, keine Gewährleistung}. لكن لا يجوز له أن يخفي عيبًا يعرفه. أما في متجر للأشياء المستعملة فحقوقك أوسع.
+
+وتنصح مراكز حماية المستهلك باللقاء المباشر والدفع نقدًا، وتضيف (حتى عام 2026):
+
+- لا تفتح روابط دفع أو رموز QR يرسلها إليك غريب.
+- لا تدفع ثمن مشترياتك بخيار «الأصدقاء والعائلة»، فهو بلا حماية للمشتري.
+- لا تعطِ أحدًا كلمة مرور أو رمز {TAN}.
+
+> إذا استعجلك أحد فقل: {Ich überlege es mir noch.} سأفكر في الأمر.
+
+هذه معلومات عامة وليست استشارة قانونية. ولمعرفة ما ينطبق على مشتريات المتاجر اقرأ عن [إرجاع البضائع](tag:03-31).
+
+quiz: كُتب في الإعلان {60 € VB}. ماذا يمكنك أن تفعل؟
+- [x] تعرض 50 يورو بلباقة
+- [ ] تدفع 60 يورو بالضبط ولا خيار آخر
+- [ ] تأخذ الشيء مجانًا
+! {VB} اختصار {Verhandlungsbasis}، أي إن البائع مستعد للتفاوض. السعر الثابت هو {Festpreis}، والمجاني {zu verschenken}.

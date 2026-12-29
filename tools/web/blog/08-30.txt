@@ -1,0 +1,152 @@
+tag: 08-30
+stufe: B1
+slug_de: elternabend-in-der-schule
+links: speaking, b1, listening
+siehe: 01-16, 05-13, 06-09
+vokabeln:
+- der Elternabend, -e | parents' evening (meeting for the whole class) | اجتماع مسائي لأولياء الأمور
+- die Einladung, -en | invitation | دعوة
+- der Elternvertreter, - / die Elternvertreterin, -nen | parent representative | ممثل أولياء الأمور، ممثلة أولياء الأمور
+- die Klassenfahrt, -en | class trip | رحلة مدرسية
+- wählen, wählt, hat gewählt | to vote, to elect | ينتخب
+- teilnehmen, nimmt teil, hat teilgenommen | to take part | يشارك، يحضر
+- die Klassenkasse, -n | class fund | صندوق الصف
+=== en
+titel: At the Elternabend: what happens and what to say
+seo: Elternabend in Germany: what to expect and to say
+meta: Your first Elternabend at a German school: how to read the invitation, what is on the agenda, how parents elect representatives, and useful phrases.
+alt: A teacher stands at the board in front of her pupils while a man with a toolbox walks past the open door
+---
+Grown-ups on children's chairs, a list going round, a teacher with a long agenda: that is a typical {Elternabend}. It is a meeting for all parents of a class, and the first one often takes place soon after the summer holidays. You do not have to speak. Listening and taking one good note is already enough.
+
+## The invitation
+It comes on paper or through a school app. A typical one says:
+
+{Liebe Eltern, hiermit lade ich Sie herzlich zum Elternabend der Klasse 3b ein. Er findet am Dienstag um 19 Uhr im Klassenraum statt. Bitte geben Sie den unteren Abschnitt bis Freitag zurück.}
+
+{Der Abschnitt} is the strip at the bottom. You cut it off, tick whether you are coming, and send it back with your child.
+
+If you cannot come, one sentence will do: {Leider kann ich am Dienstag nicht teilnehmen. Könnten Sie mir bitte die wichtigsten Informationen schicken?}
+
+## What is on the agenda
+
+| Word | What it is about |
+| {die Begrüßung} | welcome and introductions |
+| {der Stundenplan} | the timetable |
+| {die Klassenfahrt} | the class trip: date, place, cost |
+| {die Klassenkasse} | a small fund for shared costs |
+| {Verschiedenes} | anything else, at the end |
+
+## The election
+In many states the parents choose their representatives at the first meeting of the school year. Hamburg and Saxony, for example, require this within the first four weeks of school (as of 2026). The title differs: {Elternvertreter}, {Elternsprecher} or {Klassenpflegschaftsvorsitzende}. They pass on information and speak for the parents.
+
+You may be asked: {Wer möchte kandidieren?} You can say yes, or politely decline: {Ich helfe gern mit, aber kandidieren möchte ich nicht.}
+
+## Sentences for the evening
+- {Guten Abend, ich bin der Vater von Sami.}
+- {Könnten Sie das bitte noch einmal erklären?}
+- {Bis wann müssen wir das Geld überweisen?}
+- {Gibt es Unterstützung, wenn eine Familie die Fahrt nicht bezahlen kann?}
+
+The last question is perfectly normal. If you would rather not ask it in front of everyone, speak to the teacher afterwards.
+
+> Marks and problems of one child do not belong here. For that you need an appointment, and [this article](tag:05-13) shows how to ask for one.
+
+Before you go, read the invitation twice and look up five words. Ask another parent: {Gehen wir zusammen hin?} It is easier with somebody beside you. If the names of schools and years are new to you, read about [the German school system](tag:01-16) first.
+
+quiz: The invitation says: {Bitte geben Sie den unteren Abschnitt bis Freitag zurück.} What should you do?
+- [ ] Come to the school on Friday evening.
+- [x] Fill in the strip at the bottom and return it by Friday at the latest.
+- [ ] Keep the letter until Friday and then throw it away.
+! {Bis Freitag} means Friday is the last possible day. {Zurückgeben} means to give back.
+=== de
+titel: Der Elternabend: So bist du gut vorbereitet
+seo: Elternabend: Einladung, Ablauf und wichtige Sätze
+meta: Dein erster Elternabend in Deutschland: die Einladung verstehen, die Themen kennen, bei der Wahl mitreden und die passenden Sätze sagen.
+alt: Eine Lehrerin steht vor der Klasse an der Tafel, draußen geht ein Mann mit Werkzeugkasten vorbei
+---
+Beim Elternabend treffen sich die Eltern einer Klasse mit der Lehrkraft. Der erste findet oft kurz nach den Sommerferien statt. Du musst dort nichts sagen. Zuhören und das Wichtigste notieren reicht völlig.
+
+## Die Einladung
+So kann sie aussehen:
+
+„Liebe Eltern, hiermit lade ich Sie herzlich zum Elternabend der Klasse 3b ein. Er findet am Dienstag um 19 Uhr im Klassenraum statt. Bitte geben Sie den unteren Abschnitt bis Freitag zurück.“
+
+Der Abschnitt ist der untere Teil des Briefes. Du schneidest ihn ab, kreuzt an, ob du kommst, und gibst ihn deinem Kind mit.
+
+Du hast keine Zeit? Dann schreib: „Leider kann ich am Dienstag nicht teilnehmen. Könnten Sie mir bitte die wichtigsten Informationen schicken?“
+
+## Die Themen
+
+| Wort | Darum geht es |
+| der Stundenplan | Wann hat die Klasse welches Fach? |
+| die Klassenfahrt | Wohin fährt die Klasse, und was kostet das? |
+| die Klassenkasse | Alle zahlen etwas für gemeinsame Ausgaben. |
+| Verschiedenes | Am Ende kommen andere Fragen. |
+
+## Die Wahl
+In vielen Bundesländern wählen die Eltern am ersten Elternabend ihre Vertreterinnen und Vertreter. In Hamburg und Sachsen muss das zum Beispiel in den ersten vier Schulwochen passieren (Stand 2026). Vielleicht hörst du die Frage: „Wer möchte kandidieren?“ Du kannst freundlich ablehnen: „Ich helfe gern mit, aber kandidieren möchte ich nicht.“
+
+## Sätze für den Abend
+- Guten Abend, ich bin die Mutter von Sami.
+- Könnten Sie das bitte noch einmal erklären?
+- Bis wann müssen wir das Geld überweisen?
+- Gibt es Unterstützung, wenn eine Familie die Fahrt nicht bezahlen kann?
+
+> Über die Noten eines einzelnen Kindes spricht man hier nicht. Dafür brauchst du [einen eigenen Termin](tag:05-13).
+
+Welche Schularten es gibt, liest du im Text über das [Schulsystem](tag:01-16).
+
+quiz: In der Einladung steht: „Bitte geben Sie den unteren Abschnitt bis Freitag zurück.“ Was sollst du tun?
+- [ ] am Freitagabend in die Schule kommen
+- [x] den unteren Teil ausfüllen und spätestens am Freitag zurückgeben
+- [ ] den Brief bis Freitag behalten und dann wegwerfen
+! „Bis Freitag“ heißt: Freitag ist der letzte mögliche Tag.
+=== ar
+titel: Elternabend: اجتماع أولياء الأمور في المدرسة الألمانية
+seo: اجتماع أولياء الأمور في ألمانيا Elternabend: دليل وجمل
+meta: أول Elternabend لك في مدرسة ألمانية: كيف تفهم الدعوة وجدول الأعمال، وكيف يُنتخب ممثلو الأهالي، وأي جمل تساعدك على السؤال والاعتذار.
+alt: معلمة تقف عند السبورة أمام تلاميذها بينما يمر رجل يحمل صندوق أدوات أمام الباب المفتوح
+---
+{Der Elternabend} اجتماع مسائي يجمع أهالي الصف كلهم بالمعلمة أو المعلم، وكثيرًا ما يُعقد الأول بعد العطلة الصيفية بقليل. لست ملزمًا بالكلام. يكفي في المرة الأولى أن تستمع وتدوّن المواعيد المهمة.
+
+## كيف تقرأ الدعوة؟
+تصل الدعوة على ورقة أو عبر تطبيق المدرسة، وقد تكون هكذا:
+
+{Liebe Eltern, hiermit lade ich Sie herzlich zum Elternabend der Klasse 3b ein. Er findet am Dienstag um 19 Uhr im Klassenraum statt. Bitte geben Sie den unteren Abschnitt bis Freitag zurück.}
+
+أي: ندعوكم إلى اجتماع الصف 3b يوم الثلاثاء في السابعة مساءً، ونرجو إعادة الجزء السفلي في موعد أقصاه الجمعة. و{der Abschnitt} هو هذا الجزء: تقصه وتضع علامة على الحضور أو الغياب وترسله مع طفلك.
+
+وإن لم تستطع الحضور فاكتب: {Leider kann ich am Dienstag nicht teilnehmen. Könnten Sie mir bitte die wichtigsten Informationen schicken?}
+
+## جدول الأعمال
+
+| الكلمة | الموضوع |
+| {die Begrüßung} | الترحيب والتعارف |
+| {der Stundenplan} | جدول الحصص |
+| {die Klassenfahrt} | رحلة الصف: الموعد والمكان والتكلفة |
+| {die Klassenkasse} | صندوق صغير للمصاريف المشتركة |
+| {Verschiedenes} | أمور متفرقة في النهاية |
+
+## انتخاب ممثلي الأهالي
+في ولايات كثيرة ينتخب الأهالي ممثليهم في أول اجتماع من العام الدراسي. ففي هامبورغ وساكسونيا مثلًا يجب أن يتم ذلك في الأسابيع الأربعة الأولى من الدراسة (حتى عام 2026). ويختلف الاسم من ولاية إلى أخرى، مثل {Elternvertreter} و{Elternsprecher}. ومهمتهم نقل المعلومات والتحدث باسم الأهالي.
+
+قد تسمع: {Wer möchte kandidieren?} من يريد الترشح؟ يمكنك أن تترشح ولو لم تكن لغتك كاملة، ويمكنك أن تعتذر بلطف: {Ich helfe gern mit, aber kandidieren möchte ich nicht.} يسعدني أن أساعد، لكنني لا أريد الترشح.
+
+## جمل تفيدك في الاجتماع
+- {Guten Abend, ich bin die Mutter von Sami.} مساء الخير، أنا والدة سامي.
+- {Könnten Sie das bitte noch einmal erklären?} هل يمكنكم شرح ذلك مرة أخرى؟
+- {Bis wann müssen wir das Geld überweisen?} ما آخر موعد لتحويل المبلغ؟
+- {Gibt es Unterstützung, wenn eine Familie die Fahrt nicht bezahlen kann?} هل توجد مساعدة إذا لم تستطع أسرة دفع تكلفة الرحلة؟
+
+السؤال الأخير عادي تمامًا. وإن كنت لا تحب طرحه أمام الجميع فتحدث مع المعلمة بعد الاجتماع.
+
+> لا تُناقَش هنا درجات طفل بعينه. لذلك اطلب موعدًا خاصًا كما يشرح مقال [الحديث مع المعلمين](tag:05-13).
+
+وإن كانت أنواع المدارس جديدة عليك فابدأ بمقال [النظام المدرسي في ألمانيا](tag:01-16).
+
+quiz: كُتب في الدعوة: {Bitte geben Sie den unteren Abschnitt bis Freitag zurück.} ما المطلوب منك؟
+- [ ] أن تحضر إلى المدرسة مساء الجمعة.
+- [x] أن تملأ الجزء السفلي وتعيده يوم الجمعة على الأكثر.
+- [ ] أن تحتفظ بالرسالة حتى الجمعة ثم ترميها.
+! {bis Freitag} تعني أن الجمعة آخر موعد، و{zurückgeben} تعني يعيد.

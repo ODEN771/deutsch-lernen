@@ -1,0 +1,167 @@
+tag: 10-18
+stufe: A2
+slug_de: ein-bild-auf-deutsch-beschreiben
+links: speaking, a2, oesd
+siehe: 05-18, 10-23, 05-24
+vokabeln:
+- das Bild, -er | picture | صورة
+- beschreiben, beschreibt, hat beschrieben | to describe | يصف
+- im Vordergrund | in the foreground | في مقدمة الصورة
+- im Hintergrund | in the background | في خلفية الصورة
+- oben / unten | at the top / at the bottom | في الأعلى / في الأسفل
+- wahrscheinlich | probably | على الأرجح
+- aussehen, sieht aus, hat ausgesehen | to look (like) | يبدو
+- der Berg, -e | mountain | جبل
+=== en
+titel: How to describe a picture in German
+seo: Describe a picture in German: phrases and steps
+meta: Four simple steps for describing a picture in German: topic, places, actions and guesses, with phrases for each step and a complete example at A2.
+alt: A woman points to a board with four pictures while a man and a woman listen to her
+---
+Silence is the usual problem, not grammar. A picture lies on the table, there are twenty things in it, and you do not know which one to say first. A fixed route through the picture solves this.
+
+## Step 1: one sentence for everything
+Begin with the whole, not with the red bag in the corner.
+
+- {Auf dem Bild sieht man drei Freunde in einem Park.}
+- {Das Foto zeigt eine Familie beim Essen.}
+
+{Man sieht} takes the accusative: {Man sieht einen Berg.} So does {es gibt}: {Es gibt einen See.}
+
+## Step 2: where is what?
+Now move through the picture in one direction.
+
+| German | Where |
+| {oben links, oben rechts} | top left, top right |
+| {unten links, unten rechts} | bottom left, bottom right |
+| {in der Mitte} | in the middle |
+| {im Vordergrund, im Hintergrund} | in the foreground, in the background |
+
+If you begin with the place, the verb comes second: {Oben links sieht man Berge. Im Hintergrund steht ein Haus.} Use {stehen, liegen, sitzen} and {hängen} instead of saying {ist} every time.
+
+## Step 3: what are they doing?
+Use the present tense. German has no special form for "is reading", so {Die Frau liest} is enough. {Gerade} makes it clearer: {Die Frau liest gerade ein Buch.}
+
+Add one or two details about people or things: {Sie trägt einen gelben Pullover.}
+
+## Step 4: guess politely
+You do not know the people, so say that you are guessing:
+
+- {Vielleicht sind sie Kollegen.}
+- {Wahrscheinlich ist es Herbst.}
+- {Der Mann sieht müde aus.}
+- {Ich glaube, sie warten auf den Zug.}
+
+This step gives you a lot to say, because a guess can always have a reason: {Ich glaube, es ist kalt, denn alle tragen Mützen.}
+
+**A complete example.** Imagine a board with four small pictures. A description could sound like this:
+
+{Auf der Tafel sieht man vier Bilder. Oben links sind Berge. Rechts daneben steht eine Burg. Unten links liegt eine Brezel auf einem Teller. Unten rechts gibt es einen See mit einem Boot. Vielleicht geht es um eine Reise nach Süddeutschland. Ich möchte gern die Burg besuchen.}
+
+The last sentence is personal. It is a good way to finish.
+
+> A word is missing? Describe the thing: {Das ist etwas zum Essen. Es ist braun und schmeckt salzig.}
+
+Some exams ask you to describe a picture. In the speaking part of ÖSD A1, for instance, there is a photo. The four steps also work without an exam: take a photo from your phone, talk for one minute and record yourself. For more precise adjectives, practise [the endings after der, die, das](tag:10-23).
+
+quiz: Which sentence is correct?
+- [ ] {Im Hintergrund man sieht einen Berg.}
+- [x] {Im Hintergrund sieht man einen Berg.}
+- [ ] {Im Hintergrund sieht man ein Berg.}
+! The verb stands in second place, directly after {im Hintergrund}. {Der Berg} is masculine, so the accusative is {einen Berg}.
+=== de
+titel: Ein Bild beschreiben: vier einfache Schritte
+seo: Ein Bild beschreiben auf Deutsch: Sätze für A2
+meta: Was sagst du zuerst, wenn du ein Bild siehst? Vier Schritte, wichtige Wörter wie oben links und im Hintergrund und ein ganzes Beispiel für A2.
+alt: Eine Frau zeigt auf eine Tafel mit vier Bildern, ein Mann und eine Frau hören ihr zu
+---
+Du siehst ein Bild, und viele Dinge sind darauf. Was sagst du zuerst? Mit vier Schritten ist es einfach.
+
+## 1. Sag, was das Bild zeigt
+- Auf dem Bild sieht man drei Freunde in einem Park.
+- Das Foto zeigt eine Familie beim Essen.
+
+Nach „man sieht“ und „es gibt“ steht der Akkusativ: Man sieht einen Berg. Es gibt einen See.
+
+## 2. Sag, wo etwas ist
+
+| Wo? | Beispiel |
+| oben links, oben rechts | Oben links sieht man Berge. |
+| unten links, unten rechts | Unten rechts ist ein See. |
+| in der Mitte | In der Mitte steht ein Tisch. |
+| im Vordergrund | Im Vordergrund sitzt ein Kind. |
+| im Hintergrund | Im Hintergrund steht ein Haus. |
+
+In diesen Sätzen steht das Verb immer auf Position 2.
+
+## 3. Sag, was die Leute machen
+Benutze das Präsens: Die Frau liest gerade ein Buch. Sag auch etwas über die Kleidung: Sie trägt einen gelben Pullover.
+
+## 4. Sag, was du denkst
+Du kennst die Leute nicht. Diese Wörter helfen dir:
+
+- Vielleicht sind sie Kollegen.
+- Wahrscheinlich ist es Herbst.
+- Der Mann sieht müde aus.
+- Ich glaube, es ist kalt, denn alle tragen Mützen.
+
+**Ein ganzes Beispiel:** Auf der Tafel sieht man vier Bilder. Oben links sind Berge. Rechts daneben steht eine Burg. Unten links liegt eine Brezel auf einem Teller. Unten rechts gibt es einen See mit einem Boot. Vielleicht geht es um eine Reise. Ich möchte gern die Burg besuchen.
+
+> Dir fehlt ein Wort? Beschreib das Ding: Das ist etwas zum Essen. Es ist braun und schmeckt salzig.
+
+Übe mit einem Foto auf deinem Handy. Sprich eine Minute und nimm dich auf. Du möchtest mehr Adjektive benutzen? Dann lies den Text über die [Endungen nach der, die, das](tag:10-23).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Im Hintergrund man sieht einen Berg.
+- [x] Im Hintergrund sieht man einen Berg.
+- [ ] Im Hintergrund sieht man ein Berg.
+! Das Verb steht auf Position 2. „Der Berg“ ist maskulin, deshalb heißt der Akkusativ „einen Berg“.
+=== ar
+titel: كيف تصف صورة بالألمانية؟ أربع خطوات سهلة
+seo: وصف صورة بالألمانية: جمل جاهزة لمستوى A2
+meta: لا تعرف بأي كلمة تبدأ حين توضع صورة أمامك؟ أربع خطوات لوصف الصور بالألمانية، مع عبارات المكان والتخمين ومثال كامل لمستوى A2.
+alt: امرأة تشير إلى لوح عليه أربع صور ورجل وامرأة يستمعان إليها
+---
+الصمت هو المشكلة عادة وليس القواعد. في الصورة عشرون شيئًا، ولا تدري أيها تذكر أولًا. الحل أن تسلك الطريق نفسه كل مرة: الموضوع، ثم المكان، ثم الحركة، ثم التخمين.
+
+## 1. جملة واحدة عن الصورة كلها
+- {Auf dem Bild sieht man drei Freunde in einem Park.} في الصورة ثلاثة أصدقاء في حديقة.
+- {Das Foto zeigt eine Familie beim Essen.} تُظهر الصورة عائلة تتناول الطعام.
+
+كلمة {man} تقابل صيغة «يُرى» أو «يرى المرء». وبعد {man sieht} و{es gibt} يأتي {Akkusativ}: {Es gibt einen See.}
+
+## 2. أين يقع كل شيء؟
+
+| بالألمانية | المكان |
+| {oben links, oben rechts} | أعلى اليسار، أعلى اليمين |
+| {unten links, unten rechts} | أسفل اليسار، أسفل اليمين |
+| {in der Mitte} | في الوسط |
+| {im Vordergrund} | في المقدمة |
+| {im Hintergrund} | في الخلفية |
+
+إذا بدأت بالمكان جاء الفعل بعده مباشرة: {Im Hintergrund steht ein Haus.} ونوّع الأفعال: {stehen} للواقف، و{liegen} للموضوع أفقيًا، و{hängen} للمعلّق، بدلًا من تكرار {ist}. وهذه الأفعال لا تُحذف كما نحذف نحن فعل الكون في «في الخلفية بيت».
+
+## 3. ماذا يفعل الناس؟
+يكفي المضارع: {Die Frau liest gerade ein Buch.} تقرأ المرأة كتابًا الآن. ثم أضف تفصيلًا صغيرًا: {Sie trägt einen gelben Pullover.} ترتدي كنزة صفراء.
+
+## 4. خمّن بلطف
+أنت لا تعرف أصحاب الصورة، فقل إنك تخمّن:
+
+- {Vielleicht sind sie Kollegen.} ربما هم زملاء.
+- {Wahrscheinlich ist es Herbst.} الفصل خريف على الأرجح.
+- {Der Mann sieht müde aus.} يبدو الرجل متعبًا.
+- {Ich glaube, es ist kalt, denn alle tragen Mützen.} أظن أن الجو بارد، فالجميع يرتدون قبعات.
+
+**مثال كامل عن لوح عليه أربع صور:** {Auf der Tafel sieht man vier Bilder. Oben links sind Berge. Rechts daneben steht eine Burg. Unten links liegt eine Brezel auf einem Teller. Unten rechts gibt es einen See mit einem Boot. Vielleicht geht es um eine Reise. Ich möchte gern die Burg besuchen.}
+
+الجملة الأخيرة شخصية، وهي خاتمة جيدة لأي وصف.
+
+> نسيت كلمة؟ صف الشيء نفسه: {Das ist etwas zum Essen. Es ist braun und schmeckt salzig.} شيء يؤكل، لونه بني وطعمه مالح.
+
+بعض الامتحانات تطلب وصف صورة، ففي الجزء الشفوي من ÖSD A1 مثلًا صورة فوتوغرافية. تدرّب بصورة من هاتفك: تكلّم دقيقة وسجّل صوتك. وإن أردت صفات أدق فراجع [نهايات الصفات بعد der وdie وdas](tag:10-23).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Im Hintergrund man sieht einen Berg.}
+- [x] {Im Hintergrund sieht man einen Berg.}
+- [ ] {Im Hintergrund sieht man ein Berg.}
+! يأتي الفعل في الموقع الثاني بعد {im Hintergrund} مباشرة. و{der Berg} مذكر، فيصبح في {Akkusativ}: {einen Berg}.

@@ -1,0 +1,122 @@
+tag: 07-05
+stufe: B1
+slug_de: dresden-und-leipzig
+links: b1, reading, vocabulary
+siehe: 03-21, 01-04, 05-15
+vokabeln:
+- die Hauptstadt, ¨-e | capital city | عاصمة
+- der Luftangriff, -e | air raid | غارة جوية
+- der Wiederaufbau (Singular) | reconstruction | إعادة الإعمار
+- die Trümmer (Plural) | rubble, ruins | أنقاض
+- die Friedliche Revolution (Singular) | the Peaceful Revolution of 1989 | الثورة السلمية عام 1989
+- die Spende, -n | donation | تبرع
+- demonstrieren, demonstriert, hat demonstriert | to demonstrate, to protest | يتظاهر
+- weihen, weiht, hat geweiht | to consecrate | يكرّس (كنيسة)
+=== en
+titel: Dresden and Leipzig: two cities in Saxony
+seo: Dresden and Leipzig: two Saxon cities compared
+meta: Dresden with the rebuilt Frauenkirche, Leipzig with Bach and the demonstration of 9 October 1989: what links two Saxon cities and what sets them apart.
+alt: A woman writes a postcard in a cafe by the Elbe while two friends look on, with the Dresden Frauenkirche behind them
+---
+In 1839 a railway line joined Dresden and Leipzig, about 120 kilometres long. It is regarded as the first long-distance railway in Germany. The two cities have been easy to visit together ever since, and easy to compare.
+
+## Which is which?
+Dresden is the capital of Saxony and lies on the Elbe. Kings and electors ruled from here, and their buildings still shape the old town: the {Zwinger}, the castle and the opera house stand close together.
+
+Leipzig is the largest city in the state, with more than 600,000 inhabitants (as of 2026). It grew through trade, and its fair has been known for centuries. Covered passages between the streets remind visitors of the merchants.
+
+## Dresden: a church and its stones
+The {Frauenkirche} was built between 1726 and 1743. Between 13 and 15 February 1945, near the end of the war that Germany had begun, British and American aircraft bombed Dresden. A commission of historians, set up by the city, concluded in 2010 that up to 25,000 people were killed. The church burned out and collapsed on 15 February.
+
+For decades the ruin stayed where it was, as a memorial. The first stone of the new building was laid in 1994, helped by donations from many countries. On 30 October 2005 the church was consecrated. Look at the walls: the dark stones are old, the light ones are new.
+
+## Leipzig: music and courage
+{Johann Sebastian Bach} worked here from 1723 until his death in 1750, and his grave is in the {Thomaskirche}. [His life and music](tag:03-21) have their own article.
+
+The {Nikolaikirche} stands for another story. People had met there for peace prayers since the 1980s, when Leipzig belonged to the GDR. On 9 October 1989 about 70,000 people walked through the city and chanted {Wir sind das Volk!} (We are the people!) Armed forces were ready, but they did not step in. The evening became a turning point of {die Friedliche Revolution}. One month later the Berlin Wall opened.
+
+## Words for telling history
+Accounts of the past use the Präteritum and often the passive:
+
+- {Die Kirche **wurde** 1945 **zerstört**.} was destroyed
+- {Sie **wurde** wieder **aufgebaut**.} was rebuilt
+- {Viele Menschen **gingen** auf die Straße.} took to the streets
+
+> {Auf die Straße gehen} can simply mean to step onto the road. In texts about politics it means to demonstrate.
+
+If you are collecting cities, our [Munich guide](tag:05-15) takes you south.
+
+quiz: {1989 gingen in Leipzig viele Menschen auf die Straße.} What does the sentence say?
+- [ ] Many people moved out of Leipzig.
+- [x] Many people demonstrated.
+- [ ] Many people built a new street.
+! {Auf die Straße gehen} is a fixed expression here: to protest in public. Moving out would be {wegziehen}.
+=== de
+titel: Dresden und Leipzig: zwei Städte in Sachsen
+seo: Dresden und Leipzig: Geschichte zweier Städte
+meta: Die Frauenkirche in Dresden, Bach und der 9. Oktober 1989 in Leipzig: ein Text auf B1 über zwei sächsische Städte, mit wichtigen Wörtern.
+alt: Eine Frau schreibt im Café an der Elbe eine Postkarte, zwei Freunde sehen zu, hinter ihnen steht die Dresdner Frauenkirche
+---
+Seit 1839 verbindet eine Eisenbahn Dresden und Leipzig. Die Strecke war rund 120 Kilometer lang und gilt als die erste Fernbahn in Deutschland. Beide Städte liegen in Sachsen, aber jede hat ihren eigenen Charakter.
+
+## Zwei Städte, zwei Rollen
+Dresden ist die Hauptstadt von Sachsen und liegt an der Elbe. Hier regierten Kurfürsten und Könige. An sie erinnern der Zwinger und das Schloss.
+
+Leipzig ist die größte Stadt in Sachsen und hat mehr als 600 000 Einwohner (Stand 2026). Die Stadt ist durch den Handel gewachsen. Im Zentrum gibt es viele Passagen, die an die Kaufleute erinnern.
+
+## Die Frauenkirche in Dresden
+Die Kirche wurde zwischen 1726 und 1743 gebaut. Vom 13. bis zum 15. Februar 1945, kurz vor dem Ende des Krieges, den Deutschland begonnen hatte, bombardierten britische und amerikanische Flugzeuge die Stadt. Nach den Ergebnissen einer Historikerkommission starben bis zu 25 000 Menschen. Die Kirche brannte aus und stürzte am 15. Februar ein.
+
+Jahrzehntelang blieben die Trümmer als Mahnmal liegen. 1994 begann der Bau der neuen Kirche, auch mit Spenden aus vielen Ländern. Am 30. Oktober 2005 wurde sie geweiht. Die dunklen Steine in den Mauern sind alt, die hellen sind neu.
+
+## Leipzig: Musik und Mut
+Johann Sebastian Bach arbeitete von 1723 bis zu seinem Tod 1750 in Leipzig. Mehr über ihn liest du im Text über [Bach](tag:03-21).
+
+In der Nikolaikirche trafen sich in den 1980er-Jahren Menschen zu Friedensgebeten. Leipzig gehörte damals zur DDR. Am 9. Oktober 1989 gingen etwa 70 000 Menschen auf die Straße und riefen: „Wir sind das Volk!“ Bewaffnete Kräfte standen bereit, aber sie griffen nicht ein. Dieser Abend war ein Wendepunkt der Friedlichen Revolution. Einen Monat später öffnete sich die Berliner Mauer.
+
+> „Auf die Straße gehen“ bedeutet in politischen Texten: demonstrieren.
+
+Du möchtest noch eine Stadt kennenlernen? Dann lies den Text über [München](tag:05-15).
+
+quiz: „1989 gingen in Leipzig viele Menschen auf die Straße.“ Was bedeutet das?
+- [ ] Viele Menschen zogen aus Leipzig weg.
+- [x] Viele Menschen demonstrierten.
+- [ ] Viele Menschen bauten eine neue Straße.
+! „Auf die Straße gehen“ ist hier ein fester Ausdruck. Er bedeutet: öffentlich protestieren.
+=== ar
+titel: دريسدن ولايبزيغ: مدينتان في ولاية ساكسونيا
+seo: دريسدن ولايبزيغ: تاريخ مدينتين في ساكسونيا
+meta: كنيسة Frauenkirche التي أعيد بناؤها في دريسدن، وباخ ومظاهرة 9 أكتوبر 1989 في لايبزيغ: تعرّف على مدينتين ألمانيتين وعلى كلمات التاريخ.
+alt: امرأة تكتب بطاقة بريدية في مقهى على نهر الإلبه وصديقاها ينظران، وخلفهم كنيسة Frauenkirche في دريسدن
+---
+في عام 1839 ربط خط حديدي طوله نحو 120 كيلومترًا بين دريسدن ولايبزيغ، ويُعدّ أول خط للمسافات البعيدة في ألمانيا. المدينتان في ولاية واحدة هي ساكسونيا ({Sachsen})، ولكل منهما قصة مختلفة.
+
+## العاصمة والمدينة الكبرى
+دريسدن عاصمة الولاية، وتقع على نهر الإلبه ({die Elbe}). حكم منها أمراء وملوك، وما زالت مبانيهم تميّز المدينة القديمة، مثل {der Zwinger} والقصر ودار الأوبرا.
+
+أما لايبزيغ فأكبر مدن ساكسونيا، ويسكنها أكثر من 600 ألف نسمة (حتى عام 2026). كبرت بالتجارة ومعارضها المعروفة منذ قرون، وتذكّرك ممراتها المسقوفة بأسواق التجار.
+
+## دريسدن: كنيسة وحجارتها
+بُنيت {die Frauenkirche} بين عامي 1726 و1743. وبين 13 و15 فبراير 1945، قبيل نهاية الحرب التي بدأتها ألمانيا، قصفت طائرات بريطانية وأمريكية المدينة. وخلصت لجنة من المؤرخين كلفتها المدينة إلى أن عدد القتلى بلغ ما يصل إلى 25 ألفًا. احترقت الكنيسة وانهارت يوم 15 فبراير.
+
+بقيت الأنقاض عقودًا شاهدًا على الحرب. وفي عام 1994 وُضع أول حجر في البناء الجديد، بمساعدة تبرعات من بلدان كثيرة، ثم كُرّست الكنيسة في 30 أكتوبر 2005. انظر إلى الجدران: الحجارة الداكنة قديمة، والفاتحة جديدة.
+
+## لايبزيغ: موسيقى وشجاعة
+عمل {Johann Sebastian Bach} هنا من عام 1723 حتى وفاته عام 1750، وقبره في كنيسة {Thomaskirche}. ولحياته [مقال مستقل](tag:03-21).
+
+وفي كنيسة {Nikolaikirche} كان الناس يجتمعون منذ الثمانينيات للصلاة من أجل السلام، وكانت المدينة يومئذ في ألمانيا الشرقية. وفي 9 أكتوبر 1989 سار نحو 70 ألف إنسان في الشوارع وهتفوا: {Wir sind das Volk!} نحن الشعب! كانت قوات مسلحة على أهبة الاستعداد، لكنها لم تتدخل. وصار ذلك المساء نقطة تحول في {die Friedliche Revolution}، أي الثورة السلمية، وبعد شهر فُتح جدار برلين.
+
+## كلمات لرواية التاريخ
+- {Die Kirche wurde 1945 zerstört.} دُمّرت الكنيسة عام 1945.
+- {Sie wurde wieder aufgebaut.} أُعيد بناؤها.
+- {Viele Menschen gingen auf die Straße.} خرج كثيرون إلى الشارع.
+
+> العبارة الأخيرة تشبه العربية تمامًا: «النزول إلى الشارع» يعني التظاهر.
+
+وإذا أردت مدينة أخرى فاقرأ [دليل ميونيخ](tag:05-15).
+
+quiz: {1989 gingen in Leipzig viele Menschen auf die Straße.} ماذا تعني الجملة؟
+- [ ] انتقل كثيرون من لايبزيغ إلى مدن أخرى.
+- [x] تظاهر كثيرون.
+- [ ] بنى كثيرون شارعًا جديدًا.
+! {Auf die Straße gehen} تعبير ثابت معناه هنا الاحتجاج العلني. أما الانتقال من المدينة فهو {wegziehen}.

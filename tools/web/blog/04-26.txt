@@ -1,0 +1,161 @@
+tag: 04-26
+stufe: A2
+slug_de: zugticket-kaufen-auf-deutsch
+links: a2, speaking, listening
+siehe: 01-10, 04-17, 05-27
+vokabeln:
+- die Hinfahrt, -en | outward journey | رحلة الذهاب
+- die Rückfahrt, -en | return journey | رحلة العودة
+- die Verbindung, -en | connection | وصلة، خط الرحلة
+- der Sitzplatz, ¨-e | seat | مقعد
+- reservieren, reserviert, hat reserviert | to reserve | يحجز
+- die Verspätung, -en | delay | تأخير
+- stornieren, storniert, hat storniert | to cancel (a booking) | يلغي (حجزًا)
+- gültig | valid | ساري المفعول
+=== en
+titel: Buying a train ticket in German
+seo: Buy a train ticket in German: phrases and ticket types
+meta: A dialogue for the ticket office, the difference between Super Sparpreis, Sparpreis and Flexpreis, and what to say in German if your train is late.
+alt: An open suitcase on a bed, with a railway station outside the window
+---
+Your suitcase is almost packed, and the train to Dresden leaves tomorrow. Two questions decide which ticket you need: do you know exactly which train you will take, and could your plans still change?
+
+## At the ticket office
+The counter at larger stations is called {das Reisezentrum}. A conversation might sound like this:
+
+- {Guten Tag, ich möchte morgen nach Dresden fahren.}
+- {Einfache Fahrt oder hin und zurück?}
+- {Hin und zurück, bitte. Die Rückfahrt ist am Sonntag.}
+- {Um wie viel Uhr möchten Sie fahren?}
+- {Am Vormittag, so gegen zehn.}
+- {Es gibt eine Verbindung um 10:12 Uhr. Sie müssen einmal umsteigen.}
+- {Das passt. Was kostet das?}
+
+{Hin und zurück} means there and back. {Gegen zehn} is "around ten", while {um zehn} is ten sharp.
+
+## Cheap or flexible?
+For long-distance trains such as {ICE} and {IC}, Deutsche Bahn has three main kinds of ticket (as of December 2026):
+
+| Ticket | Your train | If you want to cancel |
+| {Super Sparpreis} | only the booked long-distance train | not possible |
+| {Sparpreis} | only the booked long-distance train | until the day before, 10 euros |
+| {Flexpreis} | any train on your route that day | free until the day before, then 30 euros |
+
+Being tied to one train is called {die Zugbindung}. All three can be cancelled free of charge within three hours of booking, as long as the day of travel has not begun. The {Deutschlandticket} does not cover these fast trains. You can read what it is good for in our guide to [local tickets and zones](tag:01-10).
+
+A seat is not included in second class. {Ich möchte einen Sitzplatz reservieren, am Fenster, bitte.} This costs 5.50 euros, and the seat is only kept for 15 minutes after departure.
+
+> Buy your ticket before you get on. Staff on long-distance trains no longer sell any. In the DB app you can often still book up to ten minutes after departure, but not if the next stop is ten minutes away or less.
+
+## If the train is late
+- {Der Zug hat 30 Minuten Verspätung.}
+- {Ich habe meinen Anschluss verpasst. Welchen Zug kann ich nehmen?}
+- {Gilt die Zugbindung noch?}
+
+If a delay of 20 minutes or more is expected at your destination in Germany, the {Zugbindung} no longer applies and you may take another train. If you arrive at least 60 minutes late, you can generally claim back 25 percent of the fare, and from 120 minutes 50 percent. There are exceptions, so check the current rules at bahn.de.
+
+Station announcements are fast and full of numbers. A little [listening practice](page:listening) before the trip pays off, and so does learning [on the train itself](tag:04-17).
+
+quiz: You have a {Sparpreis} ticket for the 10:12 ICE. You oversleep, and the train leaves on time. What is true?
+- [ ] {Das Ticket gilt für jeden Zug an diesem Tag.}
+- [x] {Das Ticket gilt für einen späteren ICE nicht mehr.}
+- [ ] {Man bekommt die Hälfte des Geldes zurück.}
+! A {Sparpreis} has a {Zugbindung}: it is only valid on the booked long-distance train. The train was on time, so there is no compensation.
+=== de
+titel: Ein Zugticket kaufen: Sätze für den Bahnhof
+seo: Zugticket kaufen auf Deutsch: Dialog und Wörter
+meta: Hin und zurück, Sparpreis oder Flexpreis? Ein einfacher Dialog für das Reisezentrum und wichtige Sätze, wenn dein Zug Verspätung hat.
+alt: Ein offener Koffer liegt auf einem Bett, vor dem Fenster sieht man einen Bahnhof
+---
+Der Koffer ist fast fertig. Morgen fährst du mit dem Zug nach Dresden. Aber welches Ticket brauchst du?
+
+## Im Reisezentrum
+- Guten Tag, ich möchte morgen nach Dresden fahren.
+- Einfache Fahrt oder hin und zurück?
+- Hin und zurück, bitte. Die Rückfahrt ist am Sonntag.
+- Um wie viel Uhr möchten Sie fahren?
+- Am Vormittag, so gegen zehn.
+- Es gibt eine Verbindung um 10:12 Uhr. Sie müssen einmal umsteigen.
+- Das passt. Was kostet das?
+
+„Gegen zehn“ heißt: ungefähr um zehn Uhr.
+
+## Welches Ticket passt?
+Für ICE und IC gibt es drei wichtige Tickets (Stand Dezember 2026):
+
+| Ticket | Welcher Zug? | Stornieren? |
+| Super Sparpreis | nur der gebuchte Zug | nein |
+| Sparpreis | nur der gebuchte Zug | bis einen Tag vorher, 10 Euro |
+| Flexpreis | jeder Zug auf der Strecke an diesem Tag | bis einen Tag vorher kostenlos, danach 30 Euro |
+
+Du darfst nur mit einem bestimmten Zug fahren? Das heißt Zugbindung. In den ersten drei Stunden nach dem Kauf kannst du alle drei Tickets kostenlos stornieren, aber nur vor dem Reisetag.
+
+In der 2. Klasse kostet ein reservierter Sitzplatz 5,50 Euro extra. Sag zum Beispiel: „Ich möchte einen Sitzplatz am Fenster reservieren.“
+
+> Kauf dein Ticket vor der Fahrt. Im ICE und im IC verkauft das Personal keine Tickets mehr.
+
+Das Deutschlandticket gilt im ICE und im IC nicht. Mehr darüber steht im Text über [Tickets und Zonen](tag:01-10).
+
+## Der Zug kommt zu spät
+- Der Zug hat 30 Minuten Verspätung.
+- Ich habe meinen Anschluss verpasst. Welchen Zug kann ich nehmen?
+- Gilt die Zugbindung noch?
+
+Kommst du wahrscheinlich 20 Minuten oder mehr zu spät an? Dann gilt die Zugbindung auf Reisen in Deutschland nicht mehr. Ab 60 Minuten Verspätung am Ziel bekommst du meistens 25 Prozent vom Preis zurück, ab 120 Minuten 50 Prozent. Die genauen Regeln stehen auf bahn.de.
+
+Im Zug hast du Zeit. Hier sind Ideen für das [Lernen unterwegs](tag:04-17).
+
+quiz: Du hast ein Sparpreis-Ticket für den ICE um 10:12 Uhr. Du schläfst zu lange, und der Zug fährt pünktlich ab. Was ist richtig?
+- [ ] Das Ticket gilt für jeden Zug an diesem Tag.
+- [x] Das Ticket gilt für einen späteren ICE nicht mehr.
+- [ ] Man bekommt die Hälfte des Geldes zurück.
+! Der Sparpreis hat eine Zugbindung. Das Ticket gilt nur für den gebuchten ICE. Der Zug war pünktlich, deshalb gibt es kein Geld zurück.
+=== ar
+titel: شراء تذكرة القطار بالألمانية: حوار وجمل مفيدة
+seo: شراء تذكرة قطار بالألمانية: جمل وأنواع التذاكر
+meta: حوار كامل عند شباك التذاكر، والفرق بين Super Sparpreis وSparpreis وFlexpreis، وما تقوله بالألمانية إذا تأخر قطارك أو فاتتك الوصلة.
+alt: حقيبة سفر مفتوحة على السرير ومحطة قطار خلف النافذة
+---
+قبل أن تشتري تذكرة لقطار سريع في ألمانيا، أجب عن سؤالين: هل تعرف بالضبط أي قطار ستركب؟ وهل يمكن أن تتغير خطتك؟ من الجوابين تعرف هل تناسبك التذكرة الرخيصة أم المرنة.
+
+## أمام شباك التذاكر
+في المحطات الكبيرة مكتب اسمه {das Reisezentrum}. وقد يجري الحديث هكذا:
+
+- {Guten Tag, ich möchte morgen nach Dresden fahren.} مرحبًا، أود السفر غدًا إلى دريسدن.
+- {Einfache Fahrt oder hin und zurück?} ذهاب فقط أم ذهاب وإياب؟
+- {Hin und zurück, bitte. Die Rückfahrt ist am Sonntag.} ذهاب وإياب من فضلك، والعودة يوم الأحد.
+- {Um wie viel Uhr möchten Sie fahren?} في أي ساعة؟
+- {Am Vormittag, so gegen zehn.} قبل الظهر، نحو العاشرة.
+- {Es gibt eine Verbindung um 10:12 Uhr. Sie müssen einmal umsteigen.} هناك رحلة في 10:12 مع تبديل واحد.
+- {Das passt. Was kostet das?} يناسبني. كم الثمن؟
+
+انتبه إلى الفرق: {um zehn} في العاشرة تمامًا، و{gegen zehn} في حدود العاشرة.
+
+## رخيصة أم مرنة؟
+للقطارات السريعة مثل {ICE} و{IC} ثلاثة أنواع رئيسية من التذاكر (حتى ديسمبر 2026):
+
+| التذكرة | القطار | الإلغاء |
+| {Super Sparpreis} | القطار السريع المحجوز فقط | غير ممكن |
+| {Sparpreis} | القطار السريع المحجوز فقط | حتى اليوم السابق مقابل 10 يورو |
+| {Flexpreis} | أي قطار على المسار في ذلك اليوم | مجاني حتى اليوم السابق، ثم 30 يورو |
+
+الارتباط بقطار معيّن اسمه {die Zugbindung}. ويمكنك إلغاء الأنواع الثلاثة مجانًا خلال ثلاث ساعات من الحجز، ما دام يوم السفر لم يبدأ. أما {Deutschlandticket} فلا تصلح لهذه القطارات، وقد شرحناها في مقال [التذاكر والمناطق](tag:01-10).
+
+المقعد في الدرجة الثانية غير مشمول بالسعر: {Ich möchte einen Sitzplatz reservieren, am Fenster, bitte.} يكلف الحجز 5,50 يورو، ويسقط بعد 15 دقيقة من انطلاق القطار.
+
+> اشترِ التذكرة قبل الصعود، فموظفو القطارات السريعة لم يعودوا يبيعون التذاكر.
+
+## إذا تأخر القطار
+- {Der Zug hat 30 Minuten Verspätung.} القطار متأخر 30 دقيقة.
+- {Ich habe meinen Anschluss verpasst. Welchen Zug kann ich nehmen?} فاتني القطار التالي. أي قطار يمكنني أن أركب؟
+- {Gilt die Zugbindung noch?} هل ما زلت مرتبطًا بالقطار المحجوز؟
+
+إذا كان من المتوقع أن تصل متأخرًا 20 دقيقة أو أكثر في رحلة داخل ألمانيا، سقط هذا الارتباط وجاز لك ركوب قطار آخر. وإذا وصلت متأخرًا 60 دقيقة على الأقل فلك عمومًا أن تطلب 25 في المئة من الثمن، و50 في المئة ابتداءً من 120 دقيقة. هناك استثناءات، فراجع القواعد الحالية على bahn.de.
+
+وإن كانت إعلانات المحطة أسرع من فهمك، فخصص لها بعض [تمارين الاستماع](page:listening).
+
+quiz: لديك تذكرة {Sparpreis} لقطار ICE في الساعة 10:12. استيقظت متأخرًا وانطلق القطار في موعده. ما الصحيح؟
+- [ ] {Das Ticket gilt für jeden Zug an diesem Tag.}
+- [x] {Das Ticket gilt für einen späteren ICE nicht mehr.}
+- [ ] {Man bekommt die Hälfte des Geldes zurück.}
+! تذكرة {Sparpreis} مرتبطة بالقطار السريع المحجوز وحده. والقطار لم يتأخر، فلا تعويض.

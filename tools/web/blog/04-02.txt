@@ -1,0 +1,148 @@
+tag: 04-02
+stufe: B1
+slug_de: osterfeiertage-karfreitag-ostermontag
+links: b1, vocabulary, reading
+siehe: 04-04, 04-03, 01-04
+vokabeln:
+- der Karfreitag, -e | Good Friday | الجمعة العظيمة
+- der Ostersonntag, -e | Easter Sunday | أحد الفصح
+- der Ostermontag, -e | Easter Monday | اثنين الفصح
+- der gesetzliche Feiertag, -e | public holiday | عطلة رسمية
+- das Bundesland, ¨-er | federal state | ولاية اتحادية
+- der Vollmond, -e | full moon | البدر
+- geschlossen | closed | مغلق
+- das verlängerte Wochenende, -n | long weekend | عطلة نهاية أسبوع طويلة
+=== en
+titel: Karfreitag to Ostermontag: the Easter public holidays
+seo: Easter public holidays in Germany: dates 2027 and 2028
+meta: Which Easter days are public holidays in Germany, why Easter Sunday is a special case and how the date is found. With dates for 2027 and 2028.
+alt: A woman with a bag waits on a platform beside a train at sunset
+---
+Two of the Easter days are public holidays in all 16 states: {Karfreitag} (Good Friday) and {Ostermontag} (Easter Monday). Together with the weekend they give many people four free days in a row. So trains fill up, supermarkets are crowded on Thursday and Saturday, and an empty fridge on Friday is a problem.
+
+## Day by day
+
+| Day | Public holiday? | Shops |
+| {Gründonnerstag} | no | open |
+| {Karfreitag} | yes, in every state | closed |
+| {Karsamstag} | no | open |
+| {Ostersonntag} | depends on the state | closed |
+| {Ostermontag} | yes, in every state | closed |
+
+Easter Sunday is the odd one. Only the holiday law of Brandenburg names it as a public holiday. The law in Hesse counts every Sunday as one. In the other states it is legally a normal Sunday (as of 2026). When you go shopping you will not notice the difference, but it can matter for people who work that day and want to know about extra pay.
+
+Pharmacies on duty, petrol stations and many shops in large railway stations stay open. Bakeries follow different rules in each state, so look at the notice on the door.
+
+## Why the date moves
+Easter Sunday is the first Sunday after the first full moon in spring. The churches fix the start of spring as 21 March and take the full moon from their own tables, not from the sky. The earliest possible date is 22 March, the latest is 25 April.
+
+- 2027: {Karfreitag} 26 March, {Ostersonntag} 28 March, {Ostermontag} 29 March
+- 2028: {Karfreitag} 14 April, {Ostersonntag} 16 April, {Ostermontag} 17 April
+
+Orthodox churches calculate differently and often celebrate on another Sunday.
+
+## A quiet Friday
+{Karfreitag} recalls the death of Jesus. {Kar-} comes from an old word for grief. The law protects it as a {stiller Feiertag}, a silent holiday: public dance events are not allowed, and other events are restricted. The hours vary a lot. In Berlin the ban on dancing ends on Friday evening, in Rhineland-Palatinate only on Sunday afternoon (as of 2026). A private walk, a café visit or dinner with friends is no problem.
+
+> Shop on Thursday morning if you can. On {Karsamstag}, the day between the holidays, the queues are often long.
+
+## Sentences for the long weekend
+- {Haben Sie am Karsamstag geöffnet?} Are you open on Easter Saturday?
+- {Ich bin über Ostern nicht da.} I'm away over Easter.
+- {Wir sind ab Dienstag wieder erreichbar.} We can be reached again from Tuesday.
+
+You will hear {an Ostern} in the south and {zu Ostern} more in the north and east. Both are correct. What people do on these days is described in [German Easter customs](tag:04-04), and the eggs, nests and hares are waiting among the [Easter words](tag:04-03).
+
+quiz: You live in Cologne. {An welchem Tag ist der Supermarkt normal geöffnet?}
+- [ ] {am Karfreitag}
+- [x] {am Karsamstag}
+- [ ] {am Ostermontag}
+! {Karfreitag} and {Ostermontag} are public holidays in all states. {Karsamstag} is an ordinary Saturday.
+=== de
+titel: Die Osterfeiertage: Wann ist was geschlossen?
+seo: Osterfeiertage 2027 und 2028: Karfreitag bis Ostermontag
+meta: Karfreitag und Ostermontag sind überall in Deutschland frei. Aber was gilt am Ostersonntag? Hier findest du Regeln, Termine und nützliche Sätze.
+alt: Eine Frau mit Tasche wartet bei Sonnenuntergang am Bahnsteig neben einem Zug
+---
+Der Kühlschrank ist leer, und es ist Karfreitag? Dann hast du ein Problem, denn die Supermärkte sind zu. An Ostern gibt es zwei Feiertage, die in allen 16 Bundesländern gelten: Karfreitag und Ostermontag.
+
+## Welche Tage sind frei?
+
+| Tag | Gesetzlicher Feiertag? | Geschäfte |
+| Gründonnerstag | nein | offen |
+| Karfreitag | ja, überall | geschlossen |
+| Karsamstag | nein | offen |
+| Ostersonntag | je nach Bundesland | geschlossen |
+| Ostermontag | ja, überall | geschlossen |
+
+Der Ostersonntag ist ein Sonderfall. Nur das Feiertagsgesetz von Brandenburg nennt ihn ausdrücklich als Feiertag. In Hessen gelten alle Sonntage als gesetzliche Feiertage. In den anderen Ländern ist er rechtlich ein normaler Sonntag (Stand 2026). Beim Einkaufen merkst du davon nichts. Wichtig kann es sein, wenn du an diesem Tag arbeitest.
+
+## Warum ist Ostern jedes Jahr an einem anderen Datum?
+Ostern ist am ersten Sonntag nach dem ersten Vollmond im Frühling. Die Kirchen rechnen dabei mit dem 21. März als Frühlingsanfang und mit eigenen Tabellen für den Vollmond. Der Ostersonntag liegt deshalb immer zwischen dem 22. März und dem 25. April.
+
+- 2027: Karfreitag am 26. März, Ostersonntag am 28. März, Ostermontag am 29. März
+- 2028: Karfreitag am 14. April, Ostersonntag am 16. April, Ostermontag am 17. April
+
+## Ein stiller Tag
+Am Karfreitag denken Christen an den Tod von Jesus. Er ist ein „stiller Feiertag“. Öffentliche Tanzveranstaltungen sind verboten, aber die Uhrzeiten sind je nach Bundesland verschieden. Spazieren gehen oder Freunde treffen darfst du natürlich.
+
+> Kauf am besten schon am Donnerstagmorgen ein. Am Karsamstag sind die Schlangen oft lang.
+
+## Nützliche Sätze
+- Haben Sie am Karsamstag geöffnet?
+- Ich bin über Ostern nicht da.
+- Wir sind ab Dienstag wieder erreichbar.
+
+Man sagt „an Ostern“ oder „zu Ostern“, das hängt von der Region ab. Was viele Familien an diesen Tagen machen, liest du im Text über [Osterbräuche](tag:04-04). Wörter wie Nest und Küken findest du beim [Osterwortschatz](tag:04-03).
+
+quiz: Du wohnst in Köln. An welchem Tag ist der Supermarkt normal geöffnet?
+- [ ] am Karfreitag
+- [x] am Karsamstag
+- [ ] am Ostermontag
+! Karfreitag und Ostermontag sind in allen Bundesländern Feiertage. Der Karsamstag ist ein normaler Samstag.
+=== ar
+titel: عطلة عيد الفصح في ألمانيا: من Karfreitag إلى Ostermontag
+seo: عطلة عيد الفصح في ألمانيا 2027 و2028: الأيام والمواعيد
+meta: أي أيام الفصح عطلة رسمية في ألمانيا؟ ولماذا يختلف أحد الفصح بين الولايات؟ وكيف يُحدَّد الموعد كل عام؟ مع تواريخ 2027 و2028 وجمل مفيدة.
+alt: امرأة معها حقيبة تنتظر على الرصيف بجانب قطار عند الغروب
+---
+إذا كنت جديدًا في ألمانيا فقد تفاجئك أيام عيد الفصح: المتاجر مغلقة يوم الجمعة، ثم مفتوحة يوم السبت، ثم مغلقة يومين متتاليين. والسبب أن يومين من هذه الأيام عطلة رسمية في الولايات الست عشرة كلها، وهما {Karfreitag} (الجمعة العظيمة) و{Ostermontag} (اثنين الفصح).
+
+## يومًا بعد يوم
+
+| اليوم | عطلة رسمية؟ | المتاجر |
+| {Gründonnerstag} الخميس | لا | مفتوحة |
+| {Karfreitag} الجمعة | نعم، في كل الولايات | مغلقة |
+| {Karsamstag} السبت | لا | مفتوحة |
+| {Ostersonntag} الأحد | بحسب الولاية | مغلقة |
+| {Ostermontag} الاثنين | نعم، في كل الولايات | مغلقة |
+
+أحد الفصح حالة خاصة. قانون العطل في براندنبورغ وحده يذكره بالاسم عطلةً رسمية، وقانون هِسن يعدّ كل أيام الأحد عطلًا رسمية. أما في بقية الولايات فهو قانونيًا يوم أحد عادي (حتى عام 2026). لن تلاحظ الفرق عند التسوق، لكنه قد يهم من يعمل في ذلك اليوم.
+
+وتبقى الصيدليات المناوبة ومحطات الوقود وكثير من متاجر محطات القطار الكبرى مفتوحة.
+
+## لماذا يتغير الموعد كل سنة؟
+تعرف من عيد الفطر وعيد الأضحى أن القمر قد يحدد موعد العيد، ولعيد الفصح صلة بالقمر أيضًا: فهو أول يوم أحد بعد أول بدر في الربيع. وتعتمد الكنائس يوم 21 مارس بدايةً ثابتة للربيع، وتحسب البدر من جداولها الخاصة. لذلك يقع أحد الفصح دائمًا بين 22 مارس و25 أبريل.
+
+- 2027: الجمعة 26 مارس، والأحد 28 مارس، والاثنين 29 مارس
+- 2028: الجمعة 14 أبريل، والأحد 16 أبريل، والاثنين 17 أبريل
+
+أما الكنائس الأرثوذكسية فتحسب الموعد بطريقة أخرى، وكثيرًا ما تحتفل في يوم أحد مختلف.
+
+## جمعة هادئة
+يستذكر المسيحيون في {Karfreitag} موت المسيح، ويعود المقطع {Kar-} إلى كلمة قديمة معناها الحزن. ويسمى هذا اليوم {ein stiller Feiertag}، أي عطلة هادئة: تُمنع فيه حفلات الرقص العامة، وتختلف ساعات المنع من ولاية إلى أخرى. أما نزهة خاصة أو لقاء مع الأصدقاء فلا مشكلة فيه.
+
+> تسوّق صباح الخميس إن استطعت، فطوابير يوم السبت بين العطلتين طويلة في الغالب.
+
+## جمل لهذه الأيام
+- {Haben Sie am Karsamstag geöffnet?} هل تفتحون يوم السبت قبل الفصح؟
+- {Ich bin über Ostern nicht da.} لن أكون هنا في أيام الفصح.
+- {Wir sind ab Dienstag wieder erreichbar.} يمكنكم التواصل معنا مجددًا ابتداءً من الثلاثاء.
+
+ولتعرف كيف تقضي العائلات هذه الأيام اقرأ عن [عادات الفصح في ألمانيا](tag:04-04)، ثم تعلّم [كلمات الفصح بالألمانية](tag:04-03).
+
+quiz: تسكن في مدينة كولونيا. {An welchem Tag ist der Supermarkt normal geöffnet?}
+- [ ] {am Karfreitag}
+- [x] {am Karsamstag}
+- [ ] {am Ostermontag}
+! {Karfreitag} و{Ostermontag} عطلتان رسميتان في كل الولايات، أما {Karsamstag} فهو يوم سبت عادي.

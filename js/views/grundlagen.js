@@ -15,11 +15,14 @@ import { bildKontext, mitBild, bannerBild, szeneBild, dingeIn, dingBild, rollenB
 // Deutscher Text einer Lektion/eines Schritts (für die Bildauswahl)
 const deText = (x) => { const o = []; const lauf = (v, k) => { if (v == null) return; if (Array.isArray(v)) v.forEach((y) => lauf(y, k)); else if (typeof v === 'object') for (const [kk, vv] of Object.entries(v)) { if (['de', 'wort', 'zeilen', 'beispiele', 'items', 'karten', 'schritte', 'rolle'].includes(kk)) lauf(vv, kk); } else if (typeof v === 'string' && ['de', 'wort', 'rolle'].includes(k)) o.push(v); }; lauf(x); return o.join(' \n '); };
 
-// Erklärungssprache: Arabisch in der arabischen Version, sonst Englisch
-const KS = sprache === 'ar' ? 'ar' : 'en';
+// Erklärungssprache: Arabisch, Französisch oder sonst Englisch. Französisch gibt es für die kostenlosen Lektionen
+// (content/grundlagen-fr.json: Englisch → Französisch); was dort fehlt (Premium), erscheint auf Arabisch.
+const KS = sprache === 'ar' || sprache === 'fr' ? sprache : 'en';
+let FR = null;
+const spr = (text) => (KS === 'fr' && /[\u0600-\u06FF]/.test(String(text)) ? 'ar' : KS);
 const istT = (o) => o && typeof o === 'object' && !Array.isArray(o) && typeof o.ar === 'string' && typeof o.en === 'string' && Object.keys(o).every((k) => k === 'ar' || k === 'en');
 const w = (o) => {
-  if (istT(o)) return o[KS];
+  if (istT(o)) return KS === 'fr' ? FR?.[o.en] || o.ar : o[KS];
   if (Array.isArray(o)) return o.map(w);
   if (o && typeof o === 'object') {
     const r = {}; for (const [k, v] of Object.entries(o)) r[k] = w(v);
@@ -30,14 +33,15 @@ const w = (o) => {
 };
 // Im arabischen Text eingebettete deutsche Wörter isolieren, damit die Schreibrichtung stimmt
 const LATEIN = /([A-Za-zÄÖÜäöüß„"(][^\u0600-\u06FF،؛؟«»]*[A-Za-zÄÖÜäöüß0-9.!?“")…])/g;
-const mix = (text) => (KS !== 'ar' ? String(text) : String(text).split(LATEIN).map((t, i) => (i % 2 ? h('bdi', { lang: 'de', dir: 'ltr' }, t) : t)));
-const ue = (text, cls = '') => h('span', { class: 'gl-ue ' + cls, lang: KS, dir: KS === 'ar' ? 'rtl' : 'ltr' }, mix(text));
-const absaetze = (text) => String(text).split('\n').map((z) => h('p', { lang: KS }, mix(z)));
+const mix = (text) => (spr(text) !== 'ar' ? String(text) : String(text).split(LATEIN).map((t, i) => (i % 2 ? h('bdi', { lang: 'de', dir: 'ltr' }, t) : t)));
+const ue = (text, cls = '') => h('span', { class: 'gl-ue ' + cls, lang: spr(text), dir: spr(text) === 'ar' ? 'rtl' : 'ltr' }, mix(text));
+const absaetze = (text) => String(text).split('\n').map((z) => h('p', spr(z) === KS ? { lang: KS } : { lang: 'ar', dir: 'rtl' }, mix(z)));
 
 let kurs = null, voll = false;
 // Frei: content/grundlagen.json (Premium-Module dort nur mit Titel). Mit Premium kommen die vollständigen Module
 // und der Abschlusstest vom Bezahldienst dazu (content/grundlagen-premium.json).
 async function laden() {
+  if (KS === 'fr' && !FR) { try { FR = await ladeJson('content/grundlagen-fr.json'); } catch (e) { console.warn(e); } }
   if (!kurs) kurs = w(await ladeJson('content/grundlagen.json'));
   if (!voll && premium()) {
     try {

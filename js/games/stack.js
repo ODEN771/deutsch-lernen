@@ -1,5 +1,5 @@
 // Word Stack: Raster exakt 5 Reihen × 4 Spalten. Nachbarfelder (auch diagonal) verbinden, gefundene Wörter verschwinden, der Rest rutscht nach unten.
-import { h, clear, btn, shuffle, pick, nomenForm, toast, ar } from '../ui.js';
+import { h, clear, btn, shuffle, pick, nomenForm, ar } from '../ui.js';
 import { store } from '../storage.js';
 import { ton } from '../audio.js';
 import { buchstabenWoerter } from '../gen.js';
@@ -96,6 +96,7 @@ export const stack = {
           h('div', {}, h('strong', {}, 'Gefundene Wörter'), gefunden.length ? h('ul', {}, gefunden.map((w) => h('li', { class: 'bestanden' }, '✔ ' + nomenForm(w)))) : h('p', { class: 'klein' }, 'noch keine')));
       };
       const tipp = (c, r) => {
+        if (!offen.length) return; // Runde schon geschafft: der Knopf „Nächste Runde“ bleibt stehen
         const i = pfad.findIndex((p) => p[0] === c && p[1] === r);
         if (i >= 0) { if (i === pfad.length - 1 && !zieht) pfad.pop(); else if (zieht && i === pfad.length - 2) pfad.pop(); else if (!zieht) return hinweis('Jedes Feld darf nur einmal pro Wort benutzt werden.'); }
         else if (pfad.length && !nachbar(pfad[pfad.length - 1], [c, r])) { if (zieht) return; return hinweis('Das Feld ist kein Nachbar. Erlaubt: waagerecht, senkrecht oder diagonal.'); }
@@ -104,6 +105,7 @@ export const stack = {
       };
       const hinweis = (t) => { clear(meldung).append(h('p', { class: 'warnung' }, t)); };
       const pruefe = () => {
+        if (!offen.length) return;
         const wort = pfad.map((p) => spalten[p[0]][p[1]]).join(''); if (wort.length < 2) return;
         const i = offen.findIndex((w) => w.wort.toUpperCase() === wort);
         if (i < 0) { ton('schlecht'); pfad = []; zeichne(); return hinweis(`„${wort}“ ist kein verstecktes Wort. Auswahl zurückgesetzt.`); }
@@ -111,19 +113,25 @@ export const stack = {
         // Stack-Effekt: Felder entfernen, der Rest rutscht nach unten
         const vorher = spalten; spalten = entferne(spalten, pfad);
         spalten.forEach((s, c) => s.forEach((_, r) => { const unter = pfad.filter((p) => p[0] === c && p[1] <= r + pfad.filter((q) => q[0] === c && q[1] <= r).length).length; if (unter && vorher[c].length !== s.length && pfad.some((p) => p[0] === c && p[1] <= r + unter)) neuGefallen.add(`${c},${r}`); }));
-        pfad = [];
-        if (offen.length && !loesbar(spalten, offen.map((x) => x.wort.toUpperCase()))) { const neu = baueRaster(offen.map((x) => x.wort.toUpperCase())); if (neu) { spalten = neu; toast('Das Raster wurde neu gemischt, damit alle Wörter lösbar bleiben.'); } }
-        zeichne(); clear(meldung).append(h('p', { class: 'bestanden' }, `✔ ${nomenForm(w)} gefunden!`));
+        pfad = []; let gemischt = false;
+        if (offen.length && !loesbar(spalten, offen.map((x) => x.wort.toUpperCase()))) { const neu = baueRaster(offen.map((x) => x.wort.toUpperCase())); if (neu) { spalten = neu; gemischt = true; } }
+        zeichne(); clear(meldung).append(h('p', { class: 'bestanden' }, `✔ ${nomenForm(w)} gefunden!`), gemischt ? h('p', { class: 'klein' }, 'Das Raster wurde neu gemischt, damit alle Wörter lösbar bleiben.') : '');
         if (!offen.length) { clear(meldung).append(h('div', { class: 'feedback fb-richtig' }, h('h3', {}, '✔ Runde geschafft!'), btn(runde + 1 < RUNDEN ? 'Nächste Runde →' : 'Ergebnis ansehen', () => { runde++; neueRunde(); }, 'gross'))); meldung.querySelector('.btn').focus(); }
       };
-      const feldBei = (e) => document.elementFromPoint(e.clientX, e.clientY)?.closest?.('.stack-raster .feld:not(.leer)');
+      // Beim Ziehen zählt nur die Mitte eines Feldes, sonst streift ein schräger Zug die Nachbarn
+      const feldBei = (e) => {
+        const f = document.elementFromPoint(e.clientX, e.clientY)?.closest?.('.stack-raster .feld:not(.leer)'); if (!f) return null;
+        const q = f.getBoundingClientRect(); return Math.hypot((e.clientX - q.x - q.width / 2) / q.width, (e.clientY - q.y - q.height / 2) / q.height) < 0.4 ? f : null;
+      };
       let start = null, bewegt = false;
-      raster.addEventListener('pointerdown', (e) => { const f = e.target.closest('.feld:not(.leer)'); if (!f) return; start = [+f.dataset.c, +f.dataset.r]; bewegt = false; zieht = false; });
-      raster.addEventListener('pointermove', (e) => { if (!start) return; const f = feldBei(e); if (!f) return; const c = +f.dataset.c, r = +f.dataset.r; if (!bewegt && (c !== start[0] || r !== start[1])) { bewegt = true; zieht = true; pfad = [start]; zeichne(); } if (bewegt) { const l = pfad[pfad.length - 1]; if (l[0] !== c || l[1] !== r) tipp(c, r); } });
+      raster.addEventListener('pointerdown', (e) => { const f = e.target.closest('.feld:not(.leer)'); if (!f || !offen.length || !e.isPrimary) return; start = [+f.dataset.c, +f.dataset.r]; bewegt = false; zieht = false; });
+      const zug = (e) => { if (!start) return; const f = feldBei(e); if (!f) return; const c = +f.dataset.c, r = +f.dataset.r; if (!bewegt && (c !== start[0] || r !== start[1])) { bewegt = true; zieht = true; try { raster.setPointerCapture(e.pointerId); } catch { /* Finger schon weg */ } pfad = [start]; zeichne(); } if (bewegt) { const l = pfad[pfad.length - 1]; if (l[0] !== c || l[1] !== r) tipp(c, r); } };
+      // Schnelle Züge: auch die gebündelten Zwischenpunkte und den letzten Punkt beim Loslassen auswerten
+      raster.addEventListener('pointermove', (e) => { const alle = e.getCoalescedEvents?.() || []; for (const x of alle.length ? alle : [e]) zug(x); });
       const los = () => { if (bewegt) { zieht = false; raster.dataset.zug = '1'; setTimeout(() => delete raster.dataset.zug, 50); pruefe(); } start = null; bewegt = false; zieht = false; };
-      raster.addEventListener('pointerup', los); raster.addEventListener('pointercancel', los);
+      raster.addEventListener('pointerup', (e) => { zug(e); los(); }); raster.addEventListener('pointercancel', () => { start = null; bewegt = false; zieht = false; pfad = []; zeichne(); });
       raster.addEventListener('click', (e) => { const f = e.target.closest('.feld:not(.leer)'); if (!f || raster.dataset.zug) return; tipp(+f.dataset.c, +f.dataset.r); raster.querySelector(`[data-c="${f.dataset.c}"][data-r="${f.dataset.r}"]`)?.focus(); });
-      clear(buehne).append(kopf, wortAnzeige, raster, h('div', { class: 'knopfreihe' }, btn('✔ Wort prüfen', pruefe), btn('⌫ Auswahl löschen', () => { pfad = []; clear(meldung); zeichne(); }, 'sek')), meldung, listen);
+      clear(buehne).append(kopf, wortAnzeige, raster, h('div', { class: 'knopfreihe' }, btn('✔ Wort prüfen', pruefe), btn('⌫ Auswahl löschen', () => { if (!offen.length) return; pfad = []; clear(meldung); zeichne(); }, 'sek')), meldung, listen);
       zeichne();
     };
     neueRunde();

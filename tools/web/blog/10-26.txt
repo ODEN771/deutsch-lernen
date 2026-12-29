@@ -1,0 +1,151 @@
+tag: 10-26
+stufe: A2
+slug_de: hausschuhe-lueften-gewohnheiten-zu-hause
+links: vocabulary, a2, speaking
+siehe: 07-22, 03-15, 10-14
+vokabeln:
+- der Hausschuh, -e | slipper | خفّ منزلي
+- ausziehen, zieht aus, hat ausgezogen | to take off (clothes, shoes) | يخلع
+- lüften, lüftet, hat gelüftet | to air (a room) | يهوّي
+- das Fenster, - | window | نافذة
+- der Schimmel (nur Singular) | mould | عفن
+- die Heizung, -en | heating, radiator | تدفئة
+- die Decke, -n | blanket, duvet | غطاء، لحاف
+- die Gewohnheit, -en | habit | عادة
+=== en
+titel: Slippers and open windows: habits in German homes
+seo: German home habits: slippers, airing and Abendbrot
+meta: Shoes off at the door, windows wide open in winter, bread for dinner: common habits in German homes, with the words and sentences your flatmates use.
+alt: A young woman with a backpack waves as she comes in while one friend cooks and another reads
+---
+{Mach mal bitte das Fenster auf!} It is four degrees outside, the heating is on, and your flatmate wants fresh air. If you share a flat in Germany, you will probably hear this sentence before the end of your first autumn. Homes differ, of course. But some habits are common enough that it helps to know the words.
+
+## Shoes stay at the door
+In many homes, people take off their outdoor shoes in the hall and wear {Hausschuhe}, slippers. Nurseries often ask for them too. The verb to know splits in two:
+
+- {Ich ziehe die Schuhe aus.} I take off my shoes.
+- {Ich ziehe die Hausschuhe an.} I put on my slippers.
+
+What to do as a guest is in our article on [visiting friends](tag:07-22).
+
+## Five minutes of cold air
+{Lüften} means letting fresh air into a room. Two ways have their own names:
+
+| Word | What you do |
+| {stoßlüften} | open the window wide for a few minutes |
+| {das Fenster kippen} | tilt the window open at the top |
+
+In the cold season, the German Environment Agency recommends opening the windows wide two or three times a day for about five minutes per room. After a shower or cooking it may be five to ten minutes. The reason is moisture: damp air can lead to {Schimmel}, mould. A window that stays tilted for hours cools the wall and wastes heat.
+
+You may even find a sentence about {lüften} in your rental contract or in the [house rules](tag:03-15).
+
+> {Lüften} is not an insult to your cooking. In many flats it is simply part of the morning, like making the bed.
+
+## Bread in the evening, two duvets at night
+Many families eat their warm meal at midday and have {Abendbrot} in the evening: bread, cheese, cold meat or spreads, perhaps a salad. Others cook at night. If you are invited to {Abendbrot}, do not expect a hot dinner.
+
+And in many double beds there are two single duvets instead of one big one. {Jeder hat seine eigene Decke}: each person has their own.
+
+## Ask instead of guessing
+Rules in a shared flat are often unspoken. A friendly question saves trouble:
+
+- {Zieht ihr hier die Schuhe aus?} Do you take your shoes off here?
+- {Soll ich das Fenster wieder zumachen?} Shall I close the window again?
+- {Mir ist kalt. Können wir die Heizung anmachen?} I'm cold. Can we turn on the heating?
+
+Say {Mir ist kalt}, with {mir}. {Ich bin kalt} sounds as if you were describing your character or your body temperature.
+
+quiz: Your flatmate asks: {Kannst du bitte kurz stoßlüften?} What do you do?
+- [ ] I turn the heating up.
+- [x] I open the window wide for a few minutes.
+- [ ] I leave the window tilted all day.
+! {Stoßlüften} is short and strong: window wide open, then closed again. A tilted window is {ein gekipptes Fenster}.
+=== de
+titel: Hausschuhe, Lüften, Abendbrot: Gewohnheiten zu Hause
+seo: Hausschuhe und Lüften: Gewohnheiten in Deutschland
+meta: Warum stehen Schuhe oft an der Tür, was ist Stoßlüften und was isst man beim Abendbrot? Einfache Wörter und Sätze für das Leben in der WG.
+alt: Eine junge Frau mit Rucksack kommt herein und winkt, eine Freundin kocht, ein Freund liest
+---
+„Mach mal bitte das Fenster auf!“ Draußen sind es vier Grad, und deine Mitbewohnerin möchte frische Luft. Das hörst du im Herbst in vielen Wohnungen. Nicht jeder lebt gleich, aber diese Gewohnheiten sind häufig.
+
+## Die Schuhe bleiben an der Tür
+Viele Menschen ziehen zu Hause ihre Straßenschuhe aus. Dann ziehen sie Hausschuhe an.
+
+- Ich ziehe die Schuhe aus.
+- Ich ziehe die Hausschuhe an.
+
+Du bist zu Besuch? Dann lies den Artikel über [Besuch bei Freunden](tag:07-22).
+
+## Fünf Minuten frische Luft
+
+| Wort | Bedeutung |
+| stoßlüften | das Fenster ein paar Minuten ganz öffnen |
+| das Fenster kippen | das Fenster nur oben ein bisschen öffnen |
+
+Das Umweltbundesamt empfiehlt für die kalte Zeit: zwei- bis dreimal am Tag lüften, ungefähr fünf Minuten pro Zimmer. Nach dem Duschen oder Kochen dürfen es fünf bis zehn Minuten sein. So geht die feuchte Luft nach draußen. Feuchte Luft kann nämlich zu Schimmel führen.
+
+Wenn das Fenster viele Stunden gekippt ist, wird die Wand kalt, und du brauchst mehr Energie. Manchmal steht auch in der [Hausordnung](tag:03-15) etwas über das Lüften.
+
+## Brot am Abend, zwei Decken in der Nacht
+Viele Familien essen mittags warm und abends kalt. Das Essen am Abend heißt dann Abendbrot: Es gibt Brot, Käse, Wurst und vielleicht einen Salat. Andere kochen am Abend.
+
+In vielen Doppelbetten liegen zwei Decken. Jeder hat seine eigene.
+
+## Frag einfach nach
+- Zieht ihr hier die Schuhe aus?
+- Soll ich das Fenster wieder zumachen?
+- Mir ist kalt. Können wir die Heizung anmachen?
+
+> Sag „Mir ist kalt“, nicht „Ich bin kalt“.
+
+quiz: Dein Mitbewohner fragt: „Kannst du bitte kurz stoßlüften?“ Was machst du?
+- [ ] Ich mache die Heizung wärmer.
+- [x] Ich öffne das Fenster ein paar Minuten ganz.
+- [ ] Ich lasse das Fenster den ganzen Tag gekippt.
+! Beim Stoßlüften ist das Fenster ganz offen, aber nur kurz. Danach machst du es wieder zu.
+=== ar
+titel: الخفّ المنزلي وتهوية الغرف: عادات في البيوت الألمانية
+seo: عادات البيوت الألمانية: خلع الحذاء وتهوية الغرف
+meta: لماذا يفتح شريكك في السكن النافذة في البرد؟ وما الفرق بين stoßlüften وkippen؟ وما هو Abendbrot؟ عادات منزلية شائعة في ألمانيا مع جملها.
+alt: شابة تحمل حقيبة ظهر تدخل من الباب ملوّحة بيدها، وصديقة تطبخ وصديق يقرأ
+---
+خلع الحذاء عند باب البيت عادة تعرفها على الأغلب، وستجدها في بيوت كثيرة في ألمانيا أيضًا. لكن قد يفاجئك أمر آخر: الحرارة أربع درجات في الخارج، والتدفئة تعمل، ثم يقول لك شريكك في السكن: {Mach mal bitte das Fenster auf!} افتح النافذة من فضلك.
+
+## الحذاء عند الباب
+يخلع كثيرون حذاء الشارع في المدخل ويلبسون {Hausschuhe}، أي أخفافًا منزلية. والفعلان هنا منفصلان، فانتبه إلى الكلمة الأخيرة لأنها تحمل المعنى:
+
+- {Ich ziehe die Schuhe aus.} أخلع الحذاء.
+- {Ich ziehe die Hausschuhe an.} ألبس الخفّ.
+
+وماذا تفعل حين تكون ضيفًا؟ الجواب في مقال [زيارة الأصدقاء](tag:07-22).
+
+## خمس دقائق من الهواء البارد
+الفعل {lüften} يعني تهوية الغرفة، ولها طريقتان لكل منهما اسم:
+
+| الكلمة | ماذا تفعل؟ |
+| {stoßlüften} | تفتح النافذة على مصراعيها بضع دقائق |
+| {das Fenster kippen} | تُميل النافذة فتُفتح قليلًا من الأعلى |
+
+توصي هيئة البيئة الألمانية في الأشهر الباردة بفتح النوافذ كاملة مرتين أو ثلاثًا في اليوم، نحو خمس دقائق لكل غرفة. وبعد الاستحمام أو الطبخ من خمس إلى عشر دقائق. والسبب هو الرطوبة التي قد تؤدي إلى العفن {der Schimmel}. أما النافذة المائلة ساعات طويلة فتبرّد الجدار وتهدر التدفئة.
+
+ولا تستغرب إن وجدت بندًا عن التهوية في عقد الإيجار أو في [نظام المبنى](tag:03-15).
+
+> إذا فتح أحدهم النافذة بعد أن طبخت، فليس في ذلك انتقاد لطعامك. إنها عادة يومية فحسب.
+
+## خبز في المساء ولحافان في الليل
+تأكل عائلات كثيرة وجبتها الساخنة ظهرًا، وتكتفي مساءً بوجبة باردة اسمها {das Abendbrot}: خبز وجبن ولحوم باردة وربما سلطة. وهناك من يطبخ مساءً. فإن دُعيت إلى {Abendbrot} فلا تتوقع طعامًا ساخنًا، ولا بأس أن تخبر أصحاب البيت مسبقًا بما لا تأكله: {Ich esse kein Schweinefleisch.} لا آكل لحم الخنزير.
+
+وفي كثير من الأسرّة المزدوجة لحافان لا لحاف واحد كبير: {Jeder hat seine eigene Decke.} لكل شخص لحافه.
+
+## اسأل ولا تخمّن
+- {Zieht ihr hier die Schuhe aus?} هل تخلعون الأحذية هنا؟
+- {Soll ich das Fenster wieder zumachen?} هل أغلق النافذة من جديد؟
+- {Mir ist kalt. Können wir die Heizung anmachen?} أشعر بالبرد. هل يمكننا تشغيل التدفئة؟
+
+لاحظ أن الألمانية تقول {Mir ist kalt} بصيغة {mir}، أي «البرد حاصل لي». أما {Ich bin kalt} فلا تعبّر عن الشعور بالبرد.
+
+quiz: يسألك شريكك في السكن: {Kannst du bitte kurz stoßlüften?} ماذا تفعل؟
+- [ ] أرفع درجة التدفئة.
+- [x] أفتح النافذة كاملة بضع دقائق.
+- [ ] أترك النافذة مائلة طوال اليوم.
+! {stoßlüften} تهوية قصيرة وقوية: تفتح النافذة كاملة ثم تغلقها. أما النافذة المائلة فهي {ein gekipptes Fenster}.

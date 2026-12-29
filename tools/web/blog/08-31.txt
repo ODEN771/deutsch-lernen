@@ -1,0 +1,160 @@
+tag: 08-31
+stufe: A2
+slug_de: nach-einer-pause-wieder-deutsch-lernen
+links: exercises, courses, a2, speaking
+siehe: 07-31, 04-06, 06-30
+vokabeln:
+- die Pause, -n | break | استراحة، انقطاع
+- wieder anfangen, fängt wieder an, hat wieder angefangen | to start again | يبدأ من جديد
+- vergessen, vergisst, hat vergessen | to forget | ينسى
+- wiederholen, wiederholt, hat wiederholt | to repeat, to review | يراجع، يكرر
+- eingerostet | rusty | صدئ (عن مهارة قلّ استعمالها)
+- die Gewohnheit, -en | habit | عادة
+- der Schritt, -e | step | خطوة
+=== en
+titel: How to restart German after a break
+seo: Restart German after a break: a one-week plan
+meta: Months without German? Find out what you still know, choose the right lesson to begin with and follow a one-week plan of short daily sessions.
+alt: A man with a backpack and a box of books and plants holds up a key in his new room
+---
+{Mein Deutsch ist ein bisschen eingerostet.} My German is a little rusty. Learn this sentence on day one. It is honest and idiomatic, and many people will slow down when they hear it.
+
+## Test first, then choose
+Many people go back to page one after a break. After three days of {Ich heiße …} they are bored and stop again. Others open the book where they left off and understand nothing.
+
+Look for the point in between. Take the last lesson you finished and do three of its exercises without preparing:
+
+- Mostly right? Continue with the next lesson.
+- About half right? Repeat this lesson and the one before.
+- Almost nothing? Go back about four lessons and try again.
+
+Recognising comes back before speaking. So do not judge yourself by your first conversation.
+
+## One week to get moving
+Fifteen minutes a day are enough. The aim of this week is the habit, not progress.
+
+1. **Day 1:** Do the three test exercises.
+2. **Day 2:** Go through 20 old words. Sort them into "still there" and "gone".
+3. **Day 3:** Listen to a dialogue you already know, twice.
+4. **Day 4:** Repeat one grammar topic that used to be hard.
+5. **Day 5:** Write five sentences about your break in the past tense.
+6. **Day 6:** Read these sentences aloud and record them.
+7. **Day 7:** Decide on fixed days for the next month.
+
+For the words that are gone, use [spaced repetition](tag:04-06) instead of writing long lists.
+
+## Sentences about your break
+- {Ich habe seit sechs Monaten kein Deutsch gesprochen.} I have not spoken German for six months.
+- {Ich lerne seit einer Woche wieder Deutsch.} I have been learning German again for a week.
+- {Ich habe viel vergessen, aber es kommt langsam zurück.} I have forgotten a lot, but it is slowly coming back.
+
+In the second one the activity is still going on, so German uses the present tense with {seit}.
+
+## What stopped you last time?
+Be concrete. Perhaps the sessions were too long or the course was too hard. Change exactly that one thing. For busy weeks, a [small holiday plan](tag:07-31) can prevent the next long gap.
+
+> Do not try to catch up on everything you missed. There is no debt to pay back, only a next session.
+
+If you would like a gentle start on our platform, the first ten lessons of the basic course are free and work without an account. The [courses page](page:courses) shows what comes after that.
+
+quiz: You started learning again two weeks ago and are still at it. Which sentence is right?
+- [ ] {Ich habe vor zwei Wochen wieder Deutsch lernen.}
+- [x] {Ich lerne seit zwei Wochen wieder Deutsch.}
+- [ ] {Ich lernte in zwei Wochen wieder Deutsch.}
+! With {seit}, an activity that is still going on stands in the present tense. {Vor zwei Wochen} names the moment when you began: {Ich habe vor zwei Wochen wieder angefangen.}
+=== de
+titel: Wieder anfangen: Deutsch nach einer langen Pause
+seo: Deutsch lernen nach einer Pause: Plan für 7 Tage
+meta: Du hast lange kein Deutsch gelernt? Finde heraus, was du noch kannst, und starte mit kurzen Übungen und einem einfachen Plan für eine Woche.
+alt: Ein Mann mit Rucksack und Umzugskarton hält in seinem neuen Zimmer einen Schlüssel hoch
+---
+„Mein Deutsch ist ein bisschen eingerostet.“ Diesen Satz kannst du nach einer langen Pause gut brauchen. Eigentlich rostet Eisen. Aber man sagt es auch bei einer Sprache.
+
+## Zuerst testen
+Fang nicht gleich wieder auf Seite 1 an. Das wird schnell langweilig. Nimm deine letzte Lektion und mach drei Übungen ohne Vorbereitung.
+
+- Fast alles ist richtig: Mach mit der nächsten Lektion weiter.
+- Ungefähr die Hälfte ist richtig: Wiederhole diese Lektion und die Lektion davor.
+- Fast alles ist falsch: Geh ungefähr vier Lektionen zurück.
+
+## Dein Plan für eine Woche
+15 Minuten am Tag sind genug.
+
+1. **Tag 1:** Mach die drei Übungen.
+2. **Tag 2:** Wiederhole 20 alte Wörter. Welche kennst du noch?
+3. **Tag 3:** Hör einen bekannten Dialog zweimal.
+4. **Tag 4:** Wiederhole ein Thema aus der Grammatik.
+5. **Tag 5:** Schreib fünf Sätze über deine Pause.
+6. **Tag 6:** Lies die Sätze laut und nimm sie auf.
+7. **Tag 7:** Such feste Tage für den nächsten Monat aus.
+
+Für vergessene Wörter hilft dir das [Lernen mit Abständen](tag:04-06).
+
+## So sprichst du über deine Pause
+- Ich habe seit sechs Monaten kein Deutsch gesprochen.
+- Ich lerne seit einer Woche wieder Deutsch.
+- Ich habe viel vergessen, aber es kommt langsam zurück.
+
+Im zweiten Satz steht das Präsens. Du lernst ja jetzt noch.
+
+## Was war das Problem?
+Waren die Übungen zu lang? War der Kurs zu schwer? Ändere genau diese eine Sache. Für Wochen mit wenig Zeit gibt es [einen kleinen Ferienplan](tag:07-31).
+
+> Du musst nicht alles nachholen. Mach einfach die nächste Übung.
+
+Auf unserer Plattform sind die ersten zehn Lektionen im Grundkurs kostenlos, auch ohne Konto. Was danach kommt, siehst du bei den [Kursen](page:courses).
+
+quiz: Du hast vor zwei Wochen wieder angefangen und lernst noch immer. Welcher Satz ist richtig?
+- [ ] Ich habe vor zwei Wochen wieder Deutsch lernen.
+- [x] Ich lerne seit zwei Wochen wieder Deutsch.
+- [ ] Ich lernte in zwei Wochen wieder Deutsch.
+! Mit „seit“ steht das Präsens, wenn etwas noch weitergeht.
+=== ar
+titel: كيف تعود إلى تعلم الألمانية بعد انقطاع طويل؟
+seo: العودة إلى تعلم الألمانية بعد انقطاع: خطة أسبوع
+meta: انقطعت عن الألمانية شهورًا؟ اختبر ما بقي في ذاكرتك، واختر الدرس المناسب للبداية، واتبع خطة أسبوع بربع ساعة يوميًا، مع جمل عن الانقطاع.
+alt: رجل يحمل حقيبة ظهر وصندوقًا فيه كتب ونباتات ويرفع مفتاحًا في غرفته الجديدة
+---
+{Mein Deutsch ist ein bisschen eingerostet.} ترجمتها الحرفية: «ألمانيتي صدئت قليلًا». يقول الألمان عن المهارة التي لم تُستعمل طويلًا إنها صدئت مثل الحديد. احفظ هذه الجملة أولًا، فهي تشرح وضعك بصدق ولطف، وقد يبطئ من يسمعها كلامه من أجلك.
+
+## اختبر نفسك قبل أن تختار
+يعود كثيرون بعد الانقطاع إلى الصفحة الأولى، فيملّون بعد ثلاثة أيام. ويفتح آخرون الكتاب حيث توقفوا فلا يفهمون شيئًا. ابحث عن نقطة في الوسط: خذ آخر درس أنهيته وحل ثلاثة من تمارينه دون تحضير.
+
+- أغلبها صحيح؟ انتقل إلى الدرس التالي.
+- نصفها تقريبًا؟ أعد هذا الدرس والذي قبله.
+- لا شيء تقريبًا؟ ارجع نحو أربعة دروس وجرّب من جديد.
+
+وتذكّر أن الفهم يعود قبل الكلام، فلا تحكم على نفسك من أول محادثة.
+
+## خطة أسبوع واحد
+يكفي ربع ساعة يوميًا. هدف هذا الأسبوع استعادة العادة لا التقدم.
+
+1. **اليوم الأول:** تمارين الاختبار الثلاثة.
+2. **اليوم الثاني:** راجع 20 كلمة قديمة وافصل ما بقي عما نسيته.
+3. **اليوم الثالث:** استمع مرتين إلى حوار تعرفه.
+4. **اليوم الرابع:** راجع قاعدة كانت صعبة عليك.
+5. **اليوم الخامس:** اكتب خمس جمل عن فترة انقطاعك بصيغة الماضي.
+6. **اليوم السادس:** اقرأ الجمل بصوت عالٍ وسجّلها.
+7. **اليوم السابع:** حدد أيامًا ثابتة للشهر القادم.
+
+أما الكلمات المنسية فلا تنسخها في قوائم طويلة، بل استعمل [التكرار المتباعد](tag:04-06).
+
+## جمل عن انقطاعك
+- {Ich habe seit sechs Monaten kein Deutsch gesprochen.} لم أتكلم الألمانية منذ ستة أشهر.
+- {Ich lerne seit einer Woche wieder Deutsch.} عدت إلى تعلم الألمانية منذ أسبوع.
+- {Ich habe viel vergessen, aber es kommt langsam zurück.} نسيت الكثير، لكنه يعود شيئًا فشيئًا.
+
+الجملة الثانية في زمن المضارع لأن الفعل ما زال مستمرًا. وهذا قريب من قولنا «أتعلم الألمانية منذ أسبوع».
+
+## ما الذي أوقفك في المرة الماضية؟
+كن محددًا. «لا وقت لدي» نادرًا ما تكون القصة كلها. ربما كانت الجلسات طويلة، أو الدرس أصعب من مستواك. غيّر هذا الشيء وحده. وللأسابيع المزدحمة تفيدك [خطة العطلة الصغيرة](tag:07-31).
+
+> لا تحاول تعويض كل ما فاتك. لا دين عليك، بل جلسة تالية فقط.
+
+وإن أردت بداية هادئة على منصتنا، فالدروس العشرة الأولى من الدورة الأساسية مجانية ولا تحتاج إلى حساب. وما يأتي بعدها تجده في [صفحة الدورات](page:courses).
+
+quiz: عدت إلى الدراسة قبل أسبوعين وما زلت مستمرًا. أي جملة صحيحة؟
+- [ ] {Ich habe vor zwei Wochen wieder Deutsch lernen.}
+- [x] {Ich lerne seit zwei Wochen wieder Deutsch.}
+- [ ] {Ich lernte in zwei Wochen wieder Deutsch.}
+! مع {seit} يأتي الفعل المستمر في المضارع. أما {vor zwei Wochen} فتحدد لحظة البداية: {Ich habe vor zwei Wochen wieder angefangen.}

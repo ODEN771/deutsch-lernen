@@ -1,0 +1,163 @@
+tag: 10-21
+stufe: B1
+slug_de: wie-viele-woerter-fuer-b1
+links: vocabulary, b1, exams
+siehe: 04-06, 01-03, 08-12
+vokabeln:
+- der Wortschatz, ¨-e | vocabulary | حصيلة الكلمات، مفردات
+- der Eintrag, ¨-e | entry (in a list) | مدخل في قائمة
+- umfassen, umfasst, hat umfasst | to comprise, to include | يشمل
+- ungefähr | approximately | تقريبًا
+- verstehen, versteht, hat verstanden | to understand | يفهم
+- verwenden, verwendet, hat verwendet | to use | يستعمل
+- ableiten, leitet ab, hat abgeleitet | to derive, to work out | يستنتج، يشتق
+=== en
+titel: How many words do you need for B1?
+seo: How many words for B1 German? Numbers and a plan
+meta: About 2,400 words for B1 German: where this number comes from, how it compares with A1 and A2, and how to work out your own weekly goal from it.
+alt: Three friends at a pinboard with picture cards of a family, the sun, bread, a bus, a dog, a tree and a shirt
+---
+About 2,400. That is the figure the Goethe-Institut gives for its B1 word list, and it is a good answer to the question. What it means for your evening at the desk needs a little more explanation.
+
+## The numbers behind the levels
+The Goethe-Institut publishes word lists for its exams. They contain roughly this many entries (lists checked in December 2026):
+
+| Level | Entries |
+| A1 | 650 |
+| A2 | 1,300 |
+| B1 | 2,400 |
+
+So the way from A2 to B1 adds about 1,100 entries, almost as many as everything before.
+
+The list does not say which words will come up in your exam. It shows the size of the task. Other providers and coursebooks count in their own way.
+
+## Knowing a word is not one thing
+For A1 the institute says that learners should understand all the words on the list, but actively use only about half of them. The idea helps at B1 too. Sort your words into two groups:
+
+- **Understand:** You recognise {die Verspätung} at the station. That is enough for reading and listening.
+- **Use:** You can say {Mein Zug hatte eine Stunde Verspätung} without a pause.
+
+Choose the second group with care. Words about your job, your home, your plans and your opinion belong there. The names of rare animals do not.
+
+## Your own calculation
+Take the 1,100 entries and divide them:
+
+1. Five new words a day are 35 a week. You need about 31 weeks.
+2. Ten a day are 70 a week. You need about 16 weeks.
+
+These are sums on paper. You will forget some words and meet others again, so plan time to repeat. [Spaced repetition](tag:04-06) shows you when. If ten words a day leave no time for repetition, five are better.
+
+Something works in your favour. Many words come almost free: with {arbeiten} and {los} you can guess {arbeitslos}, and with {freundlich} also {unfreundlich} and {die Freundlichkeit}. This is why learning in [word families](tag:08-12) saves work.
+
+## Test yourself in ten minutes
+Open the official list at any page and take 40 entries in a row. Mark each one:
+
+- a tick if you can make a sentence with it
+- a dot if you only understand it
+- nothing if it is new
+
+Thirty marks out of 40 mean that you know about three quarters of that page. Repeat it with two other pages, because one page alone can mislead you.
+
+> {Der Wortschatz} literally means "treasure of words". A treasure grows when you use it, so write one sentence with every new word.
+
+To practise by topic, start with the [vocabulary page](page:vocabulary).
+
+quiz: You understand {trotzdem} when you read it, but you never say it. What is it for you?
+- [ ] an unknown word
+- [x] a word you only understand
+- [ ] a word you actively use
+! Recognising a word is the first step. Use {trotzdem} in three sentences of your own this week, and it moves to the active group.
+=== de
+titel: Wie viele Wörter brauchst du für B1?
+seo: Wie viele Wörter braucht man für Deutsch B1?
+meta: Rund 2.400 Wörter für B1: Woher kommt diese Zahl, was bedeutet sie für dich und wie viele neue Wörter solltest du pro Woche lernen?
+alt: Drei Freunde an einer Pinnwand mit Bildkarten, zum Beispiel von einer Familie, einem Bus und einem Hund
+---
+Ungefähr 2.400. So viele Einträge hat die Wortliste des Goethe-Instituts für B1. Aber was heißt das für dein Lernen?
+
+## Die Zahlen
+Das Goethe-Institut veröffentlicht Wortlisten für seine Prüfungen. Sie haben ungefähr so viele Einträge (Stand Dezember 2026):
+
+| Niveau | Einträge |
+| A1 | 650 |
+| A2 | 1.300 |
+| B1 | 2.400 |
+
+Von A2 bis B1 kommen also etwa 1.100 Einträge dazu. Die Liste sagt nicht, welche Wörter in deiner Prüfung vorkommen. Andere Anbieter und Lehrbücher zählen anders.
+
+## Verstehen oder verwenden?
+Nicht jedes Wort musst du selbst benutzen.
+
+- **Verstehen:** Du liest am Bahnhof „Verspätung“ und weißt, was es bedeutet.
+- **Verwenden:** Du sagst ohne lange Pause: Mein Zug hatte eine Stunde Verspätung.
+
+Wichtig für die zweite Gruppe sind Wörter über deine Arbeit, deine Wohnung, deine Pläne und deine Meinung.
+
+## Deine Rechnung
+1. Bei fünf neuen Wörtern am Tag sind es 35 in der Woche. Für 1.100 Wörter brauchst du etwa 31 Wochen.
+2. Bei zehn neuen Wörtern am Tag brauchst du etwa 16 Wochen.
+
+Das ist nur eine Rechnung auf dem Papier, denn man vergisst auch Wörter. Plane deshalb Zeit für die Wiederholung ein. Wie das gut geht, liest du unter [Wiederholen mit Abstand](tag:04-06).
+
+Viele Wörter bekommst du fast geschenkt. Wenn du „freundlich“ kennst, verstehst du auch „unfreundlich“ und „die Freundlichkeit“. Deshalb hilft das Lernen in [Wortfamilien](tag:08-12).
+
+## Ein Test in zehn Minuten
+Öffne die offizielle Liste und nimm 40 Einträge hintereinander. Mach einen Haken, wenn du mit dem Wort einen Satz bilden kannst. Mach einen Punkt, wenn du es nur verstehst. Bei 30 Zeichen kennst du etwa drei Viertel dieser Seite. Teste danach noch zwei andere Seiten.
+
+> Im Wort „Wortschatz“ steckt „Schatz“. Schreib mit jedem neuen Wort einen Satz, dann wächst dein Schatz.
+
+quiz: Du verstehst das Wort „trotzdem“ beim Lesen, aber du sagst es nie. Was ist es für dich?
+- [ ] ein unbekanntes Wort
+- [x] ein Wort, das du nur verstehst
+- [ ] ein Wort, das du aktiv verwendest
+! Verstehen ist der erste Schritt. Schreib diese Woche drei eigene Sätze mit „trotzdem“, dann kannst du es bald auch verwenden.
+=== ar
+titel: كم كلمة ألمانية تحتاج للوصول إلى B1؟
+seo: كم كلمة تحتاج لمستوى B1 في اللغة الألمانية؟
+meta: نحو 2400 كلمة لمستوى B1: من أين جاء هذا الرقم، وما الفرق بين كلمة تفهمها وكلمة تستعملها، وكيف تحسب هدفك الأسبوعي وتختبر نفسك في عشر دقائق.
+alt: ثلاثة أصدقاء أمام لوح عليه بطاقات مصورة منها عائلة وشمس وخبز وحافلة وكلب
+---
+نحو 2400 كلمة. هذا هو الرقم الذي يذكره معهد غوته لقائمة مفردات B1. لكن الرقم وحده لا يخبرك كم تتعلم الليلة، فلنحسبها معًا.
+
+## ماذا تقول القوائم؟
+ينشر معهد غوته قوائم مفردات لامتحاناته، وعدد مداخلها التقريبي هو (راجعناها في ديسمبر 2026):
+
+| المستوى | عدد المداخل |
+| A1 | 650 |
+| A2 | 1300 |
+| B1 | 2400 |
+
+أي أن الطريق من A2 إلى B1 يضيف نحو 1100 مدخل. ولا تخبرك القائمة بالكلمات التي ستأتي في امتحانك، بل بحجم المهمة. وقد تعدّ جهات أخرى أو كتب أخرى بطريقة مختلفة.
+
+## كلمة تفهمها وكلمة تقولها
+فرّق بين نوعين من المعرفة:
+
+- **تفهمها:** ترى {die Verspätung} على شاشة المحطة فتعرف أن القطار متأخر. هذا يكفي للقراءة والاستماع.
+- **تستعملها:** تقول من دون توقف: {Mein Zug hatte eine Stunde Verspätung.} تأخر قطاري ساعة.
+
+يذكر المعهد في قائمة A1 أن على المتعلم أن يفهم الكلمات كلها، وأن يستعمل نصفها تقريبًا. والفكرة تنفعك في B1 أيضًا: ضع في المجموعة الثانية ما يخص عملك وسكنك وخططك ورأيك، واترك أسماء الحيوانات النادرة للفهم فقط.
+
+## احسب هدفك
+1. خمس كلمات في اليوم تعني 35 في الأسبوع، فتحتاج إلى نحو 31 أسبوعًا.
+2. عشر كلمات في اليوم تعني 70 في الأسبوع، فتحتاج إلى نحو 16 أسبوعًا.
+
+هذا حساب على الورق، لأنك ستنسى بعض الكلمات. خصّص وقتًا للمراجعة كما يشرح مقال [التكرار المتباعد](tag:04-06). وإن لم تترك لك الكلمات العشر وقتًا للمراجعة فخمس أفضل.
+
+والخبر الجيد أن كلمات كثيرة تأتي شبه مجانية. أنت معتاد على الجذر العربي: من «كتب» تفهم «كاتب» و«مكتبة». وفي الألمانية تقودك {freundlich} إلى {unfreundlich} و{die Freundlichkeit}. لذلك يوفّر عليك التعلم في [عائلات الكلمات](tag:08-12) جهدًا كبيرًا.
+
+## اختبر نفسك في عشر دقائق
+افتح القائمة الرسمية على أي صفحة وخذ 40 مدخلًا متتاليًا:
+
+- علامة صح إذا استطعت أن تكوّن جملة بالكلمة
+- نقطة إذا كنت تفهمها فقط
+- لا شيء إذا كانت جديدة
+
+ثلاثون علامة من أربعين تعني أنك تعرف نحو ثلاثة أرباع تلك الصفحة. أعد التجربة على صفحتين أخريين، فصفحة واحدة قد تخدعك.
+
+> {der Wortschatz} معناها الحرفي «كنز الكلمات». اكتب جملة بكل كلمة جديدة كي يكبر كنزك.
+
+quiz: تفهم كلمة {trotzdem} عند القراءة لكنك لا تقولها أبدًا. ما هي بالنسبة إليك؟
+- [ ] كلمة مجهولة
+- [x] كلمة تفهمها فقط
+- [ ] كلمة تستعملها بنشاط
+! التعرّف إلى الكلمة هو الخطوة الأولى. اكتب بها ثلاث جمل من عندك هذا الأسبوع لتنتقل إلى مجموعة الاستعمال.

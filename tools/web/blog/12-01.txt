@@ -1,0 +1,150 @@
+tag: 12-01
+stufe: A2
+slug_de: adventskalender-geschichte-und-woerter
+links: vocabulary, a2, beginners
+siehe: 11-30, 11-27, 06-16
+vokabeln:
+- der Adventskalender, - | Advent calendar | تقويم أيام ما قبل الميلاد
+- das Türchen, - | little door | باب صغير
+- aufmachen, macht auf, hat aufgemacht | to open | يفتح
+- der Strich, -e | line, stroke | خط، شَرطة
+- die Kreide, -n | chalk | طباشير
+- basteln, bastelt, hat gebastelt | to make things by hand | يصنع بيديه (أشغالًا يدوية)
+- verstecken, versteckt, hat versteckt | to hide (something) | يخبّئ
+- neugierig | curious | فضولي
+=== en
+titel: The Adventskalender: 24 little doors
+seo: German Advent calendar: history, words and an idea
+meta: How chalk lines and biscuits became the German Advent calendar, who printed the first ones, and how to build a calendar that teaches you German.
+alt: A woman with a compass thinks in a corridor with coloured doors in red, blue, green and yellow
+---
+Twenty-four doors, and you may open only one a day. {Der Adventskalender} turns waiting into a small daily event, and it does the same thing for a learner that a good vocabulary plan does: a little every day, never everything at once.
+
+## Before there were doors
+In the 19th century, Protestant families in Germany made their own countdowns. Some drew 24 chalk lines on a door, and the children wiped one away each day. Others laid a straw in a toy manger every evening, so that the bed grew softer by Christmas.
+
+The printed calendar came later. In 1902 a Protestant bookshop in Hamburg published a "Christmas clock" for children. Soon after, the Munich publisher Gerhard Lang brought out {Im Lande des Christkinds}. Sources give different years for it, often 1903 or 1904. It had no doors: children cut out 24 pictures and glued them onto 24 fields.
+
+Lang had an idea to copy from. When he was a boy, his mother fixed 24 small biscuits to a piece of cardboard, and he was allowed to eat one a day. Calendars with doors to open spread from about 1920.
+
+## Why it is das Türchen
+{Die Tür} is feminine, but {das Türchen} is neuter. The ending {-chen} makes things small and always gives you {das}: {das Häuschen, das Brötchen, das Plätzchen}. The vowel often changes too, as in {Haus} and {Häuschen}. More endings like this are in [our article on noun endings](tag:10-11).
+
+## What people say
+
+| German | English |
+| {Welches Türchen ist heute dran?} | Which door is it today? |
+| {Darf ich das Türchen aufmachen?} | May I open the door? |
+| {Was ist heute drin?} | What is inside today? |
+| {Nicht schummeln!} | No cheating! |
+
+For the number you need an ordinal: {das erste Türchen, das zweite Türchen, das dritte Türchen}. The rules are the same as for [dates](tag:06-16).
+
+## Build one that teaches you
+Most calendars start on 1 December, whatever the date of the first Advent Sunday. Yours can start on any day, and it needs no chocolate and no religion.
+
+1. Write 24 small tasks on 24 pieces of paper: {Beschreib dein Zimmer. Lerne drei Verben. Ruf eine Freundin an.}
+2. Fold them, number them and put them in a jar.
+3. Open one a day and say aloud what you are doing: {Ich mache das vierte Türchen auf.}
+
+> Make them for a friend instead, and you practise twice: once when you write, once when you talk about it.
+
+If you prefer candles to doors, read about [the Adventskranz](tag:11-30).
+
+quiz: It is 5 December. Complete the sentence: {Ich mache heute ___ Türchen auf.}
+- [ ] {der fünfte}
+- [x] {das fünfte}
+- [ ] {die fünfte}
+! Nouns with {-chen} are always neuter, so it is {das Türchen} and {das fünfte Türchen}, even though the big door is {die Tür}.
+=== de
+titel: Der Adventskalender: jeden Tag ein Türchen
+seo: Adventskalender: Geschichte und Wörter auf Deutsch
+meta: Woher kommt der Adventskalender, und warum heißt es „das Türchen“? Einfache Sätze und eine Idee für deinen eigenen Kalender zum Deutschlernen.
+alt: Eine Frau mit einem Kompass steht in einem Gang mit bunten Türen und überlegt
+---
+Ein Adventskalender hat meistens 24 Türchen. Vom 1. bis zum 24. Dezember macht man jeden Tag ein Türchen auf. Dahinter ist ein Bild, ein Stück Schokolade oder eine andere kleine Überraschung.
+
+## Wie alles begann
+Im 19. Jahrhundert gab es noch keine Adventskalender zu kaufen. Manche Familien malten 24 Striche mit Kreide an eine Tür. Die Kinder wischten jeden Tag einen Strich weg.
+
+1902 kam in Hamburg eine gedruckte „Weihnachtsuhr“ für Kinder heraus. Kurz danach machte Gerhard Lang in München einen Kalender mit 24 Bildern. Die Quellen nennen oft das Jahr 1903 oder 1904. Die Kinder schnitten die Bilder aus und klebten sie auf. Kalender mit Türchen gab es erst später, ungefähr ab 1920.
+
+Lang kannte die Idee von seiner Mutter. Als er ein Kind war, befestigte sie 24 kleine Kekse auf einem Karton. Er durfte jeden Tag einen essen.
+
+## Die Tür, aber das Türchen
+Mit „-chen“ wird ein Ding klein. Das Wort ist dann immer neutral:
+
+- die Tür – das Türchen
+- das Haus – das Häuschen
+- das Brot – das Brötchen
+
+## Sätze für den Dezember
+
+| Du möchtest wissen | Du fragst |
+| die Zahl | Welches Türchen ist heute dran? |
+| was dahinter ist | Was ist heute drin? |
+| ob du es öffnen darfst | Darf ich das Türchen aufmachen? |
+
+Die Zahlen sind wie beim [Datum](tag:06-16): das erste, das zweite, das dritte Türchen.
+
+## Dein Kalender zum Lernen
+Schreib 24 kleine Aufgaben auf Zettel: Beschreib dein Zimmer. Lerne drei Verben. Ruf eine Freundin an. Falte die Zettel und leg sie in ein Glas. Nimm jeden Tag einen Zettel heraus.
+
+> Mach so einen Kalender auch für eine Freundin oder einen Freund. Dann übst du das Schreiben.
+
+Viele Familien haben im Advent auch einen Kranz mit vier Kerzen. Mehr dazu liest du im Text über den [Adventskranz](tag:11-30).
+
+quiz: Es ist der 5. Dezember. Ergänze: Ich mache heute ___ Türchen auf.
+- [ ] der fünfte
+- [x] das fünfte
+- [ ] die fünfte
+! Wörter mit „-chen“ sind immer neutral: das Türchen, also „das fünfte Türchen“. Die große Tür ist feminin: die Tür.
+=== ar
+titel: تقويم من الأبواب الصغيرة: قصة Adventskalender
+seo: تقويم Adventskalender في ألمانيا: قصته وكلماته
+meta: كيف تحولت خطوط الطباشير وقطع البسكويت إلى تقويم ديسمبر الألماني، ولماذا نقول das Türchen، وفكرة لتقويم تصنعه بنفسك لتعلّم الألمانية.
+alt: امرأة تحمل بوصلة وتفكر في ممر فيه أبواب ملونة بالأحمر والأزرق والأخضر والأصفر
+---
+في بيوت ومكاتب كثيرة في ألمانيا يظهر مع بداية ديسمبر تقويم من الورق المقوّى فيه 24 بابًا صغيرًا. يُفتح باب واحد كل يوم حتى 24 ديسمبر، وخلفه صورة أو قطعة شوكولاتة أو مفاجأة أخرى. هذا هو {der Adventskalender}.
+
+## قبل الأبواب
+في القرن التاسع عشر كانت عائلات بروتستانتية تعدّ الأيام بوسائل بسيطة. رسم بعضها 24 خطًا بالطباشير على الباب، وكان الأطفال يمسحون خطًا كل يوم. ووضع بعضها كل مساء قشّة في مذود صغير حتى يصير الفراش ألين مع اقتراب العيد.
+
+ثم جاءت الطباعة. ففي عام 1902 أصدرت مكتبة في هامبورغ «ساعة الميلاد» للأطفال. وبعدها بقليل نشر غيرهارد لانغ في ميونخ تقويمًا عنوانه {Im Lande des Christkinds}، وتختلف المصادر في سنته، وأكثر ما يُذكر 1903 أو 1904. لم تكن فيه أبواب، بل 24 صورة يقصّها الأطفال ويلصقونها في أماكنها. أما التقاويم ذات الأبواب فانتشرت منذ عام 1920 تقريبًا.
+
+وللفكرة أصل عائلي: كانت والدة لانغ تثبّت له في طفولته 24 قطعة بسكويت صغيرة على ورق مقوّى، فيأكل واحدة كل يوم.
+
+## التصغير يغيّر الجنس
+في العربية نقول «باب» و«بُوَيب» ويبقى الاسم مذكرًا. أما في الألمانية فاللاحقة {-chen} تجعل الاسم صغيرًا ومحايدًا في كل مرة:
+
+- {die Tür} ← {das Türchen}
+- {das Haus} ← {das Häuschen}
+- {das Brot} ← {das Brötchen}
+
+وهناك [لواحق أخرى تكشف جنس الاسم](tag:10-11).
+
+## جمل تسمعها في ديسمبر
+
+| بالألمانية | المعنى |
+| {Welches Türchen ist heute dran?} | أي باب دوره اليوم؟ |
+| {Darf ich das Türchen aufmachen?} | هل يمكنني أن أفتح الباب الصغير؟ |
+| {Was ist heute drin?} | ماذا في داخله اليوم؟ |
+
+وتحتاج إلى العدد الترتيبي: {das erste, das zweite, das dritte Türchen}، كما في [التواريخ](tag:06-16).
+
+## اصنع تقويمك لتعلّم الألمانية
+لا تحتاج إلى مناسبة دينية ولا إلى شوكولاتة، ويمكنك أن تبدأ في أي شهر.
+
+1. اكتب 24 مهمة قصيرة على أوراق صغيرة: {Beschreib dein Zimmer. Lerne drei Verben. Ruf eine Freundin an.}
+2. اطوِ الأوراق ورقّمها وضعها في وعاء زجاجي.
+3. افتح ورقة كل يوم وقل: {Ich mache das vierte Türchen auf.}
+
+> اصنع نسخة لصديق يتعلم معك، ثم تحدثا كل مساء عن مهمة اليوم.
+
+ولمن يفضّل الشموع على الأبواب هناك [إكليل Adventskranz](tag:11-30).
+
+quiz: التاريخ 5 ديسمبر. أكمل الجملة: {Ich mache heute ___ Türchen auf.}
+- [ ] {der fünfte}
+- [x] {das fünfte}
+- [ ] {die fünfte}
+! كل اسم ينتهي باللاحقة {-chen} محايد، فنقول {das Türchen} و{das fünfte Türchen}، مع أن الباب الكبير مؤنث: {die Tür}.

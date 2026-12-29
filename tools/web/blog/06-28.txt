@@ -1,0 +1,158 @@
+tag: 06-28
+stufe: B1
+slug_de: genitiv-einfach-erklaert
+links: grammar, b1, exercises
+siehe: 03-29, 05-10, 05-30
+vokabeln:
+- der Genitiv, -e | genitive | حالة الإضافة (Genitiv)
+- das Buch, ¨-er | book | كتاب
+- der Titel, - | title | عنوان
+- die Buchmesse, -n | book fair | معرض الكتاب
+- der Autor, -en | author | مؤلف
+- wegen | because of | بسبب
+- trotz | in spite of | رغم
+- während | during | أثناء، خلال
+=== en
+titel: The German genitive: still alive?
+seo: German genitive: forms, wegen and von explained
+meta: Des Buches, der Autorin, Karims Tasche: how the German genitive works, when people say von instead, and what Duden says about wegen dem.
+alt: Three friends read books at a book fair with full shelves and coloured banners
+---
+{Der Titel des Buches, die Rede der Autorin, der Stand eines Verlags}: walk through a book fair and the genitive is everywhere. Then you sit down for coffee and hear {das Buch von meiner Schwester}. Both are good German. The genitive is alive, it just prefers written texts.
+
+## How to build it
+The genitive answers {wessen?}, whose.
+
+| | Article | Example |
+| masculine | {des, eines} + {-(e)s} | {der Name des Autors} |
+| neuter | {des, eines} + {-(e)s} | {der Titel des Buches} |
+| feminine | {der, einer} | {die Rede der Autorin} |
+| plural | {der} | {die Preise der Bücher} |
+
+Masculine and neuter nouns take an ending themselves. Short ones often have {-es}: {des Buches, des Kindes}. Longer ones have {-s}: {des Autors, des Computers}. Nouns such as {der Student} take {-en} instead, as explained in [the n-declension](tag:05-30). An adjective after the article ends in {-en}: {der Titel des neuen Buches}.
+
+With names it is easy. Add {-s}, without an apostrophe: {Karims Tasche, Lenas Buch}. Only names that end in an s sound take one: {Jonas' Fahrrad}.
+
+## Genitive or von?
+In conversation, many people say {von} plus dative:
+
+- {das Auto von meinem Bruder} (spoken)
+- {das Auto meines Bruders} (written, more formal)
+
+If there is no article to show the case, {von} is the normal choice in writing too: {die Eltern von vier Kindern}.
+
+## Wegen dem or wegen des?
+{Wegen}, {trotz} and {während} take the genitive in standard written German: {wegen des Wetters, trotz des Regens, während der Pause}.
+
+You will also hear {wegen dem Wetter}. The Duden dictionary describes this as standard in speech and colloquial in writing. So nobody needs to correct a friend, but in an exam or a letter {wegen des Wetters} is the better choice. With pronouns, everyday German has {wegen mir} and {wegen dir}. More careful forms are {meinetwegen} and {deinetwegen}.
+
+> {Meinetwegen} has a second meaning: "I don't mind". {Meinetwegen können wir gehen.}
+
+## Learn these as fixed pieces
+Some genitives appear in the simplest conversations, even if nobody notices them:
+
+- {eines Tages} one day
+- {Ende des Monats} at the end of the month
+- {meiner Meinung nach} in my opinion
+
+At B1 it is enough to recognise the genitive and to use it safely after {wegen}, {trotz} and {während}. If {von meinem Bruder} still makes you think, first repeat the [prepositions with the dative](tag:05-10).
+
+quiz: {Wie heißt der Titel ___?}
+- [ ] {des Buch}
+- [ ] {der Buches}
+- [x] {des Buches}
+! {Das Buch} is neuter. In the genitive the article becomes {des}, and the noun needs an ending as well: {des Buches}.
+=== de
+titel: Der Genitiv: Lebt er noch?
+seo: Genitiv einfach erklärt: Formen, wegen und von
+meta: Der Titel des Buches oder das Buch von meiner Schwester? Lerne die Formen des Genitivs und was der Duden zu „wegen dem“ sagt, mit Beispielen.
+alt: Drei Freunde lesen auf einer Buchmesse mit vollen Regalen und bunten Fahnen
+---
+Auf einer Buchmesse liest du überall Genitive: der Titel des Buches, die Rede der Autorin. Beim Kaffee hörst du dann: das Buch von meiner Schwester. Beides ist richtig. Der Genitiv lebt also noch, aber vor allem in geschriebenen Texten.
+
+## So bildest du den Genitiv
+Mit dem Genitiv antwortest du auf die Frage „Wessen?“.
+
+| | Artikel | Beispiel |
+| maskulin | des, eines + -(e)s | der Name des Autors |
+| neutral | des, eines + -(e)s | der Titel des Buches |
+| feminin | der, einer | die Rede der Autorin |
+| Plural | der | die Preise der Bücher |
+
+Kurze Nomen haben oft -es: des Kindes. Längere haben meistens -s: des Computers. Bei Wörtern wie „der Student“ gilt die [n-Deklination](tag:05-30): des Studenten.
+
+Bei Namen schreibst du einfach ein -s: Karims Tasche, Lenas Buch. Einen Apostroph brauchst du nur, wenn der Name schon mit einem s-Laut endet: Jonas' Fahrrad.
+
+## Genitiv oder „von“?
+- gesprochen: das Auto von meinem Bruder
+- geschrieben: das Auto meines Bruders
+
+Nach „von“ steht immer der [Dativ](tag:05-10). Ohne Artikel ist „von“ auch in Texten normal: die Eltern von vier Kindern.
+
+## „Wegen des Wetters“ oder „wegen dem Wetter“?
+Nach „wegen“, „trotz“ und „während“ steht in der geschriebenen Standardsprache der Genitiv: wegen des Wetters, trotz des Regens, während der Pause.
+
+Viele Menschen sagen aber „wegen dem Wetter“. Der Duden nennt das beim Sprechen standardsprachlich, beim Schreiben umgangssprachlich. In einer Prüfung schreibst du also besser „wegen des Wetters“.
+
+> Im Alltag hörst du auch „wegen mir“ und „wegen dir“. In Texten passen „meinetwegen“ und „deinetwegen“ besser.
+
+## Feste Ausdrücke
+Diese Genitive lernst du am besten als Ganzes:
+
+- eines Tages
+- Ende des Monats
+- meiner Meinung nach
+
+quiz: Wie heißt der Titel ___?
+- [ ] des Buch
+- [ ] der Buches
+- [x] des Buches
+! „Buch“ ist neutral. Im Genitiv heißt der Artikel „des“, und das Nomen bekommt auch eine Endung: des Buches.
+=== ar
+titel: حالة Genitiv في الألمانية: هل ما زالت حية؟
+seo: شرح Genitiv في الألمانية: الصيغ وwegen وvon
+meta: عنوان الكتاب، حقيبة كريم: كيف تبني الإضافة في الألمانية، ومتى يقول الناس von بدلًا منها، وماذا يقول قاموس Duden عن wegen dem.
+alt: ثلاثة أصدقاء يقرؤون كتبًا في معرض للكتاب فيه رفوف ممتلئة ورايات ملونة
+---
+«عنوان الكتاب» في العربية مضاف ومضاف إليه، وفي الألمانية {der Titel des Buches}. الترتيب واحد: الشيء أولًا ثم صاحبه. لذلك يبدأ العربي مع {Genitiv} بميزة حقيقية، ويبقى عليه أن يحفظ النهايات.
+
+لكن هناك فرقًا مهمًا: في العربية يفقد المضاف أداة التعريف، أما في الألمانية فيحتفظ الاسم الأول بأداته: {**der** Titel des Buches}.
+
+## كيف تبني الصيغة؟
+السؤال هو {wessen?} أي «لمن؟».
+
+| الجنس | الأداة | مثال |
+| المذكر | {des, eines} + {-(e)s} | {der Name des Autors} |
+| المحايد | {des, eines} + {-(e)s} | {der Titel des Buches} |
+| المؤنث | {der, einer} | {die Rede der Autorin} |
+| الجمع | {der} | {die Preise der Bücher} |
+
+الاسم المذكر والمحايد يأخذ نهاية هو أيضًا. القصير يأخذ غالبًا {-es} مثل {des Kindes}، والأطول يأخذ {-s} مثل {des Computers}. وهناك أسماء مثل {der Student} تأخذ {-en}، وشرحها في مقال [الأسماء الضعيفة](tag:05-30).
+
+أما أسماء الأشخاص فتأتي أولًا مع {-s}، بعكس ترتيب العربية: {Karims Tasche} حقيبة كريم، {Lenas Buch} كتاب لينا.
+
+## Genitiv أم von؟
+في الحديث اليومي يستعمل كثيرون {von} مع {Dativ}:
+
+- {das Auto von meinem Bruder} سيارة أخي (في الكلام)
+- {das Auto meines Bruders} سيارة أخي (في الكتابة، وأكثر رسمية)
+
+فالإضافة لم تمت، لكنها تفضّل النصوص المكتوبة. ولمراجعة ما بعد {von} اقرأ [حروف الجر مع Dativ](tag:05-10).
+
+## wegen dem أم wegen des؟
+تأخذ {wegen} (بسبب) و{trotz} (رغم) و{während} (أثناء) حالة {Genitiv} في الألمانية المكتوبة: {wegen des Wetters}، {trotz des Regens}، {während der Pause}.
+
+وستسمع أيضًا {wegen dem Wetter}. يصفها قاموس {Duden} بأنها فصيحة في الكلام وعامية في الكتابة. فلا داعي لتصحيح صديقك، لكن اكتب في الامتحان {wegen des Wetters}.
+
+> تقول في الحياة اليومية {wegen mir}، والأنسب في الكتابة {meinetwegen}. ولهذه الكلمة معنى ثانٍ هو «لا مانع لدي»: {Meinetwegen können wir gehen.}
+
+## عبارات تُحفظ كما هي
+- {eines Tages} ذات يوم
+- {Ende des Monats} في نهاية الشهر
+- {meiner Meinung nach} في رأيي
+
+quiz: {Wie heißt der Titel ___?}
+- [ ] {des Buch}
+- [ ] {der Buches}
+- [x] {des Buches}
+! {Buch} اسم محايد، فتصبح أداته في {Genitiv} هي {des}، ويأخذ الاسم نفسه نهاية أيضًا: {des Buches}.

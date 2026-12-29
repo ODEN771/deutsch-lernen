@@ -1,0 +1,158 @@
+tag: 04-13
+stufe: A2
+slug_de: beim-friseur-auf-deutsch
+links: speaking, a2, vocabulary
+siehe: 03-25, 01-31, 02-18
+vokabeln:
+- der Friseur, -e / die Friseurin, -nen | hairdresser | حلاق / مصففة شعر
+- die Haare schneiden, schneidet, hat geschnitten | to cut hair | يقص الشعر
+- die Spitze, -n | tip, end (of hair) | طرف (الشعر)
+- der Pony, -s | fringe, bangs | غرّة
+- föhnen, föhnt, hat geföhnt | to blow-dry | يجفف بالمجفف
+- der Bart, ¨-e | beard | لحية
+- kürzen, kürzt, hat gekürzt | to shorten | يقصّر
+- das Trinkgeld, -er | tip (money) | بقشيش
+=== en
+titel: At the hairdresser in German
+seo: At the hairdresser in German: phrases for your haircut
+meta: Book a haircut, explain what you want and avoid the small word that can cost you half your hair. German phrases for before, during and after.
+alt: A woman with neat chin-length hair sits for a portrait photo in a studio
+---
+There is a small word that can cost you a lot of hair: {auf}. {Bitte um zwei Zentimeter kürzen} takes two centimetres off. {Bitte auf zwei Zentimeter kürzen} leaves only two centimetres on your head.
+
+## Make an appointment
+Maybe you need a photo for a job application on Friday and want your hair done first. Call or go in:
+
+- {Guten Tag, ich möchte einen Termin zum Haareschneiden.}
+- {Haben Sie am Donnerstagnachmittag etwas frei?}
+- {Kann ich auch ohne Termin kommen?}
+- {Was kostet Waschen, Schneiden und Föhnen?}
+
+Some women prefer a female hairdresser or a private corner. You can simply ask: {Ich möchte gern zu einer Friseurin. Gibt es einen Bereich nur für Frauen?}
+
+In German you do not say that you cut your hair when someone else does it. You use {lassen}: {Ich lasse mir die Haare schneiden.} And {die Haare} is usually plural: {Meine Haare sind zu lang.}
+
+## Say what you want
+In the chair you will hear {Was machen wir heute?} or {Wie hätten Sie es gern?} Good answers are short:
+
+| You want | You say |
+| only the ends off | {Nur die Spitzen, bitte.} |
+| short sides, longer top | {An den Seiten kurz, oben etwas länger.} |
+| ears free | {Die Ohren bitte frei.} |
+| keep the fringe | {Der Pony soll so bleiben.} |
+| beard trimmed | {Bitte auch den Bart schneiden.} |
+
+A photo on your phone is better than any adjective: {So ungefähr, bitte.} Show the length with your fingers as well.
+
+## While it is happening
+- {Ist das Wasser so angenehm?} Is the water all right like this?
+- {Etwas kürzer, bitte.} A little shorter, please.
+- {Das reicht, danke.} That is enough, thank you.
+- {Bitte nicht kürzer!} No shorter, please!
+
+If you do not feel like chatting, that is fine. {Ich bin heute ein bisschen müde} explains it kindly.
+
+## Look, pay, go
+At the end you see the back of your head in a mirror. {Sehr schön, vielen Dank!} is enough. If something is not right, say so now: {Können Sie hier noch ein bisschen kürzen?}
+
+A tip is voluntary. Five to ten per cent is a common guideline (as of 2026).
+
+> {Der Pony} is the fringe, {das Pony} is the small horse. The article decides.
+
+The photo itself is optional in a German application. What else belongs in it is explained in [documents for a job application](tag:03-25). To book by phone, look at our tips for [phone calls](tag:02-18).
+
+quiz: Your hair is long, and you want to lose only two centimetres. What do you say?
+- [ ] {Bitte auf zwei Zentimeter kürzen.}
+- [x] {Bitte um zwei Zentimeter kürzen.}
+- [ ] {Bitte zwei Zentimeter länger.}
+! {Um} tells you how much comes off. {Auf} tells you how much is left. {Länger} means "longer", and no scissors can do that.
+=== de
+titel: Beim Friseur: So bekommst du den Schnitt, den du möchtest
+seo: Beim Friseur auf Deutsch: Sätze für den Haarschnitt
+meta: Termin machen, Wünsche sagen, bezahlen: einfache Sätze für den Friseur. Und warum „um“ und „auf“ beim Schneiden so wichtig sind.
+alt: Eine Frau mit kinnlangen Haaren sitzt im Fotostudio für ein Porträtfoto
+---
+Am Freitag brauchst du ein Foto für eine Bewerbung. Vorher möchtest du zum Friseur gehen. Diese Sätze helfen dir.
+
+## Einen Termin machen
+- Guten Tag, ich möchte einen Termin zum Haareschneiden.
+- Haben Sie am Donnerstag etwas frei?
+- Kann ich auch ohne Termin kommen?
+- Ich möchte gern zu einer Friseurin.
+
+Du schneidest deine Haare nicht selbst. Deshalb sagst du: Ich lasse mir die Haare schneiden.
+
+## Deinen Wunsch sagen
+Der Friseur fragt: „Was machen wir heute?“ Du kannst antworten:
+
+| Das möchtest du | Das sagst du |
+| nur wenig kürzer | Nur die Spitzen, bitte. |
+| Seiten kurz | An den Seiten kurz, oben etwas länger. |
+| Ohren frei | Die Ohren bitte frei. |
+| Bart kürzer | Bitte auch den Bart schneiden. |
+
+Ein Foto auf dem Handy hilft auch: „So ungefähr, bitte.“
+
+## Achtung: „um“ oder „auf“?
+- Bitte **um** zwei Zentimeter kürzen: Zwei Zentimeter kommen weg.
+- Bitte **auf** zwei Zentimeter kürzen: Die Haare sind danach nur noch zwei Zentimeter lang.
+
+## Am Ende
+Du siehst deine Haare im Spiegel. Sag „Sehr schön, vielen Dank!“ oder „Können Sie hier noch ein bisschen kürzen?“. Trinkgeld ist freiwillig. Zur Orientierung: Fünf bis zehn Prozent sind üblich (Stand 2026).
+
+> Der Pony sind die Haare über den Augen. Das Pony ist ein kleines Pferd.
+
+Ein Foto ist in der Bewerbung keine Pflicht. Was du sonst brauchst, steht im Text über [Bewerbungsunterlagen](tag:03-25).
+
+quiz: Du hast lange Haare. Nur zwei Zentimeter sollen weg. Was sagst du?
+- [ ] Bitte auf zwei Zentimeter kürzen.
+- [x] Bitte um zwei Zentimeter kürzen.
+- [ ] Bitte zwei Zentimeter länger.
+! „Um“ sagt, wie viel wegkommt. „Auf“ sagt, wie viel bleibt.
+=== ar
+titel: عند الحلاق بالألمانية: قل ما تريد قبل أن يبدأ المقص
+seo: عند الحلاق بالألمانية: جمل لقص الشعر وحجز الموعد
+meta: جمل ألمانية بسيطة لحجز موعد عند الحلاق أو مصففة الشعر ووصف القصة التي تريدها، والفرق المهم بين um وauf قبل أن يقصر شعرك كثيرًا.
+alt: امرأة شعرها مرتب يصل إلى الذقن تجلس لالتقاط صورة شخصية في استوديو
+---
+حرف جر واحد قد يغيّر شكلك. عبارة {um zwei Zentimeter kürzen} تعني تقصير الشعر بمقدار سنتيمترين، أما {auf zwei Zentimeter kürzen} فتعني ألا يبقى منه إلا سنتيمتران.
+
+## حجز الموعد
+ربما تحتاج يوم الجمعة إلى صورة لطلب عمل وتريد ترتيب شعرك قبلها. قل بالهاتف أو في الصالون:
+
+- {Guten Tag, ich möchte einen Termin zum Haareschneiden.} أريد موعدًا لقص الشعر.
+- {Haben Sie am Donnerstag etwas frei?} هل لديكم موعد شاغر يوم الخميس؟
+- {Kann ich auch ohne Termin kommen?} هل يمكنني الحضور من دون موعد؟
+- {Ich möchte gern zu einer Friseurin.} أفضّل أن تقص لي شعري امرأة.
+- {Gibt es einen Bereich nur für Frauen?} هل يوجد قسم خاص بالنساء؟
+
+نقول بالعربية «قصصت شعري» حتى لو قصّه الحلاق. أما الألمانية فتفرّق بينهما بالفعل {lassen}: {Ich lasse mir die Haare schneiden}، أي أجعل غيري يقصه لي. وكلمة {die Haare} تأتي عادةً في صيغة الجمع.
+
+## وصف ما تريد
+سيسألك: {Was machen wir heute?} والجواب القصير أفضل:
+
+| ما تريده | ما تقوله |
+| الأطراف فقط | {Nur die Spitzen, bitte.} |
+| قصير من الجانبين وأطول من الأعلى | {An den Seiten kurz, oben etwas länger.} |
+| إظهار الأذنين | {Die Ohren bitte frei.} |
+| تهذيب اللحية أيضًا | {Bitte auch den Bart schneiden.} |
+
+والصورة على الهاتف أوضح من أي وصف: {So ungefähr, bitte.} أي هكذا تقريبًا.
+
+## أثناء القص وبعده
+- {Etwas kürzer, bitte.} أقصر قليلًا من فضلك.
+- {Das reicht, danke.} هذا يكفي، شكرًا.
+- {Können Sie hier noch ein bisschen kürzen?} هل يمكنك أن تقصّر هنا قليلًا بعد؟
+- {Sehr schön, vielen Dank!} جميل جدًا، شكرًا جزيلًا.
+
+البقشيش {das Trinkgeld} اختياري، والمتعارف عليه نحو خمسة إلى عشرة بالمئة (حتى عام 2026).
+
+> {der Pony} هي الغرّة، و{das Pony} هو الحصان الصغير. أداة التعريف وحدها تفرّق بينهما.
+
+والصورة نفسها ليست إلزامية في طلب العمل، وتفاصيل ذلك في مقال [وثائق التقديم للعمل](tag:03-25).
+
+quiz: شعرك طويل وتريد أن يُقص منه سنتيمتران فقط. ماذا تقول؟
+- [ ] {Bitte auf zwei Zentimeter kürzen.}
+- [x] {Bitte um zwei Zentimeter kürzen.}
+- [ ] {Bitte zwei Zentimeter länger.}
+! {um} تدل على المقدار الذي يُقص، و{auf} على الطول الذي يبقى. أما {länger} فتعني «أطول».

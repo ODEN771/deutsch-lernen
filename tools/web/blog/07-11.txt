@@ -1,0 +1,118 @@
+tag: 07-11
+stufe: B1
+slug_de: autobahn-regeln-und-mythen
+links: b1, vocabulary, reading
+siehe: 04-14, 07-14, 07-10
+vokabeln:
+- die Autobahn, -en | motorway | طريق سريع
+- die Richtgeschwindigkeit, -en | advisory speed | السرعة الموصى بها
+- das Tempolimit, -s | speed limit | حد السرعة
+- die Rettungsgasse, -n | emergency corridor | ممر الطوارئ
+- der Stau, -s | traffic jam | ازدحام مروري
+- überholen, überholt, hat überholt | to overtake | يتجاوز (مركبة)
+- der Seitenstreifen, - | hard shoulder | كتف الطريق
+- die Ausfahrt, -en | exit | مخرج
+=== en
+titel: The Autobahn: rules and myths
+seo: German Autobahn rules: speed, lanes and myths
+meta: Is there really no speed limit on the Autobahn? What 130 means, how the Rettungsgasse works, where you may not stop and who opened the first motorway.
+alt: A city crossing with a car, a tram, a bus, cyclists and people on foot
+---
+On the busy city crossing in our picture, everyone shares the road: a tram, a bus, cyclists, people on foot. On the {Autobahn} most of them are missing. Only motor vehicles built to go faster than 60 km/h are allowed there, and walking on it is forbidden.
+
+## No speed limit? Partly true
+Germany has no general speed limit for cars on the {Autobahn}. There is an advisory speed, {die Richtgeschwindigkeit}, of 130 km/h. Driving faster is not an offence in itself, but it can count against you after an accident.
+
+Many sections do have a limit. According to 2025 figures from the road research institute BASt, quoted by the motoring club ADAC, about 73 percent of the network has no permanent limit and about 27 percent does. Electronic signs can also set a limit for a short time.
+
+## Four rules that matter every day
+1. **Keep right.** {Rechts fahren, links überholen.} After overtaking, you go back to the right as soon as you can.
+2. **Do not stop.** Stopping is forbidden, also on the hard shoulder, {der Seitenstreifen}. That strip is for breakdowns.
+3. **Watch the fuel.** An empty tank is avoidable, so stopping because of it can lead to a fine.
+4. **Never make a U-turn or reverse.** If you miss your {Ausfahrt}, drive on to the next one.
+
+## The Rettungsgasse
+When traffic slows to walking speed or stops, drivers must open a corridor for police and ambulances: {die Rettungsgasse}. It always lies between the far left lane and the lane directly next to it. Cars in the left lane move left, all others move right.
+
+Do it at once, before you hear a siren. If you do not, you face a fine of at least 200 euros, two points on your record and a one-month driving ban (as of 2026).
+
+> On the radio you may hear: {Bitte bilden Sie eine Rettungsgasse.}
+
+## Who invented it?
+A stubborn myth says Hitler. It is wrong. The road between Cologne and Bonn, today the A 555, was opened on 6 August 1932 by Konrad Adenauer, then mayor of Cologne. That was before the Nazis came to power. They later downgraded it to an ordinary road and presented the motorway as their own idea. Even older is the AVUS in Berlin, a road for cars only that opened in 1921.
+
+This is general information, not legal advice. If you want to drive here yourself, start with the [German driving licence](tag:04-14). For an accident, learn the [emergency calls 112 and 110](tag:07-10).
+
+quiz: Traffic has stopped on a motorway with three lanes. Where is the {Rettungsgasse}?
+- [ ] {auf dem Seitenstreifen}
+- [x] {zwischen dem linken und dem mittleren Fahrstreifen}
+- [ ] {zwischen dem mittleren und dem rechten Fahrstreifen}
+! The corridor is always to the right of the far left lane, whatever the number of lanes. {Der Seitenstreifen} stays free for breakdowns.
+=== de
+titel: Die Autobahn: Regeln und Mythen
+seo: Autobahn in Deutschland: Regeln und Mythen
+meta: Gibt es auf der Autobahn kein Tempolimit? Lies, was die Zahl 130 bedeutet, wie die Rettungsgasse funktioniert und was 1932 zwischen Köln und Bonn geschah.
+alt: Eine Kreuzung in der Stadt mit Auto, Straßenbahn, Bus, Radfahrern und Fußgängern
+---
+Auf der Kreuzung im Bild sind alle zusammen unterwegs: Straßenbahn, Bus, Fahrräder und Menschen zu Fuß. Auf der Autobahn ist das anders. Dort dürfen nur Kraftfahrzeuge fahren, die schneller als 60 km/h fahren können.
+
+## Gibt es kein Tempolimit?
+Ein allgemeines Tempolimit für Autos gibt es nicht. Es gibt aber eine Richtgeschwindigkeit von 130 km/h. Das ist eine Empfehlung. Wer schneller fährt, kann nach einem Unfall trotzdem Nachteile haben.
+
+Auf vielen Strecken steht ein Schild mit einem Limit, und dann muss man sich daran halten. Nach Zahlen der BASt von 2025, die der ADAC nennt, haben etwa 73 Prozent des Netzes kein dauerhaftes Limit. Auf etwa 27 Prozent gibt es eins.
+
+## Vier wichtige Regeln
+1. Fahr rechts und überhol links.
+2. Halt nicht an, auch nicht auf dem Seitenstreifen. Er ist für Pannen da.
+3. Achte auf den Tank. Wenn du ohne Benzin stehen bleibst, kann das Geld kosten.
+4. Dreh nie um und fahr nie rückwärts. Hast du die Ausfahrt verpasst? Dann nimm die nächste.
+
+## Die Rettungsgasse
+Im Stau brauchen Polizei und Krankenwagen Platz. Deshalb müssen die Autos eine Rettungsgasse bilden. Sie ist immer zwischen dem linken Fahrstreifen und dem Fahrstreifen direkt daneben. Wer ganz links steht, fährt nach links. Alle anderen fahren nach rechts.
+
+> Warte nicht auf die Sirene. Die Gasse muss schon frei sein, wenn alle nur noch im Schritttempo fahren. Sonst drohen mindestens 200 Euro Bußgeld, zwei Punkte und ein Monat Fahrverbot (Stand 2026).
+
+## Wer hat die Autobahn erfunden?
+Manche Leute sagen: Hitler. Das ist falsch. Konrad Adenauer, damals Oberbürgermeister von Köln, eröffnete am 6. August 1932 die Straße zwischen Köln und Bonn. Heute ist sie die A 555. Die Nationalsozialisten waren noch nicht an der Macht. Später machten sie aus der Strecke offiziell eine Landstraße und stellten die Autobahn als ihre eigene Idee dar.
+
+Dieser Text ist keine Rechtsberatung. Möchtest du selbst fahren? Dann lies zuerst den Artikel über den [Führerschein](tag:04-14). Für den Notfall gibt es die [Nummern 112 und 110](tag:07-10).
+
+quiz: Auf einer Autobahn mit drei Fahrstreifen ist Stau. Wo ist die Rettungsgasse?
+- [ ] auf dem Seitenstreifen
+- [x] zwischen dem linken und dem mittleren Fahrstreifen
+- [ ] zwischen dem mittleren und dem rechten Fahrstreifen
+! Die Rettungsgasse ist immer direkt rechts neben dem linken Fahrstreifen. Der Seitenstreifen bleibt für Pannen frei.
+=== ar
+titel: الأوتوبان الألماني: قواعده والأساطير حوله
+seo: قواعد الأوتوبان في ألمانيا: السرعة وممر الطوارئ
+meta: هل الأوتوبان بلا حد للسرعة؟ تعرّف على معنى الرقم 130، وكيف يُفتح ممر الطوارئ Rettungsgasse، وأين يُمنع التوقف، ومن افتتح أول طريق سريع عام 1932.
+alt: تقاطع في مدينة فيه سيارة وترام وحافلة ودراجات ومشاة
+---
+في الصورة تقاطع داخل مدينة يتقاسمه الترام والحافلة والدراجات والمشاة. أما {die Autobahn}، أي الطريق السريع، فلا مكان فيها لمعظم هؤلاء: لا يدخلها إلا المركبات الآلية المصممة لسرعة تزيد على 60 كم/س، ويُمنع السير فيها على الأقدام.
+
+## هل السرعة مفتوحة فعلًا؟
+لا يوجد حد عام لسرعة السيارات، لكن توجد سرعة موصى بها هي 130 كم/س، واسمها {die Richtgeschwindigkeit}. تجاوزها ليس مخالفة في حد ذاته، غير أنه قد يُحسب عليك إذا وقع حادث.
+
+وكثير من المقاطع عليها حد ملزم. فبحسب أرقام معهد أبحاث الطرق BASt لعام 2025 التي ينقلها نادي السيارات ADAC، نحو 73 في المئة من الشبكة بلا حد دائم، ونحو 27 في المئة عليها حد دائم. فإذا رأيت لافتة مستديرة بإطار أحمر، فالرقم المكتوب عليها إلزامي.
+
+## أربع قواعد أساسية
+1. **الزم اليمين.** {Rechts fahren, links überholen.} أي: سر يمينًا وتجاوز من اليسار، ثم عد إلى اليمين.
+2. **لا تتوقف.** التوقف ممنوع حتى على كتف الطريق {der Seitenstreifen}، فهو مخصص للأعطال.
+3. **راقب الوقود.** نفاد الوقود أمر يمكن تجنبه، ولذلك قد يكلفك التوقف بسببه غرامة.
+4. **لا تستدر ولا ترجع إلى الخلف.** إذا فاتك المخرج {die Ausfahrt} فتابع إلى المخرج التالي.
+
+## ممر الطوارئ
+عندما يتباطأ السير إلى سرعة المشي أو يتوقف، يجب على السائقين فتح ممر للشرطة والإسعاف اسمه {die Rettungsgasse}. مكانه ثابت: بين المسار الأيسر الأقصى والمسار المجاور له مباشرة. من يقف في أقصى اليسار ينحاز يسارًا، والباقون ينحازون يمينًا.
+
+> لا تنتظر صوت الصفارة. من لا يفتح الممر يواجه غرامة لا تقل عن 200 يورو ونقطتين في سجله ومنعًا من القيادة شهرًا (حتى عام 2026).
+
+## من صاحب الفكرة؟
+يشيع أن هتلر هو من اخترع الأوتوبان، وهذا غير صحيح. فالطريق بين كولونيا وبون، وهو اليوم A 555، افتُتح في 6 أغسطس 1932 على يد كونراد أديناور، عمدة كولونيا آنذاك، أي قبل وصول النازيين إلى الحكم. وقد خفّضوا لاحقًا تصنيفه إلى طريق عادي، وقدّموا الطرق السريعة على أنها فكرتهم.
+
+هذه معلومات عامة وليست استشارة قانونية. إن كنت تنوي القيادة بنفسك فاقرأ أولًا عن [رخصة القيادة في ألمانيا](tag:04-14)، واحفظ [رقمي الطوارئ 112 و110](tag:07-10).
+
+quiz: توقف السير على طريق سريع من ثلاثة مسارات. أين تكون {die Rettungsgasse}؟
+- [ ] {auf dem Seitenstreifen}
+- [x] {zwischen dem linken und dem mittleren Fahrstreifen}
+- [ ] {zwischen dem mittleren und dem rechten Fahrstreifen}
+! الممر دائمًا على يمين المسار الأيسر الأقصى مباشرة، أيًا كان عدد المسارات. أما {der Seitenstreifen} فيبقى خاليًا للأعطال.

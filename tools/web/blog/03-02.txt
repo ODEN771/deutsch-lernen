@@ -1,0 +1,160 @@
+tag: 03-02
+stufe: B1
+slug_de: gefuehle-auf-deutsch-woerter
+links: vocabulary, b1, speaking
+siehe: 01-02, 02-14, 01-09
+vokabeln:
+- das Gefühl, -e | feeling | الشعور
+- erleichtert | relieved | مرتاح بعد زوال القلق
+- enttäuscht (von + Dativ) | disappointed (by, in) | خائب الأمل
+- stolz (auf + Akkusativ) | proud (of) | فخور
+- aufgeregt | excited, nervous | متوتر أو متحمس
+- gelassen | calm, unruffled | هادئ الأعصاب
+- genervt | annoyed | منزعج
+- sich freuen (über / auf + Akkusativ) | to be glad (about), to look forward (to) | يفرح بـ، يتطلع إلى
+=== en
+titel: German words for feelings beyond gut
+seo: German words for feelings: say more than gut
+meta: Relieved, proud, annoyed or calm? Learn German words for feelings with the right preposition, and avoid mix-ups such as aufgeregt and aufregend.
+alt: Three friends talk openly over coffee
+---
+{Wie war dein Tag? – Gut.} The conversation could stop right there. One more precise word, {erleichtert} for instance, gives your friend something to ask about: relieved, why?
+
+## Eight words that say more
+**Pleasant**
+
+- {erleichtert}: relieved. {Die Prüfung ist vorbei, ich bin so erleichtert.}
+- {stolz}: proud. {Ich bin stolz auf meine Tochter.}
+- {zufrieden}: satisfied, content. {Mit dem Ergebnis bin ich zufrieden.}
+- {gelassen}: calm even when things go wrong. {Sie bleibt immer gelassen.}
+
+**Less pleasant**
+
+- {enttäuscht}: disappointed. {Er ist enttäuscht, weil niemand gekommen ist.}
+- {genervt}: annoyed. {Ich bin genervt, der Zug hat schon wieder Verspätung.}
+- {sauer}: cross, literally "sour". It is informal. {Bist du sauer auf mich?}
+- {einsam}: lonely. {Am Anfang war ich in der neuen Stadt oft einsam.}
+
+## Each feeling has its preposition
+Learn the small word together with the adjective. Translating from English often gives the wrong one.
+
+| German | English |
+| {stolz auf} + accusative | proud of |
+| {sauer auf} + accusative | cross with |
+| {zufrieden mit} + dative | happy with |
+| {enttäuscht von} + dative | disappointed by |
+
+{Sich freuen} has two. {Ich freue mich über das Geschenk} means that the present is already here. {Ich freue mich auf das Wochenende} looks ahead to something that is still to come.
+
+## Three pairs that cause trouble
+**{aufgeregt} and {aufregend}.** {Ich bin aufgeregt} describes you: excited, often with some nerves. {Der Film ist aufregend} describes the thing that excites.
+
+**{langweilig}.** {Mir ist langweilig} means "I am bored". {Ich bin langweilig} tells people that you are a boring person. You may know the same pattern from {Mir ist kalt} in our list of [common beginner mistakes](tag:01-09).
+
+**{Ich fühle} and {ich fühle mich}.** With an adjective you need the pronoun: {Ich fühle mich einsam.}
+
+## Strong, medium or slight
+Small adverbs help you to be exact: {ein bisschen nervös}, {ziemlich müde}, {total erleichtert}. {Total} belongs to spoken language. {Sehr} fits everywhere.
+
+> When a friend tells you about a feeling, you do not need advice at once. {Das kann ich gut verstehen} or {Und wie geht es dir jetzt damit?} keeps the talk open.
+
+Tonight, replace {gut} once. Say {Ich bin …, weil …} and finish the sentence with a real reason. For lighter conversations, these [small-talk phrases](tag:01-02) are enough.
+
+quiz: Your holiday starts next week and you cannot wait. What do you say?
+- [ ] {Ich freue mich über den Urlaub nächste Woche.}
+- [x] {Ich freue mich auf den Urlaub nächste Woche.}
+- [ ] {Ich freue mich mit den Urlaub nächste Woche.}
+! {Sich freuen auf} looks ahead to something that is still to come. {Sich freuen über} is for something that is already here or has happened.
+=== de
+titel: Gefühle auf Deutsch: mehr als nur gut
+seo: Gefühle auf Deutsch: Wörter mit Präpositionen
+meta: Erleichtert, stolz, genervt oder gelassen? Lerne Wörter für Gefühle mit der passenden Präposition und vermeide drei typische Verwechslungen.
+alt: Drei Freunde sprechen beim Kaffee offen miteinander
+---
+„Wie war dein Tag?“ – „Gut.“ Und dann? Mit einem genaueren Wort wird das Gespräch interessanter. Wer „erleichtert“ sagt, bekommt meistens sofort eine Frage zurück: Warum?
+
+## Acht Wörter für den Alltag
+**Angenehm**
+
+- erleichtert: Die Prüfung ist vorbei, ich bin so erleichtert.
+- stolz: Ich bin stolz auf meine Tochter.
+- zufrieden: Mit dem Ergebnis bin ich zufrieden.
+- gelassen: Sie bleibt auch bei Problemen ruhig und gelassen.
+
+**Unangenehm**
+
+- enttäuscht: Er ist enttäuscht, weil niemand gekommen ist.
+- genervt: Ich bin genervt, der Zug hat schon wieder Verspätung.
+- sauer (umgangssprachlich für „böse“): Bist du sauer auf mich?
+- einsam: Am Anfang war ich in der neuen Stadt oft einsam.
+
+## Die Präposition gehört dazu
+
+| Mit Akkusativ | Mit Dativ |
+| stolz auf | zufrieden mit |
+| sauer auf | enttäuscht von |
+
+„Sich freuen“ hat zwei Präpositionen. Ich freue mich über das Geschenk: Das Geschenk ist schon da. Ich freue mich auf das Wochenende: Das Wochenende kommt noch.
+
+## Diese Paare verwechselt man leicht
+- Ich bin aufgeregt. Das ist mein Gefühl. Der Film ist aufregend. So ist der Film.
+- Mir ist langweilig. Ich weiß nicht, was ich tun soll. „Ich bin langweilig“ bedeutet dagegen: Andere finden mich nicht interessant.
+- Mit einem Adjektiv braucht „fühlen“ ein Pronomen: Ich fühle mich einsam.
+
+> Erzählt dir jemand von einem Gefühl? Du musst nicht sofort einen Rat geben. Sag zum Beispiel: Das kann ich gut verstehen.
+
+Ersetze heute einmal das Wort „gut“. Sag: Ich bin …, weil … Für leichtere Themen passen die [Sätze für den Small Talk](tag:01-02).
+
+quiz: Dein Urlaub beginnt nächste Woche. Was sagst du?
+- [ ] Ich freue mich über den Urlaub nächste Woche.
+- [x] Ich freue mich auf den Urlaub nächste Woche.
+- [ ] Ich freue mich mit den Urlaub nächste Woche.
+! Der Urlaub kommt noch, deshalb brauchst du auf. Mit über sprichst du über etwas, was schon da oder schon passiert ist.
+=== ar
+titel: كلمات المشاعر بالألمانية: أكثر من gut
+seo: المشاعر بالألمانية: كلمات مع حروف الجر والأمثلة
+meta: مرتاح، فخور، منزعج أم هادئ الأعصاب؟ تعلّم التعبير عن مشاعرك بالألمانية مع حرف الجر الصحيح، والفرق بين aufgeregt و aufregend بأمثلة واضحة.
+alt: ثلاثة أصدقاء يتحدثون بصراحة وهم يشربون القهوة
+---
+يسألك صديقك {Wie war dein Tag?} فتجيب {Gut}، وينتهي الكلام. لو قلت {erleichtert} لسألك فورًا عن السبب، فالكلمة تقول إن همًّا كان يشغلك ثم زال.
+
+## ثماني كلمات تعبّر بدقة
+**مشاعر مريحة**
+
+- {erleichtert} مرتاح بعد قلق: {Die Prüfung ist vorbei, ich bin so erleichtert.}
+- {stolz} فخور: {Ich bin stolz auf meine Tochter.}
+- {zufrieden} راضٍ: {Mit dem Ergebnis bin ich zufrieden.}
+- {gelassen} هادئ الأعصاب حتى عند المشكلات: {Sie bleibt immer gelassen.}
+
+**مشاعر مزعجة**
+
+- {enttäuscht} خائب الأمل: {Er ist enttäuscht, weil niemand gekommen ist.}
+- {genervt} منزعج: {Ich bin genervt, der Zug hat schon wieder Verspätung.}
+- {sauer} غاضب، ومعناها الحرفي «حامض»، وهي من لغة الحديث: {Bist du sauer auf mich?}
+- {einsam} وحيد: {Am Anfang war ich in der neuen Stadt oft einsam.}
+
+## لكل شعور حرف جر
+في العربية تقول «فخور بـ» و«راضٍ عن» و«غاضب من». وفي الألمانية أيضًا حرف ثابت لكل صفة، لكنه لا يطابق الحرف العربي، فاحفظه مع الكلمة:
+
+| بالألمانية | بالعربية |
+| {stolz auf} + {Akkusativ} | فخور بـ |
+| {sauer auf} + {Akkusativ} | غاضب من |
+| {zufrieden mit} + {Dativ} | راضٍ عن |
+| {enttäuscht von} + {Dativ} | خائب الأمل من |
+
+وللفعل {sich freuen} حرفان. {Ich freue mich über das Geschenk} تعني أنك فرح بهدية وصلتك. أما {Ich freue mich auf das Wochenende} فتعني أنك تتطلع إلى شيء لم يأتِ بعد.
+
+## كلمات يسهل الخلط بينها
+- {Ich bin aufgeregt} تصف شعورك: متحمس أو متوتر. و{Der Film ist aufregend} تصف الفيلم نفسه: مثير.
+- {Mir ist langweilig} تعني «أشعر بالملل». أما {Ich bin langweilig} فتعني «أنا شخص ممل»! وستجد نمطًا مشابهًا في [أخطاء المبتدئين الشائعة](tag:01-09).
+- مع الصفة يحتاج الفعل {fühlen} إلى ضمير: {Ich fühle mich einsam.}
+
+> إذا حدّثك صديق عن شعوره، فلا تبدأ بالنصيحة. جملة {Das kann ich gut verstehen} «أتفهم ذلك جيدًا» تكفي ليواصل حديثه.
+
+جرّب اليوم أن تستبدل {gut} مرة واحدة بجملة تبدأ بـ {Ich bin …, weil …} واذكر فيها سببًا حقيقيًا.
+
+quiz: تبدأ إجازتك الأسبوع القادم وأنت متشوق إليها. ماذا تقول؟
+- [ ] {Ich freue mich über den Urlaub nächste Woche.}
+- [x] {Ich freue mich auf den Urlaub nächste Woche.}
+- [ ] {Ich freue mich mit den Urlaub nächste Woche.}
+! نستخدم {sich freuen auf} مع شيء قادم، و{sich freuen über} مع شيء موجود أو حدث بالفعل.

@@ -1,0 +1,131 @@
+tag: 04-22
+stufe: B1
+slug_de: die-deutschen-und-der-wald
+links: b1, reading, vocabulary
+siehe: 05-29, 04-08, 03-28
+vokabeln:
+- der Wald, ¨-er | forest | غابة
+- der Waldweg, -e | forest path | طريق في الغابة
+- betreten, betritt, hat betreten | to enter | يدخل
+- das Märchen, - | fairy tale | حكاية خرافية
+- die Sehnsucht, ¨-e | longing | حنين، شوق
+- die Erholung (Sg.) | recreation, rest | استجمام، راحة
+- der Schaden, ¨- | damage | ضرر
+- der Spaziergang, ¨-e | walk | نزهة سيرًا
+=== en
+titel: Why Germans love the forest, and what they argue about
+seo: Why Germans love the forest: history, rules, words
+meta: Forest covers about a third of Germany. Read how it became a symbol, why you may walk in private woods, how the trees are doing and which words help.
+alt: A person stands where a forest path divides in two
+---
+You may walk through a German forest even if it belongs to somebody else. The federal forest act says that entering the forest for recreation is allowed, and this includes private woods. It helps to explain why a walk under trees is such an ordinary Sunday plan for many people.
+
+## A third of the country
+About 11.5 million hectares of Germany are forest, roughly 32 percent of the land (national forest inventory of 2022). Few places are truly wild. Most forests are managed, and wood is an important product. That is why you may meet both walkers and huge machines on the same path.
+
+Of course not everyone in Germany is a forest person. Some prefer the sea, the city or the sofa.
+
+## How trees became a symbol
+Around 1800, the writers and painters of the Romantic period turned the forest into a place of feelings. The author Ludwig Tieck gave German the word {Waldeinsamkeit}: being alone in the forest, in a way that feels good. The fairy tales of the Brothers Grimm did their part. Hansel and Gretel get lost there, and Little Red Riding Hood meets the wolf.
+
+The symbol also has a dark side. Nationalists claimed the "German forest" for themselves, and the Nazis used it in their racist propaganda.
+
+In the 1980s it was worry that brought the forest into the news. {Das Waldsterben}, the dying of the forest, became a national debate and helped to bring in stricter rules on air pollution. The worry has not gone away: in the 2025 survey, only about one tree in five had a crown without damage.
+
+## Rules for your walk
+- Walking is allowed, but at your own risk: {Betreten auf eigene Gefahr}.
+- Bikes and horses must stay on roads and paths. The states add their own details.
+- Some areas can be closed, for example during logging: {Durchgang verboten}.
+- Take your rubbish home and never light a fire.
+
+> A fork in the path? {die Weggabelung} is the word. Ask other walkers: {Welcher Weg führt zurück zum Parkplatz?}
+
+## The forest in everyday German
+{Er sieht den Wald vor lauter Bäumen nicht} is very close to English: he can't see the wood for the trees. The other one is about manners:
+
+- {Wie man in den Wald hineinruft, so schallt es heraus.} The way you call into the forest is the way it echoes back. If you are friendly, people will be friendly to you.
+
+For a famous example, read about [the Black Forest](tag:04-08). Where nature is left more to itself, you are probably in one of the [national parks](tag:05-29).
+
+quiz: Lea has so many details in her notes that she misses the main point. Which sentence fits?
+- [ ] {Wie man in den Wald hineinruft, so schallt es heraus.}
+- [x] {Sie sieht den Wald vor lauter Bäumen nicht.}
+- [ ] {Betreten auf eigene Gefahr.}
+! The trees are the details and the forest is the whole picture. The first saying is about how you treat people, and the last is a sign.
+=== de
+titel: Warum viele Deutsche den Wald lieben
+seo: Die Deutschen und der Wald: Geschichte und Regeln
+meta: Etwa ein Drittel von Deutschland ist Wald. Lies, wie der Wald zum Symbol wurde, was du dort darfst und welche Redewendungen dazu passen.
+alt: Eine Person steht im Wald an einer Weggabelung
+---
+In Deutschland darfst du auch in einem Wald spazieren gehen, der dir nicht gehört. Das Bundeswaldgesetz erlaubt es, den Wald zur Erholung zu betreten. Das gilt auch für private Wälder. Für viele Menschen ist ein Spaziergang im Wald deshalb etwas ganz Normales.
+
+## Ein Drittel des Landes
+Rund 11,5 Millionen Hektar sind Wald. Das sind etwa 32 Prozent der Landesfläche (Bundeswaldinventur 2022). Nur wenige Wälder sind richtig wild. In den meisten wird auch Holz produziert.
+
+Natürlich liebt nicht jeder den Wald. Manche fahren lieber ans Meer oder bleiben zu Hause.
+
+## Wie der Wald zum Symbol wurde
+Um 1800 begann die Zeit der Romantik. Dichter und Maler machten den Wald zu einem Ort der Gefühle. Von Ludwig Tieck stammt das Wort „Waldeinsamkeit“: Man ist allein im Wald und fühlt sich gut dabei. Auch in den Märchen der Brüder Grimm ist der Wald wichtig. Hänsel und Gretel verlaufen sich dort.
+
+Das Symbol wurde aber auch missbraucht. Die Nationalsozialisten benutzten den „deutschen Wald“ für ihre rassistische Propaganda.
+
+In den 1980er-Jahren sprach das ganze Land über das Waldsterben. Die Debatte half dabei, strengere Regeln für saubere Luft durchzusetzen. Sorgen gibt es weiterhin: 2025 hatte nur etwa jeder fünfte Baum eine Krone ohne Schäden.
+
+## Regeln für deinen Spaziergang
+- Du gehst auf eigene Gefahr.
+- Rad fahren und reiten darf man nur auf Straßen und Wegen. Jedes Bundesland hat dazu eigene Regeln.
+- Manche Wege sind gesperrt, zum Beispiel bei Holzarbeiten.
+- Nimm deinen Müll mit und mach kein Feuer.
+
+> Weißt du an einer Weggabelung nicht weiter? Dann frag: „Welcher Weg führt zurück zum Parkplatz?“
+
+## Der Wald in der Sprache
+Wer nur Details sieht und das Wichtige nicht erkennt, der sieht „den Wald vor lauter Bäumen nicht“. Ein anderes Sprichwort lautet: „Wie man in den Wald hineinruft, so schallt es heraus.“ Es bedeutet: Bist du freundlich zu anderen, dann sind sie meistens auch freundlich zu dir.
+
+Einen bekannten Wald lernst du im Artikel über den [Schwarzwald](tag:04-08) kennen. Mehr geschützte Natur gibt es in den [Nationalparks](tag:05-29).
+
+quiz: Lea hat so viele Details notiert, dass sie das Wichtigste nicht mehr erkennt. Was passt?
+- [ ] Wie man in den Wald hineinruft, so schallt es heraus.
+- [x] Sie sieht den Wald vor lauter Bäumen nicht.
+- [ ] Betreten auf eigene Gefahr.
+! Die Bäume sind die Details, der Wald ist das Ganze. Der erste Satz handelt davon, wie man mit Menschen spricht. Der letzte steht auf Schildern.
+=== ar
+titel: لماذا يحب كثير من الألمان الغابة؟
+seo: الألمان والغابة: التاريخ والقواعد والكلمات
+meta: تغطي الغابات نحو ثلث ألمانيا. تعرّف كيف أصبحت الغابة رمزًا، وما المسموح لك فيها، وكيف حال أشجارها اليوم، وأشهر الأمثال الألمانية عنها.
+alt: شخص يقف عند مفترق طريقين في الغابة
+---
+قد تكون الغابة ملكًا خاصًا لشخص ما، ومع ذلك يحق لك أن تتنزه فيها. فالقانون الاتحادي للغابات في ألمانيا يسمح بدخول الغابة من أجل الراحة والاستجمام. لهذا تبدو نزهة الغابة، {der Waldspaziergang}، أمرًا عاديًا جدًا في عطلة نهاية الأسبوع.
+
+## ثلث البلاد تقريبًا
+تبلغ مساحة الغابات نحو 11,5 مليون هكتار، أي قرابة 32 في المئة من مساحة اليابسة (الجرد الاتحادي للغابات عام 2022). ومعظمها ليس بريًا تمامًا، بل يُعتنى به ويُستخرج منه الخشب. لذلك قد ترى على الطريق نفسه متنزهين وآلات ضخمة لقطع الأشجار.
+
+وليس كل من يعيش في ألمانيا عاشقًا للغابة، فمنهم من يفضّل البحر أو المدينة أو أريكة البيت.
+
+## من مكان إلى رمز
+في الشعر العربي تحمل الصحراء معاني الوحدة والحنين. وحول عام 1800 أعطى أدباء الرومانسية الألمانية ورسّاموها الغابة دورًا يشبه ذلك. ومن الكاتب لودفيغ تيك جاءت كلمة {die Waldeinsamkeit}: أن تكون وحدك في الغابة وتشعر بالسكينة. وفي حكايات الأخوين غريم يضيع هانسل وغريتل بين الأشجار، وتلتقي ذات الرداء الأحمر بالذئب.
+
+وللرمز وجه مظلم أيضًا، فقد استغل النازيون فكرة «الغابة الألمانية» في دعايتهم العنصرية.
+
+وفي ثمانينيات القرن العشرين انشغلت البلاد بما سُمّي {das Waldsterben}، أي موت الغابات، وساعد هذا النقاش على تشديد قواعد حماية الهواء. وما زال القلق قائمًا: في مسح عام 2025 كانت شجرة واحدة تقريبًا من كل خمس بتاج سليم بلا أضرار.
+
+## قواعد قبل النزهة
+- الدخول مسموح ولكن على مسؤوليتك: {Betreten auf eigene Gefahr}.
+- الدراجات والخيول على الطرق والممرات فقط، ولكل ولاية تفاصيلها.
+- قد يُغلق جزء من الغابة أثناء قطع الأشجار: {Durchgang verboten}، أي «المرور ممنوع».
+- خذ نفاياتك معك ولا تشعل نارًا.
+
+> إذا احترت عند مفترق طريقين، فاسأل: {Welcher Weg führt zurück zum Parkplatz?} أي طريق يعود إلى موقف السيارات؟
+
+## الغابة في الأمثال
+- {Er sieht den Wald vor lauter Bäumen nicht.} لا يرى الغابة من كثرة الأشجار، أي تشغله التفاصيل عن الصورة الكاملة.
+- {Wie man in den Wald hineinruft, so schallt es heraus.} كما تنادي في الغابة يعود إليك الصدى، أي يعاملك الناس كما تعاملهم.
+
+إذا أردت مثالًا مشهورًا فاقرأ عن [الغابة السوداء](tag:04-08)، أو تعرّف على [المتنزهات الوطنية](tag:05-29).
+
+quiz: كتبت ليا تفاصيل كثيرة حتى لم تعد ترى الفكرة الأساسية. أي جملة تناسبها؟
+- [ ] {Wie man in den Wald hineinruft, so schallt es heraus.}
+- [x] {Sie sieht den Wald vor lauter Bäumen nicht.}
+- [ ] {Betreten auf eigene Gefahr.}
+! الأشجار هي التفاصيل، والغابة هي الصورة الكاملة. أما الجملة الأولى فعن معاملة الناس، والأخيرة عبارة تُكتب على اللافتات.

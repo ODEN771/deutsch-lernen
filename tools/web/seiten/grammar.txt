@@ -1,0 +1,340 @@
+links: exercises, a1, a2, b1
+=== en
+titel: German grammar explained: an overview from A1 to B1
+seo: German grammar explained: tables and examples A1–B1
+meta: German grammar from A1 to B1 on one page: articles in four cases, verb position, present tense, Perfekt, modal verbs and prepositions, with examples.
+alt: A woman writes on a school blackboard
+---
+Six topics carry most German sentences up to B1: articles and cases, verb position, the present tense, the Perfekt, modal verbs and prepositions. Each section below gives you the rule, a table and examples you can reuse. Read one section at a time and build two sentences of your own before you go on.
+
+## Articles in the four cases
+Every German noun is masculine, neuter or feminine. The article shows the gender, and it also shows the job of the noun in the sentence. That job is called the case.
+
+| Case | Masculine | Neuter | Feminine |
+| Nominative (who?) | {der Mann} | {das Kind} | {die Frau} |
+| Accusative (whom, what?) | {den Mann} | {das Kind} | {die Frau} |
+| Dative (to whom?) | {dem Mann} | {dem Kind} | {der Frau} |
+| Genitive (whose?) | {des Mannes} | {des Kindes} | {der Frau} |
+
+The plural is the same for all genders: {die Kinder}, {die Kinder}, {den Kindern}, {der Kinder}. In the dative plural most nouns add {-n}.
+
+| Case | Masculine | Neuter | Feminine |
+| Nominative | {ein Mann} | {ein Kind} | {eine Frau} |
+| Accusative | {einen Mann} | {ein Kind} | {eine Frau} |
+| Dative | {einem Mann} | {einem Kind} | {einer Frau} |
+| Genitive | {eines Mannes} | {eines Kindes} | {einer Frau} |
+
+{ein} has no plural, but {kein} and {mein} do: {keine Kinder}, {keine Kinder}, {keinen Kindern}, {keiner Kinder}.
+
+Here are three cases in one sentence: {Der Vater gibt dem Kind einen Apfel.} The father acts (nominative), the child receives (dative), the apple is given (accusative). Between nominative and accusative only the masculine changes, so watch {der} and {den} first. If gender itself is the problem, start with [how der, die and das work](tag:01-05).
+
+quiz: Which article fits? {Ich suche ___ Schlüssel.} ({der Schlüssel}, singular)
+- [ ] {der}
+- [x] {den}
+- [ ] {dem}
+! {suchen} takes an accusative object, and masculine {der} becomes {den}.
+
+## Verb position
+In a German main clause the conjugated verb is the second element. The first element can be the subject, a time, a place or an object. If it is not the subject, the subject moves behind the verb.
+
+| Sentence type | Verb | Example |
+| Statement | second | {Ich lerne heute Deutsch.} |
+| Statement, time first | second | {Heute lerne ich Deutsch.} |
+| Question with a question word | second | {Wann lernst du Deutsch?} |
+| Yes/no question | first | {Lernst du heute Deutsch?} |
+| Clause with {weil}, {dass}, {wenn} | end | {…, weil ich heute Deutsch lerne.} |
+
+When there are two verb parts, the second part goes to the end: {Ich muss heute Deutsch lernen.} [Separable verbs](tag:01-29) do the same with their prefix: {Der Zug kommt um acht Uhr an.} For more practice, see [why the verb is always second](tag:01-11).
+
+## Present tense endings
+Take the infinitive, remove {-en} and add the ending. Some common verbs also change their vowel, but only with {du} and {er/sie/es}.
+
+| Person | {lernen} | {fahren} | {sein} |
+| {ich} | {lerne} | {fahre} | {bin} |
+| {du} | {lernst} | {fährst} | {bist} |
+| {er/sie/es} | {lernt} | {fährt} | {ist} |
+| {wir} | {lernen} | {fahren} | {sind} |
+| {ihr} | {lernt} | {fahrt} | {seid} |
+| {sie/Sie} | {lernen} | {fahren} | {sind} |
+
+If the stem ends in {-t} or {-d}, an extra {-e-} makes it easier to say: {du arbeitest}, {er arbeitet}. {haben} loses its {b} in two forms: {du hast}, {er hat}. The present also works for the future: {Morgen fahre ich nach Köln.} All patterns are in the article on [present tense endings and vowel changes](tag:01-17).
+
+## Perfekt: talking about the past
+In conversation, the Perfekt is the most common form for past events. It needs a form of {haben} or {sein} in second position and a participle at the end: {Ich habe gestern lange gearbeitet.}
+
+| Verb type | Infinitive | Perfekt |
+| Regular | {machen} | {er hat gemacht} |
+| Irregular | {schreiben} | {er hat geschrieben} |
+| Separable | {einkaufen} | {er hat eingekauft} |
+| Prefix {be-, ver-, er-} … | {besuchen} | {er hat besucht} |
+| Ending {-ieren} | {telefonieren} | {er hat telefoniert} |
+| Movement to a place | {fahren} | {er ist gefahren} |
+
+Most verbs take {haben}. Use {sein} for movement from one place to another ({Sie ist nach Hause gegangen.}), for a change of state ({Er ist eingeschlafen.}) and for {sein} and {bleiben}. For {sein}, {haben} and the modal verbs, the simple past is common in speech too: {ich war}, {ich hatte}, {ich konnte}.
+
+quiz: Which sentence is correct?
+- [ ] {Wir haben nach Berlin gefahren.}
+- [x] {Wir sind nach Berlin gefahren.}
+- [ ] {Wir sind gefahren nach Berlin.}
+! {fahren} is movement to a place, so it takes {sein}. The participle stands at the end.
+
+## Modal verbs
+Modal verbs say whether you can, must or want to do something. {ich} and {er/sie/es} have the same form and no ending. The other verb stands in the infinitive at the end.
+
+| Person | {können} | {müssen} | {wollen} |
+| {ich, er/sie/es} | {kann} | {muss} | {will} |
+| {du} | {kannst} | {musst} | {willst} |
+| {wir, sie/Sie} | {können} | {müssen} | {wollen} |
+| {ihr} | {könnt} | {müsst} | {wollt} |
+
+The others follow the same pattern: {ich darf} (I am allowed to), {ich soll} (I am supposed to), {ich mag} (I like). For polite wishes use {ich möchte}.
+
+> {Du musst nicht kommen} means you don't have to come. {Du darfst nicht kommen} means you are not allowed to.
+
+## Two-way prepositions
+Nine prepositions take either accusative or dative: {an, auf, hinter, in, neben, über, unter, vor, zwischen}. Ask yourself whether something is moving to a new place or already there.
+
+| Where to? Accusative | Where? Dative |
+| {Ich lege das Buch auf den Tisch.} | {Das Buch liegt auf dem Tisch.} |
+| {Ich gehe in die Küche.} | {Ich bin in der Küche.} |
+| {Ich hänge das Bild an die Wand.} | {Das Bild hängt an der Wand.} |
+
+Other prepositions never change. {aus, bei, mit, nach, seit, von, zu} always take the dative; {durch, für, gegen, ohne, um} always take the accusative. More pairs are in [Akkusativ or Dativ](tag:01-23).
+
+quiz: Which form fits? {Die Kinder spielen ___ Garten.} ({der Garten})
+- [ ] {in den}
+- [x] {im}
+- [ ] {ins}
+! The children are already there, so you need the dative: {in dem} becomes {im}.
+
+faq: In which order should I learn German grammar?
+A common order is present tense, main clauses, accusative and modal verbs at A1, then the Perfekt, the dative, two-way prepositions and clauses with {weil} and {dass} at A2. The genitive, relative clauses, the passive and more forms of the Konjunktiv II usually follow at B1.
+
+faq: Which mistake should I fix first?
+Verb position. A wrong article is usually understood, but a verb in the wrong place makes the whole sentence harder to follow. You can test yourself with the [German exercises for A1 to B1](page:exercises).
+=== de
+titel: Deutsche Grammatik im Überblick: A1 bis B1
+seo: Deutsche Grammatik einfach erklärt: Tabellen A1–B1
+meta: Artikel in vier Fällen, Verbposition, Präsens, Perfekt, Modalverben und Wechselpräpositionen: die deutsche Grammatik mit Tabellen und Beispielen.
+alt: Eine Frau schreibt an eine Schultafel
+---
+Sechs Themen sind bis B1 besonders wichtig: Artikel und Fälle, Verbposition, Präsens, Perfekt, Modalverben und Präpositionen. Hier findest du zu jedem Thema eine Regel, eine Tabelle und Beispiele. Lies einen Teil und schreibe dann zwei eigene Sätze.
+
+## Artikel in den vier Fällen
+Jedes Nomen ist maskulin, neutral oder feminin. Der Artikel zeigt auch den Fall. Der Fall sagt: Welche Rolle hat das Nomen im Satz?
+
+| Fall | maskulin | neutral | feminin |
+| Nominativ (wer?) | der Mann | das Kind | die Frau |
+| Akkusativ (wen, was?) | den Mann | das Kind | die Frau |
+| Dativ (wem?) | dem Mann | dem Kind | der Frau |
+| Genitiv (wessen?) | des Mannes | des Kindes | der Frau |
+
+Im Plural gibt es nur eine Form für alle: die Kinder, die Kinder, den Kindern, der Kinder. Im Dativ Plural haben die meisten Nomen ein -n am Ende.
+
+| Fall | maskulin | neutral | feminin |
+| Nominativ | ein Mann | ein Kind | eine Frau |
+| Akkusativ | einen Mann | ein Kind | eine Frau |
+| Dativ | einem Mann | einem Kind | einer Frau |
+| Genitiv | eines Mannes | eines Kindes | einer Frau |
+
+„Ein“ hat keinen Plural, aber „kein“ hat einen: keine Kinder, keine Kinder, keinen Kindern, keiner Kinder.
+
+Ein Satz mit drei Fällen: Der Vater gibt dem Kind einen Apfel. Mehr zum Genus liest du in [der, die, das einfach erklärt](tag:01-05).
+
+quiz: Welcher Artikel passt? Ich suche ___ Schlüssel. (der Schlüssel, Singular)
+- [ ] der
+- [x] den
+- [ ] dem
+! „Suchen“ braucht den Akkusativ. Maskulin wird „der“ zu „den“.
+
+## Wo steht das Verb?
+Im Hauptsatz steht das konjugierte Verb auf Position 2. Auf Position 1 steht das Subjekt oder zum Beispiel eine Zeit. Dann kommt das Subjekt nach dem Verb.
+
+| Satz | Verb | Beispiel |
+| Aussage | Position 2 | Ich lerne heute Deutsch. |
+| Aussage, Zeit am Anfang | Position 2 | Heute lerne ich Deutsch. |
+| W-Frage | Position 2 | Wann lernst du Deutsch? |
+| Ja/Nein-Frage | Position 1 | Lernst du heute Deutsch? |
+| Nebensatz mit weil, dass, wenn | Ende | …, weil ich heute Deutsch lerne. |
+
+Ein zweiter Verbteil steht am Ende: Ich muss heute Deutsch lernen. Auch [trennbare Verben](tag:01-29) machen das so: Der Zug kommt um acht Uhr an. Übe weiter mit [dem Verb auf Position 2](tag:01-11).
+
+## Präsens: die Endungen
+Nimm den Infinitiv ohne -en und ergänze die Endung. Manche Verben ändern bei „du“ und „er/sie/es“ den Vokal.
+
+| Person | lernen | fahren | sein |
+| ich | lerne | fahre | bin |
+| du | lernst | fährst | bist |
+| er/sie/es | lernt | fährt | ist |
+| wir | lernen | fahren | sind |
+| ihr | lernt | fahrt | seid |
+| sie/Sie | lernen | fahren | sind |
+
+Nach -t und -d kommt ein e dazu: du arbeitest, er arbeitet. Bei „haben“ heißt es: du hast, er hat. Alle Muster findest du unter [Präsens: Endungen und Vokalwechsel](tag:01-17).
+
+## Perfekt: über die Vergangenheit sprechen
+Im Gespräch benutzt man meistens das Perfekt. Du brauchst „haben“ oder „sein“ auf Position 2 und das Partizip am Ende: Ich habe gestern lange gearbeitet.
+
+| Verbtyp | Infinitiv | Perfekt |
+| regelmäßig | machen | er hat gemacht |
+| unregelmäßig | schreiben | er hat geschrieben |
+| trennbar | einkaufen | er hat eingekauft |
+| Vorsilbe be-, ver-, er- … | besuchen | er hat besucht |
+| Endung -ieren | telefonieren | er hat telefoniert |
+| Bewegung an einen Ort | fahren | er ist gefahren |
+
+Die meisten Verben brauchen „haben“. „Sein“ steht bei Bewegung von A nach B (Sie ist nach Hause gegangen.), bei einer Veränderung (Er ist eingeschlafen.) und bei „sein“ und „bleiben“.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Wir haben nach Berlin gefahren.
+- [x] Wir sind nach Berlin gefahren.
+- [ ] Wir sind gefahren nach Berlin.
+! „Fahren“ ist eine Bewegung an einen Ort, also „sein“. Das Partizip steht am Ende.
+
+## Modalverben
+Modalverben sagen: Ich kann, ich muss, ich will etwas tun. Das zweite Verb steht im Infinitiv am Ende: Ich kann heute nicht kommen.
+
+| Person | können | müssen | wollen |
+| ich, er/sie/es | kann | muss | will |
+| du | kannst | musst | willst |
+| wir, sie/Sie | können | müssen | wollen |
+| ihr | könnt | müsst | wollt |
+
+Genauso gehen: ich darf, ich soll, ich mag. Für höfliche Wünsche sagst du: ich möchte.
+
+> Du musst nicht kommen = Es ist nicht nötig. Du darfst nicht kommen = Es ist verboten.
+
+## Wechselpräpositionen
+Neun Präpositionen stehen mit Akkusativ oder Dativ: an, auf, hinter, in, neben, über, unter, vor, zwischen. Frag: Wohin? Dann nimmst du den Akkusativ. Frag: Wo? Dann nimmst du den Dativ.
+
+| Wohin? Akkusativ | Wo? Dativ |
+| Ich lege das Buch auf den Tisch. | Das Buch liegt auf dem Tisch. |
+| Ich gehe in die Küche. | Ich bin in der Küche. |
+| Ich hänge das Bild an die Wand. | Das Bild hängt an der Wand. |
+
+Immer mit Dativ stehen: aus, bei, mit, nach, seit, von, zu. Immer mit Akkusativ stehen: durch, für, gegen, ohne, um. Mehr Beispiele gibt es bei [Akkusativ oder Dativ](tag:01-23).
+
+quiz: Was passt? Die Kinder spielen ___ Garten. (der Garten)
+- [ ] in den
+- [x] im
+- [ ] ins
+! Die Kinder sind schon dort: Wo? Also Dativ. „In dem“ wird zu „im“.
+
+faq: In welcher Reihenfolge lerne ich Grammatik?
+Oft lernt man in A1 Präsens, Hauptsatz, Akkusativ und Modalverben. In A2 kommen Perfekt, Dativ, Wechselpräpositionen und Sätze mit „weil“ und „dass“. In B1 folgen meistens Genitiv, Relativsätze, Passiv und mehr Formen vom Konjunktiv II.
+
+faq: Welchen Fehler soll ich zuerst verbessern?
+Die Verbposition. Einen falschen Artikel versteht man meistens trotzdem. Teste dich mit den [Übungen von A1 bis B1](page:exercises).
+=== ar
+titel: قواعد اللغة الألمانية من A1 إلى B1: نظرة شاملة
+seo: قواعد اللغة الألمانية بالجداول والأمثلة A1–B1
+meta: شرح قواعد اللغة الألمانية من A1 إلى B1 في صفحة واحدة: أدوات التعريف في الحالات الأربع، موقع الفعل، المضارع، الماضي، أفعال الكيفية وحروف الجر.
+alt: امرأة تكتب على سبورة مدرسية
+---
+ستة موضوعات تحمل معظم الجمل الألمانية حتى مستوى B1: الأدوات والحالات الإعرابية، وموقع الفعل، والمضارع، والماضي {Perfekt}، وأفعال الكيفية، وحروف الجر. في كل قسم قاعدة وجدول وأمثلة يمكنك استعمالها. اقرأ قسمًا واحدًا، ثم كوّن جملتين من عندك قبل أن تنتقل إلى التالي.
+
+## الأدوات في الحالات الأربع
+الاسم في الألمانية مذكر أو محايد أو مؤنث. والأداة تدل على جنس الاسم وعلى دوره في الجملة أيضًا. في العربية تظهر الحالة بحركة في آخر الكلمة، أما في الألمانية فتظهر غالبًا في الأداة التي تسبقها.
+
+| الحالة | مذكر | محايد | مؤنث |
+| {Nominativ} (الفاعل) | {der Mann} | {das Kind} | {die Frau} |
+| {Akkusativ} (المفعول به المباشر) | {den Mann} | {das Kind} | {die Frau} |
+| {Dativ} (المفعول به غير المباشر) | {dem Mann} | {dem Kind} | {der Frau} |
+| {Genitiv} (المضاف إليه) | {des Mannes} | {des Kindes} | {der Frau} |
+
+الجمع واحد لكل الأجناس: {die Kinder} ثم {die Kinder} ثم {den Kindern} ثم {der Kinder}. وفي {Dativ} الجمع تضاف {-n} إلى معظم الأسماء.
+
+| الحالة | مذكر | محايد | مؤنث |
+| {Nominativ} | {ein Mann} | {ein Kind} | {eine Frau} |
+| {Akkusativ} | {einen Mann} | {ein Kind} | {eine Frau} |
+| {Dativ} | {einem Mann} | {einem Kind} | {einer Frau} |
+| {Genitiv} | {eines Mannes} | {eines Kindes} | {einer Frau} |
+
+ليس للأداة {ein} جمع، لكن {kein} لها جمع: {keine Kinder} ثم {keine Kinder} ثم {keinen Kindern} ثم {keiner Kinder}.
+
+هذه ثلاث حالات في جملة واحدة: {Der Vater gibt dem Kind einen Apfel.} الأب هو الفاعل، والطفل هو الذي يأخذ، والتفاحة هي الشيء المعطى. وبين {Nominativ} و{Akkusativ} لا يتغير إلا المذكر، فابدأ بالانتباه إلى {der} و{den}. وإن كانت مشكلتك في جنس الاسم نفسه فاقرأ [شرح أدوات التعريف الثلاث](tag:01-05).
+
+quiz: ما الأداة المناسبة؟ {Ich suche ___ Schlüssel.} ({der Schlüssel}، مفرد)
+- [ ] {der}
+- [x] {den}
+- [ ] {dem}
+! الفعل {suchen} يحتاج إلى مفعول به في {Akkusativ}، والمذكر {der} يصبح {den}.
+
+## موقع الفعل
+في الجملة الرئيسية يأتي الفعل المصرّف في الموقع الثاني دائمًا. في العربية يمكنك أن تبدأ الجملة بالفعل، أما الجملة الخبرية الألمانية فلا تبدأ به. وإذا بدأت بالزمان أو المكان انتقل الفاعل إلى ما بعد الفعل.
+
+| نوع الجملة | موقع الفعل | مثال |
+| جملة خبرية | الثاني | {Ich lerne heute Deutsch.} |
+| جملة تبدأ بالزمان | الثاني | {Heute lerne ich Deutsch.} |
+| سؤال بأداة استفهام | الثاني | {Wann lernst du Deutsch?} |
+| سؤال جوابه نعم أو لا | الأول | {Lernst du heute Deutsch?} |
+| جملة فرعية مع {weil} أو {dass} أو {wenn} | الأخير | {…, weil ich heute Deutsch lerne.} |
+
+إذا كان في الجملة جزآن للفعل، ذهب الجزء الثاني إلى النهاية: {Ich muss heute Deutsch lernen.} وكذلك [الأفعال المنفصلة](tag:01-29): {Der Zug kommt um acht Uhr an.} وللمزيد اقرأ عن [قاعدة الفعل في الموقع الثاني](tag:01-11).
+
+## نهايات الفعل المضارع
+احذف {-en} من المصدر وأضف النهاية المناسبة. وفي بعض الأفعال الشائعة يتغير حرف العلة أيضًا، ولكن مع {du} و{er/sie/es} فقط.
+
+| الضمير | {lernen} | {fahren} | {sein} |
+| {ich} | {lerne} | {fahre} | {bin} |
+| {du} | {lernst} | {fährst} | {bist} |
+| {er/sie/es} | {lernt} | {fährt} | {ist} |
+| {wir} | {lernen} | {fahren} | {sind} |
+| {ihr} | {lernt} | {fahrt} | {seid} |
+| {sie/Sie} | {lernen} | {fahren} | {sind} |
+
+انتبه إلى الفعل {sein}: العربية تقول «أنا متعب» بلا فعل، والألمانية تحتاج إليه: {Ich bin müde.} وإذا انتهى جذر الفعل بحرف {t} أو {d} أضفنا {e}: {du arbeitest} و{er arbeitet}. أما {haben} ففيه {du hast} و{er hat}. تجد كل الأنماط في [نهايات المضارع وتغيّر حرف العلة](tag:01-17).
+
+## الماضي في المحادثة: {Perfekt}
+في الكلام اليومي يُستعمل {Perfekt} غالبًا للحديث عن الماضي. يتكوّن من {haben} أو {sein} في الموقع الثاني، ومن اسم المفعول {Partizip II} في آخر الجملة: {Ich habe gestern lange gearbeitet.}
+
+| نوع الفعل | المصدر | {Perfekt} |
+| منتظم | {machen} | {er hat gemacht} |
+| غير منتظم | {schreiben} | {er hat geschrieben} |
+| منفصل | {einkaufen} | {er hat eingekauft} |
+| يبدأ بـ {be-} أو {ver-} أو {er-} | {besuchen} | {er hat besucht} |
+| ينتهي بـ {-ieren} | {telefonieren} | {er hat telefoniert} |
+| حركة إلى مكان | {fahren} | {er ist gefahren} |
+
+معظم الأفعال تأخذ {haben}. ونستعمل {sein} مع الانتقال من مكان إلى آخر ({Sie ist nach Hause gegangen.})، ومع تغيّر الحالة ({Er ist eingeschlafen.})، ومع الفعلين {sein} و{bleiben}.
+
+quiz: أي جملة صحيحة؟
+- [ ] {Wir haben nach Berlin gefahren.}
+- [x] {Wir sind nach Berlin gefahren.}
+- [ ] {Wir sind gefahren nach Berlin.}
+! الفعل {fahren} يدل على انتقال إلى مكان فيأخذ {sein}، ويأتي اسم المفعول في آخر الجملة.
+
+## أفعال الكيفية
+تعبّر هذه الأفعال عن القدرة أو الوجوب أو الإرادة. صيغة {ich} هي نفسها صيغة {er/sie/es}، والفعل الثاني يأتي في المصدر في آخر الجملة: {Ich kann heute nicht kommen.}
+
+| الضمير | {können} | {müssen} | {wollen} |
+| {ich, er/sie/es} | {kann} | {muss} | {will} |
+| {du} | {kannst} | {musst} | {willst} |
+| {wir, sie/Sie} | {können} | {müssen} | {wollen} |
+| {ihr} | {könnt} | {müsst} | {wollt} |
+
+وعلى النمط نفسه: {ich darf} (يُسمح لي)، و{ich soll} (يُطلب مني)، و{ich mag} (أحب). وللطلب المهذب قل {ich möchte}.
+
+> {Du musst nicht kommen} تعني: لست مضطرًا إلى المجيء. أما {Du darfst nicht kommen} فتعني: لا يُسمح لك بالمجيء.
+
+## حروف الجر ذات الحالتين
+تسعة حروف تأخذ {Akkusativ} أو {Dativ}: {an, auf, hinter, in, neben, über, unter, vor, zwischen}. اسأل نفسك: هل الشيء ينتقل إلى مكان جديد (إلى أين؟) أم هو موجود فيه (أين؟).
+
+| إلى أين؟ {Akkusativ} | أين؟ {Dativ} |
+| {Ich lege das Buch auf den Tisch.} | {Das Buch liegt auf dem Tisch.} |
+| {Ich gehe in die Küche.} | {Ich bin in der Küche.} |
+| {Ich hänge das Bild an die Wand.} | {Das Bild hängt an der Wand.} |
+
+وهناك حروف لا تتغير حالتها. مع {Dativ} دائمًا: {aus, bei, mit, nach, seit, von, zu}. ومع {Akkusativ} دائمًا: {durch, für, gegen, ohne, um}. وتجد أمثلة أخرى في [متى نسأل «إلى أين؟» ومتى نسأل «أين؟»](tag:01-23).
+
+quiz: ما المناسب؟ {Die Kinder spielen ___ Garten.} ({der Garten})
+- [ ] {in den}
+- [x] {im}
+- [ ] {ins}
+! الأطفال موجودون في المكان، والسؤال «أين؟»، فنستعمل {Dativ}: {in dem} تصبح {im}.
+
+faq: بأي ترتيب أتعلم القواعد الألمانية؟
+الترتيب الشائع في A1 هو المضارع والجملة الرئيسية و{Akkusativ} وأفعال الكيفية. ثم يأتي في A2 {Perfekt} و{Dativ} وحروف الجر ذات الحالتين والجمل مع {weil} و{dass}. وفي B1 يأتي عادةً {Genitiv} وجمل الصلة والمبني للمجهول وصيغ أخرى من {Konjunktiv II}.
+
+faq: ما الخطأ الذي أصححه أولًا؟
+موقع الفعل. فالأداة الخاطئة لا تمنع الفهم في الغالب، أما الفعل في غير مكانه فيجعل الجملة كلها أصعب. اختبر نفسك في صفحة [تمارين الألمانية من A1 إلى B1](page:exercises).

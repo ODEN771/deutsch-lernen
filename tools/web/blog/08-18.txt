@@ -1,0 +1,126 @@
+tag: 08-18
+stufe: B2
+slug_de: hochschulen-in-deutschland
+links: b2, c1, reading
+siehe: 02-19, 01-22, 06-19
+vokabeln:
+- die Hochschule, -n | higher education institution | مؤسسة تعليم عالٍ
+- die Vorlesung, -en | lecture | محاضرة
+- die Forschung, -en | research | بحث علمي
+- der Doktorhut, ¨-e | doctoral hat | قبعة الدكتوراه
+- promovieren, promoviert, hat promoviert | to do a doctorate | يحضّر الدكتوراه أو ينالها
+- der Studiengang, ¨-e | degree programme | برنامج دراسي
+- die Studierenden (Pl.) | students | طلاب الجامعة وطالباتها
+- gründen, gründet, hat gegründet | to found | يؤسّس
+=== en
+titel: German universities: types and traditions
+seo: German universities: types, history and traditions
+meta: Universität, HAW, Kunsthochschule: how German higher education is organised, which university is the oldest and why students knock on tables.
+alt: Friends pull a laughing graduate with a homemade doctoral hat in a cart decorated with sunflowers
+---
+At the end of a lecture in Germany, students usually do not clap. They knock on their tables. Customs like this one sit on top of a system that is larger and more varied than the word "university" suggests.
+
+## Three main types
+The umbrella term is {die Hochschule}. Careful: it does not mean "high school". In 2025 Germany had 422 state and state-recognised {Hochschulen}.
+
+| Type | Focus |
+| {Universität} | research and theory, wide range of subjects, doctorates |
+| {Hochschule für angewandte Wissenschaften (HAW)} | practice, often with a semester at a company |
+| {Kunst-, Musik- und Filmhochschule} | artistic training, usually with an entrance test |
+
+The second group is the largest, with 239 institutions. Many people still use the older name {Fachhochschule}, or {FH}. Both types award bachelor's and master's degrees. For a long time, a HAW could not award a doctorate on its own. In some states, strong research areas at a HAW can now do so; Hesse started in 2016.
+
+There are also dual institutions, for example in Baden-Württemberg, where phases of study and phases at a company alternate.
+
+## Old and new
+Heidelberg is the oldest university in present-day Germany. It was founded in 1386. Others are younger than their professors, and quite a few HAWs grew out of engineering schools.
+
+In the winter semester of 2025/26, about 2.88 million people were studying in the country, according to preliminary official figures.
+
+## Small customs with a long life
+- **c. t. and s. t.:** {10 Uhr c. t.} means the class begins at 10:15. The Latin {cum tempore}, "with time", gives you the {akademische Viertel}. With {s. t.}, {sine tempore}, it begins at 10:00 sharp.
+- **{Der Doktorhut}:** in many places, friends build a hat for someone who has passed the doctorate and decorate it with objects from that person's research and life.
+- **The kiss in Göttingen:** new doctors climb the fountain on the market square, give the {Gänseliesel} statue flowers and kiss her. Many arrive in a decorated handcart.
+
+## Words that show respect
+Official texts often say {Studierende} instead of {Studenten}, because the form includes everyone. In emails to staff you write {Sehr geehrte Frau Professorin Kaya} or {Sehr geehrter Herr Dr. Lenz}. When someone offers a simpler form, you can use it.
+
+Costs, deadlines and language certificates are covered in [studying in Germany](tag:02-19). If you prefer to earn money while you learn, look at the [Ausbildung](tag:01-22).
+
+quiz: The plan says: {Die Vorlesung beginnt um 10 Uhr c. t.} When does it start?
+- [ ] {um 9.45 Uhr}
+- [ ] {um 10 Uhr}
+- [x] {um 10.15 Uhr}
+! {C. t.} stands for {cum tempore}: the class begins a quarter of an hour later. With {s. t.} it would start at ten o'clock exactly.
+=== de
+titel: Hochschulen in Deutschland: Typen und Bräuche
+seo: Hochschulen in Deutschland: Typen und Traditionen
+meta: Universität, HAW oder Kunsthochschule? Ein Überblick über das deutsche Hochschulsystem, die älteste Universität und Bräuche wie den Doktorhut.
+alt: Freunde ziehen eine lachende Absolventin mit gebasteltem Doktorhut in einem Wagen mit Sonnenblumen
+---
+Am Ende einer Vorlesung wird in Deutschland meistens nicht geklatscht, sondern auf den Tisch geklopft. Solche Bräuche gehören zu einem System, das vielfältiger ist, als das Wort „Universität“ vermuten lässt.
+
+## Drei große Gruppen
+Der Oberbegriff lautet „Hochschule“. Im Jahr 2025 gab es in Deutschland 422 staatliche und staatlich anerkannte Hochschulen.
+
+| Typ | Schwerpunkt |
+| Universität | Forschung und Theorie, viele Fächer, Promotion |
+| Hochschule für angewandte Wissenschaften (HAW) | Praxis, oft mit einem Semester im Betrieb |
+| Kunst-, Musik- und Filmhochschule | künstlerische Ausbildung, meist mit Aufnahmeprüfung |
+
+Die HAW bilden mit 239 Einrichtungen die größte Gruppe. Viele sagen noch „Fachhochschule“ oder kurz „FH“. Bachelor und Master kann man an beiden Typen machen. Einen Doktortitel durften die HAW lange nicht selbst verleihen. In einigen Bundesländern ist das forschungsstarken Bereichen inzwischen erlaubt; Hessen begann damit 2016.
+
+## Alt und neu
+Die älteste Universität im heutigen Deutschland ist Heidelberg. Sie wurde 1386 gegründet. Im Wintersemester 2025/26 studierten nach vorläufigen amtlichen Zahlen rund 2,88 Millionen Menschen in Deutschland.
+
+## Bräuche, die geblieben sind
+- **c. t. und s. t.:** „10 Uhr c. t.“ bedeutet, dass die Veranstaltung um 10.15 Uhr beginnt. Das nennt man das akademische Viertel. Bei „s. t.“ geht es pünktlich um 10 Uhr los.
+- **Der Doktorhut:** Vielerorts basteln Freunde nach der bestandenen Promotion einen Hut und schmücken ihn mit Gegenständen aus Forschung und Leben.
+- **Der Kuss in Göttingen:** Frisch Promovierte klettern auf den Brunnen am Markt, schenken dem Gänseliesel Blumen und küssen die Figur. Viele kommen in einem geschmückten Bollerwagen.
+
+## Der richtige Ton
+In offiziellen Texten steht häufig „Studierende“ statt „Studenten“, weil diese Form alle einschließt. In E-Mails schreibt man „Sehr geehrte Frau Professorin Kaya“ oder „Sehr geehrter Herr Dr. Lenz“, bis jemand eine einfachere Anrede anbietet.
+
+Kosten, Fristen und Sprachnachweise behandelt der Text über das [Studium in Deutschland](tag:02-19). Wer beim Lernen schon Geld verdienen möchte, findet Informationen zur [Ausbildung](tag:01-22).
+
+quiz: Im Plan steht: „Die Vorlesung beginnt um 10 Uhr c. t.“ Wann geht es los?
+- [ ] um 9.45 Uhr
+- [ ] um 10 Uhr
+- [x] um 10.15 Uhr
+! „C. t.“ steht für „cum tempore“. Die Veranstaltung beginnt eine Viertelstunde später. Bei „s. t.“ wäre es genau zehn Uhr.
+=== ar
+titel: الجامعات الألمانية: أنواعها وتقاليدها
+seo: الجامعات في ألمانيا: الأنواع والتاريخ والتقاليد
+meta: ما الفرق بين Universität وHAW؟ وما أقدم جامعة في ألمانيا؟ ولماذا يطرق الطلاب على الطاولات؟ نظرة على التعليم العالي الألماني وتقاليده.
+alt: أصدقاء يجرّون خرّيجة ضاحكة تلبس قبعة دكتوراه مصنوعة يدويًا في عربة مزينة بزهور دوّار الشمس
+---
+حين تنتهي المحاضرة في ألمانيا لا يصفق الطلاب عادةً، بل يطرقون على الطاولات بأيديهم. إنها طريقتهم في الشكر. ووراء هذه العادة نظام تعليم أوسع مما توحي به كلمة «جامعة».
+
+## ثلاثة أنواع رئيسية
+الكلمة الجامعة هي {die Hochschule}، ومعناها الحرفي «المدرسة العليا»، لكنها لا تعني المدرسة الثانوية. وفي عام 2025 كان في ألمانيا 422 مؤسسة تعليم عالٍ حكومية أو معترفًا بها.
+
+| النوع | محور الدراسة |
+| {Universität} | البحث والنظرية، تخصصات كثيرة، الدكتوراه |
+| {Hochschule für angewandte Wissenschaften (HAW)} | التطبيق، وغالبًا فصل عملي في شركة |
+| {Kunst-, Musik- und Filmhochschule} | الفنون، مع اختبار قبول في العادة |
+
+المجموعة الثانية هي الأكبر، وتضم 239 مؤسسة، وما زال كثيرون يسمّونها {Fachhochschule} أو {FH}. ويمكنك أن تنال البكالوريوس والماجستير في النوعين. أما الدكتوراه فلم يكن يحق لمؤسسات {HAW} أن تمنحها بنفسها زمنًا طويلًا، ثم سمحت بعض الولايات بذلك لأقسامها القوية في البحث، وبدأت هسن بذلك عام 2016.
+
+## القديم والجديد
+أقدم جامعة في ألمانيا الحالية هي هايدلبرغ، وقد تأسست عام 1386. وبلغ عدد الطلاب في الفصل الشتوي 2025/2026 نحو 2.88 مليون بحسب أرقام رسمية أولية.
+
+## عادات ما زالت حية
+- **{c. t.} و{s. t.}:** إذا قرأت {10 Uhr c. t.} فالمحاضرة تبدأ في العاشرة والربع. ويُسمى هذا {das akademische Viertel} أي «الربع الأكاديمي». أما {s. t.} فتعني العاشرة تمامًا.
+- **{Der Doktorhut}:** في أماكن كثيرة يصنع الأصدقاء قبعة لمن نال الدكتوراه، ويزينونها بأشياء من بحثه وحياته.
+- **قبلة غوتينغن:** يتسلق حاملو الدكتوراه الجدد النافورة في ساحة السوق، ويقدمون الزهور لتمثال {Gänseliesel} (راعية الإوز) ويقبّلونه. ويصل كثيرون في عربة يد مزينة.
+
+## كلمات تدل على الاحترام
+تستعمل النصوص الرسمية كثيرًا كلمة {Studierende} بدل {Studenten} لأنها تشمل الجميع. وفي الرسائل تكتب {Sehr geehrte Frau Professorin Kaya} أو {Sehr geehrter Herr Dr. Lenz} إلى أن يُعرض عليك أسلوب أبسط.
+
+التكاليف والمواعيد وشهادات اللغة في مقال [الدراسة في ألمانيا](tag:02-19). وإذا أردت أن تكسب المال وأنت تتعلم فاقرأ عن [التدريب المهني Ausbildung](tag:01-22).
+
+quiz: في الجدول: {Die Vorlesung beginnt um 10 Uhr c. t.} متى تبدأ؟
+- [ ] {um 9.45 Uhr}
+- [ ] {um 10 Uhr}
+- [x] {um 10.15 Uhr}
+! {C. t.} اختصار {cum tempore}، أي أن البداية بعد ربع ساعة. أما مع {s. t.} فتبدأ في العاشرة تمامًا.

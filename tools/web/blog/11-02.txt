@@ -1,0 +1,155 @@
+tag: 11-02
+stufe: A2
+slug_de: deutsch-lernen-an-dunklen-abenden
+links: a2, exercises, courses
+siehe: 01-15, 03-27, 02-28
+vokabeln:
+- dunkel | dark | مظلم
+- die Lampe, -n | lamp | مصباح
+- müde | tired | متعب، نعسان
+- abends | in the evening(s) | مساءً، في المساء عادةً
+- anmachen, macht an, hat angemacht | to switch on | يشغّل
+- der Zettel, - | slip of paper, note | ورقة صغيرة، قصاصة
+- die Aufgabe, -n | task, exercise | مهمة، تمرين
+- anfangen, fängt an, hat angefangen | to begin | يبدأ
+=== en
+titel: How to study German better on dark evenings
+seo: Study German on dark evenings: a plan that works
+meta: It gets dark early and you are tired after work. Choose the right task for your energy, prepare the first step and follow a calm three-evening German plan.
+alt: A person writes in a notebook at a desk by a window, with a lit old town outside in the evening
+---
+In early November the sun sets in Berlin at about half past four. If you work or study all day, your German begins after dark, and the sofa is a strong competitor. You will not win with more discipline alone. It is easier to match the task to the energy you have left.
+
+## Sort your tasks by energy
+Make three short lists. When the evening comes, you do not have to think, you only choose.
+
+| Energy | Task |
+| high | write a text, learn a new grammar point |
+| medium | do an exercise, read a short article |
+| low | listen to a dialogue you know, repeat ten words |
+
+Low energy is not a lost evening. A known dialogue in the kitchen still counts. Keep new grammar for the evening when you feel most awake, or for a light Saturday morning.
+
+## Prepare the first minute
+Starting is the hardest part, so do it earlier in the day. Put the book on the desk, open at the right page. Write the first task on a piece of paper: {Seite 34, Aufgabe 2}. Later you only have to sit down and switch on the lamp.
+
+A fixed sign helps too: the same chair, the same lamp, a cup of tea. After a while, the lamp means {Jetzt fange ich an.}
+
+## Three evenings, not seven
+A plan with gaps survives a bad week. For example:
+
+1. **Monday:** 25 minutes for something new
+2. **Wednesday:** 15 minutes of listening, then say three sentences aloud
+3. **Friday:** write five sentences about the week
+
+On the other days, a few words on the bus are enough. If you prefer something small every day, use the [15-minute routine](tag:01-15) instead. For the Friday text, the [tiny diary](tag:02-28) gives you ideas.
+
+> Decide when you stop, too. {Um neun mache ich Schluss.} A clear end makes the start easier tomorrow.
+
+## Use the season for your German
+Dark evenings bring their own useful sentences:
+
+- {Es wird früh dunkel.} It gets dark early.
+- {Ich mache die Lampe an.} I'm switching on the lamp.
+- {Abends bin ich oft müde.} In the evenings I'm often tired.
+- {Heute Abend lerne ich nur zehn Minuten.} This evening I'm only studying for ten minutes.
+
+Notice the small difference: {abends}, with a small {a} and {-s}, means every evening or usually. {Heute Abend} is only today, and {Abend} has a capital letter.
+
+One more thing: if you are really exhausted, sleep. The words will still be there tomorrow.
+
+quiz: Complete the sentence: {Es wird früh dunkel. Deshalb ___.}
+- [ ] {ich mache die Lampe an}
+- [x] {mache ich die Lampe an}
+- [ ] {anmache ich die Lampe}
+! {Deshalb} takes position one, so the verb {mache} comes next, then {ich}. The prefix {an} goes to the end.
+=== de
+titel: Dunkle Abende: So lernst du trotzdem gut Deutsch
+seo: Deutsch lernen im Winter: Tipps für dunkle Abende
+meta: Du bist abends müde, und draußen ist es dunkel? Mit drei kleinen Listen und einem Plan für drei Abende lernst du trotzdem Deutsch.
+alt: Ein Mensch schreibt am Schreibtisch vor einem Fenster, draußen leuchtet am Abend eine alte Stadt
+---
+Anfang November geht die Sonne in Berlin ungefähr um halb fünf unter. Du kommst nach Hause, es ist dunkel, und du bist müde. Dann brauchst du keinen großen Plan. Du brauchst die richtige Aufgabe.
+
+## Wie viel Energie hast du?
+
+| Energie | Aufgabe |
+| viel | einen Text schreiben, neue Grammatik lernen |
+| normal | eine Übung machen, einen kurzen Text lesen |
+| wenig | einen bekannten Dialog hören, zehn Wörter wiederholen |
+
+Auch ein kurzer Abend ist gut. Neue Grammatik kannst du am Samstagmorgen lernen.
+
+## Bereite den Anfang vor
+Der Anfang ist oft schwer. Leg dein Buch schon am Morgen auf den Tisch. Schreib auf einen Zettel: „Seite 34, Aufgabe 2“. Am Abend setzt du dich nur hin und machst die Lampe an.
+
+## Drei Abende in der Woche
+1. **Montag:** 25 Minuten etwas Neues lernen
+2. **Mittwoch:** 15 Minuten hören und drei Sätze laut sagen
+3. **Freitag:** fünf Sätze über die Woche schreiben
+
+An den anderen Tagen lernst du ein paar Wörter im Bus. Möchtest du lieber jeden Tag lernen? Dann passt der Plan mit [15 Minuten am Tag](tag:01-15). Ideen für deine fünf Sätze findest du beim [kleinen Tagebuch](tag:02-28).
+
+> Plane auch das Ende: „Um neun mache ich Schluss.“
+
+## Sätze für dunkle Tage
+- Es wird früh dunkel.
+- Ich mache die Lampe an.
+- Abends bin ich oft müde.
+- Heute Abend lerne ich nur zehn Minuten.
+
+„Abends“ heißt: jeden Abend oder meistens am Abend. Man schreibt es klein. „Heute Abend“ ist nur heute.
+
+Bist du sehr müde? Dann geh schlafen. Morgen ist auch noch ein Tag.
+
+quiz: Ergänze: Es wird früh dunkel. Deshalb ___.
+- [ ] ich mache die Lampe an
+- [x] mache ich die Lampe an
+- [ ] anmache ich die Lampe
+! „Deshalb“ steht auf Position 1. Dann kommt das Verb „mache“ und danach „ich“. „An“ steht am Ende.
+=== ar
+titel: كيف تدرس الألمانية في أمسيات الشتاء المظلمة؟
+seo: دراسة الألمانية في الشتاء: خطة للأمسيات المظلمة
+meta: تعود إلى البيت متعبًا والظلام قد حل؟ اختر المهمة المناسبة لطاقتك وجهّز الدقيقة الأولى واتبع خطة هادئة من ثلاث أمسيات في الأسبوع.
+alt: شخص يكتب في دفتر على مكتب بجانب نافذة تظهر منها مدينة قديمة مضاءة في المساء
+---
+من يقضي شتاءه الأول في ألمانيا يفاجئه الظلام المبكر: في أوائل نوفمبر تغرب الشمس في برلين نحو الرابعة والنصف. تعود إلى البيت وقد حل الليل، والأريكة تناديك. لا تلم نفسك على قلة الهمة، بل اختر مهمة تناسب ما بقي من طاقتك.
+
+## رتّب المهام بحسب طاقتك
+
+| الطاقة | المهمة |
+| عالية | كتابة نص، أو تعلم قاعدة جديدة |
+| متوسطة | حل تمرين، أو قراءة نص قصير |
+| قليلة | الاستماع إلى حوار تعرفه، أو مراجعة عشر كلمات |
+
+اكتب القوائم مرة واحدة، ثم اختر منها كل مساء من دون تفكير طويل. والحوار المألوف الذي تسمعه وأنت تطبخ محسوب أيضًا. أما القاعدة الجديدة فاتركها لأكثر أمسياتك نشاطًا، أو لصباح السبت.
+
+## جهّز الدقيقة الأولى
+البداية أصعب ما في الأمر، فقدّمها إلى الصباح: ضع الكتاب على المكتب مفتوحًا على الصفحة المطلوبة، واكتب على ورقة أول مهمة: {Seite 34, Aufgabe 2}. في المساء لن يبقى عليك إلا أن تجلس وتشغّل المصباح.
+
+ويفيدك أن تثبت العلامة نفسها: الكرسي ذاته والمصباح ذاته وكوب الشاي. ومع الوقت يصبح ضوء المصباح إشارة تقول {Jetzt fange ich an}، أي الآن أبدأ.
+
+## ثلاث أمسيات لا سبع
+1. **الاثنين:** 25 دقيقة لشيء جديد
+2. **الأربعاء:** 15 دقيقة استماع ثم ثلاث جمل بصوت مسموع
+3. **الجمعة:** خمس جمل مكتوبة عن أسبوعك
+
+وفي بقية الأيام تكفيك بضع كلمات في الحافلة. وإن كنت تفضل القليل كل يوم، فاتبع [روتين الربع ساعة](tag:01-15). وتجد أفكارًا لجمل الجمعة في مقال [اليوميات الصغيرة](tag:02-28).
+
+> حدد وقت النهاية أيضًا: {Um neun mache ich Schluss.} أنتهي في التاسعة. فالنهاية الواضحة تسهّل بداية الغد.
+
+## جمل من وحي الموسم
+- {Es wird früh dunkel.} يحل الظلام مبكرًا.
+- {Ich mache die Lampe an.} أشغّل المصباح.
+- {Abends bin ich oft müde.} أكون متعبًا في المساء غالبًا.
+- {Heute Abend lerne ich nur zehn Minuten.} سأدرس هذا المساء عشر دقائق فقط.
+
+لاحظ الفرق: {abends} بحرف صغير تعني «في المساء عادةً»، أما {heute Abend} فتعني «مساء اليوم» فقط، و{Abend} فيها بحرف كبير.
+
+وإن كنت منهكًا حقًا فنم. الكلمات لن تهرب، وغدًا يوم آخر.
+
+quiz: أكمل الجملة: {Es wird früh dunkel. Deshalb ___.}
+- [ ] {ich mache die Lampe an}
+- [x] {mache ich die Lampe an}
+- [ ] {anmache ich die Lampe}
+! تشغل {deshalb} الموقع الأول، فيليها الفعل {mache} ثم {ich}، وتذهب السابقة {an} إلى آخر الجملة.

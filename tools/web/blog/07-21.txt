@@ -1,0 +1,154 @@
+tag: 07-21
+stufe: B1
+slug_de: infinitiv-mit-zu
+links: grammar, b1, exercises, writing
+siehe: 02-03, 01-29, 07-03
+vokabeln:
+- versuchen, versucht, hat versucht | to try | يحاول
+- vergessen, vergisst, hat vergessen | to forget | ينسى
+- vorhaben, hat vor, hat vorgehabt | to intend, to plan | ينوي
+- aufhören, hört auf, hat aufgehört | to stop (doing) | يتوقف عن
+- die Lust (nur Singular) | desire, wish to do something | رغبة
+- das Ziel, -e | goal, finishing line | هدف، خط النهاية
+- schaffen, schafft, hat geschafft | to manage, to succeed | ينجح في، يتمكن من
+=== en
+titel: Infinitive with zu: where it goes and when to leave it out
+seo: German infinitive with zu: rules and examples
+meta: When German needs zu before the infinitive, why it slips into anzurufen, which verbs never take it and where the comma goes under current rules.
+alt: A runner throws up his arms at the finishing line while people clap
+---
+{Er hat es geschafft, ins Ziel zu kommen.} He has managed to reach the finishing line. The second half of this sentence has no subject and no conjugated verb. It has only an infinitive with {zu}, waiting at the end.
+
+## What calls for zu
+A verb, a noun or an adjective in the first part opens the door:
+
+| Trigger | Example |
+| verb: {versuchen, vergessen, anfangen, vorhaben} | {Ich versuche, jeden Tag zu laufen.} |
+| noun: {Lust, Zeit, Angst, die Idee} | {Hast du Lust, heute ins Kino zu gehen?} |
+| {es ist} + adjective | {Es ist schwer, früh aufzustehen.} |
+
+Both halves share the same person. If somebody else does the second action, you often need {dass}: {Ich hoffe, dich bald zu sehen}, but {Ich hoffe, dass du bald kommst.}
+
+## Zu inside the verb
+With separable verbs {zu} moves between the prefix and the verb, and everything is written as one word:
+
+- {anrufen: Vergiss nicht, deine Mutter anzurufen.}
+- {einkaufen: Ich habe keine Zeit, heute einzukaufen.}
+- {mitkommen: Hast du Lust mitzukommen?}
+
+Prefixes that do not separate leave {zu} outside: {Ich versuche, alles zu verstehen.} If you are unsure which verb splits, look at [separable verbs](tag:01-29).
+
+## No zu here
+After [modal verbs](tag:02-03) the infinitive stands alone: {Ich muss heute arbeiten.} The same goes for {werden} in the future, and usually for {gehen, lassen, sehen} and {hören}: {Wir gehen schwimmen. Ich höre dich singen.}
+
+One verb looks like a modal and behaves differently in written German: {Du brauchst nicht zu warten.} You don't have to wait.
+
+## The comma
+The official rules were revised in 2024, and commas are now easier to decide:
+
+1. The infinitive has company, such as an object or a time: write a comma. {Ich habe vergessen, die Tür zu schließen.}
+2. It is only {zu} plus the verb: the comma is your choice. {Ich habe keine Lust(,) zu kochen.}
+3. After {brauchen, scheinen} and after {haben} or {sein} with {zu} in the sense of "must" or "can", there is no comma: {Das Problem scheint gelöst zu sein. Ich habe viel zu tun.}
+
+With some verbs, for example {versuchen} and {versprechen}, both versions are allowed even in the first case. A comma is still a safe habit there. {Um … zu, ohne … zu} and {statt … zu} always get one, and [um … zu or damit](tag:07-03) explains the first of them.
+
+> Finish these three about yourself: {Ich habe vor, … Es macht mir Spaß, … Ich habe keine Lust, …} Use a separable verb in at least one.
+
+quiz: Complete the sentence: {Ich habe vergessen, dich ___.}
+- [ ] {zu anrufen}
+- [x] {anzurufen}
+- [ ] {anrufen zu}
+! {Anrufen} is separable, so {zu} goes between {an} and {rufen}, and you write one word: {anzurufen}.
+=== de
+titel: Infinitiv mit zu: Stellung, Komma und Ausnahmen
+seo: Infinitiv mit zu: Regeln, Komma und Beispiele
+meta: Wann brauchst du zu vor dem Infinitiv? Warum heißt es anzurufen, und wo steht ein Komma? Die Regeln mit einer Tabelle und vielen Beispielen.
+alt: Ein Läufer reißt im Ziel die Arme hoch, Zuschauer klatschen
+---
+Der Läufer hat es geschafft, ins Ziel zu kommen. Im zweiten Teil gibt es kein Subjekt und kein konjugiertes Verb. Am Ende steht nur der Infinitiv mit „zu“.
+
+## Wann brauchst du „zu“?
+
+| Auslöser | Beispiel |
+| Verb: versuchen, vergessen, anfangen, vorhaben | Ich versuche, jeden Tag zu laufen. |
+| Nomen: Lust, Zeit, Angst, Idee | Hast du Lust, heute ins Kino zu gehen? |
+| es ist + Adjektiv | Es ist schwer, früh aufzustehen. |
+
+Meistens geht es in beiden Teilen um dieselbe Person: Ich hoffe, dich bald zu sehen. Bei zwei Personen nimmst du oft „dass“: Ich hoffe, dass du bald kommst.
+
+## „Zu“ mitten im Verb
+Bei [trennbaren Verben](tag:01-29) steht „zu“ zwischen der Vorsilbe und dem Verb. Du schreibst alles zusammen:
+
+- Vergiss nicht, deine Mutter anzurufen.
+- Ich habe keine Zeit, heute einzukaufen.
+
+Bei untrennbaren Verben bleibt „zu“ allein: Ich versuche, alles zu verstehen.
+
+## Hier steht kein „zu“
+Nach [Modalverben](tag:02-03) steht der Infinitiv ohne „zu“: Ich muss heute arbeiten. Das gilt auch für „werden“ im Futur und meistens für gehen, lassen, sehen und hören: Wir gehen schwimmen.
+
+Bei „brauchen“ ist es im geschriebenen Deutsch anders: Du brauchst nicht zu warten.
+
+## Das Komma
+So steht es in den amtlichen Regeln seit 2024:
+
+1. Beim Infinitiv stehen noch andere Wörter? Dann schreib ein Komma: Ich habe vergessen, die Tür zu schließen.
+2. Es gibt nur „zu“ und das Verb? Dann kannst du wählen: Ich habe keine Lust(,) zu kochen.
+3. Nach brauchen und scheinen und bei „haben zu“ und „sein zu“ (= müssen oder können) steht kein Komma: Ich habe viel zu tun.
+
+Bei einigen Verben, zum Beispiel versuchen und versprechen, ist das Komma auch im ersten Fall frei. Vor „um … zu“, „ohne … zu“ und „statt … zu“ steht immer eins, wenn der Hauptsatz vorn steht. Mehr über das Ziel einer Handlung liest du bei [um … zu und damit](tag:07-03).
+
+> Ergänze drei Sätze über dich: Ich habe vor, … Es macht mir Spaß, … Ich habe keine Lust, …
+
+quiz: Ergänze: Ich habe vergessen, dich ___.
+- [ ] zu anrufen
+- [x] anzurufen
+- [ ] anrufen zu
+! „Anrufen“ ist trennbar. Deshalb steht „zu“ zwischen „an“ und „rufen“, und du schreibst ein Wort: anzurufen.
+=== ar
+titel: المصدر مع zu في الألمانية: موضعه ومتى نحذفه
+seo: المصدر مع zu في الألمانية: القاعدة والفاصلة
+meta: متى تحتاج إلى zu قبل المصدر الألماني، ولماذا نكتب anzurufen كلمة واحدة، وأي أفعال لا تقبلها، وأين توضع الفاصلة وفق القواعد الحالية.
+alt: عدّاء يرفع ذراعيه عند خط النهاية والناس يصفقون
+---
+تقول العربية «أحاول أن أفهم»، فتأتي بعد «أن» بفعل مصرَّف يظهر فيه الفاعل. أما الألمانية فتكتفي بالمصدر وقبله {zu}: {Ich versuche, alles zu verstehen.} لا فاعل في الجزء الثاني ولا تصريف، والمصدر ينتظر في آخر الجملة.
+
+## ما الذي يستدعي zu؟
+فعل أو اسم أو صفة في الجزء الأول:
+
+| السبب | مثال |
+| فعل: {versuchen, vergessen, anfangen, vorhaben} | {Ich versuche, jeden Tag zu laufen.} |
+| اسم: {Lust, Zeit, Angst, die Idee} | {Hast du Lust, heute ins Kino zu gehen?} |
+| {es ist} مع صفة | {Es ist schwer, früh aufzustehen.} |
+
+الفاعل في الجزأين واحد عادةً: {Ich hoffe, dich bald zu sehen.} آمل أن أراك قريبًا. فإذا اختلف الفاعل احتجت غالبًا إلى {dass}: {Ich hoffe, dass du bald kommst.} آمل أن تأتي قريبًا.
+
+## zu داخل الفعل نفسه
+مع [الأفعال المنفصلة](tag:01-29) تدخل {zu} بين السابقة والفعل، ويُكتب كل ذلك كلمة واحدة:
+
+- {Vergiss nicht, deine Mutter anzurufen.} لا تنسَ أن تتصل بأمك.
+- {Ich habe keine Zeit, heute einzukaufen.} ليس لدي وقت للتسوق اليوم.
+
+أما الأفعال غير المنفصلة فتبقى {zu} قبلها كلمة مستقلة: {zu verstehen, zu bezahlen}.
+
+## متى لا نستعمل zu؟
+بعد [الأفعال المساعدة مثل müssen وkönnen](tag:02-03) يأتي المصدر وحده: {Ich muss heute arbeiten.} وكذلك بعد {werden} في المستقبل، وفي الغالب بعد {gehen} و{lassen} و{sehen} و{hören}: {Wir gehen schwimmen.} نذهب للسباحة.
+
+وانتبه إلى {brauchen}، فهي في اللغة المكتوبة تحتاج إلى {zu}: {Du brauchst nicht zu warten.} لا داعي لأن تنتظر.
+
+## أين الفاصلة؟
+عُدّلت القواعد الرسمية عام 2024، وصار القرار أسهل:
+
+1. إذا رافقت المصدر كلمات أخرى فضع فاصلة: {Ich habe vergessen, die Tür zu schließen.}
+2. إذا لم يكن هناك إلا {zu} والفعل فالخيار لك: {Ich habe keine Lust(,) zu kochen.}
+3. لا فاصلة بعد {brauchen} و{scheinen}، ولا مع {haben zu} و{sein zu} بمعنى «يجب» أو «يمكن»: {Ich habe viel zu tun.}
+
+ومع أفعال قليلة مثل {versuchen} و{versprechen} يجوز الوجهان حتى في الحالة الأولى، والفاصلة هناك عادة آمنة. أما {um … zu} و{ohne … zu} و{statt … zu} فلها فاصلة دائمًا، وتجد شرح الأولى في مقال [um … zu وdamit](tag:07-03).
+
+> أكمل ثلاث جمل عن نفسك: {Ich habe vor, … Es macht mir Spaß, … Ich habe keine Lust, …} واستعمل فعلًا منفصلًا في واحدة منها على الأقل.
+
+quiz: أكمل الجملة: {Ich habe vergessen, dich ___.}
+- [ ] {zu anrufen}
+- [x] {anzurufen}
+- [ ] {anrufen zu}
+! {Anrufen} فعل منفصل، لذلك تدخل {zu} بين {an} و{rufen} وتُكتب كلمة واحدة: {anzurufen}.

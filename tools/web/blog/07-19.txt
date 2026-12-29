@@ -1,0 +1,130 @@
+tag: 07-19
+stufe: B1
+slug_de: was-ist-ein-schuetzenfest
+links: reading, b1, vocabulary
+siehe: 04-28, 04-30, 02-11
+vokabeln:
+- das Schützenfest, -e | marksmen's festival | مهرجان الرماة
+- der Schützenverein, -e | shooting club | نادي الرماة
+- der Umzug, ¨-e | parade; also: house move | موكب؛ وأيضًا: انتقال إلى بيت جديد
+- schießen, schießt, hat geschossen | to shoot | يطلق النار، يرمي
+- die Tradition, -en | tradition | تقليد
+- das Festzelt, -e | festival tent | خيمة المهرجان
+- der Festplatz, ¨-e | fairground | ساحة المهرجان
+=== en
+titel: What is a Schützenfest?
+seo: What is a Schützenfest? German festival explained
+meta: Parade, brass bands, funfair and a king for one year: what happens at a German Schützenfest, where it comes from and why Hannover's is so famous.
+alt: Many people eat at a long table in a decorated street while children play, seen from above
+---
+A brass band turns the corner, people in green or dark uniforms march behind it, and somewhere there is a king who works in an office on Monday. In parts of Germany this is a normal summer weekend. The town is celebrating its {Schützenfest}.
+
+## What happens there
+{Der Schütze} is a marksman, {die Schützin} a markswoman. The hosts are the local shooting clubs, {die Schützenvereine}. Every place has its own programme, but three parts are common:
+
+1. **The competition.** Members shoot at a target, in some places at a wooden bird on a high pole. The winner becomes {Schützenkönig} or {Schützenkönigin}, usually for one year.
+2. **The parade**, {der Umzug}, with music, flags and often guests from neighbouring clubs.
+3. **The party**, in {das Festzelt} or on the fairground, with rides, food and dancing.
+
+Visitors come mainly for the second and third parts. You do not have to be a member or know anything about shooting.
+
+## Where it comes from
+In the Middle Ages, many towns relied on their own citizens for defence. They practised shooting with crossbows and later with guns, and the contests grew into festivals. The military purpose is long gone.
+
+Since December 2015, {das Schützenwesen in Deutschland}, the whole tradition of these clubs, has been part of Germany's national register of intangible cultural heritage. The festivals are especially common in Lower Saxony, Westphalia, parts of the Rhineland and Bavaria. In other regions you may never see one.
+
+## Hannover: ten days in July
+The best-known one takes place in Hannover, traditionally from the Friday before the first Monday in July. In 2026 the city held its 497th {Schützenfest} and counted around 900,000 visitors. The parade, {der Schützenausmarsch}, had about 10,000 participants. The city calls it the longest of its kind in the world: the procession stretches for about ten kilometres.
+
+A local speciality is the {Lüttje Lage}, a small beer and a grain schnapps drunk from two glasses at the same time. Nobody has to try it. {Eine Apfelschorle, bitte} is a perfectly normal order too.
+
+## Useful sentences
+- {Wann beginnt der Umzug?}
+- {Wo kann man am besten zuschauen?}
+- {Wer ist dieses Jahr Schützenkönigin?}
+
+> {Der Umzug} has two meanings. {Wir haben am Samstag Umzug} may be about a parade or about moving house. The context tells you.
+
+The clubs work like other German {Vereine}, with members, a board and a lot of voluntary work. You can read more in our article on [German clubs](tag:04-28). Parades are also at the centre of [Karneval](tag:02-11), with quite different costumes.
+
+quiz: Who becomes {Schützenkönig}?
+- [ ] {wer den Umzug organisiert}
+- [x] {wer den Wettbewerb im Schießen gewinnt}
+- [ ] {wer das Festzelt bezahlt}
+! The title goes to the winner of the shooting competition, usually until the next festival.
+=== de
+titel: Was ist ein Schützenfest?
+seo: Schützenfest einfach erklärt: Umzug und König
+meta: Musik, Umzug, Festzelt und ein König für ein Jahr: Was passiert auf einem Schützenfest, woher kommt es und warum ist Hannover so bekannt?
+alt: Viele Menschen essen an einem langen Tisch auf einer geschmückten Straße, Kinder spielen daneben
+---
+Eine Kapelle spielt, Menschen in Uniform ziehen durch die Straßen, und am Abend wird im Zelt getanzt. In manchen Regionen gehört das zum Sommer. Der Ort feiert Schützenfest.
+
+## Was passiert dort?
+Ein Schütze oder eine Schützin ist eine Person, die schießt. Das Fest wird von den Schützenvereinen organisiert. Oft gibt es drei Teile:
+
+1. Beim Wettbewerb schießen die Mitglieder auf ein Ziel, in manchen Orten auf einen Vogel aus Holz. Wer gewinnt, ist Schützenkönig oder Schützenkönigin, meistens für ein Jahr.
+2. Beim Umzug gibt es Musik und Fahnen.
+3. Danach wird im Festzelt oder auf dem Festplatz gefeiert.
+
+Du musst kein Mitglied sein. Beim Umzug kann jeder zuschauen.
+
+## Woher kommt das Fest?
+Im Mittelalter mussten viele Städte sich selbst verteidigen. Deshalb übten die Bürger das Schießen. Aus den Wettbewerben wurden Feste. Seit Dezember 2015 steht das Schützenwesen im deutschen Verzeichnis des immateriellen Kulturerbes.
+
+Besonders viele Schützenfeste gibt es in Niedersachsen, in Westfalen, in Teilen des Rheinlands und in Bayern. In anderen Regionen sieht man sie selten.
+
+## Zehn Tage in Hannover
+Besonders bekannt ist das Schützenfest in Hannover. Es findet jedes Jahr im Juli statt. 2026 kamen rund 900.000 Menschen, und es war schon das 497. Fest. Beim großen Umzug gingen etwa 10.000 Menschen mit. Die Stadt nennt ihn den längsten Schützenausmarsch der Welt.
+
+Ein typisches Getränk ist dort die Lüttje Lage: Man trinkt Bier und Schnaps gleichzeitig aus zwei kleinen Gläsern. Du kannst aber auch einfach eine Apfelschorle bestellen.
+
+> „Der Umzug“ hat zwei Bedeutungen: Menschen ziehen mit Musik durch die Stadt, oder jemand zieht in eine neue Wohnung.
+
+Wie ein Verein funktioniert, liest du im Artikel über [Vereine](tag:04-28). Umzüge mit ganz anderen Kostümen gibt es im [Karneval](tag:02-11).
+
+quiz: Wer wird Schützenkönig?
+- [ ] wer den Umzug organisiert
+- [x] wer den Wettbewerb im Schießen gewinnt
+- [ ] wer das Festzelt bezahlt
+! Den Titel bekommt, wer beim Schießen gewinnt. Meistens behält man ihn bis zum nächsten Fest.
+=== ar
+titel: ما هو مهرجان الرماة Schützenfest؟
+seo: ما هو Schützenfest؟ مهرجان الرماة في ألمانيا
+meta: موكب وفرق نحاسية ومدينة ألعاب وملك لمدة عام: ماذا يجري في مهرجان الرماة الألماني، وما أصله، ولماذا يشتهر مهرجان مدينة هانوفر؟
+alt: أناس كثيرون يأكلون حول مائدة طويلة في شارع مزيّن وأطفال يلعبون قربهم
+---
+قد تسمع في يوم صيفي فرقة نحاسية وترى موكبًا بالزي الرسمي والأعلام، فتظن أنه عرض عسكري. لكن المشاركين موظفون وحرفيون ومتقاعدون من أهل البلدة، وهم يحتفلون بمهرجان الرماة {das Schützenfest}.
+
+## ماذا يحدث فيه؟
+{der Schütze} هو الرامي، و{die Schützin} هي الرامية. وتنظم المهرجان نوادي الرماية المحلية {die Schützenvereine}. لكل بلدة برنامجها، لكن ثلاثة أجزاء تتكرر:
+
+1. **المسابقة:** يرمي الأعضاء على هدف، وفي بعض الأماكن على طائر من خشب. والفائز يصبح {Schützenkönig} أي ملك الرماة، أو {Schützenkönigin} أي ملكة الرماة، لمدة عام غالبًا.
+2. **الموكب** {der Umzug} بالموسيقى والأعلام.
+3. **الاحتفال** في الخيمة الكبيرة {das Festzelt} أو في ساحة الألعاب.
+
+ولا يلزمك أن تكون عضوًا، فمعظم الزوار يأتون من أجل الموكب والاحتفال.
+
+## من أين جاء؟
+في العصور الوسطى اعتمدت مدن كثيرة على مواطنيها في الدفاع عن نفسها، فكانوا يتدربون على الرمي، ثم تحولت المسابقات إلى أعياد. وقد زال الغرض العسكري منذ زمن طويل. ومنذ ديسمبر 2015 أُدرج هذا التقليد {das Schützenwesen in Deutschland} في السجل الوطني الألماني للتراث الثقافي غير المادي.
+
+وتكثر هذه المهرجانات في سكسونيا السفلى ووستفاليا وأجزاء من راينلاند وفي بافاريا، وقد تعيش في منطقة أخرى ولا ترى واحدًا منها.
+
+## هانوفر: عشرة أيام في يوليو
+أشهرها مهرجان هانوفر في أوائل يوليو. في عام 2026 أقيمت دورته الـ497، وقدّرت المدينة عدد الزوار بنحو 900 ألف. وشارك في الموكب الكبير {der Schützenausmarsch} نحو 10 آلاف شخص، وتصفه المدينة بأنه أطول موكب من نوعه في العالم، إذ يمتد نحو عشرة كيلومترات.
+
+ومن عادات المكان مشروب كحولي اسمه {Lüttje Lage}، يُشرب من كأسين صغيرتين في وقت واحد. ومن لا يشرب الكحول يطلب ببساطة: {Eine Apfelschorle, bitte.} عصير تفاح بالماء الفوار من فضلك.
+
+## جمل مفيدة
+- {Wann beginnt der Umzug?} متى يبدأ الموكب؟
+- {Wo kann man am besten zuschauen?} أين أفضل مكان للمشاهدة؟
+
+> لكلمة {der Umzug} معنيان: الموكب، والانتقال إلى بيت جديد. والسياق هو الذي يحدد المقصود.
+
+تعمل هذه النوادي مثل غيرها من الجمعيات الألمانية، ويمكنك أن تقرأ عنها في مقال [النوادي والجمعيات](tag:04-28). وللمواكب مكانة كبيرة أيضًا في [الكرنفال](tag:02-11) لكن بأزياء مختلفة تمامًا.
+
+quiz: من يصبح {Schützenkönig}؟
+- [ ] {wer den Umzug organisiert}
+- [x] {wer den Wettbewerb im Schießen gewinnt}
+- [ ] {wer das Festzelt bezahlt}
+! يحصل على اللقب الفائز في مسابقة الرمي، ويحتفظ به غالبًا حتى المهرجان التالي.

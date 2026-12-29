@@ -1,0 +1,173 @@
+tag: 12-26
+stufe: A2
+slug_de: familienbesuch-saetze-auf-deutsch
+links: speaking, a2, vocabulary
+siehe: 07-22, 04-18, 01-23
+vokabeln:
+- die Schwiegereltern (plural) | parents-in-law | والدا الزوج أو الزوجة
+- der Besuch, -e | visit | زيارة
+- Platz nehmen, nimmt Platz, hat Platz genommen | to take a seat | يجلس
+- zugreifen, greift zu, hat zugegriffen | to help oneself (to food) | يتناول من الطعام
+- probieren, probiert, hat probiert | to try, to taste | يتذوق
+- sich verabschieden, verabschiedet sich, hat sich verabschiedet | to say goodbye | يودّع
+- anbieten, bietet an, hat angeboten (+ Dat. + Akk.) | to offer | يعرض، يقدّم
+=== en
+titel: Phrases for a family visit in German
+seo: German phrases for a family visit: from hello to goodbye
+meta: Meeting your partner's or a friend's family? German phrases for arriving, eating, declining a second helping politely and leaving, with du and Sie.
+alt: A man in a jacket shows a woman to a laid table with hot dishes; she bows her head
+---
+A visit to friends is easy: everybody is {du}. A visit to a family is different, because a grandmother, two parents and a small child may all want to talk to you at once. A few ready sentences keep you calm.
+
+## Arriving: du or Sie?
+
+Children and people of your own age are normally {du}. With older people you do not know, begin with {Sie}. Often the offer comes quickly: {Wir können uns gern duzen. Ich bin die Petra.} You answer: {Gern! Ich bin Omar.}
+
+- {Guten Tag, Frau Weber. Vielen Dank für die Einladung!}
+- {Schön, Sie kennenzulernen.} Nice to meet you.
+- {Ich habe Ihnen Blumen mitgebracht.} I have brought you flowers.
+
+In the last sentence the person is in the dative and the gift in the accusative. The pattern is explained in [Akkusativ or Dativ](tag:01-23).
+
+You will hear {Kommen Sie doch rein!} and {Nehmen Sie Platz!} The little word {doch} makes an invitation sound warm.
+
+## At the table
+
+{Greifen Sie zu!} or {Greif zu!} means that you may start and take what you like. Good questions keep the talk going:
+
+- {Haben Sie das selbst gemacht?}
+- {Was ist da drin?}
+- {Wohnen Sie schon lange hier?}
+
+If you do not eat something, say it early and simply: {Ich esse kein Fleisch, aber die Kartoffeln nehme ich gern.}
+
+## Saying no without hurting anyone
+
+The host is holding a third piece of cake over your plate. Three parts help: thanks, reason, praise.
+
+| Offer | Polite answer |
+| {Noch ein Stück Kuchen?} | {Nein danke, ich kann wirklich nicht mehr. Er war sehr gut!} |
+| {Ein Glas Wein?} | {Danke, für mich lieber Wasser.} |
+| {Bleiben Sie doch noch!} | {Das ist nett, aber morgen muss ich früh aufstehen.} |
+
+> Careful with a bare {Danke} as an answer to an offer. Many people understand it as "no, thank you". If you want some, say {Ja, gern!}
+
+## Leaving
+
+Goodbyes can take a while. Announce yours first: {So, ich mache mich langsam auf den Weg.} Then thank everybody and name one nice thing:
+
+- {Vielen Dank für das leckere Essen.}
+- {Es war schön, euch alle kennenzulernen.}
+- {Grüßen Sie bitte Ihre Tochter von mir!}
+
+With {du} the last one is {Grüß bitte deine Tochter von mir!} In the holidays you can add {Schöne Feiertage noch!} You will find more seasonal words in [German Christmas vocabulary](tag:11-27).
+
+Shoes, arrival time and small gifts are covered in [visiting friends in Germany](tag:07-22).
+
+quiz: The grandmother asks: {Möchten Sie noch etwas Suppe?} You are full. What do you say?
+- [ ] {Ja, gern!}
+- [x] {Nein danke, ich bin satt. Sie war sehr lecker.}
+- [ ] {Danke, gleichfalls!}
+! You decline, give a reason and praise the soup. {Danke, gleichfalls!} returns a wish such as {Guten Appetit!}, and {Ja, gern!} brings you more soup.
+=== de
+titel: Zu Besuch bei einer Familie: Sätze für den Tag
+seo: Familienbesuch: Sätze vom Ankommen bis zum Abschied
+meta: Du besuchst die Familie von Freunden oder von deinem Partner? Mit diesen Sätzen kommst du an, isst mit, sagst höflich Nein und gehst wieder.
+alt: Ein Mann in einer Jacke bittet eine Frau an einen gedeckten Tisch, sie neigt den Kopf
+---
+Bei Freunden sagst du einfach „du“. In einer Familie triffst du aber oft auch Eltern und Großeltern. Mit ein paar fertigen Sätzen fühlst du dich sicher.
+
+## Ankommen: du oder Sie?
+Zu Kindern sagst du „du“. Zu älteren Personen sagst du am Anfang besser „Sie“. Vielleicht hörst du bald: „Wir können uns gern duzen. Ich bin die Petra.“ Dann antwortest du: „Gern! Ich bin Omar.“
+
+- Guten Tag, Frau Weber. Vielen Dank für die Einladung!
+- Schön, Sie kennenzulernen.
+- Ich habe Ihnen Blumen mitgebracht.
+
+„Ihnen“ ist Dativ, „Blumen“ ist Akkusativ. Mehr dazu steht in [Akkusativ oder Dativ](tag:01-23).
+
+## Am Tisch
+„Greifen Sie zu!“ oder „Greif zu!“ heißt: Nimm dir etwas zu essen. Mit Fragen beginnt ein Gespräch:
+
+- Haben Sie das selbst gemacht?
+- Was ist da drin?
+- Wohnen Sie schon lange hier?
+
+Isst du etwas nicht? Sag es früh: „Ich esse kein Fleisch, aber die Kartoffeln nehme ich gern.“
+
+## Höflich Nein sagen
+Sag Danke, nenne einen Grund und sag etwas Nettes:
+
+| Angebot | Antwort |
+| Noch ein Stück Kuchen? | Nein danke, ich kann wirklich nicht mehr. Er war sehr gut! |
+| Ein Glas Wein? | Danke, für mich lieber Wasser. |
+| Bleiben Sie doch noch! | Das ist nett, aber morgen muss ich früh aufstehen. |
+
+> Sag nicht nur „Danke“, wenn du etwas möchtest. Viele verstehen das als Nein. Sag: „Ja, gern!“
+
+## Gehen
+Sag zuerst: „So, ich mache mich langsam auf den Weg.“ Danach passen diese Sätze:
+
+- Vielen Dank für das leckere Essen.
+- Es war schön, euch alle kennenzulernen.
+- Grüßen Sie bitte Ihre Tochter von mir!
+
+An Weihnachten kannst du auch „Schöne Feiertage noch!“ sagen. Mehr Wörter findest du im [Wortschatz zu Weihnachten](tag:11-27).
+
+quiz: Die Großmutter fragt: „Möchten Sie noch etwas Suppe?“ Du bist satt. Was sagst du?
+- [ ] Ja, gern!
+- [x] Nein danke, ich bin satt. Sie war sehr lecker.
+- [ ] Danke, gleichfalls!
+! Du sagst Nein, nennst einen Grund und lobst die Suppe. „Danke, gleichfalls!“ passt zu einem Wunsch, zum Beispiel zu „Guten Appetit!“
+=== ar
+titel: زيارة عائلة ألمانية: جمل من الاستقبال إلى الوداع
+seo: زيارة عائلة ألمانية: عبارات مهذبة للضيف
+meta: دُعيت إلى بيت عائلة ألمانية؟ جمل للوصول والجلوس إلى المائدة والاعتذار بلطف عن طبق آخر ثم الوداع، ومتى تقول du ومتى تقول Sie.
+alt: رجل يرتدي سترة يدعو امرأة إلى مائدة عليها أطباق ساخنة، وهي تحني رأسها
+---
+من تربّى على أن يعرض المضيف الطعام مرة بعد مرة قد يفاجأ في ألمانيا: كثيرون يقبلون كلمة «لا» من المرة الأولى. فإن أردت المزيد فقل نعم فورًا، وإن لم ترد فإليك جملًا تعتذر بها بلطف.
+
+## عند الوصول: {du} أم {Sie}؟
+خاطب الأطفال بـ {du}. أما الوالدان والجدان فابدأ معهم بـ {Sie}، وهي صيغة الاحترام، مثل «حضرتك». وقد يعرضون عليك سريعًا رفع الكلفة: {Wir können uns gern duzen. Ich bin die Petra.} فتجيب: {Gern! Ich bin Omar.}
+
+- {Vielen Dank für die Einladung!} شكرًا جزيلًا على الدعوة!
+- {Schön, Sie kennenzulernen.} سعيد بمعرفتكم.
+- {Ich habe Ihnen Blumen mitgebracht.} أحضرت لكم زهورًا.
+
+في الجملة الأخيرة جاء الشخص {Ihnen} في {Dativ} والهدية {Blumen} في {Akkusativ}. والشرح في مقال [Akkusativ أم Dativ](tag:01-23).
+
+وقد تسمع {Kommen Sie doch rein!} أي: تفضل بالدخول. كلمة {doch} هنا تجعل الدعوة أكثر ودًّا.
+
+## على المائدة
+{Greifen Sie zu!} تعني: تفضل، خذ ما تشاء. وهذه أسئلة تفتح الحديث:
+
+- {Haben Sie das selbst gemacht?} هل أعددتم هذا بأنفسكم؟
+- {Was ist da drin?} ماذا يوجد فيه؟
+- {Wohnen Sie schon lange hier?} هل تسكنون هنا منذ زمن طويل؟
+
+وإن كنت لا تأكل شيئًا معينًا فقل ذلك ببساطة ومبكرًا: {Ich esse kein Schweinefleisch, aber die Kartoffeln nehme ich gern.} لا آكل لحم الخنزير، لكنني آخذ البطاطس بكل سرور.
+
+## كيف تعتذر بلطف؟
+اجمع ثلاثة أشياء: الشكر والسبب والمديح.
+
+| العرض | جواب مهذب |
+| {Noch ein Stück Kuchen?} | {Nein danke, ich kann wirklich nicht mehr. Er war sehr gut!} |
+| {Ein Glas Wein?} | {Danke, für mich lieber Wasser.} |
+| {Bleiben Sie doch noch!} | {Das ist nett, aber morgen muss ich früh aufstehen.} |
+
+> إذا عُرض عليك شيء وأجبت بكلمة {Danke} وحدها، فسيفهمها كثيرون على أنها رفض. إن أردت القبول فقل: {Ja, gern!}
+
+## الوداع
+مهّد أولًا: {So, ich mache mich langsam auf den Weg.} أي: حسنًا، سأنصرف بعد قليل. ثم اشكر الجميع:
+
+- {Vielen Dank für das leckere Essen.} شكرًا على الطعام اللذيذ.
+- {Es war schön, euch alle kennenzulernen.} سعدت بالتعرف عليكم جميعًا.
+- {Grüßen Sie bitte Ihre Tochter von mir!} سلّم لي على ابنتك!
+
+وفي أيام العيد أضف {Schöne Feiertage noch!} ولمزيد من مفردات الموسم اقرأ [كلمات عيد الميلاد](tag:11-27). أما الحذاء والموعد والهدية فتجدها في [زيارة الأصدقاء](tag:07-22).
+
+quiz: تسألك الجدة: {Möchten Sie noch etwas Suppe?} وأنت شبعان. ماذا تقول؟
+- [ ] {Ja, gern!}
+- [x] {Nein danke, ich bin satt. Sie war sehr lecker.}
+- [ ] {Danke, gleichfalls!}
+! تعتذر وتذكر السبب وتمدح الحساء. أما {Danke, gleichfalls!} فرد على أمنية مثل {Guten Appetit!}، و{Ja, gern!} تعني أنك تريد المزيد.

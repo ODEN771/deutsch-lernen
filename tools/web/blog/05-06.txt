@@ -1,0 +1,136 @@
+tag: 05-06
+stufe: B1
+slug_de: deutsche-medien-zeitung-radio-fernsehen
+links: reading, listening, b1
+siehe: 03-24, 03-13, 02-10
+vokabeln:
+- die Nachricht, -en | news item, message | خبر، رسالة
+- die Schlagzeile, -n | headline | عنوان رئيسي
+- der Sender, - | broadcaster, station, channel | محطة، قناة
+- der Beitrag, ¨-e | contribution, fee; report | رسم، مساهمة؛ تقرير
+- öffentlich-rechtlich | public service (broadcasting) | عام (إعلام ذو خدمة عامة)
+- die Quelle, -n | source | مصدر
+- berichten, berichtet, hat berichtet (über + Akk.) | to report (on) | ينقل خبرًا، يكتب تقريرًا (عن)
+=== en
+titel: German newspapers, radio and TV
+seo: German media explained: newspapers, radio and TV
+meta: How German media work: public and private channels, regional newspapers, the broadcasting fee, news in simple German and the grammar of headlines.
+alt: A reporter speaks to a camera in a newsroom with stacks of newspapers
+---
+Soon after you register an address in Germany, a letter about the {Rundfunkbeitrag} may arrive. It is the monthly fee for public broadcasting, and a good reason to find out how the media work here.
+
+## Two kinds of channels
+{Öffentlich-rechtliche Sender} are public service broadcasters. They include the nine regional broadcasters of the ARD, the ZDF, which has been on air since 1963, and Deutschlandradio. They are not state channels: by law they are supposed to be independent of the government, and councils with members from different parts of society supervise them.
+
+{Private Sender} have existed since 1984. They belong to companies and live mainly on advertising.
+
+How well each side does its job, and how much public broadcasting should cost, are matters of regular debate in Germany.
+
+## The fee
+The {Rundfunkbeitrag} is paid per home, not per person or per device. In a shared flat one fee covers everybody. At the start of 2027 it is still 18.36 euros a month. A commission has recommended 18.64 euros, but the states have not adopted this. A ruling by the Federal Constitutional Court is expected in early 2027 (as of December 2026). Check the current amount on {rundfunkbeitrag.de}. People who receive certain social benefits or student support can apply for an exemption.
+
+## Newspapers: close to home
+Many daily papers in Germany are regional. They report on the town council and the local football club. National dailies include, in alphabetical order, {Bild, Frankfurter Allgemeine Zeitung, Süddeutsche Zeitung, taz} and {Die Welt}. They differ in style and political outlook, so it is worth reading about one event in two papers.
+
+Look at the label, too. {Der Bericht} gives information. {Der Kommentar} gives the writer's opinion.
+
+## News you can follow
+- {tagesschau in Einfacher Sprache}: TV news in simple German, from Monday to Friday and online.
+- {nachrichtenleicht.de}: a review of the week in simple language from Deutschlandfunk, to read and hear.
+
+Both are free of charge to use (as of 2026).
+
+## How headlines work
+Headlines drop articles and often verbs: {Unfall auf A 7: Zwei Verletzte}. In a full sentence that is {Bei einem Unfall auf der A 7 sind zwei Menschen verletzt worden.}
+
+Two small signals show that a journalist is passing on what others say:
+
+- {laut Polizei}: according to the police
+- {Der Chef soll davon gewusst haben.} The boss is said to have known about it.
+
+> Before you share a report, look for three things: the source, the date and a second report on the same event.
+
+Easier texts for the start are collected in [what to read as a beginner](tag:03-24). For fast speech on radio and TV, try the ideas in [understanding native speakers](tag:02-10).
+
+quiz: You read: {Die Firma soll 200 Stellen streichen.} In a news report about a rumour, what does it mean?
+- [ ] {Die Firma möchte neue Leute einstellen.}
+- [x] {Man sagt, dass die Firma 200 Stellen streicht.}
+- [ ] {Die Firma hat 200 Stellen angeboten.}
+! In news texts {sollen} often marks information from others that is not confirmed. {Stellen streichen} means to cut jobs.
+=== de
+titel: Zeitung, Radio, Fernsehen: Medien in Deutschland
+seo: Medien in Deutschland: Zeitung, Radio und TV
+meta: Was bedeutet öffentlich-rechtlich, wofür zahlt man den Rundfunkbeitrag, und wie versteht man eine Schlagzeile? Medien in Deutschland, einfach erklärt.
+alt: Eine Reporterin spricht in einer Redaktion mit Zeitungsstapeln in eine Kamera
+---
+Wer in Deutschland eine Wohnung anmeldet, bekommt oft bald einen Brief zum Rundfunkbeitrag. Aber wofür zahlt man dieses Geld?
+
+## Öffentlich-rechtlich und privat
+Zu den öffentlich-rechtlichen Sendern gehören die neun Landesrundfunkanstalten der ARD, das ZDF und das Deutschlandradio. Sie sind keine Staatssender, denn sie sollen von der Regierung unabhängig sein. Räte mit Mitgliedern aus verschiedenen Teilen der Gesellschaft kontrollieren sie.
+
+Private Sender gibt es seit 1984. Sie gehören Unternehmen und verdienen ihr Geld vor allem mit Werbung.
+
+Über die Qualität der Programme und die Kosten des öffentlich-rechtlichen Rundfunks wird in Deutschland immer wieder diskutiert.
+
+## Der Rundfunkbeitrag
+Man zahlt pro Wohnung, nicht pro Person. In einer WG ist also nur ein Beitrag nötig. Anfang 2027 sind es weiter 18,36 Euro im Monat. Empfohlen wurden 18,64 Euro, aber die Länder haben das noch nicht beschlossen. Ein Urteil des Bundesverfassungsgerichts wird Anfang 2027 erwartet (Stand Dezember 2026). Den aktuellen Betrag findest du auf rundfunkbeitrag.de. Wer bestimmte Sozialleistungen oder BAföG bekommt, kann eine Befreiung beantragen.
+
+## Zeitungen
+Viele Tageszeitungen sind regional. Sie berichten zum Beispiel über den Stadtrat und den Sportverein. Überregionale Zeitungen sind unter anderem Bild, Frankfurter Allgemeine Zeitung, Süddeutsche Zeitung, taz und Die Welt. Sie haben unterschiedliche politische Richtungen. Es lohnt sich deshalb, zwei Berichte zu vergleichen.
+
+Achte auch auf die Textsorte: Ein Bericht informiert, ein Kommentar zeigt eine Meinung.
+
+## Nachrichten in einfacher Sprache
+Die „tagesschau in Einfacher Sprache“ kommt von Montag bis Freitag und steht auch im Internet. Auf nachrichtenleicht.de fasst der Deutschlandfunk die Woche in einfacher Sprache zusammen (Stand 2026). Weitere Tipps findest du im Text über das [Lesen für Anfänger](tag:03-24).
+
+## Schlagzeilen verstehen
+In Schlagzeilen fehlen oft Artikel und Verben: „Unfall auf A 7: Zwei Verletzte“. Wichtig sind auch diese Signale:
+
+- laut Polizei = Die Polizei sagt das.
+- Der Chef soll davon gewusst haben. = Andere sagen das, aber es ist nicht sicher.
+
+> Prüfe vor dem Teilen: Wer ist die Quelle? Von wann ist der Text? Gibt es einen zweiten Bericht?
+
+quiz: In einem Bericht über ein Gerücht steht: „Die Firma soll 200 Stellen streichen.“ Was heißt das?
+- [ ] Die Firma möchte neue Leute einstellen.
+- [x] Man sagt, dass die Firma 200 Stellen streicht.
+- [ ] Die Firma hat 200 Stellen angeboten.
+! „Sollen“ zeigt in Nachrichten oft: Die Information kommt von anderen und ist nicht bestätigt.
+=== ar
+titel: الصحف والإذاعة والتلفزيون في ألمانيا
+seo: وسائل الإعلام في ألمانيا: الصحف والتلفزيون والرسوم
+meta: ما الفرق بين القنوات العامة والخاصة في ألمانيا، وما رسم البث Rundfunkbeitrag، وأين تجد أخبارًا بألمانية مبسطة، وكيف تفهم العناوين؟
+alt: مراسلة تتحدث أمام الكاميرا في غرفة أخبار فيها رزم من الصحف
+---
+بعد تسجيل عنوانك في ألمانيا قد تصلك رسالة بشأن {der Rundfunkbeitrag}، وهو رسم شهري لتمويل الإعلام العام. وهي مناسبة جيدة لتعرف كيف تنتظم المحطات والصحف في هذا البلد.
+
+## قنوات عامة وقنوات خاصة
+القنوات العامة تسمى {öffentlich-rechtliche Sender}، ومنها المحطات الإقليمية التسع في شبكة ARD، وقناة ZDF، وإذاعة Deutschlandradio. وهي ليست قنوات حكومية: فالقانون يريدها مستقلة عن الحكومة، وتشرف عليها مجالس تضم أعضاء من فئات مختلفة في المجتمع. هذا فرق مهم، لأن عبارة «التلفزيون الرسمي» لا تنطبق عليها.
+
+أما القنوات الخاصة {private Sender} فموجودة منذ عام 1984، وتملكها شركات تعتمد أساسًا على الإعلانات. ويدور في ألمانيا نقاش متكرر حول جودة البرامج وتكلفة الإعلام العام.
+
+## كم يبلغ الرسم؟
+يُدفع الرسم عن المسكن لا عن الشخص، فيكفي رسم واحد للسكن المشترك كله. وهو في بداية عام 2027 ما زال 18.36 يورو شهريًا. وقد أوصت لجنة مختصة برفعه إلى 18.64 يورو، لكن الولايات لم تقرّ ذلك بعد، ويُنتظر حكم المحكمة الدستورية الاتحادية في أوائل 2027 (بحسب الوضع في ديسمبر 2026). راجع المبلغ الحالي على {rundfunkbeitrag.de}. ويمكن لمن يتلقى بعض المساعدات الاجتماعية أو منحة {BAföG} أن يطلب الإعفاء.
+
+## الصحف: أخبار المدينة أولًا
+كثير من الصحف اليومية إقليمية، تكتب عن مجلس المدينة والنادي المحلي. ومن الصحف التي تصدر لكل البلاد، بترتيب أبجدي: {Bild, Frankfurter Allgemeine Zeitung, Süddeutsche Zeitung, taz, Die Welt}. وهي تختلف في الأسلوب والتوجه السياسي، فمن المفيد أن تقرأ الخبر نفسه في صحيفتين. وانتبه إلى نوع النص: {der Bericht} تقرير ينقل المعلومات، و{der Kommentar} مقال رأي.
+
+## أخبار بألمانية مبسطة
+- {tagesschau in Einfacher Sprache}: نشرة تلفزيونية مبسطة من الاثنين إلى الجمعة، وتجدها على الإنترنت أيضًا.
+- {nachrichtenleicht.de}: ملخص أخبار الأسبوع من Deutschlandfunk، للقراءة والاستماع.
+
+ويمكن استخدامهما مجانًا (حتى عام 2026). وتجد نصوصًا أخرى تناسبك في مقال [ماذا يقرأ المبتدئ](tag:03-24).
+
+## لغة العناوين
+تحذف العناوين الأدوات وكثيرًا من الأفعال: {Unfall auf A 7: Zwei Verletzte}، أي: حادث على الطريق السريع A 7 وجريحان. وهناك إشارتان تدلان على أن الصحفي ينقل كلام غيره:
+
+- {laut Polizei}: بحسب الشرطة.
+- {Der Chef soll davon gewusst haben.} يقال إن المدير كان على علم بذلك.
+
+> قبل أن تشارك خبرًا ابحث عن ثلاثة أشياء: المصدر، والتاريخ، وتقرير ثانٍ عن الحدث نفسه.
+
+quiz: قرأت في تقرير عن شائعة: {Die Firma soll 200 Stellen streichen.} ما المعنى؟
+- [ ] {Die Firma möchte neue Leute einstellen.}
+- [x] {Man sagt, dass die Firma 200 Stellen streicht.}
+- [ ] {Die Firma hat 200 Stellen angeboten.}
+! كثيرًا ما يدل {sollen} في الأخبار على معلومة منقولة لم تتأكد بعد. و{Stellen streichen} تعني إلغاء وظائف.

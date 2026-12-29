@@ -1,0 +1,151 @@
+tag: 09-15
+stufe: B1
+slug_de: verben-mit-praepositionen
+links: grammar, b1, exercises
+siehe: 03-10, 04-24, 03-23
+vokabeln:
+- warten auf (+ Akk.) | to wait for | ينتظر
+- denken an (+ Akk.) | to think of | يفكر في
+- sich freuen auf (+ Akk.) | to look forward to | يتطلع إلى
+- sich freuen über (+ Akk.) | to be pleased about | يفرح بـ
+- träumen von (+ Dat.) | to dream of | يحلم بـ
+- teilnehmen an (+ Dat.), nimmt teil, hat teilgenommen | to take part in | يشارك في
+- sich kümmern um (+ Akk.) | to take care of | يعتني بـ
+- abhängen von (+ Dat.), hängt ab, hat abgehangen | to depend on | يتوقف على
+=== en
+titel: Warten auf, denken an: verbs with prepositions
+seo: German verbs with prepositions: list, cases, tips
+meta: Warten auf, denken an, träumen von: learn German verbs with their preposition and case, ask with worauf or auf wen, and use darauf the right way.
+alt: A man with a backpack looks up in a city street at dusk, with a tram and a kiosk behind him
+---
+{Er kommt am Abend in einer neuen Stadt an. Er wartet auf einen Freund, denkt an zu Hause und freut sich auf ein warmes Essen.} Three verbs, three prepositions, and none of them follows from the English.
+
+In English you wait "for" someone, but in German you wait {auf} someone. So the preposition is part of the verb. Learn both together, like a name and a surname.
+
+## The list to start with
+
+| Verb | Case | Example |
+| {warten auf} | accusative | {Ich warte auf den Bus.} |
+| {denken an} | accusative | {Denkst du an den Termin?} |
+| {sich kümmern um} | accusative | {Sie kümmert sich um ihren Bruder.} |
+| {träumen von} | dative | {Er träumt von einem Garten.} |
+| {teilnehmen an} | dative | {Wir nehmen an einem Kurs teil.} |
+| {Angst haben vor} | dative | {Hast du Angst vor der Prüfung?} |
+
+## Which case?
+Most prepositions keep the case you already know: {von} and {mit} take the dative, {für} and {um} take the accusative. Only the two-way prepositions are a problem, because the question {Wo oder wohin?} does not help here. Nobody is moving anywhere.
+
+A rule of thumb: with {auf} and {über} the case is nearly always accusative. {An} goes both ways: {denken an} takes the accusative, {teilnehmen an} the dative. {Vor} takes the dative. The normal use of these words for places is explained in [two-way prepositions](tag:03-10).
+
+## One verb, two prepositions
+Sometimes the preposition changes the meaning:
+
+- {Ich freue mich auf das Fest.} It is still to come. I am looking forward to it.
+- {Ich freue mich über das Geschenk.} I have it already. I am pleased about it.
+- {Ich spreche mit meiner Chefin über den Urlaub.} {Mit} names the person, {über} the topic.
+
+## Person or thing?
+For questions and pronouns German separates people from things. With things, the preposition joins {wo-} or {da-}. If it begins with a vowel, an {-r-} slips in.
+
+- Thing: {Worauf wartest du? – Auf den Zug. – Ich warte auch darauf.}
+- Person: {Auf wen wartest du? – Auf Lena. – Ich warte auch auf sie.}
+
+{Darauf} can also point forward to a whole sentence: {Ich freue mich darauf, dich zu sehen.}
+
+> Write the verb on your card with a complete example, not alone: {warten auf + Akkusativ: Ich warte auf dich.} The pronoun shows you the case at once.
+
+Many of these verbs also need {sich}. If {mich, dich, sich} still feel shaky, repeat [reflexive verbs](tag:04-24). More practice is listed on the [exercises page](page:exercises).
+
+quiz: It is Monday. Complete the sentence: {Ich freue mich schon ___ das nächste Wochenende.}
+- [ ] {über}
+- [x] {auf}
+- [ ] {an}
+! The weekend is still to come, so you need {sich freuen auf}. {Sich freuen über} is for something that is already there.
+=== de
+titel: Warten auf, denken an: Verben mit Präpositionen
+seo: Verben mit Präpositionen: Liste, Kasus, Beispiele
+meta: Warten auf, denken an, träumen von: Lerne wichtige Verben mit Präposition und Kasus. Mit Tabelle, den Fragewörtern worauf und auf wen und einem Quiz.
+alt: Ein Mann mit Rucksack steht abends auf einer Straße, hinter ihm sind eine Straßenbahn und ein Kiosk
+---
+Er kommt am Abend in einer neuen Stadt an. Er wartet auf einen Freund, denkt an zu Hause und freut sich auf ein warmes Essen. Jedes dieser Verben hat eine feste Präposition. Lerne sie immer zusammen mit dem Verb.
+
+## Wichtige Verben
+
+| Verb | Kasus | Beispiel |
+| warten auf | Akkusativ | Ich warte auf den Bus. |
+| denken an | Akkusativ | Denkst du an den Termin? |
+| sich kümmern um | Akkusativ | Sie kümmert sich um ihren Bruder. |
+| träumen von | Dativ | Er träumt von einem Garten. |
+| teilnehmen an | Dativ | Wir nehmen an einem Kurs teil. |
+| Angst haben vor | Dativ | Hast du Angst vor der Prüfung? |
+
+## Welcher Kasus?
+„Von“ und „mit“ stehen immer mit Dativ, „für“ und „um“ immer mit Akkusativ. Schwieriger sind die Wechselpräpositionen. Die Frage „Wo oder wohin?“ hilft hier nicht. Eine Faustregel: „auf“ und „über“ stehen bei diesen Verben fast immer mit Akkusativ, „vor“ steht mit Dativ. Bei „an“ musst du den Kasus lernen.
+
+## Zwei Präpositionen, zwei Bedeutungen
+- Ich freue mich auf das Fest. (Es kommt noch.)
+- Ich freue mich über das Geschenk. (Ich habe es schon.)
+- Ich spreche mit meiner Chefin über den Urlaub. (mit + Person, über + Thema)
+
+## Person oder Sache?
+Bei Sachen benutzt du wo- und da-. Beginnt die Präposition mit einem Vokal, kommt ein -r- dazu.
+
+- Sache: Worauf wartest du? Auf den Zug. Ich warte auch darauf.
+- Person: Auf wen wartest du? Auf Lena. Ich warte auch auf sie.
+
+> Schreib auf deine Karte immer einen ganzen Satz: Ich warte auf dich. So lernst du den Kasus gleich mit.
+
+Du bist bei „mich“ und „sich“ unsicher? Dann wiederhole die [reflexiven Verben](tag:04-24). Und wie „an“, „auf“ und „vor“ bei Orten funktionieren, steht im Artikel über die [Wechselpräpositionen](tag:03-10).
+
+quiz: Es ist Montag. Ergänze: Ich freue mich schon ___ das nächste Wochenende.
+- [ ] über
+- [x] auf
+- [ ] an
+! Das Wochenende kommt noch. Deshalb heißt es „sich freuen auf“. „Sich freuen über“ passt zu etwas, was schon da ist.
+=== ar
+titel: warten auf وdenken an: أفعال ألمانية مع حروف جر ثابتة
+seo: الأفعال الألمانية مع حروف الجر: قائمة وأمثلة
+meta: تعلّم أهم الأفعال الألمانية التي تلازمها حروف جر، مثل warten auf وdenken an، مع الحالة الإعرابية والفرق بين worauf وauf wen وأمثلة واضحة.
+alt: رجل يحمل حقيبة ظهر ينظر إلى الأعلى في شارع بمدينة وقت الغروب، وخلفه ترام وكشك
+---
+في العربية نقول «أرغب في الشيء» و«أرغب عنه»، فيتغير المعنى كله بحرف واحد. والألمانية تعرف الفكرة نفسها: لأفعال كثيرة حرف جر ثابت، تحفظه مع الفعل كأنه جزء منه.
+
+لكن الحروف لا تتطابق بين اللغتين. أنت «تنتظر صديقًا» بلا حرف جر، والألماني يقول {Ich warte auf einen Freund}. وأنت «تفكر في» الشيء، والألماني {denkt an}. فلا تترجم الحرف، بل احفظ الفعل معه.
+
+## قائمة للبداية
+
+| الفعل | الحالة | مثال |
+| {warten auf} ينتظر | {Akkusativ} | {Ich warte auf den Bus.} |
+| {denken an} يفكر في | {Akkusativ} | {Denkst du an den Termin?} |
+| {sich kümmern um} يعتني بـ | {Akkusativ} | {Sie kümmert sich um ihren Bruder.} |
+| {träumen von} يحلم بـ | {Dativ} | {Er träumt von einem Garten.} |
+| {teilnehmen an} يشارك في | {Dativ} | {Wir nehmen an einem Kurs teil.} |
+| {Angst haben vor} يخاف من | {Dativ} | {Hast du Angst vor der Prüfung?} |
+
+## أي حالة إعرابية؟
+الحرفان {von} و{mit} مع {Dativ} دائمًا، و{für} و{um} مع {Akkusativ} دائمًا. الصعوبة في الحروف التي تقبل الحالتين، لأن سؤال {Wo oder wohin?} لا يفيد هنا، فلا مكان ولا حركة.
+
+وهذه قاعدة تقريبية: {auf} و{über} مع هذه الأفعال يأخذان {Akkusativ} في الأغلب الأعم، و{vor} يأخذ {Dativ}. أما {an} فاحفظ حالته مع كل فعل. وتجد استعمال هذه الحروف مع الأماكن في مقال [حروف الجر ذات الحالتين](tag:03-10).
+
+## حرفان ومعنيان
+- {Ich freue mich auf das Fest.} الحفل لم يأتِ بعد، وأنا أتطلع إليه.
+- {Ich freue mich über das Geschenk.} الهدية عندي، وأنا فرح بها.
+- {Ich spreche mit meiner Chefin über den Urlaub.} بعد {mit} الشخص، وبعد {über} الموضوع.
+
+## شخص أم شيء؟
+تفرّق الألمانية بينهما في السؤال والضمير. مع الأشياء يلتصق الحرف بـ {wo-} أو {da-}، وتُضاف {-r-} إذا بدأ الحرف بحرف علة:
+
+- شيء: {Worauf wartest du? – Auf den Zug. – Ich warte auch darauf.}
+- شخص: {Auf wen wartest du? – Auf Lena. – Ich warte auch auf sie.}
+
+فكلمة {darauf} تشبه حرف الجر المتصل بضمير في «إليه» أو «عليه»، لكنها للأشياء وحدها.
+
+> اكتب على البطاقة جملة كاملة: {Ich warte auf dich.} فالضمير {dich} يذكّرك بالحالة فورًا.
+
+وكثير من هذه الأفعال يحتاج إلى {sich}، فإن كنت غير واثق فراجع [الأفعال الانعكاسية](tag:04-24).
+
+quiz: افترض أننا في يوم الاثنين. أكمل: {Ich freue mich schon ___ das nächste Wochenende.}
+- [ ] {über}
+- [x] {auf}
+- [ ] {an}
+! عطلة نهاية الأسبوع لم تأتِ بعد، ولذلك نستعمل {sich freuen auf}. أما {sich freuen über} فلشيء موجود أو حدث فعلًا.

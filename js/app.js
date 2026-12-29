@@ -75,7 +75,12 @@ async function route() {
     if (document.documentElement.dataset.stufe !== st) { document.documentElement.dataset.stufe = st; neuBewerten(document.querySelector('.kopf')); neuBewerten(nav); } }
   let treffer;
   if (!konto) {
-    if (pfad === '') treffer = { view: landing, p: {} };
+    // Abgemeldet auf der Startadresse: die öffentliche Startseite in der gewählten Sprache zeigen
+    if (pfad === '') {
+      const ziel = new URL(sprache === 'de' || !istGewaehlt() ? './' : sprache + '/', location.origin + location.pathname);
+      if (ziel.pathname === location.pathname) { history.replaceState(null, '', ziel.pathname); location.reload(); } else location.replace(ziel.href);
+      return;
+    }
     else if (pfad === 'anmelden') treffer = { view: anmelden, p: {} };
     else if (pfad === 'registrieren') treffer = { view: registrieren, p: {} };
     else if (pfad === 'passwort-neu') treffer = { view: passwortNeu, p: {} };
@@ -134,7 +139,7 @@ function zeichneKopf() {
     h('a', { href: '#/fortschritt', title: 'Lernserie', 'aria-label': `Lernserie: ${store.streakAktuell()} Tage` }, `🔥 ${store.streakAktuell()}`),
     h('a', { href: '#/pfad', title: 'Punkte', 'aria-label': `Stufe ${stufe(s.xp).nr}, ${s.xp} Punkte` }, `⭐ ${s.xp}`),
     knopf, menue,
-    h('button', { type: 'button', class: 'thema-ausloeser sprach-ausloeser', 'aria-label': 'Sprache wählen', title: 'Sprache wählen', onclick: (e) => { e.stopPropagation(); sprachDialog(false); } }, h('span', { 'data-kein-i18n': '', 'aria-hidden': 'true' }, { de: 'DE', ar: 'ع', en: 'EN' }[sprache])),
+    h('button', { type: 'button', class: 'thema-ausloeser sprach-ausloeser', 'aria-label': 'Sprache wählen', title: 'Sprache wählen', onclick: (e) => { e.stopPropagation(); sprachDialog(false); } }, h('span', { 'data-kein-i18n': '', 'aria-hidden': 'true' }, { de: 'DE', ar: 'ع', en: 'EN', fr: 'FR' }[sprache])),
     h('a', { href: '#/profil', class: 'avatar rahmen-' + rahmenId(), 'aria-label': 'Mein Profil', title: konto?.gast ? 'Gast' : konto?.name }, avatarBild(s.profile.avatar)),
     konto?.gast ? h('a', { href: '#/registrieren', class: 'btn kopf-konto' }, 'Konto erstellen')
       : h('button', { type: 'button', class: 'thema-ausloeser kopf-abmelden', 'aria-label': 'Abmelden', title: 'Abmelden', onclick: () => { auth.abmelden(); location.hash = '#/'; } }, icon('logout')));
@@ -152,6 +157,7 @@ async function start() {
   } catch { /* egal */ }
   // Rückkehr von der Kasse (Stripe ?paid=…, PayPal ?paypal=…) → Premium-Seite bestätigt die Zahlung
   if (/[?&](paid|paypal)=/.test(location.search)) { try { (await import('./views/premium.js')).rueckkehrVonKasse(); } catch (e) { console.warn(e); } }
+  import('./messung.js').then((m) => { if (m.erlaubt()) m.messungStarten(); }).catch(() => {});
   startI18n();
   if (!istGewaehlt()) sprachDialog(true);
   const kurz = (href, text) => h('span', { class: 'n-kurz', 'data-kein-i18n': '', 'aria-hidden': 'true' }, KURZ[href] || text);

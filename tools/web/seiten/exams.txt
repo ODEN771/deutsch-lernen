@@ -1,0 +1,196 @@
+links: goethe, telc, oesd, courses, arabic
+=== en
+titel: Which German exam do you need?
+seo: German exams compared: Goethe, telc or ÖSD (A1–B1)
+meta: Find the right German exam for your visa, citizenship or job. Compare Goethe, telc and ÖSD and follow a clear six-week preparation plan.
+alt: Candidates write an exam in a bright room with a clock on the wall
+---
+Start with the office, employer or school that wants the certificate, and ask two things: which level, and which exam providers are accepted. The answer often decides the exam for you. If several are accepted, compare format, date and test centre near you.
+
+## Which level for which purpose
+These are common situations in Germany as of 2026. Rules have exceptions, so the authority in charge has the last word.
+
+| Purpose | Level usually asked for |
+| Visa to join a husband or wife | A1 |
+| Opportunity Card ({Chancenkarte}) | at least German A1 or English B2 |
+| German citizenship | at least B1 |
+| Medical licence for doctors | B2 in general, plus medical language at C1 |
+
+German embassies often want a recent A1 certificate. Some accept it for one year, others for a shorter time. Check the information sheet of your embassy before you book.
+
+## Goethe, telc or ÖSD?
+All three test reading, listening, writing and speaking. The differences are in the details.
+
+| | Goethe | telc | ÖSD |
+| A1 speaking | in a group, no preparation time | in a group, no preparation time | alone, 10 minutes of preparation |
+| B1 structure | four separate modules | written and oral part, with a grammar section | four modules, same structure as Goethe B1 |
+| Pass mark at B1 | 60 of 100 points in each module | 60 % in both parts | 60 of 100 points in each module |
+| Special feature | modules can be taken one by one | {Sprachbausteine}: gaps in letters | texts also use Austrian German |
+
+You find every part with its minutes on the pages for [Goethe-Zertifikat A1 to B1](page:goethe), [telc Deutsch A1 to B1](page:telc) and [ÖSD Zertifikat A1 to B1](page:oesd).
+
+quiz: You read in an ÖSD text: {Der Kurs beginnt im Jänner.} When does the course start?
+- [ ] in June
+- [x] in January
+- [ ] in July
+! {Jänner} is the Austrian standard word for {Januar}. ÖSD exams may use Austrian words like this.
+
+## A six-week plan
+This plan is for people who have already finished the level. If you are still learning new grammar every day, finish the course first and book later.
+
+1. Week 1: Do one complete practice test with a clock. Write down which part cost you the most points.
+2. Week 2: Reading and vocabulary. Practise finding key words before you read the whole text.
+3. Week 3: Listening. Read the questions first, then listen as often as the exam allows and no more.
+4. Week 4: Writing. Write three short texts and check each one against the points in the task.
+5. Week 5: Speaking. Record your introduction and your planning dialogue, listen, and repeat.
+6. Week 6: Do a second complete test with a clock. Then repeat only your mistakes and sleep well.
+
+> Practise with a clock from the first day. Many people know the answers but run out of time in the reading section.
+
+## What you can practise here
+Deutsch Step by Step has exam simulations for A1, A2 and B1 in the format of all three providers: three practice sets for each exam, 27 in total. They are part of Premium. There are no simulations for B2, C1 or C2.
+
+The platform is independent. It is not affiliated with Goethe-Institut, telc or ÖSD, and all tasks are our own, not original papers. You take the official exam at a licensed test centre.
+
+quiz: In a B1 speaking test you plan something with a partner. Which sentence is a polite suggestion?
+- [ ] {Du musst am Samstag kommen.}
+- [x] {Wie wäre es, wenn wir uns am Samstag treffen?}
+- [ ] {Am Samstag ich habe Zeit.}
+! {Wie wäre es, wenn …} makes a suggestion and leaves room for an answer. The third sentence also has the verb in the wrong place: {Am Samstag habe ich Zeit.}
+
+## Questions before you book
+faq: Can I skip A1 and take B1 directly?
+Yes. You do not need a lower certificate to register for a higher exam. You need the level itself, so test yourself honestly first.
+
+faq: Is the certificate of this platform enough for an authority?
+No. The printable certificate shows your learning progress. Authorities ask for the certificate of a recognised exam provider.
+=== de
+titel: Welche Deutschprüfung passt zu dir?
+seo: Deutschprüfung A1–B1: Goethe, telc oder ÖSD?
+meta: Welche Deutschprüfung brauchst du für Visum, Einbürgerung oder Beruf? Goethe, telc und ÖSD im Vergleich, dazu ein Lernplan für sechs Wochen.
+alt: Menschen schreiben eine Prüfung in einem hellen Raum mit einer Uhr
+---
+Frag zuerst die Stelle, die das Zertifikat möchte: Welches Niveau brauche ich? Welche Prüfungen sind anerkannt? Oft ist die Wahl dann schon klar.
+
+## Welches Niveau für welches Ziel?
+So ist es häufig in Deutschland, Stand 2026. Es gibt Ausnahmen. Die zuständige Behörde entscheidet.
+
+| Ziel | Niveau |
+| Visum zum Ehepartner | A1 |
+| Chancenkarte | mindestens Deutsch A1 oder Englisch B2 |
+| Einbürgerung | mindestens B1 |
+| Approbation als Arzt oder Ärztin | B2 und medizinische Fachsprache auf C1 |
+
+Für ein Visum darf das A1-Zertifikat oft nicht alt sein. Lies das Merkblatt deiner Botschaft.
+
+## Goethe, telc und ÖSD im Vergleich
+Alle drei prüfen Lesen, Hören, Schreiben und Sprechen.
+
+| | Goethe | telc | ÖSD |
+| Sprechen A1 | in der Gruppe, ohne Vorbereitung | in der Gruppe, ohne Vorbereitung | allein, 10 Minuten Vorbereitung |
+| Aufbau B1 | vier Module | schriftlicher und mündlicher Teil | vier Module wie bei Goethe |
+| Bestanden B1 | 60 von 100 Punkten pro Modul | 60 % in beiden Teilen | 60 von 100 Punkten pro Modul |
+| Besonderheit | Module auch einzeln | Sprachbausteine | auch österreichisches Deutsch |
+
+Alle Teile und Zeiten findest du hier: [Goethe-Zertifikat](page:goethe), [telc Deutsch](page:telc) und [ÖSD Zertifikat](page:oesd).
+
+quiz: Du liest in einem ÖSD-Text: „Der Kurs beginnt im Jänner.“ Wann beginnt der Kurs?
+- [ ] im Juni
+- [x] im Januar
+- [ ] im Juli
+! „Jänner“ ist in Österreich das normale Wort für „Januar“.
+
+## Dein Plan für sechs Wochen
+Der Plan passt, wenn du den Kurs für dein Niveau schon fertig hast.
+
+1. Woche 1: Mach einen ganzen Übungstest mit Uhr. Welcher Teil war schwer?
+2. Woche 2: Übe Lesen. Such zuerst die wichtigen Wörter.
+3. Woche 3: Übe Hören. Lies immer zuerst die Fragen.
+4. Woche 4: Schreib drei kurze Texte. Prüfe alle Punkte der Aufgabe.
+5. Woche 5: Übe Sprechen. Nimm dich auf und hör zu.
+6. Woche 6: Mach noch einen Test mit Uhr. Wiederhole deine Fehler.
+
+> Übe vom ersten Tag an mit einer Uhr. Beim Lesen fehlt sonst am Ende oft die Zeit.
+
+## Das kannst du hier üben
+Bei Deutsch Step by Step gibt es Simulationen für A1, A2 und B1. Für jede Prüfung gibt es drei Übungssätze, zusammen 27. Sie gehören zu Premium. Für B2, C1 und C2 gibt es keine Simulationen.
+
+Die Plattform ist unabhängig. Sie gehört nicht zum Goethe-Institut, zu telc oder zum ÖSD. Alle Aufgaben sind eigene Aufgaben. Die echte Prüfung machst du in einem Prüfungszentrum.
+
+quiz: Du planst in der B1-Prüfung etwas mit einem Partner. Welcher Satz ist ein höflicher Vorschlag?
+- [ ] Du musst am Samstag kommen.
+- [x] Wie wäre es, wenn wir uns am Samstag treffen?
+- [ ] Am Samstag ich habe Zeit.
+! Mit „Wie wäre es, wenn …“ machst du einen Vorschlag. Im dritten Satz steht das Verb falsch. Richtig ist: „Am Samstag habe ich Zeit.“
+
+## Fragen vor der Anmeldung
+faq: Kann ich B1 ohne A1-Zertifikat machen?
+Ja. Du brauchst kein Zertifikat von einem niedrigeren Niveau. Du musst aber gut genug Deutsch können.
+
+faq: Reicht das Zertifikat dieser Plattform für eine Behörde?
+Nein. Es zeigt nur deinen Lernstand. Behörden möchten das Zertifikat eines anerkannten Prüfungsanbieters.
+=== ar
+titel: أي امتحان ألماني يناسب هدفك؟
+seo: امتحانات اللغة الألمانية: Goethe أم telc أم ÖSD؟
+meta: أي شهادة ألمانية تحتاج للتأشيرة أو الجنسية أو العمل؟ مقارنة واضحة بين Goethe وtelc وÖSD من A1 إلى B1 مع خطة تحضير لستة أسابيع.
+alt: متقدمون يكتبون امتحانًا في قاعة مضيئة فيها ساعة حائط
+---
+ابدأ بالجهة التي تطلب منك الشهادة، واسألها سؤالين: ما المستوى المطلوب؟ وما الامتحانات المقبولة؟ كثيرًا ما يحسم الجواب اختيارك. وإن كان أكثر من امتحان مقبولًا، فقارن بين شكل الامتحان وموعده وأقرب مركز إليك.
+
+## المستوى المطلوب بحسب الهدف
+هذه حالات شائعة في ألمانيا حتى عام 2026. توجد استثناءات، والقرار الأخير للجهة المختصة.
+
+| الهدف | المستوى المطلوب عادةً |
+| تأشيرة الالتحاق بالزوج أو الزوجة | A1 |
+| بطاقة الفرص {Chancenkarte} | ألمانية A1 أو إنجليزية B2 على الأقل |
+| الجنسية الألمانية | B1 على الأقل |
+| مزاولة مهنة الطب | B2 عمومًا، مع لغة طبية بمستوى C1 |
+
+تطلب السفارات الألمانية غالبًا شهادة A1 حديثة. بعضها يقبلها لمدة سنة وبعضها لمدة أقصر، فاقرأ تعليمات سفارتك قبل أن تحجز.
+
+## الفرق بين Goethe وtelc وÖSD
+الامتحانات الثلاثة تختبر القراءة والاستماع والكتابة والتحدث، والاختلاف في التفاصيل.
+
+| | Goethe | telc | ÖSD |
+| التحدث في A1 | ضمن مجموعة ودون وقت تحضير | ضمن مجموعة ودون وقت تحضير | فردي مع 10 دقائق للتحضير |
+| بنية B1 | أربع وحدات منفصلة | قسم كتابي وقسم شفهي | أربع وحدات بالبنية نفسها |
+| النجاح في B1 | 60 من 100 نقطة في كل وحدة | 60٪ في كل من القسمين | 60 من 100 نقطة في كل وحدة |
+| ما يميزه | يمكن تقديم كل وحدة وحدها | قسم {Sprachbausteine} للقواعد والمفردات | نصوص بالألمانية النمساوية أيضًا |
+
+تجد كل الأجزاء والأوقات في صفحات [امتحان Goethe من A1 إلى B1](page:goethe) و[امتحان telc من A1 إلى B1](page:telc) و[امتحان ÖSD من A1 إلى B1](page:oesd).
+
+quiz: قرأت في نص من امتحان ÖSD: {Der Kurs beginnt im Jänner.} متى تبدأ الدورة؟
+- [ ] في يونيو
+- [x] في يناير
+- [ ] في يوليو
+! {Jänner} هي الكلمة المعتمدة في النمسا بدل {Januar}. وقد تظهر كلمات نمساوية كهذه في امتحانات ÖSD.
+
+## خطة تحضير لستة أسابيع
+هذه الخطة لمن أنهى دراسة المستوى. إن كنت ما زلت تتعلم قواعد جديدة كل يوم، فأكمل الدورة أولًا ثم احجز.
+
+1. الأسبوع الأول: حلّ اختبارًا تدريبيًا كاملًا مع ضبط الوقت، وسجّل الجزء الذي خسرت فيه أكثر النقاط.
+2. الأسبوع الثاني: القراءة والمفردات. ابحث عن الكلمات المفتاحية قبل قراءة النص كله.
+3. الأسبوع الثالث: الاستماع. اقرأ الأسئلة أولًا، ثم استمع بعدد المرات المسموح به في الامتحان فقط.
+4. الأسبوع الرابع: الكتابة. اكتب ثلاثة نصوص قصيرة وتأكد من أنك أجبت عن كل نقاط المهمة.
+5. الأسبوع الخامس: التحدث. سجّل تقديمك لنفسك وحوار التخطيط، ثم استمع وأعد.
+6. الأسبوع السادس: حلّ اختبارًا كاملًا ثانيًا مع ضبط الوقت، ثم راجع أخطاءك فقط ونم جيدًا.
+
+> تدرّب مع الساعة منذ اليوم الأول. كثيرون يعرفون الإجابات لكن الوقت ينتهي قبل أن يكملوا القراءة.
+
+## ما الذي يمكنك التدرب عليه هنا؟
+في Deutsch Step by Step محاكاة لامتحانات A1 وA2 وB1 بصيغة الجهات الثلاث: ثلاث مجموعات تدريبية لكل امتحان، أي 27 مجموعة. وهي جزء من Premium. لا توجد محاكاة لمستويات B2 وC1 وC2.
+
+المنصة مستقلة ولا تتبع Goethe-Institut ولا telc ولا ÖSD، وكل المهام من إعدادنا وليست أوراق امتحان أصلية. أما الامتحان الرسمي فتقدمه في مركز امتحانات معتمد.
+
+quiz: في امتحان التحدث B1 تخطط لشيء مع شريكك. أي جملة هي اقتراح مهذب؟
+- [ ] {Du musst am Samstag kommen.}
+- [x] {Wie wäre es, wenn wir uns am Samstag treffen?}
+- [ ] {Am Samstag ich habe Zeit.}
+! عبارة {Wie wäre es, wenn …} تعني «ما رأيك لو…» وتترك للآخر مجالًا للرد. وفي الجملة الثالثة موضع الفعل خاطئ، والصواب {Am Samstag habe ich Zeit.}
+
+## أسئلة قبل الحجز
+faq: هل يمكنني تقديم B1 مباشرة دون شهادة A1؟
+نعم. لا تحتاج إلى شهادة مستوى أدنى للتسجيل في امتحان أعلى. المهم أن تكون لغتك في المستوى المطلوب فعلًا.
+
+faq: هل تكفي شهادة هذه المنصة للجهات الرسمية؟
+لا. الشهادة القابلة للطباعة تبيّن تقدمك في التعلم فقط، أما الجهات الرسمية فتطلب شهادة من جهة امتحانات معترف بها.

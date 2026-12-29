@@ -1,0 +1,128 @@
+tag: 11-11
+stufe: A2
+slug_de: sankt-martin-laternen-und-gaense
+links: a2, reading, vocabulary
+siehe: 11-01, 02-11, 01-06
+vokabeln:
+- die Laterne, -n | lantern | فانوس
+- der Umzug, ¨-e | procession; also: moving house | موكب؛ وأيضًا: انتقال إلى سكن آخر
+- der Mantel, ¨- | coat, cloak | معطف، عباءة
+- der Bettler, - | beggar | متسوّل
+- teilen, teilt, hat geteilt | to share, to divide | يتقاسم، يقسم
+- die Gans, ¨-e | goose | إوزة
+- das Feuer, - | fire | نار
+=== en
+titel: Sankt Martin: lanterns, a cloak and a goose
+seo: St Martin's Day in Germany: lanterns and geese
+meta: Who was Saint Martin, why do children carry lanterns in November and how did the goose get into the story? Customs, regions and useful German words.
+alt: People with scarves hold candles in white cups on a dark evening in front of a lit church, autumn leaves above them
+---
+A soldier on a horse, a freezing man at a city gate, one cloak for two people. This is the story that children act out in many German towns around 11 November. It is told in half a minute, and that may be one reason why it has lasted so long.
+
+## The story
+Martin lived in the 4th century and was a soldier in the Roman army. At the gate of Amiens, in what is now France, he met a man without warm clothes. Martin cut his cloak in two and gave him one half. That, at least, is the legend.
+
+Later he became Bishop of Tours. He was buried there on 11 November 397, and so this is his day.
+
+In German you can tell it in three sentences: {Martin sieht einen armen Mann. Der Mann friert. Martin teilt seinen Mantel mit ihm.}
+
+## The lantern procession
+When it gets dark, children walk through the streets with a {Laterne}. Many have made it themselves at nursery or school. Often a rider in a red cloak goes in front, a band plays, and at the end there is a big fire, {das Martinsfeuer}.
+
+The date is flexible. Schools and parishes choose an evening around the 11th. Some nurseries call it {Laternenfest} or {Lichterfest}.
+
+The custom is especially strong in the Rhineland. In April 2026 the {Martinstradition im Rheinland} was added to Germany's national register of intangible cultural heritage. 11 November is not a public holiday.
+
+## Why the goose?
+There are two answers. In the legend, Martin did not want to be a bishop and hid among the geese, but they were so noisy that people found him.
+
+The other one is about money. St Martin's Day was once the day when farmers had to pay their rent, and some paid with a goose. Today {die Martinsgans} is served in many restaurants and homes in November, often with red cabbage and dumplings.
+
+For children there is something smaller: a little man made of sweet yeast dough. He is called {Weckmann}, {Stutenkerl} or {Dambedei}, depending on the region.
+
+## Words for the evening
+- {Wann beginnt der Martinsumzug?}
+- {Wo treffen wir uns?}
+- {Hast du deine Laterne selbst gebastelt?}
+
+> {Der Umzug} has two meanings. It is a procession, and it is also what you do when you move to a new flat.
+
+11 November has a second face in some cities, above all in Cologne: at 11.11 a.m. the [carnival season](tag:02-11) opens. And if you like singing children at the door, meet the [Sternsinger](tag:01-06) in January.
+
+quiz: Complete the sentence: {Martin teilt seinen Mantel mit ___ armen Mann.}
+- [ ] {ein}
+- [ ] {einen}
+- [x] {einem}
+! {Mit} always takes the dative. {Der Mann} is masculine, so it is {mit einem armen Mann}.
+=== de
+titel: Sankt Martin: Laternen, ein Mantel und eine Gans
+seo: Sankt Martin: Geschichte und Laternenumzug
+meta: Wer war Sankt Martin? Warum tragen Kinder im November Laternen, und was hat die Gans damit zu tun? Einfach erklärt mit wichtigen Wörtern.
+alt: Menschen mit Schals halten am Abend Kerzen in Bechern, hinter ihnen steht eine beleuchtete Kirche
+---
+Der 11. November ist der Tag von Sankt Martin. An diesem Tag oder kurz davor und danach gehen viele Kinder abends mit Laternen durch die Straßen.
+
+## Die Geschichte
+Martin lebte im 4. Jahrhundert. Er war Soldat und hatte ein Pferd. Die Legende sagt: An einem kalten Tag traf er einen armen Mann. Der Mann hatte keine warme Kleidung. Martin teilte seinen Mantel und gab ihm eine Hälfte.
+
+Später war Martin Bischof in der Stadt Tours in Frankreich. Am 11. November 397 wurde er dort begraben.
+
+## Der Umzug
+Es ist dunkel, die Laternen leuchten, und die Kinder singen. Viele Kinder haben ihre Laterne selbst gebastelt. Oft reitet ein Mann oder eine Frau als Sankt Martin vor den Kindern. Am Ende gibt es manchmal ein großes Feuer.
+
+Im Rheinland ist der Brauch besonders wichtig. Seit April 2026 steht die Martinstradition im Rheinland in der deutschen Liste für immaterielles Kulturerbe. Der 11. November ist aber kein Feiertag.
+
+## Warum eine Gans?
+Es gibt zwei Erklärungen:
+
+1. Martin wollte nicht Bischof werden. Er versteckte sich bei den Gänsen. Aber die Gänse waren laut, und die Leute fanden ihn.
+2. Früher mussten Bauern am Martinstag ihre Pacht bezahlen. Manche bezahlten mit einer Gans.
+
+Heute essen manche Familien im November eine Martinsgans. Viele Kinder bekommen ein süßes Männchen aus Hefeteig. Es heißt je nach Region Weckmann, Stutenkerl oder Dambedei.
+
+> „Der Umzug“ hat zwei Bedeutungen: Menschen gehen zusammen durch die Straßen. Oder: Du ziehst in eine neue Wohnung.
+
+In Köln beginnt am 11. November um 11.11 Uhr auch die [Karnevalszeit](tag:02-11). Einen anderen Brauch mit Kindern findest du im Januar: die [Sternsinger](tag:01-06).
+
+quiz: Ergänze: Martin teilt seinen Mantel mit ___ armen Mann.
+- [ ] ein
+- [ ] einen
+- [x] einem
+! Nach „mit“ steht immer der Dativ: der Mann, mit einem armen Mann.
+=== ar
+titel: يوم القديس مارتن: فوانيس ومعطف وإوزة
+seo: يوم القديس مارتن في ألمانيا: موكب الفوانيس
+meta: من هو القديس مارتن؟ ولماذا يحمل الأطفال الفوانيس في نوفمبر، وما علاقة الإوزة بالقصة؟ العادات والمناطق مع كلمات ألمانية مفيدة.
+alt: أشخاص يلفّون أعناقهم بأوشحة ويحملون شموعًا في أكواب مساءً أمام كنيسة مضاءة
+---
+إذا رأيت في إحدى أمسيات نوفمبر أطفالًا يمشون في الشارع حاملين فوانيس مضاءة ويغنّون، فقد يذكّرك المشهد بفوانيس رمضان. لكن المناسبة هنا هي يوم القديس مارتن في 11 نوفمبر، وقصتها عن المشاركة.
+
+## القصة
+عاش مارتن في القرن الرابع وكان جنديًا في الجيش الروماني. تروي الأسطورة أنه التقى عند بوابة مدينة أميان، في فرنسا الحالية، رجلًا فقيرًا يرتجف من البرد، فشقّ عباءته نصفين وأعطاه أحدهما. صار مارتن لاحقًا أسقفًا لمدينة تور، ودُفن فيها في 11 نوفمبر عام 397.
+
+ويمكنك أن تروي القصة بثلاث جمل سهلة: {Martin sieht einen armen Mann. Der Mann friert. Martin teilt seinen Mantel mit ihm.}
+
+## موكب الفوانيس
+اسم الموكب {der Martinsumzug} أو {der Laternenumzug}. يصنع كثير من الأطفال فوانيسهم بأنفسهم في الروضة أو المدرسة. وكثيرًا ما يتقدم الموكب فارس بعباءة حمراء، وقد ينتهي بنار كبيرة اسمها {das Martinsfeuer}. وتختار المدارس والكنائس أمسية قريبة من الحادي عشر، وتسميه بعض الروضات {Laternenfest}.
+
+هذا التقليد قوي خصوصًا في منطقة الراين، وقد أُدرج في أبريل 2026 في السجل الوطني الألماني للتراث الثقافي غير المادي. واليوم ليس عطلة رسمية.
+
+## وما شأن الإوزة؟
+هناك تفسيران. تقول الأسطورة إن مارتن لم يرد أن يصبح أسقفًا فاختبأ بين الإوز، لكن ضجيجها كشف مكانه. والتفسير الآخر اقتصادي: كان الفلاحون يدفعون إيجار الأرض في هذا اليوم، وكان بعضهم يدفع إوزة. وما زالت {die Martinsgans} تُقدَّم في مطاعم وبيوت كثيرة في نوفمبر.
+
+أما الأطفال فيحصلون على رجل صغير من عجين الخميرة الحلو، واسمه {Weckmann} أو {Stutenkerl} أو {Dambedei} بحسب المنطقة.
+
+## جمل مفيدة
+- {Wann beginnt der Martinsumzug?} متى يبدأ الموكب؟
+- {Wo treffen wir uns?} أين نلتقي؟
+- {Hast du deine Laterne selbst gebastelt?} هل صنعت فانوسك بنفسك؟
+
+> لكلمة {der Umzug} معنيان: الموكب، والانتقال إلى سكن جديد. والسياق يوضح المقصود.
+
+وفي اليوم نفسه، عند الساعة 11:11 صباحًا، يبدأ في كولونيا [موسم الكرنفال](tag:02-11).
+
+quiz: أكمل الجملة: {Martin teilt seinen Mantel mit ___ armen Mann.}
+- [ ] {ein}
+- [ ] {einen}
+- [x] {einem}
+! بعد {mit} يأتي {Dativ} دائمًا، و{der Mann} مذكر، فنقول {mit einem armen Mann}.

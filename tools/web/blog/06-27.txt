@@ -1,0 +1,179 @@
+tag: 06-27
+stufe: B1
+slug_de: doch-mal-halt-modalpartikeln
+links: speaking, listening, b1
+siehe: 02-10, 01-02, 05-24
+vokabeln:
+- doch | after all, on the contrary (particle) | بلى؛ أداة للتذكير أو الاعتراض
+- mal | just, for a moment (particle) | أداة تلطّف الطلب
+- halt | simply, that's how it is (particle) | أداة تفيد التسليم بالأمر
+- eben | simply, exactly (particle) | أداة بمعنى halt
+- der Ton, ¨-e | tone | نبرة
+- die Waschmaschine, -n | washing machine | غسالة
+- freundlich | friendly | ودود
+=== en
+titel: Doch, mal, halt: small words with a big effect
+seo: Doch, mal, halt: German filler words explained
+meta: Doch, mal, halt, ja and denn change the tone of a German sentence, not the facts. See what each one does and where it can sound impatient.
+alt: Three friends drink coffee in a launderette while a woman takes washing out of a machine
+---
+Three friends in a launderette, one stubborn machine:
+
+- {Wie funktioniert **denn** die Maschine?}
+- {Das ist **doch** ganz einfach. Drück **mal** hier!}
+- {Sie ist kaputt.}
+- {Dann nehmen wir **halt** die andere.}
+
+Take out the four bold words and every sentence is still correct. What disappears is the voice of the person speaking.
+
+## What each word adds
+
+| Word | Effect | Example |
+| {mal} | makes a request lighter | {Kannst du mal kommen?} |
+| {doch} | "you know this" or "go on" | {Komm doch mit!} |
+| {halt, eben} | it cannot be changed | {Das ist halt so.} |
+| {ja} | we both know it, or surprise | {Du bist ja schon da!} |
+| {denn} | friendly interest in a question | {Wie heißt du denn?} |
+
+Grammar books call them {Modalpartikeln}. {Halt} and {eben} mean the same here. {Halt} used to be more typical of the south and is now heard in most regions.
+
+## Doch as an answer
+{Doch} has a second job that you need from the beginning. It contradicts a negative sentence:
+
+- {Hast du keinen Hunger? – Doch!} Yes, I am hungry.
+- {Du kommst nicht mit, oder? – Doch, natürlich.}
+
+{Ja} would leave the other person confused. This {doch} is stressed, while the particle in {Komm doch mit!} is not.
+
+## The tone can tip
+The same word can be warm or sharp. The situation and your voice decide.
+
+- {Setz dich doch!} is an invitation.
+- {Das habe ich dir doch gesagt.} can easily sound like a reproach.
+- {Das ist halt so.} comforts a friend, but as an answer to a complaint it closes the conversation.
+- {Was machst du denn da?} may be curious or annoyed.
+
+{Mal} is the safest one to start with, but it does not turn an order into a polite request. {Mach mal das Fenster zu!} is fine among friends. To a stranger you would rather say {Könnten Sie bitte das Fenster zumachen?} More about that is in [polite German with Konjunktiv II](tag:05-24).
+
+## How to pick them up
+Do not try to translate each one. Learn whole sentences instead: {Schau mal! Warte mal! Das ist doch klar. Dann eben nicht.} Particles usually stand in the middle of the sentence, after the verb and after short pronouns: {Ich habe es dir doch gesagt.}
+
+> Start with one per conversation. A sentence without a particle is never wrong, but one with three can sound odd.
+
+In formal letters you leave most of them out. For listening practice, go to [understanding native speakers](tag:02-10) and count how many you hear in one minute.
+
+quiz: {„Hast du heute keine Zeit?“} You do have time. What do you say?
+- [ ] {Ja, ich habe keine Zeit.}
+- [x] {Doch, ich habe Zeit.}
+- [ ] {Halt, ich habe Zeit.}
+! The question contains {keine}. To contradict it you say {doch}. {Halt} at the beginning of a sentence would mean "stop".
+=== de
+titel: Doch, mal, halt: kleine Wörter mit großer Wirkung
+seo: Doch, mal, halt: Modalpartikeln einfach erklärt
+meta: Was machen Wörter wie doch, mal, halt, ja und denn in einem Satz? Beispiele aus dem Alltag zeigen dir, wann sie freundlich klingen und wann nicht.
+alt: Drei Freunde trinken Kaffee in einem Waschsalon, daneben holt eine Frau Wäsche aus der Maschine
+---
+Drei Freunde sitzen in einem Waschsalon. Eine Maschine macht Probleme:
+
+- Wie funktioniert **denn** die Maschine?
+- Das ist **doch** ganz einfach. Drück **mal** hier!
+- Sie ist kaputt.
+- Dann nehmen wir **halt** die andere.
+
+Ohne die vier fetten Wörter sind die Sätze auch richtig. Aber mit ihnen klingt das Gespräch lebendiger.
+
+## Was die Wörter machen
+
+| Wort | Wirkung | Beispiel |
+| mal | Die Bitte klingt lockerer. | Kannst du mal kommen? |
+| doch | „Das weißt du“ oder „Na los!“ | Komm doch mit! |
+| halt, eben | Man kann es nicht ändern. | Das ist halt so. |
+| ja | Beide wissen es, oder man ist überrascht. | Du bist ja schon da! |
+| denn | Die Frage zeigt Interesse. | Wie heißt du denn? |
+
+In der Grammatik heißen sie Modalpartikeln. „Halt“ und „eben“ bedeuten hier das Gleiche.
+
+## „Doch“ als Antwort
+In einer Frage steht „nicht“ oder „kein“, aber das Gegenteil ist richtig? Dann antwortest du mit „doch“:
+
+- Hast du keinen Hunger? – Doch!
+- Du kommst nicht mit, oder? – Doch, natürlich.
+
+Dieses „doch“ ist betont. In „Komm doch mit!“ ist es nicht betont.
+
+## Achte auf den Ton
+Das gleiche Wort kann nett oder unfreundlich klingen.
+
+- „Setz dich doch!“ ist eine Einladung.
+- „Das habe ich dir doch gesagt“ klingt schnell wie ein Vorwurf.
+- „Das ist halt so“ kann trösten. Wenn sich jemand beschwert, hilft der Satz aber nicht.
+
+Auch „mal“ macht aus einem Befehl keine sehr höfliche Bitte. Zu Fremden sagst du besser: Könnten Sie bitte das Fenster zumachen? Mehr dazu steht im Text über den [Konjunktiv II](tag:05-24).
+
+## So lernst du sie
+Lerne ganze Sätze: Schau mal! Warte mal! Das ist doch klar. Dann eben nicht. In formellen Briefen lässt du die meisten Partikeln weg.
+
+> Ein Satz ohne Partikel ist nie falsch. Fang mit einer Partikel pro Gespräch an.
+
+Hör beim nächsten Gespräch genau hin. Tipps dafür findest du im Text über das [Verstehen von Muttersprachlern](tag:02-10).
+
+quiz: „Hast du heute keine Zeit?“ Du hast aber Zeit. Was sagst du?
+- [ ] Ja, ich habe keine Zeit.
+- [x] Doch, ich habe Zeit.
+- [ ] Halt, ich habe Zeit.
+! In der Frage steht „keine“. Wenn das nicht stimmt, sagst du „doch“. „Halt“ am Anfang bedeutet „Stopp“.
+=== ar
+titel: doch وmal وhalt: كلمات صغيرة تغيّر نبرة الجملة
+seo: معنى doch وmal وhalt في الألمانية مع أمثلة
+meta: كلمات ألمانية قصيرة لا تغيّر المعلومة بل النبرة: ماذا تفيد doch وmal وhalt وja وdenn، ومتى تبدو ودودة ومتى قد تُفهم عتابًا.
+alt: ثلاثة أصدقاء يشربون القهوة في مغسلة ملابس وامرأة تخرج الغسيل من الغسالة
+---
+ثلاثة أصدقاء في مغسلة، وغسالة لا تتعاون:
+
+- {Wie funktioniert **denn** die Maschine?} كيف تعمل هذه الغسالة يا ترى؟
+- {Das ist **doch** ganz einfach. Drück **mal** hier!} الأمر سهل جدًا. اضغط هنا!
+- {Sie ist kaputt.} إنها معطلة.
+- {Dann nehmen wir **halt** die andere.} إذن نأخذ الأخرى وانتهى الأمر.
+
+احذف الكلمات الأربع البارزة وستبقى الجمل صحيحة. لكنك ستفقد نبرة المتكلم. وفي العربية نفعل شيئًا قريبًا حين نقول «يا ترى» أو «طبعًا» أو «وانتهى الأمر».
+
+## ماذا تضيف كل كلمة؟
+
+| الكلمة | أثرها | مثال |
+| {mal} | تخفف الطلب | {Kannst du mal kommen?} |
+| {doch} | تذكير أو تشجيع | {Komm doch mit!} |
+| {halt, eben} | تسليم بالأمر | {Das ist halt so.} |
+| {ja} | أمر معروف للطرفين أو مفاجأة | {Du bist ja schon da!} |
+| {denn} | اهتمام ودي في السؤال | {Wie heißt du denn?} |
+
+اسمها في كتب القواعد {Modalpartikeln}. و{halt} و{eben} هنا بمعنى واحد.
+
+## doch هي «بلى»
+لهذه الكلمة وظيفة ثانية يسهل على العربي فهمها، لأن في لغته كلمة مطابقة لها. نجيب بها عن سؤال منفي لنثبت العكس:
+
+- {Hast du keinen Hunger? – Doch!} ألست جائعًا؟ بلى!
+- {Du kommst nicht mit, oder? – Doch, natürlich.} لن تأتي معنا، أليس كذلك؟ بلى، بالطبع.
+
+لو قلت {ja} لاحتار السامع. وتُنطق {doch} هنا بنبر واضح، أما في {Komm doch mit!} فتُنطق خفيفة.
+
+## النبرة قد تنقلب
+الكلمة نفسها قد تكون ودية أو حادة بحسب الموقف والصوت:
+
+- {Setz dich doch!} تفضل بالجلوس. دعوة لطيفة.
+- {Das habe ich dir doch gesagt.} لقد قلت لك ذلك! قد تُفهم عتابًا.
+- {Das ist halt so.} هكذا هي الأمور. قد تواسي صديقًا، لكنها تغلق الحديث في وجه من يشتكي.
+
+وأسهلها للبداية {mal}، غير أنها لا تجعل الأمر طلبًا مهذبًا تمامًا. تقول لصديقك {Mach mal das Fenster zu!}، أما للغريب فقل {Könnten Sie bitte das Fenster zumachen?} والتفصيل في مقال [الطلب المهذب](tag:05-24).
+
+## كيف تتعلمها؟
+لا تترجمها كلمة كلمة، بل احفظ جملًا كاملة: {Schau mal!} انظر! {Warte mal!} انتظر لحظة! {Das ist doch klar.} هذا واضح. {Dann eben nicht.} إذن لا داعي. ومكانها عادة في وسط الجملة بعد الفعل والضمائر القصيرة. وفي الرسائل الرسمية يُستغنى عن معظمها.
+
+> الجملة بلا هذه الأدوات ليست خطأ أبدًا. ابدأ بواحدة في كل محادثة.
+
+استمع إلى حديث عفوي دقيقة واحدة وعُدّ ما تسمعه منها، واستعن بنصائح [فهم المتحدثين الأصليين](tag:02-10).
+
+quiz: {„Hast du heute keine Zeit?“} لديك وقت في الحقيقة. ماذا تقول؟
+- [ ] {Ja, ich habe keine Zeit.}
+- [x] {Doch, ich habe Zeit.}
+- [ ] {Halt, ich habe Zeit.}
+! في السؤال نفي هو {keine}، ولإثبات العكس تقول {doch} كما تقول «بلى». أما {Halt} في أول الجملة فمعناها «قف».

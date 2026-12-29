@@ -1,0 +1,169 @@
+tag: 01-05
+stufe: A1
+slug_de: der-die-das-einfach-erklaert
+links: grammar, a1, beginners
+siehe: 01-28, 01-23, 01-09
+vokabeln:
+- der Artikel, - | article | أداة التعريف
+- das Nomen, - | noun | اسم
+- der Tisch, -e | table | طاولة
+- die Lampe, -n | lamp | مصباح
+- das Buch, ¨-er | book | كتاب
+- die Endung, -en | ending | نهاية الكلمة
+- die Regel, -n | rule | قاعدة
+- das Mädchen, - | girl | فتاة
+=== en
+titel: Der, die, das explained simply
+seo: Der, die, das: German articles explained simply
+meta: Why German has three words for "the", which noun endings tell you the gender, and why der sometimes turns into den. With clear examples for beginners.
+alt: Three people stand in front of a green, a red and a yellow circle.
+---
+{Der}, {die} and {das} all mean "the". Which one you need depends on the noun: {der Tisch} (the table), {die Lampe} (the lamp), {das Buch} (the book). Every German noun belongs to one of three groups, called masculine, feminine and neuter.
+
+## Is a table really male?
+
+No. Gender in grammar is mostly a label for the word, not a quality of the thing. With people it often fits: {der Vater}, {die Mutter}. With objects it seems random, and even with people there are surprises: {das Mädchen} (the girl) is neuter because of its ending {-chen}.
+
+So the question is not "why?" but "which group?" For many everyday words you simply learn the answer together with the noun.
+
+## Endings that give the gender away
+
+You do not have to memorise everything. Some endings are very reliable.
+
+| Article | Ending | Example |
+| {die} | {-ung, -heit, -keit, -schaft} | {die Wohnung, die Freiheit} |
+| {die} | {-tion, -ität} | {die Information, die Universität} |
+| {das} | {-chen, -lein} | {das Brötchen} |
+| {der} | {-ling, -ismus} | {der Frühling, der Tourismus} |
+
+A weaker rule: nouns ending in {-e} are often feminine, such as {die Lampe} or {die Straße}. But {der Name} and {das Ende} do not follow it.
+
+In long words, only the last part counts: {das Haus} + {die Tür} = {die Haustür}.
+
+## One plural for all
+
+In the plural, the basic form is always {die}: {die Tische, die Lampen, die Bücher}. That makes life easier, but it also means that {die} alone does not prove a noun is feminine.
+
+## Why you also see den and dem
+
+The article changes with the noun's job in the sentence. At A1 the most important change is in the accusative, and only the masculine is affected:
+
+- {Der Tisch ist neu.} – the table is the subject
+- {Ich kaufe den Tisch.} – the table is the object
+- {Ich kaufe die Lampe und das Buch.} – no change
+
+Later you will meet {dem}, for example in {mit dem Bus}. When you are ready, read [accusative or dative](tag:01-23).
+
+> Never write a noun without its article in your notebook. {Tisch} is half a word, {der Tisch} is the whole one.
+
+For practical memory tricks, go on with [six ways to remember der, die and das](tag:01-28).
+
+quiz: Which article is correct? {… Wohnung ist schön.}
+- [ ] {Der}
+- [x] {Die}
+- [ ] {Das}
+! Nouns with the ending {-ung} are feminine: {die Wohnung}.
+=== de
+titel: Der, die oder das? Die Artikel einfach erklärt
+seo: Der, die, das einfach erklärt mit Beispielen
+meta: Wann sagt man der, die oder das? Lerne die drei Artikel mit leichten Beispielen, sicheren Endungen und einem kleinen Quiz für das Niveau A1.
+alt: Drei Personen stehen vor einem grünen, einem roten und einem gelben Kreis.
+---
+Im Deutschen hat jedes Nomen einen Artikel: der, die oder das. Zum Beispiel: der Tisch, die Lampe, das Buch.
+
+## Drei Gruppen
+
+- **der** = maskulin: der Mann, der Stuhl, der Kaffee
+- **die** = feminin: die Frau, die Tür, die Milch
+- **das** = neutral: das Kind, das Bett, das Wasser
+
+Bei Personen ist es oft logisch: der Vater, die Mutter. Bei Dingen ist es nicht logisch. Ein Tisch ist kein Mann! Du lernst den Artikel zusammen mit dem Wort.
+
+## Endungen helfen dir
+
+Schau auf die Endung.
+
+| Artikel | Endung | Beispiel |
+| die | -ung | die Wohnung |
+| die | -heit, -keit | die Freiheit |
+| die | -tion | die Information |
+| das | -chen | das Brötchen |
+
+Viele Wörter mit -e sind feminin: die Lampe, die Straße. Aber nicht alle: der Name.
+
+Zwei Wörter zusammen? Das letzte Wort ist wichtig: das Haus + die Tür = die Haustür.
+
+## Der Plural ist leicht
+
+Im Plural sagst du immer „die“: die Tische, die Lampen, die Bücher.
+
+## Aus „der“ wird „den“
+
+- Der Tisch ist neu.
+- Ich kaufe **den** Tisch.
+- Ich kaufe **die** Lampe und **das** Buch.
+
+„Den Tisch“ ist Akkusativ. „Die“ und „das“ bleiben gleich. Später lernst du mehr über [Akkusativ und Dativ](tag:01-23).
+
+> Schreib nie nur „Tisch“. Schreib immer „der Tisch“.
+
+Du vergisst die Artikel oft? Probiere diese [Tricks für der, die und das](tag:01-28).
+
+quiz: Welcher Artikel ist richtig? „… Wohnung ist schön.“
+- [ ] Der
+- [x] Die
+- [ ] Das
+! Wörter mit der Endung -ung sind feminin: die Wohnung.
+=== ar
+titel: شرح der وdie وdas بطريقة سهلة
+seo: شرح der die das: أدوات التعريف في الألمانية
+meta: متى نستعمل der ومتى die أو das؟ شرح مبسّط لأدوات التعريف الألمانية بالمقارنة مع العربية، مع جدول النهايات المفيدة وأمثلة للمبتدئين.
+alt: ثلاثة أشخاص يقفون أمام دائرة خضراء ودائرة حمراء ودائرة صفراء.
+---
+في العربية أداة تعريف واحدة هي «الـ»، وفي الألمانية ثلاث: {der} للمذكر و{die} للمؤنث و{das} للمحايد. نقول {der Tisch} (الطاولة) و{die Lampe} (المصباح) و{das Buch} (الكتاب).
+
+## لا تنقل الجنس من العربية
+
+فكرة المذكر والمؤنث مألوفة لك، وهذه ميزة. لكن الجنس كثيرًا ما يختلف بين اللغتين:
+
+| العربية | الألمانية |
+| الشمس (مؤنث) | {die Sonne} (مؤنث) |
+| القمر (مذكر) | {der Mond} (مذكر) |
+| الطاولة (مؤنث) | {der Tisch} (مذكر) |
+| الكتاب (مذكر) | {das Buch} (محايد) |
+
+والمحايد {das} مجموعة ثالثة لا مقابل لها في العربية. وليس معناه «الأشياء»، فكلمة {das Mädchen} (الفتاة) محايدة بسبب نهايتها {-chen}.
+
+## نهايات تكشف الأداة
+
+في العربية تدلك التاء المربوطة غالبًا على المؤنث. وفي الألمانية نهايات تؤدي الدور نفسه:
+
+- مع {die}: النهايات {-ung} و{-heit} و{-keit} و{-tion}، مثل {die Wohnung} و{die Information}.
+- مع {das}: النهاية {-chen}، مثل {das Brötchen}.
+- مع {der}: النهاية {-ling}، مثل {der Frühling}.
+
+والأسماء المنتهية بحرف {-e} مؤنثة في الغالب، مثل {die Straße}، لكن {der Name} استثناء. وفي الكلمة المركبة يحدد الجزء الأخير الأداة: {das Haus} + {die Tür} = {die Haustür}.
+
+## الجمع أسهل
+
+أداة الجمع في صورتها الأساسية هي {die} دائمًا: {die Tische, die Lampen, die Bücher}.
+
+## لماذا تصبح der أحيانًا den؟
+
+لأن الاسم صار مفعولًا به. في العربية تتغير الحركة في آخر الكلمة، وفي الألمانية تتغير الأداة، ومع المذكر وحده:
+
+- {Der Tisch ist neu.}
+- {Ich kaufe den Tisch.}
+- {Ich kaufe die Lampe und das Buch.}
+
+ستجد التفصيل في مقال [الفرق بين Akkusativ وDativ](tag:01-23).
+
+> لا تكتب الاسم وحده في دفترك. اكتب {der Tisch} لا {Tisch}.
+
+وللحفظ العملي اقرأ [ست طرق لتذكّر der وdie وdas](tag:01-28).
+
+quiz: ما الأداة الصحيحة؟ {… Wohnung ist schön.}
+- [ ] {Der}
+- [x] {Die}
+- [ ] {Das}
+! الأسماء المنتهية بـ{-ung} مؤنثة: {die Wohnung}.

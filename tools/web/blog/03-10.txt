@@ -1,0 +1,169 @@
+tag: 03-10
+stufe: A2
+slug_de: wechselpraepositionen-wo-oder-wohin
+links: grammar, a2, exercises
+siehe: 01-23, 02-02, 03-03
+vokabeln:
+- die Wechselpräposition, -en | two-way preposition | حرف جر يأخذ حالتين
+- das Regal, -e | shelf | الرف
+- stellen, stellt, hat gestellt | to put (standing) | يضع (واقفًا)
+- stehen, steht, hat gestanden | to stand, be (standing) | يقف، يكون واقفًا
+- legen, legt, hat gelegt | to lay, put (flat) | يضع (ممددًا)
+- liegen, liegt, hat gelegen | to lie, be (flat) | يكون ممددًا
+- hängen, hängt, hat gehängt / hat gehangen | to hang | يعلّق، يكون معلقًا
+- zwischen (+ Akkusativ / Dativ) | between | بين
+=== en
+titel: Two-way prepositions: Wo or Wohin?
+seo: German two-way prepositions: Wo or Wohin?
+meta: In, an, auf and six more: learn when German two-way prepositions take the accusative or the dative, with stellen and stehen, legen and liegen.
+alt: A woman puts a toy house on a shelf with a dog, a lamp and a book
+---
+A woman is holding a toy house. A moment later it is on the shelf. German describes these two moments with the same preposition but a different case:
+
+- {Sie stellt das Haus auf das Regal.} She puts the house on the shelf.
+- {Das Haus steht auf dem Regal.} The house is on the shelf.
+
+## One question decides
+Ask {Wohin?} (where to?) when something moves to a new place. The answer is in the accusative. Ask {Wo?} (where?) when something is already there. The answer is in the dative.
+
+If the articles in these cases are still new, look at the table in [Akkusativ or Dativ](tag:01-23) first.
+
+## All nine around one shelf
+Only nine prepositions work in this way.
+
+| Preposition | Wohin? (accusative) | Wo? (dative) |
+| {in} (in, into) | {in den Schrank} | {im Schrank} |
+| {an} (at, on a side) | {an die Wand} | {an der Wand} |
+| {auf} (on top of) | {auf den Tisch} | {auf dem Tisch} |
+| {über} (above) | {über das Sofa} | {über dem Sofa} |
+| {unter} (under) | {unter den Tisch} | {unter dem Tisch} |
+| {vor} (in front of) | {vor die Tür} | {vor der Tür} |
+| {hinter} (behind) | {hinter das Haus} | {hinter dem Haus} |
+| {neben} (next to) | {neben die Lampe} | {neben der Lampe} |
+| {zwischen} (between) | {zwischen die Bücher} | {zwischen den Büchern} |
+
+Short forms are normal: {in dem} becomes {im}, {in das} becomes {ins}, {an dem} becomes {am}, {an das} becomes {ans}.
+
+## Verbs in pairs
+English "put" and "be" are vague. German likes to say how a thing is placed.
+
+| Wohin? Action | Wo? Position |
+| {stellen}: {Ich stelle die Lampe auf den Tisch.} | {stehen}: {Die Lampe steht auf dem Tisch.} |
+| {legen}: {Ich lege das Buch auf den Tisch.} | {liegen}: {Das Buch liegt auf dem Tisch.} |
+| {setzen}: {Ich setze das Kind auf den Stuhl.} | {sitzen}: {Das Kind sitzt auf dem Stuhl.} |
+| {hängen}: {Ich hänge das Bild an die Wand.} | {hängen}: {Das Bild hängt an der Wand.} |
+
+The action verbs are regular: {gestellt, gelegt, gesetzt}. The position verbs are not: {gestanden, gelegen, gesessen}. {Hängen} has both, {gehängt} for the action and {gehangen} for the position.
+
+## The trap: movement is not enough
+{Ich laufe im Park.} You are moving, yet it is the dative. You stay inside the park, so the question is {Wo?} With {Ich laufe in den Park} you come from outside and go in.
+
+> Clear your table and put everything back while you talk: {Ich stelle die Tasse auf den Tisch. Die Tasse steht auf dem Tisch.} One object, two sentences.
+
+For more things to move around, take the [words for rooms and furniture](tag:02-02).
+
+quiz: The woman is putting the house on the shelf. Which sentence is correct?
+- [ ] {Sie stellt das Haus auf dem Regal.}
+- [x] {Sie stellt das Haus auf das Regal.}
+- [ ] {Sie steht das Haus auf das Regal.}
+! The house moves to a new place ({Wohin?}), so you need {stellen} and the accusative: {auf das Regal}. {Stehen} describes the position afterwards.
+=== de
+titel: Wechselpräpositionen: Wo oder Wohin?
+seo: Wechselpräpositionen: Wo oder Wohin? Mit Tabelle
+meta: In, an, auf und sechs andere Präpositionen haben zwei Fälle. Lerne die Frage Wo oder Wohin und die Verben stellen, stehen, legen und liegen.
+alt: Eine Frau stellt ein Spielzeughaus auf ein Regal mit einem Hund, einer Lampe und einem Buch
+---
+Eine Frau hat ein kleines Haus in der Hand. Sie stellt das Haus auf das Regal. Jetzt steht das Haus auf dem Regal. Warum heißt es zuerst „das Regal“ und dann „dem Regal“?
+
+## Zwei Fragen
+- **Wohin?** Etwas kommt an einen neuen Ort. Dann brauchst du den Akkusativ: auf das Regal.
+- **Wo?** Etwas ist schon an diesem Ort. Dann brauchst du den Dativ: auf dem Regal.
+
+## Alle neun Präpositionen
+
+| Präposition | Wohin? (Akkusativ) | Wo? (Dativ) |
+| in | in den Schrank | im Schrank |
+| an | an die Wand | an der Wand |
+| auf | auf den Tisch | auf dem Tisch |
+| über | über das Sofa | über dem Sofa |
+| unter | unter den Tisch | unter dem Tisch |
+| vor | vor die Tür | vor der Tür |
+| hinter | hinter das Haus | hinter dem Haus |
+| neben | neben die Lampe | neben der Lampe |
+| zwischen | zwischen die Bücher | zwischen den Büchern |
+
+Oft benutzt man kurze Formen: im (in dem), ins (in das), am (an dem), ans (an das).
+
+## Verben im Paar
+
+| Wohin? | Wo? |
+| Ich stelle die Lampe auf den Tisch. | Die Lampe steht auf dem Tisch. |
+| Ich lege das Buch auf den Tisch. | Das Buch liegt auf dem Tisch. |
+| Ich setze das Kind auf den Stuhl. | Das Kind sitzt auf dem Stuhl. |
+| Ich hänge das Bild an die Wand. | Das Bild hängt an der Wand. |
+
+## Achtung bei Bewegung
+Ich laufe im Park. Hier gibt es eine Bewegung, aber ich bleibe im Park. Die Frage ist also: Wo? Ich laufe in den Park. Jetzt komme ich von draußen. Die Frage ist: Wohin?
+
+> Räum deinen Tisch auf und sprich dabei: Ich stelle die Tasse auf den Tisch. Die Tasse steht auf dem Tisch.
+
+Kennst du die Artikel noch nicht gut? Dann lies zuerst [Akkusativ oder Dativ](tag:01-23). Wörter zum Üben findest du bei [Wohnung und Möbel](tag:02-02).
+
+quiz: Die Frau hat das Haus noch in der Hand. Was macht sie jetzt?
+- [ ] Sie stellt das Haus auf dem Regal.
+- [x] Sie stellt das Haus auf das Regal.
+- [ ] Sie steht das Haus auf das Regal.
+! Das Haus kommt an einen neuen Ort. Du fragst „Wohin?“. Deshalb brauchst du stellen und den Akkusativ: auf das Regal.
+=== ar
+titel: حروف الجر ذات الحالتين: Wo أم Wohin؟
+seo: حروف الجر الألمانية in و an و auf: متى Akkusativ؟
+meta: تسعة حروف جر ألمانية تأخذ Akkusativ أو Dativ. تعلّم كيف يحسم السؤال Wo أو Wohin اختيارك، مع الفرق بين stellen و stehen وبين legen و liegen.
+alt: امرأة تضع بيتًا صغيرًا على رف فيه كلب ومصباح وكتاب
+---
+«وضعتُ البيت على الرفِّ» و«البيت على الرفِّ»: الاسم بعد «على» مجرور في الجملتين، ولا فرق. أما الألمانية فتفرّق بين لحظة الوضع وبين النتيجة:
+
+- {Sie stellt das Haus auf das Regal.} تضع البيت على الرف.
+- {Das Haus steht auf dem Regal.} البيت على الرف.
+
+## سؤال واحد يحسم الأمر
+- {Wohin?} إلى أين؟ ينتقل الشيء إلى مكان جديد، فنستخدم {Akkusativ}.
+- {Wo?} أين؟ الشيء موجود في مكانه، فنستخدم {Dativ}.
+
+وإن لم تكن أدوات الحالتين واضحة لك بعد، فابدأ بجدول [الفرق بين Akkusativ و Dativ](tag:01-23).
+
+## الحروف التسعة
+
+| الحرف | {Wohin?} | {Wo?} |
+| {in} في | {in den Schrank} | {im Schrank} |
+| {an} على (سطح جانبي)، عند | {an die Wand} | {an der Wand} |
+| {auf} على (من فوق) | {auf den Tisch} | {auf dem Tisch} |
+| {über} فوق | {über das Sofa} | {über dem Sofa} |
+| {unter} تحت | {unter den Tisch} | {unter dem Tisch} |
+| {vor} أمام | {vor die Tür} | {vor der Tür} |
+| {hinter} خلف | {hinter das Haus} | {hinter dem Haus} |
+| {neben} بجانب | {neben die Lampe} | {neben der Lampe} |
+| {zwischen} بين | {zwischen die Bücher} | {zwischen den Büchern} |
+
+كلمة «على» العربية تقابل حرفين: {auf} لما هو فوق سطح أفقي كالطاولة، و{an} لما يلامس سطحًا رأسيًا كالجدار. وتُختصر بعض الصيغ: {in dem} تصبح {im}، و{in das} تصبح {ins}، و{an dem} تصبح {am}، و{an das} تصبح {ans}.
+
+## أفعال تأتي أزواجًا
+الفعل «يضع» يكفي في العربية لكل الأشياء. أما الألمانية فتسأل: هل الشيء واقف أم ممدد؟
+
+| الفعل: إلى أين؟ | النتيجة: أين؟ |
+| {Ich stelle die Lampe auf den Tisch.} | {Die Lampe steht auf dem Tisch.} |
+| {Ich lege das Buch auf den Tisch.} | {Das Buch liegt auf dem Tisch.} |
+| {Ich setze das Kind auf den Stuhl.} | {Das Kind sitzt auf dem Stuhl.} |
+| {Ich hänge das Bild an die Wand.} | {Das Bild hängt an der Wand.} |
+
+## الحركة وحدها لا تكفي
+{Ich laufe im Park.} هنا حركة، لكنك تبقى داخل الحديقة، فالسؤال {Wo?} والحالة {Dativ}. أما {Ich laufe in den Park} فتعني أنك تدخلها من الخارج، والسؤال {Wohin?}
+
+> رتّب طاولتك وتكلم بصوت مسموع: {Ich stelle die Tasse auf den Tisch. Die Tasse steht auf dem Tisch.} لكل شيء جملتان.
+
+ولتجد أشياء أخرى تنقلها، استعن بـ [كلمات الغرف والأثاث](tag:02-02).
+
+quiz: ما زالت المرأة تمسك البيت الصغير بيدها. ماذا تفعل الآن؟
+- [ ] {Sie stellt das Haus auf dem Regal.}
+- [x] {Sie stellt das Haus auf das Regal.}
+- [ ] {Sie steht das Haus auf das Regal.}
+! ينتقل البيت إلى مكان جديد، فالسؤال {Wohin?} ونحتاج إلى {stellen} مع {Akkusativ}: {auf das Regal}. أما {stehen} فيصف وضعه بعد ذلك.

@@ -1,0 +1,139 @@
+tag: 02-01
+stufe: B1
+slug_de: kaltmiete-warmmiete-kaution-erklaert
+links: vocabulary, b1, reading, beginners
+siehe: 02-12, 02-02, 01-08
+vokabeln:
+- die Kaltmiete, -n | rent without service costs and heating | الإيجار الأساسي من دون تكاليف إضافية
+- die Warmmiete, -n | rent including service costs and heating | الإيجار شاملًا التكاليف الإضافية والتدفئة
+- die Nebenkosten (plural) | additional costs, service charges | التكاليف الإضافية للسكن
+- die Kaution, -en | deposit | مبلغ الضمان
+- der Vermieter, - / die Vermieterin, -nen | landlord / landlady | المؤجّر / المؤجّرة
+- der Mietvertrag, ¨-e | rental contract | عقد الإيجار
+- die Besichtigung, -en | viewing | معاينة الشقة
+- die Nachzahlung, -en | additional payment | دفعة إضافية مستحقة
+=== en
+titel: Renting in Germany: Kaltmiete, Warmmiete and Kaution
+seo: Renting in Germany: Kaltmiete, Warmmiete, Kaution
+meta: What does a flat in Germany really cost per month? Learn what Kaltmiete, Warmmiete and Kaution mean and how to read the short forms in an advert.
+alt: A woman shows an empty flat to several people while more visitors wait on the stairs
+---
+Two prices often appear in the same flat advert: 700 euros and 880 euros. The first is the {Kaltmiete}, the second the {Warmmiete}. Compare flats by the second one, because that is closer to what leaves your account.
+
+## From cold to warm
+{Die Kaltmiete} pays for the rooms alone. Then come {die Nebenkosten}, for example water, rubbish collection, cleaning of the stairs and building insurance. With heating and hot water added, you have {die Warmmiete}.
+
+| Part of the rent | Example |
+| {Kaltmiete} | 700 € |
+| {Nebenkosten} with heating | 180 € |
+| {Warmmiete} | 880 € |
+
+Electricity for your own flat and the internet are usually not included. You sign those contracts yourself. Some flats also have their own gas heating, and then you may pay the gas supplier directly. Ask: {Was ist in der Warmmiete enthalten?}
+
+## Why a letter arrives a year later
+{Nebenkosten} are normally a monthly advance payment. Once a year the landlord compares it with the real costs. You get money back, or you owe a {Nachzahlung}. The bill must reach you within twelve months of the end of the billing period. After that, the landlord can usually no longer ask for more (as of 2026).
+
+## The deposit has a limit
+{Die Kaution} is security for the landlord. By law (as of 2026) it may be no more than three months' rent without the service costs. In our example that is 2,100 euros, not 2,640.
+
+You may pay a cash deposit in three equal monthly parts. The first is due when the tenancy begins, the other two together with the next rent payments. The landlord must keep the money separate from their own.
+
+> Never transfer a deposit for a flat you have not seen and have no contract for. This is a common trick in fake adverts.
+
+## Reading the advert
+Adverts are full of short forms:
+
+- {2-Zi.-Whg.} is a {Zweizimmerwohnung}. Kitchen and bathroom are not counted as rooms.
+- {KM, NK, WM} stand for {Kaltmiete, Nebenkosten, Warmmiete}.
+- {zzgl. NK} means "plus service costs".
+- {EBK} is an {Einbauküche}, a fitted kitchen. If nothing is mentioned, ask, because some flats come without one.
+
+Once you have the keys, the next step is to [register your address](tag:02-12). For the big numbers in the contract, revise [German numbers and prices](tag:01-08).
+
+quiz: {Die Kaltmiete beträgt 600 Euro, die Nebenkosten 150 Euro. Wie hoch darf die Kaution höchstens sein?}
+- [ ] {750 Euro}
+- [x] {1.800 Euro}
+- [ ] {2.250 Euro}
+! The limit is three times the rent without service costs: 3 × 600 = 1,800 euros. German writes the thousands with a full stop: {1.800}.
+=== de
+titel: Wohnung mieten: Kaltmiete, Warmmiete und Kaution
+seo: Kaltmiete, Warmmiete, Kaution: einfach erklärt
+meta: Was kostet eine Wohnung wirklich? Hier lernst du den Unterschied zwischen Kaltmiete und Warmmiete, die Regeln zur Kaution und Abkürzungen in Anzeigen.
+alt: Eine Frau zeigt mehreren Leuten eine leere Wohnung, weitere Besucher warten auf der Treppe
+---
+In einer Anzeige stehen zwei Preise: 700 Euro und 880 Euro. Welcher ist wichtig für dich? Vergleiche Wohnungen am besten mit dem zweiten Preis, der Warmmiete.
+
+## Was ist kalt, was ist warm?
+Die Kaltmiete bezahlst du nur für die Räume. Dazu kommen die Nebenkosten, zum Beispiel für Wasser, Müllabfuhr und Treppenreinigung. Mit Heizung und warmem Wasser ergibt das die Warmmiete.
+
+| Teil der Miete | Beispiel |
+| Kaltmiete | 700 € |
+| Nebenkosten mit Heizung | 180 € |
+| Warmmiete | 880 € |
+
+Strom und Internet sind meistens nicht dabei. Frag deshalb: Was ist in der Warmmiete enthalten?
+
+## Die Abrechnung
+Die Nebenkosten sind normalerweise eine Vorauszahlung. Einmal im Jahr rechnet der Vermieter genau ab. Entweder bekommst du Geld zurück, oder du musst etwas nachzahlen. Die Abrechnung muss spätestens zwölf Monate nach dem Ende des Abrechnungszeitraums bei dir sein (Stand 2026).
+
+## Die Kaution
+Die Kaution ist eine Sicherheit für den Vermieter. Sie darf höchstens drei Monatsmieten ohne Nebenkosten betragen (Stand 2026). In unserem Beispiel sind das 2.100 Euro.
+
+Du darfst das Geld in drei gleichen Monatsraten bezahlen. Die erste Rate ist am Anfang des Mietverhältnisses fällig, die anderen beiden zusammen mit den nächsten Mieten.
+
+> Überweise nie eine Kaution, wenn du die Wohnung nicht gesehen und noch keinen Vertrag hast.
+
+## Abkürzungen in Anzeigen
+- 2-Zi.-Whg.: Zweizimmerwohnung. Küche und Bad zählen nicht als Zimmer.
+- KM, NK, WM: Kaltmiete, Nebenkosten, Warmmiete
+- zzgl. NK: zuzüglich Nebenkosten, sie kommen also noch dazu
+- EBK: Einbauküche
+
+Nach dem Einzug musst du [deine Adresse anmelden](tag:02-12). Wörter für die neue Wohnung findest du bei [Zimmern und Möbeln](tag:02-02).
+
+quiz: Die Kaltmiete beträgt 600 Euro, die Nebenkosten 150 Euro. Wie hoch darf die Kaution höchstens sein?
+- [ ] 750 Euro
+- [x] 1.800 Euro
+- [ ] 2.250 Euro
+! Die Nebenkosten zählen bei der Kaution nicht mit: 3 × 600 Euro sind 1.800 Euro.
+=== ar
+titel: استئجار شقة في ألمانيا: Kaltmiete و Warmmiete و Kaution
+seo: استئجار شقة في ألمانيا: الإيجار البارد والدافئ
+meta: كم تدفع فعلًا كل شهر؟ شرح واضح للفرق بين Kaltmiete و Warmmiete، والحد القانوني لمبلغ الضمان، وأهم الاختصارات في إعلانات الشقق الألمانية.
+alt: امرأة تعرض شقة فارغة على عدة أشخاص، وزوار آخرون ينتظرون على الدرج
+---
+إيجار «بارد» وإيجار «دافئ»؟ لا علاقة للأمر بالطقس. قد تجد في إعلان الشقة رقمين، مثل 700 و880 يورو. الأول هو {Kaltmiete} والثاني {Warmmiete}، والثاني هو الأقرب إلى ما ستدفعه كل شهر.
+
+## الفرق بين السعرين
+{Die Kaltmiete} هي ثمن استخدام الغرف وحدها. وتضاف إليها {die Nebenkosten}، ومنها الماء وجمع القمامة وتنظيف الدرج وتأمين المبنى. وعندما تُحسب التدفئة والماء الساخن أيضًا، يصبح المجموع {die Warmmiete}.
+
+| الجزء | مثال |
+| {Kaltmiete} | 700 يورو |
+| {Nebenkosten} مع التدفئة | 180 يورو |
+| {Warmmiete} | 880 يورو |
+
+أما كهرباء شقتك والإنترنت فلا يدخلان عادة في هذا المبلغ، وتوقّع عقودهما بنفسك. اسأل دائمًا: {Was ist in der Warmmiete enthalten?} أي: ماذا يشمل الإيجار الدافئ؟
+
+## الحساب السنوي
+ما تدفعه شهريًا من {Nebenkosten} هو في العادة دفعة مقدمة. ومرة في السنة يقارنها المؤجّر بالتكاليف الفعلية، فإما أن تسترد مبلغًا وإما أن تدفع الفرق، واسمه {die Nachzahlung}. ويجب أن يصلك هذا الحساب خلال اثني عشر شهرًا من نهاية فترة الحساب. وبعد ذلك لا يحق للمؤجّر عادة أن يطالبك بالفرق (حتى عام 2026).
+
+## للضمان حد أقصى
+{Die Kaution} مبلغ يضمن حقوق المؤجّر. ولا يجوز قانونًا أن يزيد على إيجار ثلاثة أشهر من دون التكاليف الإضافية (حتى عام 2026). في مثالنا الحد هو 2100 يورو.
+
+ومن حقك أن تدفع الضمان النقدي على ثلاثة أقساط شهرية متساوية: الأول عند بداية الإيجار، والآخران مع دفعتي الإيجار التاليتين. وعلى المؤجّر أن يحفظ المبلغ منفصلًا عن أمواله.
+
+> لا تحوّل مبلغ الضمان لشقة لم ترها ولم توقّع عقدها، فهذه حيلة معروفة في الإعلانات الوهمية.
+
+## كيف تقرأ الإعلان؟
+- {2-Zi.-Whg.} تعني {Zweizimmerwohnung}. تُحسب غرفة الجلوس ضمن العدد، فهي في الغالب غرفة نوم وغرفة جلوس. أما المطبخ والحمام فلا يُحسبان.
+- {KM, NK, WM} هي {Kaltmiete, Nebenkosten, Warmmiete}.
+- {zzgl. NK} تعني أن التكاليف الإضافية تُضاف إلى السعر المكتوب.
+- {EBK} أي {Einbauküche}، مطبخ مجهّز. اسأل عنه، فبعض الشقق تُؤجَّر من دون مطبخ.
+
+بعد استلام المفاتيح تأتي خطوة [تسجيل العنوان](tag:02-12). وإن كانت الأرقام الكبيرة تربكك، فراجع [الأرقام والأسعار بالألمانية](tag:01-08).
+
+quiz: {Die Kaltmiete beträgt 600 Euro, die Nebenkosten 150 Euro. Wie hoch darf die Kaution höchstens sein?}
+- [ ] {750 Euro}
+- [x] {1.800 Euro}
+- [ ] {2.250 Euro}
+! يُحسب الحد الأقصى من الإيجار من دون التكاليف الإضافية: ثلاثة في 600 يساوي 1800 يورو. والنقطة في {1.800} تفصل الآلاف في الكتابة الألمانية.

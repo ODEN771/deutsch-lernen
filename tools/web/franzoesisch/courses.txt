@@ -1,0 +1,46 @@
+name: Tous les cours
+adresse: cours-d-allemand-en-ligne
+links: beginners, a1, b1, pricing
+=== fr
+titel: Cours d’allemand en ligne : quel niveau choisir ?
+seo: Cours d’allemand en ligne de A1 à C1 : quel niveau ?
+meta: Compare les cinq niveaux d’allemand de A1 à C1, teste-toi avec cinq phrases et découvre ce que tu apprends dans chaque cours et ce qui est gratuit.
+alt: Un homme monte un escalier aux couleurs noir, rouge et or vers le soleil
+---
+Il y a cinq cours, de A1 à C1, avec 54 leçons en tout. Si tu n’as jamais fait d’allemand, commence par les dix leçons gratuites. Sinon, le petit test plus bas te donne une première idée de ton niveau.
+
+## Les cinq niveaux en un coup d’œil
+| Niveau | Leçons | Ce que tu sais faire ensuite |
+| A1 | 8 | te présenter, faire des achats, parler de ta famille |
+| A2 | 10 | gérer le logement, le médecin, les voyages, raconter le passé |
+| B1 | 12 | donner ton avis, parler du travail et des études |
+| B2 | 12 | discuter, suivre l’actualité, être à l’aise au travail |
+| C1 | 12 | comprendre des textes complexes et des nuances |
+
+Il n’y a pas de cours C2.
+
+## Quel est ton niveau ?
+Lis ces phrases dans l’ordre. Arrête-toi à la première que tu ne comprends pas : ton cours commence là.
+
+1. {Ich heiße Nadia und wohne in Oran.} (A1)
+2. {Gestern bin ich mit dem Zug nach Tanger gefahren.} (A2)
+3. {Obwohl ich müde war, habe ich weitergelernt.} (B1)
+4. {Der Vertrag, der gestern unterschrieben wurde, gilt ab Mai.} (B2)
+5. {Die Maßnahme dürfte kaum zu den erhofften Einsparungen führen.} (C1)
+
+quiz: Que veut dire {Obwohl ich müde war, habe ich weitergelernt} ?
+- [ ] Parce que j’étais fatigué, j’ai arrêté d’apprendre.
+- [x] J’étais fatigué, mais j’ai quand même continué à apprendre.
+- [ ] Quand je suis fatigué, j’apprends mieux.
+! {obwohl} signifie « bien que ». Après ce mot, le verbe va à la fin : {war}.
+
+## Comment se passe une leçon ?
+Tu lis et tu écoutes un épisode d’une histoire avec les mêmes personnages. Ensuite tu apprends des mots et une règle, tu t’entraînes et tu les utilises toi-même. Tes réponses sont corrigées tout de suite, avec une explication. Pour l’écrit, tu compares ton texte à un modèle. Pour l’oral, tu t’enregistres et tu te réécoutes. Les voix allemandes sont générées par une IA, et tu peux les ralentir.
+
+## Les explications sont-elles en français ?
+En partie, et il vaut mieux le savoir avant de commencer. Les dix leçons gratuites sont expliquées en français. Dans l’espace d’apprentissage, les titres et les consignes sont en allemand avec la traduction française en dessous ; les boutons restent en allemand. Dans les leçons Premium, le sens des mots et les explications sont en arabe. Tu peux aussi choisir l’anglais ou l’allemand dans ton profil.
+
+> Tu hésites entre deux niveaux ? Prends le plus bas. Revoir une semaine de grammaire coûte moins de temps que de bloquer pendant un mois.
+
+## Gratuit ou Premium ?
+Les dix premières leçons du cours de base sont gratuites et sans compte : [voir le programme pour débutants](page:beginners). Les cours de A1 à C1 font partie de Premium. Tu trouves les [prix ici](page:pricing).

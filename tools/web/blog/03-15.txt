@@ -1,0 +1,142 @@
+tag: 03-15
+stufe: B1
+slug_de: hausordnung-und-ruhezeiten
+links: vocabulary, b1, reading
+siehe: 02-01, 03-26, 02-17
+vokabeln:
+- die Hausordnung, -en | house rules | نظام المبنى الداخلي
+- die Ruhezeit, -en | quiet hours | وقت الهدوء
+- die Nachtruhe (singular) | night-time quiet | هدوء الليل
+- der Lärm (singular) | noise | ضجيج
+- der Nachbar, -n | neighbour | جار
+- die Waschküche, -n | shared laundry room | غرفة الغسيل المشتركة
+- stören, stört, hat gestört | to disturb | يزعج
+- das Treppenhaus, ¨-er | stairwell | بيت الدرج
+=== en
+titel: Hausordnung and quiet hours: living with neighbours
+seo: Quiet hours in Germany: Ruhezeiten and Hausordnung
+meta: When should it be quiet in a German block of flats? What the Hausordnung says about night, Sunday and the laundry room, and how to talk to neighbours.
+alt: A woman hangs up washing in a shared laundry room
+---
+A sheet of paper hangs in the hallway, often behind glass, and hardly anyone reads it after moving in. It is {die Hausordnung}, the house rules. It tells you when to be quiet, who sweeps the stairs and when the laundry room is yours.
+
+## When is it quiet?
+There is no single set of quiet hours for the whole country. State laws, local rules and your house rules all play a part. These are the usual times:
+
+| Quiet time | Usually | Where it comes from |
+| {Nachtruhe} | 10 p.m. to 6 a.m. | often state law, sometimes longer in the house rules |
+| {Sonn- und Feiertagsruhe} | all day | state and local rules |
+| {Mittagsruhe} | often 1 to 3 p.m. | only in some towns and houses |
+
+One rule is national: in residential areas you may not mow the lawn with a motor mower on Sundays and public holidays, or on working days between 8 p.m. and 7 a.m. (as of 2026). Saturday counts as a {Werktag}, a working day.
+
+Quiet does not mean silence. You can talk, cook and watch television at {Zimmerlautstärke}, a volume that stays in your own room. Drilling and loud music are another matter.
+
+## The laundry room and the stairs
+Many blocks have a shared {Waschküche} or a room for drying clothes. Look for a list or a calendar on the door. If you put your name down for Tuesday, take your things out in time.
+
+Typical sentences from house rules:
+
+- {Das Treppenhaus ist freizuhalten.} The stairwell must be kept clear.
+- {Die Haustür ist nachts geschlossen zu halten.} The front door must be kept closed at night.
+
+The pattern {ist} + {zu} + infinitive means "must be done". It sounds stiff, and you will meet it mainly on signs and in contracts.
+
+## Talking to the neighbours
+If you plan a party, a note in the hallway is a friendly gesture: {Am Samstag feiern wir Geburtstag. Es könnte etwas lauter werden. Klingeln Sie bitte, wenn es Sie stört!} The note does not cancel the night-time quiet, but it helps the mood.
+
+And if the noise comes from next door, begin gently:
+
+- {Entschuldigung, könnten Sie die Musik bitte etwas leiser machen?}
+- {Ich muss morgen früh aufstehen.}
+
+> Read the house rules before you sign the lease. They are often an attachment to the contract, and then they apply to you as well.
+
+More about contracts is in the article on [renting a flat](tag:02-01). In parts of the south-west you will also meet a rota for cleaning the stairs, the famous [Kehrwoche](tag:03-26).
+
+quiz: Your house rules say: {Mittagsruhe von 13 bis 15 Uhr, Nachtruhe von 22 bis 6 Uhr.} When may you drill on a Wednesday?
+- [ ] {um 14 Uhr}
+- [x] {um 16 Uhr}
+- [ ] {um 23 Uhr}
+! 2 p.m. falls into the {Mittagsruhe} and 11 p.m. into the {Nachtruhe}. At 4 p.m. neither applies.
+=== de
+titel: Hausordnung und Ruhezeiten: Was gilt im Mietshaus?
+seo: Ruhezeiten in Deutschland: Nacht, Sonntag, Mittag
+meta: Wann muss es im Haus ruhig sein? Lies, was oft in der Hausordnung steht, und lerne höfliche Sätze für das Gespräch mit den Nachbarn.
+alt: Eine Frau hängt in der gemeinsamen Waschküche Wäsche auf
+---
+Darf ich am Sonntag bohren? Wann ist die Waschküche frei? Die Antworten stehen oft auf einem Blatt im Hausflur. Das ist die Hausordnung.
+
+## Wann soll es ruhig sein?
+In Deutschland gelten nicht überall die gleichen Ruhezeiten. Es gibt Gesetze der Länder, Regeln der Gemeinden und die Hausordnung. Oft ist es so:
+
+| Ruhezeit | Übliche Zeiten |
+| Nachtruhe | 22 bis 6 Uhr, in manchen Häusern länger |
+| Sonntage und Feiertage | den ganzen Tag |
+| Mittagsruhe | oft 13 bis 15 Uhr, aber nur in manchen Orten und Häusern |
+
+Eine Regel gilt in ganz Deutschland: In Wohngebieten darf man an Sonntagen und Feiertagen keinen Rasenmäher mit Motor benutzen, an Werktagen nicht zwischen 20 und 7 Uhr (Stand 2026). Auch der Samstag ist ein Werktag.
+
+Ruhe heißt nicht, dass man gar nichts hören darf. Du kannst in Zimmerlautstärke sprechen oder fernsehen.
+
+## Waschküche und Treppenhaus
+In vielen Häusern benutzen alle dieselbe Waschküche. Oft hängt dort eine Liste, in die du deinen Namen einträgst. Hol deine Wäsche pünktlich ab, denn andere warten vielleicht schon.
+
+In der Hausordnung steht zum Beispiel: „Das Treppenhaus ist freizuhalten.“ Das bedeutet: Man muss das Treppenhaus freihalten. Dort dürfen also keine Möbel stehen.
+
+## Mit den Nachbarn sprechen
+Du planst eine Party? Häng einen Zettel auf: „Am Samstag feiern wir Geburtstag. Es könnte etwas lauter werden. Klingeln Sie bitte, wenn es Sie stört!“ Die Nachtruhe gilt trotzdem.
+
+Ist es nebenan zu laut? Dann frag höflich: „Entschuldigung, könnten Sie die Musik bitte etwas leiser machen?“
+
+> Lies die Hausordnung, bevor du den Mietvertrag unterschreibst. Oft gehört sie zum Vertrag.
+
+Mehr über Verträge liest du im Artikel über [Miete und Kaution](tag:02-01). In manchen Regionen gibt es außerdem die [Kehrwoche](tag:03-26).
+
+quiz: In der Hausordnung steht: „Mittagsruhe von 13 bis 15 Uhr, Nachtruhe von 22 bis 6 Uhr.“ Wann darfst du am Mittwoch bohren?
+- [ ] um 14 Uhr
+- [x] um 16 Uhr
+- [ ] um 23 Uhr
+! Um 14 Uhr ist Mittagsruhe und um 23 Uhr Nachtruhe. Um 16 Uhr gibt es keine Ruhezeit.
+=== ar
+titel: Hausordnung وأوقات الهدوء: كيف تعيش مع الجيران؟
+seo: أوقات الهدوء في ألمانيا Ruhezeiten ونظام المبنى
+meta: متى يجب الهدوء في المباني السكنية في ألمانيا؟ شرح أوقات الليل والأحد والظهيرة وقواعد غرفة الغسيل، مع جمل مهذبة للحديث مع الجيران.
+alt: امرأة تنشر الغسيل في غرفة غسيل مشتركة
+---
+قبل أن تشغّل المثقاب يوم الأحد لتعلّق رفًا، اقرأ الورقة المعلقة في مدخل المبنى. إنها {die Hausordnung}، أي النظام الداخلي الذي يحدد أوقات الهدوء وترتيب غرفة الغسيل وتنظيف الدرج.
+
+## متى يكون الهدوء؟
+لا توجد أوقات موحدة في ألمانيا كلها، فقوانين الولايات وقواعد المدن ونظام المبنى تشترك في تحديدها. والمعتاد هو:
+
+| وقت الهدوء | المعتاد | مصدره |
+| {Nachtruhe} ليلًا | من 22 إلى 6 | قانون الولاية غالبًا، وقد يطيله نظام المبنى |
+| {Sonn- und Feiertagsruhe} | طوال يوم الأحد والعطل الرسمية | قواعد الولاية والمدينة |
+| {Mittagsruhe} ظهرًا | من 13 إلى 15 غالبًا | في بعض المدن والمباني فقط |
+
+وهناك قاعدة تسري في البلد كله: في المناطق السكنية لا يجوز استعمال جزازة العشب ذات المحرك أيام الأحد والعطل الرسمية، ولا في أيام العمل بين الثامنة مساءً والسابعة صباحًا (حتى عام 2026). ويوم السبت يُعد {Werktag}، أي يوم عمل.
+
+لا يعني الهدوء الصمت التام. يمكنك الحديث والطبخ ومشاهدة التلفاز بصوت لا يتجاوز غرفتك، ويسمى ذلك {Zimmerlautstärke}.
+
+## غرفة الغسيل والدرج
+في مبانٍ كثيرة غرفة غسيل مشتركة {die Waschküche}. ابحث عن جدول على الباب وسجّل اسمك، ثم خذ غسيلك في الوقت المحدد.
+
+لغة هذه الأوراق رسمية، ومن جملها: {Das Treppenhaus ist freizuhalten.} أي: يجب إبقاء بيت الدرج خاليًا. التركيب {ist} + {zu} + المصدر يعني «يجب أن يُفعل»، وستراه على اللافتات وفي العقود أكثر مما تسمعه.
+
+## كلام طيب مع الجيران
+إن كنت تخطط لحفلة فعلّق ورقة في المدخل: {Am Samstag feiern wir Geburtstag. Es könnte etwas lauter werden. Klingeln Sie bitte, wenn es Sie stört!} الورقة لا تلغي هدوء الليل، لكنها لفتة لطيفة.
+
+وإن كان الضجيج من عند الجيران فابدأ بلطف:
+
+- {Entschuldigung, könnten Sie die Musik bitte etwas leiser machen?} عفوًا، هل يمكنكم خفض صوت الموسيقى قليلًا؟
+- {Ich muss morgen früh aufstehen.} عليّ أن أستيقظ باكرًا غدًا.
+
+> اقرأ نظام المبنى قبل توقيع عقد الإيجار، فكثيرًا ما يكون ملحقًا بالعقد فيصبح ملزمًا لك.
+
+للمزيد عن العقود اقرأ مقال [استئجار شقة](tag:02-01)، وعن نوبات تنظيف الدرج في بعض المناطق اقرأ عن [Kehrwoche](tag:03-26).
+
+quiz: في نظام المبنى: {Mittagsruhe von 13 bis 15 Uhr, Nachtruhe von 22 bis 6 Uhr.} متى يمكنك استعمال المثقاب يوم الأربعاء؟
+- [ ] {um 14 Uhr}
+- [x] {um 16 Uhr}
+- [ ] {um 23 Uhr}
+! الساعة 14 تقع في هدوء الظهيرة، والساعة 23 في هدوء الليل. أما الساعة 16 فخارج الوقتين.

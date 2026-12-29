@@ -1,0 +1,174 @@
+tag: 11-07
+stufe: A1
+slug_de: kaffee-tee-kuchen-bestellen
+links: vocabulary, a1, speaking
+siehe: 01-30, 01-19, 01-08
+vokabeln:
+- der Tee, -s | tea | شاي
+- der Kaffee, -s | coffee | قهوة
+- die Tasse, -n | cup | فنجان
+- das Kännchen, - | small pot | إبريق صغير
+- die Sahne | cream | كريمة
+- der Zucker | sugar | سكر
+- das Stück, -e | piece, slice | قطعة
+- zahlen, zahlt, hat gezahlt | to pay | يدفع
+=== en
+titel: Coffee, tea and cake: German words for ordering
+seo: German words for coffee and tea: order in a café
+meta: Kräutertee, Milchkaffee, Kännchen: learn the German words for hot drinks, sizes and extras, and order coffee, tea and cake in a café with ease.
+alt: A woman in a yellow jumper takes a banknote from her wallet while a smiling waiter puts down the bill beside coffee and cake
+---
+{Einen Tee, bitte.} That is a complete order, but in a German café a question often comes back: {Was für einen Tee?} What kind? A few extra words are enough to answer it.
+
+## Coffee, from black to milky
+All of these are masculine, because {der Kaffee} is masculine:
+
+- {der Kaffee}: usually a plain cup of filter coffee or coffee from the machine
+- {der Espresso}: small and strong
+- {der Cappuccino}: with milk foam
+- {der Milchkaffee}: with a lot of hot milk
+- {der Eiskaffee}: often a surprise, because it traditionally comes with vanilla ice cream, not just ice cubes
+
+Without caffeine? Ask for {einen entkoffeinierten Kaffee}, or more simply: {Haben Sie Kaffee ohne Koffein?}
+
+## Tea has a first name
+German puts the kind of tea in front and makes one word:
+
+| German | English |
+| {der Schwarztee} | black tea |
+| {der Grüntee} | green tea |
+| {der Pfefferminztee} | peppermint tea |
+| {der Kamillentee} | camomile tea |
+| {der Kräutertee} | herbal tea |
+| {der Früchtetee} | fruit tea |
+
+The last part decides the article. {Die Kamille}, but {der Kamillentee}. You can also say {schwarzer Tee} and {grüner Tee}.
+
+## Cup, pot, extras
+{Eine Tasse} is a cup, {ein Kännchen} is a small pot that fills about two cups. {Ein Becher} is a mug or a paper cup. You do not need a word for "of": {eine Tasse Tee, ein Kännchen Kaffee, ein Stück Kuchen}.
+
+Then add what you like:
+
+- {mit Milch}, {mit Hafermilch}, {mit Zitrone}
+- {ohne Zucker}
+- {mit Sahne}, for the cake
+
+> People usually order {zwei Kaffee} and {drei Tee}, without a plural ending. They mean two cups and three cups.
+
+## A short order
+- {Was möchten Sie?}
+- {Ich möchte einen Pfefferminztee, bitte.}
+- {Eine Tasse oder ein Kännchen?}
+- {Ein Kännchen, bitte. Und ein Stück Apfelkuchen.}
+- {Mit Sahne?}
+- {Nein, danke. Ohne Sahne.}
+
+And at the end: {Ich möchte bitte zahlen.} Prices are easier to catch after some practice with [German numbers](tag:01-08). How a meal in a restaurant works is explained [scene by scene here](tag:01-19), and why so many people meet for cake in the afternoon is the subject of [Kaffee und Kuchen](tag:01-30).
+
+quiz: Complete the order: {Ich möchte ___ Kännchen Tee, bitte.}
+- [ ] {einen}
+- [x] {ein}
+- [ ] {eine}
+! {-chen} makes things small ({die Kanne, das Kännchen}), and these small forms are always neuter: {ein Kännchen}. The article belongs to the pot, not to {der Tee}.
+=== de
+titel: Kaffee, Tee und Kuchen: So bestellst du
+seo: Kaffee und Tee bestellen: Wörter für das Café
+meta: Milchkaffee, Kräutertee, Tasse oder Kännchen? Lerne einfache Wörter für das Café und bestelle Kaffee, Tee und Kuchen auf Deutsch.
+alt: Eine Frau nimmt Geld aus ihrem Portemonnaie, ein Kellner legt die Rechnung neben Kaffee und Kuchen
+---
+„Einen Tee, bitte.“ Das ist schon eine Bestellung. Aber oft kommt eine Frage: „Was für einen Tee?“ Hier findest du die Wörter für deine Antwort.
+
+## Der Kaffee
+- der Espresso: Er ist klein und stark.
+- der Cappuccino: Er hat Milchschaum.
+- der Milchkaffee: Er hat viel Milch.
+- der Eiskaffee: Er ist kalt. Oft ist Vanilleeis im Glas.
+
+Du möchtest kein Koffein? Dann frag: Haben Sie Kaffee ohne Koffein?
+
+## Der Tee
+- der Schwarztee
+- der Grüntee
+- der Pfefferminztee
+- der Kamillentee
+- der Kräutertee
+- der Früchtetee
+
+Es heißt „die Kamille“, aber „der Kamillentee“. Das letzte Wort ist wichtig: der Tee.
+
+## Tasse oder Kännchen?
+Ein Kännchen ist eine kleine Kanne. Du bekommst ungefähr zwei Tassen. Man sagt: eine Tasse Tee, ein Kännchen Kaffee, ein Stück Kuchen.
+
+Was möchtest du dazu?
+
+- mit Milch oder ohne Milch
+- mit Zucker oder ohne Zucker
+- mit Zitrone
+- mit Sahne
+
+> Man bestellt oft „zwei Kaffee“ oder „drei Tee“. Das bedeutet: zwei Tassen Kaffee und drei Tassen Tee.
+
+## Im Café
+- Was möchten Sie?
+- Ich möchte einen Pfefferminztee, bitte.
+- Eine Tasse oder ein Kännchen?
+- Ein Kännchen, bitte. Und ein Stück Apfelkuchen.
+- Mit Sahne?
+- Nein, danke. Ohne Sahne.
+
+Am Ende sagst du: „Ich möchte bitte zahlen.“ Dann hörst du den Preis. Übe dafür die [Zahlen und Preise](tag:01-08). Mehr Sätze findest du im Text [Essen im Restaurant bestellen](tag:01-19).
+
+quiz: Ergänze: Ich möchte ___ Kännchen Tee, bitte.
+- [ ] einen
+- [x] ein
+- [ ] eine
+! Die Endung -chen macht ein Wort klein: die Kanne, das Kännchen. Diese kleinen Formen sind immer neutral. Deshalb heißt es: ein Kännchen Tee.
+=== ar
+titel: القهوة والشاي والكعك: كلمات ألمانية للطلب في المقهى
+seo: طلب القهوة والشاي بالألمانية: كلمات المقهى
+meta: ما الفرق بين Tasse وKännchen؟ وكيف تطلب شاي النعناع أو القهوة بالحليب؟ كلمات وجمل ألمانية سهلة للمبتدئين تستعملها في أي مقهى.
+alt: امرأة تُخرج ورقة نقدية من محفظتها ونادل مبتسم يضع الفاتورة إلى جانب القهوة وقطعة كعك
+---
+تقول للنادل {Einen Tee, bitte}، فيسألك: {Was für einen Tee?} أي نوع من الشاي؟ ففي المقاهي الألمانية لا تعني كلمة {Tee} الشاي الأسود وحده، بل كل ما يُنقع في الماء الساخن من أعشاب وفواكه أيضًا.
+
+## أنواع الشاي
+تضع الألمانية النوع أولًا ثم كلمة {Tee}، وتكتبهما كلمة واحدة، بعكس الترتيب العربي:
+
+| بالألمانية | بالعربية |
+| {der Schwarztee} | شاي أسود |
+| {der Grüntee} | شاي أخضر |
+| {der Pfefferminztee} | شاي بالنعناع |
+| {der Kamillentee} | بابونج |
+| {der Kräutertee} | شاي أعشاب |
+| {der Früchtetee} | شاي فواكه |
+
+الجزء الأخير هو الذي يحدد الأداة: نقول {die Kamille} لكن {der Kamillentee}. وانتبه إلى أن {Pfefferminztee} يُحضّر عادةً من النعناع وحده من دون شاي أسود.
+
+## القهوة
+- {der Espresso}: صغيرة ومركزة
+- {der Cappuccino}: مع رغوة الحليب
+- {der Milchkaffee}: مع كثير من الحليب الساخن
+- {der Eiskaffee}: قهوة باردة، وكثيرًا ما تُقدَّم مع مثلجات الفانيليا
+
+إذا كنت لا تريد الكافيين فاسأل: {Haben Sie Kaffee ohne Koffein?}
+
+## فنجان أم إبريق صغير؟
+{Eine Tasse} فنجان، و{ein Kännchen} إبريق صغير يكفي لفنجانين تقريبًا. ولا تحتاج إلى حرف جر بين الكلمتين: {eine Tasse Tee} و{ein Stück Kuchen}، تمامًا كما نقول «فنجان شاي» و«قطعة كعك».
+
+ثم أضف ما تحب: {mit Milch} مع حليب، {mit Zitrone} مع ليمون، {ohne Zucker} من دون سكر، {mit Sahne} مع كريمة.
+
+> عند الطلب يقول الناس عادةً {zwei Kaffee} و{drei Tee} بلا صيغة جمع، ويقصدون عدد الفناجين.
+
+## حوار قصير
+- {Was möchten Sie?} ماذا تريد؟
+- {Ich möchte einen Pfefferminztee, bitte.} أريد شايًا بالنعناع من فضلك.
+- {Eine Tasse oder ein Kännchen?} فنجانًا أم إبريقًا صغيرًا؟
+- {Ein Kännchen, bitte. Und ein Stück Apfelkuchen.} إبريقًا من فضلك، وقطعة من كعكة التفاح.
+
+وفي النهاية: {Ich möchte bitte zahlen.} أود أن أدفع. تدرّب قبل ذلك على [الأرقام والأسعار](tag:01-08)، واقرأ عن عادة [Kaffee und Kuchen](tag:01-30) بعد الظهر.
+
+quiz: أكمل الطلب: {Ich möchte ___ Kännchen Tee, bitte.}
+- [ ] {einen}
+- [x] {ein}
+- [ ] {eine}
+! تفيد النهاية {-chen} التصغير: {die Kanne} ثم {das Kännchen}. وصيغ التصغير هذه محايدة دائمًا، ولذلك نقول {ein Kännchen}. الأداة هنا للإبريق لا للشاي.

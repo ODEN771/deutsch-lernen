@@ -1,0 +1,156 @@
+tag: 03-28
+stufe: A2
+slug_de: woerter-fuer-pflanzen-und-garten
+links: vocabulary, a2, exercises
+siehe: 01-28, 03-20, 03-01
+vokabeln:
+- der Garten, ¨- | garden | الحديقة
+- der Baum, ¨-e | tree | الشجرة
+- die Blume, -n | flower | الزهرة
+- das Gemüse (usually singular) | vegetables | الخضار
+- die Erde (singular) | soil, earth | التربة
+- pflanzen, pflanzt, hat gepflanzt | to plant | يغرس
+- gießen, gießt, hat gegossen | to water, pour | يسقي
+- ernten, erntet, hat geerntet | to harvest | يحصد
+=== en
+titel: German words for plants and the garden
+seo: German garden vocabulary: plants, tools and verbs
+meta: From der Baum to das Unkraut: German words for plants, garden tools and what you do with them, plus phrases for helping neighbours in the garden.
+alt: Neighbours plant a tree and sell vegetables
+---
+You need three people to plant a tree well: one holds it, one fills in the soil, and one says that it is not straight. {Der Baum steht schief!} Gardening is full of short, practical sentences, which makes it good practice for A2.
+
+## What grows there
+
+| Word | Plural | English |
+| {der Baum} | {die Bäume} | tree |
+| {der Strauch} | {die Sträucher} | bush, shrub |
+| {die Blume} | {die Blumen} | flower |
+| {die Hecke} | {die Hecken} | hedge |
+| {das Kraut} | {die Kräuter} | herb |
+
+A plant has {die Wurzel} (root), {der Stamm} (trunk, for trees), {der Ast} (branch) and {das Blatt} (leaf). {Das Blatt} is also a sheet of paper. Grass that you mow is {der Rasen}, and the place where you grow flowers or vegetables is {das Beet}.
+
+Then there is {das Unkraut}, weeds. The prefix {Un-} turns the useful herb into the plant nobody invited.
+
+## Verbs in the order you need them
+1. {umgraben} – to dig over the soil: {Ich grabe das Beet um.}
+2. {säen} – to sow seeds: {Wir säen Karotten.}
+3. {pflanzen} – to plant: {Sie pflanzen einen Apfelbaum.}
+4. {gießen} – to water: {Kannst du bitte die Blumen gießen?}
+5. {ernten} – to harvest: {Im Sommer ernten wir Tomaten.}
+
+Note the difference between {säen} and {pflanzen}. You sow seeds, but you plant something that already has roots.
+
+## Tools
+{Der Spaten} is for digging, {die Schaufel} for moving soil, and {die Gießkanne} holds the water. {Die Gießkanne} is another word you can build yourself: {gießen} plus {die Kanne}. The last part gives you the article, one of the [six ways to remember der, die and das](tag:01-28).
+
+## Talking over the fence
+Neighbours often have more plants or vegetables than they need. These sentences open a conversation:
+
+- {Was wächst denn da?} What is growing there?
+- {Kann ich Ihnen helfen?} Can I help you?
+- {Möchten Sie ein paar Zucchini?} Would you like some courgettes?
+- {Könnten Sie im Urlaub meine Pflanzen gießen?} Could you water my plants while I am on holiday?
+
+> Before you cut a hedge back hard, look at the calendar. To protect wildlife such as nesting birds, federal law bans this from 1 March to 30 September. Gentle trimming of the new growth is allowed. (As of 2026; local rules may add more.)
+
+No garden? A pot of basil on the windowsill needs three of the verbs above. If you dream of more space, read about [the German Schrebergarten](tag:03-20).
+
+quiz: {Die Erde ist sehr trocken. Was machst du?}
+- [x] {Ich gieße die Blumen.}
+- [ ] {Ich pflücke die Blumen.}
+- [ ] {Ich male die Blumen.}
+! {Trocken} means dry, so the plants need water: {gießen}. {Pflücken} means to pick and {malen} means to paint.
+=== de
+titel: Pflanzen und Garten: wichtige Wörter auf Deutsch
+seo: Wortschatz Garten: Pflanzen, Werkzeuge und Verben
+meta: Baum, Strauch, Beet und Gießkanne: Lerne Wörter für den Garten, die passenden Verben und nette Sätze für das Gespräch mit den Nachbarn.
+alt: Nachbarn pflanzen einen Baum und verkaufen Gemüse
+---
+„Der Baum steht schief!“ Diesen Satz hört man oft, wenn Nachbarn zusammen einen Baum pflanzen. Für die Arbeit im Garten brauchst du nur kurze Sätze und die richtigen Wörter.
+
+## Das wächst im Garten
+
+| Wort | Plural |
+| der Baum | die Bäume |
+| der Strauch | die Sträucher |
+| die Blume | die Blumen |
+| die Hecke | die Hecken |
+| das Kraut | die Kräuter |
+
+Eine Pflanze hat Wurzeln und Blätter. Ein Baum hat auch einen Stamm und Äste. Gemüse wächst im Beet. Pflanzen, die man dort nicht haben möchte, heißen Unkraut.
+
+## Das machst du im Garten
+1. umgraben: Ich grabe das Beet um.
+2. säen: Wir säen Karotten.
+3. pflanzen: Sie pflanzen einen Apfelbaum.
+4. gießen: Er gießt die Blumen.
+5. ernten: Im Sommer ernten wir Tomaten.
+
+Samen sät man. Eine kleine Pflanze mit Wurzeln pflanzt man.
+
+## Werkzeuge
+Mit dem Spaten gräbst du. Mit der Schaufel bewegst du Erde. In der Gießkanne ist Wasser. Das Wort kommt von „gießen“ und „die Kanne“, deshalb heißt es „die Gießkanne“. Mehr Tricks findest du bei den [Tipps zu der, die und das](tag:01-28).
+
+## Mit den Nachbarn sprechen
+- Was wächst denn da?
+- Kann ich Ihnen helfen?
+- Möchten Sie ein paar Zucchini?
+- Könnten Sie im Urlaub meine Pflanzen gießen?
+
+> Vom 1. März bis zum 30. September darf man Hecken nicht stark zurückschneiden. So schützt das Gesetz zum Beispiel Vögel und ihre Nester. Ein leichter Schnitt ist erlaubt (Stand 2026).
+
+Du hast keinen Garten? Vielleicht interessiert dich ein [Schrebergarten](tag:03-20).
+
+quiz: Die Erde ist sehr trocken. Was machst du?
+- [x] Ich gieße die Blumen.
+- [ ] Ich pflücke die Blumen.
+- [ ] Ich male die Blumen.
+! Trockene Erde braucht Wasser. Das passende Verb ist „gießen“.
+=== ar
+titel: كلمات ألمانية عن النباتات والحديقة
+seo: مفردات الحديقة بالألمانية: نباتات وأدوات وأفعال
+meta: من der Baum إلى die Gießkanne: أسماء النباتات وأدوات الحديقة بالألمانية، والفرق بين säen و pflanzen، وجمل ودية للحديث مع الجيران.
+alt: جيران يغرسون شجرة ويبيعون الخضار
+---
+في العربية نقول «زرع» للبذرة وللشتلة معًا، أما في الألمانية فعليك أن تختار: {säen} للبذور و{pflanzen} لما له جذور. من هذا الفرق الصغير نبدأ جولتنا في الحديقة.
+
+## ماذا ينمو هنا؟
+
+| الكلمة | الجمع | المعنى |
+| {der Baum} | {die Bäume} | شجرة |
+| {der Strauch} | {die Sträucher} | شجيرة |
+| {die Blume} | {die Blumen} | زهرة |
+| {die Hecke} | {die Hecken} | سياج نباتي |
+| {das Kraut} | {die Kräuter} | عشبة |
+
+للنبات {die Wurzel} (جذر) و{das Blatt} (ورقة)، وللشجرة أيضًا {der Stamm} (جذع) و{der Ast} (غصن). وكما في العربية، تُطلق {das Blatt} على ورقة الشجر وعلى ورقة الكتابة. أما العشب الذي يُقص فهو {der Rasen}، والحوض الذي تُزرع فيه الخضار {das Beet}.
+
+وإذا أضفت {Un-} إلى {Kraut} حصلت على {das Unkraut}، أي الأعشاب الضارة.
+
+## الأفعال بترتيب العمل
+1. {umgraben} يقلب التربة: {Ich grabe das Beet um.}
+2. {säen} يبذر: {Wir säen Karotten.}
+3. {pflanzen} يغرس: {Sie pflanzen einen Apfelbaum.}
+4. {gießen} يسقي: {Kannst du bitte die Blumen gießen?}
+5. {ernten} يحصد أو يقطف المحصول: {Im Sommer ernten wir Tomaten.}
+
+## الأدوات
+{Der Spaten} للحفر، و{die Schaufel} (المجرفة) لنقل التراب، و{die Gießkanne} إبريق السقي. والكلمة الأخيرة مركبة من {gießen} و{die Kanne}، والجزء الأخير هو الذي يحدد الأداة {die}. وهذه واحدة من [طرق حفظ أدوات التعريف](tag:01-28).
+
+## حديث مع الجيران
+- {Was wächst denn da?} ما الذي ينمو هنا؟
+- {Kann ich Ihnen helfen?} هل أستطيع مساعدتكم؟
+- {Möchten Sie ein paar Zucchini?} هل تريدون بعض الكوسا؟
+- {Könnten Sie im Urlaub meine Pflanzen gießen?} هل يمكنكم سقي نباتاتي أثناء إجازتي؟
+
+> يمنع القانون الاتحادي قص الأسيجة النباتية قصًا شديدًا من 1 مارس إلى 30 سبتمبر حمايةً للحيوانات البرية مثل الطيور في أعشاشها، أما التقليم الخفيف فمسموح (حتى عام 2026). وقد توجد قواعد محلية إضافية.
+
+ليس لديك حديقة؟ يكفي أصيص ريحان على النافذة لاستخدام معظم هذه الأفعال. وإن كنت تحلم بمساحة أكبر، فاقرأ عن [Schrebergarten](tag:03-20).
+
+quiz: {Die Erde ist sehr trocken. Was machst du?}
+- [x] {Ich gieße die Blumen.}
+- [ ] {Ich pflücke die Blumen.}
+- [ ] {Ich male die Blumen.}
+! {trocken} تعني جافة، فالنبات يحتاج إلى الماء، والفعل هو {gießen}. أما {pflücken} فتعني يقطف و{malen} يرسم.

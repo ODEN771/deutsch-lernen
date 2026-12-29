@@ -1,0 +1,151 @@
+tag: 05-30
+stufe: B1
+slug_de: n-deklination-einfach-erklaert
+links: grammar, b1, exercises
+siehe: 01-23, 05-03, 02-15
+vokabeln:
+- der Student, -en | (male) student | طالب جامعي
+- der Kollege, -n | (male) colleague | زميل
+- der Nachbar, -n | (male) neighbour | جار
+- der Mensch, -en | human being, person | إنسان
+- der Kunde, -n | (male) customer | زبون
+- der Herr, -en | gentleman, Mr | سيد
+- der Name, -n | name | اسم
+=== en
+titel: Der Student, den Studenten: the German n-declension
+seo: German n-declension: der Student, den Studenten
+meta: Why some masculine German nouns take -n or -en in every case but one: the groups to know, a small table and the exceptions Herr, Name and Herz.
+alt: Two students with bicycles stand in front of a university
+---
+{Vor der Universität steht ein Student. Kennst du den Studenten?} It is the same young man, but the noun has grown two letters. Normally German changes the article and leaves the noun alone. A small group of masculine nouns does both.
+
+## The rule in one line
+These nouns take {-n} or {-en} everywhere except in the nominative singular.
+
+| Case | Singular | Plural |
+| Nominative | {der Student} | {die Studenten} |
+| Accusative | {den Studenten} | {die Studenten} |
+| Dative | {dem Studenten} | {den Studenten} |
+| Genitive | {des Studenten} | {der Studenten} |
+
+After {ein} it works in the same way: {Ich habe einen Studenten getroffen. Ich helfe einem Studenten.} Feminine nouns never belong here: {die Studentin} keeps its form in the whole singular.
+
+## Which nouns are in the group?
+All of them are masculine apart from one, and most name people or animals. You can recognise many by the ending:
+
+- **{-e}:** {der Kollege, der Kunde, der Junge, der Franzose, der Löwe}
+- **{-ent, -ant, -ist, -at}:** {der Patient, der Praktikant, der Tourist, der Soldat}
+- **{-oge, -graf}:** {der Biologe, der Fotograf}
+- **short words to learn:** {der Mensch, der Herr, der Nachbar, der Bauer, der Held, der Bär}
+
+Not every masculine {-e} noun joins in. {Der Käse} stays {den Käse}. And {der Lehrer} or {der Arzt} have nothing to do with this group.
+
+## {-n} or {-en}?
+If the noun ends in {-e}, add {-n}: {den Kollegen}. After most other endings, add {-en}: {den Menschen, den Touristen}. {Der Nachbar} and {der Bauer} normally take only {-n}: {den Nachbarn, den Bauern}.
+
+{Herr} is special: {-n} in the singular, {-en} in the plural. You need it on every letter: {Sehr geehrter Herr Weber}, but {Ich möchte mit Herrn Weber sprechen}.
+
+{Der Name}, {der Gedanke} and a few others also take an {-s} in the genitive: {des Namens}. The only neuter noun is {das Herz}: {das Herz} in the accusative, but {mit ganzem Herzen} in the dative.
+
+> In spoken German you will often hear {Ich kenne den Student}. In an exam or a formal email, write {den Studenten}.
+
+## Train it with verbs
+Take four verbs and one noun, and say the sentences quickly: {Ich sehe den Kollegen. Ich frage den Kollegen. Ich helfe dem Kollegen. Ich spreche mit dem Kollegen.} Then change the noun to {Nachbar}, {Kunde} and {Tourist}. If you hesitate between {den} and {dem}, go back to [Akkusativ and Dativ](tag:01-23). To replace the noun by {ihn} or {ihm}, see [German pronouns](tag:05-03).
+
+quiz: Which sentence is correct?
+- [ ] {Ich habe mit dem Kollege gesprochen.}
+- [x] {Ich habe mit dem Kollegen gesprochen.}
+- [ ] {Der Kollegen hat angerufen.}
+! After {mit} you need the dative, so {Kollege} takes {-n}. The nominative singular stays without {-n}: {Der Kollege hat angerufen.}
+=== de
+titel: Der Student, den Studenten: die n-Deklination
+seo: n-Deklination einfach erklärt: Tabelle und Beispiele
+meta: Warum heißt es „den Studenten“ und „dem Kollegen“? Die n-Deklination mit Tabelle, typischen Endungen und den Ausnahmen Herr, Name und Herz.
+alt: Zwei Studierende mit Fahrrädern stehen vor einer Universität
+---
+Vor der Universität steht ein Student. Kennst du den Studenten? Es ist dieselbe Person, aber das Nomen hat jetzt eine Endung. Das passiert bei einer kleinen Gruppe von maskulinen Nomen.
+
+## Die Regel
+Diese Nomen bekommen überall -n oder -en. Nur im Nominativ Singular bekommen sie nichts.
+
+| Kasus | Singular | Plural |
+| Nominativ | der Student | die Studenten |
+| Akkusativ | den Studenten | die Studenten |
+| Dativ | dem Studenten | den Studenten |
+| Genitiv | des Studenten | der Studenten |
+
+Nach „ein“ ist es genauso: Ich helfe einem Studenten.
+
+## Welche Nomen gehören dazu?
+Fast alle sind maskulin, und die meisten bezeichnen Menschen oder Tiere. Viele erkennst du an der Endung:
+
+- **-e:** der Kollege, der Kunde, der Junge, der Löwe
+- **-ent, -ant, -ist, -at:** der Patient, der Praktikant, der Tourist, der Soldat
+- **-oge, -graf:** der Biologe, der Fotograf
+- **ohne typische Endung:** der Mensch, der Herr, der Nachbar, der Bauer, der Bär
+
+Vorsicht: „Der Käse“ endet auch auf -e, gehört aber nicht dazu.
+
+## -n oder -en?
+Endet das Nomen auf -e, kommt nur -n dazu: den Kollegen. Sonst ist es meistens -en: den Menschen. Bei „Nachbar“ und „Bauer“ steht normalerweise nur -n: den Nachbarn, den Bauern.
+
+„Herr“ hat im Singular -n und im Plural -en: Ich möchte mit Herrn Weber sprechen. Die Herren warten schon.
+
+„Der Name“ bekommt im Genitiv auch noch ein -s: des Namens. „Das Herz“ ist das einzige neutrale Nomen: Im Akkusativ heißt es „das Herz“, im Dativ „dem Herzen“.
+
+> Im Gespräch hört man oft „Ich kenne den Student“. Schreib in der Prüfung und in formellen E-Mails „den Studenten“.
+
+## Üben mit Verben
+Bilde kurze Reihen: Ich sehe den Kollegen. Ich helfe dem Kollegen. Ich spreche mit dem Kollegen. Tausch danach das Nomen: Nachbar, Kunde, Tourist. Bist du bei „den“ und „dem“ unsicher? Dann lies noch einmal den Text zu [Akkusativ und Dativ](tag:01-23).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich habe mit dem Kollege gesprochen.
+- [x] Ich habe mit dem Kollegen gesprochen.
+- [ ] Der Kollegen hat angerufen.
+! Nach „mit“ steht der Dativ, also bekommt „Kollege“ ein -n. Im Nominativ Singular bleibt das Nomen ohne -n: Der Kollege hat angerufen.
+=== ar
+titel: n-Deklination: لماذا نقول den Studenten؟
+seo: شرح n-Deklination في الألمانية: den Studenten
+meta: أسماء مذكرة تأخذ -n أو -en في كل الحالات ما عدا واحدة. تعرّف على مجموعات n-Deklination مع جدول وأمثلة والاستثناءات Herr وName وHerz.
+alt: طالبان معهما دراجتان أمام جامعة
+---
+تعوّدت من العربية أن آخر الاسم يتغير بحسب موقعه: جاء الطالبُ، ورأيت الطالبَ، وسلّمت على الطالبِ. أما الألمانية فتغيّر الأداة عادة وتترك الاسم على حاله. لكن فيها مجموعة صغيرة من الأسماء المذكرة يتغير فيها الاثنان معًا: {der Student} ثم {den Studenten}. وتسمى هذه الظاهرة {die n-Deklination}.
+
+## القاعدة في سطر
+تأخذ هذه الأسماء {-n} أو {-en} في كل مكان، إلا في حالة الرفع {Nominativ} في المفرد.
+
+| الحالة | المفرد | الجمع |
+| {Nominativ} | {der Student} | {die Studenten} |
+| {Akkusativ} | {den Studenten} | {die Studenten} |
+| {Dativ} | {dem Studenten} | {den Studenten} |
+| {Genitiv} | {des Studenten} | {der Studenten} |
+
+والأمر نفسه بعد {ein}: {Ich helfe einem Studenten.} أساعد طالبًا. أما المؤنث {die Studentin} فلا يتغير في المفرد أبدًا.
+
+## أي الأسماء تنتمي إلى المجموعة؟
+كلها مذكرة ما عدا اسمًا واحدًا، ومعظمها لأشخاص أو حيوانات. وتساعدك النهاية على التعرف إليها:
+
+- **{-e}:** {der Kollege, der Kunde, der Junge, der Löwe}
+- **{-ent, -ant, -ist, -at}:** {der Patient, der Praktikant, der Tourist, der Soldat}
+- **{-oge, -graf}:** {der Biologe, der Fotograf}
+- **كلمات تُحفظ:** {der Mensch, der Herr, der Nachbar, der Bauer, der Bär}
+
+وانتبه إلى أسماء الجنسيات: ما ينتهي بـ{-e} مثل {der Franzose} و{der Türke} يتغير، فنقول {den Franzosen, den Türken}. وما ينتهي بـ{-er} مثل {der Syrer} لا يتغير: {den Syrer}.
+
+## متى {-n} ومتى {-en}؟
+إذا انتهى الاسم بـ{-e} فأضف {-n} فقط: {den Kollegen}. وفي معظم الأسماء الأخرى أضف {-en}: {den Menschen}. أما {Nachbar} و{Bauer} فيأخذان {-n} عادة: {den Nachbarn, den Bauern}.
+
+وللكلمة {Herr} وضع خاص: {-n} في المفرد و{-en} في الجمع. تحتاج إليها في الرسائل والمكالمات: {Ich möchte mit Herrn Weber sprechen.} أود التحدث مع السيد فيبر.
+
+{Der Name} تضيف حرف {-s} في {Genitiv}: {des Namens}. و{das Herz} هي الاسم المحايد الوحيد: تبقى {das Herz} في {Akkusativ}، وتصير {dem Herzen} في {Dativ}.
+
+> ستسمع في الكلام اليومي {Ich kenne den Student}. لكن اكتب في الامتحان والرسائل الرسمية {den Studenten}.
+
+## تدرّب بالأفعال
+قل بسرعة: {Ich sehe den Kollegen. Ich helfe dem Kollegen. Ich spreche mit dem Kollegen.} ثم بدّل الاسم: {Nachbar, Kunde, Tourist}. وإذا ترددت بين {den} و{dem} فراجع [الفرق بين Akkusativ وDativ](tag:01-23). ولاستبدال الاسم بـ{ihn} أو {ihm} اقرأ [الضمائر الألمانية](tag:05-03).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich habe mit dem Kollege gesprochen.}
+- [x] {Ich habe mit dem Kollegen gesprochen.}
+- [ ] {Der Kollegen hat angerufen.}
+! بعد {mit} يأتي {Dativ} فيأخذ {Kollege} حرف {-n}. وفي {Nominativ} المفرد يبقى بلا {-n}: {Der Kollege hat angerufen.}

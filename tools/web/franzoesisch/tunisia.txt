@@ -1,0 +1,59 @@
+name: Tunisie
+adresse: apprendre-l-allemand-en-tunisie
+links: beginners, ausbildung, goethe, b1
+=== fr
+titel: Apprendre l’allemand en Tunisie : examen, visa, e-mail
+seo: Apprendre l’allemand en Tunisie : tarifs et visa
+meta: Apprendre l’allemand en Tunisie : tarifs de l’examen Goethe à Tunis, certificats acceptés par l’ambassade et un e-mail modèle pour une entreprise allemande.
+alt: Deux personnes préparent un voyage avec une carte, des photos et une valise
+---
+En Tunisie, on apprend souvent l’allemand avec un but précis : une formation, des études ou la famille. Cette page va donc droit au but : l’examen, l’ambassade, puis le premier texte dont tu auras besoin, un e-mail à une entreprise allemande.
+
+## L’examen à Tunis
+Le Goethe-Institut de Tunis propose des examens de A1 à C2. Pour 2026, son site indiquait ces tarifs pour adultes :
+
+| Examen | Tarif normal | Après un cours récent à l’institut |
+| A1 | 335 dinars | 295 dinars |
+| B1 | 580 dinars | 530 dinars |
+
+Les périodes d’inscription sont courtes. Regarde les dates plusieurs mois avant. ÖSD et telc ont aussi des partenaires en Tunisie, à vérifier sur osd.at et telc.net. Le détail des épreuves est sur la page [examen Goethe](page:goethe).
+
+## Ce que demande l’ambassade à Tunis
+- **{Ausbildung} :** un contrat et le niveau B1.
+- **Cours de langue avant l’université :** au moins A2 et une admission conditionnelle.
+- **Rejoindre un époux ou une épouse :** le niveau A1.
+- **Certificats cités :** Goethe-Institut, ÖSD, telc, ECL et TestDaF, en général de moins d’un an.
+
+Les documents se remettent en original, avec copies et traduction en allemand. Lis la fiche actuelle de l’ambassade avant ton rendez-vous. Informations de décembre 2026.
+
+## Ton premier e-mail à une entreprise
+{Sehr geehrte Frau Weber,}
+
+{ich komme aus Tunesien und lerne seit einem Jahr Deutsch. Im März mache ich die B1-Prüfung. Ich interessiere mich sehr für eine Ausbildung als Elektroniker in Ihrem Betrieb. Haben Sie für September noch freie Plätze?}
+
+{Mit freundlichen Grüßen}
+
+{Sami Ben Ali}
+
+En français : Madame Weber, je viens de Tunisie et j’apprends l’allemand depuis un an. En mars, je passe l’examen B1. Une formation d’électronicien dans votre entreprise m’intéresse beaucoup. Avez-vous encore des places pour septembre ?
+
+Ce qui diffère d’une lettre française :
+
+- Après la virgule de la formule d’appel, on continue avec une minuscule.
+- Il n’y a pas de virgule après {Mit freundlichen Grüßen}.
+- La fin est courte. « Je vous prie d’agréer… » n’a pas d’équivalent utile en allemand.
+- {Sie} et {Ihr} prennent une majuscule quand ils veulent dire « vous » et « votre ».
+
+quiz: Tu ne connais pas le nom de la personne. Comment commences-tu ?
+- [ ] {Hallo Firma,}
+- [x] {Sehr geehrte Damen und Herren,}
+- [ ] {Liebe Chefs,}
+! {Sehr geehrte Damen und Herren,} correspond à « Madame, Monsieur, ». {Liebe} et {Hallo} sont pour les gens que tu connais.
+
+## Te présenter
+- {Ich komme aus Tunesien, aus Sfax.} Je viens de Tunisie, de Sfax.
+- {Ich bin Tunesier.} / {Ich bin Tunesierin.} Je suis tunisien / tunisienne.
+
+Comme en français, l’allemand distingue le pays, {Tunesien}, et la capitale, {Tunis}.
+
+> Le contrat, l’argent et le calendrier sont expliqués dans le guide de l’[Ausbildung depuis le Maghreb](page:ausbildung). Tu débutes ? Commence par les [dix leçons gratuites](page:beginners).

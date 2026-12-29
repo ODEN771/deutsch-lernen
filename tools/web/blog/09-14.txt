@@ -1,0 +1,161 @@
+tag: 09-14
+stufe: A2
+slug_de: computer-und-internet-woerter
+links: vocabulary, a2, work, listening
+siehe: 07-26, 03-09, 04-11
+vokabeln:
+- der Bildschirm, -e | screen | شاشة
+- die Tastatur, -en | keyboard | لوحة المفاتيح
+- die Datei, -en | file | ملف
+- der Ordner, - | folder | مجلد
+- speichern, speichert, hat gespeichert | to save | يحفظ
+- das Passwort, ¨-er | password | كلمة المرور
+- die Verbindung, -en | connection | اتصال
+- einfügen, fügt ein, hat eingefügt | to paste, insert | يلصق، يُدرج
+=== en
+titel: German computer and internet words
+seo: German computer vocabulary: files, menus, video calls
+meta: Switch your computer to German without fear: words for devices, files and menus, phrases for a video call, and why Datei has nothing to do with a date.
+alt: A woman talks to four people in a video call on her laptop, and two colleagues work behind her
+---
+Change the language of your laptop to German for one afternoon. You already know where every button is, so you can learn the words without reading a single instruction.
+
+## The things on your desk
+Many words come from English and simply receive an article. Others are quite German: a keyboard is {die Tastatur}, because {die Taste} is a key you press. A screen is {der Bildschirm}.
+
+- {der Computer, der Drucker, der Bildschirm}
+- {die Maus, die Tastatur, die Kamera}
+- {das Handy, das Tablet, das Ladekabel} (charging cable)
+
+{Laptop} is used with {der} or {das}. In Germany {die E-Mail} is feminine, but in the south, in Austria and in Switzerland you also hear {das E-Mail}.
+
+## What the menu says
+
+| German | English | In a sentence |
+| {öffnen} | open | {Öffne bitte die Datei.} |
+| {speichern} | save | {Ich habe den Text gespeichert.} |
+| {kopieren, einfügen} | copy, paste | {Kopier den Link und füg ihn hier ein.} |
+| {drucken} | print | {Kannst du das drucken?} |
+| {abbrechen} | cancel | {Er hat den Download abgebrochen.} |
+
+Menus use the infinitive: {Datei öffnen, Seite drucken}. When you speak to a person, you need the imperative instead.
+
+Be careful with one noun. {Die Datei} is a file, {das Datum} is the date on the calendar, and {die Daten} means data or dates. A folder is {der Ordner}, on the screen as well as on the shelf.
+
+## In a video call
+You hear these sentences again and again, so learn them as blocks:
+
+- {Hört ihr mich?} Can you hear me?
+- {Du bist noch stumm.} You are still on mute.
+- {Das Bild ist eingefroren.} The picture has frozen.
+- {Ich teile kurz meinen Bildschirm.} I'll share my screen for a moment.
+- {Meine Verbindung ist schlecht. Ich wähle mich noch mal ein.} My connection is bad. I'll dial in again.
+
+## Reading out an address
+An e-mail address on the phone is a small listening test. The sign @ is usually read like English "at", and some people call it {Klammeraffe}, a spider monkey, because of its tail. A dot is {Punkt}, a hyphen is {Minus} or {Bindestrich}, and _ is {Unterstrich}. So {lena.wolf@beispiel.de} becomes: {Lena Punkt Wolf at Beispiel Punkt de-e}.
+
+> If something does not work, one sentence is enough to get help: {Mein Computer reagiert nicht mehr.}
+
+Words for apps, posts and news are in [our media vocabulary](tag:07-26). What to write once the mail program is open is in [how to write a good German e-mail](tag:04-11).
+
+quiz: Complete the sentence: {Ich finde die ___ nicht mehr. Ich habe sie gestern im Ordner „Bewerbung“ gespeichert.}
+- [ ] {Datum}
+- [x] {Datei}
+- [ ] {Tastatur}
+! You save a file, {die Datei}, in a folder. {Datum} is neuter and means the date, and a {Tastatur} is a keyboard.
+=== de
+titel: Computer und Internet: wichtige Wörter
+seo: Computer-Wörter auf Deutsch: Datei, Ordner, Menü
+meta: Datei, Ordner, speichern, einfügen: wichtige Wörter für Computer und Internet, dazu Sätze für die Videokonferenz und für deine E-Mail-Adresse am Telefon.
+alt: Eine Frau spricht am Laptop mit vier Personen, hinter ihr arbeiten zwei Kollegen zusammen
+---
+Stell deinen Computer für einen Nachmittag auf Deutsch um. Du weißt schon, wo alles ist. So lernst du die Wörter fast nebenbei.
+
+## Die Geräte
+- der Computer, der Drucker, der Bildschirm
+- die Maus, die Tastatur, die Kamera
+- das Handy, das Tablet, das Ladekabel
+
+Man sagt „der Laptop“ oder „das Laptop“. In Deutschland heißt es meistens „die E-Mail“. In Süddeutschland, in Österreich und in der Schweiz hörst du auch „das E-Mail“.
+
+## Wörter im Menü
+
+| Verb | Beispiel |
+| öffnen | Öffne bitte die Datei. |
+| speichern | Ich habe den Text gespeichert. |
+| kopieren, einfügen | Kopier den Link und füg ihn hier ein. |
+| drucken | Kannst du das drucken? |
+| abbrechen | Er hat den Download abgebrochen. |
+
+Im Menü steht der Infinitiv: Datei öffnen, Seite drucken.
+
+Achtung: Die Datei ist zum Beispiel ein Text oder ein Foto auf dem Computer. Das Datum steht im Kalender. Viele Dateien liegen in einem Ordner.
+
+## In der Videokonferenz
+- Hört ihr mich?
+- Du bist noch stumm.
+- Das Bild ist eingefroren.
+- Ich teile kurz meinen Bildschirm.
+- Meine Verbindung ist schlecht. Ich wähle mich noch mal ein.
+
+## Die E-Mail-Adresse am Telefon
+Das Zeichen @ spricht man meistens wie das englische „at“. Manche Leute sagen auch „Klammeraffe“. Weitere Zeichen sind der Punkt, der Bindestrich und der Unterstrich. Die Adresse lena.wolf@beispiel.de liest man so: Lena Punkt Wolf at Beispiel Punkt de-e.
+
+> Etwas funktioniert nicht? Sag: „Mein Computer reagiert nicht mehr.“
+
+Wörter für Apps und Nachrichten findest du im [Wortschatz Medien](tag:07-26). Und so schreibst du eine [gute E-Mail auf Deutsch](tag:04-11).
+
+quiz: Ergänze: Ich finde die ___ nicht mehr. Ich habe sie gestern im Ordner „Bewerbung“ gespeichert.
+- [ ] Datum
+- [x] Datei
+- [ ] Tastatur
+! Eine Datei speichert man in einem Ordner. „Datum“ ist neutral und steht im Kalender. Mit der Tastatur schreibt man.
+=== ar
+titel: مفردات الحاسوب والإنترنت بالألمانية
+seo: مفردات الحاسوب بالألمانية: الملفات والقوائم
+meta: كلمات تحتاج إليها أمام الشاشة: الأجهزة والملفات وأوامر القائمة بالألمانية، وجمل جاهزة لمكالمة الفيديو، وكيف تملي عنوان بريدك الإلكتروني بالهاتف.
+alt: امرأة تتحدث في مكالمة فيديو مع أربعة أشخاص على حاسوبها، وخلفها زميلان يعملان معًا
+---
+غيّر لغة حاسوبك إلى الألمانية مساء يوم واحد. أنت تعرف مكان كل زر، فستتعلم الكلمة من موضعها قبل أن تبحث عن ترجمتها.
+
+## الأجهزة على مكتبك
+أخذت الألمانية كثيرًا من هذه الكلمات عن الإنجليزية وأعطتها أداة تعريف، ولا تنفعك العربية هنا: فالشاشة عندنا مؤنثة، وهي في الألمانية مذكرة {der Bildschirm}.
+
+- مذكر: {der Computer, der Drucker, der Bildschirm} حاسوب، طابعة، شاشة
+- مؤنث: {die Maus, die Tastatur, die Kamera} فأرة، لوحة مفاتيح، كاميرا
+- محايد: {das Handy, das Tablet, das Ladekabel} هاتف محمول، جهاز لوحي، سلك الشحن
+
+يقال {der Laptop} و{das Laptop}. ويقال في ألمانيا غالبًا {die E-Mail}، وقد تسمع {das E-Mail} في جنوب ألمانيا والنمسا وسويسرا.
+
+## أوامر القائمة
+
+| الفعل | المعنى | مثال |
+| {öffnen} | يفتح | {Öffne bitte die Datei.} |
+| {speichern} | يحفظ | {Ich habe den Text gespeichert.} |
+| {kopieren, einfügen} | ينسخ، يلصق | {Kopier den Link und füg ihn hier ein.} |
+| {drucken} | يطبع | {Kannst du das drucken?} |
+| {abbrechen} | يلغي، يوقف | {Er hat den Download abgebrochen.} |
+
+تستعمل القوائم المصدر: {Datei öffnen}، كما تكتب البرامج العربية «فتح» و«حفظ». أما عندما تخاطب شخصًا فتحتاج إلى صيغة الأمر.
+
+وانتبه إلى كلمتين متشابهتين: {die Datei} هي الملف، و{das Datum} هو تاريخ اليوم. أما المجلد فهو {der Ordner}، على الشاشة وعلى الرف.
+
+## في مكالمة الفيديو
+- {Hört ihr mich?} هل تسمعونني؟
+- {Du bist noch stumm.} الميكروفون عندك ما زال مغلقًا.
+- {Das Bild ist eingefroren.} تجمدت الصورة.
+- {Ich teile kurz meinen Bildschirm.} سأشارك شاشتي قليلًا.
+- {Meine Verbindung ist schlecht. Ich wähle mich noch mal ein.} اتصالي ضعيف، سأدخل من جديد.
+
+## كيف تملي عنوان بريدك؟
+يُقرأ الرمز @ عادة مثل الكلمة الإنجليزية at، ويسميه بعض الناس {Klammeraffe}، وهو اسم نوع من القرود طويل الذيل. والنقطة {Punkt}، والشرطة {Bindestrich}، والشرطة السفلية {Unterstrich}. فالعنوان {lena.wolf@beispiel.de} يُقرأ: {Lena Punkt Wolf at Beispiel Punkt de-e}.
+
+> إذا تعطل شيء فقل: {Mein Computer reagiert nicht mehr.} أي: حاسوبي لا يستجيب.
+
+تجد كلمات التطبيقات والأخبار في مقال [مفردات الإعلام](tag:07-26)، ونصائح الكتابة في مقال [البريد الإلكتروني بالألمانية](tag:04-11).
+
+quiz: أكمل الجملة: {Ich finde die ___ nicht mehr. Ich habe sie gestern im Ordner „Bewerbung“ gespeichert.}
+- [ ] {Datum}
+- [x] {Datei}
+- [ ] {Tastatur}
+! الذي يُحفظ في مجلد هو الملف {die Datei}. أما {Datum} فكلمة محايدة تعني التاريخ، و{Tastatur} هي لوحة المفاتيح.

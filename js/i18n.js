@@ -1,4 +1,4 @@
-// Sprachwahl der Oberfläche: Deutsch, Arabisch oder Englisch.
+// Sprachwahl der Oberfläche: Deutsch, Arabisch, Englisch oder Französisch.
 // Die Oberfläche ist auf Deutsch geschrieben. Ein Übersetzer ersetzt UI-Texte im DOM anhand von locales/*.js.
 // Deutsche Lerninhalte (alles mit lang="de") werden nie übersetzt.
 import { UI } from './locales.js';
@@ -6,6 +6,7 @@ import { UI } from './locales.js';
 const KEY = 'deutschlernen.sprache';
 export const SPRACHEN = [
   ['ar', 'العربية', 'تعلّم الألمانية بالعربية'],
+  ['fr', 'Français', 'Apprendre l’allemand en français'],
   ['en', 'English', 'Learn German in English'],
   ['de', 'Deutsch', 'Deutsch lernen auf Deutsch'],
 ];
@@ -20,8 +21,8 @@ if (!gueltig(gespeichert)) {
     if (gueltig(l)) { gespeichert = l; localStorage.setItem(KEY, l); }
   } catch { /* egal */ }
 }
-// Noch nichts gewählt: die Sprache des Browsers/Handys übernehmen (Arabisch, Englisch oder Deutsch) und merken.
-// Bei anderen Browsersprachen (z. B. Französisch) erscheint wie bisher die Sprachwahl.
+// Noch nichts gewählt: die Sprache des Browsers/Handys übernehmen (Arabisch, Französisch, Englisch oder Deutsch) und merken.
+// Bei anderen Browsersprachen (z. B. Spanisch) erscheint wie bisher die Sprachwahl.
 if (!gueltig(gespeichert)) {
   try {
     const l = (navigator.languages?.length ? navigator.languages : [navigator.language || '']).map((x) => String(x).slice(0, 2).toLowerCase()).find(gueltig);
@@ -30,8 +31,8 @@ if (!gueltig(gespeichert)) {
 }
 export const sprache = gueltig(gespeichert) ? gespeichert : 'de';
 export const istGewaehlt = () => gueltig(gespeichert);
-export const LOCALE = { de: 'de-DE', ar: 'ar', en: 'en-GB' }[sprache];
-// Sprache der Übersetzungen (Bedeutungen, Beispiele): Englisch in der englischen Version, sonst Arabisch
+export const LOCALE = { de: 'de-DE', ar: 'ar', en: 'en-GB', fr: 'fr-FR' }[sprache];
+// Sprache der Übersetzungen (Bedeutungen, Beispiele): Englisch in der englischen Version, sonst Arabisch (auch bei Französisch: Zielgruppe Maghreb)
 export const hilfeSprache = sprache === 'en' ? 'en' : 'ar';
 
 export function setSprache(l) {
@@ -44,9 +45,9 @@ export function setSprache(l) {
 const EXAKT = new Map(), MUSTER = [];
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 if (sprache !== 'de') {
-  const spalte = sprache === 'ar' ? 0 : 1;
+  const spalte = { ar: 0, en: 1, fr: 2 }[sprache];
   for (const [de, ...ue] of UI) {
-    let ziel = ue[spalte];
+    let ziel = ue[spalte] || (sprache === 'fr' ? ue[1] : '');
     if (!ziel) continue;
     if (sprache === 'ar') ziel = ziel.replace(/„/g, '«').replace(/“/g, '»');
     if (/\{n?\}/.test(de)) {
@@ -261,7 +262,7 @@ export function sprachDialog(pflicht) {
   box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-labelledby', 'sprach-titel');
   box.setAttribute('data-kein-i18n', '');
   box.innerHTML = `<div class="sprach-karte">
-    <h2 id="sprach-titel"><span lang="ar" dir="rtl">اختر لغتك</span> · <span lang="en">Choose your language</span> · <span lang="de">Sprache wählen</span></h2>
+    <h2 id="sprach-titel"><span lang="ar" dir="rtl">اختر لغتك</span> · <span lang="fr">Choisis ta langue</span> · <span lang="en">Choose your language</span> · <span lang="de">Sprache wählen</span></h2>
     <p class="klein" lang="en">You learn German in every version. This choice sets the language of menus, explanations and translations.</p>
     <div class="sprach-wahl">${SPRACHEN.map(([id, name, unter]) => `<button type="button" class="sprach-knopf${id === sprache && istGewaehlt() ? ' aktiv' : ''}" data-l="${id}" lang="${id}" dir="${id === 'ar' ? 'rtl' : 'ltr'}"><strong>${name}</strong><small>${unter}</small></button>`).join('')}</div>
     ${pflicht ? '' : '<button type="button" class="btn sek sprach-zu" lang="en">✕</button>'}

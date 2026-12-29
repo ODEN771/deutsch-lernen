@@ -1,0 +1,54 @@
+name: Allemand B1
+adresse: cours-allemand-b1
+links: ausbildung, goethe, a1, courses
+=== fr
+titel: Cours d’allemand B1 : donner ton avis et l’expliquer
+seo: Allemand B1 : cours, grammaire et exercices
+meta: Atteindre le niveau B1 en allemand : les connecteurs utiles, le Konjunktiv II, le passif, un texte d’opinion modèle et un plan de travail de six semaines.
+alt: Des amis se prennent dans les bras autour d’une table de café
+---
+B1 est le niveau que beaucoup de personnes visent au Maghreb, parce qu’il est en général demandé pour une {Ausbildung}. À ce niveau, tu ne récites plus des phrases : tu donnes ton avis, tu l’expliques et tu proposes une solution.
+
+## Les connecteurs à connaître
+| Tu veux exprimer | Mot | Exemple |
+| une opposition (bien que) | {obwohl} | {Obwohl es regnet, fahre ich mit dem Rad.} |
+| une cause (à cause de) | {wegen} | {Wegen des Streiks fahren heute keine Züge.} |
+| un but (pour) | {um … zu} | {Ich spare, um den Führerschein zu machen.} |
+| une conséquence (si bien que) | {sodass} | {Der Bus kam zu spät, sodass ich den Anfang verpasst habe.} |
+| une proportion (plus… plus) | {je … desto} | {Je mehr ich lese, desto schneller verstehe ich.} |
+
+Après {obwohl} et {sodass}, le verbe va à la fin. Pense aussi à la différence entre {um … zu} et {damit} : elle est la même qu’entre « pour » et « pour que ».
+
+quiz: Quel mot convient ? {Ich gebe dir meine Nummer, … du mich anrufen kannst.}
+- [ ] {um}
+- [x] {damit}
+- [ ] {obwohl}
+! Les sujets sont différents ({ich} et {du}). Il faut donc {damit}, comme « pour que » en français.
+
+## Trois formes qui changent ton allemand
+**Le {Konjunktiv II}** correspond souvent au conditionnel : {Ich würde gern in Köln arbeiten.} Mais attention, après {wenn} on l’utilise aussi : {Wenn ich mehr Zeit hätte, würde ich mehr lesen.} En français, on dit « si j’avais », à l’imparfait.
+
+**Le passif** se forme avec {werden}, pas avec « être » : {Die Brücke wird repariert.}
+
+**{Lassen}** correspond à « faire faire » : {Ich lasse mein Auto reparieren.}
+
+quiz: Comment dis-tu « Je fais réparer ma voiture » ?
+- [ ] {Ich mache mein Auto reparieren.}
+- [x] {Ich lasse mein Auto reparieren.}
+- [ ] {Ich lasse mein Auto zu reparieren.}
+! « Faire + infinitif » devient {lassen} + infinitif, sans {zu}.
+
+## Un avis en quatre phrases
+{Meiner Meinung nach sollte der Bus in der Innenstadt kostenlos sein. Viele Menschen würden dann ihr Auto zu Hause lassen. Allerdings muss jemand die Busse bezahlen. Deshalb finde ich ein günstiges Monatsticket realistischer.}
+
+Avis, avantage, objection, conclusion : ce modèle te sert à l’écrit comme à l’oral.
+
+## Six semaines de travail
+1. **Semaines 1 et 2 :** deux leçons par semaine et un texte d’opinion le week-end.
+2. **Semaines 3 et 4 :** même rythme, avec deux minutes d’enregistrement par thème.
+3. **Semaines 5 et 6 :** fin des leçons, puis révision de celles où le test est faible.
+
+Ce rythme convient si tu étudies presque tous les jours. Avec un travail à plein temps, vise une leçon par semaine.
+
+## La suite
+Les douze leçons B1 et les simulations d’examen font partie de [Premium](page:pricing). Pour le visa, l’argent et la candidature, lis la page sur l’[Ausbildung en Allemagne](page:ausbildung).

@@ -1,0 +1,136 @@
+tag: 02-05
+stufe: B1
+slug_de: deutsche-brotkultur-brotsorten
+links: vocabulary, b1, reading
+siehe: 02-06, 01-30, 01-20
+vokabeln:
+- das Brot, -e | bread, loaf | خبز، رغيف
+- der Roggen (singular) | rye | الجاودار
+- der Weizen (singular) | wheat | القمح
+- das Vollkornbrot, -e | wholegrain bread | خبز الحبوب الكاملة
+- der Sauerteig, -e | sourdough | العجين المخمّر
+- die Kruste, -n | crust | قشرة الخبز
+- das Abendbrot (singular) | (cold) evening meal | وجبة المساء (الباردة غالبًا)
+=== en
+titel: Why Germany is so proud of its bread
+seo: German bread culture: types, names and traditions
+meta: More than 3,000 kinds of bread are registered in Germany. Find out what Roggenmischbrot and Vollkorn mean and why an evening meal is called Abendbrot.
+alt: A baker hands a customer a bag in a bakery full of loaves and pretzels
+---
+Pumpernickel is almost black, a {Brezel} shines, and a rye loaf can weigh more than a laptop. All of them can lie on the same bakery shelf. The bakers' register of the {Deutsches Brotinstitut} lists more than 3,000 kinds of bread (as of 2026).
+
+## Why so many?
+Two grains do most of the work: wheat, {der Weizen}, and rye, {der Roggen}. Bakers mix them in many proportions, then add seeds, potatoes or nuts. Region matters too. Dark rye bread has a long tradition in Westphalia and the Rhineland, for example, while the {Brezel} is especially at home in the south.
+
+Rye dough is usually made with sourdough, {der Sauerteig}. It gives the bread its slightly sour taste and helps it to stay fresh for longer.
+
+In 2014 German bread culture entered the national register of intangible cultural heritage. This is Germany's own list under a UNESCO convention, not the international UNESCO list, although the two are often mixed up.
+
+## The name tells you what is inside
+Bread names follow guidelines, so the label is useful reading practice:
+
+| Name | What it means |
+| {Roggenbrot} | at least 90 % rye |
+| {Roggenmischbrot} | a mix, more than half of it rye |
+| {Weizenmischbrot} | a mix, more than half of it wheat |
+| {Vollkornbrot} | at least 90 % of the grain is wholegrain |
+
+Dark colour alone proves nothing. Malt can make a loaf dark as well, so look for the word {Vollkorn}.
+
+## Bread as a meal
+In many families the evening meal is called {Abendbrot}, even if there is also salad or soup on the table. Typically it is cold: bread, butter, cheese, sausage, a few gherkins. Others cook in the evening and eat cold at midday. In Bavaria a cold snack with bread is a {Brotzeit}. Many children take a {Pausenbrot} to school.
+
+> Order {ein Brot} and you get a whole loaf. A single slice is {eine Scheibe Brot}, and a slice with something on it is {ein belegtes Brot}.
+
+## Bread in the language
+{Ich muss meine Brötchen verdienen} means "I have to earn my living". An art that brings in no money is called {brotlose Kunst}. And if something is {mein tägliches Brot}, you deal with it every day.
+
+Today flatbread, baguette and ciabatta are normal in German shops as well. The best way to learn the names is to buy something new each week, and our [bakery dialogue](tag:02-06) gives you the sentences. If you prefer something sweet, continue with [Kaffee und Kuchen](tag:01-30).
+
+quiz: What is in a {Roggenmischbrot}?
+- [ ] {nur Weizen}
+- [ ] {mehr Weizen als Roggen}
+- [x] {mehr Roggen als Weizen}
+! {Misch-} means mixed, and the grain in the name makes up more than half: here it is rye, {der Roggen}.
+=== de
+titel: Deutsche Brotkultur: Warum gibt es so viele Brotsorten?
+seo: Deutsche Brotkultur: Brotsorten einfach erklärt
+meta: Über 3.000 Brotsorten sind in Deutschland registriert. Lerne, was Roggenmischbrot und Vollkornbrot sind und was man unter Abendbrot versteht.
+alt: Ein Bäcker gibt einer Kundin in einer Bäckerei voller Brote und Brezeln eine Tüte
+---
+Dunkles Pumpernickel, glänzende Brezeln, helle Brötchen: In vielen Bäckereien ist die Auswahl groß. Im Register des Deutschen Brotinstituts stehen mehr als 3.000 Brotsorten (Stand 2026).
+
+## Woher kommt die Vielfalt?
+Die wichtigsten Getreidearten für Brot sind Weizen und Roggen. Bäcker mischen sie unterschiedlich und geben zum Beispiel Körner, Nüsse oder Kartoffeln dazu. Auch die Region spielt eine Rolle. Dunkles Roggenbrot hat in Westfalen und im Rheinland eine lange Tradition, die Brezel ist besonders im Süden zu Hause.
+
+Seit 2014 steht die deutsche Brotkultur im bundesweiten Verzeichnis des immateriellen Kulturerbes. Das ist die deutsche Liste, nicht die internationale Liste der UNESCO.
+
+## Was sagt der Name?
+
+| Name | Bedeutung |
+| Roggenbrot | mindestens 90 % Roggen |
+| Roggenmischbrot | gemischt, mehr als die Hälfte ist Roggen |
+| Weizenmischbrot | gemischt, mehr als die Hälfte ist Weizen |
+| Vollkornbrot | mindestens 90 % des Getreides sind Vollkorn |
+
+Ein dunkles Brot ist nicht automatisch ein Vollkornbrot. Auch Malz macht das Brot dunkel.
+
+## Brot als Mahlzeit
+In vielen Familien heißt das Essen am Abend Abendbrot. Oft ist es kalt: Es gibt Brot, Butter, Käse, Wurst und vielleicht einen Salat. Andere Familien kochen abends. In Bayern sagt man zu einer kalten Zwischenmahlzeit Brotzeit. Viele Kinder nehmen ein Pausenbrot mit in die Schule.
+
+> „Ein Brot“ ist im Geschäft ein ganzer Laib. Ein einzelnes Stück heißt „eine Scheibe Brot“.
+
+## Brot in der Sprache
+- Ich muss meine Brötchen verdienen. = Ich muss Geld verdienen.
+- Das ist brotlose Kunst. = Damit verdient man kein Geld.
+- Das ist mein tägliches Brot. = Damit habe ich jeden Tag zu tun.
+
+Willst du beim Einkaufen üben? Hier findest du ein [Gespräch in der Bäckerei](tag:02-06). Süßes gibt es bei [Kaffee und Kuchen](tag:01-30).
+
+quiz: Was ist in einem Roggenmischbrot?
+- [ ] nur Weizen
+- [ ] mehr Weizen als Roggen
+- [x] mehr Roggen als Weizen
+! Das Getreide im Namen macht mehr als die Hälfte aus. Hier ist es der Roggen.
+=== ar
+titel: ثقافة الخبز في ألمانيا: لماذا كل هذه الأنواع؟
+seo: الخبز الألماني: أنواعه وأسماؤه ومعنى Abendbrot
+meta: أكثر من 3000 نوع خبز مسجّل في ألمانيا. تعرّف على معنى Roggenmischbrot و Vollkornbrot، ولماذا تسمى وجبة المساء Abendbrot، وتعابير عن الخبز.
+alt: خبّاز يناول زبونة كيسًا في مخبز مليء بالأرغفة والبريتزل
+---
+في مصر يسمى الخبز «عيشًا»، أي الحياة نفسها. وللخبز في ألمانيا أيضًا مكانة تتجاوز الطعام: لدى معهد الخبز الألماني {Deutsches Brotinstitut} سجل يضم أكثر من 3000 نوع (حتى عام 2026).
+
+## من أين جاء هذا التنوع؟
+الخبز العربي في معظمه من القمح، ويكون غالبًا مسطحًا وطريًا. أما في ألمانيا فهناك حبّتان أساسيتان: القمح {der Weizen} والجاودار {der Roggen}، ومنه الخبز الداكن الكثيف. يخلطهما الخبازون بنسب مختلفة، ويضيفون إليهما البذور أو المكسرات أو البطاطس.
+
+وللمنطقة دورها كذلك: لخبز الجاودار الداكن تاريخ طويل في وستفاليا ومنطقة الراين، بينما تنتشر {die Brezel} في الجنوب خاصة. أما الطعم الحامض قليلًا فمصدره العجين المخمّر {der Sauerteig}، وهو يساعد أيضًا على بقاء الخبز طازجًا مدة أطول.
+
+ومنذ عام 2014 أُدرجت ثقافة الخبز في السجل الوطني الألماني للتراث الثقافي غير المادي. وهذا سجل ألمانيا الخاص، وليس القائمة الدولية لليونسكو.
+
+## الاسم يخبرك بالمكونات
+
+| الاسم | معناه |
+| {Roggenbrot} | 90 % على الأقل من الجاودار |
+| {Roggenmischbrot} | خليط، أكثر من نصفه جاودار |
+| {Weizenmischbrot} | خليط، أكثر من نصفه قمح |
+| {Vollkornbrot} | 90 % على الأقل من الحبوب كاملة |
+
+ولا يكفي اللون الداكن دليلًا، فقد يكون سببه الشعير المنبّت (المالت). ابحث عن كلمة {Vollkorn}.
+
+## الخبز وجبة كاملة
+تسمى وجبة المساء في عائلات كثيرة {das Abendbrot}، أي حرفيًا «خبز المساء». وهي في الغالب باردة: خبز وزبدة وجبن وشرائح لحم وربما سلطة. وهناك عائلات تطبخ في المساء. وفي بافاريا تسمى الوجبة الخفيفة الباردة {Brotzeit}، ويأخذ كثير من الأطفال معهم إلى المدرسة {das Pausenbrot}.
+
+> إذا طلبت {ein Brot} في المخبز، حصلت على رغيف كامل. والشريحة الواحدة اسمها {eine Scheibe Brot}. واسأل {Ist da Schweinefleisch drin?} إن كنت لا تأكل لحم الخنزير، فبعض المخبوزات المحشوة تحتوي عليه.
+
+## الخبز في التعابير
+- {Ich muss meine Brötchen verdienen.} يجب أن أكسب لقمة عيشي. الصورة قريبة جدًا من تعبيرنا العربي.
+- {Das ist brotlose Kunst.} فن لا يُطعم خبزًا.
+- {Das ist mein tägliches Brot.} هذا ما أتعامل معه كل يوم.
+
+جرّب نوعًا جديدًا كل أسبوع، وستحفظ الأسماء من دون جهد. وتجد الجمل التي تحتاج إليها في [حوار المخبز](tag:02-06). ولمحبي الحلويات مقال عن [Kaffee und Kuchen](tag:01-30).
+
+quiz: ماذا يوجد في {Roggenmischbrot}؟
+- [ ] {nur Weizen}
+- [ ] {mehr Weizen als Roggen}
+- [x] {mehr Roggen als Weizen}
+! المقطع {Misch-} يعني خليطًا، والحبّة المذكورة في الاسم تشكل أكثر من النصف، وهي هنا {der Roggen}.

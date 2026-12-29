@@ -1,0 +1,146 @@
+tag: 12-13
+stufe: B1
+slug_de: deutsche-nobelpreistraeger
+links: b1, reading, vocabulary
+siehe: 03-14, 02-07, 10-16
+vokabeln:
+- der Nobelpreis, -e | Nobel Prize | جائزة نوبل
+- der Preisträger, - / die Preisträgerin, -nen | prize winner | الفائز بالجائزة، الفائزة
+- erhalten, erhält, hat erhalten | to receive | يحصل على
+- auszeichnen, zeichnet aus, hat ausgezeichnet | to honour with an award | يكرّم بجائزة
+- entdecken, entdeckt, hat entdeckt | to discover | يكتشف
+- die Forschung, -en | research | البحث العلمي
+- die Entdeckung, -en | discovery | اكتشاف
+- fliehen, flieht, ist geflohen | to flee | يفرّ، يهرب
+=== en
+titel: German Nobel laureates: from Röntgen to Nüsslein-Volhard
+seo: German Nobel laureates: names, years and discoveries
+meta: The first physics prize, a family novel, fruit flies and light-sensitive algae: Nobel laureates from Germany, and the German words for their prizes.
+alt: A speaker at a lectern on a stage in front of an audience, some with laptops, with a net of glowing points above
+---
+German turned a laureate's name into a verb. {Der Arm wird geröntgt} means that the arm is being X-rayed, and behind it stands Wilhelm Conrad Röntgen, who received the very first Nobel Prize in Physics in 1901.
+
+## Six names, six prizes
+
+| Year | Name | Prize |
+| 1901 | Wilhelm Conrad Röntgen | Physics |
+| 1905 | Robert Koch | Medicine |
+| 1929 | Thomas Mann | Literature |
+| 1963 | Maria Goeppert Mayer | Physics |
+| 1966 | Nelly Sachs | Literature |
+| 1995 | Christiane Nüsslein-Volhard | Medicine |
+
+This is a small selection. The prizes are presented each year on 10 December, the day Alfred Nobel died: the Peace Prize in Oslo, the others in Stockholm.
+
+## Rays, bacteria and flies
+Röntgen noticed his unknown rays in Würzburg in November 1895 and refused to patent them. Koch was honoured for his work on tuberculosis, and Thomas Mann mainly for his novel {Buddenbrooks}. Christiane Nüsslein-Volhard studied fruit flies with Eric Wieschaus. They found genes that control how an egg becomes an animal, and shared the prize with Edward B. Lewis. Later she did research in Tübingen.
+
+In 2026 Peter Hegemann in Berlin and Georg Nagel in Würzburg shared the medicine prize with the American Karl Deisseroth. Hegemann and Nagel had discovered a protein in an alga that reacts to light. It helps researchers to switch nerve cells on.
+
+## When "German" is not a simple word
+Maria Goeppert Mayer was born in 1906 in Kattowitz, which was then German and is now Katowice in Poland. She studied in Göttingen, moved to the USA in 1930 and became an American citizen. She received her prize as an American, for a model of the atomic nucleus.
+
+Nelly Sachs was born in Berlin into a Jewish family. In May 1940 she escaped from the Nazis to Sweden with her mother. She lived in Stockholm until her death and wrote her poems in German. [Albert Einstein](tag:03-14) also left Germany for good. A list of "German laureates" therefore depends on what you count: birthplace, passport, language or laboratory.
+
+## How to say it in German
+- {Sie erhielt 1995 den Nobelpreis für Medizin.}
+- {Er wurde mit dem Nobelpreis ausgezeichnet.}
+- {Röntgen hat die Strahlen nicht erfunden, sondern entdeckt.}
+
+{Erhalten} is more formal than {bekommen} and common in the news. The field follows {für}: {für Physik, für Literatur}. The difference between {erfinden} and {entdecken} is explained in [German inventions](tag:02-07).
+
+> For a man you say {der Preisträger}, for a woman {die Preisträgerin}.
+
+quiz: Complete the sentence: {Thomas Mann ___ 1929 den Nobelpreis für Literatur.}
+- [ ] {verlieh}
+- [x] {erhielt}
+- [ ] {wurde}
+! {Erhielt} is the simple past of {erhalten}, to receive. {Verlieh} would mean that he gave the prize to somebody, and {wurde} needs a participle: {wurde ausgezeichnet}.
+=== de
+titel: Nobelpreise: von Röntgen bis Nüsslein-Volhard
+seo: Deutsche Nobelpreisträger: Namen und Entdeckungen
+meta: Wer bekam 1901 den ersten Nobelpreis für Physik, und warum ist das Wort „deutsch“ manchmal kompliziert? Sechs Namen und nützliche Sätze.
+alt: Ein Redner steht auf einer Bühne an einem Pult vor Publikum, einige haben Laptops, über ihm leuchtet ein Netz aus Punkten
+---
+Beim Arzt wird ein Arm geröntgt. Das Verb kommt von einem Namen: Wilhelm Conrad Röntgen entdeckte 1895 in Würzburg unbekannte Strahlen. 1901 erhielt er den ersten Nobelpreis für Physik.
+
+## Sechs Namen
+
+| Jahr | Name | Preis |
+| 1901 | Wilhelm Conrad Röntgen | Physik |
+| 1905 | Robert Koch | Medizin |
+| 1929 | Thomas Mann | Literatur |
+| 1963 | Maria Goeppert Mayer | Physik |
+| 1966 | Nelly Sachs | Literatur |
+| 1995 | Christiane Nüsslein-Volhard | Medizin |
+
+Das ist nur eine kleine Auswahl. Die Preise werden jedes Jahr am 10. Dezember verliehen, der Friedenspreis in Oslo, die anderen in Stockholm.
+
+## Forschung mit Fliegen und Algen
+Christiane Nüsslein-Volhard untersuchte Fruchtfliegen. Zusammen mit Eric Wieschaus fand sie Gene, die aus einem Ei ein Tier entstehen lassen. Den Preis teilten sie sich mit Edward B. Lewis.
+
+2026 ging der Preis für Medizin auch an Peter Hegemann aus Berlin und Georg Nagel aus Würzburg. Sie entdeckten in einer Alge ein Protein, das auf Licht reagiert. Der dritte Preisträger war Karl Deisseroth aus den USA.
+
+## Was heißt hier „deutsch“?
+Maria Goeppert Mayer wurde 1906 in Kattowitz geboren. Die Stadt gehörte damals zu Deutschland und liegt heute in Polen. 1930 zog sie in die USA und wurde später Amerikanerin.
+
+Nelly Sachs kam aus einer jüdischen Familie in Berlin. Im Mai 1940 floh sie mit ihrer Mutter vor den Nationalsozialisten nach Schweden. Ihre Gedichte schrieb sie weiter auf Deutsch. Auch [Albert Einstein](tag:03-14) verließ Deutschland für immer.
+
+## So sagt man es
+- Sie erhielt 1995 den Nobelpreis für Medizin.
+- Er wurde mit dem Nobelpreis ausgezeichnet.
+
+> „Erhalten“ ist formeller als „bekommen“. Du liest es oft in Nachrichten.
+
+Den Unterschied zwischen „erfinden“ und „entdecken“ findest du im Text über [deutsche Erfindungen](tag:02-07).
+
+quiz: Ergänze: Thomas Mann ___ 1929 den Nobelpreis für Literatur.
+- [ ] verlieh
+- [x] erhielt
+- [ ] wurde
+! „Erhielt“ ist das Präteritum von „erhalten“. „Verlieh“ bedeutet: Er gab den Preis einer anderen Person. „Wurde“ braucht ein Partizip: wurde ausgezeichnet.
+=== ar
+titel: ألمان فازوا بجائزة نوبل: من رونتغن إلى نوسلاين-فولهارد
+seo: علماء وأدباء ألمان حصلوا على جائزة نوبل
+meta: من حصل على أول جائزة نوبل في الفيزياء؟ ستة أسماء من ألمانيا بين العلم والأدب، وقصص هجرة ولجوء، مع جمل ألمانية عن الجوائز والاكتشافات.
+alt: متحدث يقف على مسرح بجانب منصة أمام جمهور بعضه يستعمل حواسيب محمولة، وفوقه شبكة من النقاط المضيئة
+---
+حين يطلب الطبيب صورة أشعة لذراعك تقول الألمانية {Der Arm wird geröntgt}. الفعل مشتق من اسم عالم: لاحظ {Wilhelm Conrad Röntgen} الأشعة المجهولة في مدينة فورتسبورغ عام 1895، ورفض أن يسجل بها براءة اختراع، وفي 1901 نال أول جائزة نوبل في الفيزياء.
+
+## ستة أسماء
+
+| السنة | الاسم | المجال |
+| 1901 | {Wilhelm Conrad Röntgen} | الفيزياء |
+| 1905 | {Robert Koch} | الطب |
+| 1929 | {Thomas Mann} | الأدب |
+| 1963 | {Maria Goeppert Mayer} | الفيزياء |
+| 1966 | {Nelly Sachs} | الأدب |
+| 1995 | {Christiane Nüsslein-Volhard} | الطب |
+
+هذه مختارات قليلة. وتُسلَّم الجوائز كل عام في 10 ديسمبر، ذكرى وفاة ألفرد نوبل: جائزة السلام في أوسلو والبقية في ستوكهولم.
+
+## ذباب وطحالب
+درست كريستيانه نوسلاين-فولهارد ذباب الفاكهة مع إريك فيشاوس، وكشفا جينات تتحكم في تحوّل البيضة إلى كائن كامل، وتقاسما الجائزة مع إدوارد لويس.
+
+وفي عام 2026 تقاسم جائزة الطب بيتر هيغمان من برلين وغيورغ ناغل من فورتسبورغ مع الأمريكي كارل دايسروث. فقد اكتشف الألمانيان في أحد الطحالب بروتينًا يستجيب للضوء، وهو يساعد الباحثين اليوم على تشغيل خلايا عصبية بالضوء.
+
+## من هو «الألماني» هنا؟
+وُلدت ماريا غوبرت ماير عام 1906 في {Kattowitz}، وكانت يومها ألمانية وهي اليوم في بولندا. درست في غوتنغن، وانتقلت إلى الولايات المتحدة عام 1930 وصارت أمريكية، ونالت الجائزة وهي تحمل هذه الجنسية.
+
+أما نيلي زاكس فوُلدت في برلين لعائلة يهودية، وهربت مع أمها من النازيين إلى السويد في مايو 1940، وظلت تكتب شعرها بالألمانية حتى بعد أن صارت السويد وطنها. و[ألبرت أينشتاين](tag:03-14) أيضًا غادر ألمانيا بلا عودة. فالجواب يتوقف على ما تعدّه: مكان الميلاد أم جواز السفر أم اللغة.
+
+## كيف تقولها بالألمانية؟
+- {Sie erhielt 1995 den Nobelpreis für Medizin.} حصلت عام 1995 على جائزة نوبل في الطب.
+- {Er wurde mit dem Nobelpreis ausgezeichnet.} كُرّم بجائزة نوبل.
+
+لاحظ حرف الجر: نقول بالعربية «في الطب» وبالألمانية {für Medizin}. والفعل {erhalten} أكثر رسمية من {bekommen}، وتقرؤه كثيرًا في الأخبار.
+
+> الفائز {der Preisträger} والفائزة {die Preisträgerin}.
+
+وللفرق بين الاختراع والاكتشاف اقرأ [اختراعات ألمانية](tag:02-07).
+
+quiz: أكمل الجملة: {Thomas Mann ___ 1929 den Nobelpreis für Literatur.}
+- [ ] {verlieh}
+- [x] {erhielt}
+- [ ] {wurde}
+! {erhielt} هو ماضي الفعل {erhalten} أي حصل على. أما {verlieh} فتعني أنه منح الجائزة لغيره، و{wurde} تحتاج إلى تصريف ثالث بعدها: {wurde ausgezeichnet}.

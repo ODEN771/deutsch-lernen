@@ -1,0 +1,227 @@
+links: b1, c1, reading, work
+=== en
+titel: German B2 course: argue, report, choose your register
+seo: German B2 course: grammar and topics online
+meta: German B2 explained through real sentence pairs: noun style, reported speech, passive alternatives, twelve lesson topics and a weekly routine.
+alt: Two people record a radio interview
+---
+B2 is less about new words for things and more about choice. You learn several ways to express one idea and pick the one that suits an e-mail, a debate or a report. Here is what that looks like in practice.
+
+## One idea, two styles
+
+Spoken German likes verbs. Official and academic German likes nouns. At B2 you should understand both and be able to switch.
+
+| Verbal style | Noun style |
+| {Weil die Mieten steigen, ziehen viele Familien aufs Land.} | {Wegen der steigenden Mieten ziehen viele Familien aufs Land.} |
+| {Bevor Sie das Gerät benutzen, lesen Sie bitte die Anleitung.} | {Vor der Benutzung des Geräts bitte die Anleitung lesen.} |
+| {Nachdem sie das Studium abgeschlossen hatte, ging sie ins Ausland.} | {Nach dem Abschluss des Studiums ging sie ins Ausland.} |
+
+The pattern is regular: {weil} becomes {wegen}, {bevor} becomes {vor}, {nachdem} becomes {nach}. The verb turns into a noun, and its object usually becomes a genitive.
+
+## Reporting what others say
+
+News texts mark quotations with the {Konjunktiv I}. The journalist reports a statement without confirming it.
+
+- Direct: {Die Ministerin sagt: „Die Zahlen sind noch vorläufig.“}
+- Reported: {Die Ministerin sagt, die Zahlen seien noch vorläufig.}
+
+If the {Konjunktiv I} looks the same as the present tense, writers normally switch to the {Konjunktiv II}: {Die Forscher sagen, sie hätten neue Daten.}
+
+quiz: {Der Sprecher sagt: „Ich habe keine Informationen.“} Which version is reported speech?
+- [ ] {Der Sprecher sagt, er habe keine Informationen gehabt.}
+- [x] {Der Sprecher sagt, er habe keine Informationen.}
+- [ ] {Der Sprecher sagt, ich habe keine Informationen.}
+! {Ich} becomes {er}, and {habe} is the {Konjunktiv I} of the present. The first option would report something in the past.
+
+## Regret, criticism and shorter passives
+
+With the {Konjunktiv II} of the past you talk about chances that are gone: {Wenn du angerufen hättest, wäre ich gekommen.} With a modal verb it expresses regret: {Ich hätte früher zum Arzt gehen sollen.} Note the two infinitives at the end.
+
+The passive with {können} has three elegant substitutes. All of these mean the same as {Das Problem kann gelöst werden}:
+
+- {Das Problem lässt sich lösen.}
+- {Das Problem ist zu lösen.}
+- {Das Problem ist lösbar.}
+
+quiz: Which sentence means the same as {Die Tür kann nicht geöffnet werden}?
+- [ ] {Die Tür lässt nicht öffnen.}
+- [x] {Die Tür lässt sich nicht öffnen.}
+- [ ] {Die Tür hat nicht zu öffnen.}
+! The substitute is {sich lassen} plus infinitive. Without {sich} the sentence is incomplete.
+
+## What the twelve lessons cover
+
+| Lesson | Title | Focus |
+| 1 | {Arbeitswelt im Wandel} | Working from home, noun style |
+| 2 | {Medien und Information} | News, reported speech |
+| 3 | {Gesundheit und Lebensstil} | Stress, {Konjunktiv II} of the past |
+| 4 | {Umwelt und Nachhaltigkeit} | Sustainability, passive substitutes |
+| 5 | {Wissenschaft und Technik} | Research, participle phrases |
+| 6 | {Wohnen und Stadtentwicklung} | Rents, city and country, contrasts |
+| 7 | {Bildung und lebenslanges Lernen} | Learning, expressing assumptions |
+| 8 | {Wirtschaft und Konsum} | Complaints, fixed prepositions |
+| 9 | {Migration und Zusammenleben} | Living together, connectors, negation |
+| 10 | {Bewerbung und Karriere} | Applications, register |
+| 11 | {Glück, Psychologie und Zufriedenheit} | Conditions, forming adjectives |
+| 12 | {Kunst, Literatur und Erzählen} | Literature, storytelling, appositions |
+
+## A week that works at B2
+
+1. Study half a lesson on two evenings.
+2. Read one news article and rewrite three sentences in the other style. Our page on [reading in German](page:reading) helps with long sentences.
+3. Listen to an interview and summarise it aloud in one minute.
+4. Write 120 words for or against something, then compare the structure with a model solution from the lesson.
+
+## What is included, and what is missing
+
+The B2 lessons are premium. Only the first ten lessons of the basic course are free. For B2 we offer lesson tests and level tests, but no simulations of official exams. For exam practice, use the model papers of the provider where you register. If you finish B2 comfortably, [C1](page:c1) goes further with professional and academic language.
+=== de
+titel: Deutsch B2: argumentieren und den richtigen Ton treffen
+seo: Deutsch B2 Kurs online: Grammatik und Themen
+meta: Nominalstil, indirekte Rede und Passiversatz auf B2: Satzpaare zum Vergleichen, zwölf Lektionsthemen, zwei Aufgaben und ein Wochenplan.
+alt: Zwei Personen nehmen ein Radiointerview auf
+---
+Auf B2 geht es vor allem um die Wahl. Du kennst mehrere Möglichkeiten, eine Idee auszudrücken, und entscheidest, welche zu einer E-Mail, einer Diskussion oder einem Bericht passt.
+
+## Eine Idee, zwei Stile
+
+| Verbalstil | Nominalstil |
+| Weil die Mieten steigen, ziehen viele Familien aufs Land. | Wegen der steigenden Mieten ziehen viele Familien aufs Land. |
+| Bevor Sie das Gerät benutzen, lesen Sie bitte die Anleitung. | Vor der Benutzung des Geräts bitte die Anleitung lesen. |
+| Nachdem sie das Studium abgeschlossen hatte, ging sie ins Ausland. | Nach dem Abschluss des Studiums ging sie ins Ausland. |
+
+Aus „weil“ wird „wegen“, aus „bevor“ wird „vor“, aus „nachdem“ wird „nach“. Das Verb wird zum Nomen, und das Objekt steht meistens im Genitiv.
+
+## Wiedergeben, was andere sagen
+
+In Nachrichten steht oft der Konjunktiv I. Die Redaktion zeigt damit: Das ist die Aussage einer anderen Person.
+
+- Direkt: Die Ministerin sagt: „Die Zahlen sind noch vorläufig.“
+- Indirekt: Die Ministerin sagt, die Zahlen seien noch vorläufig.
+
+Sieht der Konjunktiv I wie der Indikativ aus, nimmt man meist den Konjunktiv II: Die Forscher sagen, sie hätten neue Daten.
+
+quiz: Der Sprecher sagt: „Ich habe keine Informationen.“ Wie heißt der Satz in der indirekten Rede?
+- [ ] Der Sprecher sagt, er habe keine Informationen gehabt.
+- [x] Der Sprecher sagt, er habe keine Informationen.
+- [ ] Der Sprecher sagt, ich habe keine Informationen.
+! Aus „ich“ wird „er“, und „habe“ ist hier Konjunktiv I in der Gegenwart. Der erste Satz spricht über die Vergangenheit.
+
+## Bedauern und Passiversatz
+
+Mit dem Konjunktiv II der Vergangenheit sprichst du über verpasste Chancen: Wenn du angerufen hättest, wäre ich gekommen. Mit Modalverb stehen zwei Infinitive am Ende: Ich hätte früher zum Arzt gehen sollen.
+
+Für „Das Problem kann gelöst werden“ gibt es drei kürzere Formen:
+
+- Das Problem lässt sich lösen.
+- Das Problem ist zu lösen.
+- Das Problem ist lösbar.
+
+quiz: Welcher Satz bedeutet dasselbe wie „Die Tür kann nicht geöffnet werden“?
+- [ ] Die Tür lässt nicht öffnen.
+- [x] Die Tür lässt sich nicht öffnen.
+- [ ] Die Tür hat nicht zu öffnen.
+! Der Passiversatz heißt „sich lassen“ und Infinitiv. Ohne „sich“ ist der Satz nicht vollständig.
+
+## Die Themen der zwölf Lektionen
+
+| Lektion | Titel | Schwerpunkt |
+| 1 | Arbeitswelt im Wandel | Homeoffice, Nominalstil |
+| 2 | Medien und Information | Nachrichten, indirekte Rede |
+| 3 | Gesundheit und Lebensstil | Stress, Konjunktiv II der Vergangenheit |
+| 4 | Umwelt und Nachhaltigkeit | Nachhaltigkeit, Passiversatz |
+| 5 | Wissenschaft und Technik | Forschung, Partizipialattribute |
+| 6 | Wohnen und Stadtentwicklung | Mieten, Stadt und Land, Gegensätze |
+| 7 | Bildung und lebenslanges Lernen | Lernen, Vermutungen |
+| 8 | Wirtschaft und Konsum | Reklamation, feste Präpositionen |
+| 9 | Migration und Zusammenleben | Konnektoren, Negation |
+| 10 | Bewerbung und Karriere | Bewerbung, Register |
+| 11 | Glück, Psychologie und Zufriedenheit | Bedingungen, Adjektivbildung |
+| 12 | Kunst, Literatur und Erzählen | Erzählen, Appositionen |
+
+## Eine gute B2-Woche
+
+1. Bearbeite an zwei Abenden je eine halbe Lektion.
+2. Lies einen Nachrichtentext und formuliere drei Sätze um. Tipps dazu gibt es auf der Seite [Lesen](page:reading).
+3. Hör ein Interview und fasse es in einer Minute mündlich zusammen.
+4. Schreib 120 Wörter für oder gegen etwas und vergleiche den Aufbau mit einer Musterlösung.
+
+## Was dabei ist und was fehlt
+
+Die B2-Lektionen sind Premium. Es gibt Lektionstests und Niveautests, aber keine Simulationen offizieller B2-Prüfungen. Übe dafür mit den Modellsätzen deines Prüfungsanbieters. Danach führt [C1](page:c1) weiter in die Sprache von Beruf und Studium.
+=== ar
+titel: دورة ألماني B2: ناقش وانقل الكلام واختر أسلوبك
+seo: دورة ألماني B2 أونلاين: قواعد وموضوعات
+meta: مستوى B2 بأزواج من الجمل: الأسلوب الاسمي والكلام المنقول وبدائل المبني للمجهول، مع موضوعات الدروس وخطة دراسة أسبوعية وتمرينين.
+alt: شخصان يسجلان مقابلة إذاعية
+---
+في مستوى B2 تتعلم أن تختار. للفكرة الواحدة أكثر من صياغة، وعليك أن تعرف أيها يناسب رسالة أو نقاشًا أو تقريرًا. الأمثلة التالية توضح ذلك.
+
+## فكرة واحدة بأسلوبين
+
+تميل الألمانية المحكية إلى الأفعال، وتميل لغة الدوائر والجامعات إلى الأسماء. وللعربية ما يشبه ذلك: «لأن الأسعار ترتفع» و«بسبب ارتفاع الأسعار».
+
+| الأسلوب الفعلي | الأسلوب الاسمي |
+| {Weil die Mieten steigen, ziehen viele Familien aufs Land.} | {Wegen der steigenden Mieten ziehen viele Familien aufs Land.} |
+| {Bevor Sie das Gerät benutzen, lesen Sie bitte die Anleitung.} | {Vor der Benutzung des Geräts bitte die Anleitung lesen.} |
+| {Nachdem sie das Studium abgeschlossen hatte, ging sie ins Ausland.} | {Nach dem Abschluss des Studiums ging sie ins Ausland.} |
+
+القاعدة ثابتة: {weil} تصبح {wegen}، و{bevor} تصبح {vor}، و{nachdem} تصبح {nach}. ويتحول الفعل إلى اسم يشبه المصدر، ويأتي مفعوله غالبًا في حالة {Genitiv}، كالمضاف إليه في العربية.
+
+## نقل كلام الآخرين
+
+تستخدم الأخبار صيغة {Konjunktiv I} لنقل التصريحات. بها ينقل الصحفي الكلام من دون أن يؤكد صحته.
+
+- مباشر: {Die Ministerin sagt: „Die Zahlen sind noch vorläufig.“}
+- منقول: {Die Ministerin sagt, die Zahlen seien noch vorläufig.}
+
+وإذا تشابهت الصيغة مع المضارع العادي استُخدمت عادةً {Konjunktiv II}: {Die Forscher sagen, sie hätten neue Daten.}
+
+quiz: {Der Sprecher sagt: „Ich habe keine Informationen.“} ما الصيغة الصحيحة للكلام المنقول؟
+- [ ] {Der Sprecher sagt, er habe keine Informationen gehabt.}
+- [x] {Der Sprecher sagt, er habe keine Informationen.}
+- [ ] {Der Sprecher sagt, ich habe keine Informationen.}
+! تتحول {ich} إلى {er}، و{habe} هنا {Konjunktiv I} في الحاضر. أما الخيار الأول فينقل كلامًا عن الماضي.
+
+## الندم وبدائل المبني للمجهول
+
+للحديث عن فرصة فاتت نستخدم {Konjunktiv II} في الماضي: {Wenn du angerufen hättest, wäre ich gekommen.} وللتعبير عن الندم نضيف فعلًا مساعدًا: {Ich hätte früher zum Arzt gehen sollen.} لاحظ المصدرين في آخر الجملة.
+
+وللجملة {Das Problem kann gelöst werden} ثلاثة بدائل أقصر بالمعنى نفسه:
+
+- {Das Problem lässt sich lösen.}
+- {Das Problem ist zu lösen.}
+- {Das Problem ist lösbar.}
+
+quiz: أي جملة تعني {Die Tür kann nicht geöffnet werden}؟
+- [ ] {Die Tür lässt nicht öffnen.}
+- [x] {Die Tür lässt sich nicht öffnen.}
+- [ ] {Die Tür hat nicht zu öffnen.}
+! البديل هو {sich lassen} مع المصدر، ومن دون {sich} تبقى الجملة ناقصة.
+
+## موضوعات الدروس الاثني عشر
+
+| الدرس | العنوان | التركيز |
+| 1 | {Arbeitswelt im Wandel} | العمل من المنزل، الأسلوب الاسمي |
+| 2 | {Medien und Information} | الأخبار، الكلام المنقول |
+| 3 | {Gesundheit und Lebensstil} | الضغط النفسي، {Konjunktiv II} في الماضي |
+| 4 | {Umwelt und Nachhaltigkeit} | الاستدامة، بدائل المبني للمجهول |
+| 5 | {Wissenschaft und Technik} | البحث العلمي، التراكيب الوصفية |
+| 6 | {Wohnen und Stadtentwicklung} | الإيجارات، المدينة والريف، التضاد |
+| 7 | {Bildung und lebenslanges Lernen} | التعلم، التعبير عن التخمين |
+| 8 | {Wirtschaft und Konsum} | الشكاوى، حروف الجر الثابتة |
+| 9 | {Migration und Zusammenleben} | العيش المشترك، أدوات الربط، النفي |
+| 10 | {Bewerbung und Karriere} | طلب الوظيفة، مستوى الخطاب |
+| 11 | {Glück, Psychologie und Zufriedenheit} | السعادة، الشرط، اشتقاق الصفات |
+| 12 | {Kunst, Literatur und Erzählen} | الأدب، السرد، البدل |
+
+## أسبوع دراسي مفيد
+
+1. ادرس نصف درس في كل من مسائين.
+2. اقرأ خبرًا وأعد صياغة ثلاث جمل منه بالأسلوب الآخر. وفي صفحة [القراءة بالألمانية](page:reading) نصائح للجمل الطويلة.
+3. استمع إلى مقابلة ولخصها شفهيًا في دقيقة.
+4. اكتب 120 كلمة مع فكرة أو ضدها، ثم قارن بناء النص بحل نموذجي من الدرس.
+
+## ما المتاح وما غير المتاح؟
+
+دروس B2 ضمن الاشتراك المميز، ومعها اختبارات للدروس والمستوى. لكن لا توجد لدينا محاكاة لامتحانات B2 الرسمية، فتدرب عليها بالنماذج التي تنشرها جهة الامتحان. وبعد B2 تأخذك [دورة C1](page:c1) إلى لغة العمل والجامعة.

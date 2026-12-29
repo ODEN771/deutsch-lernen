@@ -1,0 +1,160 @@
+tag: 07-06
+stufe: A2
+slug_de: deutsch-lernen-mit-kindern
+links: a2, speaking, vocabulary
+siehe: 05-28, 05-13, 03-24
+vokabeln:
+- das Brettspiel, -e | board game | لعبة لوحية
+- der Würfel, - | dice | نرد
+- die Spielfigur, -en | playing piece | حجر اللعب
+- die Spielregel, -n | rule of the game | قاعدة اللعبة
+- das Bilderbuch, ¨-er | picture book | كتاب مصور
+- vorlesen, liest vor, hat vorgelesen | to read aloud | يقرأ بصوت عالٍ لغيره
+- schummeln, schummelt, hat geschummelt | to cheat (in a game) | يغش في اللعب
+- gewinnen, gewinnt, hat gewonnen | to win | يفوز
+=== en
+titel: Learning German together with your children
+seo: Learn German with your children: games and phrases
+meta: Ideas for parents who learn German with their children: phrases for board games, picture books, a small family routine and letting the child explain.
+alt: Hands of several people around a colourful board game with cards, dice and pieces
+---
+{Du bist dran!} It's your turn. If you play one board game with your child in German, you will say this sentence twenty times in half an hour. No textbook repeats a phrase so patiently, and nobody at the table notices that it is practice.
+
+## Start with a game
+Choose a game that everybody already knows. Then the rules are clear and you can think about the words.
+
+| You want to say | German |
+| Who starts? | {Wer fängt an?} |
+| It's my turn. | {Ich bin dran.} |
+| Roll again! | {Du darfst noch einmal würfeln!} |
+| Move forward three spaces. | {Geh drei Felder vor.} |
+| No cheating! | {Nicht schummeln!} |
+| You've won! | {Du hast gewonnen!} |
+
+Write the six sentences on a card and put it beside the board. After a few evenings you will not need it.
+
+## Let the child be the teacher
+Perhaps your child goes to a German school or {Kita} and knows words that you do not. Use that:
+
+- {Wie heißt das auf Deutsch?} What is that called in German?
+- {Wie spricht man das aus?} How do you pronounce that?
+- {Erklär mir das bitte noch einmal.} Please explain that to me again.
+
+Children often enjoy knowing something that adults don't. Let them correct one or two things, then carry on playing. And when they do not feel like it, drop it. A family evening should not turn into a lesson.
+
+## Picture books work for adults too
+A picture book has short sentences and a drawing for almost every word. Read a page aloud and ask simple questions: {Wo ist der Hund? Was macht das Mädchen? Welche Farbe hat das Auto?} If reading aloud feels strange, let the child describe the picture while you listen.
+
+Public libraries lend picture books, and many have games as well. Some also offer reading hours: {Gibt es hier eine Vorlesestunde für Kinder?}
+
+## One small fixed moment
+Pick a time that already exists, for example breakfast or the way to school, and give it a German question:
+
+- In the morning: {Was hast du heute vor?}
+- In the evening: {Was war heute schön?}
+
+> You do not have to give up your own language for this. Many families use two or more. Five German minutes at a fixed time are easier to keep up than a rule for the whole day.
+
+If your child is still small, our article on [Kindergarten in Germany](tag:05-28) explains the words you meet there. For older children, there are sentences for [talking to teachers](tag:05-13).
+
+quiz: You have rolled the dice and moved your piece. What do you say to the next player?
+- [ ] {Ich bin dran.}
+- [x] {Du bist dran.}
+- [ ] {Du hast gewonnen.}
+! {Dran sein} means to have one's turn. {Ich bin dran} would be your own turn, and {Du hast gewonnen} comes at the end of the game.
+=== de
+titel: Deutsch lernen mit Kindern: spielen, lesen, fragen
+seo: Deutsch lernen mit Kindern: Ideen für die Familie
+meta: Du lernst Deutsch, und deine Kinder auch? Sätze für Brettspiele, Fragen zu Bilderbüchern und eine kleine Routine für die ganze Familie.
+alt: Hände von mehreren Personen an einem bunten Brettspiel mit Karten, Würfeln und Figuren
+---
+„Du bist dran!“ Diesen Satz sagst du bei einem Brettspiel sehr oft. So lernst du ihn fast nebenbei. Und dein Kind lernt mit.
+
+## Sätze für das Spiel
+Nehmt ein Spiel, das ihr schon kennt. Dann sind die Regeln klar.
+
+- Wer fängt an?
+- Ich bin dran.
+- Du darfst noch einmal würfeln!
+- Geh drei Felder vor.
+- Nicht schummeln!
+- Du hast gewonnen!
+
+Schreib die Sätze auf eine Karte und leg sie neben das Spiel.
+
+## Dein Kind erklärt
+Vielleicht geht dein Kind in Deutschland in die Schule oder in die Kita. Dann kennt es Wörter, die du nicht kennst. Frag:
+
+- Wie heißt das auf Deutsch?
+- Wie spricht man das aus?
+- Erklär mir das bitte noch einmal.
+
+Viele Kinder erklären gern etwas. Hat dein Kind keine Lust? Dann macht etwas anderes. Es soll kein Unterricht werden.
+
+## Bilderbücher
+In einem Bilderbuch sind die Sätze kurz, und die Bilder helfen dir. Lies eine Seite vor und stell Fragen: Wo ist der Hund? Was macht das Mädchen? Welche Farbe hat das Auto?
+
+In der Bibliothek kannst du Bilderbücher und oft auch Spiele ausleihen. Frag dort: „Gibt es hier eine Vorlesestunde für Kinder?“
+
+## Ein fester Moment am Tag
+Wählt eine Zeit, zum Beispiel das Frühstück. Dann stellt ihr jeden Tag die gleiche Frage: Was hast du heute vor? Am Abend passt die Frage: Was war heute schön?
+
+> Eure eigene Sprache bleibt wichtig. Fünf Minuten Deutsch am Tag sind ein guter Anfang.
+
+Ist dein Kind noch klein? Dann lies den Text über [den Kindergarten](tag:05-28). Für ältere Kinder gibt es Sätze für [das Gespräch mit der Lehrkraft](tag:05-13).
+
+quiz: Du hast gewürfelt und deine Figur bewegt. Was sagst du jetzt zur nächsten Person?
+- [ ] Ich bin dran.
+- [x] Du bist dran.
+- [ ] Du hast gewonnen.
+! „Dran sein“ heißt: Jetzt darf diese Person spielen. „Du hast gewonnen“ sagt man erst am Ende.
+=== ar
+titel: تعلّم الألمانية مع أطفالك: لعب وقراءة وأسئلة
+seo: تعلم الألمانية مع الأطفال: ألعاب وجمل للعائلة
+meta: أفكار للآباء والأمهات: جمل ألمانية للألعاب اللوحية، وأسئلة عن الكتب المصورة، وعادة يومية صغيرة، وكيف تجعل طفلك هو المعلّم.
+alt: أيدي عدة أشخاص حول لعبة لوحية ملونة عليها بطاقات ونرد وأحجار لعب
+---
+يعود طفلك من المدرسة بكلمة ألمانية لا تعرفها. قد يحرجك ذلك، وقد يكون بداية جميلة. اجلسا إلى لعبة لوحية، وقولا في كل دور: {Du bist dran!} أي: جاء دورك! ستكررانها عشرين مرة من دون أن تشعرا بأنكما تدرسان.
+
+## جمل على طاولة اللعب
+اختر لعبة يعرفها الجميع، فتبقى القواعد واضحة ويتفرغ الذهن للكلمات.
+
+| ما تريد قوله | بالألمانية |
+| من يبدأ؟ | {Wer fängt an?} |
+| إنه دوري. | {Ich bin dran.} |
+| يحق لك رمي النرد مرة أخرى! | {Du darfst noch einmal würfeln!} |
+| تقدّم ثلاث خانات. | {Geh drei Felder vor.} |
+| ممنوع الغش! | {Nicht schummeln!} |
+| لقد فزت! | {Du hast gewonnen!} |
+
+اكتب هذه الجمل على بطاقة وضعها قرب اللعبة، وبعد بضع أمسيات ستستغني عنها.
+
+## دع طفلك يشرح لك
+إذا كان طفلك في مدرسة أو روضة ألمانية فهو يسمع كلمات لا تصل إليك. اسأله:
+
+- {Wie heißt das auf Deutsch?} ما اسم هذا بالألمانية؟
+- {Wie spricht man das aus?} كيف يُلفظ هذا؟
+- {Erklär mir das bitte noch einmal.} اشرح لي ذلك مرة أخرى من فضلك.
+
+يفرح كثير من الأطفال حين يعرفون شيئًا يجهله الكبار. وإذا لم تكن لطفلك رغبة في ذلك فلا تُلحّ، حتى لا يتحول وقت العائلة إلى درس.
+
+## الكتاب المصور لك أيضًا
+جمله قصيرة، ومع كل كلمة تقريبًا رسم يشرحها. اقرأ صفحة بصوت مسموع ثم اسأل: {Wo ist der Hund?} أين الكلب؟ {Was macht das Mädchen?} ماذا تفعل البنت؟ {Welche Farbe hat das Auto?} ما لون السيارة؟
+
+تعير المكتبات العامة الكتب المصورة، وفي كثير منها ألعاب أيضًا. واسأل هناك: {Gibt es hier eine Vorlesestunde für Kinder?} هل لديكم ساعة قراءة للأطفال؟
+
+## موعد صغير ثابت
+اربط الألمانية بوقت موجود أصلًا، كالفطور أو طريق المدرسة:
+
+- صباحًا: {Was hast du heute vor?} ماذا تنوي أن تفعل اليوم؟
+- مساءً: {Was war heute schön?} ما الشيء الجميل اليوم؟
+
+> لا يعني هذا أن تتركوا العربية في البيت. خمس دقائق بالألمانية في موعد ثابت أسهل في الالتزام من قاعدة تشمل اليوم كله.
+
+إن كان طفلك صغيرًا فاقرأ عن [الروضة في ألمانيا](tag:05-28)، وإن كان في المدرسة فستفيدك [جمل الحديث مع المعلمين](tag:05-13).
+
+quiz: رميت النرد وحرّكت حجرك. ماذا تقول للاعب التالي؟
+- [ ] {Ich bin dran.}
+- [x] {Du bist dran.}
+- [ ] {Du hast gewonnen.}
+! {Dran sein} تعني أن الدور وصل إلى هذا الشخص. أما {Du hast gewonnen} فتقال في نهاية اللعبة.

@@ -1,0 +1,178 @@
+tag: 08-03
+stufe: A2
+slug_de: partizip-2-bilden
+links: grammar, a2, exercises
+siehe: 02-21, 01-29, 07-15
+vokabeln:
+- heiraten, heiratet, hat geheiratet | to get married | يتزوج
+- feiern, feiert, hat gefeiert | to celebrate | يحتفل
+- gratulieren, gratuliert, hat gratuliert | to congratulate | يهنئ
+- einladen, lädt ein, hat eingeladen | to invite | يدعو
+- werfen, wirft, hat geworfen | to throw | يرمي
+- versprechen, verspricht, hat versprochen | to promise | يعد
+- die Hochzeit, -en | wedding | حفل زفاف
+=== en
+titel: How to build the German past participle
+seo: German past participle: how to build Partizip II
+meta: Gemacht, gegangen, besucht, telefoniert: build the German Partizip II with three questions, one wedding story and a short list worth learning by heart.
+alt: A newly married couple leaves a church while friends clap and petals fly through the air
+---
+{Sie haben geheiratet, wir haben gefeiert, und alle haben getanzt.} One wedding, three participles, one pattern: {ge} at the front, {t} at the end. Most German verbs work like this. For the rest you need three questions.
+
+This article is about the form of the participle. Which helper verb goes with it is explained in [haben or sein](tag:02-21).
+
+## Question 1: is the verb regular?
+Take the stem, put {ge-} in front and {-t} behind it:
+
+- {tanzen}: {getanzt}
+- {machen}: {gemacht}
+- {heiraten}: {geheiratet}
+
+{Heiraten} has one more {e}. If the stem ends in {-t} or {-d}, nobody could hear the ending without it: {gearbeitet, geredet}.
+
+Irregular verbs end in {-en}, and the vowel often changes: {werfen, geworfen}; {singen, gesungen}; {trinken, getrunken}. Some keep their vowel: {kommen, gekommen}; {sehen, gesehen}. You cannot calculate these forms. Learn them together with the infinitive.
+
+## Question 2: is there a prefix?
+A separable prefix stays in front, and {ge} moves into the middle:
+
+- {einladen}: {eingeladen}
+- {anrufen}: {angerufen}
+- {aufmachen}: {aufgemacht}
+
+An inseparable prefix ({be-, er-, ver-} and a few others) takes no {ge} at all:
+
+- {besuchen}: {besucht}
+- {versprechen}: {versprochen}
+
+## Question 3: does it end in -ieren?
+Then leave out {ge} and add only {-t}: {gratulieren, gratuliert}; {fotografieren, fotografiert}; {telefonieren, telefoniert}. This group is large and regular. A few verbs only look as if they belong to it, for example {frieren, gefroren} and {verlieren, verloren}.
+
+## The four patterns, and a story
+
+| Type | Regular | Irregular |
+| simple | {gefeiert} | {gesungen} |
+| separable | {aufgemacht} | {eingeladen} |
+| inseparable | {besucht} | {versprochen} |
+| {-ieren} | {gratuliert} | – |
+
+A few common verbs mix both groups: a new vowel, but {-t} at the end. Learn these four first: {bringen, gebracht}; {denken, gedacht}; {kennen, gekannt}; {wissen, gewusst}.
+
+Here are the patterns at work in a short story:
+
+{Mia und Jonas haben im August geheiratet. Sie haben sechzig Gäste eingeladen. Vor der Kirche haben die Freunde Blüten geworfen. Wir haben gratuliert, gegessen und viel fotografiert.}
+
+The participle always looks the same. It does not change with the person: {ich habe getanzt, wir haben getanzt}. In a main clause it stands at the end.
+
+> Write three forms on every new verb card: {werfen, wirft, hat geworfen}. One extra word now saves a lot of guessing later.
+
+If you want to look more closely at the two kinds of prefixes, read about [separable verbs](tag:01-29) and [inseparable prefixes](tag:07-15).
+
+quiz: Complete the sentence: {Auf der Hochzeit hat Omar sehr viel ___.}
+- [ ] {gefotografiert}
+- [x] {fotografiert}
+- [ ] {fotografieren}
+! Verbs like {fotografieren} and {telefonieren} take no {ge-}. They only add {-t}. {Fotografieren} is the infinitive and cannot follow {hat} here.
+=== de
+titel: Das Partizip II: So bildest du die Form
+seo: Partizip II bilden: einfache Regeln mit Beispielen
+meta: Gemacht, gesungen, eingeladen, besucht: Mit drei Fragen bildest du das Partizip II richtig. Mit Tabelle und einer kleinen Geschichte.
+alt: Ein Brautpaar kommt aus der Kirche, Freunde klatschen und Blüten fliegen durch die Luft
+---
+Mia und Jonas haben geheiratet. Wir haben gefeiert und getanzt. Diese Verben haben die gleiche Form: vorne ge-, am Ende -t. Für andere Verben brauchst du drei Fragen.
+
+## Frage 1: Ist das Verb regelmäßig?
+Regelmäßige Verben haben ge- und -t:
+
+- tanzen: getanzt
+- machen: gemacht
+- heiraten: geheiratet
+
+Endet der Stamm auf -t oder -d, kommt noch ein e dazu: gearbeitet, geredet.
+
+Unregelmäßige Verben haben am Ende -en. Oft ändert sich auch der Vokal: werfen, geworfen; singen, gesungen. Diese Formen musst du lernen.
+
+## Frage 2: Hat das Verb eine Vorsilbe?
+Bei trennbaren Verben steht ge in der Mitte: einladen, eingeladen; aufmachen, aufgemacht.
+
+Verben mit be-, er- oder ver- haben kein ge: besuchen, besucht; versprechen, versprochen.
+
+## Frage 3: Endet das Verb auf -ieren?
+Dann gibt es auch kein ge. Am Ende steht -t: gratulieren, gratuliert; telefonieren, telefoniert. Einige Verben gehören aber nicht zu dieser Gruppe, zum Beispiel „frieren“ (gefroren) und „verlieren“ (verloren).
+
+## Alle Formen in einer Tabelle
+
+| Typ | regelmäßig | unregelmäßig |
+| einfach | gefeiert | gesungen |
+| trennbar | aufgemacht | eingeladen |
+| untrennbar | besucht | versprochen |
+| auf -ieren | gratuliert | – |
+
+Vier wichtige Verben sind gemischt. Sie haben einen neuen Vokal und am Ende -t: bringen, gebracht; denken, gedacht; kennen, gekannt; wissen, gewusst.
+
+Und jetzt eine kleine Geschichte:
+
+Mia und Jonas haben im August geheiratet. Sie haben sechzig Gäste eingeladen. Vor der Kirche haben die Freunde Blüten geworfen. Wir haben gratuliert, gegessen und viel fotografiert.
+
+Das Partizip bleibt immer gleich: ich habe getanzt, wir haben getanzt.
+
+> Lerne ein neues Verb immer mit drei Formen: werfen, wirft, hat geworfen.
+
+Heißt es „hat“ oder „ist“? Das erklärt der Text [haben oder sein](tag:02-21). Mehr Beispiele mit Vorsilben findest du bei den [trennbaren Verben](tag:01-29).
+
+quiz: Ergänze: Auf der Hochzeit hat Omar sehr viel ___.
+- [ ] gefotografiert
+- [x] fotografiert
+- [ ] fotografieren
+! Verben wie fotografieren und telefonieren haben im Partizip kein ge-. Sie bekommen nur -t am Ende.
+=== ar
+titel: كيف تصوغ اسم المفعول Partizip II في الألمانية؟
+seo: صياغة Partizip II في الألمانية: قواعد سهلة وأمثلة
+meta: gemacht أم gegangen أم besucht؟ ثلاثة أسئلة تكفي لصياغة Partizip II الصحيح، مع جدول واضح وقصة قصيرة عن حفل زفاف وتمرين.
+alt: عروسان يخرجان من الكنيسة والأصدقاء يصفقون وبتلات الزهور تتطاير في الهواء
+---
+في العربية تصوغ من «كتب» كلمة «مكتوب» على وزن ثابت. وفي الألمانية وزن شائع أيضًا: {ge-} في البداية و{-t} في النهاية. {Sie haben geheiratet, wir haben gefeiert, und alle haben getanzt.} تزوجا واحتفلنا ورقص الجميع. وما خرج عن هذا الوزن تعرفه بثلاثة أسئلة.
+
+## السؤال الأول: هل الفعل منتظم؟
+خذ جذر الفعل وضع {ge-} قبله و{-t} بعده:
+
+- {tanzen}: {getanzt} رقص
+- {machen}: {gemacht} فعل
+- {heiraten}: {geheiratet} تزوج
+
+وإذا انتهى الجذر بحرف {-t} أو {-d} زدنا {e} ليسهل النطق: {gearbeitet, geredet}.
+
+أما الأفعال غير المنتظمة فتنتهي بـ{-en}، وكثيرًا ما يتغير فيها حرف العلة: {werfen, geworfen} و{singen, gesungen}. لا قاعدة تحسب بها هذه الصيغ، فاحفظها مع المصدر كما تحفظ جمع التكسير مع مفرده.
+
+## السؤال الثاني: هل في أوله سابقة؟
+السابقة المنفصلة تبقى في المقدمة وتدخل {ge} في الوسط: {einladen, eingeladen} دعا، {aufmachen, aufgemacht} فتح.
+
+والسابقة غير المنفصلة مثل {be-} و{er-} و{ver-} تلغي {ge} تمامًا: {besuchen, besucht} زار، {versprechen, versprochen} وعد.
+
+## السؤال الثالث: هل ينتهي بـ -ieren؟
+لا تضف {ge}، واكتفِ بـ{-t} في النهاية: {gratulieren, gratuliert} هنّأ، {telefonieren, telefoniert} تحدث بالهاتف. وهذه المجموعة كبيرة ومنتظمة. لكن انتبه إلى أفعال قليلة تشبهها في الكتابة ولا تنتمي إليها، مثل {frieren, gefroren} (يشعر بالبرد) و{verlieren, verloren} (يفقد).
+
+## الأنواع الأربعة في جدول
+
+| النوع | منتظم | غير منتظم |
+| بسيط | {gefeiert} | {gesungen} |
+| منفصل | {aufgemacht} | {eingeladen} |
+| غير منفصل | {besucht} | {versprochen} |
+| {-ieren} | {gratuliert} | – |
+
+وهناك أفعال تجمع بين الطريقتين: يتغير حرف العلة وتبقى النهاية {-t}. ابدأ بهذه الأربعة: {bringen, gebracht} و{denken, gedacht} و{kennen, gekannt} و{wissen, gewusst}.
+
+وهذه الأنواع في قصة قصيرة:
+
+{Mia und Jonas haben im August geheiratet. Sie haben sechzig Gäste eingeladen. Vor der Kirche haben die Freunde Blüten geworfen. Wir haben gratuliert, gegessen und viel fotografiert.}
+
+الخبر السار أن هذه الصيغة لا تتغير مع الضمير، لا مؤنث فيها ولا جمع: {ich habe getanzt, wir haben getanzt}. ومكانها آخر الجملة الرئيسية.
+
+> اكتب على بطاقة كل فعل جديد ثلاث صيغ: {werfen, wirft, hat geworfen}.
+
+أما اختيار الفعل المساعد فتجده في مقال [haben أو sein](tag:02-21)، وتفاصيل السوابق في مقالي [الأفعال المنفصلة](tag:01-29) و[السوابق غير المنفصلة](tag:07-15).
+
+quiz: أكمل الجملة: {Auf der Hochzeit hat Omar sehr viel ___.}
+- [ ] {gefotografiert}
+- [x] {fotografiert}
+- [ ] {fotografieren}
+! الأفعال مثل {fotografieren} و{telefonieren} لا تأخذ {ge-}، بل {-t} في النهاية فقط. وصيغة {fotografieren} هي المصدر ولا تصلح هنا بعد {hat}.

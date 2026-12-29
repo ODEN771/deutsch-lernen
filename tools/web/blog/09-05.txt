@@ -1,0 +1,144 @@
+tag: 09-05
+stufe: A2
+slug_de: weinfest-und-federweisser
+links: vocabulary, speaking, a2
+siehe: 07-07, 08-11, 01-24
+vokabeln:
+- das Weinfest, -e | wine festival | مهرجان النبيذ
+- die Traube, -n | grape | عنب
+- die Ernte, -n | harvest | حصاد، قطاف
+- der Zwiebelkuchen, - | onion tart | فطيرة البصل
+- der Traubensaft, ¨-e | grape juice | عصير العنب
+- der Speck (singular) | bacon | لحم خنزير مقدد
+- probieren, probiert, hat probiert | to taste, to try | يتذوّق
+- gären, gärt, hat gegoren | to ferment | يتخمّر
+=== en
+titel: Wine festivals and Federweißer: autumn in a glass
+seo: Federweißer and German wine festivals explained
+meta: What Federweißer is, why its bottle must stay upright and open, what happens at the Dürkheimer Wurstmarkt, and what to order without alcohol.
+alt: A man stands and raises his glass at a long dinner table while the others clap
+---
+A shopper puts a bottle flat into a bag, and ten minutes later the bag is wet. That is a classic way to meet {Federweißer}. This drink appears around the beginning of September, stays for a few weeks, and is still alive when you buy it.
+
+## A drink that is not finished
+{Federweißer} is grape juice on its way to becoming wine. Yeast turns the sugar into alcohol and gas. The drink is cloudy, sweet and sparkling, and the name comes from the tiny white yeast particles that look like feathers.
+
+It goes on fermenting in the bottle, so two rules matter:
+
+- **Never close the bottle tightly.** The gas must escape, or the bottle may burst.
+- **Keep it upright and cold,** and drink it within a few days.
+
+It tastes like juice, but it is not. When it is sold it already has about 4 percent alcohol, and this can rise to around 11. It is nothing for children, for drivers or for anyone who avoids alcohol.
+
+The name changes with the region: {Neuer Wein}, {Sauser} or {Rauscher}, for instance. The red version is called {Roter Rauscher} in some places.
+
+## What goes with it
+The partner on the plate is {Zwiebelkuchen}. {Kuchen} is misleading here, because this tart with onions is savoury. It often contains bacon, so ask: {Ist da Speck drin?}
+
+## The biggest one is named after sausage
+Many wine towns celebrate in late summer and autumn. The {Dürkheimer Wurstmarkt} in Bad Dürkheim in the Palatinate calls itself the largest wine festival in the world. It takes place on the second and third weekends in September.
+
+It grew out of a market for pilgrims, and a document from 1417 mentions it. The name {Wurstmarkt} came only in the 19th century, supposedly because visitors ate so much sausage. A local speciality are the {Schubkarchstände}, small stands with long tables and benches. {Schubkarch} is the Palatine word for a wheelbarrow.
+
+## At the stand, with or without wine
+You can enjoy the music, the food and the company without a drop of wine. Say it simply, you owe nobody a reason:
+
+- {Ich trinke keinen Alkohol. Was können Sie mir empfehlen?}
+- {Einen Traubensaft, bitte.}
+- {Ist da Alkohol drin?}
+
+Some stands also have {alkoholfreien Wein}. It can contain a small trace of alcohol, so choose juice or water if you want none at all.
+
+> Glasses often cost a deposit. Ask {Ist da Pfand drauf?} and bring the glass back. How the system works is explained in [Pfand](tag:01-24).
+
+Smaller and quieter are the farm taverns in [wine villages](tag:07-07), and other fairs are described in [Volksfeste beyond Oktoberfest](tag:08-11).
+
+quiz: {Wie transportiert man Federweißer richtig?}
+- [ ] {liegend und fest verschlossen}
+- [x] {stehend und nicht fest verschlossen}
+- [ ] {liegend und offen}
+! {Stehend} means upright. The drink keeps producing gas, so the bottle must not be closed tightly, and lying down it would leak.
+=== de
+titel: Weinfest und Federweißer: So schmeckt der Herbst
+seo: Was ist Federweißer? Weinfeste im Herbst erklärt
+meta: Federweißer ist noch kein fertiger Wein. Lies, warum die Flasche stehen muss, was der Dürkheimer Wurstmarkt ist und was du ohne Alkohol bestellst.
+alt: Ein Mann steht an einem langen Esstisch und hebt sein Glas, die anderen klatschen
+---
+Du kaufst eine Flasche, legst sie in die Tasche, und zehn Minuten später ist alles nass. Das kann mit Federweißer passieren. Es gibt ihn nur im Herbst, ungefähr ab Anfang September.
+
+## Was ist Federweißer?
+Federweißer ist nicht mehr Traubensaft und noch nicht Wein. Aus dem Zucker entstehen Alkohol und Gas. Das Getränk ist trüb, süß und sprudelt ein bisschen. Die kleinen weißen Teile in der Flasche sehen wie Federn aus. Daher kommt der Name.
+
+Zwei Regeln sind wichtig:
+
+- Mach die Flasche nie fest zu. Das Gas muss heraus, sonst kann sie platzen.
+- Stell die Flasche in den Kühlschrank. Sie darf nicht liegen. Federweißer hält nur wenige Tage.
+
+Federweißer schmeckt wie Saft, aber er hat ungefähr 4 bis 11 Prozent Alkohol. Er ist also nichts für Kinder und nichts für Autofahrer. In manchen Regionen heißt er Neuer Wein, Sauser oder Rauscher.
+
+## Was isst man dazu?
+Viele essen dazu Zwiebelkuchen. Er ist nicht süß. Oft ist Speck darin. Frag deshalb: „Ist da Speck drin?“
+
+## Der Dürkheimer Wurstmarkt
+Dieses Fest in Bad Dürkheim in der Pfalz nennt sich das größte Weinfest der Welt. Es findet am zweiten und dritten Wochenende im September statt. Früher war es ein Markt für Pilger. Ein Dokument von 1417 nennt ihn schon. Der Name „Wurstmarkt“ kam erst im 19. Jahrhundert, wahrscheinlich weil die Besucher dort so viel Wurst gegessen haben.
+
+## Feiern ohne Alkohol
+Du kannst mitfeiern und musst keinen Wein trinken. Du musst auch keinen Grund nennen. Sag einfach:
+
+- Ich trinke keinen Alkohol. Was können Sie mir empfehlen?
+- Einen Traubensaft, bitte.
+- Ist da Alkohol drin?
+
+Manche Stände haben auch alkoholfreien Wein. Darin kann noch ganz wenig Alkohol sein. Du möchtest gar keinen? Dann nimm Saft oder Wasser.
+
+> Für das Glas bezahlst du oft [Pfand](tag:01-24). Bring es zurück, dann bekommst du das Geld wieder.
+
+Kleiner und ruhiger ist es in den [Straußenwirtschaften](tag:07-07). Über andere Feste liest du im Text über [Volksfeste](tag:08-11).
+
+quiz: Wie transportiert man Federweißer richtig?
+- [ ] liegend und fest verschlossen
+- [x] stehend und nicht fest verschlossen
+- [ ] liegend und offen
+! Im Federweißer entsteht Gas. Es muss aus der Flasche heraus. Wenn die Flasche liegt, läuft sie aus.
+=== ar
+titel: مهرجانات النبيذ وFederweißer: خريف الألمان في كأس
+seo: ما هو Federweißer؟ مهرجانات النبيذ في ألمانيا
+meta: يشبه Federweißer العصير لكنه يحتوي على الكحول. تعرّف إليه وإلى مهرجان Dürkheimer Wurstmarkt، وكيف تطلب مشروبًا بلا كحول بجمل ألمانية بسيطة.
+alt: رجل واقف يرفع كأسه عند مائدة طعام طويلة والآخرون يصفقون
+---
+في سبتمبر تظهر في المتاجر الألمانية زجاجات فيها شراب عكر حلو اسمه {Federweißer}. قد تظنه عصير عنب، لكنه ليس كذلك: فيه كحول. من المفيد إذن أن تعرف الاسم، سواء كنت تريد أن تجربه أم أن تتجنبه.
+
+## بين العصير والنبيذ
+{Federweißer} عصير عنب بدأ يتخمر ولم يصبح نبيذًا بعد. تحوّل الخميرة السكر إلى كحول وغاز، فيصير الشراب عكرًا وفوّارًا. وجاء اسمه من {die Feder} أي الريشة، لأن جزيئات الخميرة البيضاء فيه تشبه الريش.
+
+ويستمر التخمر داخل الزجاجة، ولهذا قاعدتان:
+
+- لا تُغلق الزجاجة بإحكام أبدًا، فالغاز يجب أن يخرج وإلا فقد تنفجر.
+- تُحفظ واقفة وفي الثلاجة، ولا تبقى صالحة إلا أيامًا قليلة.
+
+تبلغ نسبة الكحول فيه نحو 4 في المئة عند بدء البيع، وقد ترتفع إلى نحو 11. فهو لا يناسب الأطفال ولا السائقين ولا من لا يشرب الكحول. ويختلف اسمه بحسب المنطقة، فقد تقرأ {Neuer Wein} أو {Sauser} أو {Rauscher}.
+
+## فطيرة ليست حلوة
+يُقدَّم معه عادةً {Zwiebelkuchen}. تعني {Kuchen} كعكة، لكن هذه فطيرة بصل مالحة، وكثيرًا ما يكون فيها لحم خنزير مقدد. اسأل قبل أن تطلب: {Ist da Speck drin?} أي: هل فيها {Speck}؟
+
+## سوق النقانق الذي صار مهرجانًا
+يصف {Dürkheimer Wurstmarkt} نفسه بأنه أكبر مهرجان نبيذ في العالم. يقام في مدينة باد دوركهايم في إقليم بفالتس، في عطلتي نهاية الأسبوع الثانية والثالثة من سبتمبر. وأصله سوق للحجاج ورد ذكره في وثيقة من عام 1417. أما اسم «سوق النقانق» فلم يظهر إلا في القرن التاسع عشر، ويقال إن السبب كثرة ما أكله الزوار منها.
+
+## كيف تشارك من دون كحول؟
+يذهب كثيرون إلى هذه المهرجانات من أجل الموسيقى والطعام والأصدقاء. ولست مضطرًا إلى تبرير اختيارك، فجملة قصيرة تكفي:
+
+- {Ich trinke keinen Alkohol. Was können Sie mir empfehlen?} لا أشرب الكحول. بماذا تنصحني؟
+- {Einen Traubensaft, bitte.} عصير عنب من فضلك.
+- {Ist da Alkohol drin?} هل فيه كحول؟
+
+انتبه إلى عبارة {alkoholfreier Wein}: قد يبقى في هذا النبيذ أثر ضئيل من الكحول. فإن كنت لا تريد أي كحول فاختر العصير أو الماء.
+
+> كثيرًا ما تدفع تأمينًا على الكأس وتسترده حين تعيدها. اقرأ عنه في مقال [نظام Pfand](tag:01-24).
+
+ولمن يفضّل الأماكن الهادئة مقال عن [قرى النبيذ](tag:07-07)، ولمن يحب الاحتفالات الكبيرة مقال عن [المهرجانات الشعبية](tag:08-11).
+
+quiz: {Wie transportiert man Federweißer richtig?} كيف تُنقل الزجاجة نقلًا صحيحًا؟
+- [ ] {liegend und fest verschlossen}
+- [x] {stehend und nicht fest verschlossen}
+- [ ] {liegend und offen}
+! {stehend} تعني واقفة. يتكوّن الغاز باستمرار فلا يجوز إغلاق الزجاجة بإحكام، وإذا وُضعت على جانبها سال الشراب منها.

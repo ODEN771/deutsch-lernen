@@ -15,6 +15,16 @@ Upload the contents of this folder to any static host (Netlify, Vercel, Cloudfla
 No build command, publish directory = this folder. Routing uses `#/…`, so no rewrite rules are needed.
 The service worker (offline mode, installable app) needs HTTPS, which these hosts provide.
 
+## Public pages and blog (since v64)
+Everything search engines see is plain HTML, built from text files:
+
+- `node tools/web/bauen.mjs` builds `/`, `/en/`, `/ar/`, `/de/…`, the blog, `404.html`, `robots.txt` and the sitemaps. Commit the result. `index.html` is generated too: change `tools/web/app-huelle.html` instead.
+- `python3 tools/web/pruefen.py` checks the texts, `python3 tools/web/bericht.py` checks the built pages (titles, links, hreflang, alt texts, structured data).
+- **Add an article:** create `tools/web/blog/MM-DD.txt` (topics for all 366 days are in `plan.txt`, the format is in `REDAKTION.md`), add a picture line to `bilder.txt`, run the three commands. Calendar, search, categories, related articles and sitemap update by themselves. An article for 02-29 works like any other.
+- **Settings:** `tools/web/einstellungen.json` holds the contact e-mail, the Search Console code and the GA4 ID. Empty means off.
+- `stand.json` remembers when each page last changed (used for `lastmod`). Keep it in the repository.
+- `js/oeffentlich.js` and `css/oeffentlich.css` belong to the public pages; the learning platform only loads when someone is signed in or opens a `#/…` address.
+
 ## Languages (Arabic · English · German)
 
 Learners choose the interface language on first visit (and later via the language button in the header or in "My profile"):
@@ -58,13 +68,14 @@ When you deliver your own text for a generated item, replace it in the lesson fi
   grammar progression and core vocabulary of the course material, but do not copy its texts
   (the books are copyrighted and may not be republished online).
 - "Fast richtig" answers count as half a point; open writing/speaking tasks are self-assessed.
-- Audio uses the browser's German voice unless a lesson provides `audioUrl`.
+- Audio: recordings in `content/audio/` first, then the in-browser voice model, then the browser's German voice.
 
 ## Open points
 
 - A1 (lessons 1–8), A2 (lessons 1–10), B1 (lessons 1–12), B2 (lessons 1–12) and C1 (lessons 1–12) are complete. B2 and C1 are entirely generated (no source material) and have not been reviewed by a native speaker.
 - Design: six themes (Smaragd, Marine, Bordeaux, Sand, Nacht, Mitternacht) in `js/themes.js` + the "Designs (Themes)" block in `css/app.css`; switch via the palette button in the header or in the profile. Avatars are original SVG portraits in `js/avatars.js`; all icons are own line icons in `js/icons.js`. The five pictures in `bilder/` (front page and sign-in) were generated with Higgsfield.
-- No real audio recordings yet (computer voice only).
+- Audio (v63): A1 and A2 use new ElevenLabs recordings (model `eleven_v4`, voices in `tools/stimmen-elevenlabs.json`); recordings from before v63 are unchanged, and the other new recordings (mainly B1–C1) come from Supertonic 3, generated offline without running cost. Which voice and speed each kind of content gets is defined in `js/sprechplan.js` (`STUDIO_NIVEAUS`, `TEMPO_NIVEAU`, `ERZAEHLER`, `FIGUREN`, `TEMPO_MIN`). A voice id such as `M5e` is the ElevenLabs version of `M5`; if a clip is missing, `js/neuro.js` falls back to `M5`. The player is `js/hoerleiste.js`.
+- New recordings after a text change: `node tools/audio-studio.mjs ../inhalt-klar ../audio-klar --raten 1 --nur a1,a2,b1,b2,c1 --ohne vorhanden.json` creates only what is missing (`--ohne` = JSON list of keys that are already published); then `SITE_SECRET=… python3 tools/tresor.py ergaenzen ../audio-klar` adds them without touching existing recordings. Never put `audio-klar` or `inhalt-klar` into the published folder.
 - Progress is stored per device; accounts/sync would need a backend adapter.
 
 ## Front page and accounts

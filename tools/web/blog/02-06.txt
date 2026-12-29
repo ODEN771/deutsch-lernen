@@ -1,0 +1,162 @@
+tag: 02-06
+stufe: A1
+slug_de: beim-baecker-auf-deutsch-bestellen
+links: speaking, a1, beginners
+siehe: 02-05, 01-08, 03-05
+vokabeln:
+- die Bäckerei, -en | bakery | مخبز
+- das Brötchen, - | bread roll | خبز صغير مدوّر
+- das Stück, -e | piece | قطعة
+- die Tüte, -n | (paper) bag | كيس
+- das Kleingeld (singular) | small change | نقود صغيرة، فكّة
+- geschnitten | sliced | مقطّع شرائح
+- zusammen | together, altogether | معًا، المجموع
+=== en
+titel: At the bakery: ordering rolls like a local
+seo: How to order at a German bakery: phrases and dialogue
+meta: Order rolls, bread and cake in German with ease: a short bakery dialogue, the questions you will hear and the right words for half a loaf.
+alt: Two customers talk to a baker at the counter
+---
+{Zwei Brötchen, bitte.} That is a complete and polite order. At a busy counter on a Saturday morning, short is good.
+
+## A dialogue at the counter
+- **{Verkäufer:}** {Guten Morgen! Was darf es sein?}
+- **{Kundin:}** {Guten Morgen! Ich hätte gern vier Brötchen und ein halbes Roggenbrot.}
+- **{Verkäufer:}** {Geschnitten?}
+- **{Kundin:}** {Ja, bitte.}
+- **{Verkäufer:}** {Darf es sonst noch etwas sein?}
+- **{Kundin:}** {Ein Stück Apfelkuchen, bitte. Das ist alles.}
+- **{Verkäufer:}** {Zusammen neun Euro sechzig, bitte.}
+- **{Kundin:}** {Kann ich mit Karte zahlen?}
+- **{Verkäufer:}** {Ja, natürlich.}
+
+## Three questions you will hear
+1. {Was darf es sein?} What would you like? You may also hear {Bitte schön?} or {Wer ist der Nächste?} (Who is next?)
+2. {Geschnitten oder am Stück?} Sliced or whole? This is about bread. {Am Stück} means in one piece.
+3. {Für hier oder zum Mitnehmen?} To eat here or to take away?
+
+## Order without grammar trouble
+{Ich hätte gern …} is friendly and works in every shop. {Ich nehme …} is just as common. Both take the accusative, but at the bakery this is easy, because only the masculine article changes:
+
+- {eine Brezel}
+- {ein Brot, ein halbes Brot}
+- {ein Stück Kuchen} (no word for "of")
+- {einen Kaffee} (masculine, so {ein} becomes {einen})
+
+{Brötchen} has the same form in the plural: {ein Brötchen, zehn Brötchen}. For the plural of {Brezel}, add an -n: {drei Brezeln}.
+
+You do not know the name? Point and say {Ich nehme das da} or {Zwei davon, bitte}. This is completely normal.
+
+> Some small bakeries prefer cash or take cards only above a certain amount. Ask {Nehmen Sie Karten?} before you order.
+
+## One roll, many names
+{Brötchen} is understood across Germany, but the sign may say {Semmel}, {Schrippe} or {Weckle}, depending on the region. We say more about these names in [what Germans eat for breakfast](tag:03-05).
+
+The jam-filled doughnut is even trickier. In many places it is a {Berliner}, in Bavaria and Austria a {Krapfen}, and in Berlin and much of the east a {Pfannkuchen}. Elsewhere, {Pfannkuchen} usually means a pancake from the frying pan.
+
+Now play the dialogue again with your own order. If the price comes too quickly, practise [numbers and prices](tag:01-08), and for the words on the bread labels, read about [German bread](tag:02-05).
+
+quiz: Which order is correct? {Ich hätte gern …}
+- [ ] {einen halben Brot.}
+- [x] {ein halbes Brot.}
+- [ ] {eine halbe Brot.}
+! It is {das Brot}. The neuter article does not change in the accusative: {ein halbes Brot}.
+=== de
+titel: Beim Bäcker: Brötchen und Brot bestellen
+seo: Beim Bäcker auf Deutsch bestellen: Sätze und Dialog
+meta: So bestellst du Brötchen, Brot und Kuchen auf Deutsch. Mit einem kurzen Dialog, typischen Fragen und einfachen Sätzen für die Bäckerei.
+alt: Zwei Kunden sprechen an der Theke mit einem Bäcker
+---
+„Zwei Brötchen, bitte.“ Dieser Satz ist kurz, höflich und richtig. So kannst du in jeder Bäckerei bestellen.
+
+## Ein Dialog
+- **Verkäufer:** Guten Morgen! Was darf es sein?
+- **Kundin:** Guten Morgen! Ich hätte gern vier Brötchen und ein halbes Roggenbrot.
+- **Verkäufer:** Geschnitten?
+- **Kundin:** Ja, bitte.
+- **Verkäufer:** Darf es sonst noch etwas sein?
+- **Kundin:** Ein Stück Apfelkuchen, bitte. Das ist alles.
+- **Verkäufer:** Zusammen neun Euro sechzig, bitte.
+- **Kundin:** Kann ich mit Karte zahlen?
+- **Verkäufer:** Ja, natürlich.
+
+## Diese Fragen hörst du oft
+1. Was darf es sein? Das heißt: Was möchten Sie?
+2. Geschnitten oder am Stück? Möchten Sie Scheiben oder das ganze Brot?
+3. Für hier oder zum Mitnehmen? Essen Sie in der Bäckerei oder nicht?
+
+## So bestellst du
+Sag: Ich hätte gern … oder: Ich nehme …
+
+- eine Brezel, drei Brezeln
+- ein Brötchen, zehn Brötchen
+- ein Brot, ein halbes Brot
+- ein Stück Kuchen
+- einen Kaffee
+
+Kennst du das Wort nicht? Dann zeig mit dem Finger und sag: Ich nehme das da. Oder: Zwei davon, bitte.
+
+> Nicht jede kleine Bäckerei nimmt Karten. Frag am Anfang: Nehmen Sie Karten?
+
+## Andere Namen
+Brötchen haben viele Namen. In Bayern heißen sie Semmeln, in Berlin sagen manche Leute Schrippen. Mehr über das Essen am Morgen liest du beim [Frühstück](tag:03-05).
+
+Auch das süße Gebäck mit Marmelade hat verschiedene Namen: Es heißt oft Berliner, in Bayern Krapfen, in Berlin und in vielen Orten in Ostdeutschland Pfannkuchen.
+
+Sind die Preise schwer? Dann übe [Zahlen und Preise](tag:01-08).
+
+quiz: Welche Bestellung ist richtig? Ich hätte gern …
+- [ ] einen halben Brot.
+- [x] ein halbes Brot.
+- [ ] eine halbe Brot.
+! Es heißt: das Brot. Deshalb sagt man: ein halbes Brot.
+=== ar
+titel: في المخبز الألماني: كيف تطلب الخبز والكعك؟
+seo: كيف تطلب في المخبز بالألمانية: حوار وجمل جاهزة
+meta: اطلب الخبز والكعك بالألمانية بثقة: حوار قصير في المخبز، والأسئلة التي ستسمعها من البائع، وكيف تطلب نصف رغيف أو قطعة كعك بلا أخطاء.
+alt: زبونان يتحدثان مع خبّاز أمام منضدة البيع
+---
+قل {Zwei Brötchen, bitte} وستحصل على طلبك. الجملة قصيرة ومهذبة، فكلمة {bitte} تقوم هنا مقام «من فضلك» و«لو سمحت» معًا.
+
+## حوار أمام البائع
+- **{Verkäufer:}** {Guten Morgen! Was darf es sein?}
+- **{Kundin:}** {Guten Morgen! Ich hätte gern vier Brötchen und ein halbes Roggenbrot.}
+- **{Verkäufer:}** {Geschnitten?}
+- **{Kundin:}** {Ja, bitte.}
+- **{Verkäufer:}** {Darf es sonst noch etwas sein?}
+- **{Kundin:}** {Ein Stück Apfelkuchen, bitte. Das ist alles.}
+- **{Verkäufer:}** {Zusammen neun Euro sechzig, bitte.}
+- **{Kundin:}** {Kann ich mit Karte zahlen?}
+- **{Verkäufer:}** {Ja, natürlich.}
+
+تطلب الزبونة أربع قطع من الخبز الصغير ونصف رغيف من خبز الجاودار مقطّعًا، ثم قطعة من كعكة التفاح، وتدفع بالبطاقة.
+
+## أسئلة ستسمعها
+1. {Was darf es sein?} ماذا تريد؟ حرفيًا: ماذا يمكن أن يكون؟
+2. {Geschnitten oder am Stück?} مقطّع أم رغيف كامل؟
+3. {Für hier oder zum Mitnehmen?} هنا أم لتأخذه معك؟
+
+## اطلب من دون أخطاء
+ابدأ بعبارة {Ich hätte gern …} أو {Ich nehme …}، ثم سمِّ ما تريد:
+
+- {ein Brötchen, zehn Brötchen}: لا تتغير الكلمة في الجمع.
+- {eine Brezel, drei Brezeln}: يضاف حرف {n} في الجمع.
+- {ein Stück Kuchen}: قطعة كعك. لا تحتاج إلى حرف جر، كما في الإضافة العربية.
+- {einen Kaffee}: الكلمة مذكرة، فتتغير الأداة من {ein} إلى {einen}.
+
+وانتبه إلى العدد: في العربية نقول «ثلاث بريتزلات» و«إحدى عشرة بريتزلة»، أما في الألمانية فيبقى الاسم في صيغة الجمع بعد كل عدد أكبر من واحد.
+
+إن لم تعرف اسم الشيء، فأشر إليه وقل {Ich nehme das da}، أو {Zwei davon, bitte} إذا أردت قطعتين.
+
+> بعض المخابز الصغيرة تفضّل الدفع نقدًا. اسأل قبل الطلب: {Nehmen Sie Karten?}
+
+## اسم واحد لا يكفي
+يفهم الناس كلمة {Brötchen} في كل ألمانيا، لكنك قد تقرأ {Semmel} في بافاريا أو {Schrippe} في برلين. وللكعكة المقلية المحشوة بالمربى أسماء كذلك: {Berliner} في مناطق كثيرة، و{Krapfen} في بافاريا والنمسا، و{Pfannkuchen} في برلين وأجزاء واسعة من شرق ألمانيا.
+
+أعد الحوار الآن بطلبك أنت. ولتلتقط السعر بسرعة تدرّب على [الأرقام والأسعار](tag:01-08)، ولمعرفة أنواع الأرغفة اقرأ عن [ثقافة الخبز الألماني](tag:02-05).
+
+quiz: أي طلب صحيح؟ {Ich hätte gern …}
+- [ ] {einen halben Brot.}
+- [x] {ein halbes Brot.}
+- [ ] {eine halbe Brot.}
+! الكلمة محايدة {das Brot}، وأداة المحايد لا تتغير في {Akkusativ}: {ein halbes Brot}.

@@ -1,0 +1,165 @@
+tag: 01-16
+stufe: B1
+slug_de: schulsystem-in-deutschland-erklaert
+links: b1, reading, vocabulary
+siehe: 01-22, 01-04, 01-26
+vokabeln:
+- die Grundschule, -n | primary school | المدرسة الابتدائية
+- die weiterführende Schule, -n | secondary school | المدرسة بعد الابتدائية
+- der Abschluss, ¨-e | leaving qualification | الشهادة المدرسية
+- das Zeugnis, -se | school report | كشف الدرجات
+- die Note, -n | grade | الدرجة، العلامة
+- die Schulpflicht | compulsory schooling | التعليم الإلزامي
+- der Elternabend, -e | parents' evening | اجتماع أولياء الأمور
+- wechseln | to change, to switch | ينتقل، يبدّل
+=== en
+titel: How the German school system works
+seo: The German school system explained: types, grades, Abitur
+meta: Grundschule, Gymnasium, Gesamtschule, Abitur: how school works in Germany, why every state is different and which words parents need to know.
+alt: A boy with a school bag stands before paths leading to different schools.
+---
+Germany does not have one school system. It has sixteen, because each federal state ({Bundesland}) makes its own school laws. The basic path is similar everywhere, and that is the part worth learning first.
+
+## Starting out: the Grundschule
+
+Most children start school at six. The first day, {die Einschulung}, is a family event, and the child carries a {Schultüte}, a large paper cone filled with sweets and small gifts.
+
+In most states the {Grundschule} covers years 1 to 4. In Berlin and Brandenburg it normally lasts six years.
+
+## The switch at ten or twelve
+
+After primary school, children move to a {weiterführende Schule}. The teachers usually give a recommendation. How binding it is depends on the state.
+
+| School | Where it usually leads |
+| {Hauptschule} | first leaving certificate after year 9, in some states year 10 |
+| {Realschule} | middle certificate after year 10 |
+| {Gymnasium} | {Abitur} after year 12 or 13 |
+| {Gesamtschule} | several certificates under one roof |
+
+Many states have merged {Hauptschule} and {Realschule} into one type with its own name: {Oberschule}, {Sekundarschule}, {Stadtteilschule}.
+
+A word trap: a {Gymnasium} is a school, not a place to lift weights. That would be {das Fitnessstudio}.
+
+## A decision, but not a final one
+
+Many people find ten too early for this choice. In practice there are ways to move up later. Someone with a middle certificate and good marks can often go on to an upper school. Others start [vocational training](tag:01-22) and earn further qualifications there.
+
+> The {Abitur} is called {Matura} in Austria and {Matura} or {Maturität} in Switzerland.
+
+## Grades run backwards
+
+German schools mark from 1 to 6, and **1 is the best**: {sehr gut}. A 4 ({ausreichend}) is just enough to pass, a 6 ({ungenügend}) is the worst. If a child comes home and shouts {Ich habe eine Eins!}, that is a reason to celebrate. In the final years of the {Gymnasium}, points from 0 to 15 are used, and there 15 is the top.
+
+## Words that arrive in the parents' inbox
+
+- {der Elternabend}: the evening meeting for parents
+- {die Klassenlehrerin}: the class teacher (female)
+- {das Zeugnis}: the report, usually given twice a year
+- {die Entschuldigung}: the note explaining an absence
+- {hitzefrei}: no more lessons today because it is too hot
+
+Full-time schooling is compulsory for nine or ten years, depending on the state. Teaching children at home instead of school is generally not allowed. For the rules where you live, check the website of your state's ministry of education. Texts like these are good practice for [level B1](page:b1).
+
+quiz: A pupil says: {Ich habe in Mathe eine Zwei bekommen.} What does this tell you?
+- [x] The result is good.
+- [ ] The result is very poor.
+- [ ] The pupil has two maths lessons.
+! In German schools 1 is the best grade. {Eine Zwei} means {gut}.
+=== de
+titel: So funktioniert das Schulsystem in Deutschland
+seo: Schulsystem in Deutschland einfach erklärt
+meta: Von der Grundschule bis zum Abitur: Welche Schulen gibt es, wann wechseln die Kinder und was bedeuten die Noten? Mit wichtigen Wörtern für Eltern.
+alt: Ein Junge mit Schultasche steht vor Wegen, die zu verschiedenen Schulen führen.
+---
+In Deutschland entscheidet jedes Bundesland selbst über seine Schulen. Deshalb gibt es viele Unterschiede. Der Weg ist aber überall ähnlich.
+
+## Der Anfang: die Grundschule
+
+Die meisten Kinder kommen mit sechs Jahren in die Schule. Am ersten Schultag, bei der Einschulung, bekommen sie eine Schultüte mit Süßigkeiten und kleinen Geschenken.
+
+Die Grundschule dauert in den meisten Bundesländern vier Jahre. In Berlin und Brandenburg sind es in der Regel sechs.
+
+## Welche Schule kommt danach?
+
+Nach der Grundschule wechseln die Kinder auf eine weiterführende Schule. Die Lehrkräfte geben meistens eine Empfehlung.
+
+| Schule | Abschluss |
+| Hauptschule | erster Abschluss, meist nach Klasse 9 |
+| Realschule | mittlerer Abschluss nach Klasse 10 |
+| Gymnasium | Abitur nach Klasse 12 oder 13 |
+| Gesamtschule | verschiedene Abschlüsse möglich |
+
+In vielen Bundesländern gibt es keine Hauptschule mehr. Dort heißen die Schulen zum Beispiel Oberschule oder Sekundarschule.
+
+Die Entscheidung ist nicht endgültig. Wer gute Noten hat, kann später oft auf eine andere Schule wechseln. Andere beginnen nach der Schule eine [Ausbildung](tag:01-22).
+
+## Noten: Die Eins ist super
+
+Die Noten gehen von 1 bis 6. Eine 1 ist sehr gut, eine 4 reicht noch, und eine 6 ist die schlechteste Note. In den letzten Jahren am Gymnasium gibt es Punkte von 0 bis 15. Dort sind 15 Punkte das beste Ergebnis.
+
+> Das Gymnasium ist eine Schule. Zum Sport geht man ins Fitnessstudio.
+
+## Post von der Schule
+
+- **der Elternabend:** Die Eltern treffen die Lehrkräfte am Abend.
+- **das Zeugnis:** Darin stehen die Noten, meistens zweimal im Jahr.
+- **die Entschuldigung:** Das Kind war krank, und die Eltern schreiben der Schule.
+- **hitzefrei:** Es ist zu heiß, und der Unterricht endet früher.
+
+Die Schulpflicht mit vollem Unterricht dauert je nach Bundesland neun oder zehn Jahre. Genaue Regeln findest du beim Bildungsministerium deines Bundeslandes. Texte auf diesem Niveau übst du im [Kurs B1](page:b1).
+
+quiz: Ein Schüler sagt: „Ich habe in Mathe eine Zwei bekommen.“ Was bedeutet das?
+- [x] Das Ergebnis ist gut.
+- [ ] Das Ergebnis ist sehr schlecht.
+- [ ] Der Schüler hat zwei Stunden Mathe.
+! In deutschen Schulen ist die 1 die beste Note. Eine Zwei bedeutet „gut“.
+=== ar
+titel: النظام المدرسي في ألمانيا: دليل مبسّط للأهل
+seo: نظام التعليم في ألمانيا: المدارس والدرجات والأبيتور
+meta: ما الفرق بين Gymnasium وRealschule وGesamtschule؟ متى ينتقل الطفل بعد الابتدائية؟ ولماذا الدرجة 1 هي الأفضل؟ شرح مبسّط مع أهم الكلمات للأهل.
+alt: فتى يحمل حقيبة مدرسية يقف أمام طرق تؤدي إلى مدارس مختلفة.
+---
+إذا أخبرك ابنك أنه حصل على 1 في الرياضيات فهنّئه، فهي أعلى درجة. هذا واحد من فروق كثيرة قد تفاجئ الأهل الجدد. والفرق الأهم أن لكل ولاية {Bundesland} قوانينها المدرسية، فما ينطبق في برلين قد لا ينطبق في بافاريا.
+
+## المرحلة الابتدائية {Grundschule}
+
+يبدأ معظم الأطفال المدرسة في سن السادسة. ويحمل الطفل في يومه الأول {Schultüte}، وهي قمع ورقي كبير فيه حلوى وهدايا صغيرة. تستمر الابتدائية أربع سنوات في معظم الولايات، وست سنوات عادةً في برلين وبراندنبورغ.
+
+## إلى أين بعد الابتدائية؟
+
+ينتقل الطفل إلى مدرسة تسمّى {weiterführende Schule}، ويقدّم المعلمون في العادة توصية تختلف قوتها من ولاية إلى أخرى.
+
+| المدرسة | الشهادة المعتادة |
+| {Hauptschule} | الشهادة الأولى، غالباً بعد الصف 9 |
+| {Realschule} | الشهادة المتوسطة بعد الصف 10 |
+| {Gymnasium} | {Abitur} بعد الصف 12 أو 13 |
+| {Gesamtschule} | عدة شهادات في مدرسة واحدة |
+
+دمجت ولايات كثيرة {Hauptschule} و{Realschule} في نوع واحد بأسماء مثل {Oberschule} أو {Sekundarschule}. وشهادة {Abitur} هي التي تفتح باب الجامعة، وتشبه في دورها البكالوريا أو الثانوية العامة.
+
+وانتبه: {Gymnasium} مدرسة وليست صالة رياضة. صالة الرياضة اسمها {das Fitnessstudio}.
+
+## هل القرار نهائي؟
+
+لا. يستطيع الطالب صاحب الدرجات الجيدة أن ينتقل لاحقاً في كثير من الحالات إلى مدرسة أعلى. ويختار آخرون [التدريب المهني](tag:01-22) ثم يحصلون على مؤهلات إضافية.
+
+## الدرجات من 1 إلى 6
+
+الدرجة 1 تعني {sehr gut} أي ممتاز، و4 تعني {ausreichend} وهي حدّ النجاح، و6 هي الأسوأ. أما في السنوات الأخيرة من {Gymnasium} فتُستعمل نقاط من 0 إلى 15، وهناك تكون 15 هي الأعلى.
+
+## كلمات ستجدها في رسائل المدرسة
+
+- {der Elternabend}: اجتماع مسائي لأولياء الأمور
+- {das Zeugnis}: كشف الدرجات، مرتين في السنة عادةً
+- {die Entschuldigung}: رسالة تشرح سبب الغياب
+- {hitzefrei}: انتهاء الدوام مبكراً بسبب الحر
+
+> إذا غاب طفلك بسبب المرض فأبلغ المدرسة في الصباح نفسه: {Mein Sohn ist krank und kann heute nicht kommen.}
+
+التعليم بدوام كامل إلزامي تسع سنوات أو عشراً حسب الولاية، والتعليم المنزلي بديلاً عن المدرسة غير مسموح به عموماً. وللتفاصيل راجع موقع وزارة التعليم في ولايتك. ولقراءة نصوص مشابهة بالألمانية انتقل إلى [مستوى B1](page:b1).
+
+quiz: يقول طالب: {Ich habe in Mathe eine Zwei bekommen.} ماذا يعني ذلك؟
+- [x] النتيجة جيدة
+- [ ] النتيجة سيئة جداً
+- [ ] لدى الطالب حصتان في الرياضيات
+! الدرجة 1 هي الأفضل في المدارس الألمانية، و{eine Zwei} تعني {gut} أي جيد.

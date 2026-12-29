@@ -1,0 +1,182 @@
+links: beginners, a1, b1, pricing
+=== en
+titel: German courses online: choose the level that fits you
+seo: German courses online: choose your level A1 to C1
+meta: Compare five German levels side by side, test yourself with five sentences and see what each online course from A1 to C1 covers and costs.
+alt: A man climbs a staircase in black, red and gold towards the sun
+---
+The right German course starts just above what you can already do. Compare the five levels here, check yourself with five sentences and then open the page of your level. In total there are 54 lessons from A1 to C1, plus a [basic course for complete beginners](page:beginners).
+
+## The five levels compared
+
+| Level | Lessons | What you can do at the end | Typical grammar |
+| A1 | 8 | Introduce yourself, shop, make appointments | Present tense, articles, modal verbs |
+| A2 | 10 | Handle flat, doctor, bank and travel | Dative, past tenses, {weil} and {dass} |
+| B1 | 12 | Give opinions, tell longer stories | {Konjunktiv II}, passive, {obwohl} |
+| B2 | 12 | Argue a case, follow the news | Reported speech, noun style |
+| C1 | 12 | Work and study with demanding texts | Participle phrases, fixed verb phrases |
+
+There is no C2 course. The path ends with the last C1 lesson.
+
+## Find your level with five sentences
+
+Read from top to bottom. Stop at the first sentence that you could not build yourself. That level is a good place to begin. If it is number one, go to the [A1 course](page:a1).
+
+1. **A1:** {Ich komme aus Marokko und wohne jetzt in Köln.}
+2. **A2:** {Gestern habe ich eine Wohnung besichtigt, aber sie war zu klein.}
+3. **B1:** {Obwohl der Zug Verspätung hatte, bin ich pünktlich angekommen.}
+4. **B2:** {Der Vertrag hätte schon letzte Woche unterschrieben werden müssen.}
+5. **C1:** {Die von der Kommission vorgelegten Zahlen lassen mehrere Deutungen zu.}
+
+Understanding a sentence is easier than producing it. If you understand number three but would never write it, choose B1. Premium also includes a placement test.
+
+quiz: Which sentence is correct?
+- [ ] {Ich bleibe zu Hause, weil ich bin krank.}
+- [x] {Ich bleibe zu Hause, weil ich krank bin.}
+- [ ] {Ich bleibe zu Hause, weil bin ich krank.}
+! After {weil} the verb moves to the end. If that was easy, you already know an important part of A2.
+
+## What happens in a lesson
+
+Every lesson trains six things: grammar, vocabulary, reading, listening, writing and speaking. A test closes the lesson. Exercises are checked at once and come with an explanation. A story with recurring characters such as Lena and Karim runs through the course.
+
+You study alone, in your browser. For writing tasks you compare your text with a model solution. For speaking you record yourself and listen back. No teacher corrects you, so an outside listener or a language partner is a useful addition.
+
+## Between two levels? Take the lower one
+
+A gap at A2 follows you into B1. If you hesitate, do the lower level quickly: read the grammar, take the lesson tests and slow down only where you make mistakes. You lose a few days and gain a firm base.
+
+> Choose by speaking and writing, not by reading. Reading is usually ahead.
+
+## Free part and premium
+
+The first ten lessons of the basic course are free, even without an account. All lessons from A1 to C1 are premium. As of 2026 premium costs 5 US dollars for one month or 12 for three months, and all plans contain the same. The [price page](page:pricing) shows every option.
+
+faq: Can I switch levels during a subscription?
+Yes. Premium includes all levels from A1 to C1, so you can go back to A2 grammar while you work on B1.
+
+faq: Is the certificate official?
+No. The level tests give you a printable certificate of the platform. For visas, universities or employers you usually need an exam from a recognised provider.
+
+faq: Do I need to install anything?
+No. The course runs in the browser on phone, tablet and computer. You can also install it as an app.
+=== de
+titel: Deutschkurse online: Welches Niveau passt zu dir?
+seo: Deutschkurs online: Niveau A1 bis C1 wählen
+meta: Fünf Niveaus im Vergleich: Finde mit fünf Beispielsätzen heraus, ob A1, A2, B1, B2 oder C1 zu dir passt und was der Online-Kurs enthält.
+alt: Ein Mann steigt eine Treppe in Schwarz, Rot und Gold zur Sonne hinauf
+---
+Ein guter Deutschkurs beginnt ein bisschen über dem, was du schon kannst. Hier vergleichst du fünf Niveaus. Zusammen haben sie 54 Lektionen. Für den Start bei null gibt es einen [Grundkurs für Anfänger](page:beginners).
+
+## Die Niveaus im Vergleich
+
+| Niveau | Lektionen | Das kannst du am Ende | Typische Grammatik |
+| A1 | 8 | dich vorstellen, einkaufen, Termine machen | Präsens, Artikel, Modalverben |
+| A2 | 10 | über Wohnung, Arzt, Bank und Reisen sprechen | Dativ, Vergangenheit, weil und dass |
+| B1 | 12 | deine Meinung sagen, länger erzählen | Konjunktiv II, Passiv, obwohl |
+| B2 | 12 | diskutieren, Nachrichten verstehen | indirekte Rede, Nominalstil |
+| C1 | 12 | mit schweren Texten arbeiten | Partizipialattribute, feste Verbindungen |
+
+Einen C2-Kurs gibt es nicht. Der Weg endet mit C1.
+
+## Fünf Sätze für deinen Selbsttest
+
+Lies von oben nach unten. Welchen Satz kannst du nicht mehr selbst bilden? Dort fängst du an. Ist es schon Satz 1? Dann passt der [A1-Kurs](page:a1).
+
+1. **A1:** Ich komme aus Marokko und wohne jetzt in Köln.
+2. **A2:** Gestern habe ich eine Wohnung besichtigt, aber sie war zu klein.
+3. **B1:** Obwohl der Zug Verspätung hatte, bin ich pünktlich angekommen.
+4. **B2:** Der Vertrag hätte schon letzte Woche unterschrieben werden müssen.
+5. **C1:** Die von der Kommission vorgelegten Zahlen lassen mehrere Deutungen zu.
+
+Verstehen ist leichter als selbst schreiben. Wähle das Niveau nach dem Schreiben und Sprechen. In Premium gibt es auch einen Einstufungstest.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich bleibe zu Hause, weil ich bin krank.
+- [x] Ich bleibe zu Hause, weil ich krank bin.
+- [ ] Ich bleibe zu Hause, weil bin ich krank.
+! Nach „weil“ steht das Verb am Ende. War das leicht? Dann kennst du schon einen wichtigen Teil von A2.
+
+## So sieht eine Lektion aus
+
+Jede Lektion trainiert Grammatik, Wortschatz, Lesen, Hören, Schreiben und Sprechen. Am Ende kommt ein Test. Übungen werden sofort geprüft und erklärt.
+
+Du lernst allein im Browser. Deinen Text vergleichst du mit einer Musterlösung. Beim Sprechen nimmst du dich auf und hörst dich an. Eine Lehrkraft gibt es nicht. Ein Tandem ist deshalb eine gute Ergänzung.
+
+## Zwischen zwei Niveaus?
+
+Nimm das niedrigere Niveau und arbeite schnell. Lies die Grammatik, mach die Tests und bleib nur dort länger, wo du Fehler machst.
+
+## Kostenlos und Premium
+
+Die ersten zehn Lektionen im Grundkurs sind kostenlos, auch ohne Konto. Alle Lektionen von A1 bis C1 gehören zu Premium. Stand 2026 kostet ein Monat 5 US-Dollar, drei Monate kosten 12. Alle Angebote stehen auf der [Preisseite](page:pricing).
+
+faq: Kann ich das Niveau wechseln?
+Ja. Premium enthält alle Niveaus von A1 bis C1. Du kannst jederzeit zurückgehen oder weitergehen.
+
+faq: Ist das Zertifikat offiziell?
+Nein. Es ist ein eigenes Zertifikat der Plattform. Für ein Visum oder eine Universität brauchst du meistens eine anerkannte Prüfung.
+
+faq: Muss ich etwas installieren?
+Nein. Der Kurs läuft im Browser. Du kannst ihn aber auch als App installieren.
+=== ar
+titel: دورات اللغة الألمانية أونلاين: أي مستوى يناسبك؟
+seo: دورات ألماني أونلاين: اختر مستواك من A1 إلى C1
+meta: قارن بين خمسة مستويات في اللغة الألمانية، واختبر نفسك بخمس جمل، واعرف ماذا تتعلم في كل دورة من A1 إلى C1 وما هو المجاني منها.
+alt: رجل يصعد درجًا بالأسود والأحمر والذهبي نحو الشمس
+---
+أفضل مستوى تبدأ منه هو ما يعلو قليلًا على ما تتقنه الآن. ستجد هنا مقارنة بين المستويات الخمسة واختبارًا سريعًا من خمس جمل. تضم الدورات 54 درسًا من A1 إلى C1، ومعها [دورة أساسية لمن يبدأ من الصفر](page:beginners).
+
+## مقارنة بين المستويات
+
+| المستوى | الدروس | ما تستطيع فعله في النهاية | أبرز القواعد |
+| A1 | 8 | التعريف بنفسك والتسوق وتحديد المواعيد | المضارع وأدوات التعريف والأفعال المساعدة |
+| A2 | 10 | التعامل مع السكن والطبيب والبنك والسفر | حالة {Dativ} والماضي و{weil} و{dass} |
+| B1 | 12 | إبداء الرأي وسرد قصة أطول | {Konjunktiv II} والمبني للمجهول و{obwohl} |
+| B2 | 12 | النقاش ومتابعة الأخبار | الكلام المنقول والأسلوب الاسمي |
+| C1 | 12 | العمل والدراسة بنصوص صعبة | التراكيب الوصفية الطويلة والعبارات الثابتة |
+
+لا توجد دورة لمستوى C2، فالمسار ينتهي بآخر درس في C1.
+
+## اعرف مستواك بخمس جمل
+
+اقرأ الجمل بالترتيب، وتوقف عند أول جملة لا تستطيع تكوينها بنفسك. من هذا المستوى ابدأ. وإن كانت الجملة الأولى فابدأ [بدورة A1](page:a1).
+
+1. **A1:** {Ich komme aus Marokko und wohne jetzt in Köln.}
+2. **A2:** {Gestern habe ich eine Wohnung besichtigt, aber sie war zu klein.}
+3. **B1:** {Obwohl der Zug Verspätung hatte, bin ich pünktlich angekommen.}
+4. **B2:** {Der Vertrag hätte schon letzte Woche unterschrieben werden müssen.}
+5. **C1:** {Die von der Kommission vorgelegten Zahlen lassen mehrere Deutungen zu.}
+
+فهم الجملة أسهل من تكوينها. إذا فهمت الجملة الثالثة لكنك لا تكتب مثلها، فمستواك المناسب هو B1. ويضم الاشتراك المميز اختبارًا لتحديد المستوى.
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich bleibe zu Hause, weil ich bin krank.}
+- [x] {Ich bleibe zu Hause, weil ich krank bin.}
+- [ ] {Ich bleibe zu Hause, weil bin ich krank.}
+! بعد {weil} ينتقل الفعل إلى آخر الجملة. إن وجدت السؤال سهلًا فأنت تعرف جزءًا مهمًا من A2.
+
+## كيف يسير الدرس؟
+
+يدربك كل درس على القواعد والمفردات والقراءة والاستماع والكتابة والتحدث، وينتهي باختبار. تصحَّح التمارين فورًا مع شرح للإجابة، وترافقك قصة تتكرر شخصياتها مثل لينا وكريم.
+
+تتعلم وحدك من المتصفح. في الكتابة تقارن نصك بحل نموذجي، وفي التحدث تسجل صوتك ثم تستمع إليه. لا يوجد معلم يصحح لك، ولذلك يفيدك أن تتدرب أيضًا مع شخص يتحدث الألمانية.
+
+## محتار بين مستويين؟
+
+اختر الأدنى وأنجزه بسرعة. اقرأ القواعد وحل اختبارات الدروس، ولا تتمهل إلا حيث تخطئ. الثغرة التي تتركها في A2 ستلاحقك في B1.
+
+> احكم على مستواك من كلامك وكتابتك، فالقراءة تسبقهما عادةً.
+
+## المجاني والمميز
+
+أول عشرة دروس من الدورة الأساسية مجانية، حتى من دون حساب. أما جميع دروس A1 إلى C1 فضمن الاشتراك المميز. حتى عام 2026 سعر الشهر 5 دولارات أمريكية وسعر ثلاثة أشهر 12 دولارًا، والمحتوى واحد في كل الخطط. التفاصيل في [صفحة الأسعار](page:pricing).
+
+faq: هل يمكنني الانتقال بين المستويات؟
+نعم. يشمل الاشتراك كل المستويات من A1 إلى C1، فتستطيع مراجعة قواعد A2 وأنت تدرس B1.
+
+faq: هل الشهادة رسمية؟
+لا. هي شهادة خاصة بالمنصة. للتأشيرة أو الجامعة تحتاج غالبًا إلى امتحان من جهة معترف بها.
+
+faq: هل أحتاج إلى تثبيت برنامج؟
+لا. تعمل الدورة في المتصفح على الهاتف والجهاز اللوحي والحاسوب، ويمكنك تثبيتها كتطبيق إن أردت.

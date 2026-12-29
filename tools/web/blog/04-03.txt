@@ -1,0 +1,161 @@
+tag: 04-03
+stufe: A1
+slug_de: osterwortschatz-deutsche-osterwoerter
+links: vocabulary, a1, beginners
+siehe: 04-04, 04-02, 02-26
+vokabeln:
+- das Osterei, -er | Easter egg | بيضة الفصح
+- der Osterhase, -n | Easter hare, Easter bunny | أرنب الفصح
+- das Kaninchen, - | rabbit | أرنب (أليف أو بري)
+- das Küken, - | chick | صوص، كتكوت
+- das Lamm, ¨-er | lamb | حَمَل
+- das Nest, -er | nest | عُش
+- verstecken, versteckt, hat versteckt | to hide | يخبّئ
+- suchen, sucht, hat gesucht | to look for | يبحث عن
+=== en
+titel: German Easter words: hare, nest and coloured eggs
+seo: German Easter words with article and plural
+meta: Learn German Easter vocabulary with article, plural and example sentences: Osterei, Osterhase, Küken and Nest, plus greetings and a short quiz.
+alt: A woman feeds a rabbit on a farm with many animals around her
+---
+The animal in the picture is {das Kaninchen}, a rabbit. The one that brings the eggs is a different animal: {der Hase}, a hare. English speaks of the Easter bunny, German of {der Osterhase}. With that sorted out, the other words are easy.
+
+## Animals around Easter
+Say each word with its article:
+
+- {der Hase, die Hasen} hare
+- {das Kaninchen, die Kaninchen} rabbit
+- {das Huhn, die Hühner} chicken, hen
+- {das Küken, die Küken} chick
+- {das Lamm, die Lämmer} lamb
+
+Two of them do not change in the plural. Words with {-chen} never do, and {Küken} behaves the same way. All words with {-chen} are neuter as well.
+
+## Eggs and what you do with them
+{Das Ei} is one of the shortest German nouns, and its plural is {die Eier}. At Easter it turns into {das Osterei, die Ostereier}. Four verbs tell the whole story:
+
+| Verb | Example |
+| {färben} (to dye) | {Wir färben zehn Eier.} |
+| {verstecken} (to hide) | {Papa versteckt die Eier im Garten.} |
+| {suchen} (to look for) | {Die Kinder suchen die Eier.} |
+| {finden} (to find) | {Mia findet ein Ei im Schuh.} |
+
+Learn {suchen} and {finden} as a pair: first one, then with some luck the other.
+
+## Put Oster- in front
+The word for the festival is {Ostern}, normally without an article. In compounds the {-n} disappears: {das Osternest}, {der Osterstrauß} (branches with hanging eggs), {die Osterferien} (school holidays), {die Osterkerze} (candle). The last part decides the article: {das Nest}, so {das Osternest}. This works with [long German words](tag:02-26) of every kind.
+
+## Greetings
+- {Frohe Ostern!} Happy Easter!
+- {Schöne Feiertage!} Have a nice holiday!
+- {Danke, gleichfalls!} Thanks, the same to you!
+
+If you are not sure whether somebody celebrates Easter, {Schöne Feiertage!} fits everyone who has the days off.
+
+> {Frohe Ostern} looks like a plural, but in a sentence the verb is singular: {Wann ist Ostern?} The answer changes: 28 March in 2027, 16 April in 2028. It is always the first Sunday after the first full moon in spring.
+
+Want to practise? Hide five small things in your room, ask a friend to look for them and speak only German: {Such im Schrank! Kalt … warm … heiß!} You can read [how people celebrate](tag:04-04) and [which days are holidays](tag:04-02) in two separate articles.
+
+quiz: Complete the sentence: {Die Kinder suchen im Garten viele ___.}
+- [ ] {Osterei}
+- [x] {Ostereier}
+- [ ] {Ostereien}
+! After {viele} you need the plural. {Das Ei} becomes {die Eier}, so it is {die Ostereier}.
+=== de
+titel: Osterwörter: Hase, Nest und bunte Eier
+seo: Osterwortschatz: Wörter mit Artikel und Plural
+meta: Osterei, Osterhase, Küken und Nest: Lerne einfache Wörter zu Ostern mit Artikel und Plural, dazu kurze Sätze, Grüße und ein kleines Quiz.
+alt: Eine Frau füttert auf einem Bauernhof ein Kaninchen, viele Tiere sind um sie herum
+---
+Das Tier auf dem Bild ist ein Kaninchen. Die Ostereier bringt aber ein anderes Tier: der Hase. Hasen sind größer und haben lange Ohren. An Ostern heißt er „der Osterhase“.
+
+## Tiere
+- der Hase, die Hasen
+- das Kaninchen, die Kaninchen
+- das Huhn, die Hühner
+- das Küken, die Küken
+- das Lamm, die Lämmer
+
+Ein Küken ist ein sehr junges Huhn. Ein Lamm ist ein junges Schaf.
+
+## Eier
+Ein Ei, zwei Eier. An Ostern sagt man: das Osterei, die Ostereier.
+
+| Verb | Beispiel |
+| färben | Wir färben zehn Eier. |
+| verstecken | Papa versteckt die Eier im Garten. |
+| suchen | Die Kinder suchen die Eier. |
+| finden | Mia findet ein Ei im Schuh. |
+
+## Wörter mit Oster-
+Das Fest heißt „Ostern“. Viele Wörter beginnen mit „Oster-“:
+
+- das Nest: das Osternest
+- die Kerze: die Osterkerze
+- die Ferien: die Osterferien
+
+Das letzte Wort bestimmt den Artikel. Mehr dazu steht im Text über [lange Wörter](tag:02-26).
+
+## Grüße
+- Frohe Ostern!
+- Schöne Feiertage!
+- Danke, gleichfalls!
+
+> Wann ist Ostern? Das Datum ist jedes Jahr anders. 2027 ist es der 28. März, 2028 ist es der 16. April. Ostern ist immer am ersten Sonntag nach dem ersten Vollmond im Frühling.
+
+Du möchtest üben? Versteck fünf kleine Dinge in deinem Zimmer. Ein Freund oder eine Freundin sucht sie. Sprecht nur Deutsch! Du möchtest mehr lesen? Hier ist ein Text über [Ostern in Familien](tag:04-04).
+
+quiz: Ergänze: Die Kinder suchen im Garten viele ___.
+- [ ] Osterei
+- [x] Ostereier
+- [ ] Ostereien
+! Nach „viele“ steht der Plural. Es heißt: das Ei, die Eier. Also heißt es auch: die Ostereier.
+=== ar
+titel: كلمات عيد الفصح بالألمانية: الأرنب والعش والبيض الملوّن
+seo: كلمات عيد الفصح بالألمانية مع أداة التعريف والجمع
+meta: تعلّم كلمات عيد الفصح بالألمانية مع أداة التعريف والجمع: Osterei وOsterhase وKüken وNest، مع جمل قصيرة وعبارات تهنئة واختبار صغير.
+alt: امرأة تطعم أرنبًا في مزرعة وحولها حيوانات كثيرة
+---
+نقول في العربية «أرنب» للحيوانين معًا، أما الألمانية فتفرّق بينهما. الحيوان الذي في الصورة هو {das Kaninchen}، وهو الأرنب الأصغر الذي يربّيه الناس أيضًا. أما الذي يُحضر البيض في عيد الفصح فهو {der Hase}، الأرنب البري الأكبر ذو الأذنين الطويلتين، ومنه جاء اسم {der Osterhase}.
+
+## حيوانات الفصح
+احفظ كل كلمة مع أداتها وجمعها:
+
+- {der Hase, die Hasen} أرنب بري كبير
+- {das Kaninchen, die Kaninchen} أرنب
+- {das Huhn, die Hühner} دجاجة
+- {das Küken, die Küken} صوص
+- {das Lamm, die Lämmer} حَمَل
+
+لا تتغير {Kaninchen} و{Küken} في الجمع. وكل كلمة تنتهي باللاحقة {-chen} محايدة وتبقى على حالها في الجمع.
+
+## البيض وأربعة أفعال
+{Das Ei} من أقصر الأسماء الألمانية، وجمعها {die Eier}. وفي الفصح تصبح {das Osterei, die Ostereier}.
+
+| الفعل | مثال |
+| {färben} يصبغ | {Wir färben zehn Eier.} |
+| {verstecken} يخبّئ | {Papa versteckt die Eier im Garten.} |
+| {suchen} يبحث عن | {Die Kinder suchen die Eier.} |
+| {finden} يجد | {Mia findet ein Ei im Schuh.} |
+
+لاحظ أن {suchen} تأخذ مفعولًا مباشرًا بلا حرف جر، بينما نقول في العربية «يبحث عن».
+
+## المقطع Oster-
+اسم العيد {Ostern}، ويُستعمل عادةً بلا أداة تعريف. وعند تركيب الكلمات تسقط {-n}: {das Osternest} عش الفصح، و{die Osterkerze} شمعة الفصح، و{die Osterferien} عطلة المدارس في الفصح. والجزء الأخير هو الذي يحدد أداة التعريف، بعكس الإضافة في العربية حيث يأتي الاسم الأساسي أولًا. ستجد الشرح في مقال [الكلمات الألمانية الطويلة](tag:02-26).
+
+## التهنئة والرد
+- {Frohe Ostern!} فصح سعيد!
+- {Schöne Feiertage!} أتمنى لك أيام عطلة جميلة!
+- {Danke, gleichfalls!} شكرًا، ولك بالمثل!
+
+إذا لم تكن تعرف هل يحتفل الشخص بالعيد أم لا، فعبارة {Schöne Feiertage!} تناسب كل من لديه عطلة.
+
+> {Wann ist Ostern?} يتغير الجواب كل سنة: 28 مارس في 2027 و16 أبريل في 2028. فالفصح هو أول أحد بعد أول بدر في الربيع.
+
+للتدرّب خبّئ خمسة أشياء صغيرة في غرفتك واطلب من صديق أن يبحث عنها، وتكلّما بالألمانية فقط. وللمزيد اقرأ [كيف تحتفل العائلات بالفصح](tag:04-04).
+
+quiz: أكمل الجملة: {Die Kinder suchen im Garten viele ___.}
+- [ ] {Osterei}
+- [x] {Ostereier}
+- [ ] {Ostereien}
+! بعد {viele} يأتي الجمع. وجمع {das Ei} هو {die Eier}، إذن نقول {die Ostereier}.

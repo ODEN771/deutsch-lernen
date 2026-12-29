@@ -1,0 +1,158 @@
+tag: 10-15
+stufe: B1
+slug_de: vorbereitung-auf-telc-deutsch-b1
+links: telc, exams, b1, exercises
+siehe: 06-12, 06-25, 08-19
+vokabeln:
+- die schriftliche Prüfung, -en | written exam | امتحان كتابي
+- die mündliche Prüfung, -en | oral exam | امتحان شفوي
+- bestehen, besteht, hat bestanden | to pass | ينجح (في امتحان)
+- der Punkt, -e | point | نقطة
+- die Lücke, -n | gap | فراغ
+- der Leitpunkt, -e | guiding point (in a writing task) | نقطة توجيهية
+- die Vorbereitung, -en | preparation | تحضير
+- die Notiz, -en | note | ملاحظة مكتوبة
+=== en
+titel: How to prepare for telc Deutsch B1
+seo: telc Deutsch B1: points, pass mark and a study plan
+meta: Where the 300 points in telc Deutsch B1 come from, why the oral part can decide everything, and a four-week plan with tasks for each section.
+alt: Five people write at desks in a bright room, headphones beside them, an examiner and a clock behind
+---
+Three hundred points sounds like a lot until you see where they lie. In telc Deutsch B1, also called {Zertifikat Deutsch}, a single answer can be worth 5 points or only 1.5. Knowing this helps you to decide what to practise first.
+
+## Where the points are
+
+| Part | Time | Points |
+| Reading | 90 minutes, together with language elements | 75 |
+| Language elements ({Sprachbausteine}) | see above | 30 |
+| Listening | about 30 minutes | 75 |
+| Writing | 30 minutes | 45 |
+| Speaking | about 15 minutes | 75 |
+
+You need 60 percent twice: 135 of the 225 points in the written exam and 45 of the 75 points in the oral exam (as of 2026). A brilliant written result cannot make up for a weak oral one.
+
+So 15 minutes of speaking count as much as the whole listening section.
+
+## Not every question weighs the same
+In reading parts 1 and 2 there are five questions each, worth 5 points apiece. In {Sprachbausteine} there are twenty gaps worth 1.5 points each. If time gets short, do not spend ten minutes on one gap.
+
+Reading and language elements share one block of 90 minutes, and you divide it yourself. Try 65 to 70 minutes for reading and the rest for the gaps.
+
+## Four weeks, four habits
+1. **Week 1:** Do one complete practice test with a clock. Write down the points for each part.
+2. **Week 2:** Work on the gaps. Collect fixed pairs such as {sich freuen auf} and {Angst haben vor}, and connectors such as {weil, obwohl, deshalb}.
+3. **Week 3:** Write an e-mail every second day. The task gives you four points, and each needs one or two sentences of its own. Put them in a sensible order and add a greeting and an ending.
+4. **Week 4:** Speak every day, then do a second full test.
+
+## The oral exam
+You normally take it with a partner. Before it you get 20 minutes to prepare, without a dictionary or phone. You may use your notes, but not read them out.
+
+The three parts are getting to know each other, talking about a topic and planning something together. Useful sentences:
+
+- {In meinem Text geht es um …}
+- {Bei uns ist das anders. Zum Beispiel …}
+- {Wer kümmert sich um das Essen?}
+
+For the third part, see [how to work with your partner](tag:08-19). Not sure yet which exam you want? Compare [telc and Goethe](tag:06-12).
+
+> telc publishes a free practice test on its website. Deutsch Step by Step is independent and not connected with telc. The three practice sets in Premium are our own tasks.
+
+quiz: Someone has 140 points in the written exam and 40 in the oral exam. What is the result?
+- [ ] Passed, because the total is 180.
+- [x] Not passed, because the oral part is below 45.
+- [ ] Not passed, because the written part is below 60 percent.
+! Both parts need 60 percent. 140 points are enough for the written part, but the oral part needs 45.
+=== de
+titel: So bereitest du dich auf telc Deutsch B1 vor
+seo: telc Deutsch B1: Punkte, Bestehen, Lernplan
+meta: Wie viele Punkte gibt es in jedem Teil von telc Deutsch B1, wann hast du bestanden und wie übst du vier Wochen lang sinnvoll? Ein klarer Plan.
+alt: Fünf Personen schreiben an Tischen in einem hellen Raum, hinten stehen eine Prüferin und eine Uhr
+---
+In der Prüfung telc Deutsch B1 gibt es höchstens 300 Punkte. Manche Antworten bringen 5 Punkte, andere nur 1,5. Wenn du das weißt, kannst du besser planen.
+
+## Wo sind die Punkte?
+
+| Teil | Zeit | Punkte |
+| Lesen | 90 Minuten, zusammen mit den Sprachbausteinen | 75 |
+| Sprachbausteine | siehe oben | 30 |
+| Hören | etwa 30 Minuten | 75 |
+| Schreiben | 30 Minuten | 45 |
+| Sprechen | etwa 15 Minuten | 75 |
+
+Du brauchst zweimal 60 Prozent: 135 Punkte in der schriftlichen und 45 Punkte in der mündlichen Prüfung (Stand 2026). Ein sehr guter schriftlicher Teil hilft dir also nicht, wenn der mündliche Teil zu schwach ist.
+
+Sprechen zählt genauso viel wie Hören. Übe es deshalb von Anfang an.
+
+## Nicht jede Aufgabe zählt gleich viel
+In den ersten beiden Teilen beim Lesen bringt jede richtige Antwort 5 Punkte. Bei den Sprachbausteinen gibt es 20 Lücken mit je 1,5 Punkten. Bleib also nicht zu lange bei einer Lücke.
+
+## Dein Plan für vier Wochen
+1. Woche 1: Mach einen ganzen Übungstest mit der Uhr. Notiere deine Punkte.
+2. Woche 2: Übe die Lücken. Lerne feste Verbindungen, zum Beispiel „sich freuen auf“ oder „Angst haben vor“.
+3. Woche 3: Schreib jeden zweiten Tag eine E-Mail. In der Aufgabe stehen vier Leitpunkte. Schreib zu jedem Punkt ein oder zwei Sätze.
+4. Woche 4: Sprich jeden Tag laut. Mach dann einen zweiten Test.
+
+## Die mündliche Prüfung
+Meistens sprichst du mit einer Partnerin oder einem Partner. Vorher hast du 20 Minuten Zeit für die Vorbereitung. Wörterbuch und Handy sind nicht erlaubt. Deine Notizen darfst du benutzen, aber nicht vorlesen.
+
+Es gibt drei Teile: Ihr lernt euch kennen, ihr sprecht über ein Thema und ihr plant etwas zusammen.
+
+- In meinem Text geht es um …
+- Bei uns ist das anders. Zum Beispiel …
+- Wer kümmert sich um das Essen?
+
+Für den dritten Teil hilft dir der Text über das [Sprechen zu zweit](tag:08-19). Du weißt noch nicht, welche Prüfung du machen willst? Dann vergleiche [telc und Goethe](tag:06-12).
+
+> Einen kostenlosen Übungstest findest du bei telc. Deutsch Step by Step ist unabhängig und gehört nicht zu telc.
+
+quiz: Jemand hat schriftlich 140 und mündlich 40 Punkte. Was ist das Ergebnis?
+- [ ] Bestanden, denn zusammen sind es 180 Punkte.
+- [x] Nicht bestanden, denn mündlich fehlen Punkte.
+- [ ] Nicht bestanden, denn schriftlich fehlen Punkte.
+! In beiden Teilen braucht man 60 Prozent. Mündlich sind das 45 Punkte, schriftlich 135.
+=== ar
+titel: كيف تستعد لامتحان telc Deutsch B1؟
+seo: امتحان telc B1: توزيع النقاط وشرط النجاح وخطة
+meta: من أين تأتي النقاط الثلاثمئة في امتحان telc Deutsch B1، ولماذا قد يحسم الجزء الشفوي النتيجة، وخطة من أربعة أسابيع مع جمل جاهزة للمحادثة.
+alt: خمسة أشخاص يكتبون على طاولات في قاعة مضيئة وخلفهم مراقِبة وساعة حائط
+---
+قبل أن تفتح كتاب التمارين، انظر إلى توزيع النقاط. في امتحان {telc Deutsch B1}، ويسمى أيضًا {Zertifikat Deutsch}، قد تساوي إجابة واحدة 5 نقاط، وقد لا تساوي أخرى إلا نقطة ونصفًا. ومن يعرف ذلك يرتب أولوياته بذكاء.
+
+## أين توجد النقاط؟
+
+| الجزء | الوقت | النقاط |
+| القراءة | 90 دقيقة مع التراكيب اللغوية | 75 |
+| التراكيب اللغوية {Sprachbausteine} | ضمن الوقت نفسه | 30 |
+| الاستماع | نحو 30 دقيقة | 75 |
+| الكتابة | 30 دقيقة | 45 |
+| المحادثة | نحو 15 دقيقة | 75 |
+
+عليك أن تبلغ 60 في المئة مرتين: 135 نقطة من 225 في الامتحان الكتابي، و45 نقطة من 75 في الشفوي (حتى عام 2026). فالنتيجة الكتابية الممتازة لا تعوّض ضعف الشفوي.
+
+لاحظ أن ربع ساعة من الكلام تساوي قسم الاستماع كله، فلا تؤجل تدريب المحادثة إلى آخر أسبوع.
+
+## الأسئلة لا تتساوى في الوزن
+في الجزأين الأول والثاني من القراءة خمسة أسئلة لكل جزء، وكل سؤال بخمس نقاط. أما {Sprachbausteine} ففيها عشرون فراغًا، لكل منها نقطة ونصف. فلا تقف عشر دقائق أمام فراغ واحد. وأنت من يوزّع الدقائق التسعين: جرّب من 65 إلى 70 دقيقة للقراءة والباقي للفراغات.
+
+## خطة من أربعة أسابيع
+1. **الأسبوع الأول:** حلّ نموذجًا كاملًا بالساعة وسجّل نقاط كل جزء.
+2. **الأسبوع الثاني:** ركّز على الفراغات. اجمع التراكيب الثابتة مثل {sich freuen auf} و{Angst haben vor}، وأدوات الربط مثل {weil, obwohl, deshalb}.
+3. **الأسبوع الثالث:** اكتب رسالة كل يومين. تعطيك المهمة أربع نقاط توجيهية {Leitpunkte}، فاكتب عن كل واحدة جملة أو جملتين، ولا تنسَ التحية والخاتمة.
+4. **الأسبوع الرابع:** تكلّم كل يوم بصوت مسموع، ثم حلّ نموذجًا ثانيًا.
+
+## الامتحان الشفوي
+تدخله عادة مع شريك، وقبله 20 دقيقة للتحضير من دون قاموس أو هاتف. يمكنك أن تستعين بملاحظاتك، لكن لا يجوز أن تقرأ منها قراءة. وهو ثلاثة أجزاء: التعارف، والحديث عن موضوع، والتخطيط المشترك.
+
+- {In meinem Text geht es um …} يدور نصي حول …
+- {Bei uns ist das anders. Zum Beispiel …} الأمر عندنا مختلف، مثلًا …
+- {Wer kümmert sich um das Essen?} من يتولى أمر الطعام؟
+
+للجزء الثالث اقرأ [كيف تتعاون مع شريكك في الامتحان](tag:08-19). وإن لم تختر امتحانك بعد فقارن بين [telc وGoethe](tag:06-12).
+
+> تنشر telc نموذجًا مجانيًا على موقعها. ومنصة Deutsch Step by Step مستقلة ولا تتبع telc، ونماذج التدريب فيها من إعدادها.
+
+quiz: حصل شخص على 140 نقطة في الكتابي و40 في الشفوي. ما النتيجة؟
+- [ ] ناجح، لأن المجموع 180.
+- [x] لم ينجح، لأن الشفوي أقل من 45.
+- [ ] لم ينجح، لأن الكتابي أقل من 60 في المئة.
+! يجب بلوغ 60 في المئة في كل من الجزأين. 140 نقطة تكفي في الكتابي، لكن الشفوي يحتاج إلى 45.

@@ -1,0 +1,184 @@
+links: exams, a2, b1, grammar
+=== en
+titel: telc Deutsch A1, A2 and B1: format and tips
+seo: telc Deutsch A1, A2, B1: exam format and pass marks
+meta: How telc Deutsch A1, A2 and B1 are built: minutes, tasks and points in clear tables, tips for Sprachbausteine and a mini quiz with answers.
+alt: A woman matches texts and headings with a magnifying glass
+---
+For telc Deutsch A1 and A2 you need 36 of 60 points. telc Deutsch B1 has 300 points, and you must reach 60 % in the written part and 60 % in the oral part. The details below were checked in December 2026.
+
+## telc Deutsch A1 (Start Deutsch 1)
+| Section | Time | Tasks |
+| Listening | 20 min | everyday conversations, announcements, phone messages |
+| Reading | 25 min | short messages, choosing between two ads, signs and notices |
+| Writing | 20 min | a form with five gaps, a message of about 30 words |
+| Speaking | 15 min | introduce yourself, ask and answer, make requests |
+
+Each section gives up to 15 points. The structure is the same as Start Deutsch 1 from the Goethe-Institut. Reading and writing run together as one block of 45 minutes, so you divide the time yourself.
+
+## telc Deutsch A2 (Start Deutsch 2)
+| Section | Time | Tasks |
+| Listening | 20 min | complete phone notes, radio information, a conversation |
+| Reading | 30 min | a directory, a longer text, matching situations and ads |
+| Writing | 20 min | a form with five gaps, a short letter of about 40 words |
+| Speaking | 15 min | introduce yourself, an everyday conversation, agree on something |
+
+Each section again gives up to 15 points. Reading and writing share 50 minutes. In the letter you write about three of four given points.
+
+## telc Deutsch B1 (Zertifikat Deutsch)
+| Section | Time | Tasks |
+| Reading | 70 min | five texts with headings, a longer text, situations and ads |
+| {Sprachbausteine} | 20 min | two letters with gaps: grammar and vocabulary |
+| Listening | 30 min | five short texts, a conversation, five announcements |
+| Writing | 30 min | a reply e-mail with four points |
+| Speaking | 15 min | get to know each other, discuss a topic, plan something |
+
+Reading and {Sprachbausteine} run together for 90 minutes. The written part has 225 points and the oral part 75. To pass you need at least 135 written and 45 oral points.
+
+## Tips for each part
+- **Reading:** Start with the task you find easiest. For headings, read all of them first and look for the main idea, because a single matching word can mislead you.
+- **{Sprachbausteine}:** Look at the word before and after the gap. Often a preposition, an ending or the verb position gives the answer. The [grammar overview](page:grammar) helps you repeat these points.
+- **Listening:** At B1 the first five texts are played once. Read the statements carefully before the audio starts.
+- **Writing:** Write at least two sentences for each point, then add a greeting and a closing.
+- **Speaking:** React to your partner. Phrases like {Das ist eine gute Idee, aber …} show that you are listening.
+
+> Plan the shared time for reading and writing in advance. At A1, for example, stop reading after 25 minutes.
+
+quiz: Sprachbausteine B1: {Ich interessiere mich ___ Ihren Deutschkurs.}
+- [ ] {an}
+- [x] {für}
+- [ ] {über}
+! The verb is {sich interessieren für} with the accusative. Learn verbs together with their preposition.
+
+quiz: Sprachbausteine B1: {Ich konnte nicht kommen, ___ ich krank war.}
+- [ ] {denn}
+- [x] {weil}
+- [ ] {deshalb}
+! The verb {war} is at the end, so you need {weil}. After {denn} the order would be {denn ich war krank}.
+
+## Practise in the exam format
+On this platform you find three practice sets each for telc A1, A2 and B1, as part of Premium. There are no simulations for B2, C1 or C2.
+
+Deutsch Step by Step is independent and not affiliated with telc. The tasks are our own, not original exam papers. If you are still choosing, compare the [three German exam providers](page:exams).
+=== de
+titel: telc Deutsch A1, A2 und B1: Aufbau und Tipps
+seo: telc Deutsch A1, A2, B1: Prüfung, Zeit und Punkte
+meta: telc Deutsch A1, A2 und B1 einfach erklärt: alle Teile mit Minuten und Punkten, Tipps zu den Sprachbausteinen und zwei Übungen mit Lösung.
+alt: Eine Frau ordnet mit einer Lupe Texte und Überschriften zu
+---
+Für telc A1 und A2 brauchst du 36 von 60 Punkten. Bei telc B1 gibt es 300 Punkte. Du brauchst 60 % im schriftlichen und 60 % im mündlichen Teil. Die Angaben sind vom Dezember 2026.
+
+## telc Deutsch A1 (Start Deutsch 1)
+| Teil | Zeit | Aufgaben |
+| Hören | 20 Min. | Alltagsgespräche, Durchsagen, Nachrichten am Telefon |
+| Lesen | 25 Min. | kurze Nachrichten, Anzeigen, Schilder |
+| Schreiben | 20 Min. | Formular, Nachricht mit ca. 30 Wörtern |
+| Sprechen | 15 Min. | sich vorstellen, fragen und antworten, um etwas bitten |
+
+Jeder Teil hat 15 Punkte. Lesen und Schreiben dauern zusammen 45 Minuten. Du teilst die Zeit selbst ein.
+
+## telc Deutsch A2 (Start Deutsch 2)
+| Teil | Zeit | Aufgaben |
+| Hören | 20 Min. | Telefonnotizen, Informationen im Radio, ein Gespräch |
+| Lesen | 30 Min. | Wegweiser, längerer Text, Situationen und Anzeigen |
+| Schreiben | 20 Min. | Formular, kurzer Brief mit ca. 40 Wörtern |
+| Sprechen | 15 Min. | sich vorstellen, Alltagsgespräch, etwas aushandeln |
+
+Auch hier hat jeder Teil 15 Punkte. Lesen und Schreiben dauern zusammen 50 Minuten. Im Brief schreibst du zu drei von vier Punkten.
+
+## telc Deutsch B1 (Zertifikat Deutsch)
+| Teil | Zeit | Aufgaben |
+| Leseverstehen | 70 Min. | Texte und Überschriften, längerer Text, Anzeigen |
+| Sprachbausteine | 20 Min. | zwei Briefe mit Lücken |
+| Hörverstehen | 30 Min. | kurze Texte, ein Gespräch, Durchsagen |
+| Schreiben | 30 Min. | Antwort-E-Mail mit vier Punkten |
+| Sprechen | 15 Min. | sich kennenlernen, über ein Thema sprechen, etwas planen |
+
+Lesen und Sprachbausteine dauern zusammen 90 Minuten. Du brauchst mindestens 135 von 225 Punkten schriftlich und 45 von 75 Punkten mündlich.
+
+## Tipps für jeden Teil
+- **Lesen:** Lies zuerst alle Überschriften. Such dann das Hauptthema im Text.
+- **Sprachbausteine:** Schau auf das Wort vor und nach der Lücke. Wiederhole dazu die [Grammatik](page:grammar).
+- **Hören:** Bei B1 hörst du die ersten fünf Texte nur einmal. Lies vorher die Sätze.
+- **Schreiben:** Schreib zu jedem Punkt zwei Sätze. Vergiss Anrede und Gruß nicht.
+- **Sprechen:** Reagiere auf deinen Partner: „Das ist eine gute Idee, aber …“
+
+> Plane deine Zeit. Hör bei A1 nach 25 Minuten mit dem Lesen auf und beginne mit dem Schreiben.
+
+quiz: Sprachbausteine B1: Ich interessiere mich ___ Ihren Deutschkurs.
+- [ ] an
+- [x] für
+- [ ] über
+! Das Verb heißt „sich interessieren für“. Danach steht der Akkusativ.
+
+quiz: Sprachbausteine B1: Ich konnte nicht kommen, ___ ich krank war.
+- [ ] denn
+- [x] weil
+- [ ] deshalb
+! Das Verb „war“ steht am Ende. Deshalb passt nur „weil“. Mit „denn“ heißt der Satz: „denn ich war krank“.
+
+## Hier üben
+Bei uns gibt es je drei Übungssätze für telc A1, A2 und B1. Sie gehören zu Premium. Für B2, C1 und C2 gibt es keine Simulationen.
+
+Deutsch Step by Step ist unabhängig und gehört nicht zu telc. Alle Aufgaben sind eigene Aufgaben. Du bist noch nicht sicher? Dann vergleiche die [drei Prüfungsanbieter](page:exams).
+=== ar
+titel: امتحان telc الألماني A1 وA2 وB1: الأقسام والنصائح
+seo: امتحان telc الألماني A1 وA2 وB1: الأقسام والنقاط
+meta: شرح امتحان telc Deutsch للمستويات A1 وA2 وB1: الدقائق والمهام والنقاط في جداول، ونصائح لقسم Sprachbausteine وأسئلة تدريبية مع الحل.
+alt: امرأة تطابق نصوصًا وعناوين بعدسة مكبرة
+---
+في telc A1 وA2 تحتاج إلى 36 نقطة من 60. أما telc B1 فمجموعه 300 نقطة، ويجب أن تحقق 60٪ في القسم الكتابي و60٪ في القسم الشفهي. المعلومات مراجَعة في ديسمبر 2026.
+
+## امتحان telc A1 {(Start Deutsch 1)}
+| القسم | الوقت | المهام |
+| الاستماع | 20 دقيقة | محادثات يومية، إعلانات صوتية، رسائل هاتفية |
+| القراءة | 25 دقيقة | رسائل قصيرة، اختيار بين إعلانين، لافتات |
+| الكتابة | 20 دقيقة | استمارة بخمس معلومات، رسالة من نحو 30 كلمة |
+| التحدث | 15 دقيقة | تقديم النفس، سؤال وجواب، صياغة الطلبات |
+
+لكل قسم 15 نقطة كحد أقصى، والبنية هي نفسها في {Start Deutsch 1} لدى Goethe-Institut. القراءة والكتابة كتلة واحدة مدتها 45 دقيقة، فأنت من يوزع الوقت.
+
+## امتحان telc A2 {(Start Deutsch 2)}
+| القسم | الوقت | المهام |
+| الاستماع | 20 دقيقة | إكمال ملاحظات هاتفية، معلومات من الراديو، محادثة |
+| القراءة | 30 دقيقة | لوحة إرشادية، نص أطول، مطابقة حالات وإعلانات |
+| الكتابة | 20 دقيقة | استمارة بخمس معلومات، رسالة من نحو 40 كلمة |
+| التحدث | 15 دقيقة | تقديم النفس، محادثة يومية، الاتفاق على شيء |
+
+لكل قسم 15 نقطة هنا أيضًا. للقراءة والكتابة معًا 50 دقيقة. وفي الرسالة تكتب عن ثلاث نقاط من أربع.
+
+## امتحان telc B1 {(Zertifikat Deutsch)}
+| القسم | الوقت | المهام |
+| القراءة | 70 دقيقة | خمسة نصوص وعناوينها، نص أطول، حالات وإعلانات |
+| {Sprachbausteine} | 20 دقيقة | رسالتان فيهما فراغات: قواعد ومفردات |
+| الاستماع | 30 دقيقة | خمسة نصوص قصيرة، محادثة، خمسة إعلانات صوتية |
+| الكتابة | 30 دقيقة | رد على بريد إلكتروني مع أربع نقاط |
+| التحدث | 15 دقيقة | التعارف، الحديث عن موضوع، التخطيط معًا |
+
+للقراءة و{Sprachbausteine} معًا 90 دقيقة. القسم الكتابي 225 نقطة والشفهي 75. وللنجاح تحتاج إلى 135 نقطة كتابية و45 نقطة شفهية على الأقل.
+
+## نصائح لكل قسم
+- **القراءة:** ابدأ بالمهمة الأسهل لك. في مهمة العناوين اقرأها كلها أولًا وابحث عن الفكرة الرئيسة، فتشابه كلمة واحدة قد يضللك.
+- **{Sprachbausteine}:** انظر إلى الكلمة قبل الفراغ وبعده. كثيرًا ما يدلك حرف الجر أو النهاية أو موضع الفعل على الجواب. راجع هذه النقاط في [صفحة القواعد](page:grammar).
+- **الاستماع:** في B1 تسمع النصوص الخمسة الأولى مرة واحدة، فاقرأ العبارات جيدًا قبل التشغيل.
+- **الكتابة:** اكتب جملتين على الأقل لكل نقطة، ولا تنس التحية والخاتمة.
+- **التحدث:** تفاعل مع شريكك. عبارة مثل {Das ist eine gute Idee, aber …} تبيّن أنك تصغي إليه.
+
+> خطط للوقت المشترك بين القراءة والكتابة مسبقًا. في A1 مثلًا توقف عن القراءة بعد 25 دقيقة.
+
+quiz: من قسم Sprachbausteine B1: {Ich interessiere mich ___ Ihren Deutschkurs.}
+- [ ] {an}
+- [x] {für}
+- [ ] {über}
+! الفعل هو {sich interessieren für} وبعده حالة النصب {Akkusativ}. نقول بالعربية «أهتم بـ»، فلا تترجم حرف الجر بل احفظه مع الفعل.
+
+quiz: من قسم Sprachbausteine B1: {Ich konnte nicht kommen, ___ ich krank war.}
+- [ ] {denn}
+- [x] {weil}
+- [ ] {deshalb}
+! الفعل {war} في آخر الجملة، فالجواب {weil}. أما بعد {denn} فيكون الترتيب {denn ich war krank}.
+
+## تدرّب بصيغة الامتحان
+تجد في المنصة ثلاث مجموعات تدريبية لكل من telc A1 وA2 وB1 ضمن Premium. لا توجد محاكاة لمستويات B2 وC1 وC2.
+
+منصة Deutsch Step by Step مستقلة ولا تتبع telc، والمهام من إعدادنا وليست أوراق امتحان أصلية. إن لم تقرر بعد، فاقرأ [المقارنة بين جهات الامتحان الثلاث](page:exams).

@@ -1,0 +1,161 @@
+tag: 02-23
+stufe: A2
+slug_de: du-oder-sie-richtig-anreden
+links: beginners, speaking, work, a2
+siehe: 01-07, 01-02, 02-18
+vokabeln:
+- duzen, duzt, hat geduzt | to call someone du | يخاطب بصيغة du
+- siezen, siezt, hat gesiezt | to call someone Sie | يخاطب بصيغة Sie
+- die Anrede, -n | form of address | صيغة المخاطبة
+- der Kollege, -n / die Kollegin, -nen | colleague | زميل / زميلة
+- der Nachname, -n | surname | اسم العائلة
+- anbieten, bietet an, hat angeboten | to offer | يعرض
+- höflich | polite | مهذب
+=== en
+titel: Du or Sie? How Germans choose
+seo: Du or Sie: when to use which in German
+meta: Shop, office, sports club, neighbour: see where Sie is expected and where du is normal, who offers the du and what to say if you get it wrong.
+alt: A man and a woman shake hands in a courtyard
+---
+English gave up this problem centuries ago: everybody is "you". German still asks you to decide, often within the first two seconds of a conversation. The choice says how close you are. It does not say whether you like the person.
+
+## A safe starting point
+With adults you do not know, say {Sie}. This covers shops, offices, surgeries, authorities and most strangers on the street. Family, friends and children are {du}.
+
+| Situation | Usual form |
+| Bank, public office, doctor | {Sie} |
+| Friends, family, children | {du} |
+| Students among themselves | {du} |
+| Sports club, many online groups | mostly {du} |
+| Work | depends on the company |
+
+Teenagers sit in between. From about 16, many adults start to say {Sie} to them.
+
+Some companies use {du} for everyone, including the boss. Others stay with {Sie} for years. Listen to how colleagues speak to each other, or simply ask.
+
+## What changes in the sentence
+{Sie} takes the same verb form as {wir} and {sie} (they), and it is always written with a capital letter. So are {Ihnen} and {Ihr}.
+
+- {Woher kommst du? Wie ist dein Name?}
+- {Woher kommen Sie? Wie ist Ihr Name?}
+
+{Sie} goes with {Herr} or {Frau} and the surname: {Guten Tag, Frau Berger.} {Du} goes with the first name. Talking to several friends at once, you need {ihr}: {Kommt ihr mit?}
+
+## Who offers the {du}?
+By tradition, the older person offers it in private life. At work it is the person in the higher position. The offer often sounds like this:
+
+- {Wollen wir uns duzen? Ich bin Petra.}
+- {Wir können gern Du sagen.}
+
+A good answer is {Gern, ich bin Samir.} From then on you both keep using {du}. Going back to {Sie} would feel cold.
+
+If you prefer to wait, you may say so politely: {Ich würde lieber noch beim Sie bleiben.}
+
+## When you pick the wrong one
+It happens to people who grew up with German, too. A short sentence repairs it: {Entschuldigung, ich meinte natürlich Sie.} If you are unsure, ask: {Sagen wir Du oder Sie?}
+
+> Listen to the first question the other person asks you. {Kommen Sie von hier?} means you answer with {Sie}. {Kommst du von hier?} between adults usually invites you to use {du}.
+
+For your very first conversation, prepare both versions with our guide to [introducing yourself](tag:01-07). The first sentences for a job are on our page about [German for work](page:work).
+
+quiz: You ask an unknown woman at an office for help. Which question fits?
+- [ ] {Kannst du mir bitte helfen?}
+- [x] {Können Sie mir bitte helfen?}
+- [ ] {Könnt ihr mir bitte helfen?}
+! With an unknown adult you use {Sie}, and the verb is {können}. {Ihr} is for several people you call {du}.
+=== de
+titel: Du oder Sie? So findest du die richtige Anrede
+seo: Du oder Sie? Wann duzt und wann siezt man?
+meta: Im Amt, im Verein, bei der Arbeit: Wann sagt man du und wann Sie? Mit Tabelle, Beispielen und Sätzen für das Angebot, sich zu duzen.
+alt: Ein Mann und eine Frau geben sich in einem Hof die Hand
+---
+„Kommst du von hier?“ oder „Kommen Sie von hier?“ Beide Fragen sind richtig. Aber sie passen nicht zu jeder Person. Die Anrede zeigt, wie gut man sich kennt.
+
+## Eine einfache Regel
+Du kennst eine erwachsene Person nicht? Dann sag „Sie“. Zu Freunden, zur Familie und zu Kindern sagst du „du“.
+
+| Situation | Anrede |
+| Bank, Amt, Arztpraxis | Sie |
+| Freunde, Familie, Kinder | du |
+| Studierende unter sich | du |
+| Sportverein, viele Gruppen im Internet | meistens du |
+| Arbeit | je nach Firma |
+
+Ab etwa 16 Jahren sagen viele Erwachsene zu Jugendlichen „Sie“.
+
+## Verb und Name
+„Sie“ schreibt man in der Anrede immer groß, auch „Ihnen“ und „Ihr“.
+
+- Woher kommst du? Wie ist dein Name?
+- Woher kommen Sie? Wie ist Ihr Name?
+
+Zu „Sie“ passen „Herr“ oder „Frau“ und der Nachname: Guten Tag, Frau Berger. Zu „du“ passt der Vorname. Zu mehreren Freunden sagst du „ihr“: Kommt ihr mit?
+
+## Wer bietet das Du an?
+Privat macht das traditionell die ältere Person. Bei der Arbeit macht es die Person mit der höheren Position. Das klingt zum Beispiel so:
+
+- Wollen wir uns duzen? Ich bin Petra.
+- Gern, ich bin Samir.
+
+Danach bleibt man beim Du.
+
+## Ein Fehler ist nicht schlimm
+Du hast aus Versehen „du“ gesagt? Dann sag: „Entschuldigung, ich meinte natürlich Sie.“ Du bist nicht sicher? Dann frag: „Sagen wir Du oder Sie?“
+
+> Hör genau zu: Wie spricht die andere Person mit dir? Antworte dann mit der gleichen Anrede.
+
+Übe auch, wie du dich [auf Deutsch vorstellst](tag:01-07). Sätze für den Beruf findest du auf der Seite [Deutsch für den Beruf](page:work).
+
+quiz: Du fragst im Amt eine Frau, die du nicht kennst. Welche Frage passt?
+- [ ] Kannst du mir bitte helfen?
+- [x] Können Sie mir bitte helfen?
+- [ ] Könnt ihr mir bitte helfen?
+! Du kennst die Frau nicht, also sagst du „Sie“. Das Verb heißt dann „können“.
+=== ar
+titel: du أم Sie؟ كيف تخاطب الناس بالألمانية؟
+seo: الفرق بين du و Sie في الألمانية ومتى تستخدمهما
+meta: في الدائرة والنادي والعمل: متى تقول du ومتى تقول Sie؟ جدول بالمواقف اليومية، ومن يعرض رفع الكلفة، وكيف تصحح الموقف إذا أخطأت.
+alt: رجل وامرأة يتصافحان في فناء
+---
+في العربية الفصحى تختار بين «أنتَ» و«أنتِ» بحسب الجنس، وتضيف «حضرتك» عند الحاجة إلى الاحترام. الألمانية لا يعنيها جنس المخاطَب، بل درجة القرب منه: {du} لمن تعرفه جيدًا، و{Sie} لمن بينك وبينه مسافة. وليست {Sie} كلمة اختيارية تُضاف للتلطف مثل «حضرتك»، بل ضمير يغيّر الفعل معه.
+
+## قاعدة تبدأ بها
+مع البالغين الذين لا تعرفهم قل {Sie}. ومع الأصدقاء والعائلة والأطفال قل {du}.
+
+| الموقف | الصيغة المعتادة |
+| البنك والدائرة الحكومية والعيادة | {Sie} |
+| الأصدقاء والعائلة والأطفال | {du} |
+| الطلاب فيما بينهم | {du} |
+| النادي الرياضي ومجموعات كثيرة على الإنترنت | {du} غالبًا |
+| العمل | بحسب الشركة |
+
+ومن سن السادسة عشرة تقريبًا يبدأ كثير من البالغين بمخاطبة الشباب بصيغة {Sie}. أما في العمل فبعض الشركات تستخدم {du} مع الجميع حتى المدير، وبعضها يبقى على {Sie}. استمع إلى زملائك أو اسأل مباشرة.
+
+## ماذا يتغير في الجملة؟
+يأتي الفعل مع {Sie} بصيغة الجمع حتى لو خاطبت شخصًا واحدًا، كما نقول في الرسائل الرسمية «تفضلتم» لشخص واحد. وتُكتب {Sie} و{Ihnen} و{Ihr} دائمًا بحرف كبير.
+
+- {Woher kommst du? Wie ist dein Name?}
+- {Woher kommen Sie? Wie ist Ihr Name?}
+
+مع {Sie} نستخدم {Herr} أو {Frau} واسم العائلة: {Guten Tag, Frau Berger.} وانتبه: في كثير من البلاد العربية يُقال «السيد أحمد» بالاسم الأول، أما في الألمانية فيأتي بعد {Herr} و{Frau} اسم العائلة. وإذا خاطبت عدة أصدقاء فقل {ihr}: {Kommt ihr mit?}
+
+## من يعرض استخدام {du}؟
+جرت العادة أن يعرضه الأكبر سنًا في الحياة الخاصة، وصاحب المنصب الأعلى في العمل:
+
+- {Wollen wir uns duzen? Ich bin Petra.} هل نرفع الكلفة؟ أنا بيترا.
+- {Gern, ich bin Samir.} بكل سرور، أنا سمير.
+
+بعد ذلك تبقيان على {du}. وإن كنت تفضل الانتظار فقل بلطف: {Ich würde lieber noch beim Sie bleiben.}
+
+## إذا أخطأت
+الأمر بسيط: {Entschuldigung, ich meinte natürlich Sie.} (عذرًا، قصدت {Sie} طبعًا.) وإذا احترت فاسأل: {Sagen wir Du oder Sie?}
+
+> انتبه إلى أول سؤال يوجَّه إليك. إذا سمعت {Kommen Sie von hier?} فأجب بصيغة {Sie}.
+
+حضّر الصيغتين لأول لقاء بمساعدة مقال [التعريف بالنفس](tag:01-07)، وستجد ما يفيدك في الوظيفة في صفحة [الألمانية للعمل](page:work).
+
+quiz: تطلب المساعدة في دائرة حكومية من موظفة لا تعرفها. أي سؤال يناسب الموقف؟
+- [ ] {Kannst du mir bitte helfen?}
+- [x] {Können Sie mir bitte helfen?}
+- [ ] {Könnt ihr mir bitte helfen?}
+! مع شخص بالغ لا تعرفه تستخدم {Sie}، ويكون الفعل {können}. أما {ihr} فلعدة أشخاص تخاطب كلًا منهم بصيغة {du}.

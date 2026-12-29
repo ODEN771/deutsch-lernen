@@ -1,0 +1,154 @@
+links: arabic, ausbildung, goethe, a1
+=== en
+titel: Learning German in Jordan, Lebanon, Syria and Iraq
+seo: Learn German in Jordan, Lebanon, Syria and Iraq
+meta: Learn German from Jordan, Lebanon, Syria, Palestine or Iraq: what your dialect changes, where Goethe exams exist and which A1 certificates count.
+alt: A woman with a suitcase waves goodbye at the airport
+---
+Many families in Jordan, Lebanon, Syria, Palestine and Iraq have relatives in Germany. If you want to join your husband or wife, A1 is usually the first goal. If you want to work or train there, plan for B1.
+
+## There is no “‘am” in German
+In Damascus, Amman and Beirut you say “‘am bākul” for “I am eating right now”. German has no special verb form for this. You use the normal present and, if you like, the word {gerade}.
+
+| English | German |
+| I am eating. | {Ich esse gerade.} |
+| She is working right now. | {Sie arbeitet gerade.} |
+| What are you doing? | {Was machst du gerade?} |
+
+Do not put {bin} in front of the verb because of English: {Ich bin essen} is not the right translation.
+
+quiz: How do you say “I am learning German right now”?
+- [ ] {Ich bin lernen Deutsch.}
+- [x] {Ich lerne gerade Deutsch.}
+- [ ] {Ich bin gerade lerne Deutsch.}
+! One verb is enough: {ich lerne}. The word {gerade} means “at this moment”.
+
+## Introduce yourself: some countries need an article
+- {Ich komme aus Jordanien.} I am from Jordan.
+- {Ich komme aus Syrien.} I am from Syria.
+- {Ich komme aus dem Libanon.} I am from Lebanon.
+- {Ich komme aus dem Irak.} I am from Iraq.
+
+{der Irak} and {der Libanon} are usually used with an article, so {aus} is followed by {dem}.
+
+## Sounds
+Iraqi Arabic already has “ch” and “g”, and often “p” in borrowed words, so {Deutsch, gut} and {Post} are easier for you. Speakers from the Levant should practise {p} and {b} and the difference between {i} and {e}: {bitten} and {beten} are two different verbs.
+
+## Exams
+- **Jordan:** the Goethe-Institut in Amman offers exams from A1 to C2.
+- **Lebanon:** the Goethe-Institut lists exams, among them A1 and B1.
+- **Iraq:** Iraq is on the Goethe-Institut’s list of exam countries. Ask for the current city and date.
+- **Syria:** we found no official Goethe exam location in Syria as of December 2026. Many people travel to a neighbouring country, so check the entry rules first.
+
+## Which A1 certificate counts?
+The rule depends on the German mission:
+
+| Mission | Named providers for A1 |
+| Amman | Goethe-Institut, ÖSD, telc, TestDaF |
+| Beirut | Goethe-Institut, ÖSD |
+| Erbil | Goethe-Institut, ÖSD |
+
+Amman and Beirut want a certificate that is not older than one year. Ask before you pay for an exam, because a telc certificate, for example, is not named everywhere.
+
+> Start with the [A1 course](page:a1). For work and training, continue with [Ausbildung for Arabs](page:ausbildung).
+=== de
+titel: Deutsch lernen in Jordanien, Libanon, Syrien und Irak
+seo: Deutsch lernen in Jordanien, Libanon, Syrien, Irak
+meta: Deutsch lernen in Jordanien, Libanon, Syrien, Palästina oder Irak: typische Fehler, Goethe-Prüfungen in der Region und Zertifikate für das Visum.
+alt: Eine Frau mit Koffer winkt am Flughafen zum Abschied
+---
+Viele Familien in der Region haben Verwandte in Deutschland. Für den Ehegattennachzug brauchst du meistens A1. Für eine Ausbildung brauchst du meistens B1.
+
+## Das Wort „gerade“
+Im Deutschen gibt es keine besondere Verbform für „jetzt im Moment“. Du benutzt das Präsens und das Wort „gerade“.
+
+- Ich esse gerade.
+- Sie arbeitet gerade.
+- Was machst du gerade?
+
+quiz: Du lernst in diesem Moment Deutsch. Was sagst du?
+- [ ] Ich bin lernen Deutsch.
+- [x] Ich lerne gerade Deutsch.
+- [ ] Ich bin gerade lerne Deutsch.
+! Ein Verb ist genug: „ich lerne“. „Gerade“ heißt „in diesem Moment“.
+
+## Stell dich vor: Länder mit Artikel
+- Ich komme aus Jordanien.
+- Ich komme aus Syrien.
+- Ich komme aus Palästina.
+- Ich komme aus dem Libanon.
+- Ich komme aus dem Irak.
+
+Meistens sagt man „der Irak“ und „der Libanon“. Nach „aus“ steht der Dativ, also „aus dem Irak“. Auch „der Jemen“ und „der Sudan“ haben oft einen Artikel. Auf die Frage „Wo?“ antwortest du so: Meine Eltern leben im Irak. Meine Schwester lebt in Jordanien.
+
+## Prüfungen
+- **Jordanien:** Goethe-Institut in Amman, A1 bis C2.
+- **Libanon:** Das Goethe-Institut nennt zum Beispiel A1 und B1.
+- **Irak:** Der Irak steht auf der Liste der Prüfungsländer. Frag nach Stadt und Termin.
+- **Syrien:** Wir haben im Dezember 2026 keinen offiziellen Goethe-Prüfungsort gefunden.
+
+## Welches A1-Zertifikat zählt?
+| Vertretung | Anbieter für A1 |
+| Amman | Goethe-Institut, ÖSD, telc, TestDaF |
+| Beirut | Goethe-Institut, ÖSD |
+| Erbil | Goethe-Institut, ÖSD |
+
+Amman und Beirut verlangen ein Zertifikat, das nicht älter als ein Jahr ist. Frag vor der Prüfung bei der Botschaft oder beim Konsulat nach. Zum Lernen beginnst du am besten mit dem [Kurs A1](page:a1). Mehr über den Beruf steht bei [Ausbildung](page:ausbildung).
+=== ar
+titel: تعلم الألمانية في الأردن ولبنان وسوريا والعراق
+seo: تعلم الألمانية في الأردن وسوريا ولبنان والعراق
+meta: تعلم الألمانية من الأردن أو لبنان أو سوريا أو فلسطين أو العراق: أخطاء من اللهجة وحلولها، وأماكن امتحان غوته، وشهادات A1 المقبولة للتأشيرة.
+alt: امرأة معها حقيبة سفر تلوّح مودّعة في المطار
+---
+لكثير من العائلات في الأردن ولبنان وسوريا وفلسطين والعراق أقارب في ألمانيا. إذا كنت تريد الالتحاق بزوجك أو زوجتك فهدفك الأول عادةً هو A1. وإذا كنت تريد العمل أو التدريب المهني فخطط للوصول إلى B1.
+
+## لا توجد «عم» في الألمانية
+نقول في دمشق وعمّان وبيروت «عم باكل»، ويقول العراقي «دا آكل»، للدلالة على ما يحدث الآن. وليس في الألمانية صيغة خاصة لذلك: استعمل المضارع العادي وأضف كلمة {gerade} إن أردت.
+
+| باللهجة | بالألمانية |
+| عم باكل | {Ich esse gerade.} |
+| عم تشتغل | {Sie arbeitet gerade.} |
+| شو عم تعمل؟ | {Was machst du gerade?} |
+
+ومن يعرف الإنجليزية يقع في خطأ آخر: يضع {bin} قبل الفعل مثل I am eating. فعل واحد يكفي.
+
+quiz: كيف تقول «أنا أتعلم الألمانية الآن»؟
+- [ ] {Ich bin lernen Deutsch.}
+- [x] {Ich lerne gerade Deutsch.}
+- [ ] {Ich bin gerade lerne Deutsch.}
+! يكفي فعل واحد: {ich lerne}. وكلمة {gerade} تعني «في هذه اللحظة».
+
+## عرّف بنفسك: بلدان لها أداة تعريف
+- {Ich komme aus Jordanien.} أنا من الأردن.
+- {Ich komme aus Syrien.} أنا من سوريا.
+- {Ich komme aus Palästina.} أنا من فلسطين.
+- {Ich komme aus dem Libanon.} أنا من لبنان.
+- {Ich komme aus dem Irak.} أنا من العراق.
+
+يُستعمل {der Irak} و{der Libanon} مع الأداة في الغالب، ولأن {aus} تأخذ {Dativ} تصبح {der} بعدها {dem}.
+
+## النطق بحسب لهجتك
+- **في العراق:** عندك الصوتان «چ» و«گ» من لهجتك، وكثيرًا ما تنطق «پ» في الكلمات الدخيلة. لذلك تسهل عليك {Deutsch} و{gut} و{Post}.
+- **في بلاد الشام:** تدرب على الفرق بين {p} و{b}، وعلى الفرق بين {i} و{e}: الفعل {bitten} معناه «يطلب»، والفعل {beten} معناه «يصلي».
+- **في لبنان:** إذا كنت تعرف الفرنسية فحرف {ü} عندك جاهز من «tu»، وحرف {ö} من «peu».
+
+## أين امتحان غوته في المنطقة؟
+- **الأردن:** يقدم معهد غوته في عمّان امتحانات من A1 إلى C2.
+- **لبنان:** يذكر معهد غوته امتحانات منها A1 وB1.
+- **العراق:** يظهر العراق في قائمة معهد غوته للبلدان التي تُجرى فيها الامتحانات. اسأل عن المدينة والموعد الحاليين.
+- **سوريا:** لم نجد حتى ديسمبر 2026 مكان امتحان رسميًا لمعهد غوته داخل سوريا. ومن يسافر إلى بلد مجاور فليتحقق من شروط الدخول أولًا.
+
+## أي شهادة A1 تقبلها البعثة الألمانية؟
+يختلف الأمر من بعثة إلى أخرى:
+
+| البعثة | الجهات المذكورة لشهادة A1 |
+| عمّان | معهد غوته وÖSD وtelc وTestDaF |
+| بيروت | معهد غوته وÖSD |
+| أربيل | معهد غوته وÖSD |
+
+تشترط عمّان وبيروت ألا يزيد عمر الشهادة على سنة. اسأل البعثة قبل أن تدفع رسوم الامتحان، فشهادة telc مثلًا غير مذكورة في كل مكان. هذه المعلومات حتى ديسمبر 2026.
+
+## خطوتك الأولى
+> ابدأ بالدروس المجانية في الحروف والأرقام، ثم انتقل إلى [دورة A1](page:a1). وتدرب على شكل الامتحان من [صفحة امتحان غوته](page:goethe).
+
+وللعمل والتدريب المهني اقرأ [دليل الأوسبيلدونغ للعرب](page:ausbildung).

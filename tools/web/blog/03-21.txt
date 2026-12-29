@@ -1,0 +1,117 @@
+tag: 03-21
+stufe: B1
+slug_de: johann-sebastian-bach-in-leipzig
+links: reading, b1, vocabulary
+siehe: 01-04, 02-22, 03-14
+vokabeln:
+- der Komponist, -en | composer | المؤلف الموسيقي
+- die Kantate, -n | cantata | الكانتاتا (عمل غنائي مع آلات موسيقية)
+- der Chor, ¨-e | choir | الجوقة
+- die Orgel, -n | organ (instrument) | الأرغن
+- das Werk, -e | work (of art) | العمل الفني
+- das Grab, ¨-er | grave | القبر
+- komponieren, komponiert, hat komponiert | to compose | يؤلف الموسيقى
+=== en
+titel: Johann Sebastian Bach and the city of Leipzig
+seo: Bach in Leipzig: his life, his work and his birthday
+meta: Why Bach has two birthdays, what he did in Leipzig for 27 years and where you can hear his music there today, with German words for reading about music.
+alt: Concert guests in the foyer of an old opera house
+---
+{Der Bach} is a small stream, and it is also the surname of a family that produced musicians for generations. The best-known of them, Johann Sebastian, was born in Eisenach, in today's Thuringia, in March 1685.
+
+## One birth, two dates
+In 1685 neighbouring German regions could disagree about what day it was. Protestant Eisenach still used the old Julian calendar, and there the day was 21 March. In the Gregorian calendar, which we use now, it was already 31 March. The Protestant territories only changed over in 1700. That is why some people remember Bach on the 21st and others on the 31st.
+
+## The long way to Leipzig
+Bach lost both parents as a child and grew up with an older brother. He then worked as an organist and court musician in several towns, among them Arnstadt, Mühlhausen, Weimar and Köthen.
+
+In 1723 he became {Thomaskantor} in Leipzig, and he kept the post until he died on 28 July 1750. The title comes from the church and school of St Thomas. He was responsible for the music in the city's main churches and for training the boys of the school choir. In his first years there he wrote a new cantata for many of the Sundays and church holidays. The St Matthew Passion was also written for Leipzig.
+
+| German | English |
+| {die Kantate} | cantata, a work for voices and instruments |
+| {die Passion} | the story of the suffering of Jesus, set to music |
+| {die Fuge} | fugue, a theme that enters in one voice after another |
+
+## Where to find him today
+His grave is inside {die Thomaskirche}, and a Bach monument from 1908 stands outside. The Bach Archive with its museum is just across the square. The St Thomas Choir, {der Thomanerchor}, still exists. As of 2026 it regularly sings in the church on Fridays and Saturdays; check the dates first, because the choir also has holidays and tours.
+
+In 2027 the city's Bach festival is planned for 10 to 20 June. Its motto is "Passion", because the St Matthew Passion turns 300.
+
+> The letters BWV in a concert programme stand for {Bach-Werke-Verzeichnis}, the catalogue of his works. The number helps you find exactly the piece you heard.
+
+## Read a short biography in German
+Biographies use the simple past a lot. Three forms carry you a long way: {er wurde geboren} (he was born), {er wurde Kantor} (he became cantor), {er starb} (he died). The dates follow a pattern too: {am} for a day, {im} for a month, and no preposition for a year: {1723 wurde Bach Thomaskantor.}
+
+Leipzig lies in Saxony and Eisenach in Thuringia: see [the 16 German states](tag:01-04).
+
+quiz: Complete the sentence: {Bach wurde ___ 21. März 1685 in Eisenach geboren.}
+- [ ] {im}
+- [x] {am}
+- [ ] {um}
+! A date with a day takes {am}. Use {im} for months ({im März}) and {um} for clock times ({um acht Uhr}).
+=== de
+titel: Johann Sebastian Bach: ein Musiker und seine Stadt
+seo: Johann Sebastian Bach in Leipzig: Leben und Werk
+meta: Warum hat Bach zwei Geburtstage? Was war seine Arbeit in Leipzig, und wo hört man dort heute seine Musik? Ein kurzer Lesetext für das Niveau B1.
+alt: Konzertgäste im Foyer eines alten Opernhauses
+---
+Wer in Leipzig vor der Thomaskirche steht, trifft Johann Sebastian Bach gleich zweimal: Draußen steht sein Denkmal, drinnen liegt sein Grab. Hier hat er 27 Jahre lang gearbeitet.
+
+## Zwei Geburtstage
+Bach wurde 1685 in Eisenach geboren. Dort galt noch der alte, julianische Kalender. Nach diesem Kalender war es der 21. März. Nach unserem heutigen Kalender war es schon der 31. März. Deshalb liest man manchmal zwei verschiedene Daten.
+
+## Thomaskantor in Leipzig
+Als Kind verlor Bach beide Eltern und lebte dann bei einem älteren Bruder. Später arbeitete er als Organist und Hofmusiker, zum Beispiel in Weimar und Köthen.
+
+1723 wurde er Thomaskantor in Leipzig. Er war für die Musik in den wichtigsten Kirchen der Stadt verantwortlich und bildete die Jungen im Schulchor aus. In den ersten Jahren komponierte er für viele Sonntage eine neue Kantate. Auch die Matthäus-Passion schrieb er für Leipzig. Am 28. Juli 1750 starb er dort.
+
+## Bach heute
+Der Thomanerchor singt noch immer in der Thomaskirche, regelmäßig am Freitag und am Samstag (Stand 2026). Schau vorher auf den Terminplan, denn der Chor hat auch Ferien und geht auf Reisen. Gegenüber der Kirche liegt das Bach-Museum. Vom 10. bis 20. Juni 2027 ist das Bachfest geplant. Das Motto heißt „Passion“, weil die Matthäus-Passion 300 Jahre alt wird.
+
+> In Konzertprogrammen steht oft die Abkürzung BWV. Sie bedeutet Bach-Werke-Verzeichnis. Mit der Nummer findest du das richtige Stück.
+
+## Drei Formen für Biografien
+- Er wurde 1685 geboren.
+- Er wurde Kantor.
+- Er starb 1750.
+
+Eisenach liegt in Thüringen, Leipzig liegt in Sachsen. Mehr dazu steht im Artikel über die [16 Bundesländer](tag:01-04).
+
+quiz: Ergänze: Bach wurde ___ 21. März 1685 in Eisenach geboren.
+- [ ] im
+- [x] am
+- [ ] um
+! Vor einem Datum mit Tag steht „am“. Bei Monaten sagt man „im“ (im März), bei Uhrzeiten „um“ (um acht Uhr).
+=== ar
+titel: يوهان سباستيان باخ ومدينة لايبزيغ
+seo: باخ في لايبزيغ: حياته وأعماله وسر عيدي ميلاده
+meta: لماذا يُذكر لميلاد باخ تاريخان؟ وماذا عمل في لايبزيغ طوال 27 عامًا؟ وأين تسمع موسيقاه هناك اليوم؟ مع عبارات ألمانية تساعدك على قراءة السير.
+alt: حضور حفل موسيقي في بهو دار أوبرا قديمة
+---
+قضى باخ في لايبزيغ 27 عامًا، أي أطول مدة أمضاها في وظيفة واحدة، وفيها دُفن. أما اسم عائلته فكلمة ألمانية عادية: {der Bach} تعني الجدول الصغير.
+
+## لماذا نجد تاريخين لميلاده؟
+وُلد يوهان سباستيان باخ عام 1685 في مدينة {Eisenach}، وكانت المدينة البروتستانتية ما زالت تتبع التقويم اليولياني القديم، فسُجل ميلاده في 21 مارس. وبحسب التقويم الغريغوري الذي نستخدمه اليوم كان ذلك اليوم 31 مارس. ولم تنتقل المناطق البروتستانتية في ألمانيا إلى الحساب الجديد إلا عام 1700. والأمر يشبه اختلاف موعد عيد الميلاد بين الكنائس الشرقية والغربية، فأصله أيضًا اختلاف التقويم.
+
+## من طفل يتيم إلى {Thomaskantor}
+فقد باخ والديه وهو طفل، فعاش عند أخ أكبر منه. ثم عمل عازف أرغن وموسيقيًا في البلاط في عدة مدن، منها {Weimar} و{Köthen}.
+
+في عام 1723 تولى في لايبزيغ منصب {Thomaskantor}، نسبة إلى كنيسة القديس توما ومدرستها، وبقي فيه حتى وفاته في 28 يوليو 1750. كان مسؤولًا عن الموسيقى في كنائس المدينة الرئيسية وعن تدريب صبيان جوقة المدرسة. وفي سنواته الأولى ألّف كانتاتا جديدة لكثير من أيام الأحد والأعياد، وللايبزيغ كتب أيضًا {Matthäus-Passion}، أي «آلام المسيح بحسب القديس متى».
+
+## أين تجده اليوم؟
+يقع قبره داخل {die Thomaskirche}، وأمامها تمثال له من عام 1908، وفي الجهة المقابلة متحف باخ. وما زالت جوقة {der Thomanerchor} تغني في الكنيسة بانتظام يومي الجمعة والسبت (حتى عام 2026)، لكن راجع المواعيد قبل الزيارة، فللجوقة عطل وجولات. ومن المقرر أن يقام مهرجان باخ من 10 إلى 20 يونيو 2027 تحت شعار {Passion}، احتفالًا بمرور 300 عام على {Matthäus-Passion}.
+
+> إذا رأيت الحروف BWV في برنامج حفلة، فهي اختصار {Bach-Werke-Verzeichnis}، أي فهرس أعمال باخ. بالرقم الذي يليها تجد المقطوعة نفسها.
+
+## ثلاث صيغ تفتح لك أي سيرة
+- {Er wurde 1685 geboren.} وُلد عام 1685.
+- {Er wurde Kantor.} أصبح كانتورًا.
+- {Er starb 1750.} توفي عام 1750.
+
+لاحظ أن السنة تأتي في الألمانية بلا حرف جر، بينما نقول في العربية «في عام 1723»: {1723 wurde Bach Thomaskantor.} أما اليوم فيسبقه {am} والشهر {im}. ولمعرفة موقع ساكسونيا وتورينغن على الخريطة، اقرأ عن [الولايات الألمانية الست عشرة](tag:01-04).
+
+quiz: أكمل الجملة: {Bach wurde ___ 21. März 1685 in Eisenach geboren.}
+- [ ] {im}
+- [x] {am}
+- [ ] {um}
+! قبل التاريخ الذي يتضمن اليوم نستخدم {am}. أما {im} فللشهور مثل {im März}، و{um} للساعة مثل {um acht Uhr}.

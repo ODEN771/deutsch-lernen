@@ -1,0 +1,168 @@
+tag: 01-07
+stufe: A1
+slug_de: sich-auf-deutsch-vorstellen
+links: a1, speaking, goethe, beginners
+siehe: 01-02, 01-08, 01-17
+vokabeln:
+- der Name, -n | name | اسم
+- heißen | to be called | يُدعى، اسمه
+- kommen aus | to come from | يأتي من، أصله من
+- wohnen | to live (in a place) | يسكن
+- der Beruf, -e | profession, job | مهنة
+- die Sprache, -n | language | لغة
+- buchstabieren | to spell | يتهجّى
+- das Hobby, -s | hobby | هواية
+=== en
+titel: How to introduce yourself in German
+seo: Introduce yourself in German: easy phrases (A1)
+meta: Say your name, country, job and hobbies in German. Ready-made sentences, the choice between du and Sie, typical mistakes and a short text to adapt.
+alt: A man and a woman introduce themselves and wave, with a world map behind them.
+---
+{Hallo, ich heiße Nora. Ich komme aus Ägypten und wohne in Leipzig.} With two sentences you have already introduced yourself. Below you can build your own version piece by piece.
+
+## Seven sentences, seven pieces of information
+
+| Topic | Sentence |
+| Name | {Ich heiße Nora Adel. / Mein Name ist Nora Adel.} |
+| Age | {Ich bin 28 Jahre alt.} |
+| Country | {Ich komme aus Ägypten.} |
+| Home | {Ich wohne in Leipzig.} |
+| Languages | {Ich spreche Arabisch, Englisch und ein bisschen Deutsch.} |
+| Job | {Ich bin Ingenieurin.} |
+| Hobby | {Ich koche gern.} |
+
+Most countries have no article: {aus Syrien, aus Indien, aus Spanien}. A few do, and then the form changes: {aus der Türkei, aus dem Irak, aus den USA}. Learn the one you need for yourself.
+
+## Asking the other person
+
+Use {du} with children, friends, fellow students and in many informal groups. Use {Sie} with adults you do not know, at an office or at the doctor's. If you are not sure, start with {Sie}.
+
+- {Wie heißt du? / Wie heißen Sie?}
+- {Woher kommst du? / Woher kommen Sie?}
+- {Was machst du beruflich? / Was machen Sie beruflich?}
+
+After you hear the name, say {Freut mich!} That is the short German version of "Nice to meet you".
+
+## Three mistakes to avoid
+
+1. **Age with {haben}.** {Ich habe 28 Jahre} is wrong. German uses {sein}: {Ich bin 28 Jahre alt.}
+2. **An article before the job.** Say {Ich bin Lehrer}, not {Ich bin ein Lehrer}. Women normally use the form with {-in}: {Ich bin Lehrerin.}
+3. **{Ich bin gut} for "I'm fine".** The correct answer is {Mir geht es gut.}
+
+## Spelling your name
+
+On the phone or at an office you may hear {Können Sie das bitte buchstabieren?} Practise your surname until it comes without thinking. The German {E} sounds roughly like "ay" and the {I} like "ee", so English speakers often mix them up. The free alphabet lessons in our course for [German beginners](page:beginners) train exactly this.
+
+## Your text to copy
+
+{Hallo! Ich heiße … und bin … Jahre alt. Ich komme aus … und wohne jetzt in … . Ich spreche … und lerne Deutsch. Ich bin … von Beruf. In meiner Freizeit … ich gern.}
+
+> Say it aloud five times and look at the text less each time. Then try it without paper.
+
+An introduction like this is also the first speaking task in the [Goethe A1 exam](page:goethe), so the practice pays off twice. For the minutes after "hello", take these [small talk phrases](tag:01-02) with you.
+
+quiz: Which sentence is correct?
+- [ ] {Ich habe 30 Jahre alt.}
+- [x] {Ich bin 30 Jahre alt.}
+- [ ] {Ich bin alt 30 Jahre.}
+! For age, German uses {sein} together with {Jahre alt}. The short form {Ich bin 30} is correct too.
+=== de
+titel: Sich vorstellen: Name, Land, Beruf und Hobbys
+seo: Sich auf Deutsch vorstellen: Sätze für A1
+meta: Wie heißt du? Woher kommst du? Mit diesen einfachen Sätzen stellst du dich auf Deutsch vor. Mit Beispieltext, du und Sie und typischen Fehlern.
+alt: Ein Mann und eine Frau stellen sich vor und winken, hinter ihnen ist eine Weltkarte.
+---
+Hallo, ich heiße Nora. Ich komme aus Ägypten und wohne in Leipzig. Und du? So stellst du dich auf Deutsch vor.
+
+## Sätze über dich
+
+| Thema | Satz |
+| Name | Ich heiße Nora Adel. |
+| Alter | Ich bin 28 Jahre alt. |
+| Land | Ich komme aus Ägypten. |
+| Wohnort | Ich wohne in Leipzig. |
+| Sprachen | Ich spreche Arabisch und ein bisschen Deutsch. |
+| Beruf | Ich bin Ingenieurin. |
+| Hobby | Ich koche gern. |
+
+Manche Länder haben einen Artikel: Ich komme aus **der** Türkei, aus **dem** Irak, aus **den** USA.
+
+## Fragen mit du und Sie
+
+„Du“ sagst du zu Freunden, Kindern und oft im Deutschkurs. „Sie“ sagst du zu Erwachsenen, die du nicht kennst.
+
+- Wie heißt du? / Wie heißen Sie?
+- Woher kommst du? / Woher kommen Sie?
+- Was machst du beruflich? / Was machen Sie beruflich?
+
+Dann sagst du: „Freut mich!“
+
+## Achtung, Fehler!
+
+- Falsch: Ich habe 28 Jahre. Richtig: Ich **bin** 28 Jahre alt.
+- Falsch: Ich bin ein Lehrer. Richtig: Ich bin **Lehrer**.
+- Eine Frau sagt: Ich bin **Lehrerin**.
+
+## Dein Text
+
+Hallo! Ich heiße … und bin … Jahre alt. Ich komme aus … und wohne jetzt in … . Ich spreche … und lerne Deutsch. Ich bin … von Beruf.
+
+> Sprich den Text fünfmal laut. Dann sprichst du ohne Papier.
+
+In der [Goethe-Prüfung A1](page:goethe) stellst du dich auch vor. Du möchtest danach weitersprechen? Hier sind [fünf Sätze für Small Talk](tag:01-02).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich habe 30 Jahre alt.
+- [x] Ich bin 30 Jahre alt.
+- [ ] Ich bin alt 30 Jahre.
+! Beim Alter sagst du „sein“ und „Jahre alt“. Kurz geht auch: Ich bin 30.
+=== ar
+titel: كيف تقدّم نفسك باللغة الألمانية؟
+seo: التعريف بالنفس بالألمانية: جمل سهلة للمبتدئين
+meta: جمل جاهزة للتعريف بنفسك بالألمانية: الاسم والعمر والبلد والمهنة والهواية، مع الفرق بين du وSie، وأخطاء شائعة لدى العرب، ونص تكمله بنفسك.
+alt: رجل وامرأة يعرّفان بنفسيهما ويلوّحان وخلفهما خريطة العالم.
+---
+{Hallo, ich heiße Nora. Ich komme aus Ägypten und wohne in Leipzig.} بهاتين الجملتين تكون قد عرّفت بنفسك. وفيما يلي بقية القطع لتبني تعريفك الخاص.
+
+## جملة لكل معلومة
+
+| الموضوع | الجملة |
+| الاسم | {Ich heiße Nora Adel.} |
+| العمر | {Ich bin 28 Jahre alt.} |
+| البلد | {Ich komme aus Ägypten.} |
+| السكن | {Ich wohne in Leipzig.} |
+| اللغات | {Ich spreche Arabisch und ein bisschen Deutsch.} |
+| المهنة | {Ich bin Ingenieurin.} |
+| الهواية | {Ich koche gern.} |
+
+معظم أسماء البلدان بلا أداة: {aus Syrien, aus Marokko, aus Jordanien}. وبعضها يحتاج إلى أداة: {aus dem Irak, aus dem Libanon, aus dem Jemen, aus der Türkei}. احفظ صيغة بلدك.
+
+## du أم Sie؟
+
+قل {du} للأصدقاء والأطفال وزملاء الدورة غالبًا، وقل {Sie} لبالغ لا تعرفه أو في دائرة رسمية. وإذا ترددت فابدأ بـ{Sie}.
+
+- {Wie heißt du? / Wie heißen Sie?}
+- {Woher kommst du? / Woher kommen Sie?}
+- {Was machst du beruflich? / Was machen Sie beruflich?}
+
+وبعد أن تسمع الاسم قل {Freut mich!} أي «تشرفنا».
+
+## أخطاء تأتي من الترجمة
+
+- **نسيان الفعل:** نقول في العربية «أنا مهندس» بلا فعل، وفي الألمانية لا بد من {bin}: {Ich bin Ingenieur.}
+- **العمر:** لا تترجم «عمري 28 سنة» حرفيًا، بل قل {Ich bin 28 Jahre alt.}
+- **أداة قبل المهنة:** الصحيح {Ich bin Lehrer} دون {ein}. والمرأة تقول عادة {Ich bin Lehrerin}، فالنهاية {-in} تشبه تاء التأنيث.
+
+## نصّك الجاهز
+
+{Hallo! Ich heiße … und bin … Jahre alt. Ich komme aus … und wohne jetzt in … . Ich spreche … und lerne Deutsch. Ich bin … von Beruf.}
+
+> كرّره بصوت عالٍ خمس مرات، وانظر إلى الورقة أقل في كل مرة.
+
+وقد يُطلب منك تهجئة اسمك: {Können Sie das bitte buchstabieren?} تدرّب على ذلك في دروس الأبجدية المجانية ضمن [الألمانية للمبتدئين](page:beginners). والتعريف بالنفس هو أيضًا أول مهمة في التحدث في [امتحان غوته A1](page:goethe). وبعد التعارف ستنفعك [عبارات الحديث القصير](tag:01-02).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich habe 30 Jahre alt.}
+- [x] {Ich bin 30 Jahre alt.}
+- [ ] {Ich bin alt 30 Jahre.}
+! مع العمر نستعمل الفعل {sein} مع عبارة {Jahre alt}. ويصح أيضًا الاختصار {Ich bin 30}.

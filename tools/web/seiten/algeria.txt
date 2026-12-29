@@ -1,0 +1,139 @@
+links: arabic, ausbildung, grammar, goethe
+=== en
+titel: Learning German in Algeria: use your French grammar
+seo: Learn German in Algeria: exams, visa level, grammar
+meta: Learn German in Algeria: how French grammar helps with the German past tense, where to take the Goethe exam and which level the embassy asks for.
+alt: A student with books and a map walks away from the university
+---
+Many Algerians learn German as their third or fourth language. That is an advantage: the German past tense works almost like the French “passé composé”, so you can start telling stories early.
+
+## The past tense with haben and sein
+| French | German | Helper verb |
+| j’ai mangé | {ich habe gegessen} | {haben} |
+| j’ai travaillé | {ich habe gearbeitet} | {haben} |
+| je suis allé | {ich bin gegangen} | {sein} |
+| je suis resté | {ich bin geblieben} | {sein} |
+
+The idea is the same: a helper verb and a participle, and verbs of movement take “to be”. There are two differences. In German the participle goes to the end: {Ich habe gestern in Oran gearbeitet.} And reflexive verbs take {haben}: “je me suis lavé” becomes {ich habe mich gewaschen}.
+
+quiz: How do you say “je me suis levé tôt”?
+- [x] {Ich bin früh aufgestanden.}
+- [ ] {Ich habe früh aufgestanden.}
+- [ ] {Ich bin mich früh aufgestanden.}
+! {aufstehen} is a change of position, so it takes {sein}. It is not reflexive in German.
+
+## Introduce yourself
+- {Ich komme aus Algerien, aus Constantine.} I am from Algeria, from Constantine.
+- {Ich bin Algerier.} (man) {Ich bin Algerierin.} (woman)
+- {Meine Muttersprachen sind Kabylisch und Arabisch.} My first languages are Kabyle and Arabic.
+- {Ich habe in Algier studiert.} I studied in Algiers.
+
+There is no article before the nationality, just as in French “je suis algérien”. But German writes it with a capital letter, because {Algerier} is a noun.
+
+## Do not take the gender from French
+Compare {der Tisch} (la table), {das Auto} (la voiture) and {die Garage} (le garage). For sun and moon Arabic is the better guide: {die Sonne} is feminine and {der Mond} masculine, just like in Arabic.
+
+## Where to take the exam
+The Goethe-Institut in Algiers offers exams from A1 to C2. We found no official exam location outside Algiers and no public price list as of December 2026, so ask the institute about dates, fees and places. Seats can fill up; plan several months ahead. A school that prepares you is not always an official exam centre.
+
+## Which level the embassy asks for
+The German embassy in Algiers names at least B1 for qualified vocational training. For joining a spouse it asks for an A1 certificate, as the original with a copy. Ask the embassy which providers it accepts and how Algerian documents must be authenticated.
+
+> Money, contract and application are explained on the page about [Ausbildung for Arabs](page:ausbildung).
+=== de
+titel: Deutsch lernen in Algerien: Französisch hilft bei der Grammatik
+seo: Deutsch lernen in Algerien: Prüfung und Grammatik
+meta: Deutsch lernen in Algerien: So hilft dir Französisch beim Perfekt, hier findest du die Goethe-Prüfung und dieses Niveau verlangt die Botschaft.
+alt: Ein Student geht mit Büchern und einem Stadtplan von der Universität weg
+---
+Kannst du Französisch? Dann ist das deutsche Perfekt leicht für dich. Es funktioniert fast wie das „passé composé“.
+
+## Perfekt mit haben und sein
+| Französisch | Deutsch | Hilfsverb |
+| j’ai mangé | ich habe gegessen | haben |
+| j’ai travaillé | ich habe gearbeitet | haben |
+| je suis allé | ich bin gegangen | sein |
+| je suis resté | ich bin geblieben | sein |
+
+Zwei Dinge sind anders. Das Partizip steht am Ende: Ich habe gestern in Oran gearbeitet. Und reflexive Verben haben „haben“: Ich habe mich gewaschen.
+
+quiz: Wie sagt man „je me suis levé tôt“ auf Deutsch?
+- [x] Ich bin früh aufgestanden.
+- [ ] Ich habe früh aufgestanden.
+- [ ] Ich bin mich früh aufgestanden.
+! „Aufstehen“ bildet das Perfekt mit „sein“. Das Verb ist im Deutschen nicht reflexiv.
+
+## Stell dich vor
+- Ich komme aus Algerien, aus Constantine.
+- Ich bin Algerier. / Ich bin Algerierin.
+- Meine Muttersprachen sind Kabylisch und Arabisch.
+- Ich habe in Algier studiert.
+
+Vor „Algerier“ steht hier kein Artikel. Das Wort ist ein Nomen, also schreibst du es groß. Auf Französisch ist das anders: „je suis algérien“. Das Adjektiv „algerisch“ schreibst du klein: Ich koche gern algerisches Essen.
+
+## Der Artikel ist oft anders
+„La table“ heißt „der Tisch“, „la voiture“ heißt „das Auto“. Bei Sonne und Mond hilft dir Arabisch: die Sonne ist feminin, der Mond ist maskulin.
+
+## Prüfungen in Algerien
+Das Goethe-Institut in Algier bietet Prüfungen von A1 bis C2 an. Eine offizielle Preisliste haben wir im Dezember 2026 nicht gefunden. Frag das Institut nach Terminen und Preisen und plane früh.
+
+## Für das Visum
+Die deutsche Botschaft in Algier nennt mindestens B1 für eine qualifizierte Ausbildung. Für den Ehegattennachzug brauchst du ein Zertifikat A1. Mehr steht auf der Seite über die [Ausbildung](page:ausbildung).
+=== ar
+titel: تعلم الألمانية في الجزائر: استفد من قواعد الفرنسية
+seo: تعلم الألمانية في الجزائر: الامتحان والتأشيرة
+meta: تعلم الألمانية للجزائريين: كيف تفهم الماضي الألماني من خلال الفرنسية، وأين امتحان معهد غوته في الجزائر، وأي مستوى تطلبه السفارة الألمانية.
+alt: طالب يحمل كتبًا وخريطة ويغادر الجامعة
+---
+الألمانية عند كثير من الجزائريين هي اللغة الثالثة أو الرابعة، وهذه ميزة حقيقية. فالماضي الألماني {Perfekt} يعمل تقريبًا مثل «passé composé» الفرنسي، ولذلك تستطيع أن تحكي عن يومك في وقت مبكر.
+
+## الماضي مع {haben} و{sein}
+| الفرنسية | الألمانية | الفعل المساعد |
+| j’ai mangé | {ich habe gegessen} | {haben} |
+| j’ai travaillé | {ich habe gearbeitet} | {haben} |
+| je suis allé | {ich bin gegangen} | {sein} |
+| je suis resté | {ich bin geblieben} | {sein} |
+
+الفكرة واحدة: فعل مساعد مع اسم مفعول، وأفعال الانتقال تأخذ {sein} كما تأخذ «être». لكن هناك فرقان مهمان:
+
+- **اسم المفعول في آخر الجملة:** {Ich habe gestern in Oran gearbeitet.} عملت أمس في وهران.
+- **الأفعال الانعكاسية مع {haben}:** «je me suis lavé» تصبح {ich habe mich gewaschen}.
+
+quiz: كيف تقول بالألمانية «استيقظت ونهضت باكرًا» (je me suis levé tôt)؟
+- [x] {Ich bin früh aufgestanden.}
+- [ ] {Ich habe früh aufgestanden.}
+- [ ] {Ich bin mich früh aufgestanden.}
+! الفعل {aufstehen} يدل على تغيّر الوضع، فيأخذ {sein}. وهو ليس انعكاسيًا بالألمانية.
+
+## عرّف بنفسك وبلدك
+- {Ich komme aus Algerien, aus Constantine.} أنا من الجزائر، من قسنطينة.
+- {Ich bin Algerier.} أنا جزائري. {Ich bin Algerierin.} أنا جزائرية.
+- {Meine Muttersprachen sind Kabylisch und Arabisch.} لغتاي الأم هما القبائلية والعربية.
+- {Ich habe in Algier studiert.} درست في الجزائر العاصمة.
+
+انتبه: {Algerien} هي البلد و{Algier} هي العاصمة. وتُكتب {Algerier} بحرف كبير لأنها اسم، بخلاف «algérien» في الفرنسية.
+
+## لا تنقل جنس الكلمة من الفرنسية
+| الفرنسية | الألمانية | العربية |
+| la table (مؤنث) | {der Tisch} مذكر | الطاولة: مؤنث |
+| la voiture (مؤنث) | {das Auto} محايد | السيارة: مؤنث |
+| le soleil (مذكر) | {die Sonne} مؤنث | الشمس: مؤنث |
+| la lune (مؤنث) | {der Mond} مذكر | القمر: مذكر |
+
+في الشمس والقمر توافق الألمانية العربية وتخالف الفرنسية. أما في الباقي فلا بد من الحفظ. وهناك قاعدة سهلة: الكلمات المنتهية بـ {-tion} مؤنثة في اللغتين، مثل {die Situation} و{die Information}.
+
+## امتحان الألمانية في الجزائر
+يقدم معهد غوته في الجزائر العاصمة امتحانات من A1 إلى C2. ولم نجد حتى ديسمبر 2026 مكان امتحان رسميًا للمعهد خارج العاصمة ولا قائمة أسعار منشورة. اسأل المعهد مباشرة عن المواعيد والرسوم والأماكن، خصوصًا إذا كنت تسكن في وهران أو قسنطينة، وخطط قبل أشهر لأن الأماكن قد تمتلئ.
+
+> لا تخلط بين مركز يحضّرك للامتحان ومركز معتمد لإجرائه. الشهادة تأتي من الجهة المعتمدة فقط.
+
+تعرّف إلى أجزاء الامتحان في [صفحة امتحان غوته](page:goethe).
+
+## ماذا تطلب السفارة الألمانية في الجزائر؟
+- **الأوسبيلدونغ:** مستوى B1 على الأقل للتدريب المهني المؤهِّل.
+- **الالتحاق بالزوج أو الزوجة:** شهادة A1 أصلية مع نسخة منها.
+
+اسأل السفارة عن الجهات التي تقبل شهاداتها وعن طريقة تصديق الوثائق الجزائرية. أما العقد والمبلغ الشهري وخطوات التقديم فتجدها في [دليل الأوسبيلدونغ للعرب](page:ausbildung).
+
+## من أين تبدأ؟
+ابدأ بالحروف والأصوات، ثم المضارع، وانتقل إلى الماضي في وقت مبكر لأنه سهل عليك. واكتب كل مساء ثلاث جمل عن يومك: {Heute habe ich Kaffee getrunken.} وتجد القواعد مرتبة في [صفحة القواعد](page:grammar).

@@ -1,0 +1,145 @@
+tag: 10-20
+stufe: A2
+slug_de: drachen-steigen-lassen-im-herbst
+links: vocabulary, a2, speaking
+siehe: 11-11, 08-22, 07-06
+vokabeln:
+- der Drachen, - | kite | طائرة ورقية
+- der Drache, -n | dragon | تنين
+- die Schnur, ¨-e | string, line | خيط
+- die Wiese, -n | meadow | مرج، مساحة عشبية
+- der Wind, -e | wind | ريح
+- basteln, bastelt, hat gebastelt | to make things (crafts) | يصنع أشياء يدوية
+- die Laterne, -n | lantern | فانوس
+- festhalten, hält fest, hat festgehalten | to hold tight | يمسك بإحكام
+=== en
+titel: Drachen steigen: autumn with children
+seo: Drachen steigen lassen: autumn with kids in Germany
+meta: Kites, chestnuts and home-made lanterns: what many children in Germany do in autumn, which rules apply to kites, and the German sentences for the meadow.
+alt: People play football on a meadow in a park while someone plays the guitar under a big tree
+---
+Dragons fly over German fields in October, at least by name. A kite is {der Drachen}, and the word is a close relative of {der Drache}, the dragon. One small {-n} separates the toy from the monster.
+
+## A meadow, some wind, a long string
+Flying a kite is {einen Drachen steigen lassen}, literally "to let a kite rise". After the harvest many fields are empty and the wind is stronger than in summer, so autumn is a popular season for it. Some places even hold a {Drachenfest}, where people show very large or unusual kites.
+
+Sentences you will hear outside:
+
+- {Halt die Schnur gut fest!} Hold the string tight.
+- {Lauf gegen den Wind!} Run against the wind.
+- {Er fliegt! Schau mal, wie hoch!} It is flying. Look how high.
+- {Oh nein, er hängt im Baum.} Oh no, it is stuck in the tree.
+
+In the past the verb looks unusual: {Wir haben einen Drachen steigen lassen.} There is no {gelassen}, because {lassen} comes together with a second verb. You can read more about this in [the article on lassen](tag:08-22).
+
+## Two rules and two warnings
+Kites share the sky with aircraft, so German air traffic rules apply (as of 2026):
+
+1. If the string is longer than 100 metres, you need permission.
+2. Closer than 1.5 kilometres to an airfield, kites are forbidden. This includes small ones and the landing places of some hospitals.
+
+Stay far away from power lines, and take the kite down before a thunderstorm. If it does get caught in a power line, let go of the string at once, keep away and call the police or the electricity network operator.
+
+## When it rains: basteln
+{Basteln} is hard to translate. It means making things with paper, glue and whatever is there. Typical for autumn are {Kastanienmännchen}, little figures made of chestnuts and matches, and pictures with dried leaves.
+
+In many nurseries and primary schools the children also make {Laternen} at this time. They need them for the lantern walks around 11 November, which you can read about in [St Martin's Day](tag:11-11).
+
+> Autumn holidays are different in every state. Ask a family: {Wann habt ihr Herbstferien?}
+
+## Invite somebody
+{Am Samstag ist es windig. Wollen wir einen Drachen steigen lassen? Wir treffen uns um drei auf der Wiese. Bringt warme Jacken mit!}
+
+Four short sentences, and you have planned an afternoon. If you want to learn together with your children, there are more ideas in [German with children](tag:07-06).
+
+quiz: What does {Wir lassen am Sonntag einen Drachen steigen} mean?
+- [ ] We are reading a story about a dragon on Sunday.
+- [x] We are flying a kite on Sunday.
+- [ ] We are leaving the kite at home on Sunday.
+! {Steigen} is to rise, and {steigen lassen} is to make something rise. The word is {der Drachen} here, the kite.
+=== de
+titel: Drachen steigen lassen: Herbst mit Kindern
+seo: Drachen steigen lassen: Herbst mit Kindern, A2
+meta: Drachen, Kastanien und Laternen: Das machen viele Kinder im Herbst. Mit einfachen Sätzen für die Wiese und zwei wichtigen Regeln.
+alt: Menschen spielen im Park Fußball, und unter einem großen Baum spielt jemand Gitarre
+---
+Im Herbst sieht man oft bunte Drachen am Himmel. Viele Kinder und auch Erwachsene haben daran Spaß. Achtung: Der Drachen ist ein Spielzeug. Der Drache ist ein Tier aus dem Märchen.
+
+## Auf der Wiese
+Man sagt: „Wir lassen einen Drachen steigen.“ Dafür braucht man eine große Wiese, Wind und eine lange Schnur. Im Herbst ist es oft windig, und viele Felder sind leer.
+
+Diese Sätze hörst du draußen:
+
+- Halt die Schnur gut fest!
+- Lauf gegen den Wind!
+- Schau mal, wie hoch er fliegt!
+- Oh nein, er hängt im Baum.
+
+Im Perfekt heißt es: Wir haben einen Drachen steigen lassen. Mehr zu diesem Verb findest du im Text über [lassen](tag:08-22).
+
+## Wichtige Regeln
+Für Drachen gibt es in Deutschland Regeln (Stand 2026):
+
+1. Die Schnur ist länger als 100 Meter? Dann brauchst du eine Erlaubnis.
+2. Ein Flugplatz ist weniger als 1,5 Kilometer entfernt? Dann ist es verboten.
+
+Geh nie in die Nähe von Stromleitungen. Hol den Drachen vor einem Gewitter herunter. Hängt der Drachen in einer Stromleitung? Dann lass die Schnur sofort los, bleib weg und ruf die Polizei an.
+
+## Bei Regen: basteln
+Beim Basteln macht man Dinge mit Papier, Schere und Kleber. Im Herbst basteln viele Kinder kleine Figuren aus Kastanien. Im Kindergarten und in der Grundschule basteln sie oft auch Laternen. Damit gehen sie im November durch die Straßen. Warum? Das liest du im Text über den [Martinstag](tag:11-11).
+
+> Die Herbstferien sind nicht überall gleich. Frag eine Familie: Wann habt ihr Herbstferien?
+
+## Eine Einladung
+Am Samstag ist es windig. Wollen wir einen Drachen steigen lassen? Wir treffen uns um drei Uhr auf der Wiese. Bringt warme Jacken mit!
+
+quiz: Was bedeutet der Satz „Wir lassen am Sonntag einen Drachen steigen“?
+- [ ] Wir lesen am Sonntag ein Märchen.
+- [x] Wir spielen am Sonntag draußen mit einem Drachen.
+- [ ] Wir lassen den Drachen am Sonntag zu Hause.
+! Der Drachen steigt, das heißt: Er fliegt nach oben. Das geht nur draußen und mit Wind.
+=== ar
+titel: الطائرات الورقية والفوانيس: خريف الأطفال في ألمانيا
+seo: خريف الأطفال في ألمانيا: طائرات ورقية وفوانيس
+meta: طائرات ورقية وكستناء وفوانيس من صنع الأطفال: ماذا تفعل العائلات في خريف ألمانيا، وما قواعد الطيران بالخيط، والجمل الألمانية التي تحتاجها.
+alt: أشخاص يلعبون كرة القدم في حديقة وآخر يعزف على الغيتار تحت شجرة كبيرة
+---
+ترتبط الطائرات الورقية في ذاكرة كثيرين منا بالصيف والسطوح والشواطئ. أما في ألمانيا فموسمها المحبوب هو الخريف، حين تشتد الريح وتفرغ الحقول بعد الحصاد.
+
+## تنين أم طائرة ورقية؟
+الطائرة الورقية هي {der Drachen}، والتنين هو {der Drache}. بين اللعبة والوحش حرف {-n} واحد، والكلمتان من أصل واحد. ونقول {einen Drachen steigen lassen}، أي حرفيًا «ترك الطائرة ترتفع». وتقيم بعض الأماكن مهرجانًا اسمه {Drachenfest} تُعرض فيه طائرات كبيرة وغريبة الأشكال.
+
+جمل تسمعها في المرج:
+
+- {Halt die Schnur gut fest!} أمسك الخيط جيدًا!
+- {Lauf gegen den Wind!} اركض عكس الريح!
+- {Schau mal, wie hoch er fliegt!} انظر كم يحلّق عاليًا!
+- {Oh nein, er hängt im Baum.} يا للأسف، لقد علقت بالشجرة.
+
+وفي الماضي نقول: {Wir haben einen Drachen steigen lassen.} لاحظ أننا لا نقول {gelassen}، والسبب في مقال [الفعل lassen](tag:08-22).
+
+## قواعد يجب معرفتها
+تسري على الطائرات الورقية قواعد الطيران الألمانية (حتى عام 2026):
+
+1. إذا زاد طول الخيط على 100 متر احتجت إلى تصريح.
+2. يُمنع إطلاقها على بعد أقل من 1.5 كيلومتر من أي مطار، ويشمل ذلك المطارات الصغيرة ومهابط المروحيات عند بعض المستشفيات.
+
+ابتعد كثيرًا عن خطوط الكهرباء، وأنزل الطائرة قبل العاصفة الرعدية. وإذا علقت بخط كهرباء فاترك الخيط فورًا، وابتعد، واتصل بالشرطة أو بشركة شبكة الكهرباء.
+
+## وإذا نزل المطر؟
+يأتي دور {basteln}، وهو فعل يصعب نقله بكلمة واحدة: صنع أشياء باليد من ورق وصمغ وما تيسّر. ومن أعمال الخريف المعروفة {Kastanienmännchen}، وهي شخصيات صغيرة من الكستناء وأعواد الثقاب.
+
+وفي كثير من رياض الأطفال والمدارس الابتدائية يصنع الصغار فوانيس {Laternen}. قد تذكّرك بفانوس رمضان، غير أن مناسبتها مختلفة: مسيرات المساء حول 11 نوفمبر، كما تقرأ في مقال [يوم القديس مارتن](tag:11-11).
+
+> تختلف عطلة الخريف من ولاية إلى أخرى. اسأل: {Wann habt ihr Herbstferien?} متى عطلة الخريف عندكم؟
+
+## وجّه دعوة
+{Am Samstag ist es windig. Wollen wir einen Drachen steigen lassen? Wir treffen uns um drei Uhr auf der Wiese. Bringt warme Jacken mit!}
+
+أي: السبت يوم عاصف. ما رأيكم أن نطيّر طائرة ورقية؟ نلتقي في الثالثة في المرج، وأحضروا سترات دافئة.
+
+quiz: ما معنى {Wir lassen am Sonntag einen Drachen steigen}؟
+- [ ] نقرأ يوم الأحد قصة عن تنين.
+- [x] نطيّر يوم الأحد طائرة ورقية.
+- [ ] نترك الطائرة الورقية يوم الأحد في البيت.
+! {steigen} تعني «يرتفع»، و{steigen lassen} تعني أن تجعل الشيء يرتفع. والكلمة هنا {der Drachen} أي الطائرة الورقية.

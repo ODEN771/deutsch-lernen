@@ -1,0 +1,212 @@
+links: a1, b1, telc, grammar
+=== en
+titel: German A2 course: connect your sentences
+seo: German A2 course: grammar, exercises, topics
+meta: Learn how German A2 works: dative table, word order after weil and dass, past tenses, ten everyday topics and two exercises with answers.
+alt: A man buys vegetables at a market
+---
+A2 is the level where German becomes useful for real errands. You explain why you are late, describe a pain to a doctor and ask for a lost bag. Three things make this possible: the dative, the past and longer sentences.
+
+## Dative: the case for “to whom” and “where”
+
+Many learners fear the dative, yet the table is small. Look at the last column first.
+
+| Gender | Nominative | Accusative | Dative |
+| masculine | {der Freund} | {den Freund} | {dem Freund} |
+| feminine | {die Ärztin} | {die Ärztin} | {der Ärztin} |
+| neuter | {das Kind} | {das Kind} | {dem Kind} |
+| plural | {die Kinder} | {die Kinder} | {den Kindern} |
+
+You need it after certain verbs ({Ich helfe dem Kind.}), after prepositions such as {mit}, {bei}, {nach}, {von} and {zu} ({Ich fahre mit dem Bus.}) and for the person who receives something: {Ich schenke der Ärztin Blumen.}
+
+Some prepositions take both cases. Movement to a place needs the accusative: {Ich lege das Buch auf den Tisch.} A position needs the dative: {Das Buch liegt auf dem Tisch.}
+
+quiz: Complete: {Ich hänge das Bild an … Wand.}
+- [ ] {der}
+- [x] {die}
+- [ ] {den}
+! The picture moves to the wall, so {an} takes the accusative. {Wand} is feminine: {an die Wand}. Later it hangs {an der Wand}.
+
+## Weil, dass, wenn: wait for the verb
+
+In a clause with {weil}, {dass} or {wenn}, the conjugated verb goes to the very end.
+
+- {Ich komme später, weil der Bus Verspätung hat.}
+- {Ich glaube, dass die Wohnung zu teuer ist.}
+- {Wenn ich Zeit habe, besuche ich dich.}
+
+In the third example the {wenn} clause comes first. It fills position one, so the main clause begins with its verb.
+
+## Two past tenses with separate jobs
+
+When people talk about their day, they mostly use the {Perfekt}: {Ich habe mein Handy verloren.} {Ich bin zum Fundbüro gegangen.} Verbs of movement from A to B usually take {sein}. For {sein}, {haben} and modal verbs, the short {Präteritum} is common in speech too: {Ich war müde.} {Ich hatte Fieber.} {Ich musste warten.}
+
+quiz: Which sentence is correct?
+- [ ] {Wir haben gestern nach Bonn gefahren.}
+- [x] {Wir sind gestern nach Bonn gefahren.}
+- [ ] {Wir sind gestern nach Bonn gefahrt.}
+! {Fahren} describes movement to a place here, so it takes {sein}. The participle is {gefahren}.
+
+## Ten lessons, ten situations
+
+| Lesson | You deal with | Language focus |
+| 1 {Feste und Einladungen} | invitations, presents | dative |
+| 2 {Eine neue Wohnung} | flat hunting, furnishing | comparisons |
+| 3 {Neu in einer Großstadt} | city life, opinions | {weil}, {dass} |
+| 4 {Geld, Bank und Fundbüro} | bank, lost property | {Präteritum} |
+| 5 {Gesundheit und Arztbesuch} | body, doctor | giving advice |
+| 6 {Mode, Einkaufen und Stadtfeste} | clothes, festivals | {deshalb} |
+| 7 {Eine Städtereise planen} | accommodation, directions | polite questions |
+| 8 {Schule, Ausbildung, Studium} | schools, choosing a job | relative clauses |
+| 9 {Bewerbung und Praktikum} | CV, interview | passive |
+| 10 {Ferien und Urlaub} | holidays, camping | {wenn} and {als} |
+
+## A message at A2
+
+{Hallo Tom, vielen Dank für die Einladung. Ich komme gern, aber ich kann erst um acht Uhr da sein, weil ich bis sieben arbeite. Soll ich einen Salat mitbringen? Liebe Grüße, Dana}
+
+The message thanks, accepts, gives a reason and asks a question. Write one like it twice a week with a new occasion.
+
+> Keep a list of your ten most frequent mistakes. At A2 the same three or four usually come back.
+
+## Before and after this course
+
+If verb position two is still shaky, repeat [A1](page:a1) first. All A2 lessons are premium; only ten basic lessons are free. Premium also has three practice sets each in the style of Goethe, [telc Deutsch A2](page:telc) and ÖSD. After that, [B1](page:b1) asks for opinions and longer texts.
+=== de
+titel: Deutsch A2: Sätze verbinden und vom Alltag erzählen
+seo: Deutsch A2 Kurs: Grammatik, Themen, Übungen
+meta: Dativ, weil und dass, Perfekt und Präteritum: Hier findest du die wichtigste A2-Grammatik mit Beispielen, zehn Themen und zwei Übungen.
+alt: Ein Mann kauft Gemüse auf einem Markt
+---
+Mit A2 kannst du viele Dinge im Alltag selbst machen. Du sagst dem Arzt, was wehtut. Du erklärst, warum du zu spät kommst. Dafür brauchst du den Dativ, die Vergangenheit und längere Sätze.
+
+## Der Dativ
+
+| Genus | Nominativ | Akkusativ | Dativ |
+| maskulin | der Freund | den Freund | dem Freund |
+| feminin | die Ärztin | die Ärztin | der Ärztin |
+| neutral | das Kind | das Kind | dem Kind |
+| Plural | die Kinder | die Kinder | den Kindern |
+
+Der Dativ steht nach Verben wie helfen: Ich helfe dem Kind. Er steht auch nach mit, bei, nach, von und zu: Ich fahre mit dem Bus.
+
+Wohin? Ich lege das Buch auf den Tisch (Akkusativ). Wo? Das Buch liegt auf dem Tisch (Dativ).
+
+quiz: Ergänze: Ich hänge das Bild an … Wand.
+- [ ] der
+- [x] die
+- [ ] den
+! Wohin hänge ich das Bild? An die Wand (Akkusativ). Danach hängt es an der Wand (Dativ).
+
+## Weil, dass und wenn
+
+Das Verb steht am Ende.
+
+- Ich komme später, weil der Bus Verspätung hat.
+- Ich glaube, dass die Wohnung zu teuer ist.
+- Wenn ich Zeit habe, besuche ich dich.
+
+## Über gestern sprechen
+
+Im Gespräch benutzt man oft das Perfekt: Ich habe mein Handy verloren. Ich bin zum Fundbüro gegangen. Bei sein, haben und Modalverben ist das Präteritum üblich: Ich war müde. Ich hatte Fieber. Ich musste warten.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Wir haben gestern nach Bonn gefahren.
+- [x] Wir sind gestern nach Bonn gefahren.
+- [ ] Wir sind gestern nach Bonn gefahrt.
+! „Fahren“ ist hier eine Bewegung zu einem Ort. Das Perfekt hat „sein“, das Partizip heißt „gefahren“.
+
+## Die zehn Lektionen
+
+| Lektion | Thema | Grammatik und Sprache |
+| 1 Feste und Einladungen | Einladung, Geschenke | Dativ |
+| 2 Eine neue Wohnung | Wohnungssuche | Vergleiche |
+| 3 Neu in einer Großstadt | Stadt, Meinung | weil, dass |
+| 4 Geld, Bank und Fundbüro | Bank, Fundbüro | Präteritum |
+| 5 Gesundheit und Arztbesuch | Körper, Arzt | Ratschläge |
+| 6 Mode, Einkaufen und Stadtfeste | Kleidung, Feste | deshalb |
+| 7 Eine Städtereise planen | Unterkunft, Wege | höflich fragen |
+| 8 Schule, Ausbildung, Studium | Schule, Beruf | Relativsätze |
+| 9 Bewerbung und Praktikum | Lebenslauf, Gespräch | Passiv |
+| 10 Ferien und Urlaub | Urlaub, Camping | wenn, als |
+
+## Eine Nachricht auf A2
+
+Hallo Tom, vielen Dank für die Einladung. Ich komme gern, aber ich kann erst um acht Uhr da sein, weil ich bis sieben arbeite. Soll ich einen Salat mitbringen? Liebe Grüße, Dana
+
+Schreib zweimal pro Woche so eine Nachricht. Nimm jedes Mal ein neues Thema.
+
+## Vorher und nachher
+
+Ist die Position vom Verb noch schwer? Dann wiederhole zuerst [A1](page:a1). Alle A2-Lektionen sind Premium. Premium enthält auch je drei Übungsprüfungen im Format von Goethe, [telc Deutsch A2](page:telc) und ÖSD. Danach kommt [B1](page:b1).
+=== ar
+titel: مستوى A2 في الألمانية: من جمل قصيرة إلى حديث مترابط
+seo: دورة ألماني A2: قواعد وتمارين وموضوعات
+meta: شرح مبسط لأهم قواعد A2: حالة Dativ وترتيب الجملة بعد weil وdass وصيغ الماضي، مع عشرة موضوعات من الحياة اليومية وتمرينين.
+alt: رجل يشتري الخضار من السوق
+---
+في مستوى A2 تصبح الألمانية أداة لقضاء شؤونك: تشرح سبب تأخرك، وتصف ألمك للطبيب، وتسأل عن حقيبة ضائعة. تحتاج لذلك إلى ثلاثة أمور: حالة {Dativ} والماضي والجمل الطويلة.
+
+## حالة Dativ من دون خوف
+
+في العربية تتغير حركة آخر الاسم، وفي الألمانية تتغير الأداة قبله. ابدأ بالعمود الأخير.
+
+| الجنس | {Nominativ} | {Akkusativ} | {Dativ} |
+| مذكر | {der Freund} | {den Freund} | {dem Freund} |
+| مؤنث | {die Ärztin} | {die Ärztin} | {der Ärztin} |
+| محايد | {das Kind} | {das Kind} | {dem Kind} |
+| جمع | {die Kinder} | {die Kinder} | {den Kindern} |
+
+تأتي هذه الحالة بعد أفعال مثل {helfen}: {Ich helfe dem Kind.} وبعد حروف مثل {mit} و{bei} و{nach} و{von} و{zu}: {Ich fahre mit dem Bus.} ومع الشخص الذي يتلقى الشيء: {Ich schenke der Ärztin Blumen.}
+
+ولبعض حروف الجر حالتان. الحركة نحو المكان تأخذ {Akkusativ}: {Ich lege das Buch auf den Tisch.} والوجود في المكان يأخذ {Dativ}: {Das Buch liegt auf dem Tisch.}
+
+quiz: أكمل: {Ich hänge das Bild an … Wand.}
+- [ ] {der}
+- [x] {die}
+- [ ] {den}
+! تنتقل الصورة إلى الحائط، فيأخذ حرف الجر {an} حالة {Akkusativ}: {an die Wand}. وبعد تعليقها نقول {an der Wand}.
+
+## انتظر الفعل حتى آخر الجملة
+
+بعد {weil} و{dass} و{wenn} يقف الفعل المصرَّف في النهاية. هذا يختلف عن العربية، حيث يأتي الفعل بعد «لأن» واسمها مباشرة في الغالب.
+
+- {Ich komme später, weil der Bus Verspätung hat.}
+- {Ich glaube, dass die Wohnung zu teuer ist.}
+- {Wenn ich Zeit habe, besuche ich dich.}
+
+## صيغتان للماضي
+
+عند الحديث عن اليوم يستخدم الناس غالبًا {Perfekt}: {Ich habe mein Handy verloren.} و{Ich bin zum Fundbüro gegangen.} ومع أفعال الانتقال من مكان إلى آخر نستخدم عادةً {sein}. أما {sein} و{haben} وأفعال مثل {müssen} و{können} فتشيع معها صيغة {Präteritum}: {Ich war müde.} و{Ich hatte Fieber.} و{Ich musste warten.}
+
+quiz: أي جملة صحيحة؟
+- [ ] {Wir haben gestern nach Bonn gefahren.}
+- [x] {Wir sind gestern nach Bonn gefahren.}
+- [ ] {Wir sind gestern nach Bonn gefahrt.}
+! يدل {fahren} هنا على الانتقال إلى مكان، فيأخذ {sein}، وصيغة {Partizip II} منه {gefahren}.
+
+## عشرة دروس لعشرة مواقف
+
+| الدرس | الموقف | التركيز اللغوي |
+| 1 {Feste und Einladungen} | الدعوات والهدايا | {Dativ} |
+| 2 {Eine neue Wohnung} | البحث عن شقة وتأثيثها | المقارنة |
+| 3 {Neu in einer Großstadt} | حياة المدينة والرأي | {weil} و{dass} |
+| 4 {Geld, Bank und Fundbüro} | البنك والمفقودات | {Präteritum} |
+| 5 {Gesundheit und Arztbesuch} | الجسم والطبيب | تقديم النصائح |
+| 6 {Mode, Einkaufen und Stadtfeste} | شراء الملابس والمهرجانات | {deshalb} |
+| 7 {Eine Städtereise planen} | الإقامة ووصف الطريق | السؤال بلطف |
+| 8 {Schule, Ausbildung, Studium} | المدرسة واختيار المهنة | جمل الوصل |
+| 9 {Bewerbung und Praktikum} | السيرة الذاتية والمقابلة | المبني للمجهول |
+| 10 {Ferien und Urlaub} | العطلة والتخييم | {wenn} و{als} |
+
+## رسالة بمستوى A2
+
+{Hallo Tom, vielen Dank für die Einladung. Ich komme gern, aber ich kann erst um acht Uhr da sein, weil ich bis sieben arbeite. Soll ich einen Salat mitbringen? Liebe Grüße, Dana}
+
+في الرسالة شكر وقبول وسبب وسؤال. اكتب رسالة مثلها مرتين في الأسبوع، وغيّر المناسبة كل مرة.
+
+> دوّن أكثر عشرة أخطاء تكررها. ستجد أن ثلاثة أو أربعة منها تعود دائمًا.
+
+## قبل هذه الدورة وبعدها
+
+إن كان موقع الفعل ما زال يربكك فراجع [A1](page:a1) أولًا. دروس A2 كلها ضمن الاشتراك المميز، ومعها ثلاثة نماذج تدريبية لكل من امتحانات غوته و[telc A2](page:telc) و{ÖSD}. بعد ذلك ينتظرك [B1](page:b1) بنصوص أطول وتعبير عن الرأي.

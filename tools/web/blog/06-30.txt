@@ -1,0 +1,159 @@
+tag: 06-30
+stufe: A2
+slug_de: halbjahr-deutsch-lernen-rueckblick
+links: writing, speaking, exercises
+siehe: 06-18, 04-06, 05-25
+vokabeln:
+- der Rückblick, -e | look back, review | نظرة إلى الوراء، مراجعة
+- der Fortschritt, -e | progress | تقدم
+- das Ziel, -e | goal | هدف
+- vergleichen, vergleicht, hat verglichen | to compare | يقارن
+- wiederholen, wiederholt, hat wiederholt | to repeat, to review | يعيد، يراجع
+- schwierig | difficult | صعب
+- schaffen, schafft, hat geschafft | to manage, to achieve | ينجز، يتمكن من
+- stolz (auf + Akk.) | proud (of) | فخور (بـ)
+=== en
+titel: Review your first half-year of German
+seo: Review your German: a one-hour half-year check
+meta: Half the year is over. Take one hour, four questions and a sheet of paper to see what your German can do now and what to change until December.
+alt: A woman holds up a card happily while others clap, a golden cup stands on the table
+---
+Take the German text you wrote in January, a message, a homework page or a note, and read it now. If you find a mistake that you would not make today, you already have your first proof of progress. Give yourself an hour to look for the rest.
+
+## Minutes 1 to 20: collect proof
+Your memory is a poor judge, because it notices what is missing. So work with things you can hold or hear:
+
+- an old text and a new one on the same topic
+- your vocabulary cards or word list
+- a listening text that was too hard some months ago
+- a one-minute recording: {Das habe ich im ersten Halbjahr gemacht.}
+
+If you have no old texts, write five sentences now and put the date on them. In December they will be your "before" picture. A [tiny diary](tag:02-28) does this job all year round.
+
+## Minutes 21 to 40: four questions
+Answer in German, in short sentences.
+
+| Question | Example answer |
+| {Was kann ich jetzt?} | {Ich kann einen Termin machen.} |
+| {Was ist noch schwierig?} | {Schnelle Gespräche sind schwierig.} |
+| {Was hat mir geholfen?} | {Das Lernen im Zug hat geholfen.} |
+| {Was habe ich nicht benutzt?} | {Das dicke Grammatikbuch.} |
+
+Be concrete. "My German is bad" cannot be repaired. "I do not understand numbers on the phone" can.
+
+## Minutes 41 to 55: stop, keep, start
+Now decide on three things, one for each line:
+
+1. **Stop:** one method you do not use anyway. Put the book away without a guilty feeling.
+2. **Keep:** one habit that worked, at the same time and in the same place.
+3. **Start:** one new exercise for your biggest gap, small enough for a bad day.
+
+An example: {Ich lese keine langen Wortlisten mehr. Ich höre weiter jeden Morgen zehn Minuten. Neu: Ich telefoniere einmal pro Woche auf Deutsch.}
+
+> One new habit is enough. Three at once usually last until the first busy week.
+
+## The last five minutes: set a date
+Write down when you will check again, for example at the end of September. If you have missed weeks, do not try to make up for them. Sort your cards, begin with the old ones and follow the idea of [spaced repetition](tag:04-06). If you are not sure what is possible by December, read [how long German takes](tag:06-18). And if everything works but nothing seems to move, the article on the [B1 plateau](tag:05-25) is for you.
+
+Then tell someone about it. {Ich bin stolz auf meinen Fortschritt} is a good sentence, and after this hour you can say why.
+
+quiz: Which sentence is a goal that you can really check?
+- [ ] {Ich will besser Deutsch sprechen.}
+- [x] {Ich rufe im Juli zweimal auf Deutsch in einer Praxis oder einem Geschäft an.}
+- [ ] {Ich muss mehr lernen.}
+! The second sentence says what, how often and when. At the end of July you can answer with yes or no.
+=== de
+titel: Ein halbes Jahr Deutsch: dein Rückblick
+seo: Rückblick beim Deutschlernen: ein halbes Jahr
+meta: Das halbe Jahr ist vorbei. Mit vier Fragen und einer Stunde Zeit siehst du, was du schon kannst und was du bis Dezember ändern möchtest.
+alt: Eine Frau hält fröhlich eine Karte hoch, andere klatschen, auf dem Tisch steht ein goldener Pokal
+---
+Such einen deutschen Text, den du im Januar geschrieben hast. Lies ihn noch einmal. Findest du einen Fehler, den du heute nicht mehr machst? Dann hast du etwas gelernt. Nimm dir jetzt eine Stunde für deinen Rückblick.
+
+## 20 Minuten: sammeln
+Du brauchst Dinge, die du sehen oder hören kannst:
+
+- einen alten und einen neuen Text
+- deine Wortkarten oder deine Wortliste
+- einen Hörtext, der früher zu schwer war
+- eine Aufnahme von einer Minute: „Das habe ich im ersten Halbjahr gemacht.“
+
+Du hast keine alten Texte? Dann schreib heute fünf Sätze und das Datum. Im Dezember kannst du vergleichen. Auch ein [kleines Tagebuch](tag:02-28) hilft.
+
+## 20 Minuten: vier Fragen
+
+| Frage | Beispiel |
+| Was kann ich jetzt? | Ich kann einen Termin machen. |
+| Was ist noch schwierig? | Schnelle Gespräche sind schwierig. |
+| Was hat mir geholfen? | Das Lernen im Zug hat geholfen. |
+| Was habe ich nicht benutzt? | Das dicke Grammatikbuch. |
+
+Schreib genau. „Mein Deutsch ist schlecht“ hilft dir nicht. „Ich verstehe Zahlen am Telefon nicht“ ist besser, denn das kannst du üben.
+
+## 15 Minuten: drei Entscheidungen
+1. **Aufhören:** Was machst du nicht mehr?
+2. **Weitermachen:** Was war gut?
+3. **Anfangen:** Welche kleine Übung ist neu?
+
+Ein Beispiel: Ich lese keine langen Wortlisten mehr. Ich höre weiter jeden Morgen zehn Minuten. Neu: Ich telefoniere einmal pro Woche auf Deutsch.
+
+> Eine neue Gewohnheit ist genug.
+
+## 5 Minuten: ein neues Datum
+Wann machst du den nächsten Rückblick? Schreib das Datum in deinen Kalender, zum Beispiel Ende September. Du hast ein paar Wochen nicht gelernt? Das ist kein Problem. Fang mit den alten Karten an und [wiederhole sie mit Pausen](tag:04-06). Wie viel Zeit du für dein Ziel brauchst, liest du im Text über [realistische Ziele](tag:06-18).
+
+Erzähl danach jemandem von deinem Rückblick: „Ich bin stolz auf meinen Fortschritt.“
+
+quiz: Welches Ziel kannst du wirklich kontrollieren?
+- [ ] Ich will besser Deutsch sprechen.
+- [x] Ich rufe im Juli zweimal auf Deutsch in einer Praxis oder einem Geschäft an.
+- [ ] Ich muss mehr lernen.
+! Der zweite Satz sagt: was, wie oft und wann. Ende Juli kannst du mit Ja oder Nein antworten.
+=== ar
+titel: نصف عام مع الألمانية: راجع تقدمك في ساعة
+seo: كيف تقيس تقدمك في الألمانية بعد نصف عام؟
+meta: انتصف العام. ساعة واحدة وأربعة أسئلة تكشف لك ما صرت تتقنه بالألمانية وما يستحق التغيير حتى ديسمبر، مع خطة بسيطة وأمثلة.
+alt: امرأة ترفع بطاقة بفرح والآخرون يصفقون وعلى الطاولة كأس ذهبية
+---
+ابحث عن نص ألماني كتبته في يناير، رسالة أو واجبًا أو ملاحظة، واقرأه الآن. هل وجدت خطأ لم تعد تقع فيه؟ هذا أول دليل على تقدمك. خصص ساعة واحدة للبحث عن بقية الأدلة.
+
+## أول 20 دقيقة: اجمع الأدلة
+الذاكرة قاضٍ غير عادل، لأنها تنتبه إلى ما ينقصك أكثر مما تنتبه إلى ما تعلمته. لذلك اعتمد على أشياء تراها أو تسمعها:
+
+- نص قديم وآخر جديد في الموضوع نفسه
+- بطاقات الكلمات أو قائمتك
+- نص استماع كان صعبًا قبل شهور
+- تسجيل من دقيقة واحدة: {Das habe ich im ersten Halbjahr gemacht.} هذا ما فعلته في النصف الأول من العام.
+
+لا تملك نصوصًا قديمة؟ اكتب الآن خمس جمل وضع عليها التاريخ، وستقارن بها في ديسمبر. ويؤدي [دفتر يوميات صغير](tag:02-28) هذه المهمة طوال السنة.
+
+## 20 دقيقة: أربعة أسئلة
+أجب بالألمانية وبجمل قصيرة:
+
+| السؤال | مثال |
+| {Was kann ich jetzt?} ماذا أستطيع الآن؟ | {Ich kann einen Termin machen.} |
+| {Was ist noch schwierig?} ما الذي ما زال صعبًا؟ | {Schnelle Gespräche sind schwierig.} |
+| {Was hat mir geholfen?} ما الذي ساعدني؟ | {Das Lernen im Zug hat geholfen.} |
+| {Was habe ich nicht benutzt?} ما الذي لم أستعمله؟ | {Das dicke Grammatikbuch.} |
+
+كن محددًا. عبارة «لغتي ضعيفة» لا علاج لها، أما «لا أفهم الأرقام على الهاتف» فمشكلة يمكن التدرب عليها.
+
+## 15 دقيقة: ثلاثة قرارات
+1. **توقف** عن طريقة لا تستعملها أصلًا، وأعد الكتاب إلى الرف بلا شعور بالذنب.
+2. **استمر** في عادة نجحت، في الوقت نفسه والمكان نفسه.
+3. **ابدأ** تمرينًا جديدًا واحدًا لأكبر ثغرة لديك، صغيرًا بحيث تنجزه حتى في يوم متعب.
+
+مثال: {Ich lese keine langen Wortlisten mehr. Ich höre weiter jeden Morgen zehn Minuten. Neu: Ich telefoniere einmal pro Woche auf Deutsch.} لن أقرأ قوائم كلمات طويلة بعد الآن. سأواصل الاستماع عشر دقائق كل صباح. والجديد: مكالمة بالألمانية مرة في الأسبوع.
+
+> عادة جديدة واحدة تكفي. «قليل دائم خير من كثير منقطع».
+
+## آخر 5 دقائق: حدد موعدًا
+اكتب في تقويمك موعد المراجعة القادمة، في نهاية سبتمبر مثلًا. وإن انقطعت أسابيع فلا تحاول تعويضها دفعة واحدة، بل ابدأ بالبطاقات القديمة على طريقة [التكرار المتباعد](tag:04-06). ولتعرف ما يمكن بلوغه حتى ديسمبر اقرأ [كم يستغرق تعلم الألمانية](tag:06-18). وإن شعرت أنك تراوح مكانك مع أن كل شيء يسير، فاقرأ عن [مرحلة الركود في B1](tag:05-25).
+
+ثم أخبر شخصًا بما وجدت: {Ich bin stolz auf meinen Fortschritt.} أنا فخور بتقدمي.
+
+quiz: أي هدف تستطيع أن تتحقق منه فعلًا؟
+- [ ] {Ich will besser Deutsch sprechen.}
+- [x] {Ich rufe im Juli zweimal auf Deutsch in einer Praxis oder einem Geschäft an.}
+- [ ] {Ich muss mehr lernen.}
+! الجملة الثانية تحدد ماذا وكم مرة ومتى، فتستطيع في نهاية يوليو أن تجيب بنعم أو لا.

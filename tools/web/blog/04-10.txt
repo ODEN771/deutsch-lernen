@@ -1,0 +1,156 @@
+tag: 04-10
+stufe: A2
+slug_de: nebensaetze-mit-weil-und-dass
+links: grammar, a2, exercises
+siehe: 01-11, 01-29, 05-20
+vokabeln:
+- der Nebensatz, ¨-e | subordinate clause | جملة فرعية
+- der Hauptsatz, ¨-e | main clause | جملة رئيسية
+- der Grund, ¨-e | reason | سبب
+- weil | because | لأن
+- dass | that (conjunction) | أنّ
+- das Komma, -s | comma | فاصلة
+- hoffen, hofft, hat gehofft | to hope | يأمل
+=== en
+titel: Weil and dass: why the verb goes to the end
+seo: Weil and dass: German word order with examples
+meta: After weil and dass the German verb moves to the end. Learn the rule with modal verbs, Perfekt and separable verbs, plus commas and a quiz.
+alt: Two friends talk on a terrace at sunset with speech bubbles above them
+---
+Two friends are sitting on a terrace. {„Warum lachst du?“ – „Weil ich an gestern denke.“} Look at the last word of the answer. The verb has left its usual second place and is waiting at the end, and it does so after {weil} and {dass} every time in written German.
+
+## From statement to reason
+Start with a normal sentence and put {weil} in front of it:
+
+- {Ich habe Hunger.}
+- {Ich koche, weil ich Hunger habe.}
+
+Everything stays in the same order. Only the conjugated verb travels to the end. {Dass} works in the same way after verbs like {glauben, hoffen, wissen} and {sagen}:
+
+- {Der Film ist gut. Ich glaube, dass der Film gut ist.}
+- {Mia kommt morgen. Ich hoffe, dass Mia morgen kommt.}
+
+In English you can often leave out "that". In German, if {dass} disappears, the verb goes back to position two: {Ich glaube, der Film ist gut.}
+
+## When there are two verbs
+The conjugated part is always the last word.
+
+| Main clause | With {weil} |
+| {Ich muss arbeiten.} | {weil ich arbeiten muss} |
+| {Ich habe gut geschlafen.} | {weil ich gut geschlafen habe} |
+| {Der Zug fährt um acht ab.} | {weil der Zug um acht abfährt} |
+
+The third line is a small present: [separable verbs](tag:01-29) come back together, so you do not have to split them.
+
+## If the weil part comes first
+You can turn the sentence round. Then the whole {weil} part counts as position one, and the main verb follows directly after the comma:
+
+- {Weil es regnet, bleiben wir zu Hause.}
+
+Two verbs now stand side by side with a comma between them. This is the [verb-second rule](tag:01-11) at work, only with a very long first position.
+
+> There is always a comma between the main clause and the {weil} or {dass} part, whichever comes first.
+
+## Three traps
+1. **{Denn} is different.** It also gives a reason, but the word order does not change: {Ich koche, denn ich habe Hunger.}
+2. **{Dass} is not {das}.** If you can replace the word with {dieses} or {welches}, write {das}. If not, write {dass}.
+3. **Spoken German is looser.** In conversation you will hear {weil} with the verb in second place. Understand it, but do not write it in an exam.
+
+For practice, answer three questions about your day, each with {weil}: {Warum lernst du Deutsch? Warum bist du müde? Warum isst du das gern?} Say the verb a little louder at the end. More ways to connect sentences are in our article on [useful connectors](tag:05-20).
+
+quiz: {Warum bist du müde?} Which answer is correct in written German?
+- [ ] {Weil ich habe schlecht geschlafen.}
+- [x] {Weil ich schlecht geschlafen habe.}
+- [ ] {Weil habe ich schlecht geschlafen.}
+! After {weil} the conjugated verb comes last. In the Perfekt this is {habe}, and the participle {geschlafen} stands directly before it.
+=== de
+titel: Weil und dass: Das Verb steht am Ende
+seo: Nebensätze mit weil und dass einfach erklärt
+meta: Ich lerne, weil ich morgen einen Test habe: Lerne, wo das Verb nach weil und dass steht, wie das Perfekt funktioniert und wohin das Komma kommt.
+alt: Zwei Freunde sprechen bei Sonnenuntergang auf einer Terrasse, über ihnen sind Sprechblasen
+---
+„Warum lachst du?“ – „Weil ich an gestern denke.“ Wo steht das Verb in der Antwort? Es steht am Ende. Das ist nach „weil“ und „dass“ die Regel.
+
+## So baust du den Satz
+- Ich habe Hunger. Ich koche, weil ich Hunger habe.
+- Der Film ist gut. Ich glaube, dass der Film gut ist.
+
+Die anderen Wörter bleiben auf ihrem Platz. Nur das Verb geht ans Ende. Mit „weil“ nennst du einen Grund. „Dass“ steht oft nach Verben wie glauben, hoffen, wissen und sagen.
+
+## Es gibt zwei Verben?
+Das konjugierte Verb ist immer das letzte Wort.
+
+| Hauptsatz | mit weil |
+| Ich muss arbeiten. | weil ich arbeiten muss |
+| Ich habe gut geschlafen. | weil ich gut geschlafen habe |
+| Der Zug fährt um acht ab. | weil der Zug um acht abfährt |
+
+Bei [trennbaren Verben](tag:01-29) kommen die zwei Teile wieder zusammen.
+
+## Der Nebensatz steht am Anfang
+Dann kommt nach dem Komma sofort das Verb:
+
+- Weil es regnet, bleiben wir zu Hause.
+
+Der ganze Nebensatz ist Position 1. Das Verb „bleiben“ steht auf Position 2.
+
+> Zwischen Hauptsatz und Nebensatz steht immer ein Komma.
+
+## Pass auf
+1. Nach „denn“ ändert sich die Wortstellung nicht: Ich koche, denn ich habe Hunger.
+2. Kannst du „dieses“ oder „welches“ sagen? Dann schreibst du „das“. Sonst schreibst du „dass“.
+3. Im Gespräch hörst du nach „weil“ manchmal das Verb auf Position 2. Schreib das nicht in der Prüfung.
+
+Beantworte jetzt drei Fragen mit „weil“: Warum lernst du Deutsch? Warum bist du müde? Warum isst du das gern? Noch mehr Verbindungen findest du bei [deshalb, trotzdem und außerdem](tag:05-20).
+
+quiz: Warum bist du müde? Welche Antwort ist im geschriebenen Deutsch richtig?
+- [ ] Weil ich habe schlecht geschlafen.
+- [x] Weil ich schlecht geschlafen habe.
+- [ ] Weil habe ich schlecht geschlafen.
+! Nach „weil“ steht das konjugierte Verb am Ende. Im Perfekt ist das „habe“. Direkt davor steht „geschlafen“.
+=== ar
+titel: الجملة الفرعية مع weil وdass: الفعل في النهاية
+seo: شرح weil وdass في الألمانية: ترتيب الجملة
+meta: بعد weil وdass ينتقل الفعل الألماني إلى آخر الجملة. تعلّم القاعدة مع الأفعال المساعدة والماضي والأفعال المنفصلة وموضع الفاصلة، مع اختبار.
+alt: صديقان يتحدثان على شرفة عند الغروب وفوقهما فقاعات كلام
+---
+في العربية يطلب كل من «لأنّ» و«أنّ» اسمًا بعده: «لأنّ الجوَّ بارد». وفي الألمانية تغيّر {weil} و{dass} الجملة أيضًا، لكن ما يتأثر هو الفعل: ينتقل إلى آخرها. {Warum lachst du? – Weil ich an gestern denke.} لماذا تضحك؟ لأنني أفكر في أمس.
+
+## من جملة عادية إلى سبب
+خذ جملة بسيطة وضع {weil} قبلها:
+
+- {Ich habe Hunger.} أنا جائع.
+- {Ich koche, weil ich Hunger habe.} أطبخ لأنني جائع.
+
+يبقى كل شيء في مكانه إلا الفعل المصرَّف. وتعمل {dass} بالطريقة نفسها بعد أفعال مثل {glauben} و{hoffen} و{wissen} و{sagen}:
+
+- {Ich glaube, dass der Film gut ist.} أظن أن الفيلم جيد.
+- {Ich hoffe, dass Mia morgen kommt.} آمل أن تأتي ميا غدًا.
+
+## إذا كان في الجملة فعلان
+الكلمة الأخيرة هي دائمًا الفعل المصرَّف:
+
+| الجملة الرئيسية | بعد {weil} |
+| {Ich muss arbeiten.} | {weil ich arbeiten muss} |
+| {Ich habe gut geschlafen.} | {weil ich gut geschlafen habe} |
+| {Der Zug fährt um acht ab.} | {weil der Zug um acht abfährt} |
+
+وفي السطر الثالث خبر سار: [الأفعال المنفصلة](tag:01-29) تعود كلمة واحدة في الجملة الفرعية.
+
+## إذا بدأت بالسبب
+يمكنك أن تقدّم جملة {weil}، فتُحسب كلها موقعًا أول، ويأتي فعل الجملة الرئيسية بعد الفاصلة مباشرة: {Weil es regnet, bleiben wir zu Hause.} لأن السماء تمطر، نبقى في البيت. وهذه هي [قاعدة الفعل في الموقع الثاني](tag:01-11) نفسها.
+
+> الفاصلة إلزامية بين الجملة الرئيسية والجملة الفرعية، بخلاف العربية حيث نكتب «لأن» بلا فاصلة في الغالب.
+
+## ثلاثة أمور تنتبه لها
+1. {Denn} تعني «لأن» أيضًا، لكنها لا تغيّر الترتيب: {Ich koche, denn ich habe Hunger.}
+2. لا تخلط بين {dass} و{das}. إذا أمكنك أن تستبدل بالكلمة {dieses} أو {welches} فاكتب {das}، وإلا فاكتب {dass}.
+3. قد تسمع في الكلام اليومي الفعل في الموقع الثاني بعد {weil}. افهمه، ولا تكتبه في الامتحان.
+
+تدرّب الآن بثلاث إجابات تبدأ بكلمة {weil}: {Warum lernst du Deutsch? Warum bist du müde? Warum isst du das gern?} وارفع صوتك قليلًا عند الفعل الأخير. ولأدوات ربط أخرى اقرأ عن [deshalb وtrotzdem وaußerdem](tag:05-20).
+
+quiz: {Warum bist du müde?} أي إجابة صحيحة في الألمانية المكتوبة؟
+- [ ] {Weil ich habe schlecht geschlafen.}
+- [x] {Weil ich schlecht geschlafen habe.}
+- [ ] {Weil habe ich schlecht geschlafen.}
+! بعد {weil} يأتي الفعل المصرَّف في النهاية، وهو هنا {habe}، ويسبقه مباشرةً {geschlafen}.

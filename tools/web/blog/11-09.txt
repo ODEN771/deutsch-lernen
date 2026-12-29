@@ -1,0 +1,114 @@
+tag: 11-09
+stufe: B2
+slug_de: neunter-november-in-der-deutschen-geschichte
+links: reading, b2, blog
+siehe: 01-27, 08-13, 10-03
+vokabeln:
+- das Pogrom, -e | pogrom | اعتداءات جماعية منظمة، بوغروم
+- die Synagoge, -n | synagogue | كنيس يهودي
+- verfolgen, verfolgt, hat verfolgt | to persecute | يضطهد
+- das Gedenken | remembrance | إحياء الذكرى
+- die Republik, -en | republic | جمهورية
+- ausrufen, ruft aus, hat ausgerufen | to proclaim | يعلن
+- der Grenzübergang, ¨-e | border crossing | معبر حدودي
+=== en
+titel: 9 November in German history
+seo: 9 November in Germany: 1938, 1918, 1923 and 1989
+meta: The pogroms of 1938, the republic of 1918, the failed putsch of 1923 and the opening of the Berlin Wall in 1989: what 9 November means in Germany.
+alt: Visitors walk along the spiral ramps inside the glass dome of the Reichstag building in Berlin
+---
+In the night from 9 to 10 November 1938, synagogues burned all over Germany. The National Socialist regime had organised attacks on Jewish people, their homes, their shops and their places of worship. This is the first thing to know about the date.
+
+## 1938: the November pogroms
+Members of the SA and SS and other supporters of the regime destroyed or badly damaged at least 1,400 synagogues in Germany and Austria, according to the German Historical Museum. They wrecked about 7,500 shops. Many neighbours watched, and some took part.
+
+91 Jews were murdered, writes the Federal Agency for Civic Education (bpb). About 1,300 people are thought to have died as a result of the pogroms, through violence, in imprisonment or by suicide. More than 30,000 Jewish men were taken to the concentration camps Dachau, Buchenwald and Sachsenhausen.
+
+The regime spoke of spontaneous public anger. In fact, the orders came from the party leadership in Munich. The Jewish communities were then forced to pay one billion Reichsmark. The persecution that followed ended in the murder of about six million European Jews.
+
+## 1918 and 1923: a republic and its enemies
+On 9 November 1918, at the end of the First World War, the Social Democrat Philipp Scheidemann proclaimed the republic from the Reichstag building in Berlin. The rule of the emperor was over.
+
+Five years later, Adolf Hitler tried to seize power in Munich. The putsch of 8 and 9 November 1923 failed, but the National Socialists later turned the date into a day of celebration for their movement.
+
+## 1989: the Wall opens
+On the evening of 9 November 1989, an East German official, Günter Schabowski, told journalists that new travel rules applied at once. Thousands of people went to the border crossings in East Berlin. At about 11.30 p.m. the crossing at Bornholmer Straße was opened. How the Wall had come about is described in our article on [13 August 1961](tag:08-13).
+
+## A day of remembrance, not a holiday
+Germany celebrates its unity on [3 October](tag:10-03). 9 November was discussed as a national holiday too, but a day that also stands for the pogroms is not suited to celebration. Each year people gather at former synagogues and memorials, and in many towns they clean the {Stolpersteine}, the small memorial stones in the pavement.
+
+You will often read the word {Schicksalstag}, day of fate. Use it with care. What happened on these days was not fate. People made decisions.
+
+> Older texts use {Kristallnacht} for 1938. Many people avoid it, because it sounds as if only glass had been broken. {Novemberpogrome} and {Reichspogromnacht} are the usual terms now.
+
+More vocabulary for this subject is in the article on [27 January](tag:01-27).
+
+quiz: What happened in the night from 9 to 10 November 1938?
+- [ ] {die Ausrufung der Republik}
+- [x] {die Pogrome gegen Jüdinnen und Juden}
+- [ ] {die Öffnung der Berliner Mauer}
+! The pogroms took place in 1938. The republic was proclaimed in 1918, and the Berlin Wall opened in 1989.
+=== de
+titel: Der 9. November in der deutschen Geschichte
+seo: 9. November: 1938, 1918, 1923 und 1989 erklärt
+meta: Die Novemberpogrome 1938, die Republik 1918, der Hitlerputsch 1923 und der Mauerfall 1989: Warum der 9. November in Deutschland ein Gedenktag ist.
+alt: Besucher gehen auf den Rampen in der gläsernen Kuppel des Reichstagsgebäudes
+---
+In der Nacht vom 9. auf den 10. November 1938 brannten in ganz Deutschland Synagogen. Das nationalsozialistische Regime hatte Angriffe auf jüdische Menschen, ihre Wohnungen, Geschäfte und Gotteshäuser organisiert. An diese Verbrechen erinnert der Tag vor allem.
+
+## 1938: die Novemberpogrome
+Nach Angaben des Deutschen Historischen Museums wurden in Deutschland und Österreich mindestens 1.400 Synagogen zerstört oder schwer beschädigt. 91 Jüdinnen und Juden wurden ermordet, schreibt die Bundeszentrale für politische Bildung. An den Folgen der Pogrome starben insgesamt etwa 1.300 Menschen. Mehr als 30.000 jüdische Männer wurden in Konzentrationslager gebracht.
+
+Das Regime behauptete, das Volk sei spontan wütend geworden. In Wirklichkeit kam der Befehl von der Parteiführung. Viele Menschen sahen zu, manche machten mit. Die Verfolgung endete in der Ermordung von etwa sechs Millionen europäischen Juden.
+
+## 1918 und 1923: Republik und Putsch
+Am 9. November 1918 rief der Sozialdemokrat Philipp Scheidemann vom Reichstagsgebäude in Berlin aus die Republik aus. Die Herrschaft des Kaisers war zu Ende. Fünf Jahre später versuchte Adolf Hitler in München, die Macht zu übernehmen. Der Putsch scheiterte.
+
+## 1989: die Öffnung der Mauer
+Am Abend des 9. November 1989 erklärte Günter Schabowski in einer Pressekonferenz, dass neue Reiseregeln sofort gelten würden. Tausende gingen zu den Grenzübergängen in Ost-Berlin. Gegen 23.30 Uhr wurde der Übergang an der Bornholmer Straße geöffnet. Über den Bau der Mauer liest du im Text zum [13. August 1961](tag:08-13).
+
+## Gedenken statt feiern
+Der Nationalfeiertag ist der [3. Oktober](tag:10-03). Ein Tag, der auch für die Pogrome steht, eignet sich nicht für ein Fest. In vielen Städten treffen sich Menschen an früheren Synagogen oder reinigen Stolpersteine.
+
+Oft liest man das Wort „Schicksalstag“. Es ist nicht ganz passend, denn die Ereignisse waren kein Schicksal. Menschen haben sie entschieden.
+
+> Das ältere Wort „Kristallnacht“ vermeiden viele, weil es die Gewalt verharmlost. Heute sagt man „Novemberpogrome“ oder „Reichspogromnacht“.
+
+quiz: Was geschah in der Nacht vom 9. auf den 10. November 1938?
+- [ ] die Ausrufung der Republik
+- [x] die Pogrome gegen Jüdinnen und Juden
+- [ ] die Öffnung der Berliner Mauer
+! Die Pogrome fanden 1938 statt. Die Republik wurde 1918 ausgerufen, und die Mauer wurde 1989 geöffnet.
+=== ar
+titel: التاسع من نوفمبر في تاريخ ألمانيا
+seo: 9 نوفمبر في تاريخ ألمانيا: 1938 و1918 و1989
+meta: اعتداءات نوفمبر 1938 على اليهود، وإعلان الجمهورية عام 1918، ومحاولة الانقلاب عام 1923، وفتح جدار برلين عام 1989: ماذا يعني هذا اليوم في ألمانيا؟
+alt: زوار يسيرون على الممرات الحلزونية داخل القبة الزجاجية لمبنى الرايخستاغ في برلين
+---
+في ليلة التاسع إلى العاشر من نوفمبر 1938 احترقت المعابد اليهودية في أنحاء ألمانيا. كان النظام النازي قد نظّم اعتداءات على اليهود وبيوتهم ومتاجرهم وأماكن عبادتهم. وهذا أول ما ينبغي معرفته عن هذا التاريخ.
+
+## 1938: اعتداءات نوفمبر
+بحسب المتحف التاريخي الألماني، دُمّر أو تضرر بشدة ما لا يقل عن 1400 كنيس في ألمانيا والنمسا. وتذكر الوكالة الاتحادية للتثقيف السياسي (bpb) أن 91 يهوديًا قُتلوا، وأن عدد من ماتوا نتيجة هذه الاعتداءات، بالعنف أو في الاعتقال أو انتحارًا، يقارب 1300 إنسان. واقتيد أكثر من 30 ألف رجل يهودي إلى معسكرات الاعتقال داخاو وبوخنفالد وزاكسنهاوزن.
+
+ادّعى النظام أن ما جرى غضب شعبي عفوي، لكن الأوامر صدرت عن قيادة الحزب النازي. وقف كثير من الجيران متفرجين، وشارك بعضهم. ثم تصاعد الاضطهاد حتى انتهى بقتل نحو ستة ملايين يهودي أوروبي.
+
+## 1918 و1923: الجمهورية وأعداؤها
+في 9 نوفمبر 1918، مع نهاية الحرب العالمية الأولى، أعلن الاشتراكي الديمقراطي فيليب شايدمان قيام الجمهورية من مبنى الرايخستاغ في برلين، وانتهى حكم القيصر. وبعد خمس سنوات حاول أدولف هتلر الاستيلاء على السلطة في ميونخ، وفشل الانقلاب.
+
+## 1989: فتح الجدار
+مساء 9 نوفمبر 1989 قال المسؤول في ألمانيا الشرقية غونتر شابوفسكي أمام الصحفيين إن قواعد السفر الجديدة تسري فورًا. توجّه الآلاف إلى المعابر في برلين الشرقية، وقرابة الحادية عشرة والنصف ليلًا فُتح معبر شارع بورنهولمر. أما بناء الجدار فتقرأ عنه في مقال [13 أغسطس 1961](tag:08-13).
+
+## يوم للذكرى لا للاحتفال
+تحتفل ألمانيا بوحدتها في [الثالث من أكتوبر](tag:10-03). فاليوم الذي يرمز أيضًا إلى اعتداءات 1938 لا يصلح للاحتفال. وفي كل عام يجتمع الناس عند مواقع المعابد اليهودية السابقة، وينظف كثيرون {Stolpersteine}، وهي أحجار تذكارية صغيرة في الأرصفة.
+
+ستصادف كثيرًا كلمة {Schicksalstag} أي «يوم القدر». استعملها بحذر، فما جرى لم يكن قدرًا، بل قرارات اتخذها بشر.
+
+> كانت نصوص قديمة تسمي أحداث 1938 {Kristallnacht} أي «ليلة البلور»، ويتجنبها كثيرون لأنها تهوّن من العنف. والشائع اليوم {Novemberpogrome} أو {Reichspogromnacht}.
+
+تجد مفردات أخرى لهذا الموضوع في مقال [27 يناير](tag:01-27).
+
+quiz: ماذا حدث في ليلة التاسع إلى العاشر من نوفمبر 1938؟
+- [ ] {die Ausrufung der Republik}
+- [x] {die Pogrome gegen Jüdinnen und Juden}
+- [ ] {die Öffnung der Berliner Mauer}
+! وقعت الاعتداءات على اليهود عام 1938. أما الجمهورية فأُعلنت عام 1918، وفُتح جدار برلين عام 1989.

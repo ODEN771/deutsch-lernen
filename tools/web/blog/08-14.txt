@@ -1,0 +1,165 @@
+tag: 08-14
+stufe: A2
+slug_de: deutsche-rezepte-lesen
+links: reading, vocabulary, a2
+siehe: 03-16, 06-15, 02-27
+vokabeln:
+- das Rezept, -e | recipe; prescription | وصفة (طعام أو طبيب)
+- die Zutat, -en | ingredient | مكوّن
+- vorheizen, heizt vor, hat vorgeheizt | to preheat | يسخّن الفرن مسبقًا
+- das Blech, -e | baking tray | صينية الفرن
+- mischen, mischt, hat gemischt | to mix | يخلط
+- abschmecken, schmeckt ab, hat abgeschmeckt | to taste and season | يتذوّق ويضبط التتبيل
+- hacken, hackt, hat gehackt | to chop | يفرم
+- weich | soft | طريّ، ليّن
+=== en
+titel: Reading a German recipe step by step
+seo: How to read a German recipe: words and short forms
+meta: Msp., Pck., Umlauft, abschmecken: understand the language of German recipes with a simple tray of oven vegetables and a table of abbreviations.
+alt: Four friends cook vegetables together at a kitchen table, with a family video call on a tablet
+---
+{Backofen vorheizen. Gemüse waschen. 40 Minuten backen.} Recipes leave out everything they can: articles, people, sometimes half the word. Once you know what is missing, they are some of the easiest German texts you can read.
+
+## The top of the page
+Before the cooking begins, you usually find three facts:
+
+- {Zutaten für 4 Personen}: ingredients for four people
+- {Zubereitungszeit: 20 Minuten}: the time you work
+- {Backzeit: 40 Minuten}: the time in the oven
+
+Add the last two together. Otherwise dinner will be late.
+
+## Short forms for amounts
+
+| Short | Long | Meaning |
+| {EL, TL} | {Esslöffel, Teelöffel} | tablespoon, teaspoon |
+| {Msp.} | {Messerspitze} | as much as fits on the tip of a knife |
+| {Pck.} | {Päckchen} | small packet |
+| {Bd.} | {Bund} | bunch, for example of parsley |
+| {ca.} | {circa} | about |
+
+{Gestrichen} means level and {gehäuft} means heaped: {1 gestrichener TL Salz}.
+
+## A real recipe: Ofengemüse
+{Zutaten: 500 g Kartoffeln, 3 Möhren, 2 Paprika, 3 EL Öl, Salz, 1 Bd. Petersilie}
+
+1. {Den Backofen auf 200 °C (Ober-/Unterhitze) vorheizen.} Preheat the oven to 200 °C.
+2. {Das Gemüse waschen und in Stücke schneiden.} Wash the vegetables and cut them into pieces.
+3. {Alles mit Öl und Salz mischen und auf ein Blech geben.} Mix everything with oil and salt and put it on a tray.
+4. {Ca. 40 Minuten backen, bis die Kartoffeln weich sind.} Bake for about 40 minutes until the potatoes are soft.
+5. {Die Petersilie hacken und darüberstreuen.} Chop the parsley and sprinkle it on top.
+
+{Ober-/Unterhitze} is heat from above and below. {Umluft} is a fan oven, and there you normally set about 20 degrees less.
+
+## The verb waits at the end
+Recipes use the infinitive as an instruction: {Die Petersilie hacken.} The object comes first, in the accusative, and the verb comes last. When you speak to a friend, you change to the [imperative](tag:02-27): {Hack bitte die Petersilie!}
+
+Two verbs are typical of the last line. {Abschmecken} means to taste and add what is missing. {Servieren} means to serve.
+
+> {Das Rezept} is also the paper from your doctor. The context makes it clear.
+
+For tools and verbs such as {schälen} and {braten}, see [kitchen words](tag:03-16). Then choose a recipe in German for a dish you already know. You will guess half of it correctly.
+
+quiz: The recipe says {Die Zwiebeln fein hacken.} How do you say that to a friend?
+- [ ] {Hacken die Zwiebeln bitte fein!}
+- [x] {Hack die Zwiebeln bitte fein!}
+- [ ] {Die Zwiebeln bitte du fein hacken!}
+! With {du} the imperative is the verb without {-en}: {hacken – hack!} It stands at the beginning of the sentence.
+=== de
+titel: Ein deutsches Rezept lesen und verstehen
+seo: Deutsche Rezepte lesen: Wörter und Abkürzungen
+meta: Was heißt Msp., Pck. und Umluft? Lies ein einfaches Rezept für Ofengemüse und lerne die wichtigsten Wörter und Abkürzungen für die Küche.
+alt: Vier Freunde kochen zusammen am Küchentisch, auf einem Tablet läuft ein Videoanruf
+---
+Rezepte sind kurz. Oft fehlen Wörter wie „du“ oder „bitte“. Aber die Sätze sind immer ähnlich, und deshalb kannst du sie schnell lernen.
+
+## Oben auf der Seite
+- Zutaten für 4 Personen: Das musst du kaufen.
+- Zubereitungszeit: So lange arbeitest du.
+- Backzeit: So lange ist das Essen im Ofen.
+
+## Abkürzungen
+
+| Kurz | Lang |
+| EL, TL | Esslöffel, Teelöffel |
+| Msp. | Messerspitze (sehr wenig) |
+| Pck. | Päckchen |
+| Bd. | Bund, zum Beispiel ein Bund Petersilie |
+| ca. | circa, ungefähr |
+
+## Unser Rezept: Ofengemüse
+Zutaten: 500 g Kartoffeln, 3 Möhren, 2 Paprika, 3 EL Öl, Salz, 1 Bd. Petersilie
+
+1. Den Backofen auf 200 °C (Ober-/Unterhitze) vorheizen.
+2. Das Gemüse waschen und in Stücke schneiden.
+3. Alles mit Öl und Salz mischen und auf ein Blech geben.
+4. Ca. 40 Minuten backen, bis die Kartoffeln weich sind.
+5. Die Petersilie hacken und darüberstreuen.
+
+Dein Ofen hat Umluft? Dann nimmst du normalerweise etwa 20 Grad weniger.
+
+## Das Verb steht am Ende
+Im Rezept steht der Infinitiv: Die Petersilie **hacken**. Mit einem Freund sprichst du anders: **Hack** bitte die Petersilie! Das ist der [Imperativ](tag:02-27).
+
+Am Ende liest du oft „abschmecken“. Das heißt: Du probierst das Essen. Vielleicht fehlt noch Salz.
+
+> Auch beim Arzt gibt es ein Rezept. Damit bekommst du Medikamente in der Apotheke.
+
+Mehr Wörter für Töpfe, Pfannen und Messer findest du im Text über [die Küche](tag:03-16).
+
+quiz: Im Rezept steht: „Die Zwiebeln fein hacken.“ Wie sagst du das zu einem Freund?
+- [ ] Hacken die Zwiebeln bitte fein!
+- [x] Hack die Zwiebeln bitte fein!
+- [ ] Die Zwiebeln bitte du fein hacken!
+! Beim Imperativ mit „du“ steht das Verb am Anfang und hat hier keine Endung: hacken – hack!
+=== ar
+titel: كيف تقرأ وصفة طعام بالألمانية؟
+seo: قراءة وصفة طعام بالألمانية: كلمات واختصارات
+meta: ما معنى Msp. وPck. وUmluft؟ افهم لغة وصفات الطبخ الألمانية من خلال وصفة سهلة لخضار الفرن، مع جدول للاختصارات واختبار قصير.
+alt: أربعة أصدقاء يحضّرون الخضار معًا في المطبخ، وعلى جهاز لوحي مكالمة فيديو مع العائلة
+---
+اختر وصفة ألمانية لطبق تعرفه جيدًا، وستفهم نصفها قبل أن تفتح القاموس. فجمل الوصفات قصيرة ومتشابهة، وتحذف كل ما يمكن حذفه.
+
+## أعلى الصفحة
+- {Zutaten für 4 Personen}: المكوّنات لأربعة أشخاص
+- {Zubereitungszeit}: وقت التحضير، أي الوقت الذي تعمل فيه
+- {Backzeit}: مدة البقاء في الفرن
+
+اجمع الوقتين معًا، وإلا تأخّر العشاء.
+
+## اختصارات الكميات
+
+| الاختصار | الكلمة كاملة | المعنى |
+| {EL, TL} | {Esslöffel, Teelöffel} | ملعقة طعام، ملعقة شاي |
+| {Msp.} | {Messerspitze} | مقدار رأس السكين |
+| {Pck.} | {Päckchen} | كيس صغير |
+| {Bd.} | {Bund} | حزمة، مثل حزمة بقدونس |
+| {ca.} | {circa} | تقريبًا |
+
+وتعني {gestrichen} ملعقة ممسوحة، و{gehäuft} ملعقة مليئة فوق الحافة.
+
+## وصفة كاملة: خضار في الفرن
+{Zutaten: 500 g Kartoffeln, 3 Möhren, 2 Paprika, 3 EL Öl, Salz, 1 Bd. Petersilie}
+
+1. {Den Backofen auf 200 °C (Ober-/Unterhitze) vorheizen.} يُسخّن الفرن إلى 200 درجة.
+2. {Das Gemüse waschen und in Stücke schneiden.} تُغسل الخضار وتُقطّع.
+3. {Alles mit Öl und Salz mischen und auf ein Blech geben.} يُخلط كل شيء بالزيت والملح ويوضع في الصينية.
+4. {Ca. 40 Minuten backen, bis die Kartoffeln weich sind.} يُخبز نحو 40 دقيقة حتى تلين البطاطا.
+5. {Die Petersilie hacken und darüberstreuen.} يُفرم البقدونس ويُرشّ فوقها.
+
+{Ober-/Unterhitze} حرارة من الأعلى والأسفل. أما {Umluft} فهي نظام المروحة، ومعه تُخفّض الحرارة عادة نحو 20 درجة.
+
+## الفعل في آخر الجملة
+تكتب الوصفات العربية غالبًا «يُغسل» أو «اغسل». والألمانية تستعمل المصدر وتضعه في النهاية: {Die Petersilie hacken.} يأتي المفعول به أولًا في حالة {Akkusativ}، ثم الفعل. أما مع صديقك فتستعمل [صيغة الأمر](tag:02-27): {Hack bitte die Petersilie!}
+
+وفي السطر الأخير تقرأ كثيرًا {abschmecken}: تذوّق الطعام ثم أضف ما ينقصه.
+
+> {Das Rezept} وصفة طعام ووصفة طبيب معًا، تمامًا مثل كلمة «وصفة» في العربية.
+
+لأسماء الأدوات وأفعال مثل {schälen} و{braten} اقرأ [كلمات المطبخ](tag:03-16).
+
+quiz: في الوصفة: {Die Zwiebeln fein hacken.} كيف تقولها لصديق؟
+- [ ] {Hacken die Zwiebeln bitte fein!}
+- [x] {Hack die Zwiebeln bitte fein!}
+- [ ] {Die Zwiebeln bitte du fein hacken!}
+! في الأمر مع {du} يأتي الفعل في أول الجملة من دون {-en}: من {hacken} إلى {hack!}

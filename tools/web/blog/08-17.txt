@@ -1,0 +1,163 @@
+tag: 08-17
+stufe: B1
+slug_de: krankmelden-auf-deutsch
+links: work, speaking, b1
+siehe: 04-07, 02-18, 04-11
+vokabeln:
+- sich krankmelden, meldet sich krank, hat sich krankgemeldet | to call in sick | يبلّغ عن مرضه
+- krankschreiben, schreibt krank, hat krankgeschrieben | to sign (someone) off sick | يمنح إجازة مرضية (الطبيب)
+- die Krankmeldung, -en | sickness notification | إبلاغ عن المرض
+- die Arbeitsunfähigkeit (Sg.) | incapacity for work | العجز عن العمل
+- der Arbeitgeber, - | employer | صاحب العمل
+- die Krankenkasse, -n | health insurance fund | صندوق التأمين الصحي
+- voraussichtlich | probably, expected | على الأرجح، من المتوقع
+- Gute Besserung! | Get well soon! | أتمنى لك الشفاء!
+=== en
+titel: Calling in sick in German: what to say and when
+seo: How to call in sick in German: phrases and rules
+meta: Phone phrases and a short email for the day you are ill, what your employer may know, when you need a certificate and how the eAU works.
+alt: A woman sits at the kitchen table in a video call on her laptop, a cat lies on the windowsill
+---
+{Guten Morgen, hier ist Karim Haddad. Ich bin krank und kann heute leider nicht kommen.} That is all you need for the first ten seconds. Call or write before your work starts, even if you feel terrible, because the law asks you to tell your employer without delay.
+
+## On the phone
+After your first sentence, two questions usually follow: how long, and what about your tasks?
+
+- {Ich gehe heute Vormittag zum Arzt und melde mich danach noch einmal.}
+- {Ich bin voraussichtlich bis Freitag krankgeschrieben.} I am signed off, probably until Friday.
+- {Könnte bitte jemand meinen Termin um zehn Uhr übernehmen?}
+
+You have to say **that** you cannot work and for **how long**, as far as you can tell. As a rule you do not have to say what illness you have. If somebody asks, this is polite: {Dazu möchte ich nichts sagen, aber es wird schon besser.}
+
+## By email or message
+Ask which way your company wants. A written message can be very short:
+
+{Betreff: Krankmeldung}
+
+{Guten Morgen, Frau Berger,}
+
+{leider bin ich krank und kann heute nicht arbeiten. Ich gehe zum Arzt und melde mich, sobald ich mehr weiß.}
+
+{Viele Grüße, Karim Haddad}
+
+## The certificate (as of 2026)
+- If you are ill for **more than three calendar days**, you need a doctor's certificate, by the next working day at the latest. Weekends count.
+- Your employer may ask for it **earlier**, even from the first day. Look at your contract.
+- Do you have statutory insurance? Then the practice normally sends the data to your {Krankenkasse}, and the employer collects it there. This is the {eAU}. You still have to report sick yourself.
+- With private insurance you usually get a paper certificate and hand it in.
+
+In July 2026 the governing coalition announced stricter rules, with a certificate from the first day. At the end of December 2026 this was not yet law, so the rules above still apply at the start of 2027. Please check what applies now. This article helps with the language and is not legal advice.
+
+## Two verbs that look alike
+
+| German | Who does it? |
+| {Ich melde mich krank.} | you, to your employer |
+| {Die Ärztin schreibt mich krank.} | the doctor |
+
+> Colleagues will write {Gute Besserung!} You answer {Danke!} When you return, say {Ich bin wieder da.}
+
+For the visit itself, learn [how to describe symptoms](tag:04-07). If the call makes you more nervous than the fever, practise with our [phone phrases](tag:02-18).
+
+quiz: You wake up with a fever. What do you do first?
+- [ ] {Ich schreibe mich krank.}
+- [x] {Ich melde mich bei der Arbeit krank.}
+- [ ] {Ich warte vier Tage und rufe dann an.}
+! You report sick yourself, and at once: {sich krankmelden}. Only a doctor can {krankschreiben}. The three days are about the certificate, not about the call.
+=== de
+titel: Sich krankmelden: Sätze für Telefon und E-Mail
+seo: Krankmeldung auf Deutsch: Sätze, E-Mail und Regeln
+meta: Was sagst du am Telefon, wenn du krank bist? Sätze, eine kurze E-Mail und die Regeln zur Krankschreibung und zur eAU mit Stand 2026.
+alt: Eine Frau sitzt am Küchentisch in einer Videokonferenz, auf der Fensterbank liegt eine Katze
+---
+„Guten Morgen, hier ist Karim Haddad. Ich bin krank und kann heute leider nicht kommen.“ Mehr brauchst du am Anfang nicht. Melde dich möglichst vor Arbeitsbeginn, denn du musst deinen Arbeitgeber sofort informieren.
+
+## Am Telefon
+Meistens will man wissen, wie lange du fehlst und was mit deinen Aufgaben passiert.
+
+- Ich gehe heute Vormittag zum Arzt und melde mich danach noch einmal.
+- Ich bin voraussichtlich bis Freitag krankgeschrieben.
+- Könnte bitte jemand meinen Termin um zehn Uhr übernehmen?
+
+Du musst sagen, dass du nicht arbeiten kannst und wie lange es wahrscheinlich dauert. Welche Krankheit du hast, musst du in der Regel nicht sagen.
+
+## Per E-Mail
+Betreff: Krankmeldung
+
+Guten Morgen, Frau Berger,
+
+leider bin ich krank und kann heute nicht arbeiten. Ich gehe zum Arzt und melde mich, sobald ich mehr weiß.
+
+Viele Grüße, Karim Haddad
+
+## Die Bescheinigung (Stand 2026)
+- Bist du **länger als drei Kalendertage** krank, brauchst du eine ärztliche Bescheinigung, spätestens am nächsten Arbeitstag. Auch das Wochenende zählt mit.
+- Der Arbeitgeber darf sie **früher** verlangen, auch schon ab dem ersten Tag. Schau in deinen Vertrag.
+- Bist du gesetzlich versichert, schickt die Praxis die Daten normalerweise an deine Krankenkasse. Dort ruft der Arbeitgeber sie ab. Das ist die elektronische Arbeitsunfähigkeitsbescheinigung (eAU). Krankmelden musst du dich trotzdem selbst.
+- Privat Versicherte bekommen meistens eine Bescheinigung auf Papier.
+
+Im Juli 2026 hat die Koalition strengere Regeln angekündigt: eine Bescheinigung schon ab dem ersten Tag. Ende Dezember 2026 war das noch kein Gesetz. Die Regeln oben gelten also auch Anfang 2027. Informiere dich, was aktuell gilt. Dieser Text ist eine Sprachhilfe und keine Rechtsberatung.
+
+## Zwei ähnliche Verben
+
+| Satz | Wer macht das? |
+| Ich melde mich krank. | du selbst |
+| Die Ärztin schreibt mich krank. | die Ärztin oder der Arzt |
+
+> Kollegen schreiben oft: „Gute Besserung!“ Du antwortest einfach: „Danke!“
+
+Für den Arztbesuch hilft dir der Text über [Symptome](tag:04-07). Das Telefonieren übst du mit unseren [Sätzen für Anrufe](tag:02-18).
+
+quiz: Du wachst mit Fieber auf. Was machst du zuerst?
+- [ ] Ich schreibe mich krank.
+- [x] Ich melde mich bei der Arbeit krank.
+- [ ] Ich warte vier Tage und rufe dann an.
+! Du meldest dich selbst krank, und zwar sofort. Krankschreiben kann dich nur eine Ärztin oder ein Arzt. Die drei Tage gelten für die Bescheinigung, nicht für den Anruf.
+=== ar
+titel: كيف تبلّغ عملك بمرضك بالألمانية؟
+seo: الإبلاغ عن المرض في العمل بالألمانية: جمل وقواعد
+meta: جمل للهاتف ورسالة قصيرة ليوم مرضك في ألمانيا، ومتى تحتاج إلى شهادة طبية، وما هي eAU، والفرق بين krankmelden وkrankschreiben.
+alt: امرأة تجلس إلى طاولة المطبخ في مكالمة فيديو على حاسوبها، وقطة على حافة النافذة
+---
+{Guten Morgen, hier ist Karim Haddad. Ich bin krank und kann heute leider nicht kommen.} أي: صباح الخير، معك كريم حداد، أنا مريض ولا أستطيع الحضور اليوم. تكفيك هذه الجملة في البداية. واتصل قبل بدء الدوام، فالقانون يطلب منك أن تبلّغ صاحب العمل دون تأخير.
+
+## على الهاتف
+السؤالان المتوقعان: كم ستغيب؟ ومن يتولى مهامك؟
+
+- {Ich gehe heute Vormittag zum Arzt und melde mich danach noch einmal.} سأذهب إلى الطبيب قبل الظهر ثم أتصل ثانية.
+- {Ich bin voraussichtlich bis Freitag krankgeschrieben.} إجازتي المرضية حتى الجمعة على الأرجح.
+- {Könnte bitte jemand meinen Termin um zehn Uhr übernehmen?} هل يمكن أن يتولى أحد موعدي في العاشرة؟
+
+عليك أن تقول إنك لا تستطيع العمل وكم تتوقع أن يطول ذلك. أما نوع المرض فلست ملزمًا بذكره في العادة. وإذا سُئلت فقل بأدب: {Dazu möchte ich nichts sagen, aber es wird schon besser.}
+
+## رسالة قصيرة
+{Betreff: Krankmeldung}
+
+{Guten Morgen, Frau Berger,}
+
+{leider bin ich krank und kann heute nicht arbeiten. Ich gehe zum Arzt und melde mich, sobald ich mehr weiß.}
+
+{Viele Grüße, Karim Haddad}
+
+## الشهادة الطبية (حتى عام 2026)
+- إذا استمر المرض **أكثر من ثلاثة أيام تقويمية** فأنت بحاجة إلى شهادة طبية في يوم العمل التالي على أبعد تقدير. وتُحسب عطلة نهاية الأسبوع ضمن الأيام.
+- يحق لصاحب العمل أن يطلبها **قبل ذلك**، حتى من اليوم الأول. راجع عقدك.
+- إذا كان تأمينك حكوميًا فإن العيادة ترسل البيانات عادة إلى صندوق التأمين، ومنه يستدعيها صاحب العمل إلكترونيًا. هذه هي {eAU}. لكن الإبلاغ عن المرض يبقى واجبك أنت.
+- أصحاب التأمين الخاص يحصلون عادة على شهادة ورقية ويسلّمونها بأنفسهم.
+
+أعلن الائتلاف الحاكم في يوليو 2026 عزمه على تشديد القواعد وطلب شهادة من اليوم الأول. ولم يكن ذلك قد صار قانونًا في نهاية ديسمبر 2026، فالقواعد أعلاه سارية في بداية 2027 أيضًا، لكن تحقق من القاعدة السارية الآن. هذا المقال يساعدك في اللغة وليس استشارة قانونية.
+
+## فعلان متشابهان
+
+| الجملة | من يقوم بذلك؟ |
+| {Ich melde mich krank.} | أنت، لدى صاحب العمل |
+| {Die Ärztin schreibt mich krank.} | الطبيبة |
+
+> سيكتب لك الزملاء {Gute Besserung!} أي «سلامتك»، والرد ببساطة {Danke!}
+
+وللزيارة نفسها تعلّم [وصف الأعراض بالألمانية](tag:04-07). وإذا كان الهاتف يقلقك أكثر من الحمّى فتدرّب على [جمل المكالمات](tag:02-18).
+
+quiz: استيقظت ومعك حمّى. ماذا تفعل أولًا؟
+- [ ] {Ich schreibe mich krank.}
+- [x] {Ich melde mich bei der Arbeit krank.}
+- [ ] {Ich warte vier Tage und rufe dann an.}
+! أنت من يبلّغ عن المرض، وفورًا: {sich krankmelden}. أما {krankschreiben} فهو من عمل الطبيب وحده. والأيام الثلاثة تخص الشهادة لا الاتصال.

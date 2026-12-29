@@ -1,0 +1,136 @@
+tag: 01-30
+stufe: B1
+slug_de: kaffee-und-kuchen-tradition
+links: b1, vocabulary, speaking
+siehe: 01-18, 01-19, 01-12
+vokabeln:
+- der Kuchen, - | cake | كعكة
+- die Torte, -n | layered cream cake, gateau | تورتة، كعكة بطبقات وكريمة
+- das Stück, -e (Kuchen) | piece, slice | قطعة
+- die Sahne (no plural) | cream | القشدة، الكريمة
+- backen, bäckt/backt, hat gebacken | to bake | يخبز
+- einladen, lädt ein, hat eingeladen | to invite | يدعو
+- gemütlich | cosy, relaxed | مريح ودافئ الأجواء
+=== en
+titel: Kaffee und Kuchen: the German afternoon ritual
+seo: Kaffee und Kuchen: Germany's afternoon ritual
+meta: When is Kaffee und Kuchen, what is the difference between Kuchen and Torte, and what do you say as a guest? A guide with cakes and phrases.
+alt: Four friends talk and laugh over coffee at a café table in autumn
+---
+An invitation "for coffee" on a Sunday in Germany usually includes cake. {Kaffee und Kuchen} is the name of both the food and the occasion, somewhere between lunch and dinner, often at three or four o'clock.
+
+## Less an everyday meal, more an occasion
+Few people sit down to cake every afternoon. The ritual belongs above all to weekends, birthdays and family visits. Older relatives often keep it alive, but younger people meet for it too, at home or in a café. In Austria you may hear {die Jause} for a snack between meals.
+
+An invitation is short: {Kommt ihr am Sonntag zum Kaffee?} You can answer {Ja, gern! Sollen wir etwas mitbringen?} The meaning is wide. Someone who drinks only tea is just as welcome {zum Kaffee}.
+
+## Kuchen or Torte?
+Both are "cake" in English, but German makes a distinction. {Ein Kuchen} is usually simple and baked in one go, perhaps with fruit or crumble. {Eine Torte} has layers and a filling, often of cream.
+
+- {Der Käsekuchen}: baked cheesecake made with {Quark}, a fresh dairy product
+- {Der Streuselkuchen}: a flat cake with buttery crumble
+- {Der Bienenstich}: yeast cake with cream and a top of caramelised almonds; the name means "bee sting"
+- {Die Schwarzwälder Kirschtorte}: chocolate, cherries, cream and {Kirschwasser}, a cherry spirit
+
+> {Kirschwasser} contains alcohol. If you do not drink it, ask first: {Ist da Alkohol drin?}
+
+## Phrases for the table
+
+| Situation | What you can say |
+| You choose | {Ich nehme ein Stück Apfelkuchen mit Sahne.} |
+| You praise | {Der Kuchen schmeckt richtig gut. Hast du ihn selbst gebacken?} |
+| You want more | {Darf ich noch ein Stück haben?} |
+| You are full | {Danke, ich bin satt. Es war sehr lecker.} |
+
+Notice {ein Stück Apfelkuchen}: there is no word for "of". And {nein, danke} is accepted at face value in many homes. If you say no out of politeness but want a second slice, you may not be asked again.
+
+## In a café
+At a counter with a glass display, point and ask: {Was ist das für ein Kuchen?} Staff may reply {Zum Hieressen oder zum Mitnehmen?} (To eat here or take away?). The other sentences you need are in our guide to [ordering food in a restaurant](tag:01-19).
+
+The word {Kaffeeklatsch}, literally coffee gossip, describes the long talk that goes with it. It has even made its way into English. For learners that is the real treat: an hour of slow conversation at one table, with something to do when you run out of words.
+
+quiz: You would like some cheesecake. Which sentence is correct?
+- [ ] {Ich nehme ein Stück von Käsekuchen.}
+- [ ] {Ich nehme eine Stück Käsekuchen.}
+- [x] {Ich nehme ein Stück Käsekuchen.}
+! {Das Stück} is neuter, so it is {ein Stück}, and the kind of cake follows directly without {von}.
+=== de
+titel: Kaffee und Kuchen: eine Pause am Nachmittag
+seo: Kaffee und Kuchen: Tradition, Kuchen und Sätze
+meta: Kommt ihr am Sonntag zum Kaffee? Was diese Einladung bedeutet, wie sich Kuchen und Torte unterscheiden und was du als Gast sagen kannst.
+alt: Vier Freunde sitzen im Herbst beim Kaffee an einem Cafétisch und lachen
+---
+„Kommt ihr am Sonntag zum Kaffee?“ Wer so eingeladen wird, bekommt meistens auch Kuchen. Man trifft sich oft gegen drei oder vier Uhr, also zwischen Mittagessen und Abendessen.
+
+## Wann gibt es Kaffee und Kuchen?
+Die meisten Menschen machen das nicht jeden Tag. Typisch sind das Wochenende, Geburtstage und Besuche in der Familie. Man trifft sich zu Hause oder in einem Café. Auch wer lieber Tee trinkt, wird „zum Kaffee“ eingeladen.
+
+## Kuchen oder Torte?
+Ein Kuchen ist eher einfach, zum Beispiel mit Obst oder Streuseln. Eine Torte hat mehrere Schichten und oft eine Füllung aus Sahne.
+
+- **Der Käsekuchen** wird mit Quark gebacken.
+- **Der Streuselkuchen** ist flach und hat Streusel aus Butter, Mehl und Zucker.
+- **Der Bienenstich** hat eine Creme und oben Mandeln.
+- **Die Schwarzwälder Kirschtorte** besteht aus Schokolade, Kirschen, Sahne und Kirschwasser.
+
+> Im Kirschwasser ist Alkohol. Wenn du keinen Alkohol möchtest, frag vorher: „Ist da Alkohol drin?“
+
+## Was sagt man als Gast?
+- Ich nehme ein Stück Apfelkuchen mit Sahne.
+- Der Kuchen schmeckt richtig gut. Hast du ihn selbst gebacken?
+- Darf ich noch ein Stück haben?
+- Danke, ich bin satt. Es war sehr lecker.
+
+Ein „Nein, danke“ wird oft wörtlich genommen. Sag also ruhig Ja, wenn du noch ein Stück möchtest.
+
+## Im Café
+An der Theke kannst du fragen: „Was ist das für ein Kuchen?“ Vielleicht hörst du dann: „Zum Hieressen oder zum Mitnehmen?“ Weitere Sätze findest du im Artikel über [das Bestellen im Restaurant](tag:01-19).
+
+Ein langes, gemütliches Gespräch beim Kaffee heißt Kaffeeklatsch. Das ist auch eine gute Gelegenheit, Deutsch zu sprechen.
+
+quiz: Du möchtest Käsekuchen. Welcher Satz ist richtig?
+- [ ] Ich nehme ein Stück von Käsekuchen.
+- [ ] Ich nehme eine Stück Käsekuchen.
+- [x] Ich nehme ein Stück Käsekuchen.
+! Es heißt „das Stück“, also „ein Stück“. Danach kommt direkt der Kuchen, ohne „von“.
+=== ar
+titel: Kaffee und Kuchen: جلسة القهوة والكعك في ألمانيا
+seo: تقليد Kaffee und Kuchen: القهوة والكعك في ألمانيا
+meta: متى يجتمع الناس في ألمانيا على القهوة والكعك؟ وما الفرق بين Kuchen و Torte؟ وماذا تقول ضيفًا؟ تعرّف على هذا التقليد وعباراته.
+alt: أربعة أصدقاء يضحكون ويشربون القهوة في مقهى في الخريف
+---
+إذا سألك أحد في ألمانيا {Kommt ihr am Sonntag zum Kaffee?} فلا تتوقع القهوة وحدها، فالكعك جزء من الدعوة في الغالب. الموعد المعتاد نحو الثالثة أو الرابعة عصرًا، بين الغداء والعشاء.
+
+## مناسبة أكثر منها وجبة يومية
+لا يجلس معظم الناس إلى الكعك كل يوم. يرتبط هذا التقليد بعطلة نهاية الأسبوع وأعياد الميلاد وزيارات العائلة، في البيت أو في المقهى. ومن يفضل الشاي مدعو أيضًا، فعبارة {zum Kaffee} تعني الجلسة كلها. وللرد على الدعوة قل: {Ja, gern! Sollen wir etwas mitbringen?} نعم، بكل سرور. هل نحضر شيئًا معنا؟
+
+## ما الفرق بين {Kuchen} و{Torte}؟
+{Der Kuchen} كعك بسيط في العادة، قد يكون بالفاكهة. أما {die Torte} فلها طبقات وحشوة، من الكريمة غالبًا.
+
+- {der Käsekuchen}: كعكة جبن مخبوزة تُحضّر من {Quark}، وهو منتج ألبان طازج
+- {der Streuselkuchen}: كعك مسطح تغطيه فتات الزبدة والدقيق والسكر
+- {der Bienenstich}: كعك محشو بالكريمة وفوقه لوز بالكراميل، ومعنى اسمه «لسعة النحلة»
+- {die Schwarzwälder Kirschtorte}: شوكولاتة وكرز وكريمة و{Kirschwasser}
+
+> {Kirschwasser} مشروب كحولي يُصنع من الكرز. إذا كنت لا تتناول الكحول فاسأل قبل أن تأكل: {Ist da Alkohol drin?} هل فيها كحول؟
+
+## عبارات للضيف
+
+| الموقف | ما تقوله |
+| تختار | {Ich nehme ein Stück Apfelkuchen mit Sahne.} |
+| تمدح | {Der Kuchen schmeckt richtig gut. Hast du ihn selbst gebacken?} |
+| تريد المزيد | {Darf ich noch ein Stück haben?} |
+| شبعت | {Danke, ich bin satt. Es war sehr lecker.} |
+
+انتبه إلى فرق مهم: قد يكرر المضيف العربي دعوته للأكل مرات عدة، أما في بيوت ألمانية كثيرة فتؤخذ عبارة {Nein, danke} كما هي. إن كنت تريد قطعة ثانية فقل نعم من المرة الأولى.
+
+## في المقهى
+أشر إلى الكعك واسأل: {Was ist das für ein Kuchen?} ما نوع هذا الكعك؟ وقد تُسأل: {Zum Hieressen oder zum Mitnehmen?} أي للأكل هنا أم لأخذه معك؟ وتجد جملًا أخرى في مقال [طلب الطعام في مطعم ألماني](tag:01-19).
+
+أما الحديث الطويل المريح على القهوة فاسمه {Kaffeeklatsch}. وهو فرصة جيدة لتتدرب على الكلام من دون استعجال.
+
+quiz: تريد قطعة من كعكة الجبن. أي جملة صحيحة؟
+- [ ] {Ich nehme ein Stück von Käsekuchen.}
+- [ ] {Ich nehme eine Stück Käsekuchen.}
+- [x] {Ich nehme ein Stück Käsekuchen.}
+! كلمة {das Stück} محايدة، فنقول {ein Stück}، ويأتي نوع الكعك بعدها مباشرة من دون {von}.

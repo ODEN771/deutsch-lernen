@@ -1,0 +1,149 @@
+tag: 12-31
+stufe: A2
+slug_de: silvester-braeuche-guten-rutsch
+links: a2, vocabulary, listening
+siehe: 01-01, 12-29, 12-28
+vokabeln:
+- (das) Silvester | New Year's Eve | ليلة رأس السنة
+- der Rutsch, -e | slide | انزلاق
+- anstoßen | to clink glasses | يقرع الكؤوس
+- der Sekt, -e | sparkling wine | نبيذ فوّار
+- die Mitternacht (no plural) | midnight | منتصف الليل
+- das Wachs, -e | wax | شمع
+- der Aberglaube (no plural) | superstition | خرافة، تطيّر
+- feiern | to celebrate | يحتفل
+=== en
+titel: Silvester in Germany: Guten Rutsch, raclette and molten wax
+seo: Silvester in Germany: customs and Guten Rutsch
+meta: What happens on New Year's Eve in Germany, when to say Guten Rutsch or Frohes neues Jahr, and why the old custom of lead pouring now uses wax.
+alt: Three friends cheer with a golden cup under falling confetti.
+---
+{Guten Rutsch!} is what you will hear at the bakery, at work and on the stairs in the last days of December. It literally means "good slide", and people use it to wish you a smooth start into the new year.
+
+## Before midnight and after midnight
+
+The clock decides which wish fits.
+
+| When | What you say |
+| until 31 December, before midnight | {Guten Rutsch! / Komm gut ins neue Jahr!} |
+| from midnight | {Frohes neues Jahr! / Prosit Neujahr!} |
+
+To someone you address with {Sie}, say {Kommen Sie gut ins neue Jahr!} A simple answer is {Danke, gleichfalls!}
+
+Where {Rutsch} comes from is disputed. A popular theory links it to the Hebrew {Rosch ha-Schana}, but several language scholars doubt it.
+
+## The name of the evening
+
+{Silvester} was a pope. Silvester I died on 31 December 335, and his feast day gave the evening its German name. The word normally has no article: {Was machst du an Silvester?}
+
+## Food, television and a prank
+
+Many people invite friends and cook something that takes all evening. {Raclette} and {Fondue} are popular because everybody sits around the table and helps themselves.
+
+On television there is {Dinner for One}, a short comedy sketch in English that German broadcaster NDR recorded in 1963. Its line "The same procedure as every year" is well known in Germany.
+
+Jam-filled doughnuts are common too. They are called {Berliner} in many regions, {Krapfen} in the south and {Pfannkuchen} in Berlin. Watch out: one of them may be filled with mustard as a joke.
+
+## Lead pouring without lead
+
+For {Bleigießen}, people melted a small piece of lead over a candle and dropped it into cold water. The shape was supposed to tell the future. Because lead is toxic, sets with more than 0.3 per cent lead have been banned from sale since 2018.
+
+Today people use wax or tin instead. The game stays the same:
+
+- {Was siehst du?} – {Ich sehe ein Schiff.}
+- {Vielleicht machst du eine Reise!}
+
+## At twelve o'clock
+
+People count down, clink glasses and hug: {Zehn, neun, acht …} Not everyone drinks alcohol, and {Ich nehme lieber Saft} is a perfectly normal sentence. If you plan to light rockets, read the [rules for fireworks](tag:12-29) first. What happens the next morning is described in [New Year traditions](tag:01-01).
+
+quiz: It is 30 December. You say goodbye to your neighbour. What fits?
+- [x] {Guten Rutsch!}
+- [ ] {Prosit Neujahr!}
+- [ ] {Guten Appetit!}
+! {Guten Rutsch!} is said before the new year begins. {Prosit Neujahr!} belongs to midnight and after.
+=== de
+titel: So feiert man Silvester: Guten Rutsch und Wachsgießen
+seo: Silvester in Deutschland: Bräuche einfach erklärt
+meta: Was macht man an Silvester in Deutschland? Lies über Raclette, Wachsgießen und Dinner for One und lerne, wann man „Guten Rutsch“ sagt.
+alt: Drei Freunde jubeln mit einem goldenen Pokal, Konfetti fällt.
+---
+„Guten Rutsch!“ hörst du Ende Dezember überall: beim Bäcker, im Büro und im Treppenhaus. Der Wunsch bedeutet: Komm gut ins neue Jahr!
+
+## Was sagt man wann?
+
+| Wann? | Was? |
+| vor Mitternacht | Guten Rutsch! / Komm gut ins neue Jahr! |
+| ab Mitternacht | Frohes neues Jahr! / Prosit Neujahr! |
+
+Zu einer Person mit „Sie“ sagst du: „Kommen Sie gut ins neue Jahr!“ Die Antwort ist leicht: „Danke, gleichfalls!“
+
+## Woher kommt der Name?
+
+Silvester I. war ein Papst. Er ist am 31. Dezember 335 gestorben. Deshalb heißt der Abend Silvester. Das Wort steht meistens ohne Artikel: „Was machst du an Silvester?“
+
+## Essen und fernsehen
+
+Viele Leute laden Freunde ein. Oft gibt es Raclette oder Fondue. Alle sitzen lange am Tisch und essen langsam.
+
+Im Fernsehen läuft „Dinner for One“. Der kurze Sketch ist auf Englisch und kommt jedes Jahr wieder.
+
+Süßes gibt es auch: Berliner mit Marmelade. In Süddeutschland heißen sie Krapfen, in Berlin Pfannkuchen. Manchmal ist in einem Berliner Senf. Das ist ein Spaß.
+
+## Wachs statt Blei
+
+Früher hat man Blei heiß gemacht und in kaltes Wasser gegossen. Die Figur zeigte die Zukunft. Blei ist aber giftig. Seit 2018 darf man diese Sets mit viel Blei nicht mehr verkaufen. Heute nimmt man Wachs oder Zinn.
+
+- Was siehst du?
+- Ich sehe ein Schiff. Vielleicht mache ich eine Reise!
+
+Um zwölf Uhr stoßen alle an. Möchtest du Raketen kaufen? Dann lies zuerst die [Regeln für das Feuerwerk](tag:12-29). Und am nächsten Tag? Hier geht es weiter mit [Neujahr in Deutschland](tag:01-01).
+
+quiz: Heute ist der 30. Dezember. Du verabschiedest dich von deiner Nachbarin. Was passt?
+- [x] Guten Rutsch!
+- [ ] Prosit Neujahr!
+- [ ] Guten Appetit!
+! „Guten Rutsch!“ sagt man vor dem neuen Jahr. „Prosit Neujahr!“ sagt man ab Mitternacht.
+=== ar
+titel: ليلة رأس السنة في ألمانيا وعبارة Guten Rutsch
+seo: Silvester في ألمانيا: العادات ومعنى Guten Rutsch
+meta: كيف يحتفل الناس في ألمانيا بليلة رأس السنة؟ تعرّف على معنى Guten Rutsch ومتى تقال، وعلى الراكليت وصبّ الشمع بدل الرصاص مع جمل جاهزة.
+alt: ثلاثة أصدقاء يهتفون وبيدهم كأس ذهبية تحت قصاصات ملونة متساقطة.
+---
+في أواخر ديسمبر ستسمع {Guten Rutsch!} عند الخباز وفي العمل وعلى درج البناية. معناها الحرفي «انزلاقًا طيبًا»، والمقصود بداية سلسة للسنة الجديدة.
+
+## قبل منتصف الليل وبعده
+
+| الوقت | ماذا تقول؟ |
+| قبل منتصف الليل | {Guten Rutsch! / Komm gut ins neue Jahr!} |
+| بعد منتصف الليل | {Frohes neues Jahr! / Prosit Neujahr!} |
+
+مع من تخاطبه بصيغة {Sie} قل: {Kommen Sie gut ins neue Jahr!} والرد البسيط هو {Danke, gleichfalls!} أي «شكرًا، ولك أيضًا».
+
+## من هو Silvester؟
+
+هو البابا سلفستر الأول الذي توفي يوم 31 ديسمبر عام 335، فحملت الليلة اسمه بالألمانية. تأتي الكلمة عادة بلا أداة تعريف: {Was machst du an Silvester?}
+
+## طعام على مهل
+
+يدعو كثيرون أصدقاءهم إلى {Raclette} أو {Fondue}، لأن الجميع يجلس طويلًا حول الطاولة ويحضّر كل واحد لقمته بنفسه. وإذا كنت لا تأكل لحم الخنزير أو لا تشرب الكحول فقل ذلك ببساطة:
+
+- {Ich esse kein Schweinefleisch.}
+- {Ich nehme lieber Saft.}
+
+ومن الحلوى كرات العجين المحشوة بالمربى، واسمها {Berliner} في مناطق كثيرة و{Krapfen} في الجنوب. احذر المزحة القديمة: قد تكون إحداها محشوة بالخردل. وعلى التلفاز يُعرض كل عام {Dinner for One}، وهو مشهد كوميدي قصير بالإنجليزية.
+
+## قراءة الحظ في الشمع
+
+كان الناس يذيبون قطعة رصاص ويصبونها في ماء بارد، ثم يخمنون المستقبل من شكلها، واسم اللعبة {Bleigießen}. ولأن الرصاص سام مُنع منذ 2018 بيع المجموعات التي تزيد نسبة الرصاص فيها على 0.3 في المئة. اليوم يستعمل الناس الشمع أو القصدير:
+
+- {Was siehst du?} – {Ich sehe ein Schiff.}
+- {Vielleicht machst du eine Reise!}
+
+عند الثانية عشرة يعدّ الحاضرون تنازليًا ويتبادلون التهاني. إذا أردت إشعال الصواريخ فاقرأ أولًا [قواعد الألعاب النارية](tag:12-29)، ثم تابع مع [عادات اليوم الأول من السنة](tag:01-01).
+
+quiz: اليوم 30 ديسمبر وأنت تودّع جارتك. ماذا تقول؟
+- [x] {Guten Rutsch!}
+- [ ] {Prosit Neujahr!}
+- [ ] {Guten Appetit!}
+! تقال {Guten Rutsch!} قبل بداية السنة الجديدة، أما {Prosit Neujahr!} فتقال عند منتصف الليل وبعده.

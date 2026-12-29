@@ -1,0 +1,149 @@
+tag: 05-28
+stufe: B1
+slug_de: kindergarten-geschichte-und-alltag
+links: b1, vocabulary, reading
+siehe: 01-16, 05-13, 03-06
+vokabeln:
+- der Kindergarten, ¨- | kindergarten, nursery school | روضة أطفال
+- die Kita, -s | day-care centre | حضانة أو روضة
+- die Erzieherin, -nen | nursery teacher (female) | مربية
+- die Eingewöhnung (usually singular) | settling-in period | فترة التأقلم
+- der Anspruch, ¨-e | (legal) claim, entitlement | حق قانوني
+- die Brotdose, -n | lunch box | علبة الطعام
+- spielen, spielt, hat gespielt | to play | يلعب
+=== en
+titel: Kindergarten: a German idea that travelled the world
+seo: Kindergarten in Germany: history, words, right to a place
+meta: Who invented the kindergarten, why Prussia banned it in 1851, how a Kita works today and which German words parents meet on the first morning.
+alt: A woman and a small boy play with balloons and number blocks
+---
+In 1851 the Prussian government banned the kindergarten. It considered this place for playing children "atheistic and demagogic". The ban lasted until 1860, and by then the man behind the idea was dead.
+
+## The man with the wooden blocks
+Friedrich Fröbel, a teacher from Thuringia, was born in 1782. In the town of Blankenburg he opened an institution for play and activity, and in 1840 he gave it the name {Kindergarten}. He believed that children learn by doing things themselves. For this he designed simple toys, among them balls and wooden blocks.
+
+At first it was mainly a place where mothers learned to play with their children, not day care. Fröbel also trained women for the work. He died in 1852. Some of his students emigrated to the United States and took the idea with them, and English kept the German word.
+
+> In the United States, kindergarten is usually the first year at school. In Germany the {Kindergarten} comes before school and is not part of it.
+
+## Kindergarten, Kita, Krippe
+
+| Word | Who goes there |
+| {die Krippe} | usually children under three |
+| {der Kindergarten} | children from three until they start school |
+| {die Kita} | short for {Kindertagesstätte}, often both under one roof |
+| {die Tagesmutter, der Tagesvater} | a childminder with a small group |
+
+Attendance is voluntary as a rule, but very common: on 1 March 2026, 95.3 percent of children aged three to five were in day care.
+
+## A legal right, and a waiting list
+From their first birthday, children have a legal right to a place in a {Kita} or with a childminder. From the age of three until they start school, the right is to a place in a {Kita} (as of 2026). In practice places can be hard to find, so many parents register early. The youth welfare office, {das Jugendamt}, gives information.
+
+What it costs depends on the state and the town. Some states charge no fees at all, others only drop them for certain years, and lunch is often extra. This is general information, not legal advice.
+
+## Words for the first morning
+{Die Eingewöhnung} is the time in which a child gets used to the new place. A parent stays at first, then leaves for a few minutes, then for longer.
+
+- {Wie läuft die Eingewöhnung ab?} How does the settling-in period work?
+- {Was soll mein Kind mitbringen?} What should my child bring?
+- {Heute holt die Oma ihn ab.} His grandma is picking him up today.
+- {Hat sie gut gegessen und geschlafen?} Did she eat and sleep well?
+
+The answer to the second question is often {Hausschuhe, Wechselkleidung} and {eine Brotdose}: slippers, spare clothes and a lunch box.
+
+When your child is older, you will need [phrases for talking to a teacher](tag:05-13). What comes after the {Kindergarten} is explained in [the German school system](tag:01-16).
+
+quiz: What does a parent ask about during the first weeks at a {Kita}?
+- [x] {die Eingewöhnung}
+- [ ] {das Abitur}
+- [ ] {die Klassenfahrt}
+! {Die Eingewöhnung} is the settling-in period. {Das Abitur} is a school-leaving qualification, and {die Klassenfahrt} is a school trip.
+=== de
+titel: Kindergarten: Woher kommt die Idee?
+seo: Kindergarten in Deutschland: Geschichte und Alltag
+meta: Wer hat den Kindergarten erfunden, warum war er verboten, und was ist eine Eingewöhnung? Geschichte, wichtige Wörter und Sätze für Eltern.
+alt: Eine Frau und ein kleiner Junge spielen mit Luftballons und Bausteinen mit Zahlen
+---
+Von 1851 bis 1860 war der Kindergarten in Preußen verboten. Das klingt heute seltsam. Aber die Regierung hielt die neue Idee für gefährlich.
+
+## Friedrich Fröbel
+Friedrich Fröbel war Pädagoge und kam aus Thüringen. In Blankenburg gründete er eine Einrichtung, in der Kinder spielen und selbst etwas tun konnten. 1840 gab er ihr den Namen „Kindergarten“. Fröbel war überzeugt, dass Kinder beim Spielen lernen. Er entwickelte dafür einfaches Spielzeug, zum Beispiel Bälle und Bausteine aus Holz.
+
+Er starb 1852 und erlebte das Ende des Verbots nicht mehr. Seine Idee kam mit Auswanderern auch in die USA. Dort benutzt man das deutsche Wort bis heute.
+
+## Kindergarten, Kita oder Krippe?
+
+| Wort | Für wen? |
+| die Krippe | meistens für Kinder unter drei Jahren |
+| der Kindergarten | für Kinder ab drei Jahren bis zur Schule |
+| die Kita | oft beides in einem Haus |
+| die Tagesmutter, der Tagesvater | für eine kleine Gruppe von Kindern |
+
+Der Besuch ist in der Regel freiwillig. Trotzdem gehen die meisten Kinder hin: Am 1. März 2026 waren 95,3 Prozent der Kinder von drei bis fünf Jahren in einer Tagesbetreuung.
+
+## Das Recht auf einen Platz
+Ab dem ersten Geburtstag haben Kinder einen Anspruch auf einen Platz in einer Kita oder bei einer Tagesmutter oder einem Tagesvater. Ab drei Jahren haben sie bis zur Schule einen Anspruch auf einen Platz in einer Kita (Stand 2026). Trotzdem ist es manchmal schwer, einen Platz zu finden. Viele Eltern melden ihr Kind deshalb früh an. Informationen gibt das Jugendamt.
+
+Die Kosten sind je nach Bundesland und Ort verschieden. Das sind allgemeine Informationen, keine Rechtsberatung.
+
+## Die ersten Tage
+Am Anfang steht die Eingewöhnung. Ein Elternteil bleibt zuerst dabei und geht dann für kurze Zeit weg. So lernt das Kind den neuen Ort langsam kennen.
+
+- Wie läuft die Eingewöhnung ab?
+- Was soll mein Kind mitbringen?
+- Heute holt die Oma ihn ab.
+
+> Pack Hausschuhe, Wechselkleidung und eine Brotdose ein und schreib den Namen deines Kindes darauf.
+
+Wie es danach weitergeht, liest du im Artikel über das [Schulsystem](tag:01-16).
+
+quiz: Wonach fragen Eltern in den ersten Wochen in der Kita?
+- [x] nach der Eingewöhnung
+- [ ] nach dem Abitur
+- [ ] nach der Klassenfahrt
+! In der Eingewöhnung lernt das Kind die Kita kennen. Abitur und Klassenfahrt gehören zur Schule.
+=== ar
+titel: Kindergarten: فكرة ألمانية انتشرت في العالم
+seo: روضة الأطفال في ألمانيا Kindergarten: القصة والحقوق
+meta: من ابتكر روضة الأطفال، ولماذا مُنعت في بروسيا عام 1851، وما الفرق بين Kita وKrippe، ومتى يحق لطفلك مكان؟ مع جمل للأيام الأولى.
+alt: امرأة وطفل صغير يلعبان بالبالونات ومكعبات الأرقام
+---
+كلمة {Kindergarten} مركبة من {Kinder} «أطفال» و{Garten} «حديقة». والعربية اختارت صورة قريبة جدًا: «الروضة» أيضًا مكان أخضر، ثم صارت اسمًا لمكان الصغار.
+
+## معلم آمن باللعب
+وُلد المربي فريدريش فروبل عام 1782 وهو من منطقة تورينغن. أسس في بلدة بلانكنبورغ مؤسسة للعب والنشاط، وأطلق عليها عام 1840 اسم {Kindergarten}. كان مقتنعًا بأن الطفل يتعلم حين يفعل الأشياء بنفسه، فصمم له ألعابًا بسيطة، منها الكرات والمكعبات الخشبية.
+
+لم تكن الروضة الأولى دار رعاية، بل كانت في الأساس مكانًا تتعلم فيه الأمهات اللعب مع أطفالهن. ثم درّب فروبل نساءً على هذا العمل، فنشأت مهنة جديدة. لكن حكومة بروسيا رأت في الفكرة خطرًا ومنعتها عام 1851، ولم يُرفع المنع إلا عام 1860. وكان فروبل قد توفي عام 1852. وحمل بعض تلاميذه الفكرة إلى الولايات المتحدة، وبقي الاسم الألماني في الإنجليزية.
+
+## ثلاث كلمات متقاربة
+
+| الكلمة | لمن؟ |
+| {die Krippe} | لمن هم دون الثالثة عادة |
+| {der Kindergarten} | من الثالثة حتى دخول المدرسة |
+| {die Kita} | اختصار {Kindertagesstätte}، وكثيرًا ما تجمع الاثنين |
+| {die Tagesmutter, der Tagesvater} | مربية أو مربٍّ يرعى مجموعة صغيرة |
+
+الالتحاق اختياري في العادة، لكنه شائع جدًا: في 1 مارس 2026 كان 95.3 في المئة من الأطفال بين الثالثة والخامسة في رعاية نهارية. والروضة في ألمانيا تسبق المدرسة وليست صفًا من صفوفها.
+
+## حق قانوني وقائمة انتظار
+منذ عيد ميلاده الأول يحق للطفل قانونًا مكان في {Kita} أو لدى مربية نهارية. ومن سن الثالثة حتى دخول المدرسة يحق له مكان في {Kita} (حتى عام 2026). لكن العثور على مكان قد يكون صعبًا، ولذلك يسجل كثير من الأهالي أطفالهم مبكرًا. ويمكنك أن تسأل دائرة رعاية الأطفال والشباب {das Jugendamt}.
+
+تختلف الرسوم بحسب الولاية والمدينة. ففي بعض الولايات لا رسوم على الإطلاق، وفي أخرى تُلغى لسنوات معينة فقط، وكثيرًا ما يُدفع ثمن الغداء على حدة. هذه معلومات عامة وليست استشارة قانونية.
+
+## الأيام الأولى
+تبدأ الروضة بفترة تأقلم اسمها {die Eingewöhnung}: يبقى أحد الوالدين مع الطفل أولًا، ثم يغيب دقائق، ثم وقتًا أطول.
+
+- {Wie läuft die Eingewöhnung ab?} كيف تجري فترة التأقلم؟
+- {Was soll mein Kind mitbringen?} ماذا يُحضر طفلي معه؟
+- {Heute holt die Oma ihn ab.} اليوم ستأخذه جدته.
+- {Hat sie gut gegessen und geschlafen?} هل أكلت ونامت جيدًا؟
+
+> إن كان طفلك لا يأكل أطعمة معينة فأخبر المربيات منذ اليوم الأول: {Mein Kind isst kein Schweinefleisch.} طفلي لا يأكل لحم الخنزير.
+
+وعن المرحلة التالية اقرأ [النظام المدرسي في ألمانيا](tag:01-16) و[الحديث مع معلم طفلك](tag:05-13).
+
+quiz: عمّ يسأل الأهل في الأسابيع الأولى في {Kita}؟
+- [x] {die Eingewöhnung}
+- [ ] {das Abitur}
+- [ ] {die Klassenfahrt}
+! {Die Eingewöhnung} هي فترة التأقلم. أما {das Abitur} فشهادة الثانوية، و{die Klassenfahrt} رحلة مدرسية.

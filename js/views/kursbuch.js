@@ -6,7 +6,7 @@ import { niveauInfo } from '../content.js';
 import { ladeJson } from '../tresor.js';
 import { runExercises, BEREICHE } from '../exercise.js';
 import { stopSpeak } from '../audio.js';
-import { kruemel, lesetext, hoerPlayer, fehlt, lektionLaden } from './lernen.js';
+import { kruemel, leseMitTon, hoerPlayer, fehlt, lektionLaden } from './lernen.js';
 import { runPruefung, material } from '../pruefung.js';
 import { bildKontext, mitBild, bannerBild, textVon, szeneBild } from '../bilder.js';
 import { teilBild } from '../titelbilder.js';
@@ -52,10 +52,10 @@ function aufgabeKarte(l, T, a, gesamt, bx, nr) {
   if (a.einleitung) koerper.push(h('p', { class: 'anweisung', lang: 'de' }, a.einleitung));
   let transkript = null;
   if (m?.art === 'hoeren') {
-    koerper.push(m.situation ? h('p', { class: 'klein', lang: 'de' }, m.situation) : '', hoerPlayer({ skript: m.skript, maxWiederholungen: m.maxWiederholungen || 3 }));
+    koerper.push(m.situation ? h('p', { class: 'klein', lang: 'de' }, m.situation) : '', hoerPlayer({ skript: m.skript, maxWiederholungen: m.maxWiederholungen || 3 }, 'A1'));
     transkript = h('details', { class: 'kb-transkript', hidden: true }, h('summary', {}, 'Transkript anzeigen'), h('div', { lang: 'de' }, m.skript.map((z) => h('p', {}, h('strong', {}, z.rolle + ': '), z.text))));
   } else if (m?.art === 'text') {
-    koerper.push(h('div', { class: 'kb-text' }, m.textsorte ? h('p', { class: 'pr-textsorte', lang: 'de' }, m.textsorte) : null, m.titel ? h('h3', { lang: 'de' }, m.titel) : null, lesetext(m)));
+    koerper.push(h('div', { class: 'kb-text' }, m.textsorte ? h('p', { class: 'pr-textsorte', lang: 'de' }, m.textsorte) : null, m.titel ? h('h3', { lang: 'de' }, m.titel) : null, leseMitTon(m, 'A1')));
   } else if (m) koerper.push(material(m));
   if (a.merke) koerper.push(h('div', { class: 'merkkasten' }, h('strong', {}, '📐 Merke: '), h('span', { lang: 'de' }, a.merke)));
   box.append(h('div', {}, koerper));

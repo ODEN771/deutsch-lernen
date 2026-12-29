@@ -1,0 +1,161 @@
+tag: 12-12
+stufe: A2
+slug_de: weihnachtskarte-schreiben
+links: writing, a2, speaking
+siehe: 04-11, 12-23, 11-27
+vokabeln:
+- die Karte, -n | card | بطاقة
+- der Umschlag, ¨-e | envelope | ظرف
+- die Anrede, -n | greeting (in a letter) | عبارة المخاطبة
+- wünschen, wünscht, hat gewünscht | to wish | يتمنى
+- der Wunsch, ¨-e | wish | أمنية
+- besinnlich | quiet and reflective | هادئ، باعث على التأمل
+- erholsam | restful | مريح
+- der Gruß, ¨-e | greeting, regards | تحية
+=== en
+titel: How to write a German Christmas card
+seo: German Christmas card: wishes, greeting and closing
+meta: Five lines are enough: how to start a German Christmas card, which wishes suit friends, colleagues or people who do not celebrate, and where commas go.
+alt: A man writes a card at a kitchen table while a woman talks to him, with two cups of tea and a card with a heart in front of them
+---
+A German Christmas card can be very short: a name, a wish, a personal line, a greeting. The neighbour who gets it will not count the words. What people do notice is whether the wish fits them.
+
+## The first line
+Choose the same form you use when you speak:
+
+- a friend: {Liebe Elif,} or {Lieber Jonas,}
+- two friends: {Liebe Mia, lieber Omar,}
+- a family: {Liebe Familie Wolf,}
+- a boss you call {Sie}: {Sehr geehrte Frau Berger,} or, warmer, {Liebe Frau Berger,}
+
+After the comma you go on with a small letter: {ich wünsche dir …} The same rule applies to [greetings in emails](tag:04-11).
+
+## Which wish for whom?
+
+| For | Wish |
+| friends who celebrate | {Ich wünsche dir frohe Weihnachten und einen guten Rutsch!} |
+| a family | {Wir wünschen euch ein schönes Fest und viel Zeit zusammen.} |
+| colleagues, customers | {Ich wünsche Ihnen besinnliche Feiertage.} |
+| anyone | {Ich wünsche Ihnen erholsame Tage und ein gutes neues Jahr.} |
+
+The last line is a good choice if somebody does not celebrate Christmas, or if you do not know. It names no festival at all. {Schöne Feiertage} works as well.
+
+## The grammar of wishing
+{Wünschen} needs a person in the dative and a wish in the accusative: {Ich wünsche dir einen guten Start.} That is why it says {einen guten Rutsch}, but {ein gutes Jahr} and {eine schöne Zeit}.
+
+Watch the capitals. On its own, the greeting starts with one: {Frohe Weihnachten!} Inside a sentence the adjective is small: {Wir wünschen Ihnen frohe Weihnachten.} In letters to friends you may write {du} or {Du}. Both are correct, but stay with one. {Sie}, {Ihnen} and {Ihr} always have a capital.
+
+## Add one real sentence
+This is the line people remember:
+
+- {Danke für deine Hilfe beim Umzug!}
+- {Es war schön, dich im Sommer zu sehen.}
+- {Vielen Dank für die gute Zusammenarbeit.}
+
+Then close with {Viele Grüße}, {Herzliche Grüße} or, for good friends, {Alles Liebe}. There is no comma after it. Your name goes on the next line.
+
+> A complete card: {Liebe Frau Wolf, vielen Dank, dass Sie im Sommer unsere Blumen gegossen haben. Wir wünschen Ihnen erholsame Tage und ein gutes neues Jahr. Herzliche Grüße – Familie Haddad}
+
+Wishes for birthdays, exams and illness are collected in [German wishes](tag:12-23). Post your card in good time, and check the current postage first, because prices change.
+
+quiz: The card begins with {Liebe Familie Wolf,}. Which next line is correct?
+- [ ] {Wir wünschen euch Frohe weihnachten.}
+- [x] {wir wünschen euch frohe Weihnachten.}
+- [ ] {wir wünschen euch frohen Weihnachten.}
+! After the comma you write {wir} with a small letter. {Weihnachten} is a noun and has a capital, and the adjective inside the sentence is {frohe}.
+=== de
+titel: Eine Weihnachtskarte auf Deutsch schreiben
+seo: Weihnachtskarte schreiben: Anrede, Wünsche, Gruß
+meta: Wie beginnt eine Weihnachtskarte, welcher Wunsch passt zu wem und wo steht ein Komma? Mit Tabelle, Beispielkarte und Wünschen für alle.
+alt: Ein Mann schreibt am Küchentisch eine Karte, eine Frau spricht mit ihm, vor ihnen stehen zwei Tassen Tee und eine Karte mit einem Herz
+---
+Vier Dinge gehören auf eine Weihnachtskarte: ein Name, ein Wunsch, ein persönlicher Satz und ein Gruß. Mehr brauchst du nicht.
+
+## Die Anrede
+- Liebe Elif, / Lieber Jonas,
+- Liebe Mia, lieber Omar,
+- Liebe Familie Wolf,
+- Liebe Frau Berger, (freundlich) / Sehr geehrte Frau Berger, (formell)
+
+Nach der Anrede steht ein Komma. Danach schreibst du klein weiter: „ich wünsche dir …“
+
+## Welcher Wunsch passt?
+
+| Für wen? | Wunsch |
+| Freunde | Ich wünsche dir frohe Weihnachten und einen guten Rutsch! |
+| eine Familie | Wir wünschen euch ein schönes Fest und viel Zeit zusammen. |
+| Kollegen, Kunden | Ich wünsche Ihnen besinnliche Feiertage. |
+| alle | Ich wünsche Ihnen erholsame Tage und ein gutes neues Jahr. |
+
+Nicht alle Menschen feiern Weihnachten. Der letzte Wunsch passt immer, denn er nennt kein Fest.
+
+## Groß oder klein?
+Allein schreibt man: „Frohe Weihnachten!“ Im Satz ist das Adjektiv klein: „Wir wünschen Ihnen frohe Weihnachten.“ In Briefen an Freunde sind „du“ und „Du“ richtig. Aber „Sie“, „Ihnen“ und „Ihr“ schreibst du immer groß.
+
+Nach „wünschen“ steht die Person im Dativ und der Wunsch im Akkusativ: Ich wünsche **dir** **einen guten Start**.
+
+## Ein Satz nur für diese Person
+- Danke für deine Hilfe beim Umzug!
+- Es war schön, dich im Sommer zu sehen.
+- Vielen Dank für die gute Zusammenarbeit.
+
+Am Ende steht „Viele Grüße“ oder „Herzliche Grüße“, ohne Komma. Dein Name kommt in die nächste Zeile.
+
+> Bring die Karte früh genug zur Post und prüfe vorher das Porto. Die Preise ändern sich manchmal.
+
+Andere Wünsche, zum Beispiel zum Geburtstag, findest du bei den [Wünschen für jeden Anlass](tag:12-23). Tipps für [E-Mails](tag:04-11) gibt es auch.
+
+quiz: Die Karte beginnt mit „Liebe Familie Wolf,“. Wie geht es richtig weiter?
+- [ ] Wir wünschen euch Frohe weihnachten.
+- [x] wir wünschen euch frohe Weihnachten.
+- [ ] wir wünschen euch frohen Weihnachten.
+! Nach dem Komma schreibst du „wir“ klein. „Weihnachten“ ist ein Nomen, also groß. Das Adjektiv heißt hier „frohe“.
+=== ar
+titel: كيف تكتب بطاقة عيد الميلاد بالألمانية؟
+seo: كتابة بطاقة عيد الميلاد بالألمانية: عبارات وأمثلة
+meta: كيف تبدأ بطاقة العيد بالألمانية وتختمها، وأي تهنئة تناسب الصديق أو المدير أو من لا يحتفل؟ عبارات جاهزة مع قواعد الفاصلة والحروف الكبيرة.
+alt: رجل يكتب بطاقة على طاولة المطبخ وامرأة تتحدث إليه، وأمامهما فنجانا شاي وبطاقة عليها قلب
+---
+جارتك الألمانية اعتنت بنباتاتك في الصيف، وتريد أن تشكرها في نهاية السنة. بطاقة من أربعة أسطر تكفي: اسم وأمنية وجملة شخصية وتحية. ولا يهم إن كنت تحتفل بالعيد أم لا، فأنت تكتب لتُسعد غيرك.
+
+## عبارة البداية
+- لصديقة أو صديق: {Liebe Elif,} أو {Lieber Jonas,}
+- لصديقين: {Liebe Mia, lieber Omar,}
+- لعائلة: {Liebe Familie Wolf,}
+- لمديرة تخاطبها بـ{Sie}: {Sehr geehrte Frau Berger,} أو بأسلوب أدفأ {Liebe Frau Berger,}
+
+بعد الاسم فاصلة، ثم يبدأ السطر التالي بحرف صغير: {ich wünsche dir …}
+
+## أي أمنية لمن؟
+
+| لمن؟ | العبارة |
+| أصدقاء يحتفلون | {Ich wünsche dir frohe Weihnachten und einen guten Rutsch!} |
+| عائلة | {Wir wünschen euch ein schönes Fest und viel Zeit zusammen.} |
+| زملاء وعملاء | {Ich wünsche Ihnen besinnliche Feiertage.} |
+| الجميع | {Ich wünsche Ihnen erholsame Tage und ein gutes neues Jahr.} |
+
+العبارة الأخيرة تتمنى أيامًا مريحة وسنة طيبة، وهي مناسبة لمن لا يحتفل بعيد الميلاد أو حين لا تعرف. أما {guter Rutsch} فتمنٍّ ببداية موفقة للسنة الجديدة.
+
+## قواعد صغيرة يلاحظها القارئ
+- الفعل {wünschen} يأخذ الشخص في {Dativ} والأمنية في {Akkusativ}: {Ich wünsche dir einen guten Start.}
+- إذا وقفت التهنئة وحدها بدأت بحرف كبير: {Frohe Weihnachten!} وداخل الجملة تصبح الصفة صغيرة: {Wir wünschen Ihnen frohe Weihnachten.}
+- في الرسائل إلى الأصدقاء يصح {du} و{Du}، فاختر واحدة والتزم بها. أما {Sie} و{Ihnen} و{Ihr} فبحرف كبير دائمًا.
+
+## جملة له وحده
+هذا هو السطر الذي يبقى في الذاكرة:
+
+- {Danke für deine Hilfe beim Umzug!} شكرًا على مساعدتك في الانتقال!
+- {Es war schön, dich im Sommer zu sehen.} سعدت برؤيتك في الصيف.
+- {Vielen Dank für die gute Zusammenarbeit.} شكرًا جزيلًا على التعاون الطيب.
+
+واختم بعبارة {Viele Grüße} أو {Herzliche Grüße} من دون فاصلة، واكتب اسمك في السطر التالي.
+
+> أرسل البطاقة مبكرًا، وتحقق من سعر الطابع الحالي، فالأسعار تتغير.
+
+ولعبارات البدء والختام في الرسائل الإلكترونية اقرأ [كتابة بريد إلكتروني بالألمانية](tag:04-11)، ولمناسبات أخرى اقرأ [التهاني والأمنيات بالألمانية](tag:12-23).
+
+quiz: تبدأ البطاقة بعبارة {Liebe Familie Wolf,}. ما السطر التالي الصحيح؟
+- [ ] {Wir wünschen euch Frohe weihnachten.}
+- [x] {wir wünschen euch frohe Weihnachten.}
+- [ ] {wir wünschen euch frohen Weihnachten.}
+! بعد الفاصلة نكتب {wir} بحرف صغير. وكلمة {Weihnachten} اسم فتبدأ بحرف كبير، والصفة داخل الجملة هي {frohe}.

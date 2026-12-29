@@ -1,0 +1,166 @@
+tag: 06-03
+stufe: A1
+slug_de: sommer-woerter-deutsch
+links: vocabulary, a1, beginners
+siehe: 04-09, 07-08, 06-07
+vokabeln:
+- der Sommer, - | summer | الصيف
+- die Sonne, -n | sun | الشمس
+- die Hitze (Sg.) | heat | الحر
+- der Schatten, - | shade, shadow | الظل
+- das Eis (Sg.) | ice cream, ice | المثلجات، الجليد
+- die Sonnenbrille, -n | sunglasses | نظارة شمسية
+- der Sonnenbrand, ¨-e | sunburn | حروق الشمس
+- schwitzen, schwitzt, hat geschwitzt | to sweat | يتعرّق
+=== en
+titel: German summer words for hot days
+seo: German summer vocabulary: words for hot days
+meta: Sonne, Hitze, Schatten, Eis: learn the German summer words you need outdoors, the small trap in "I am hot", and what hitzefrei means at school.
+alt: A man with a rucksack points at the bright sun, beside him a dog, a bicycle and a house
+---
+{Die Sonne scheint!} The sun is shining. Say it, point at the sky, and you have your first German summer sentence. The next words are for everything that comes with it.
+
+## Start with the sun
+One word gives you a whole family. Put {Sonnen-} in front, and the second word decides the article:
+
+- {die Sonne} + {die Brille} = {die Sonnenbrille} (sunglasses)
+- {die Sonne} + {die Creme} = {die Sonnencreme} (sun cream)
+- {die Sonne} + {der Hut} = {der Sonnenhut} (sun hat)
+- {die Sonne} + {der Brand} = {der Sonnenbrand} (sunburn)
+
+You put cream on with the verb {eincremen}: {Ich creme mich ein.}
+
+## I am hot: a small trap
+In English you say "I am hot". In German you need {mir}:
+
+- {Mir ist heiß.} I'm hot.
+- {Mir ist warm.} I'm warm.
+
+Do not translate word for word. {Ich bin heiß} has a sexual meaning. For the weather, use {es}: {Es ist heiß. Heute sind es 30 Grad.}
+
+## Where do we go?
+
+| German | English |
+| {in den Schatten} | into the shade |
+| {in den Park} | to the park |
+| {ins Freibad} | to the outdoor pool |
+| {an den See} | to the lake |
+| {in die Eisdiele} | to the ice cream parlour |
+
+Make a sentence with {Wir gehen …}: {Wir gehen in den Park.} What happens at the {Freibad} is a story of its own, and you can read it in our article on [German outdoor pools](tag:06-07).
+
+{Das Eis} means both ice and ice cream. At the {Eisdiele} you order by the scoop: {Zwei Kugeln Eis, bitte. Schokolade und Zitrone.}
+
+## Three useful summer words
+- {hitzefrei}: school finishes early because it is too hot. The rules differ from state to state and school to school. {Heute haben wir hitzefrei!}
+- {der Biergarten}: a place to eat and drink outside, often under big trees.
+- {das Gewitter}: a storm with thunder and lightning. It often ends a hot day.
+
+> Seasons are masculine and take {im}: {im Sommer, im Winter}. {Im Sommer trinke ich viel Wasser.}
+
+Practise with what you can see from your window. Name five things with their articles, for example {der Baum, die Sonne, das Fahrrad, der Hund, das Haus}. For rain, clouds and rainbows, there are [words for changeable weather](tag:04-09).
+
+quiz: It is 33 degrees and you are sweating. What do you say?
+- [ ] {Ich bin heiß.}
+- [x] {Mir ist heiß.}
+- [ ] {Mir ist kalt.}
+! For how you feel, German uses {mir ist} plus the adjective: {Mir ist heiß.} {Mir ist kalt} is the opposite.
+=== de
+titel: Sommerwörter: Sonne, Hitze und Eis
+seo: Sommer auf Deutsch: Wörter für heiße Tage
+meta: Die Sonne scheint, und dir ist heiß? Lerne einfache deutsche Wörter für den Sommer: mit Artikeln, kurzen Beispielen und einem Quiz.
+alt: Ein Mann zeigt auf die Sonne, neben ihm sind ein Hund, ein Fahrrad und ein Haus
+---
+Die Sonne scheint. Es ist warm. Der Himmel ist blau. Jetzt brauchst du Wörter für den Sommer.
+
+## Wörter mit Sonne
+Viele Wörter beginnen mit „Sonnen-“. Das letzte Wort bestimmt den Artikel.
+
+- die Brille: die Sonnenbrille
+- die Creme: die Sonnencreme
+- der Hut: der Sonnenhut
+- der Brand: der Sonnenbrand
+
+Die Sonne ist stark. Ich nehme Sonnencreme. Dann bekomme ich keinen Sonnenbrand.
+
+## Mir ist heiß
+Du schwitzt. Was sagst du? Du sagst: „Mir ist heiß.“ Sag nicht: „Ich bin heiß.“ Das hat eine andere Bedeutung.
+
+- Mir ist heiß.
+- Mir ist warm.
+- Heute sind es 30 Grad.
+
+## Wohin gehen wir?
+
+| Ort | Satz |
+| der Park | Wir gehen in den Park. |
+| das Freibad | Wir gehen ins Freibad. |
+| der See | Wir fahren an den See. |
+| die Eisdiele | Wir gehen in die Eisdiele. |
+
+In der Eisdiele sagst du: „Zwei Kugeln Eis, bitte. Schokolade und Zitrone.“ Was macht man im Freibad? Das liest du im Text über das [Freibad](tag:06-07).
+
+## Drei Wörter für den Sommer
+- hitzefrei: Es ist sehr heiß, und die Schule ist früher zu Ende. Die Kinder freuen sich.
+- der Biergarten: Hier isst und trinkt man draußen.
+- das Gewitter: Es regnet, es blitzt und es donnert.
+
+> Lerne: im Sommer. „Im Sommer trinke ich viel Wasser.“
+
+Schau aus dem Fenster. Was siehst du? Sag fünf Wörter mit Artikel: der Baum, die Sonne, das Fahrrad, der Hund, das Haus. Es regnet? Dann lies die Wörter für [Aprilwetter](tag:04-09).
+
+quiz: Es sind 33 Grad, und du schwitzt. Was sagst du?
+- [ ] Ich bin heiß.
+- [x] Mir ist heiß.
+- [ ] Mir ist kalt.
+! Du sagst „Mir ist“ und dann das Adjektiv: Mir ist heiß. „Mir ist kalt“ sagst du im Winter.
+=== ar
+titel: كلمات الصيف بالألمانية: شمس وحر ومثلجات
+seo: كلمات الصيف بالألمانية للمبتدئين مع أمثلة
+meta: تعلّم كلمات الصيف بالألمانية مع أدواتها: الشمس والظل والمثلجات، وكيف تقول إنك تشعر بالحر من دون أن تقع في خطأ محرج، ومعنى كلمة hitzefrei.
+alt: رجل يحمل حقيبة ظهر ويشير إلى الشمس الساطعة، وبجانبه كلب ودراجة وبيت
+---
+{Die Sonne scheint!} الشمس مشرقة. ولك هنا بداية سهلة: الشمس مؤنثة في العربية وفي الألمانية أيضًا، {die Sonne}. ومن هذه الكلمة تبني عائلة كاملة.
+
+## عائلة الشمس
+ضع {Sonnen-} في البداية، ثم انظر إلى الكلمة الأخيرة، فهي التي تحدد الأداة:
+
+- {die Brille} ثم {die Sonnenbrille}: نظارة شمسية
+- {die Creme} ثم {die Sonnencreme}: كريم واقٍ من الشمس
+- {der Hut} ثم {der Sonnenhut}: قبعة للشمس
+- {der Brand} ثم {der Sonnenbrand}: حروق الشمس
+
+## «أنا حرّان»: انتبه إلى هذه الجملة
+لا تترجمها حرفيًا. في الألمانية تقول ما معناه «لي حارّ»:
+
+- {Mir ist heiß.} أشعر بالحر.
+- {Mir ist warm.} أشعر بالدفء.
+
+أما {Ich bin heiß} فلها معنى جنسي، فتجنبها. وعن الطقس تقول: {Es ist heiß. Heute sind es 30 Grad.} الجو حار، والحرارة اليوم ثلاثون درجة.
+
+## إلى أين نذهب؟
+
+| بالألمانية | المعنى |
+| {Wir gehen in den Park.} | نذهب إلى الحديقة العامة |
+| {Wir gehen ins Freibad.} | نذهب إلى المسبح المكشوف |
+| {Wir fahren an den See.} | نذهب إلى البحيرة |
+| {Wir gehen in die Eisdiele.} | نذهب إلى محل المثلجات |
+
+كلمة {das Eis} تعني الجليد والمثلجات معًا. وفي {die Eisdiele} تطلب بعدد الكرات: {Zwei Kugeln Eis, bitte. Schokolade und Zitrone.} كرتان من فضلك، شوكولاتة وليمون. وعن المسبح لنا مقال خاص: [المسابح المكشوفة في ألمانيا](tag:06-07).
+
+وانتبه: {der See} بالمذكر بحيرة، أما {die See} بالمؤنث فهي البحر.
+
+## ثلاث كلمات من صيف ألمانيا
+- {hitzefrei}: ينتهي الدوام المدرسي مبكرًا بسبب الحر. وتختلف القواعد من ولاية إلى أخرى ومن مدرسة إلى أخرى. يقول التلاميذ: {Heute haben wir hitzefrei!}
+- {der Biergarten}: مكان للأكل والشرب في الهواء الطلق، وتجد فيه مشروبات بلا كحول أيضًا.
+- {das Gewitter}: عاصفة فيها برق ورعد، وكثيرًا ما تأتي بعد يوم حار.
+
+> مع الفصول استعمل {im}: {im Sommer} في الصيف، و{im Winter} في الشتاء. مثال: {Im Sommer trinke ich viel Wasser.}
+
+انظر الآن من نافذتك وسمِّ خمسة أشياء مع أدواتها، مثل {der Baum, die Sonne, das Fahrrad, der Hund, das Haus}. وإن كان الجو ماطرًا فاقرأ [كلمات الطقس المتقلب](tag:04-09).
+
+quiz: الحرارة 33 درجة وأنت تتعرّق. ماذا تقول؟
+- [ ] {Ich bin heiß.}
+- [x] {Mir ist heiß.}
+- [ ] {Mir ist kalt.}
+! للتعبير عن شعورك استعمل {mir ist} ثم الصفة: {Mir ist heiß.} أما {Mir ist kalt} فهي عكسها: أشعر بالبرد.

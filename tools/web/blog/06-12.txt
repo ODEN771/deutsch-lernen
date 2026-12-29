@@ -1,0 +1,142 @@
+tag: 06-12
+stufe: B1
+slug_de: telc-oder-goethe-pruefung
+links: exams, goethe, telc, b1
+siehe: 05-18, 03-11, 04-25
+vokabeln:
+- das Zertifikat, -e | certificate | شهادة
+- die Behörde, -n | public authority | دائرة رسمية
+- anerkennen, erkennt an, hat anerkannt | to recognise, to accept | يعترف بـ
+- das Prüfungszentrum, -zentren | test centre | مركز امتحانات
+- sich anmelden, meldet sich an, hat sich angemeldet | to register | يسجّل نفسه
+- die Teilprüfung, -en | part of an exam | جزء من الامتحان
+- wiederholen, wiederholt, hat wiederholt | to repeat, to retake | يعيد
+- gültig | valid | ساري المفعول
+=== en
+titel: telc or Goethe: which exam suits you?
+seo: telc or Goethe? How to choose your German exam
+meta: A neutral comparison of telc and Goethe German exams: format, retakes, special exams and validity, plus the one question to ask before you book.
+alt: A man with a key stands before a row of doors of different sizes, and one is open
+---
+Before you compare two exams, write one e-mail. Ask the office, university or employer that wants your certificate: {Welches Zertifikat akzeptieren Sie, und auf welchem Niveau?} Their answer decides more than any list of differences.
+
+## What both have in common
+Both providers offer German exams from A1 to C2, based on the same European levels. Both test reading, listening, writing and speaking. At A1 the structure is even the same, because both use {Start Deutsch 1}. Neither is officially "the easier one", so be careful with stories from friends.
+
+## Where they differ
+
+| | Goethe-Institut | telc |
+| B1 | four separate modules | written part and oral part |
+| Grammar | tested inside the tasks | own section {Sprachbausteine} at B1 |
+| Special exams | mainly general German, also versions for young people | also nursing, medicine, work and university |
+| Where | Goethe-Instituts and partners worldwide | licensed test centres |
+
+The tables with minutes and points are on our pages about [Goethe exams](page:goethe) and [telc exams](page:telc).
+
+## Retakes and validity
+Here is a practical difference. With Goethe you can take the modules of B1 to C2 separately and repeat a single one, as far as the test centre offers it.
+
+At telc you normally take the whole exam. If you fail at B1, B2, C1 or C2, you can repeat only the written or only the oral part within twelve months and have the other result counted. You must say so when you register. This does not work for A1, A2 or exams that cover two levels, such as A2·B1 (as of the rules of April 2025).
+
+The Goethe-Institut says that its certificates are valid without limit. telc prints no end date. Even so, the place that asks for the certificate may want a recent one, often not older than two years. Ask about this too: {Wie alt darf das Zertifikat sein?}
+
+## Decide in four steps
+1. Ask which certificates and which level are accepted. Keep the written answer.
+2. Look for test centres near you, and compare dates and fees there.
+3. Try one practice test from each provider. Both publish them.
+4. Choose the format in which you feel calmer, and prepare for that one only.
+
+> A course certificate from a school or an app is usually not an official exam certificate. Ask if you are unsure.
+
+Deutsch Step by Step is independent and belongs to neither provider. When your date is fixed, read what helps on the [day of the exam](tag:05-18).
+
+quiz: You need a certificate for an office. Which question do you ask first?
+- [ ] {Welches Zertifikat gefällt Ihnen?}
+- [x] {Welches Zertifikat akzeptieren Sie?}
+- [ ] {Wann machen Sie die Prüfung?}
+! {Akzeptieren} means to accept. The first option asks which one they like, the third asks when they themselves will take the exam.
+=== de
+titel: telc oder Goethe: Welche Prüfung passt zu dir?
+seo: telc oder Goethe? So wählst du deine Deutschprüfung
+meta: telc und Goethe im neutralen Vergleich: Aufbau, Wiederholung, Gültigkeit und die wichtigste Frage, die du vor der Anmeldung stellen solltest.
+alt: Ein Mann mit einem Schlüssel steht vor vielen verschieden großen Türen, eine ist offen
+---
+Schreib zuerst eine E-Mail, bevor du zwei Prüfungen vergleichst. Frag die Behörde, die Universität oder die Firma: „Welches Zertifikat akzeptieren Sie, und auf welchem Niveau?“ Diese Antwort ist am wichtigsten.
+
+## Das ist gleich
+Beide Anbieter haben Deutschprüfungen von A1 bis C2. Beide prüfen Lesen, Hören, Schreiben und Sprechen. Auf dem Niveau A1 ist sogar der Aufbau gleich, denn beide nutzen „Start Deutsch 1“.
+
+## Das ist anders
+
+| | Goethe-Institut | telc |
+| B1 | vier einzelne Module | schriftlicher und mündlicher Teil |
+| Grammatik | in den Aufgaben | eigener Teil „Sprachbausteine“ bei B1 |
+| Besondere Prüfungen | vor allem allgemeines Deutsch, auch für Jugendliche | auch für Pflege, Medizin, Beruf und Hochschule |
+
+Minuten und Punkte findest du auf unseren Seiten zu [Goethe](page:goethe) und [telc](page:telc).
+
+## Wiederholung und Gültigkeit
+Beim Goethe-Institut kannst du die Module von B1 bis C2 einzeln machen und wiederholen, wenn das Prüfungszentrum das anbietet.
+
+Bei telc machst du normalerweise die ganze Prüfung. Wenn du B1, B2, C1 oder C2 nicht bestehst, kannst du innerhalb von zwölf Monaten nur den schriftlichen oder nur den mündlichen Teil wiederholen. Das musst du bei der Anmeldung sagen. Bei A1, A2 und Prüfungen über zwei Niveaus, zum Beispiel A2·B1, geht das nicht (Regeln vom April 2025).
+
+Die Zertifikate vom Goethe-Institut sind unbegrenzt gültig. Auf dem Zertifikat von telc steht kein Enddatum. Trotzdem möchten viele Stellen ein neues Zertifikat sehen, das oft nicht älter als zwei Jahre sein darf. Frag deshalb: „Wie alt darf das Zertifikat sein?“
+
+## Entscheide in vier Schritten
+1. Frag, welches Zertifikat und welches Niveau du brauchst.
+2. Such Prüfungszentren in deiner Nähe und vergleiche Termine und Preise.
+3. Mach von beiden Anbietern einen Übungstest.
+4. Wähle eine Prüfung und bereite dich nur auf diese vor.
+
+> Ein Zertifikat von einem Kurs oder einer App ist meistens kein offizielles Prüfungszertifikat.
+
+Deutsch Step by Step ist unabhängig und gehört zu keinem der beiden Anbieter. Tipps für den [Prüfungstag](tag:05-18) findest du in einem eigenen Text.
+
+quiz: Du brauchst ein Zertifikat für eine Behörde. Was fragst du zuerst?
+- [ ] Welches Zertifikat gefällt Ihnen?
+- [x] Welches Zertifikat akzeptieren Sie?
+- [ ] Wann machen Sie die Prüfung?
+! „Akzeptieren“ heißt: Das Zertifikat ist für die Behörde in Ordnung. Ob es jemandem gefällt, ist nicht wichtig.
+=== ar
+titel: telc أم Goethe: أي امتحان ألماني يناسبك؟
+seo: الفرق بين امتحان telc وامتحان Goethe وكيف تختار
+meta: مقارنة محايدة بين امتحانات telc ومعهد غوته في اللغة الألمانية: البنية وإعادة الأجزاء والصلاحية، والسؤال الأهم الذي تطرحه قبل التسجيل.
+alt: رجل يحمل مفتاحًا أمام صف من الأبواب المختلفة الأحجام، وأحدها مفتوح
+---
+يسأل كثيرون: أيهما أفضل، {telc} أم {Goethe}؟ والسؤال الأنفع هو: ماذا تقبل الجهة التي تطلب الشهادة؟ فاكتب أولًا إلى الدائرة أو الجامعة أو صاحب العمل: {Welches Zertifikat akzeptieren Sie, und auf welchem Niveau?} أي: ما الشهادة التي تقبلونها، وبأي مستوى؟
+
+## ما يجمع بينهما
+يقدم الطرفان امتحانات من A1 إلى C2 وفق المستويات الأوروبية نفسها، ويختبران القراءة والاستماع والكتابة والمحادثة. وفي المستوى A1 تتطابق البنية أيضًا، فكلاهما يعتمد {Start Deutsch 1}. ولا يوجد امتحان «أسهل» رسميًا، فلا تبنِ قرارك على تجربة صديق واحد.
+
+## أين يختلفان؟
+
+| الجانب | {Goethe-Institut} | {telc} |
+| B1 | أربع وحدات منفصلة | جزء كتابي وجزء شفوي |
+| القواعد | ضمن المهام | قسم خاص في B1 اسمه {Sprachbausteine} |
+| امتحانات خاصة | ألمانية عامة في الأساس، ونسخ لليافعين | أيضًا للتمريض والطب والعمل والجامعة |
+| المكان | معاهد غوته وشركاؤها حول العالم | مراكز امتحانات مرخصة |
+
+أما الدقائق والنقاط فتجدها في صفحتي [امتحانات غوته](page:goethe) و[امتحانات telc](page:telc).
+
+## الإعادة والصلاحية
+هنا فرق عملي إذا لم تنجح في جزء واحد. في امتحانات غوته من B1 إلى C2 يمكنك أن تتقدم إلى كل وحدة على حدة وأن تعيد وحدة واحدة، إذا كان مركز الامتحان يتيح ذلك.
+
+أما في {telc} فتؤدي الامتحان كاملًا في العادة. وإذا لم تنجح في B1 أو B2 أو C1 أو C2، يمكنك خلال اثني عشر شهرًا أن تعيد الجزء الكتابي وحده أو الشفوي وحده وتُحسب لك نتيجة الجزء الآخر، بشرط أن تذكر ذلك عند التسجيل. ولا يسري هذا على A1 وA2 ولا على الامتحانات التي تشمل مستويين مثل A2·B1 (وفق لائحة أبريل 2025).
+
+يقول معهد غوته إن شهاداته صالحة بلا حد زمني، و{telc} لا يكتب على الشهادة تاريخ انتهاء. ومع ذلك قد تشترط الجهة شهادة حديثة، لا يزيد عمرها في أحيان كثيرة على سنتين. فاسأل: {Wie alt darf das Zertifikat sein?}
+
+## قرّر في أربع خطوات
+1. اسأل عن الشهادة والمستوى المطلوبين، واحتفظ بالجواب مكتوبًا.
+2. ابحث عن مراكز الامتحان القريبة وقارن المواعيد والرسوم لديها.
+3. جرّب نموذجًا تدريبيًا من كل جهة، فكلتاهما تنشر نماذج.
+4. اختر الشكل الذي ترتاح إليه واستعد له وحده.
+
+> شهادة الدورة أو التطبيق ليست في العادة شهادة امتحان رسمية. اسأل إن لم تكن متأكدًا.
+
+منصة Deutsch Step by Step مستقلة ولا تتبع أيًّا من الجهتين. وبعد أن تحدد موعدك، اقرأ نصائح [يوم الامتحان](tag:05-18).
+
+quiz: تحتاج إلى شهادة لدائرة رسمية. ما أول سؤال تطرحه؟
+- [ ] {Welches Zertifikat gefällt Ihnen?}
+- [x] {Welches Zertifikat akzeptieren Sie?}
+- [ ] {Wann machen Sie die Prüfung?}
+! الفعل {akzeptieren} يعني «يقبل». الخيار الأول يسأل عمّا يعجبهم، والثالث يسأل متى يؤدون هم الامتحان.

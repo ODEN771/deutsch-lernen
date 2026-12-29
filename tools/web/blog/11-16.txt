@@ -1,0 +1,154 @@
+tag: 11-16
+stufe: B1
+slug_de: was-ist-ein-stammtisch
+links: b1, speaking, vocabulary
+siehe: 04-28, 08-21, 07-30
+vokabeln:
+- der Stammtisch, -e | regulars' table; regular get-together | طاولة الرواد الدائمين؛ لقاء دوري
+- der Stammgast, ¨-e | regular guest | زبون دائم
+- die Runde, -n | group, round | مجموعة حول طاولة
+- die Kneipe, -n | pub | حانة
+- sich treffen, trifft sich, hat sich getroffen | to meet | يلتقي
+- regelmäßig | regularly | بانتظام
+- die Parole, -n | slogan | شعار
+=== en
+titel: What is a Stammtisch?
+seo: Stammtisch meaning: the German regulars' table
+meta: A table, a group of people and a fixed evening: what Stammtisch means in German, why you should not just sit down there and how to join one yourself.
+alt: Two women hug while friends of different ages laugh around a table with coffee on a terrace by the water
+---
+In an old pub there is one free table in the corner, big and inviting, with a small sign on it: {Stammtisch}. Better choose another one. The table is waiting for people who come every week.
+
+## One word, three meanings
+The dictionary {Duden} lists three, and in conversation they flow into each other:
+
+| Meaning | Example |
+| the table itself | {Das ist unser Stammtisch.} |
+| the people around it | {Der ganze Stammtisch war da.} |
+| the regular meeting | {Freitags habe ich Stammtisch.} |
+
+In the third meaning there is no article: you have {Stammtisch}, just as you have {Training} or {Deutschkurs}.
+
+## The little word Stamm-
+In front of a noun, {Stamm-} often means "usual" or "regular", and once you know it, you see it everywhere:
+
+- {der Stammgast}: someone who comes again and again
+- {das Stammcafé}: the café you always go to
+- {der Stammplatz}: your usual seat
+- {der Stammkunde}: a regular customer
+
+## Not only beer and cards
+The picture of older men with beer and playing cards is not invented, but it is too narrow. Parents from one school class have a {Stammtisch}, and so do cyclists, people who work in the same profession or fans of board games. It can take place in a café, in the afternoon and without alcohol. What counts is that it happens regularly and that nobody needs an invitation each time.
+
+There are also meetings for people who want to speak a language, often called {Sprachstammtisch} or {Sprachcafé}. For learners that is a good offer: same evening, same faces, no homework. Ask at your library, language school or [local club](tag:04-28).
+
+## How to join
+First find out if the group is open:
+
+- {Ist euer Stammtisch offen für neue Leute?}
+- {Wann und wo trefft ihr euch?}
+- {Kann ich beim nächsten Mal einfach vorbeikommen?}
+
+On the first evening, one sentence is enough: {Hallo, ich bin Omar. Ich bin zum ersten Mal hier.} In such groups people often say {du}, but listen to the others first.
+
+If you only need a seat in a full pub, ask about it: {Entschuldigung, ist das ein Stammtisch, oder ist hier noch frei?}
+
+> The word can be critical, too. {Stammtischparolen} are loud, oversimplified political slogans. If someone says {Das ist Stammtischniveau}, it is not a compliment.
+
+Beer gardens have their own table rules, and you can read them in [how a beer garden works](tag:08-21).
+
+quiz: {Jana hat freitags Stammtisch.} What does this mean?
+- [ ] {Jana arbeitet freitags in einer Kneipe.}
+- [x] {Jana trifft sich freitags regelmäßig mit einer Gruppe.}
+- [ ] {Jana kauft am Freitag einen Tisch.}
+! {Stammtisch haben} means that your regular get-together takes place. {Freitags} with {-s} means every Friday.
+=== de
+titel: Was ist ein Stammtisch?
+seo: Stammtisch: Bedeutung und Regeln einfach erklärt
+meta: Ein Tisch, eine Gruppe oder ein Treffen? Was das Wort Stammtisch bedeutet, warum du dort nicht einfach Platz nimmst und wie du mitmachen kannst.
+alt: Zwei Frauen umarmen sich, Freunde verschiedenen Alters sitzen lachend mit Kaffee am Tisch
+---
+In einer Kneipe ist nur noch ein großer Tisch frei. Darauf steht ein kleines Schild: „Stammtisch“. Setz dich lieber an einen anderen Tisch, denn dieser ist für Gäste reserviert, die regelmäßig kommen.
+
+## Drei Bedeutungen
+
+| Bedeutung | Beispiel |
+| der Tisch | Das ist unser Stammtisch. |
+| die Gruppe | Der ganze Stammtisch war da. |
+| das Treffen | Freitags habe ich Stammtisch. |
+
+Bei der dritten Bedeutung steht oft kein Artikel.
+
+## Wörter mit „Stamm-“
+„Stamm-“ bedeutet hier: immer wieder, wie gewohnt.
+
+- der Stammgast: Er kommt sehr oft.
+- das Stammcafé: Dort gehst du meistens hin.
+- der Stammplatz: Dort sitzt du immer.
+- der Stammkunde: Er kauft regelmäßig im selben Geschäft ein.
+
+## Wer trifft sich da?
+Viele denken zuerst an ältere Männer mit Bier und Spielkarten. Das gibt es, aber es ist nicht alles. Auch Eltern, Radfahrer oder Leute aus demselben Beruf haben einen Stammtisch. Man kann sich auch im Café treffen und Tee trinken. Wichtig ist nur, dass das Treffen regelmäßig stattfindet.
+
+Für dich ist vielleicht ein Sprachstammtisch interessant. Dort üben Menschen zusammen eine Sprache. Frag in der Bibliothek, in deiner Sprachschule oder in einem [Verein](tag:04-28).
+
+## So machst du mit
+- Ist euer Stammtisch offen für neue Leute?
+- Wann und wo trefft ihr euch?
+- Kann ich beim nächsten Mal einfach vorbeikommen?
+- Hallo, ich bin Omar. Ich bin zum ersten Mal hier.
+
+> Es gibt auch das Wort „Stammtischparolen“. So nennt man laute und zu einfache Sprüche über Politik. Das Wort ist kritisch gemeint.
+
+Im Biergarten gelten eigene Regeln für die Tische. Du findest sie im Text [So funktioniert ein Biergarten](tag:08-21).
+
+quiz: Jana hat freitags Stammtisch. Was bedeutet das?
+- [ ] Jana arbeitet freitags in einer Kneipe.
+- [x] Jana trifft sich freitags regelmäßig mit einer Gruppe.
+- [ ] Jana kauft am Freitag einen Tisch.
+! „Stammtisch haben“ bedeutet: Das regelmäßige Treffen findet statt. „Freitags“ heißt „jeden Freitag“.
+=== ar
+titel: ما هو الـStammtisch؟
+seo: معنى Stammtisch: طاولة الأصدقاء في ألمانيا
+meta: طاولة أم مجموعة أم موعد أسبوعي؟ معنى كلمة Stammtisch الألمانية، ولماذا لا تجلس إلى هذه الطاولة من دون سؤال، وكيف تنضم إلى إحدى المجموعات.
+alt: امرأتان تتعانقان وأصدقاء من أعمار مختلفة يضحكون حول طاولة عليها قهوة في الهواء الطلق
+---
+في كثير من المقاهي القديمة في المدن العربية زبائن يجلسون إلى الطاولة نفسها كل مساء، ويعرف النادل طلباتهم قبل أن يتكلموا. عند الألمان كلمة خاصة لهذا كله: {der Stammtisch}. وإذا رأيتها على لافتة صغيرة فوق طاولة فارغة فاختر طاولة أخرى، لأن أصحابها قادمون.
+
+## كلمة واحدة وثلاثة معانٍ
+
+| المعنى | مثال |
+| الطاولة نفسها | {Das ist unser Stammtisch.} |
+| المجموعة | {Der ganze Stammtisch war da.} |
+| اللقاء الدوري | {Freitags habe ich Stammtisch.} |
+
+لاحظ أن المعنى الثالث يأتي بلا أداة: {ich habe Stammtisch}، أي لديّ لقاء مع مجموعتي.
+
+## المقطع Stamm-
+يعني هنا «المعتاد» أو «الدائم»، وستجده في كلمات كثيرة:
+
+- {der Stammgast}: الزبون الدائم في مطعم أو مقهى
+- {das Stammcafé}: مقهاك المعتاد
+- {der Stammplatz}: مكانك المعتاد
+- {der Stammkunde}: الزبون الدائم في متجر
+
+## من يجلس حول الطاولة؟
+الصورة الشائعة رجال كبار في السن مع البيرة وورق اللعب. وهي موجودة فعلًا، لكنها ليست كل شيء. لأولياء أمور الصف الواحد لقاء كهذا، ولهواة الدراجات، ولأصحاب المهنة الواحدة. وقد يكون في مقهى بعد الظهر ومن دون كحول. المهم أن يتكرر بانتظام.
+
+وهناك لقاءات لممارسة اللغات تسمى {Sprachstammtisch} أو {Sprachcafé}. إنها فرصة جيدة للمتعلم: الموعد نفسه والوجوه نفسها ولا واجبات منزلية. اسأل عنها في المكتبة العامة أو مدرسة اللغة أو [أحد النوادي](tag:04-28).
+
+## كيف تنضم؟
+- {Ist euer Stammtisch offen für neue Leute?} هل لقاؤكم مفتوح لأشخاص جدد؟
+- {Wann und wo trefft ihr euch?} متى وأين تلتقون؟
+- {Kann ich beim nächsten Mal einfach vorbeikommen?} هل يمكنني أن أحضر في المرة القادمة؟
+- {Ich bin zum ersten Mal hier.} هذه أول مرة لي هنا.
+
+> للكلمة وجه ناقد أيضًا: {Stammtischparolen} شعارات سياسية صاخبة ومبسّطة أكثر من اللازم. ومن يقول {Das ist Stammtischniveau} لا يمدح.
+
+وللجلوس في حدائق البيرة قواعد أخرى تقرؤها في [مقال Biergarten](tag:08-21).
+
+quiz: {Jana hat freitags Stammtisch.} ما معنى الجملة؟
+- [ ] {Jana arbeitet freitags in einer Kneipe.}
+- [x] {Jana trifft sich freitags regelmäßig mit einer Gruppe.}
+- [ ] {Jana kauft am Freitag einen Tisch.}
+! {Stammtisch haben} تعني أن لديك لقاءً دوريًا مع مجموعتك. و{freitags} بحرف {-s} تعني كل يوم جمعة.

@@ -1,0 +1,173 @@
+tag: 10-22
+stufe: A2
+slug_de: herbst-woerter-auf-deutsch
+links: vocabulary, a2, speaking
+siehe: 09-23, 10-20, 03-27
+vokabeln:
+- die Kastanie, -n | chestnut | كستناء
+- der Pilz, -e | mushroom | فطر
+- der Kürbis, -se | pumpkin | يقطين، قرع
+- der Handschuh, -e | glove | قفاز
+- fegen, fegt, hat gefegt | to sweep | يكنس
+- die Heizung, -en | heating | تدفئة
+- früh | early | مبكرًا
+- gemütlich | cosy | دافئ ومريح (للمكان)
+=== en
+titel: German autumn words: Kastanie, Kürbis, Kerze
+seo: German autumn words for walks, kitchen and home
+meta: Words for a German autumn day from the walk to the soup: chestnuts, mushrooms, gloves and heating, with short sentences you can use at once.
+alt: A man with a backpack looks at a square with old gabled houses, golden trees, a tram and a church tower
+---
+Take one October day and follow it with your ears: dry leaves under your shoes, a broom in front of the neighbour's house, a pot of soup in the kitchen. Each of these sounds has its German word.
+
+## In the street and in the park
+- {der Baum, ¨-e}: {Die Bäume sind gelb und rot.}
+- {das Blatt, ¨-er}: {Ein Blatt fällt auf den Boden.}
+- {die Kastanie, -n}: {Die Kinder sammeln Kastanien.}
+- {fegen}: {Der Nachbar fegt die Blätter vor dem Haus.}
+
+If you need words for fog, storms and golden days, they are in [autumn in Germany](tag:09-23). This list stays closer to people and their homes.
+
+## On the table
+
+| German | English | Good to know |
+| {der Kürbis} | pumpkin | often as {Kürbissuppe} |
+| {der Pilz} | mushroom | called {Schwammerl} in Bavaria and Austria |
+| {die Walnuss} | walnut | plural {Walnüsse} |
+| {die Birne} | pear | also a light bulb: {die Glühbirne} |
+
+{Kastanien} need care. The shiny ones in many city parks are {Rosskastanien}. They are good for crafts but not for eating. The ones you can roast are {Esskastanien}, also called {Maronen}.
+
+> The same is true of mushrooms: eat only what an expert knows for certain. A photo or an app is not enough.
+
+## Warm clothes, warm rooms
+In the morning it is cold and at noon it can be warm. Many people have {eine Übergangsjacke} for this, a jacket for the time between seasons.
+
+- {Setz dir eine Mütze auf!} Put a hat on.
+- {Ich habe meine Handschuhe vergessen.} I have forgotten my gloves.
+- {Nimm einen Schal mit!} Take a scarf with you.
+
+A {Handschuh} is a "hand shoe". German often builds words in this practical way.
+
+At home, too, things change. The days get shorter: {Es wird früh dunkel.} At the end of October the clocks also go back, and [the time change](tag:03-27) brings the evening one hour closer.
+
+- {Ich mache die Heizung an.} I turn the heating on.
+- {Wir zünden eine Kerze an.} We light a candle.
+- {Hier ist es richtig gemütlich.} It is really cosy here.
+
+{Gemütlich} describes a place or an evening where you feel warm and relaxed. A café can be {gemütlich}, and so can a person who does not hurry.
+
+## Make your own words
+Put {Herbst-} in front of a noun and you have a new word: {der Herbsttag, der Herbstwind, die Herbstferien, das Herbstlaub}. The last part decides the article. {Der Wind} is masculine, so it is {der Herbstwind}.
+
+Now try three sentences about the picture above: {Ein Mann steht auf dem Platz. Er trägt … Im Hintergrund …}
+
+quiz: You want to roast something at home. Which ones do you buy?
+- [ ] {Rosskastanien}
+- [x] {Esskastanien}
+- [ ] {Kastanienblätter}
+! The first part helps you: {essen} is in {Esskastanien}. {Rosskastanien} are not for eating, and {Blätter} are leaves.
+=== de
+titel: Herbstwörter: Kastanie, Kürbis und Kerze
+seo: Herbst: Wörter auf Deutsch für A2 mit Beispielen
+meta: Was sammeln Kinder im Park, was kocht man im Herbst und was ziehst du an? Einfache Herbstwörter mit Artikel und kurzen Sätzen für A2.
+alt: Ein Mann mit Rucksack sieht auf einen Platz mit alten Häusern, gelben Bäumen und einer Straßenbahn
+---
+Im Oktober sind viele Bäume gelb und rot. Es ist kühler, und die Abende sind lang. Hier findest du Wörter für einen Tag im Herbst.
+
+## Im Park und auf der Straße
+- Die Bäume sind gelb und rot.
+- Ein Blatt fällt auf den Boden.
+- Die Kinder sammeln Kastanien.
+- Der Nachbar fegt die Blätter vor dem Haus.
+
+Wörter für Nebel und Sturm findest du im Text über den [Herbst in Deutschland](tag:09-23).
+
+## In der Küche
+
+| Wort | Das passt dazu |
+| der Kürbis, -se | die Kürbissuppe |
+| der Pilz, -e | in Bayern und Österreich auch: Schwammerl |
+| die Walnuss, ¨-e | der Nusskuchen |
+| die Birne, -n | süß und saftig |
+
+Achtung bei Kastanien: In vielen Parks gibt es Rosskastanien. Man kann sie nicht essen, aber man kann damit basteln. Essen kann man Esskastanien. Sie heißen auch Maronen.
+
+> Iss nur Pilze, die ein Experte sicher kennt. Ein Foto oder eine App reicht nicht.
+
+## Kleidung und Wohnung
+Am Morgen ist es kalt, und am Mittag ist es oft warm. Viele Leute tragen dann eine Übergangsjacke. Das ist eine Jacke für das Frühjahr und den Herbst.
+
+- Setz dir eine Mütze auf!
+- Nimm einen Schal mit!
+- Ich habe meine Handschuhe vergessen.
+
+Im Herbst wird es früh dunkel. Ende Oktober ist auch die [Zeitumstellung](tag:03-27).
+
+- Ich mache die Heizung an.
+- Wir zünden eine Kerze an.
+- Hier ist es richtig gemütlich.
+
+Gemütlich ist ein Ort, wenn es dort warm und ruhig ist und du dich gut fühlst.
+
+## Neue Wörter bauen
+Setz „Herbst“ vor ein Nomen: der Herbsttag, der Herbstwind, die Herbstferien. Das letzte Wort bestimmt den Artikel. Es heißt der Wind, also auch der Herbstwind.
+
+quiz: Du möchtest zu Hause Kastanien essen. Was kaufst du?
+- [ ] Rosskastanien
+- [x] Esskastanien
+- [ ] Kastanienblätter
+! In „Esskastanien“ steckt das Wort „essen“. Rosskastanien kann man nicht essen.
+=== ar
+titel: كلمات الخريف بالألمانية: من الحديقة إلى المطبخ
+seo: كلمات الخريف بالألمانية مع جمل سهلة لمستوى A2
+meta: كستناء ويقطين وقفازات وشموع: كلمات ألمانية ليوم خريفي كامل، من نزهة في الحديقة إلى حساء دافئ في البيت، مع جمل قصيرة تستعملها فورًا.
+alt: رجل يحمل حقيبة ظهر ينظر إلى ساحة فيها بيوت قديمة وأشجار صفراء وترام وبرج كنيسة
+---
+للخريف في ألمانيا أصوات قبل أن تكون له كلمات: حفيف الأوراق تحت الحذاء، ومكنسة الجار أمام البيت، وقِدر الحساء على النار. فلنتتبع يومًا واحدًا من بدايته إلى نهايته.
+
+## في الشارع والحديقة
+- {Die Bäume sind gelb und rot.} الأشجار صفراء وحمراء.
+- {Ein Blatt fällt auf den Boden.} تسقط ورقة على الأرض.
+- {Die Kinder sammeln Kastanien.} يجمع الأطفال الكستناء.
+- {Der Nachbar fegt die Blätter vor dem Haus.} يكنس الجار الأوراق أمام البيت.
+
+أما كلمات الضباب والعواصف فتجدها في مقال [الخريف في ألمانيا](tag:09-23).
+
+## على المائدة
+
+| الكلمة | المعنى | ملاحظة |
+| {der Kürbis} | يقطين | منه {Kürbissuppe} حساء اليقطين |
+| {der Pilz} | فطر | في بافاريا والنمسا: {Schwammerl} |
+| {die Walnuss} | جوز | الجمع {Walnüsse} |
+| {die Birne} | كمثرى، إجاص | ومنها {die Glühbirne} المصباح الكهربائي |
+
+انتبه إلى الكستناء: الحبات اللامعة في كثير من حدائق المدن هي {Rosskastanien}، وهي تصلح للأشغال اليدوية ولا تؤكل. أما التي تُشوى وتؤكل فاسمها {Esskastanien} أو {Maronen}.
+
+> وكذلك الفطر البري: لا تأكل إلا ما يعرفه خبير معرفة أكيدة، فالصورة أو التطبيق لا يكفيان.
+
+## دفء الملابس ودفء البيت
+الصباح بارد، وقد يكون الظهر دافئًا. لذلك يرتدي كثيرون {eine Übergangsjacke}، أي سترة لما بين الفصول.
+
+- {Setz dir eine Mütze auf!} ضع قبعة على رأسك!
+- {Nimm einen Schal mit!} خذ معك وشاحًا!
+- {Ich habe meine Handschuhe vergessen.} نسيت قفازيّ.
+
+ومن طرائف الألمانية أن القفاز {der Handschuh} هو حرفيًا «حذاء اليد».
+
+{Es wird früh dunkel.} يحل الظلام مبكرًا. وفي نهاية أكتوبر تُؤخَّر الساعة أيضًا، كما يشرح مقال [تغيير التوقيت](tag:03-27).
+
+- {Ich mache die Heizung an.} أشغّل التدفئة.
+- {Wir zünden eine Kerze an.} نشعل شمعة.
+- {Hier ist es richtig gemütlich.} الجو هنا دافئ ومريح حقًا.
+
+كلمة {gemütlich} تصف مكانًا أو أمسية تشعر فيها بالدفء والراحة، ولا تقابلها كلمة عربية واحدة.
+
+## ابنِ كلمات جديدة
+ضع {Herbst-} قبل الاسم: {der Herbsttag, der Herbstwind, die Herbstferien}. الجزء الأخير هو الذي يحدد أداة التعريف، بعكس الإضافة العربية التي يكون فيها الأساس أولًا: «ريح الخريف» هي {der Herbstwind} لأن {Wind} مذكر.
+
+quiz: تريد أن تشوي كستناء في البيت. ماذا تشتري؟
+- [ ] {Rosskastanien}
+- [x] {Esskastanien}
+- [ ] {Kastanienblätter}
+! في {Esskastanien} تجد الفعل {essen} أي «يأكل». أما {Rosskastanien} فلا تؤكل، و{Blätter} هي الأوراق.

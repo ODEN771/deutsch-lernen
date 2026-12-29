@@ -1,0 +1,63 @@
+name: Ausbildung en Allemagne
+adresse: ausbildung-allemagne-depuis-le-maghreb
+links: b1, goethe, beginners, courses
+=== fr
+titel: Ausbildung en Allemagne depuis le Maghreb : le guide
+seo: Ausbildung en Allemagne : niveau, visa et salaire
+meta: Faire une Ausbildung en Allemagne depuis le Maroc, l’Algérie ou la Tunisie : niveau d’allemand, argent demandé pour le visa, étapes et arnaques à éviter.
+alt: Des apprenants à une table, derrière eux quelqu’un montre des symboles de métiers
+---
+Une {Ausbildung} est une formation professionnelle avec un contrat et, dans une entreprise, un salaire chaque mois. C’est ce qui prend du temps qui décide : la langue. En général, il te faut le niveau B1 avant de demander le visa.
+
+## Quel niveau pour quel projet ?
+Voici les règles générales en décembre 2026. L’ambassade allemande responsable de ton lieu de résidence décide.
+
+| Projet | Allemand | Autres conditions |
+| {Ausbildung} avec contrat | B1 en général | contrat avec une entreprise ou une école |
+| Soins infirmiers | souvent B2 | l’école ou l’hôpital le fixe |
+| Chercher une place de formation | B1 | moins de 35 ans, diplôme donnant accès à l’université |
+| Rejoindre son époux ou son épouse | A1 | il existe des exceptions |
+| {Chancenkarte} | A1, ou anglais B2 | au moins six points |
+
+Beaucoup d’ambassades n’acceptent qu’un certificat de moins d’un an. Ne passe donc pas l’examen trop tôt.
+
+## Combien d’argent faut-il ?
+Le portail officiel Make it in Germany indique pour 2026, par mois :
+
+- **Formation en entreprise :** 1 048 euros bruts, soit 822 euros nets.
+- **Formation à l’école :** 959 euros nets.
+- **Recherche d’une place :** 1 091 euros, par exemple sur un compte bloqué.
+
+Un point que beaucoup découvrent trop tard : le minimum légal de la première année est de 764 euros pour une formation qui commence en 2027. C’est moins que le montant du visa. Si ton salaire est trop bas, tu dois prouver la différence autrement. Fin décembre 2026, nous n’avons pas trouvé de montants officiels de visa pour 2027.
+
+quiz: Ton contrat indique 900 euros bruts par mois. Que faut-il faire pour le visa, avec les montants de 2026 ?
+- [ ] Abandonner, le visa est impossible.
+- [x] Prouver l’argent manquant d’une autre manière.
+- [ ] Rien, tout contrat suffit.
+! 900 euros, c’est moins que 1 048 euros bruts. Un compte bloqué ou une déclaration de prise en charge peut couvrir la différence.
+
+## Cinq étapes
+1. **Apprends l’allemand jusqu’à B1.** Pars de la [page pour débutants](page:beginners), puis regarde ce que demande le [niveau B1](page:b1).
+2. **Choisis un métier** et renseigne-toi sur le quotidien réel, pas seulement sur le salaire.
+3. **Postule tôt.** La formation commence souvent en août ou en septembre, et les grandes entreprises choisissent environ un an avant. Le site de l’agence pour l’emploi, {Bundesagentur für Arbeit}, est gratuit.
+4. **Prépare l’entretien,** souvent en vidéo et en allemand.
+5. **Signe le contrat,** puis demande le visa avec les documents et les traductions exigés.
+
+## Des phrases pour l’entretien
+- {Ich interessiere mich für den Beruf, weil ich gern mit Menschen arbeite.} Ce métier m’intéresse parce que j’aime travailler avec les gens.
+- {Ich habe die B1-Prüfung im Mai bestanden.} J’ai réussi l’examen B1 en mai.
+- {Ich kann ab September anfangen.} Je peux commencer à partir de septembre.
+- {Könnten Sie die Frage bitte wiederholen?} Pourriez-vous répéter la question ?
+
+Piège de vocabulaire : {die Formation} n’est pas une formation professionnelle en allemand. Dis {die Ausbildung}.
+
+quiz: Complète : {Ich möchte eine Ausbildung ___ Koch machen.}
+- [x] {als}
+- [ ] {wie}
+- [ ] {für}
+! On dit {eine Ausbildung als Koch}. {als} indique le vrai métier, {wie} sert seulement à comparer.
+
+## Éviter les arnaques
+> Personne ne peut te garantir un visa. Méfie-toi de ceux qui vendent des contrats, demandent une grosse somme avant tout contact avec l’entreprise ou proposent un certificat sans examen.
+
+Cherche toi-même l’entreprise, appelle le numéro de son site officiel et compare l’adresse avec celle du contrat. Les règles par pays sont sur les pages [Maroc](page:morocco), [Algérie](page:algeria) et [Tunisie](page:tunisia).

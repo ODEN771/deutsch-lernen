@@ -1,0 +1,149 @@
+tag: 05-14
+stufe: A2
+slug_de: lebensmittelallergien-ernaehrung-woerter
+links: vocabulary, a2, speaking
+siehe: 01-19, 01-20, 02-24
+vokabeln:
+- die Allergie, -n | allergy | حساسية
+- allergisch gegen (+ accusative) | allergic to | لديه حساسية من
+- vertragen, verträgt, hat vertragen | to tolerate (food) | يتحمّل (طعامًا)
+- die Zutat, -en | ingredient | مكوّن
+- die Nuss, ¨-e | nut | مكسّرات، جوزة
+- das Schweinefleisch (no plural) | pork | لحم الخنزير
+- enthalten, enthält, hat enthalten | to contain | يحتوي على
+- die Spur, -en | trace | أثر
+=== en
+titel: Food allergies and diets in German
+seo: Food allergies in German: words and phrases
+meta: Say what you cannot or do not eat in German: allergies, halal, vegetarian and vegan, plus the 14 allergens on labels and what "Spuren" really means.
+alt: A waiter takes the order of two guests in a restaurant
+---
+Three sentence patterns do most of the work here: {Ich bin allergisch gegen …} is medical, {Ich vertrage kein …} means your body does not cope well with it, and {Ich esse kein …} is your decision or your faith. Choose the right one, because the kitchen may react differently.
+
+## Say it clearly
+- {Ich bin allergisch gegen Erdnüsse.} I am allergic to peanuts.
+- {Ich vertrage keine Milch.} Milk does not agree with me.
+- {Ich esse kein Schweinefleisch und trinke keinen Alkohol.} I don't eat pork or drink alcohol.
+- {Ich esse vegetarisch.} I eat vegetarian food.
+- {Ich lebe vegan.} I am vegan.
+- {Ist das Fleisch halal?} Is the meat halal?
+
+Then ask about the hidden parts: {Ist da Gelatine drin? Ist Wein in der Soße? Ist die Suppe mit Fleischbrühe gemacht?} How the rest of the meal works is in [ordering in a restaurant](tag:01-19).
+
+## The 14 allergens
+EU law names 14 groups that must be declared when they are used as ingredients. On packaged food they stand out in the list, for example in bold. For open food, in a bakery or a restaurant, you must also be able to get this information (as of 2026). Staff may give it orally, but then there must be a written record that you can ask to see.
+
+| German | English |
+| {glutenhaltiges Getreide, Eier, Milch} | cereals with gluten, eggs, milk |
+| {Erdnüsse, Schalenfrüchte, Sesam} | peanuts, tree nuts, sesame |
+| {Fisch, Krebstiere, Weichtiere} | fish, crustaceans, molluscs |
+| {Soja, Lupinen, Sellerie, Senf} | soya, lupin, celery, mustard |
+| {Schwefeldioxid und Sulfite} | sulphur dioxide and sulphites |
+
+Ask: {Haben Sie eine Allergenliste?}
+
+## Kann Spuren von Nüssen enthalten
+This sentence means that small amounts may have got into the product by accident. The note is voluntary and its wording is not regulated (as of 2026). So a packet without it is not guaranteed to be free of traces. If your allergy is severe, ask the manufacturer and talk to your doctor about what is safe for you.
+
+## Halal, vegetarian, vegan
+None of these three words has a binding legal definition for food labels, according to the German consumer advice centres (as of 2026). There are different halal seals with different standards, so check who stands behind a seal. For vegetarian and vegan food, the {V-Label} is a common sign.
+
+> Write your most important sentence on a card and show it to the kitchen: {Ich bin allergisch gegen Sesam. Bitte auch keine Spuren!}
+
+This article helps with the language and is not medical advice. Sentences for minor complaints are in [at the pharmacy](tag:02-24). In an emergency call 112.
+
+quiz: The packet says: {Kann Spuren von Haselnüssen enthalten.} What does it tell you?
+- [ ] Hazelnuts are one of the main ingredients.
+- [x] Small amounts of hazelnut may have got in by accident.
+- [ ] The product is certain to be free of hazelnuts.
+! {Die Spur} is a trace, a very small amount. {Kann … enthalten} means "may contain", so nobody can rule it out.
+=== de
+titel: Allergien und Ernährung: Sag, was du nicht isst
+seo: Lebensmittelallergien: wichtige Wörter und Sätze
+meta: Allergie, halal, vegetarisch oder vegan: Lerne einfache Sätze fürs Restaurant und verstehe die 14 Allergene und das Wort „Spuren“ auf der Packung.
+alt: Ein Kellner nimmt im Restaurant die Bestellung von zwei Gästen auf
+---
+„Ich bin allergisch“, „Ich vertrage das nicht“ und „Ich esse das nicht“: Diese drei Sätze sind nicht gleich. Eine Allergie kann gefährlich sein. Sag deshalb genau, was du meinst.
+
+## Einfache Sätze
+- Ich bin allergisch gegen Erdnüsse.
+- Ich vertrage keine Milch.
+- Ich esse kein Schweinefleisch und trinke keinen Alkohol.
+- Ich esse vegetarisch.
+- Ich lebe vegan.
+- Ist das Fleisch halal?
+
+Frag auch nach Zutaten, die du nicht siehst: Ist da Gelatine drin? Ist Wein in der Soße? Mehr Sätze findest du im Text über das [Bestellen im Restaurant](tag:01-19).
+
+## Die 14 Allergene
+In der EU gibt es eine Liste mit 14 Gruppen. Auf der Packung sieht man diese Zutaten besonders gut, zum Beispiel in fetter Schrift. Auch beim Bäcker und im Restaurant musst du die Information bekommen können (Stand 2026).
+
+| Gruppe | Allergene |
+| Getreide, Eier, Milch | glutenhaltiges Getreide, Eier, Milch |
+| Nüsse und Samen | Erdnüsse, Schalenfrüchte, Sesam |
+| aus dem Wasser | Fisch, Krebstiere, Weichtiere |
+| Pflanzen | Soja, Lupinen, Sellerie, Senf |
+| Zusatzstoffe | Schwefeldioxid und Sulfite |
+
+Schalenfrüchte sind zum Beispiel Haselnüsse, Walnüsse und Mandeln. Du kannst fragen: Haben Sie eine Allergenliste?
+
+## Was heißt „Spuren“?
+Auf vielen Packungen steht: „Kann Spuren von Nüssen enthalten.“ Das heißt: Vielleicht ist ein bisschen Nuss in das Produkt gekommen, aber nicht mit Absicht. Dieser Hinweis ist freiwillig (Stand 2026). Steht er nicht auf der Packung, ist das keine Garantie. Hast du eine starke Allergie? Dann frag den Hersteller und sprich mit deinem Arzt oder deiner Ärztin.
+
+## Halal, vegetarisch, vegan
+Für diese drei Wörter gibt es auf Lebensmitteln keine feste gesetzliche Definition (Stand 2026). Es gibt verschiedene Halal-Siegel mit verschiedenen Regeln. Für vegetarische und vegane Produkte gibt es oft das V-Label.
+
+> Schreib deinen wichtigsten Satz auf eine Karte: Ich bin allergisch gegen Sesam. Bitte auch keine Spuren!
+
+Dieser Text hilft dir bei der Sprache. Er ist keine medizinische Beratung. Für die [Apotheke](tag:02-24) gibt es einen eigenen Text. Im Notfall wählst du die 112.
+
+quiz: Auf der Packung steht: „Kann Spuren von Haselnüssen enthalten.“ Was bedeutet das?
+- [ ] Haselnüsse sind eine wichtige Zutat.
+- [x] Vielleicht ist aus Versehen ein bisschen Haselnuss im Produkt.
+- [ ] Im Produkt ist sicher keine Haselnuss.
+! Eine Spur ist eine sehr kleine Menge. „Kann enthalten“ bedeutet: Es ist möglich.
+=== ar
+titel: الحساسية والحلال والطعام النباتي: ماذا تقول بالألمانية؟
+seo: حساسية الطعام والحلال بالألمانية: كلمات وجمل
+meta: كيف تقول بالألمانية إن لديك حساسية أو إنك تأكل الحلال أو طعامًا نباتيًا؟ جمل للمطعم، ومسببات الحساسية الأربعة عشر، ومعنى كلمة Spuren.
+alt: نادل يسجل طلب ضيفين في مطعم
+---
+هناك فرق مهم بين ثلاث جمل: {Ich bin allergisch gegen …} تعني حساسية طبية، و{Ich vertrage kein …} تعني أن جسمك لا يتحمل الطعام جيدًا، و{Ich esse kein …} تعني أنك لا تأكله، لسبب ديني أو شخصي. اختر الجملة الدقيقة كي يعرف المطبخ مدى خطورة الأمر.
+
+## جمل واضحة
+- {Ich bin allergisch gegen Erdnüsse.} لدي حساسية من الفول السوداني.
+- {Ich vertrage keine Milch.} لا أتحمل الحليب.
+- {Ich esse kein Schweinefleisch und trinke keinen Alkohol.} لا آكل لحم الخنزير ولا أشرب الكحول.
+- {Ist das Fleisch halal?} هل اللحم حلال؟
+- {Ich esse vegetarisch.} أكلي نباتي، من دون لحم أو سمك.
+- {Ich lebe vegan.} لا أتناول أي منتج حيواني.
+
+واسأل عما لا يظهر في الطبق: {Ist da Gelatine drin?} هل فيه جيلاتين؟ {Ist Wein in der Soße?} هل في الصلصة نبيذ؟ {Ist Schmalz im Teig?} هل في العجين دهن حيواني؟ أما بقية الحوار مع النادل فتجدها في مقال [الطلب في المطعم](tag:01-19).
+
+## مسببات الحساسية الأربعة عشر
+يحدد قانون الاتحاد الأوروبي 14 مجموعة يجب ذكرها إذا استُعملت مكوّنات. وعلى العبوات تظهر بشكل بارز، بخط عريض مثلًا. ويجب أن تتمكن من معرفة هذه المعلومات أيضًا في المخبز والمطعم (حتى عام 2026). وقد يخبرك بها الموظف شفهيًا، لكن يجب أن يوجد سجل مكتوب يمكنك أن تطلب رؤيته.
+
+| بالألمانية | بالعربية |
+| {glutenhaltiges Getreide, Eier, Milch} | حبوب فيها غلوتين، بيض، حليب |
+| {Erdnüsse, Schalenfrüchte, Sesam} | فول سوداني، مكسرات، سمسم |
+| {Fisch, Krebstiere, Weichtiere} | سمك، قشريات، رخويات |
+| {Soja, Lupinen, Sellerie, Senf} | صويا، ترمس، كرفس، خردل |
+| {Schwefeldioxid und Sulfite} | ثاني أكسيد الكبريت والكبريتيت |
+
+والسؤال المفيد هو: {Haben Sie eine Allergenliste?}
+
+## ما معنى {Kann Spuren von Nüssen enthalten}؟
+معناها: قد يحتوي على آثار من المكسرات وصلت إليه من غير قصد. هذه العبارة اختيارية ولا ينظم القانون صياغتها (حتى عام 2026)، ولذلك فإن غيابها لا يضمن خلو المنتج من الآثار. إذا كانت حساسيتك شديدة فاسأل الشركة المنتجة واستشر طبيبك.
+
+## كلمة «حلال» على العبوة
+بحسب مراكز حماية المستهلك في ألمانيا، ليس لكلمات {halal} و{vegetarisch} و{vegan} على الأغذية تعريف قانوني ملزم (حتى عام 2026). توجد أختام حلال كثيرة بمعايير مختلفة، فانظر إلى الجهة التي تمنح الختم. وللمنتجات النباتية علامة شائعة هي {V-Label}.
+
+> اكتب أهم جملة على بطاقة وأرها للمطبخ: {Ich bin allergisch gegen Sesam. Bitte auch keine Spuren!}
+
+هذا المقال يساعدك في اللغة وليس نصيحة طبية. وتجد جملًا أخرى في مقال [في الصيدلية](tag:02-24). وفي حالة الطوارئ اتصل بالرقم 112.
+
+quiz: كُتب على العبوة: {Kann Spuren von Haselnüssen enthalten.} ماذا يعني ذلك؟
+- [ ] البندق من المكونات الرئيسية.
+- [x] ربما وصلت كمية صغيرة من البندق إلى المنتج من غير قصد.
+- [ ] المنتج خالٍ من البندق بالتأكيد.
+! {Die Spur} هي الأثر أو الكمية الصغيرة جدًا، و{kann enthalten} تعني أن الأمر ممكن ولا يستطيع أحد استبعاده.

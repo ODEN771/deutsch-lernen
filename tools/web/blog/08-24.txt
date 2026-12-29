@@ -1,0 +1,150 @@
+tag: 08-24
+stufe: A2
+slug_de: in-der-bibliothek-auf-deutsch
+links: speaking, a2, reading
+siehe: 03-24, 02-12, 04-15
+vokabeln:
+- die Bibliothek, -en | library | مكتبة عامة (للإعارة)
+- die Buchhandlung, -en | bookshop | مكتبة لبيع الكتب
+- der Bibliotheksausweis, -e | library card | بطاقة المكتبة
+- ausleihen, leiht aus, hat ausgeliehen | to borrow | يستعير
+- zurückgeben, gibt zurück, hat zurückgegeben | to return | يعيد
+- verlängern, verlängert, hat verlängert | to extend, to renew | يمدد
+- die Leihfrist, -en | loan period | مدة الإعارة
+- das Regal, -e | shelf | رف
+=== en
+titel: At the public library in German
+seo: At the library in German: card, loans and phrases
+meta: How to get a library card in Germany, what it may cost, the German words for borrowing, renewing and returning, and how libraries help you learn.
+alt: Green bookcases rise like steps along a wall, with a ladder and a small desk with a lamp
+---
+Anyone can walk into a public library, sit down and read, usually without a card or a ticket. You only need {der Bibliotheksausweis} when you want to take something home. Getting one is a friendly first conversation in German, because the questions are always the same.
+
+## Getting your card
+Say: {Ich möchte gern einen Bibliotheksausweis beantragen.} Bring your identity card or passport. With a passport you are often asked for proof of address as well, {die Meldebescheinigung}, which you receive when you [register your address](tag:02-12). Children normally need the signature of a parent.
+
+Each town sets its own fee. Two examples for adults (as of 2026):
+
+- Berlin: 10 euros a year
+- Nuremberg: 20 euros a year, and 30 euros from January 2027
+
+For children and teenagers the card is free in many towns, including these two up to the age of 18. Students and people with a low income often pay less. Ask: {Gibt es eine Ermäßigung?}
+
+## Four verbs for every visit
+
+| German | English |
+| {ausleihen} | to borrow |
+| {verlängern} | to renew, to keep it longer |
+| {vormerken} | to reserve something that is out on loan |
+| {zurückgeben} | to return |
+
+Only {verlängern} is not separable. The others split: {Ich leihe drei Bücher aus. Am Freitag gebe ich sie zurück.} {Die Leihfrist} is how long you may keep something. For books it is often about four weeks, and films are usually shorter. If you are late, you may have to pay {die Mahngebühr}, so renew online in good time.
+
+## Questions at the desk
+- {Wo finde ich Bücher für Deutsch als Fremdsprache?} Where are the books for learning German?
+- {Wie lange darf ich das behalten?} How long may I keep this?
+- {Kann ich das Buch noch einmal verlängern?} Can I renew the book again?
+- {Haben Sie auch Hörbücher auf Deutsch?} Do you have audiobooks in German too?
+
+> A library is {die Bibliothek} or {die Bücherei}. The shop where you buy books is {die Buchhandlung}.
+
+## More than shelves
+Many libraries lend games, films and e-books, and some run a {Sprachcafé}, a relaxed meeting for people who want to practise German. Look at the notice board or ask: {Gibt es hier ein Sprachcafé?}
+
+For your first loan, a thin graded reader with a CD or audio file is a good choice. Which level you can manage is explained in [what to read as a beginner](tag:03-24).
+
+quiz: Your book is due on Friday, but you need two more weeks. What do you say?
+- [ ] {Ich möchte das Buch zurückgeben.}
+- [x] {Ich möchte das Buch verlängern.}
+- [ ] {Ich möchte das Buch kaufen.}
+! {Verlängern} literally means "to make longer". {Zurückgeben} would be the end of the loan.
+=== de
+titel: In der Stadtbibliothek: Wörter und Sätze
+seo: In der Bibliothek: Ausweis, Ausleihe, wichtige Sätze
+meta: So bekommst du einen Bibliotheksausweis: Welche Papiere brauchst du, was kostet er, und wie kannst du Bücher ausleihen und verlängern?
+alt: Grüne Bücherregale stehen wie Stufen an einer Wand, daneben eine Leiter und ein Schreibtisch
+---
+In einer öffentlichen Bibliothek kannst du meistens einfach sitzen und lesen. Einen Ausweis brauchst du erst, wenn du etwas mitnehmen möchtest.
+
+## So bekommst du einen Ausweis
+Sag: „Ich möchte gern einen Bibliotheksausweis beantragen.“ Bring deinen Personalausweis oder deinen Reisepass mit. Zum Reisepass brauchst du oft auch eine Meldebescheinigung. Die bekommst du nach der [Anmeldung](tag:02-12). Bei Kindern müssen meistens die Eltern unterschreiben.
+
+Der Preis ist in jeder Stadt anders. Zwei Beispiele für Erwachsene (Stand 2026):
+
+- Berlin: 10 Euro im Jahr
+- Nürnberg: 20 Euro im Jahr, ab Januar 2027 30 Euro
+
+Für Kinder und Jugendliche ist der Ausweis in vielen Städten kostenlos. Frag auch: „Gibt es eine Ermäßigung?“
+
+## Vier wichtige Verben
+
+| Verb | Bedeutung |
+| ausleihen | ein Buch für einige Zeit mitnehmen |
+| verlängern | das Buch länger behalten |
+| vormerken | ein Buch reservieren, das gerade nicht da ist |
+| zurückgeben | das Buch wieder in die Bibliothek bringen |
+
+Beispiel: Ich leihe drei Bücher aus. Am Freitag gebe ich sie zurück. Die Leihfrist sagt dir, wie lange du etwas behalten darfst. Kommst du zu spät, bezahlst du oft eine Mahngebühr.
+
+## Fragen an der Information
+- Wo finde ich Bücher für Deutsch als Fremdsprache?
+- Wie lange darf ich das behalten?
+- Haben Sie auch Hörbücher auf Deutsch?
+- Gibt es hier ein Sprachcafé?
+
+In einem Sprachcafé treffen sich Leute und sprechen zusammen Deutsch. Nicht jede Bibliothek hat so ein Angebot.
+
+> In der Bibliothek oder Bücherei leihst du Bücher aus. In der Buchhandlung kaufst du sie.
+
+Welche Bücher zu deinem Niveau passen, liest du [in diesem Text](tag:03-24).
+
+quiz: Du musst das Buch am Freitag zurückgeben, brauchst es aber noch zwei Wochen. Was sagst du?
+- [ ] Ich möchte das Buch zurückgeben.
+- [x] Ich möchte das Buch verlängern.
+- [ ] Ich möchte das Buch kaufen.
+! „Verlängern“ heißt: Du darfst das Buch länger behalten.
+=== ar
+titel: في المكتبة العامة بالألمانية: البطاقة والاستعارة
+seo: المكتبة العامة في ألمانيا: بطاقة واستعارة وجمل
+meta: كيف تحصل على بطاقة المكتبة في ألمانيا، وكم قد تكلف، وما الكلمات الألمانية للاستعارة والتمديد والإعادة، وأي أسئلة تطرحها على الموظف؟
+alt: خزائن كتب خضراء ترتفع كالدرجات على طول الجدار مع سلّم ومكتب صغير عليه مصباح
+---
+كلمة «مكتبة» في العربية تكفي للمكان الذي تستعير منه الكتب وللمكان الذي تشتريها منه. أما في الألمانية فالأول {die Bibliothek} أو {die Bücherei}، والثاني {die Buchhandlung}. وهذا المقال عن الأول، حيث يمكنك في العادة أن تدخل وتجلس وتقرأ من دون بطاقة.
+
+## كيف تحصل على البطاقة؟
+تحتاج إلى {der Bibliotheksausweis} حين تريد أن تأخذ شيئًا إلى البيت. قل: {Ich möchte gern einen Bibliotheksausweis beantragen.} أود طلب بطاقة مكتبة.
+
+أحضر هويتك أو جواز سفرك. ومع الجواز يُطلب غالبًا إثبات العنوان {die Meldebescheinigung}، وتحصل عليه عند [تسجيل عنوانك](tag:02-12). أما الأطفال فيحتاجون عادةً إلى توقيع أحد الوالدين.
+
+تحدد كل مدينة رسومها بنفسها. مثالان للبالغين (حتى عام 2026):
+
+- برلين: 10 يورو في السنة
+- نورنبرغ: 20 يورو في السنة، و30 يورو ابتداءً من يناير 2027
+
+والبطاقة مجانية للأطفال والمراهقين في مدن كثيرة. واسأل أيضًا عن التخفيض: {Gibt es eine Ermäßigung?}
+
+## أربعة أفعال لكل زيارة
+
+| الفعل | المعنى |
+| {ausleihen} | يستعير |
+| {verlängern} | يمدد مدة الإعارة |
+| {vormerken} | يحجز كتابًا معارًا لغيره |
+| {zurückgeben} | يعيد |
+
+تنفصل هذه الأفعال في الجملة ما عدا {verlängern}: {Ich leihe drei Bücher aus. Am Freitag gebe ich sie zurück.} ومدة الإعارة اسمها {die Leihfrist}. وإن تأخرت فقد تدفع غرامة اسمها {die Mahngebühr}، لذلك مدّد في الوقت المناسب.
+
+## أسئلة عند مكتب الاستعلامات
+- {Wo finde ich Bücher für Deutsch als Fremdsprache?} أين كتب تعلم الألمانية لغير الناطقين بها؟
+- {Wie lange darf ich das behalten?} كم يمكنني الاحتفاظ بهذا؟
+- {Haben Sie auch Hörbücher auf Deutsch?} هل لديكم كتب صوتية بالألمانية؟
+- {Haben Sie auch Bücher auf Arabisch?} هل لديكم كتب بالعربية؟
+
+> اسأل عن {das Sprachcafé}، وهو لقاء ودّي للتدرب على المحادثة تنظمه بعض المكتبات: {Gibt es hier ein Sprachcafé?}
+
+لاستعارتك الأولى اختر قصة قصيرة مبسطة مع تسجيل صوتي. وستعرف ما يناسب مستواك من مقال [ماذا يقرأ المبتدئ بالألمانية](tag:03-24).
+
+quiz: موعد إعادة الكتاب يوم الجمعة، لكنك تحتاج إليه أسبوعين آخرين. ماذا تقول؟
+- [ ] {Ich möchte das Buch zurückgeben.}
+- [x] {Ich möchte das Buch verlängern.}
+- [ ] {Ich möchte das Buch kaufen.}
+! {Verlängern} معناها الحرفي «يجعله أطول»، أي يمدد. أما {zurückgeben} فتعني إنهاء الإعارة.

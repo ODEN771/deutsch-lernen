@@ -1,0 +1,167 @@
+tag: 09-27
+stufe: A2
+slug_de: woerter-fuer-sehenswuerdigkeiten
+links: vocabulary, a2, speaking
+siehe: 07-14, 09-11, 05-27
+vokabeln:
+- die Sehenswürdigkeit, -en | sight, attraction | مَعلَم سياحي
+- besichtigen, besichtigt, hat besichtigt | to visit, to look round (a place) | يزور (مكانًا) ويتجول فيه
+- die Führung, -en | guided tour | جولة مع مرشد
+- der Eintritt (nur Singular) | admission | رسم الدخول، الدخول
+- die Ermäßigung, -en | reduction, discount | تخفيض
+- das Denkmal, ¨-er | monument | نصب تذكاري
+- die Aussicht, -en | view | إطلالة
+- geöffnet | open | مفتوح
+=== en
+titel: German sightseeing words: tickets, tours and signs
+seo: German sightseeing vocabulary: tours, tickets, signs
+meta: Useful German words for sightseeing: besichtigen or besuchen, buying a reduced ticket, reading opening hours and asking a stranger to take a photo.
+alt: Three friends stand near the Brandenburg Gate on an autumn day, one takes a photo, a painted piece of the Wall beside them
+---
+{Die Sehenswürdigkeit} looks frightening, so take it apart. {Sehen} is to see, {würdig} means worthy, and {-keit} makes a noun: something worth seeing. The article is {die}, as with every noun in {-keit}.
+
+## Visit a person, look round a castle
+English uses "visit" for almost everything. German chooses:
+
+- {Ich besuche meine Tante.} People can only be {besucht}.
+- {Wir besichtigen das Schloss.} You look round a building or a place.
+- {Wir besuchen das Museum.} For museums, {besuchen} is common as well.
+- {Ich möchte mir den Dom ansehen.} {Sich etwas ansehen} always works for things you look at.
+
+## What are you looking at?
+{Der Turm} is a tower, {das Tor} a gate, {der Dom} a cathedral, {das Rathaus} the town hall. {Die Burg} is usually a medieval castle built for defence, {das Schloss} more often a palace built to impress. For real examples, read about [five German castles](tag:06-29).
+
+{Das Denkmal} is a monument or a protected historic building. A {Mahnmal} is different: it reminds people of victims and warns against a repetition. Keep your voice down there, and think twice before you pose for a photo.
+
+## At the ticket desk
+- {Zwei Erwachsene und ein Kind, bitte.}
+- {Gibt es eine Ermäßigung für Studierende?} Is there a reduction for students?
+- {Wann beginnt die nächste Führung?} When does the next tour start?
+- {Gibt es auch eine Führung auf Englisch?}
+
+A reduced ticket is {eine ermäßigte Karte}. You may have to show proof, {einen Nachweis}, for example a student card.
+
+## Signs and photos
+
+| Sign | What it means for you |
+| {Montags geschlossen} | closed every Monday, common at museums |
+| {Letzter Einlass 17.30 Uhr} | no entry after 5.30 pm |
+| {Eintritt frei} | no charge |
+| {Fotografieren ohne Blitz erlaubt} | photos yes, flash no |
+| {Bitte nicht berühren} | do not touch |
+
+The {-s} in {montags} shows that it happens every Monday. {Am Montag} would mean one particular Monday.
+
+For a photo, ask a passer-by: {Entschuldigung, könnten Sie bitte ein Foto von uns machen?} You can add a wish: {Mit dem Turm im Hintergrund, bitte.}
+
+> Before you walk up 300 steps, ask {Gibt es einen Aufzug?} Not every tower has a lift, but {die Aussicht} is often worth the effort.
+
+If you cannot find the place at all, use the words for [left, right and straight on](tag:07-14). Planning a first trip to the capital? Then start with [Berlin's districts and history](tag:07-23).
+
+quiz: The sign says: {Geöffnet 10–18 Uhr, letzter Einlass 17.30 Uhr.} You arrive at 5.45 pm. What happens?
+- [ ] You can go in and stay until 6 pm.
+- [x] You can no longer go in.
+- [ ] You can go in without paying.
+! {Der letzte Einlass} is the latest time at which visitors are let in. The building is still open until 6 pm, but only for people already inside.
+=== de
+titel: Sehenswürdigkeiten: Wörter für deinen Stadtbesuch
+seo: Sehenswürdigkeiten auf Deutsch: Wörter und Schilder
+meta: Besuchen oder besichtigen? Lerne Wörter für Turm, Tor und Schloss, Sätze für die Kasse und die Bedeutung von wichtigen Schildern im Museum.
+alt: Drei Freunde stehen im Herbst vor dem Brandenburger Tor, eine Frau fotografiert, daneben ein bemaltes Stück Mauer
+---
+Das Wort „Sehenswürdigkeit“ ist lang, aber die Teile sind einfach. Eine Sehenswürdigkeit ist so interessant, dass man sie sehen möchte. Wörter mit -keit haben immer den Artikel „die“.
+
+## Besuchen oder besichtigen?
+- Ich besuche meine Tante. (eine Person)
+- Wir besichtigen das Schloss. (einen Ort oder ein Gebäude)
+- Wir besuchen das Museum. (Das ist auch richtig.)
+- Ich möchte mir den Dom ansehen.
+
+Personen kann man nur besuchen. Du kannst deine Tante also nicht besichtigen.
+
+## Was siehst du?
+Wichtige Wörter sind der Turm, das Tor, der Dom, das Rathaus, die Burg und das Schloss. Eine Burg ist meistens sehr alt und sollte Schutz bieten. Ein Schloss sollte vor allem schön aussehen. Mehr dazu steht im Text über [fünf Schlösser und Burgen](tag:06-29).
+
+Ein Denkmal erinnert an eine Person oder an ein Ereignis. Ein Mahnmal erinnert an Opfer. Dort ist man leise.
+
+## An der Kasse
+- Zwei Erwachsene und ein Kind, bitte.
+- Gibt es eine Ermäßigung für Studierende?
+- Wann beginnt die nächste Führung?
+- Gibt es auch eine Führung auf Englisch?
+
+## Schilder und Fotos
+
+| Schild | Bedeutung |
+| Montags geschlossen | jeden Montag zu |
+| Letzter Einlass 17.30 Uhr | Danach kommt niemand mehr hinein. |
+| Eintritt frei | Es kostet nichts. |
+| Fotografieren ohne Blitz erlaubt | Fotos ja, Blitz nein |
+| Bitte nicht berühren | nicht anfassen |
+
+„Montags“ bedeutet: jeden Montag. „Am Montag“ ist ein bestimmter Montag.
+
+Möchtest du ein Foto? Frag höflich: „Entschuldigung, könnten Sie bitte ein Foto von uns machen?“ Du hast noch einen Wunsch? „Mit dem Turm im Hintergrund, bitte.“
+
+> Viele Türme haben eine schöne Aussicht, aber nicht alle haben einen Aufzug. Frag vorher: „Gibt es einen Aufzug?“
+
+Findest du den Weg nicht? Dann lies die [Wörter für den Weg](tag:07-14). Mehr über die Hauptstadt steht im Artikel über [Berlin](tag:07-23).
+
+quiz: Auf dem Schild steht: „Geöffnet 10–18 Uhr, letzter Einlass 17.30 Uhr.“ Du kommst um 17.45 Uhr. Was passiert?
+- [ ] Du kannst hineingehen und bis 18 Uhr bleiben.
+- [x] Du kannst nicht mehr hineingehen.
+- [ ] Du kannst kostenlos hineingehen.
+! Nach dem letzten Einlass darf niemand mehr hinein. Bis 18 Uhr bleiben nur die Besucher, die schon drin sind.
+=== ar
+titel: كلمات السياحة بالألمانية: التذاكر والجولات واللافتات
+seo: كلمات السياحة بالألمانية: معالم وتذاكر ولافتات
+meta: كلمات ألمانية لزيارة المعالم: الفرق بين besuchen وbesichtigen، وجمل لشراء تذكرة مخفضة، ومعاني لافتات المتاحف، وكيف تطلب من أحد تصويرك.
+alt: ثلاثة أصدقاء قرب بوابة براندنبورغ في الخريف، إحداهم تلتقط صورة، وبجانبهم قطعة ملونة من الجدار
+---
+{die Sehenswürdigkeit} كلمة مخيفة بطولها، لكنها منطقية: {sehen} يرى، و{würdig} جدير، و{-keit} لاحقة تصنع اسمًا. فهي إذن «ما يستحق المشاهدة». وكل اسم ينتهي بـ {-keit} مؤنث وأداته {die}.
+
+## فعل «يزور» له وجهان
+نقول في العربية: زرت خالتي، وزرت القلعة. أما الألمانية فتفرّق:
+
+- {Ich besuche meine Tante.} أزور خالتي. الأشخاص يناسبهم {besuchen} وحده.
+- {Wir besichtigen das Schloss.} نزور القصر، أي نتجول فيه ونتأمله.
+- {Wir besuchen das Museum.} ومع المتاحف يشيع {besuchen} أيضًا.
+- {Ich möchte mir den Dom ansehen.} أود أن أشاهد الكاتدرائية.
+
+لو قلت إنك تريد أن {besichtigen} خالتك لابتسم السامع، فكأنها مبنى أثري.
+
+## ماذا ترى أمامك؟
+{der Turm} برج، و{das Tor} بوابة، و{der Dom} كاتدرائية، و{das Rathaus} مبنى البلدية. و{die Burg} قلعة من العصور الوسطى بُنيت للدفاع غالبًا، أما {das Schloss} فأقرب إلى القصر. واقرأ قصص [خمسة قصور وقلاع](tag:06-29).
+
+و{das Denkmal} نصب تذكاري أو مبنى تاريخي محمي. أما {das Mahnmal} فنصب يذكّر بالضحايا ويحذّر من تكرار ما حدث، فالتزم الهدوء هناك.
+
+## عند شباك التذاكر
+- {Zwei Erwachsene und ein Kind, bitte.} بالغان وطفل من فضلك.
+- {Gibt es eine Ermäßigung für Studierende?} هل يوجد تخفيض للطلاب؟
+- {Wann beginnt die nächste Führung?} متى تبدأ الجولة التالية؟
+- {Gibt es auch eine Führung auf Englisch?} هل توجد جولة بالإنجليزية أيضًا؟
+
+وقد يُطلب منك إثبات للتخفيض {ein Nachweis}، كالبطاقة الجامعية.
+
+## اللافتات والصور
+
+| اللافتة | معناها |
+| {Montags geschlossen} | مغلق كل يوم اثنين |
+| {Letzter Einlass 17.30 Uhr} | لا دخول بعد الخامسة والنصف مساءً |
+| {Eintritt frei} | الدخول مجاني |
+| {Fotografieren ohne Blitz erlaubt} | التصوير مسموح بلا فلاش |
+| {Bitte nicht berühren} | يُرجى عدم اللمس |
+
+حرف {-s} في {montags} يعني التكرار: كل يوم اثنين. أما {am Montag} فيوم اثنين بعينه.
+
+ولمن أراد صورة تذكارية: {Entschuldigung, könnten Sie bitte ein Foto von uns machen?} عفوًا، هل يمكنكم التقاط صورة لنا؟ وأضف طلبك: {Mit dem Turm im Hintergrund, bitte.} مع البرج في الخلفية من فضلك.
+
+> قبل أن تصعد مئات الدرجات اسأل: {Gibt es einen Aufzug?} هل يوجد مصعد؟
+
+وإن لم تجد المكان فاستعن بـ[كلمات وصف الطريق](tag:07-14). وإن كانت وجهتك العاصمة فابدأ بمقال [أحياء برلين وتاريخها](tag:07-23).
+
+quiz: تقرأ: {Geöffnet 10–18 Uhr, letzter Einlass 17.30 Uhr.} وتصل في السادسة إلا ربعًا. ماذا يحدث؟
+- [ ] تدخل وتبقى حتى السادسة.
+- [x] لا يمكنك الدخول.
+- [ ] تدخل مجانًا.
+! {der letzte Einlass} هو آخر وقت يُسمح فيه بالدخول. يبقى المكان مفتوحًا حتى السادسة لمن هم في الداخل فقط.

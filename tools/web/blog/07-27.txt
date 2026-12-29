@@ -1,0 +1,155 @@
+tag: 07-27
+stufe: B1
+slug_de: indirekte-fragen-ob-wann-warum
+links: grammar, b1, speaking, exercises
+siehe: 03-03, 04-10, 06-22
+vokabeln:
+- fragen, fragt, hat gefragt | to ask | يسأل
+- wissen, weiß, hat gewusst | to know (a fact) | يعرف (معلومة)
+- ob | whether, if | هل، ما إذا كان
+- die Besprechung, -en | meeting | اجتماع
+- stattfinden, findet statt, hat stattgefunden | to take place | يُعقد، يحدث
+- unsicher | unsure | غير متأكد
+- höflich | polite | مهذب
+=== en
+titel: Ob, wann, warum: indirect questions in German
+seo: German indirect questions: ob, wann, warum
+meta: Können Sie mir sagen, wo der Raum ist? Learn why the verb moves to the end in German indirect questions and how to choose between ob and wenn.
+alt: A man in a suit scratches his head in a meeting, with three question marks above him
+---
+Everybody is looking at you, and you have lost the thread. {Was ist das Thema?} would be a bit blunt. {Entschuldigung, können Sie mir noch einmal sagen, was das Thema ist?} saves the situation. The question is now packed inside another sentence, and that changes its word order.
+
+## The verb moves to the end
+A direct question has the verb near the front. In an indirect one it goes last, as it does after [weil and dass](tag:04-10).
+
+| Direct | Indirect |
+| {Wo ist der Raum?} | {Wissen Sie, wo der Raum ist?} |
+| {Wann fängt die Besprechung an?} | {Ich möchte wissen, wann die Besprechung anfängt.} |
+| {Warum hat er angerufen?} | {Ich frage mich, warum er angerufen hat.} |
+| {Was muss ich mitbringen?} | {Sag mir bitte, was ich mitbringen muss.} |
+
+The [question word](tag:03-03) stays and links the two parts, and a comma separates them. Separable verbs such as {anfangen} are written as one word again.
+
+The main clause decides how you end the sentence. {Können Sie mir sagen, wo der Raum ist?} is itself a question. {Ich weiß nicht, wo der Raum ist.} is a statement and gets a full stop.
+
+## No question word? Use ob
+Yes/no questions have nothing to link with, so German adds {ob}:
+
+- {Kommt Mia heute?} becomes {Weißt du, ob Mia heute kommt?}
+- {Hat der Termin stattgefunden?} becomes {Ich weiß nicht, ob der Termin stattgefunden hat.}
+
+## Ob or wenn?
+English uses "if" for both, and that is the trap.
+
+- {Ich weiß nicht, ob es regnet.} I don't know if it is raining.
+- {Wenn es regnet, nehme ich den Bus.} If it rains, I'll take the bus.
+
+Try "whether" in the English sentence. If it fits, take {ob}. {Wenn} gives a condition or means "whenever". For the past there is also {als}, explained in [wenn or als](tag:06-22).
+
+## Openers worth learning
+- {Können Sie mir sagen, …?}
+- {Wissen Sie vielleicht, …?}
+- {Ich bin nicht sicher, …}
+- {Mich würde interessieren, …}
+
+They also buy you time. While you say the opener, you can plan the rest.
+
+> Take three questions that you often ask, for example at work or at the station, and put a different opener before each one. Say the last word, the verb, clearly.
+
+quiz: Complete the sentence: {Ich weiß nicht, ___ der Zug pünktlich ist.}
+- [x] {ob}
+- [ ] {wenn}
+- [ ] {dass}
+! The direct question is {Ist der Zug pünktlich?}, a yes/no question. After {ich weiß nicht} it needs {ob}.
+=== de
+titel: Indirekte Fragen mit ob, wann, wo und warum
+seo: Indirekte Fragen: ob, wann, warum mit Beispielen
+meta: Wissen Sie, wo der Raum ist? In indirekten Fragen steht das Verb am Ende. Mit Tabelle, dem Unterschied zwischen ob und wenn und einem Quiz.
+alt: Ein Mann im Anzug kratzt sich in einer Besprechung am Kopf, über ihm sind drei Fragezeichen
+---
+Du sitzt in einer Besprechung und hast nicht alles verstanden. „Was ist das Thema?“ klingt sehr direkt. Höflicher ist: „Können Sie mir noch einmal sagen, was das Thema ist?“ Das ist eine indirekte Frage.
+
+## Das Verb steht am Ende
+
+| Direkte Frage | Indirekte Frage |
+| Wo ist der Raum? | Wissen Sie, wo der Raum ist? |
+| Wann fängt die Besprechung an? | Ich möchte wissen, wann die Besprechung anfängt. |
+| Warum hat er angerufen? | Ich frage mich, warum er angerufen hat. |
+| Was muss ich mitbringen? | Sag mir bitte, was ich mitbringen muss. |
+
+Das [Fragewort](tag:03-03) verbindet die zwei Teile. Davor steht ein Komma. Die Wortstellung kennst du schon von [weil und dass](tag:04-10). Trennbare Verben schreibst du wieder zusammen: anfängt.
+
+Punkt oder Fragezeichen? Der Hauptsatz entscheidet. „Können Sie mir sagen, wo der Raum ist?“ ist eine Frage. „Ich weiß nicht, wo der Raum ist.“ ist eine Aussage.
+
+## Kein Fragewort? Dann nimm „ob“
+Bei Ja-Nein-Fragen gibt es kein Fragewort. Deshalb brauchst du „ob“:
+
+- Kommt Mia heute? Weißt du, ob Mia heute kommt?
+- Hat der Termin stattgefunden? Ich weiß nicht, ob der Termin stattgefunden hat.
+
+## Ob oder wenn?
+- Ich weiß nicht, **ob** es regnet. (Vielleicht ja, vielleicht nein.)
+- **Wenn** es regnet, nehme ich den Bus. (Das ist die Bedingung.)
+
+Kannst du „ja oder nein“ ergänzen? Dann passt „ob“. Den Unterschied zwischen [wenn und als](tag:06-22) erklärt ein anderer Artikel.
+
+## Gute Satzanfänge
+- Können Sie mir sagen, …?
+- Wissen Sie vielleicht, …?
+- Ich bin nicht sicher, …
+- Mich würde interessieren, …
+
+> Nimm drei Fragen aus deinem Alltag und setze vor jede einen anderen Satzanfang. Sprich das Verb am Ende deutlich.
+
+quiz: Ergänze: Ich weiß nicht, ___ der Zug pünktlich ist.
+- [x] ob
+- [ ] wenn
+- [ ] dass
+! Die direkte Frage heißt: Ist der Zug pünktlich? Das ist eine Ja-Nein-Frage. Deshalb brauchst du „ob“.
+=== ar
+titel: السؤال غير المباشر في الألمانية: ob وwann وwarum
+seo: السؤال غير المباشر في الألمانية: ob أم wenn؟
+meta: لماذا نقول Wissen Sie, wo der Raum ist وليس wo ist der Raum؟ شرح السؤال غير المباشر، وموضع الفعل فيه، والفرق بين ob وwenn مع اختبار.
+alt: رجل ببدلة يحك رأسه في اجتماع وفوقه ثلاث علامات استفهام
+---
+في العربية لا يتغير شيء تقريبًا حين تضع السؤال داخل جملة: «أين الغرفة؟» ثم «هل تعرف أين الغرفة؟». أما الألمانية فتنقل الفعل إلى آخر الجملة: {Wo ist der Raum?} ثم {Wissen Sie, wo der Raum ist?} والفائدة كبيرة، فالسؤال غير المباشر ألطف، وينقذك في اجتماع لم تفهم فيه كل شيء.
+
+## الفعل في النهاية
+
+| سؤال مباشر | سؤال غير مباشر |
+| {Wo ist der Raum?} | {Wissen Sie, wo der Raum ist?} |
+| {Wann fängt die Besprechung an?} | {Ich möchte wissen, wann die Besprechung anfängt.} |
+| {Warum hat er angerufen?} | {Ich frage mich, warum er angerufen hat.} |
+| {Was muss ich mitbringen?} | {Sag mir bitte, was ich mitbringen muss.} |
+
+تبقى [أداة الاستفهام](tag:03-03) وتربط الجزأين، وتفصل بينهما فاصلة. وهذا هو الترتيب نفسه الذي تعرفه بعد [weil وdass](tag:04-10). وتعود الأفعال المنفصلة مثل {anfangen} كلمة واحدة.
+
+والجملة الرئيسية هي التي تقرر العلامة الأخيرة: {Können Sie mir sagen, wo der Raum ist?} سؤال، أما {Ich weiß nicht, wo der Raum ist.} فجملة خبرية تنتهي بنقطة.
+
+## لا توجد أداة استفهام؟ استعمل ob
+إذا كان جواب السؤال «نعم» أو «لا» فأنت تحتاج إلى {ob}، وهي تؤدي وظيفة «هل» أو «ما إذا كان»:
+
+- {Kommt Mia heute?} ثم {Weißt du, ob Mia heute kommt?} هل تعرف ما إذا كانت ميا ستأتي اليوم؟
+- {Ich weiß nicht, ob der Termin stattgefunden hat.} لا أعرف هل عُقد الموعد.
+
+ولاحظ الفرق: تأتي «هل» في السؤال المباشر أيضًا، أما {ob} فلا نبدأ بها سؤالًا مباشرًا عاديًا.
+
+## ob أم wenn؟
+- {Ich weiß nicht, ob es regnet.} لا أعرف هل تمطر.
+- {Wenn es regnet, nehme ich den Bus.} إذا أمطرت ركبت الحافلة.
+
+القاعدة سهلة لمن يتكلم العربية: إذا كان المعنى «هل» فاختر {ob}، وإذا كان المعنى «إذا» الشرطية فاختر {wenn}. أما الفرق بين [wenn وals](tag:06-22) فله مقال مستقل.
+
+## بدايات جاهزة
+- {Können Sie mir sagen, …?} هل يمكنكم أن تخبروني …؟
+- {Wissen Sie vielleicht, …?} هل تعرفون ربما …؟
+- {Ich bin nicht sicher, …} لست متأكدًا …
+- {Mich würde interessieren, …} يهمني أن أعرف …
+
+> خذ ثلاثة أسئلة تطرحها كثيرًا في العمل أو المحطة، وضع قبل كل منها بداية مختلفة، وانطق الفعل الأخير بوضوح.
+
+quiz: أكمل الجملة: {Ich weiß nicht, ___ der Zug pünktlich ist.}
+- [x] {ob}
+- [ ] {wenn}
+- [ ] {dass}
+! السؤال المباشر هو {Ist der Zug pünktlich?} وجوابه نعم أو لا، لذلك نستعمل {ob}.

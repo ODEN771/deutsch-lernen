@@ -1,0 +1,159 @@
+tag: 02-18
+stufe: A2
+slug_de: auf-deutsch-telefonieren
+links: a2, listening, speaking
+siehe: 01-13, 01-08, 02-23
+vokabeln:
+- anrufen, ruft an, hat angerufen (+ Akkusativ) | to call, phone | يتصل بـ
+- der Anruf, -e | phone call | مكالمة، اتصال
+- die Nachricht, -en | message; news | رسالة؛ خبر
+- die Mailbox, -en | voicemail | البريد الصوتي
+- zurückrufen, ruft zurück, hat zurückgerufen | to call back | يعاود الاتصال
+- besetzt | engaged, busy (line) | مشغول
+- buchstabieren, buchstabiert, hat buchstabiert | to spell | يتهجّى
+=== en
+titel: How to make a phone call in German
+seo: German phone calls: phrases from hello to goodbye
+meta: What to say when you pick up, ask for someone, spell your name or leave a voicemail in German. With a sample call and rescue phrases for bad lines.
+alt: A woman stands between an old telephone and typewriter and a modern laptop and phone
+---
+{Haddad, guten Tag.} Many people in Germany answer the phone with their surname, and callers are expected to give theirs too. If you say only {Hallo?}, the next question will probably be {Wer ist da, bitte?}
+
+## The first ten seconds
+Greeting, name, reason. Keep that order and the hardest part is over.
+
+- {Guten Tag, hier ist Omar Haddad.} Hello, this is Omar Haddad.
+- {Ich rufe an, weil ich eine Frage zu meiner Bestellung habe.} I am calling because I have a question about my order.
+- {Könnte ich bitte mit Frau Seidel sprechen?} Could I speak to Ms Seidel, please?
+
+On the phone you say {hier ist …} for yourself, or {mein Name ist …} if it is more formal.
+
+## A call from start to finish
+- {Fahrradladen Becker, guten Tag.}
+- {Guten Tag, hier ist Omar Haddad. Ist mein Fahrrad schon fertig?}
+- {Einen Moment, bitte. Ich schaue nach. … Wie schreibt man Ihren Namen?}
+- {H, A, D, D, A, D.}
+- {Danke. Das Rad ist morgen ab zehn Uhr fertig.}
+- {Prima, dann komme ich morgen. Vielen Dank, auf Wiederhören!}
+- {Auf Wiederhören!}
+
+{Auf Wiederhören} is the telephone version of {Auf Wiedersehen}: you will hear each other again, not see each other. With friends, {Tschüs!} or {Bis dann!} is normal.
+
+## Spelling your name
+Letters sound alike on a bad line, so people add a word: {H wie Heinrich, A wie Anton, D wie Dora}. Since 2022 the official table for offices uses mostly city names: {H wie Hamburg, A wie Aachen, D wie Düsseldorf}. You will meet both. Any word the other person knows does the job.
+
+Phone numbers are often read in pairs, which is a trap, as the unit comes before the ten. Practise with [German numbers](tag:01-08). Some people say {zwo} for {zwei}, so that nobody confuses it with {drei}.
+
+## When something goes wrong
+- {Die Verbindung ist schlecht. Können Sie das bitte wiederholen?} The line is bad. Can you repeat that, please?
+- {Es ist besetzt.} The line is busy.
+- {Er ist gerade nicht da. Möchten Sie eine Nachricht hinterlassen?} He is not here at the moment. Would you like to leave a message?
+- {Entschuldigung, ich habe mich verwählt.} Sorry, I dialled the wrong number.
+
+For the voicemail, say your number slowly and twice: {Guten Tag, hier ist Omar Haddad. Bitte rufen Sie mich zurück. Meine Nummer ist …}
+
+> Write down your first sentence and the one piece of information you need before you dial.
+
+For calls to a surgery, see the ready-made dialogue for [a doctor's appointment](tag:01-13).
+
+quiz: You want to tell a friend that you will phone tomorrow. Which sentence is correct?
+- [ ] {Ich rufe dir morgen an.}
+- [x] {Ich rufe dich morgen an.}
+- [ ] {Ich rufe morgen zu dir an.}
+! {Anrufen} takes the accusative without a preposition: {dich}. The prefix {an} moves to the end of the sentence.
+=== de
+titel: Telefonieren auf Deutsch: So klappt der Anruf
+seo: Telefonieren auf Deutsch: Sätze und Beispiele
+meta: Wie meldest du dich am Telefon? Was sagst du auf die Mailbox? Mit einem Beispielgespräch und Sätzen für eine schlechte Verbindung.
+alt: Eine Frau steht zwischen alten Geräten (Telefon, Schreibmaschine) und neuen (Laptop, Handy)
+---
+Das Telefon klingelt. Was sagst du? In Deutschland nennen viele Leute zuerst ihren Nachnamen: Haddad, guten Tag. Auch wenn du selbst anrufst, sagst du zuerst deinen Namen.
+
+## Der Anfang
+- Guten Tag, hier ist Omar Haddad.
+- Ich rufe an, weil ich eine Frage zu meiner Bestellung habe.
+- Könnte ich bitte mit Frau Seidel sprechen?
+
+## Ein Beispiel
+- Fahrradladen Becker, guten Tag.
+- Guten Tag, hier ist Omar Haddad. Ist mein Fahrrad schon fertig?
+- Einen Moment, bitte. Ich schaue nach. Wie schreibt man Ihren Namen?
+- H, A, D, D, A, D.
+- Danke. Das Rad ist morgen ab zehn Uhr fertig.
+- Prima, dann komme ich morgen. Vielen Dank, auf Wiederhören!
+- Auf Wiederhören!
+
+Am Telefon sagt man „Auf Wiederhören“. Zu Freunden sagt man „Tschüs“ oder „Bis dann“.
+
+## Den Namen buchstabieren
+Manche Buchstaben klingen ähnlich. Dann hilft ein Wort: H wie Heinrich, A wie Anton, D wie Dora. Seit 2022 gibt es für Büros eine neue Tabelle mit vielen Städten: H wie Hamburg, A wie Aachen, D wie Düsseldorf. Beides ist in Ordnung.
+
+Manche Leute sagen am Telefon „zwo“. Das bedeutet „zwei“ und klingt nicht so ähnlich wie „drei“.
+
+## Es gibt ein Problem
+- Die Verbindung ist schlecht. Können Sie das bitte wiederholen?
+- Es ist besetzt. Ich rufe später noch einmal an.
+- Er ist gerade nicht da. Möchten Sie eine Nachricht hinterlassen?
+- Entschuldigung, ich habe mich verwählt.
+
+Auf die Mailbox sprichst du langsam: Guten Tag, hier ist Omar Haddad. Bitte rufen Sie mich zurück. Sag deine Nummer zweimal.
+
+> Schreib den ersten Satz auf, bevor du anrufst. Dann beginnt das Gespräch leichter.
+
+Du brauchst einen Termin in einer Praxis? Lies das Gespräch zum [Arzttermin](tag:01-13). Telefonnummern verstehst du besser, wenn du die [Zahlen](tag:01-08) übst.
+
+quiz: Du willst morgen mit einem Freund telefonieren. Welcher Satz ist richtig?
+- [ ] Ich rufe dir morgen an.
+- [x] Ich rufe dich morgen an.
+- [ ] Ich rufe morgen zu dir an.
+! Das Verb „anrufen“ hat den Akkusativ: Ich rufe dich an.
+=== ar
+titel: كيف تجري مكالمة هاتفية بالألمانية من دون ارتباك؟
+seo: المكالمات الهاتفية بالألمانية: جمل وحوار جاهز
+meta: ماذا تقول عندما ترد على الهاتف بالألمانية، وكيف تطلب شخصًا وتتهجى اسمك وتترك رسالة صوتية؟ حوار كامل وجمل تنقذك عندما لا تسمع جيدًا.
+alt: امرأة تقف بين هاتف قديم وآلة كاتبة وبين حاسوب محمول وهاتف حديثين
+---
+نبدأ المكالمة في العربية بـ«ألو» ثم بالسلام والسؤال عن الحال. أما في ألمانيا فكثيرون يردون باسم العائلة مباشرة: {Haddad, guten Tag.} وينتظرون منك أن تذكر اسمك أنت أيضًا قبل أن تدخل في الموضوع.
+
+## الثواني العشر الأولى
+التحية، ثم الاسم، ثم سبب الاتصال:
+
+- {Guten Tag, hier ist Omar Haddad.} مرحبًا، معك عمر حداد.
+- {Ich rufe an, weil ich eine Frage zu meiner Bestellung habe.} أتصل لأن لدي سؤالًا عن طلبي.
+- {Könnte ich bitte mit Frau Seidel sprechen?} هل يمكنني التحدث إلى السيدة زايدل؟
+
+الدخول السريع في الموضوع لا يُعد قلة ذوق في المكالمات الرسمية.
+
+## مكالمة كاملة
+- {Fahrradladen Becker, guten Tag.}
+- {Guten Tag, hier ist Omar Haddad. Ist mein Fahrrad schon fertig?}
+- {Einen Moment, bitte. Ich schaue nach. … Wie schreibt man Ihren Namen?}
+- {H, A, D, D, A, D.}
+- {Danke. Das Rad ist morgen ab zehn Uhr fertig.}
+- {Prima, dann komme ich morgen. Vielen Dank, auf Wiederhören!}
+- {Auf Wiederhören!}
+
+المتصل يسأل محل الدراجات إن كانت دراجته جاهزة، فيجيبه المحل بأنها ستكون جاهزة غدًا من الساعة العاشرة. ولاحظ تحية الوداع {Auf Wiederhören}: معناها «إلى أن نسمع بعضنا مجددًا»، وهي خاصة بالهاتف. ومع الأصدقاء تكفي {Tschüs!}
+
+## تهجئة الاسم العربي
+ستحتاج إلى التهجئة كثيرًا، لأن موظفين كثيرين لم يسمعوا اسمك من قبل. أضف كلمة إلى كل حرف: {H wie Heinrich, A wie Anton, D wie Dora}. ومنذ عام 2022 يستخدم الجدول الرسمي للمكاتب أسماء مدن في الغالب: {H wie Hamburg, A wie Aachen, D wie Düsseldorf}. الطريقتان مفهومتان. جهّز تهجئة اسمك على ورقة قبل الاتصال.
+
+وقد تسمع {zwo} بدلًا من {zwei} حتى لا تختلط بكلمة {drei}. وللتدرب على أرقام الهواتف راجع [الأعداد بالألمانية](tag:01-08).
+
+## عندما تتعثر المكالمة
+- {Die Verbindung ist schlecht. Können Sie das bitte wiederholen?} الخط سيئ. هل يمكنك أن تعيد ذلك؟
+- {Es ist besetzt.} الخط مشغول.
+- {Er ist gerade nicht da. Möchten Sie eine Nachricht hinterlassen?} هو غير موجود الآن. هل تريد أن تترك رسالة؟
+- {Entschuldigung, ich habe mich verwählt.} عذرًا، أخطأت في الرقم.
+
+وعلى البريد الصوتي قل رقمك ببطء مرتين: {Guten Tag, hier ist Omar Haddad. Bitte rufen Sie mich zurück. Meine Nummer ist …}
+
+> اكتب جملتك الأولى قبل أن تتصل، واقرأها كما هي. لن يلاحظ أحد ذلك.
+
+وللاتصال بعيادة الطبيب ستجد حوارًا جاهزًا في مقال [حجز موعد عند الطبيب](tag:01-13).
+
+quiz: تريد أن تقول لصديقك إنك ستتصل به غدًا. أي جملة صحيحة؟
+- [ ] {Ich rufe dir morgen an.}
+- [x] {Ich rufe dich morgen an.}
+- [ ] {Ich rufe morgen zu dir an.}
+! نقول في العربية «أتصل بك» بحرف جر، أما {anrufen} فيأخذ {Akkusativ} مباشرة: {dich}. وتنتقل البادئة {an} إلى آخر الجملة.

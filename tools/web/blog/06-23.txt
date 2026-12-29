@@ -1,0 +1,133 @@
+tag: 06-23
+stufe: B1
+slug_de: nordsee-oder-ostsee
+links: vocabulary, b1, reading
+siehe: 04-20, 05-29, 07-08
+vokabeln:
+- die Nordsee | North Sea | بحر الشمال
+- die Ostsee | Baltic Sea | بحر البلطيق
+- die Ebbe (Plural selten) | falling tide, low tide | الجزر
+- die Flut, -en | rising tide, high tide | المد
+- das Watt, -en | mudflats | المسطحات الطينية الساحلية
+- der Leuchtturm, ¨-e | lighthouse | منارة
+- der Strandkorb, ¨-e | hooded wicker beach chair | كرسي شاطئ مغطى من الخوص
+- die Insel, -n | island | جزيرة
+=== en
+titel: North Sea or Baltic Sea? How the two coasts differ
+seo: North Sea or Baltic Sea: German coasts compared
+meta: Tides, salt, islands and mudflats: how Germany's two seas differ, why you should only walk the Wadden Sea with a guide, and the German you need.
+alt: Two women eat ice cream on a beach with a sailing boat and a lighthouse behind them
+---
+Germany has two seas, and on one of them the water regularly goes away. If you put your towel down on the North Sea coast in the morning, the sea may be a long walk off by the afternoon. On the Baltic it will be more or less where you left it.
+
+## The main differences
+
+| | {Nordsee} | {Ostsee} |
+| Tides | clearly visible, roughly 1.5 to 3.5 metres | hardly noticeable |
+| Salt | about 3.5 % | far less, around 1.5 to 1.8 % on the coast of Schleswig-Holstein |
+| Typical | wide mudflats, dikes, more wind and waves | beaches, cliffs and quieter bays |
+| Islands | {Sylt, Amrum, Norderney} | {Rügen, Usedom, Fehmarn} |
+
+The Baltic is almost closed off from the ocean, which explains both the weak tide and the low salt content. It is not always calm, though: strong wind can push the water level up there as well.
+
+## Ebbe, Flut and the Watt
+{Die Ebbe} is the time when the water falls, {die Flut} the time when it rises. A little over six hours lie between high and low water. What appears at low tide is {das Watt}, a huge area of sand and mud full of worms, shells and birds.
+
+The Wadden Sea stretches along the coasts of the Netherlands, Germany and Denmark. UNESCO put the Dutch and German parts on the World Heritage List in 2009, and in 2014 the area was extended to include Denmark. The German part is also protected by [national parks](tag:05-29).
+
+> Never walk out onto the {Watt} on your own. Channels called {Priele} fill within minutes and can cut off your way back, and fog can come suddenly. Book a tour with a local guide, {eine Wattwanderung mit Wattführer}. In an emergency call 112.
+
+## Der See or die See?
+One small word, two genders, two meanings. {Der See} is a lake, {die See} is the sea. That is why it is {die Nordsee} and {die Ostsee}, but {der Bodensee}.
+
+You also need the preposition {an}:
+
+- {Wir fahren an die Ostsee.} Where to? Accusative.
+- {Wir sind an der Ostsee.} Where? Dative.
+
+## Which one should you choose?
+Small children often find it easier where the water stays put and the waves are lower. If you like big skies, wind and walking on the sea floor, go to the North Sea. On both coasts you can rent a {Strandkorb}, a covered wicker seat that keeps off wind and sun. {Was kostet ein Strandkorb pro Tag?} is a sentence worth packing.
+
+The harbour city of [Hamburg](tag:04-20), by the way, lies on neither sea but on the river Elbe.
+
+quiz: {Unser Hotel liegt direkt ___ Ostsee.}
+- [ ] {an die}
+- [x] {an der}
+- [ ] {in die}
+! The question is {Wo liegt das Hotel?}, so {an} takes the dative: {an der Ostsee}. {An die Ostsee} answers {Wohin?}
+=== de
+titel: Nordsee oder Ostsee? Zwei Meere im Vergleich
+seo: Nordsee oder Ostsee: die wichtigsten Unterschiede
+meta: Ebbe und Flut, Salz, Inseln und Watt: Was ist an der Nordsee anders als an der Ostsee? Mit Sicherheitstipp und wichtigen Wörtern für den Urlaub.
+alt: Zwei Frauen essen Eis am Strand, hinter ihnen sind ein Segelboot und ein Leuchtturm
+---
+Deutschland liegt an zwei Meeren. An der Nordsee ist das Wasser manchmal weit weg, denn dort gibt es Ebbe und Flut. An der Ostsee merkst du davon fast nichts.
+
+## Die wichtigsten Unterschiede
+
+| | Nordsee | Ostsee |
+| Ebbe und Flut | deutlich, etwa 1,5 bis 3,5 Meter | kaum zu sehen |
+| Salz | etwa 3,5 % | viel weniger, vor Schleswig-Holstein etwa 1,5 bis 1,8 % |
+| typisch | Watt, Deiche, mehr Wind und Wellen | Strände, Steilküsten und ruhigere Buchten |
+| Inseln | Sylt, Amrum, Norderney | Rügen, Usedom, Fehmarn |
+
+Die Ostsee ist fast ganz von Land umgeben. Deshalb hat sie weniger Salz und kaum Ebbe und Flut.
+
+## Das Watt
+Bei Ebbe geht das Wasser zurück, bei Flut kommt es wieder. Dazwischen liegen etwas mehr als sechs Stunden. Bei Niedrigwasser sieht man das Watt, eine große Fläche aus Sand und Schlick. Hier leben Würmer, Muscheln und viele Vögel. Das Wattenmeer in den Niederlanden und in Deutschland gehört seit 2009 zum UNESCO-Welterbe. 2014 kam der dänische Teil dazu.
+
+> Geh nie allein ins Watt. In den Prielen, das sind tiefe Rinnen, steigt das Wasser in wenigen Minuten. Auch Nebel kommt manchmal plötzlich. Mach eine Wattwanderung nur mit einem Wattführer oder einer Wattführerin. Im Notfall wählst du die 112.
+
+## Der See oder die See?
+„Der See“ ist von Land umgeben, zum Beispiel der Bodensee. „Die See“ ist das Meer. Darum heißt es die Nordsee und die Ostsee.
+
+- Wohin? Wir fahren an die Ostsee.
+- Wo? Wir sind an der Ostsee.
+
+## Was passt zu dir?
+Mit kleinen Kindern ist die Ostsee oft einfacher, weil das Wasser dableibt und die Wellen meist kleiner sind. Du magst Wind und möchtest auf dem Meeresboden spazieren gehen? Dann fahr an die Nordsee. An beiden Küsten kannst du einen Strandkorb mieten. Er schützt dich vor Wind und Sonne. Noch mehr Natur findest du im Text über die [Nationalparks](tag:05-29).
+
+quiz: Unser Hotel liegt direkt ___ Ostsee.
+- [ ] an die
+- [x] an der
+- [ ] in die
+! Die Frage ist: Wo liegt das Hotel? Deshalb steht nach „an“ der Dativ: an der Ostsee.
+=== ar
+titel: بحر الشمال أم بحر البلطيق؟ ساحلان مختلفان في ألمانيا
+seo: الفرق بين بحر الشمال وبحر البلطيق في ألمانيا
+meta: المد والجزر والملوحة وأشهر الجزر: ما الفرق بين Nordsee وOstsee؟ ولماذا لا تمشي في Watt إلا مع مرشد؟ مع كلمات وجمل ألمانية لرحلتك.
+alt: امرأتان تأكلان المثلجات على الشاطئ وخلفهما قارب شراعي ومنارة
+---
+تطل ألمانيا على بحرين في الشمال، وفي أحدهما يختفي الماء بانتظام. فعلى ساحل {die Nordsee} قد تفرش منشفتك قرب الماء صباحًا، ثم تجد البحر قد ابتعد كثيرًا بعد ساعات. أما على ساحل {die Ostsee} فيبقى الماء في مكانه تقريبًا.
+
+## أهم الفروق
+
+| | {Nordsee} بحر الشمال | {Ostsee} بحر البلطيق |
+| المد والجزر | واضحان، بين 1.5 و3.5 متر تقريبًا | لا يكادان يُلاحظان |
+| الملوحة | نحو 3.5 % | أقل بكثير، نحو 1.5 إلى 1.8 % عند ساحل شليسفيغ هولشتاين |
+| الطابع | مسطحات طينية وسدود ورياح وأمواج أقوى | شواطئ وجروف وخلجان أهدأ |
+| من جزره | {Sylt, Amrum, Norderney} | {Rügen, Usedom, Fehmarn} |
+
+بحر البلطيق شبه مغلق، ولهذا تقل ملوحته ويضعف فيه المد. ومن اعتاد شواطئ البحر المتوسط أو البحر الأحمر سيجد ماءه قليل الملوحة على غير العادة.
+
+## المد والجزر وأرض اسمها Watt
+{die Ebbe} هي الجزر، أي انحسار الماء، و{die Flut} هي المد. وبين أعلى الماء وأدناه ست ساعات وقليل. عندما ينحسر البحر تظهر أرض واسعة من الرمل والطين تسمى {das Watt}، تعيش فيها الديدان والأصداف وتقصدها طيور كثيرة. ويمتد بحر الوادن {das Wattenmeer} على سواحل هولندا وألمانيا والدنمارك. أُدرج قسماه الهولندي والألماني في قائمة التراث العالمي لليونسكو عام 2009، ثم انضم إليهما القسم الدنماركي عام 2014.
+
+> لا تمشِ في {Watt} وحدك أبدًا. فالقنوات المائية المسماة {Priele} تمتلئ خلال دقائق وقد تقطع عليك طريق العودة، وقد ينزل الضباب فجأة. احجز جولة مع مرشد محلي: {eine Wattwanderung mit Wattführer}. وفي الطوارئ اتصل بالرقم 112.
+
+## der See أم die See؟
+الكلمة نفسها، لكن الجنس يغيّر المعنى: {der See} بحيرة، و{die See} بحر. لذلك نقول {die Nordsee} و{die Ostsee}، لكن {der Bodensee} لبحيرة كونستانس. ومع البحر نستعمل حرف الجر {an}:
+
+- {Wir fahren an die Ostsee.} نسافر إلى بحر البلطيق. (إلى أين؟ {Akkusativ})
+- {Wir sind an der Ostsee.} نحن عند بحر البلطيق. (أين؟ {Dativ})
+
+## أيهما تختار؟
+مع الأطفال الصغار يكون البلطيق أسهل في الغالب، لأن الماء لا يبتعد والأمواج عادة أخف. وإن كنت تحب الرياح والمشي على قاع البحر فاختر بحر الشمال. وعلى الساحلين يمكنك استئجار {Strandkorb}، وهو مقعد مغطى من الخوص يحميك من الريح والشمس. واسأل: {Was kostet ein Strandkorb pro Tag?} كم أجرته في اليوم؟
+
+ولمحبي الطبيعة مقال عن [المتنزهات الوطنية في ألمانيا](tag:05-29)، ومنها متنزهات بحر الوادن.
+
+quiz: {Unser Hotel liegt direkt ___ Ostsee.}
+- [ ] {an die}
+- [x] {an der}
+- [ ] {in die}
+! السؤال هنا {Wo?} أي أين يقع الفندق، فيأخذ {an} حالة {Dativ}: {an der Ostsee}. أما {an die Ostsee} فجواب السؤال {Wohin?}

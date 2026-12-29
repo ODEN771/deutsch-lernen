@@ -1,0 +1,142 @@
+tag: 12-06
+stufe: A2
+slug_de: nikolaustag-stiefel-vor-der-tuer
+links: a2, vocabulary, reading
+siehe: 11-27, 11-11, 12-24
+vokabeln:
+- der Nikolaus, -e | Saint Nicholas | القديس نيقولاوس (شخصية توزّع الهدايا)
+- der Stiefel, - | boot | حذاء طويل الساق
+- putzen, putzt, hat geputzt | to clean, to polish | ينظّف، يلمّع
+- der Bischof, ¨-e | bishop | أسقف
+- die Nuss, ¨-e | nut | حبة مكسّرات
+- brav | well-behaved | مهذّب، مطيع
+- heimlich | secretly | سرًّا
+- der Stab, ¨-e | staff | عصا
+=== en
+titel: Nikolaus: why boots stand at the door on 6 December
+seo: Nikolaus in Germany on 6 December: boots and customs
+meta: Why children in Germany put boots at the door on 5 December, who Nikolaus was, and how he differs from the Weihnachtsmann and the Christkind.
+alt: A woman holding a parcel looks at two house doors, a green one with the number 21 and a red one with the number 22
+---
+On the evening of 5 December, some shoes in Germany are cleaner than on any other day. Children polish a pair of boots and put them outside the door. In the morning, with a little luck, there are nuts, a mandarin and some chocolate inside. {Der Nikolaus war da!}
+
+## The bishop behind the boots
+Nicholas was bishop of Myra, a town in what is now Turkey, in the 4th century. Not much is certain about his life, but his generosity became famous. In the best-known legend, a poor father had no money for the weddings of his three daughters. Nicholas secretly threw gold into the house, and in one version it landed in stockings that were drying by the fire.
+
+6 December is traditionally the day of his death. It is not a public holiday, so school and work go on as usual.
+
+## Four figures, easily confused
+
+| Who | When | Typical look |
+| {der Nikolaus} | 6 December | bishop's hat and staff |
+| {der Weihnachtsmann} | 24 December | red coat, white beard |
+| {das Christkind} | 24 December | like an angel, often with a white robe |
+| {Knecht Ruprecht} | with Nikolaus | dark clothes |
+
+In shops the first two often look the same, because many a chocolate {Nikolaus} wears a red coat. At Christmas a family usually has either {der Weihnachtsmann} or {das Christkind}, depending on region and tradition. Martin Luther did not like the veneration of saints, and after the Reformation {das Christkind} replaced Nikolaus in many Protestant areas. Whether Luther invented it himself is disputed.
+
+## The companions
+In older customs Nikolaus did not come alone. {Knecht Ruprecht} carried a sack or a rod and was meant to frighten children who had not behaved. In the Alps and parts of Bavaria the figure is {der Krampus}, with a mask, fur and horns. Krampus parades still take place in some towns in December.
+
+These figures have their critics, because fear is a poor teacher. You can watch such a parade as local tradition or stay away with small children.
+
+## Phrases for the day
+- {Hast du deine Stiefel schon geputzt?} Have you cleaned your boots yet?
+- {Warst du dieses Jahr brav?} Were you good this year?
+- {Schau mal, was im Stiefel ist!} Look what is in the boot!
+
+> A well-known idiom sounds friendlier than it is. {Jemandem etwas in die Schuhe schieben} has nothing to do with chocolate. It means to put the blame on someone who did not do it.
+
+Some families skip the day, and others join in without any religious meaning. Another saint who gives things away is [Sankt Martin](tag:11-11) in November. More words for the season are in our [Christmas vocabulary](tag:11-27).
+
+quiz: A man comes to a nursery on 6 December. {Er trägt einen hohen Bischofshut und einen Stab.} Who is he?
+- [ ] {das Christkind}
+- [x] {der Nikolaus}
+- [ ] {Knecht Ruprecht}
+! Nicholas was a bishop, so he has the hat and the staff. {Knecht Ruprecht} is his companion in dark clothes, and {das Christkind} brings presents at Christmas.
+=== de
+titel: Nikolaustag: Warum stehen Stiefel vor der Tür?
+seo: Nikolaustag am 6. Dezember: Brauch und Geschichte
+meta: Kinder putzen am 5. Dezember ihre Stiefel. Wer war der Nikolaus, und was ist der Unterschied zum Weihnachtsmann und zum Christkind?
+alt: Eine Frau mit einem Paket steht vor zwei Haustüren mit den Nummern 21 und 22
+---
+Am Abend des 5. Dezember putzen viele Kinder ihre Stiefel und stellen sie vor die Tür. Am nächsten Morgen sind oft Nüsse, eine Mandarine und Schokolade darin. Dann rufen sie: „Der Nikolaus war da!“
+
+## Wer war Nikolaus?
+Nikolaus war im 4. Jahrhundert Bischof von Myra. Der Ort liegt in der heutigen Türkei. Man weiß nicht viel über sein Leben. Aber es gibt viele Legenden.
+
+Eine Legende geht so: Ein armer Vater hatte drei Töchter, aber kein Geld für ihre Hochzeit. Nikolaus warf heimlich Gold in das Haus. So konnte er der Familie helfen.
+
+Der 6. Dezember ist kein Feiertag. An einem Werktag sind Schulen und Geschäfte normal geöffnet.
+
+## Wer ist wer?
+
+| Wer? | Wann? | So sieht die Figur oft aus |
+| der Nikolaus | am 6. Dezember | Bischofshut und Stab |
+| der Weihnachtsmann | am 24. Dezember | roter Mantel, weißer Bart |
+| das Christkind | am 24. Dezember | wie ein Engel, oft in Weiß |
+| Knecht Ruprecht | mit dem Nikolaus | dunkle Kleidung |
+
+In vielen Familien kommt an Weihnachten der Weihnachtsmann, in anderen das Christkind. Das ist je nach Region und Familie verschieden.
+
+## Knecht Ruprecht und Krampus
+Früher hatte der Nikolaus oft einen Begleiter. Knecht Ruprecht sollte Kindern Angst machen, wenn sie nicht brav waren. In den Alpen und in Teilen von Bayern heißt die Figur Krampus. Sie trägt eine Maske, Fell und Hörner. In einigen Orten gibt es im Dezember noch Umzüge.
+
+Manche Menschen finden diese Figuren nicht gut, denn Kinder können große Angst bekommen. Niemand muss dabei mitmachen.
+
+## Sätze für den Tag
+- Hast du deine Stiefel schon geputzt?
+- Warst du dieses Jahr brav?
+- Schau mal, was im Stiefel ist!
+
+> „Jemandem etwas in die Schuhe schieben“ hat nichts mit Schokolade zu tun. Es bedeutet: Man sagt, dass ein anderer schuld ist, obwohl das nicht stimmt.
+
+Auch [Sankt Martin](tag:11-11) hat anderen geholfen. Mehr Wörter findest du im [Wortschatz zu Weihnachten](tag:11-27).
+
+quiz: Am 6. Dezember kommt ein Mann in den Kindergarten. Er trägt einen hohen Bischofshut und einen Stab. Wer ist das?
+- [ ] das Christkind
+- [x] der Nikolaus
+- [ ] Knecht Ruprecht
+! Nikolaus war ein Bischof. Deshalb hat er den Hut und den Stab. Knecht Ruprecht ist sein Begleiter in dunkler Kleidung.
+=== ar
+titel: يوم Nikolaus: لماذا توضع الأحذية أمام الباب في ديسمبر؟
+seo: يوم Nikolaus في ألمانيا: الأحذية والحلوى وأصل القصة
+meta: لماذا يلمّع الأطفال في ألمانيا أحذيتهم مساء 5 ديسمبر؟ من هو Nikolaus، وما الفرق بينه وبين بابا نويل وChristkind، ومن يرافقه؟
+alt: امرأة تحمل طردًا تقف أمام بابي بيتين، أخضر برقم 21 وأحمر برقم 22
+---
+إذا رأيت في بناية ألمانية أحذية أطفال لامعة أمام الأبواب مساء 5 ديسمبر فلا تتعثر بها، فهي في انتظار زائر. في الصباح يجد الأطفال فيها جوزًا وحبة يوسفي وبعض الشوكولاتة، ويصيحون: {Der Nikolaus war da!} لقد جاء {Nikolaus}!
+
+## الأسقف صاحب القصة
+كان القديس نيقولاوس أسقفًا في القرن الرابع في مدينة ميرا، وهي اليوم في جنوب تركيا. والثابت عن حياته قليل، لكنه اشتهر بالكرم. وأشهر ما يُروى عنه أن أبًا فقيرًا لم يملك مالًا لتزويج بناته الثلاث، فألقى نيقولاوس ذهبًا في البيت سرًّا، وفي رواية أن الذهب سقط في جوارب معلقة لتجف قرب النار.
+
+ويُعدّ 6 ديسمبر في التقليد يوم وفاته. وهو ليس عطلة رسمية، فالمدارس والأعمال تسير كالمعتاد.
+
+## أربع شخصيات يختلط أمرها
+
+| الشخصية | الموعد | الشكل المعتاد |
+| {der Nikolaus} | 6 ديسمبر | قبعة أسقف وعصا |
+| {der Weihnachtsmann} | 24 ديسمبر | معطف أحمر ولحية بيضاء |
+| {das Christkind} | 24 ديسمبر | يشبه الملاك، وكثيرًا ما يلبس الأبيض |
+| {Knecht Ruprecht} | مع {Nikolaus} | ملابس داكنة |
+
+في العربية يجتمع الأول والثاني أحيانًا في اسم «بابا نويل»، أما في ألمانيا فهما زائران في يومين مختلفين. وتنتظر العائلة في عيد الميلاد {Weihnachtsmann} أو {Christkind} بحسب المنطقة والعادة. وبعد الإصلاح الديني حلّ {Christkind} محل {Nikolaus} في مناطق بروتستانتية كثيرة، لأن مارتن لوثر رفض تكريم القديسين. أما القول إن لوثر هو من ابتكره فموضع خلاف.
+
+## المرافقون
+في العادات القديمة لم يأتِ {Nikolaus} وحده. كان معه {Knecht Ruprecht} ليخيف الأطفال غير المطيعين. وفي جبال الألب وأجزاء من بافاريا يسمى المرافق {Krampus}، وله قناع وفرو وقرون، وما زالت مواكبه تمر في بعض المدن في ديسمبر.
+
+ولهذه الشخصيات منتقدون، لأن التخويف ليس وسيلة جيدة للتربية. يمكنك أن تشاهد الموكب بوصفه تقليدًا محليًا، أو أن تتجنبه إن كان معك أطفال صغار.
+
+## جمل لهذا اليوم
+- {Hast du deine Stiefel schon geputzt?} هل نظّفت حذاءك؟
+- {Warst du dieses Jahr brav?} هل كنت مهذبًا هذا العام؟
+- {Schau mal, was im Stiefel ist!} انظر ماذا في الحذاء!
+
+> هناك تعبير ألماني عن الأحذية لا علاقة له بالحلوى: {jemandem etwas in die Schuhe schieben}. معناه أن تلقي اللوم على شخص بريء.
+
+ليست كل العائلات تحتفل بهذا اليوم، وبعضها يشارك فيه من دون معنى ديني. وفي نوفمبر يوم لشخصية أخرى عُرفت بالعطاء، هي [القديس مارتن](tag:11-11). ولبقية كلمات الموسم اقرأ [كلمات عيد الميلاد](tag:11-27).
+
+quiz: يأتي رجل إلى روضة أطفال في 6 ديسمبر. {Er trägt einen hohen Bischofshut und einen Stab.} من هو؟
+- [ ] {das Christkind}
+- [x] {der Nikolaus}
+- [ ] {Knecht Ruprecht}
+! كان نيقولاوس أسقفًا، ولذلك يحمل العصا ويلبس قبعة الأسقف. أما {Knecht Ruprecht} فهو مرافقه ذو الملابس الداكنة.

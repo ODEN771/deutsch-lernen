@@ -1,0 +1,53 @@
+name: Tarifs
+adresse: tarifs
+links: beginners, courses, goethe, a1
+=== fr
+titel: Tarifs : ce qui est gratuit et ce que coûte Premium
+seo: Tarifs : leçons d’allemand gratuites et Premium
+meta: Quelles leçons d’allemand sont gratuites, ce que contient Premium et combien il coûte à partir de 5 dollars par mois, avec renouvellement et résiliation.
+alt: Une femme ouvre une porte dorée avec une clé
+---
+Tu peux commencer avec dix leçons gratuites, sans compte et sans carte bancaire. Premium coûte à partir de 5 dollars pour un mois et ouvre tout le reste. Essaie d’abord la partie gratuite : elle montre comment les leçons fonctionnent.
+
+## Ce qui est gratuit
+- trois leçons sur l’alphabet et trois sur les nombres
+- deux leçons de prononciation et deux avec les premiers mots
+- toutes les pages publiques, ainsi que le blog en arabe, en anglais et en allemand
+
+Sans compte, ta progression reste seulement sur l’appareil que tu utilises. Le programme est sur la page [débutants](page:beginners).
+
+## Ce que contient Premium
+- les 15 autres leçons du cours de base et le test final
+- les 54 leçons de A1 à C1
+- huit jeux d’apprentissage
+- 27 séries d’examen au format Goethe, telc et ÖSD, pour A1, A2 et B1
+- cartes de révision, carnet d’erreurs, dictées et tests de niveau
+
+> À savoir avant de payer : les dix leçons gratuites sont expliquées en français, et les titres sont traduits. Dans les leçons Premium, le sens des mots et les explications sont en arabe, ou en anglais si tu choisis cette langue.
+
+## Les quatre formules
+Toutes contiennent la même chose. Prix en dollars américains, en 2026.
+
+| Formule | Prix | Par mois |
+| 1 mois | 5 $ | 5,00 $ |
+| 3 mois | 12 $ | 4,00 $ |
+| 6 mois | 25 $ | environ 4,17 $ |
+| 1 an | 50 $ | environ 4,17 $ |
+
+La formule de trois mois est la moins chère par mois. Ta banque peut ajouter des frais pour un paiement en devise. Vérifie aussi que ta carte permet les paiements internationaux en ligne, ce qui n’est pas le cas de toutes les cartes au Maghreb.
+
+## Renouvellement et résiliation
+L’abonnement se renouvelle automatiquement. Tu peux le résilier à tout moment dans l’espace client Stripe, avec le lien de la page Premium. Tu gardes l’accès jusqu’à la fin de la période payée. Le paiement passe par Stripe. PayPal est possible seulement s’il s’affiche au moment de payer.
+
+quiz: Tu lis sur un site allemand : {Das Abo verlängert sich automatisch.} Qu’est-ce que cela veut dire ?
+- [ ] L’abonnement s’arrête automatiquement.
+- [x] L’abonnement se renouvelle automatiquement.
+- [ ] L’abonnement devient moins cher automatiquement.
+! {sich verlängern} signifie « se prolonger ». Le contraire est {kündigen}, résilier : {Ich möchte mein Abo kündigen.}
+
+## Quelle formule choisir ?
+- **Tu hésites encore :** reste sur les leçons gratuites.
+- **Tu as bientôt un examen :** un mois suffit pour les séries d’un examen, si tu as déjà le niveau.
+- **Tu veux finir un niveau :** trois mois te laissent le temps d’étudier régulièrement.
+
+Si tu cherches un professeur qui corrige tes textes, Premium n’est pas le bon produit : tu travailles seul et tu compares avec des modèles. Pour choisir ton niveau, va sur la page [tous les cours](page:courses).

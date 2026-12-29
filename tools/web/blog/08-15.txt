@@ -1,0 +1,129 @@
+tag: 08-15
+stufe: B1
+slug_de: mariae-himmelfahrt-feiertag
+links: b1, reading, vocabulary
+siehe: 05-12, 04-02, 05-15
+vokabeln:
+- der Feiertag, -e | public holiday | يوم عطلة رسمية
+- gesetzlich | by law, statutory | قانوني، بحكم القانون
+- die Gemeinde, -n | municipality; parish | بلدية؛ رعية كنسية
+- katholisch | Catholic | كاثوليكي
+- evangelisch | Protestant | بروتستانتي
+- die Mehrheit, -en | majority | أغلبية
+- das Kraut, ¨-er | herb | عشبة
+- der Strauß, ¨-e | bunch of flowers | باقة
+=== en
+titel: Mariä Himmelfahrt: a holiday in some regions
+seo: Mariä Himmelfahrt: where is 15 August a holiday?
+meta: On 15 August shops close in the Saarland and in most Bavarian towns, but not in all of them. Where the holiday applies and what people celebrate.
+alt: Friends picnic and read in a flowering meadow, with a castle and an old town on the hill
+---
+In Bavaria, 15 August can be a public holiday in one village and an ordinary working day in the next. The village boundary decides. If you live or travel in the south, check the place name before you go shopping.
+
+## Who has the day off
+- **Saarland:** a public holiday everywhere in the state.
+- **Bavaria:** a public holiday only in municipalities with more Catholic than Protestant residents.
+- **The other 14 states:** a normal working day.
+
+The Bavarian statistics office uses the latest census to decide which places qualify. As of 2026 there are 1,708 out of 2,056 municipalities. In the other 348, shops and offices are open. Many of these are in Middle and Upper Franconia, in the north of the state. The office has a list online in which you can look up a town.
+
+Outside Germany, the day is a public holiday in all of Austria, for example.
+
+## What is celebrated
+The Catholic Church remembers that Mary, the mother of Jesus, was taken up into heaven. Do not mix it up with {Christi Himmelfahrt}, Ascension Day, which falls on a Thursday in spring and is a holiday in the whole country. We explain it in the article on [Vatertag and Himmelfahrt](tag:05-12).
+
+{Mariä} is an old genitive taken from Latin: the {Himmelfahrt} of Maria. You find the same form in the names of churches and streets. The two dots are not optional.
+
+## Herbs in church
+In many Catholic areas people bring a bunch of herbs and flowers to church, where it is blessed. Its name depends on the region: {der Kräuterbuschen} in the south, {der Kräuterstrauß} elsewhere. The number of plants is often seven or nine. In the middle there is usually a tall yellow {Königskerze}, a mullein. Afterwards many families hang the bunch up at home to dry.
+
+## Sentences for the day
+- {Ist am 15. August bei euch Feiertag?}
+- {Haben die Geschäfte morgen geöffnet?}
+- {Bei uns wird ganz normal gearbeitet.} Here it is a normal working day.
+
+> A holiday on a Saturday or Sunday is normally not moved to a weekday in Germany.
+
+This kind of patchwork is typical, because the states decide on most holidays themselves. Those around [Easter](tag:04-02) are easier: Good Friday and Easter Monday apply everywhere.
+
+quiz: Where is 15 August a public holiday in the whole state?
+- [ ] {in ganz Bayern}
+- [x] {im ganzen Saarland}
+- [ ] {in ganz Hessen}
+! In Bavaria it depends on the municipality, and in Hesse it is a working day. Notice the article: {das Saarland}, so {im Saarland}, but {in Bayern}.
+=== de
+titel: Mariä Himmelfahrt: Feiertag nur in manchen Orten
+seo: Mariä Himmelfahrt: Wo ist der 15. August Feiertag?
+meta: Am 15. August haben Geschäfte im Saarland und in vielen Orten in Bayern zu. Lies, wo der Feiertag gilt und warum manche Kräuter sammeln.
+alt: Freunde lesen und picknicken auf einer Blumenwiese, auf dem Hügel liegen eine Burg und eine Altstadt
+---
+In Bayern kann der 15. August in einem Dorf ein Feiertag sein und im Nachbardorf ein normaler Arbeitstag. Das ist für viele überraschend. Wer dort wohnt oder Urlaub macht, sollte vor dem Einkaufen nachsehen.
+
+## Wo man frei hat
+- **Im Saarland** ist der Tag überall ein gesetzlicher Feiertag.
+- **In Bayern** gilt er nur in Gemeinden, in denen mehr katholische als evangelische Menschen wohnen.
+- **In den anderen 14 Bundesländern** wird gearbeitet.
+
+Das Bayerische Landesamt für Statistik benutzt dafür die letzte Volkszählung. Zurzeit ist der Tag in 1.708 von 2.056 Gemeinden ein Feiertag (Stand 2026). In den übrigen 348 sind die Geschäfte offen. Viele davon liegen in Mittelfranken und Oberfranken.
+
+## Was gefeiert wird
+Die katholische Kirche feiert, dass Maria, die Mutter von Jesus, in den Himmel aufgenommen wurde. Christi Himmelfahrt ist ein anderes Fest. Es liegt im Frühling, und ganz Deutschland hat frei. Mehr dazu steht im Text über [Vatertag und Himmelfahrt](tag:05-12).
+
+„Mariä“ ist ein alter Genitiv und bedeutet: von Maria.
+
+## Kräuter in der Kirche
+In vielen katholischen Gegenden bringt man einen Strauß aus Kräutern und Blumen mit in die Kirche. Dort wird er gesegnet. In Süddeutschland heißt er oft „Kräuterbuschen“. Häufig sind es sieben oder neun verschiedene Pflanzen. In der Mitte steht meistens eine Königskerze, eine hohe Pflanze mit gelben Blüten. Danach hängen viele Familien den Strauß zu Hause zum Trocknen auf.
+
+## Sätze für diesen Tag
+- Ist am 15. August bei euch Feiertag?
+- Haben die Geschäfte morgen geöffnet?
+- Bei uns wird ganz normal gearbeitet.
+
+> Fällt ein Feiertag auf einen Samstag oder Sonntag, bekommt man in Deutschland normalerweise keinen freien Tag als Ersatz.
+
+Einfacher ist es an [Ostern](tag:04-02): Karfreitag und Ostermontag gelten in allen Bundesländern.
+
+quiz: Wo ist der 15. August im ganzen Bundesland ein Feiertag?
+- [ ] in ganz Bayern
+- [x] im ganzen Saarland
+- [ ] in ganz Hessen
+! In Bayern kommt es auf die Gemeinde an, und in Hessen arbeitet man. Achte auf den Artikel: das Saarland, also „im Saarland“, aber „in Bayern“.
+=== ar
+titel: عيد انتقال العذراء في ألمانيا: عطلة في بعض المناطق فقط
+seo: هل 15 أغسطس عطلة في ألمانيا؟ عيد انتقال العذراء
+meta: يوم 15 أغسطس عطلة في زارلاند كلها وفي معظم بلديات بافاريا، لكن ليس فيها جميعًا. أين تُغلق المتاجر؟ وبماذا يحتفل الناس في هذا اليوم؟
+alt: أصدقاء يقرؤون ويتنزهون في مرج مزهر، وعلى التل قلعة ومدينة قديمة
+---
+قد يكون 15 أغسطس في بافاريا عطلة رسمية في قرية، ويوم عمل عاديًا في القرية المجاورة. فإذا كنت تعيش هناك أو تزور المنطقة، فتحقق من اسم البلدة قبل أن تذهب إلى التسوق.
+
+## من يأخذ عطلة؟
+- **زارلاند {Saarland}:** عطلة رسمية في الولاية كلها.
+- **بافاريا {Bayern}:** عطلة في البلديات التي يزيد فيها عدد الكاثوليك على عدد البروتستانت فقط.
+- **الولايات الأربع عشرة الأخرى:** يوم عمل عادي.
+
+يحدد مكتب الإحصاء البافاري هذه البلديات وفق آخر تعداد للسكان. وعددها 1708 من أصل 2056 بلدية (حتى عام 2026). أما البلديات الـ348 الباقية فمتاجرها مفتوحة، ويقع كثير منها في شمال الولاية، في فرانكونيا الوسطى والعليا.
+
+وخارج ألمانيا هو عطلة رسمية في النمسا كلها، وكذلك في لبنان.
+
+## بماذا يحتفلون؟
+تحيي الكنيسة الكاثوليكية ذكرى انتقال مريم العذراء إلى السماء. ولا تخلط بينه وبين عيد الصعود {Christi Himmelfahrt}، الذي يأتي يوم خميس في الربيع وهو عطلة في ألمانيا كلها. تجد شرحه في مقال [عيد الأب وعيد الصعود](tag:05-12).
+
+أما {Mariä} فصيغة إضافة قديمة مأخوذة من اللاتينية، ومعنى الاسم حرفيًا «صعود مريم إلى السماء».
+
+## باقة أعشاب في الكنيسة
+في كثير من المناطق الكاثوليكية يحمل الناس إلى الكنيسة باقة من الأعشاب والزهور لتُبارَك. اسمها في الجنوب غالبًا {der Kräuterbuschen}. وكثيرًا ما تضم سبعة أنواع أو تسعة، وتتوسطها عادة نبتة طويلة صفراء الأزهار اسمها {die Königskerze}. وبعد ذلك تعلّقها عائلات كثيرة في البيت حتى تجف.
+
+## جمل لهذا اليوم
+- {Ist am 15. August bei euch Feiertag?} هل 15 أغسطس عطلة عندكم؟
+- {Haben die Geschäfte morgen geöffnet?} هل المتاجر مفتوحة غدًا؟
+- {Bei uns wird ganz normal gearbeitet.} عندنا يوم عمل عادي.
+
+> إذا وقعت العطلة يوم سبت أو أحد، فلا يُعوَّض عنها عادةً بيوم آخر في ألمانيا.
+
+وأبسط من ذلك [عطلة عيد الفصح](tag:04-02): فالجمعة العظيمة واثنين الفصح عطلتان في كل الولايات.
+
+quiz: أين يكون 15 أغسطس عطلة رسمية في الولاية كلها؟
+- [ ] {in ganz Bayern}
+- [x] {im ganzen Saarland}
+- [ ] {in ganz Hessen}
+! في بافاريا يختلف الأمر من بلدية إلى أخرى، وفي هسن يوم عمل. ولاحظ الأداة: {das Saarland} ولذلك نقول {im Saarland}، لكن {in Bayern} بلا أداة.

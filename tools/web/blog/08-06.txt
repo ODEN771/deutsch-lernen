@@ -1,0 +1,158 @@
+tag: 08-06
+stufe: B1
+slug_de: hoerverstehen-pruefung-strategien
+links: listening, exams, b1
+siehe: 01-21, 05-18, 02-10
+vokabeln:
+- das Hörverstehen (Singular) | listening comprehension | فهم المسموع
+- die Aufgabe, -n | task | مهمة، سؤال
+- die Durchsage, -n | announcement | إعلان صوتي
+- das Schlüsselwort, ¨-er | keyword | كلمة مفتاحية
+- ankreuzen, kreuzt an, hat angekreuzt | to tick, to mark with a cross | يضع علامة
+- stattfinden, findet statt, hat stattgefunden | to take place | يُقام
+- raten, rät, hat geraten | to guess | يخمّن
+=== en
+titel: German listening exam: strategies that really help
+seo: German listening exam strategies for A1 to B1
+meta: Read the task, expect other words, wait for the correction: listening strategies for Goethe, telc and ÖSD exams, with short German examples.
+alt: A man wearing headphones fills in an answer sheet with a pencil
+---
+In a listening exam the answer you hear first is often not the right one. The speaker says "at six", thinks again and says "no, better at seven". Whoever marks six has understood the German and still loses the point. That is why listening tasks need a method as well as an ear.
+
+## Before the recording: read like a detective
+Ask two things before the audio starts: What kind of answer do I need, a time, a place, a reason? And how do the options differ?
+
+Mark one or two words in each question, not whole lines.
+
+## During the recording: expect other words
+The recording rarely repeats the words of the task. It says the same thing differently:
+
+| In the task | In the recording |
+| {Der Eintritt ist kostenlos.} | {Sie müssen nichts bezahlen.} |
+| {Das Museum ist montags geschlossen.} | {Wir haben von Dienstag bis Sonntag geöffnet.} |
+| {Er kommt später.} | {Ich schaffe es nicht pünktlich.} |
+
+So be careful when you hear exactly the word from an option. It may be there to test you.
+
+Small words announce that the information is about to change: {aber, doch, leider, eigentlich, sondern, erst}. Listen to this message:
+
+{Eigentlich wollten wir uns um sechs treffen, aber mein Zug hat Verspätung. Sagen wir um sieben, direkt am Kino.}
+
+The answer is seven o'clock. Decide only when the speaker has finished.
+
+## Once or twice?
+How often you hear a text depends on the exam and on the part. In Goethe A1, for example, the announcements in part 2 are played once, while parts 1 and 3 are played twice. Check this for your own exam in the provider's official practice material.
+
+- **Played once:** choose an answer straight away and move on.
+- **Played twice:** give a first answer in round one, and use round two only to check the open ones.
+
+> If you have missed an answer, let it go. Thinking about question 4 while question 5 is playing costs you two points instead of one.
+
+At the end, give an answer to every task. The Goethe-Institut says in its tips for the B1 exam that wrong answers cost no points, so a guess is better than a gap.
+
+## How to train
+Do one listening part without pausing. Then read the text, find the sentence behind each answer and write down which words replaced the words of the task. This list is worth more than your score.
+
+Our exam simulations in the format of the A1, A2 and B1 exams are part of Premium; they are our own tasks, not original papers. To train without pressure, use the [three-round method](tag:01-21). What to bring is covered in [exam day tips](tag:05-18).
+
+quiz: You hear: {Das Konzert findet nicht am Freitag statt, sondern einen Tag später.} When is the concert?
+- [ ] on Thursday
+- [ ] on Friday
+- [x] on Saturday
+! {Nicht … sondern} corrects the information. One day after Friday is Saturday. {Freitag} is in the sentence, but it is the wrong answer.
+=== de
+titel: Hörverstehen in der Prüfung: So gehst du vor
+seo: Hörverstehen in der Deutschprüfung: Strategien
+meta: Aufgabe lesen, auf andere Wörter achten, bis zum Ende warten: Strategien für das Hörverstehen in Deutschprüfungen von A1 bis B1.
+alt: Ein Mann mit Kopfhörern füllt mit einem Bleistift einen Antwortbogen aus
+---
+Die erste Uhrzeit, die du hörst, ist in einer Prüfung oft nicht die richtige. Der Sprecher sagt „um sechs“ und dann: „Nein, lieber um sieben.“ Deshalb brauchst du nicht nur gute Ohren, sondern auch einen Plan.
+
+## Vor dem Hören
+Lies zuerst die Aufgabe. Was suchst du: eine Uhrzeit, einen Ort, einen Grund? Worin unterscheiden sich die Antworten? Markiere in jeder Frage nur ein oder zwei Schlüsselwörter.
+
+## Beim Hören: andere Wörter
+Im Hörtext stehen selten die gleichen Wörter wie in der Aufgabe:
+
+| Aufgabe | Hörtext |
+| Der Eintritt ist kostenlos. | Sie müssen nichts bezahlen. |
+| Das Museum ist montags geschlossen. | Wir haben von Dienstag bis Sonntag geöffnet. |
+| Er kommt später. | Ich schaffe es nicht pünktlich. |
+
+Hörst du genau das Wort aus einer Antwort? Dann sei vorsichtig. Es kann eine Falle sein.
+
+Achte auf Wörter wie aber, leider, eigentlich, sondern und erst. Danach ändert sich oft die Information:
+
+Eigentlich wollten wir uns um sechs treffen, aber mein Zug hat Verspätung. Sagen wir um sieben, direkt am Kino.
+
+Die richtige Antwort ist sieben Uhr. Warte also immer bis zum Ende.
+
+## Einmal oder zweimal?
+Das hängt von der Prüfung und vom Prüfungsteil ab. Bei Goethe A1 hörst du zum Beispiel die Durchsagen in Teil 2 nur einmal, die Texte in Teil 1 und Teil 3 aber zweimal. Informiere dich vorher mit dem Übungsmaterial des Anbieters.
+
+- **Einmal hören:** Wähle sofort eine Antwort und geh weiter.
+- **Zweimal hören:** Antworte beim ersten Mal. Beim zweiten Mal kontrollierst du nur.
+
+> Du hast eine Antwort verpasst? Lass sie los. Sonst verpasst du auch die nächste.
+
+Kreuze am Ende bei jeder Aufgabe etwas an. Das Goethe-Institut schreibt in seinen Tipps zur Prüfung B1: Für falsche Antworten werden keine Punkte abgezogen. Raten ist also besser als eine Lücke.
+
+## So kannst du üben
+Mach einen Hörteil ohne Pause, wie in der Prüfung. Lies danach den Text und such die Sätze mit den Antworten. Schreib auf, welche anderen Wörter dort stehen.
+
+Ohne Prüfungsstress trainierst du mit der [Drei-Runden-Methode](tag:01-21). Tipps für den Ablauf gibt es im Text über den [Prüfungstag](tag:05-18).
+
+quiz: Du hörst: „Das Konzert findet nicht am Freitag statt, sondern einen Tag später.“ Wann ist das Konzert?
+- [ ] am Donnerstag
+- [ ] am Freitag
+- [x] am Samstag
+! „Nicht … sondern“ korrigiert die Information. Einen Tag nach Freitag ist Samstag.
+=== ar
+titel: امتحان الاستماع بالألمانية: استراتيجيات تنفعك فعلًا
+seo: استراتيجيات امتحان الاستماع في الألمانية A1 إلى B1
+meta: كيف تقرأ السؤال قبل التسجيل، ولماذا لا تسمع الكلمات نفسها، ومتى تختار الإجابة؟ خطوات عملية لامتحانات Goethe وtelc وÖSD مع أمثلة.
+alt: رجل يضع سماعات رأس ويملأ ورقة الإجابة بقلم رصاص
+---
+يقول المتحدث في التسجيل «في السادسة»، ثم يستدرك: «لا، الأفضل في السابعة». من اختار السادسة فهم الألمانية جيدًا وخسر النقطة مع ذلك. فامتحان الاستماع يختبر صبرك أيضًا، لا أذنك وحدها.
+
+## قبل التسجيل: اقرأ السؤال جيدًا
+استغل كل ثانية قبل بدء الصوت واسأل نفسك: عمّ أبحث؟ عن وقت أم مكان أم سبب؟ وما الفرق بين الخيارات؟
+
+ضع خطًا تحت كلمة أو كلمتين في كل سؤال، لا أكثر. إذا كانت الخيارات {mit dem Bus} و{mit dem Rad} و{zu Fuß} فأنت تعرف الموضوع قبل أن تسمعه: وسيلة التنقل.
+
+## أثناء الاستماع: توقّع كلمات أخرى
+نادرًا ما يكرر التسجيل كلمات السؤال. غالبًا يقول المعنى نفسه بصيغة مختلفة:
+
+| في السؤال | في التسجيل |
+| {Der Eintritt ist kostenlos.} | {Sie müssen nichts bezahlen.} |
+| {Das Museum ist montags geschlossen.} | {Wir haben von Dienstag bis Sonntag geöffnet.} |
+| {Er kommt später.} | {Ich schaffe es nicht pünktlich.} |
+
+لذلك احذر إذا سمعت كلمة من أحد الخيارات بحرفها، فقد وُضعت لاختبار انتباهك.
+
+هناك كلمات صغيرة تنبهك إلى أن المعلومة ستتغير: {aber} لكن، {leider} للأسف، {eigentlich} في الأصل، {sondern} بل. اقرأ هذه الرسالة:
+
+{Eigentlich wollten wir uns um sechs treffen, aber mein Zug hat Verspätung. Sagen wir um sieben, direkt am Kino.}
+
+كان الموعد في السادسة، والقطار متأخر، إذن اللقاء في السابعة. لا تختر قبل أن ينتهي المتحدث.
+
+## مرة واحدة أم مرتان؟
+يختلف ذلك من امتحان إلى آخر ومن جزء إلى آخر. في Goethe A1 مثلًا تسمع إعلانات الجزء الثاني مرة واحدة، ونصوص الجزأين الأول والثالث مرتين. تأكد من نظام امتحانك في المواد التدريبية الرسمية.
+
+- **إذا كان النص يُسمع مرة واحدة:** اختر فورًا وانتقل إلى التالي.
+- **إذا كان يُسمع مرتين:** أجب في المرة الأولى، واجعل الثانية للمراجعة.
+
+> إذا فاتتك إجابة فاتركها. التفكير في السؤال الرابع أثناء الخامس يضيّع عليك الاثنين.
+
+وفي النهاية لا تترك سؤالًا بلا إجابة. فمعهد غوته يذكر في نصائحه لامتحان B1 أن الإجابة الخاطئة لا تُخصم عليها نقاط، والتخمين أفضل من الفراغ.
+
+## كيف تتدرب؟
+حل جزءًا كاملًا من دون إيقاف التسجيل، كما في الامتحان. ثم اقرأ النص وابحث عن الجملة التي حملت كل إجابة، واكتب الكلمات التي حلّت محل كلمات السؤال. هذه القائمة أنفع لك من النتيجة نفسها.
+
+ولتدريب الأذن بعيدًا عن ضغط الامتحان جرّب [طريقة الجولات الثلاث](tag:01-21)، واقرأ عن الأوراق والمواعيد في [نصائح يوم الامتحان](tag:05-18).
+
+quiz: تسمع: {Das Konzert findet nicht am Freitag statt, sondern einen Tag später.} متى الحفل؟
+- [ ] يوم الخميس
+- [ ] يوم الجمعة
+- [x] يوم السبت
+! تركيب {nicht … sondern} يصحح المعلومة: ليس يوم الجمعة، بل بعده بيوم. سمعتَ كلمة {Freitag} لكنها ليست الإجابة.

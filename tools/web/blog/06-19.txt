@@ -1,0 +1,137 @@
+tag: 06-19
+stufe: B1
+slug_de: abitur-und-abiball
+links: b1, vocabulary, reading
+siehe: 01-16, 02-19, 01-22
+vokabeln:
+- das Abitur | school-leaving exam for university entrance | شهادة الثانوية المؤهلة للجامعة
+- der Abiball, ¨-e | graduation ball | حفل التخرج
+- die Prüfung, -en | exam | امتحان
+- das Zeugnis, -se | certificate, report | شهادة، كشف علامات
+- bestehen, besteht, hat bestanden | to pass (an exam) | ينجح في
+- der Streich, -e | prank | مقلب
+- der Abschluss, ¨-e | qualification, completion | شهادة إتمام، اختتام
+=== en
+titel: Abitur and Abiball: finishing school in Germany
+seo: Abitur and Abiball: how school ends in Germany
+meta: What the Abitur is, how the exams work, why every state does it differently, and what Mottowoche, Abistreich and Abiball mean. With wishes for a card.
+alt: A smiling young man shakes a woman's hand and receives a certificate, with sunflowers on the table
+---
+{Ich hab mein Abi!} Around the start of summer you hear this sentence on trains, in parks and across balconies. {Abi} is short for {Abitur}, the certificate that opens the way to university in Germany.
+
+## What the Abitur is
+Its official name is {Allgemeine Hochschulreife}, general university entrance qualification. Pupils reach it after 12 or 13 years at school, depending on the state and the type of school. They usually take it at a {Gymnasium} or a {Gesamtschule}, but adults can also earn it later, for example at evening school.
+
+There are four or five exam subjects, some written and at least one oral. Two of these three must be among them: German, a foreign language, maths. The result also contains the marks from the last two school years, so one bad day does not decide everything. The final grade runs from 1.0, the best, to 4.0.
+
+The details are a matter for the 16 states: dates, subjects, tasks. That is why your neighbour's children in Hamburg and your cousin in Bavaria may tell you different stories. How the way there works is explained in [the German school system](tag:01-16).
+
+## Costumes, pranks and a magazine
+
+- {die Mottowoche}: in the last week of lessons, pupils come in costumes, with a new theme each day
+- {der Abistreich}: a prank on the last school day or after the exams, when they take over the school for a few hours
+- {die Abizeitung}: a book with photos, memories and jokes about teachers
+
+None of this is compulsory. Some schools have all three, others none, and head teachers set limits.
+
+## The Abiball
+{Der Abiball} is the formal party at the end. Pupils often organise it themselves and may work for it for months, because a hall, music and food cost money. Parents and grandparents are usually invited. There are speeches, a meal and dancing. In many places the certificates are handed over at a separate ceremony, {die Zeugnisübergabe}.
+
+If you are invited, ask about clothes: {Gibt es einen Dresscode?} And ask about tickets: {Brauche ich eine Eintrittskarte?}
+
+## What to write on the card
+- {Herzlichen Glückwunsch zum Abitur!}
+- {Du hast es geschafft!}
+- {Alles Gute für deinen weiteren Weg!}
+
+> With exams the verb matters. {Eine Prüfung machen} means to take it. {Eine Prüfung bestehen} means to pass it.
+
+The {Abitur} is one way among several. Many young people leave school earlier and start [an Ausbildung](tag:01-22), and they have good reason to celebrate too. If you finished school abroad and would like to study, begin with [studying in Germany](tag:02-19).
+
+quiz: Lena passed her final exams. Which sentence fits?
+- [ ] {Lena hat das Abitur verstanden.}
+- [x] {Lena hat das Abitur bestanden.}
+- [ ] {Lena hat das Abitur gestanden.}
+! {Bestehen, bestanden} means to pass. {Verstanden} comes from {verstehen}, to understand, and {gestanden} from {stehen} or {gestehen}, to stand or to confess.
+=== de
+titel: Abitur und Abiball: So endet die Schulzeit
+seo: Abitur und Abiball in Deutschland einfach erklärt
+meta: Was ist das Abitur, warum ist es in jedem Bundesland anders, und was passiert beim Abiball? Mit wichtigen Wörtern und Glückwünschen für die Karte.
+alt: Ein junger Mann bekommt eine Urkunde und schüttelt einer Frau die Hand, auf dem Tisch liegen Sonnenblumen
+---
+„Ich hab mein Abi!“ Diesen Satz hörst du im Frühsommer oft. „Abi“ ist die kurze Form von „Abitur“. Mit dem Abitur kann man in Deutschland an einer Universität studieren.
+
+## Was ist das Abitur?
+Der offizielle Name ist „Allgemeine Hochschulreife“. Schülerinnen und Schüler machen das Abitur nach 12 oder 13 Schuljahren, zum Beispiel an einem Gymnasium oder einer Gesamtschule. Erwachsene können es auch später machen, etwa an einer Abendschule.
+
+Es gibt vier oder fünf Prüfungsfächer. Die meisten Prüfungen sind schriftlich, mindestens eine ist mündlich. Auch die Noten aus den letzten zwei Schuljahren zählen. Die beste Note ist 1,0, und mit 4,0 hat man noch bestanden.
+
+Die Regeln sind nicht überall gleich, denn für die Schule sind die 16 Bundesländer zuständig. Mehr dazu steht im Text über das [Schulsystem](tag:01-16).
+
+## Kostüme, Streiche und ein Heft
+- **die Mottowoche:** In der letzten Schulwoche kommen viele in Kostümen, jeden Tag zu einem anderen Thema.
+- **der Abistreich:** Die Abiturienten übernehmen für ein paar Stunden die Schule und machen Spaß.
+- **die Abizeitung:** Das ist ein Heft mit Fotos und Erinnerungen.
+
+Nicht jede Schule macht alles mit. Es gibt auch Regeln, damit niemand verletzt wird.
+
+## Der Abiball
+Am Ende feiern viele Schulen einen Abiball. Oft organisieren ihn die Schülerinnen und Schüler selbst. Meistens sind auch die Eltern eingeladen. Es gibt Reden, Essen und Musik. Du bist eingeladen? Dann frag: „Gibt es einen Dresscode?“ und „Brauche ich eine Eintrittskarte?“
+
+## Glückwünsche für die Karte
+- Herzlichen Glückwunsch zum Abitur!
+- Du hast es geschafft!
+- Alles Gute für deinen weiteren Weg!
+
+> „Eine Prüfung machen“ heißt nur: Man nimmt teil. „Eine Prüfung bestehen“ heißt: Das Ergebnis ist gut genug.
+
+Das Abitur ist nur ein Weg von mehreren. Viele junge Menschen beginnen nach der Schule eine [Ausbildung](tag:01-22). Du hast die Schule im Ausland beendet und möchtest studieren? Dann lies den Text über das [Studium in Deutschland](tag:02-19).
+
+quiz: Lena hat alle Prüfungen geschafft. Welcher Satz passt?
+- [ ] Lena hat das Abitur verstanden.
+- [x] Lena hat das Abitur bestanden.
+- [ ] Lena hat das Abitur gestanden.
+! „Bestehen“ heißt: eine Prüfung schaffen. „Verstanden“ kommt von „verstehen“, „gestanden“ kommt von „stehen“ oder „gestehen“.
+=== ar
+titel: الأبيتور وحفل Abiball: نهاية المدرسة في ألمانيا
+seo: ما هو Abitur؟ الثانوية الألمانية وحفل التخرج
+meta: ما هي شهادة Abitur، وكيف تجري امتحاناتها، ولماذا تختلف من ولاية إلى أخرى، وما معنى Mottowoche وAbiball، مع عبارات تهنئة لبطاقة التخرج.
+alt: شاب مبتسم يتسلم شهادة ويصافح امرأة، وعلى الطاولة باقة من عباد الشمس
+---
+في بلدان عربية كثيرة تعيش العائلة كلها أيام الثانوية العامة أو البكالوريا أو التوجيهي. ومقابلها في ألمانيا هو {das Abitur}، ويختصره الجميع إلى {Abi}. وهو الشهادة التي تفتح باب الجامعة.
+
+## ما هو Abitur؟
+اسمه الرسمي {Allgemeine Hochschulreife}، أي الأهلية العامة للدراسة الجامعية. يحصل عليه التلاميذ بعد 12 أو 13 سنة دراسية بحسب الولاية ونوع المدرسة، وغالبًا في {Gymnasium} أو {Gesamtschule}. ويمكن للكبار أيضًا أن ينالوه لاحقًا، في مدرسة مسائية مثلًا.
+
+يشمل الامتحان أربع مواد أو خمسًا، بعضها كتابي وواحدة على الأقل شفوية. ولا بد أن تكون بينها مادتان من ثلاث: الألمانية ولغة أجنبية والرياضيات. وهنا فرق مهم عن أنظمة كثيرة: تدخل درجات السنتين الأخيرتين في النتيجة، فلا يتوقف كل شيء على أيام الامتحان. والمعدل النهائي من 1.0 وهو الأفضل إلى 4.0.
+
+أما التفاصيل، من المواعيد إلى المهام، فتقررها الولايات الست عشرة. والطريق إلى هذه المرحلة مشروح في مقال [النظام المدرسي الألماني](tag:01-16).
+
+## عادات نهاية المدرسة
+
+- {die Mottowoche}: في الأسبوع الدراسي الأخير يأتي التلاميذ بأزياء تنكرية، ولكل يوم موضوع.
+- {der Abistreich}: مقلب جماعي يتولى فيه الخريجون المدرسة بضع ساعات.
+- {die Abizeitung}: كتيّب فيه صور وذكريات وطرائف عن المعلمين.
+
+لا شيء من هذا إلزامي. فبعض المدارس تعرف هذه العادات كلها، وبعضها لا يعرف أيًّا منها، والإدارة تضع الحدود.
+
+## حفل Abiball
+{Der Abiball} هو الحفل الرسمي في النهاية. كثيرًا ما ينظمه الخريجون بأنفسهم، وقد يستغرق التحضير أشهرًا لأن القاعة والموسيقى والطعام تكلف مالًا. ويُدعى الأهل في العادة، وتلقى كلمات ويتناول الحاضرون العشاء ويرقصون. وإذا دُعيت فاسأل:
+
+- {Gibt es einen Dresscode?} هل هناك زي محدد؟
+- {Brauche ich eine Eintrittskarte?} هل أحتاج إلى تذكرة دخول؟
+
+## ماذا تكتب في بطاقة التهنئة؟
+- {Herzlichen Glückwunsch zum Abitur!} أصدق التهاني بالشهادة!
+- {Du hast es geschafft!} لقد فعلتها!
+- {Alles Gute für deinen weiteren Weg!} أطيب التمنيات لطريقك القادم!
+
+> انتبه إلى الفعل: {eine Prüfung machen} تعني أن تؤدي الامتحان، أما {eine Prüfung bestehen} فتعني أن تنجح فيه.
+
+و{Abitur} طريق من عدة طرق، فكثير من الشباب يبدؤون بعد المدرسة [تدريبًا مهنيًا Ausbildung](tag:01-22). وإذا أنهيت المدرسة خارج ألمانيا وتريد أن تدرس فيها، فابدأ بمقال [الدراسة في ألمانيا](tag:02-19).
+
+quiz: نجحت لينا في امتحاناتها النهائية. أي جملة تناسب؟
+- [ ] {Lena hat das Abitur verstanden.}
+- [x] {Lena hat das Abitur bestanden.}
+- [ ] {Lena hat das Abitur gestanden.}
+! {bestanden} من {bestehen} أي نجح في الامتحان. أما {verstanden} فمن {verstehen} (يفهم)، و{gestanden} من {stehen} (يقف) أو {gestehen} (يعترف).

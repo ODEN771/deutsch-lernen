@@ -1,0 +1,151 @@
+tag: 09-23
+stufe: B1
+slug_de: herbst-in-deutschland
+links: reading, b1, vocabulary
+siehe: 03-01, 04-09, 04-22
+vokabeln:
+- der Herbst, -e | autumn | الخريف
+- das Laub (nur Singular) | leaves, foliage | أوراق الشجر
+- der Nebel, - | fog | ضباب
+- der Sturm, ¨-e | storm | عاصفة
+- die Bö, -en | gust | هبّة ريح قوية
+- die Sicht (nur Singular) | visibility | مدى الرؤية
+- sich verfärben, verfärbt sich, hat sich verfärbt | to change colour | يتغيّر لونه
+- warnen (vor + Dativ), warnt, hat gewarnt | to warn (of) | يحذّر (من)
+=== en
+titel: Autumn in Germany: colours, fog and storms
+seo: Autumn in Germany: start date, colours, fog, storms
+meta: When autumn starts in Germany, why September can still feel like summer, what fog and storm warnings say, and the German words you need for all of it.
+alt: A cyclist with a backpack rides past a signpost on a country road, autumn leaves in the air
+---
+A day at the end of September can begin with grey fog, turn golden by noon and end with a cold evening. Autumn in Germany has several faces, and the weather report has a word for each.
+
+## Which day does it start?
+As with [spring](tag:03-01), there is more than one answer. For weather statistics autumn begins on 1 September. In the calendar it begins with the equinox, {die Tagundnachtgleiche}, on 22 or 23 September. In 2027 the date is 23 September, in 2028 it is 22 September.
+
+Nature has its own timetable. The German weather service, {der Deutsche Wetterdienst} (DWD), speaks of early autumn when the elderberries are ripe, of full autumn when the acorns are ripe, and of late autumn when the leaves of the oak change colour.
+
+## Golden days
+A calm, sunny spell in late September or early October is called {der Altweibersommer}. Fine spider threads float through the air and shine in the morning dew. Where the name comes from is disputed. One explanation is an old word for weaving. Sunny weeks a little later are praised as {ein goldener Oktober}.
+
+- {Die Blätter verfärben sich.} The leaves are changing colour.
+- {Das Laub raschelt unter den Füßen.} The leaves rustle under your feet.
+- {Die Kinder sammeln Kastanien.} The children collect chestnuts.
+
+{Das Blatt} is one leaf. {Das Laub} means all of them together and has no plural.
+
+## Fog in the morning
+On clear, calm nights the ground cools down, and damp air close to it turns into fog. Weather services speak of {Nebel} when you can see less than 1,000 metres. In autumn it often clears during the morning: {Der Nebel löst sich auf.}
+
+On the road the general advice is simple: slow down, keep more distance and switch the headlights on. As a cyclist or pedestrian, make sure others can see you.
+
+## When the wind picks up
+The DWD names gusts by speed (as of 2026):
+
+| Word | Speed |
+| {Sturmböen} | 65 to 89 km/h |
+| {schwere Sturmböen} | 90 to 104 km/h |
+| {orkanartige Böen} | 105 to 119 km/h |
+| {Orkanböen} | from 120 km/h |
+
+A warning may add: {Achten Sie auf herabstürzende Äste.} Watch out for falling branches.
+
+> Stay out of the forest in a storm. Loose branches can still fall days later, so respect closed paths.
+
+Trains may also be late or cancelled. A useful question at the station is {Fährt der Zug trotz des Sturms?} For ordinary showers, the words in [April weather](tag:04-09) work in autumn too.
+
+quiz: The report says: {Der Nebel löst sich am Vormittag auf.} What will happen?
+- [ ] The fog will get thicker in the morning.
+- [x] The fog will disappear during the morning.
+- [ ] The fog will come back in the evening.
+! {Sich auflösen} means to dissolve or disappear. {Am Vormittag} is the time between early morning and noon.
+=== de
+titel: Herbst in Deutschland: Farben, Nebel und Sturm
+seo: Herbst in Deutschland: Beginn, Nebel und Sturm
+meta: Wann beginnt der Herbst, was ist der Altweibersommer und was bedeuten Sturmböen und Orkanböen? Wörter und Fakten zum Herbst in Deutschland.
+alt: Ein Radfahrer mit Rucksack fährt auf einer Landstraße an einem Wegweiser vorbei, bunte Blätter fliegen durch die Luft
+---
+Am Morgen ist alles grau, mittags scheint die Sonne, und abends brauchst du eine Jacke. So kann ein Tag Ende September aussehen. Für jedes dieser Gesichter hat der Wetterbericht ein Wort.
+
+## Wann beginnt der Herbst?
+In der Wetterstatistik beginnt der Herbst am 1. September. Im Kalender beginnt er mit der Tagundnachtgleiche am 22. oder 23. September. 2027 ist es der 23. September, 2028 der 22. September.
+
+Auch Pflanzen zeigen den Herbst an. Für den Deutschen Wetterdienst (DWD) beginnt der Frühherbst, wenn der Holunder reife Früchte hat. Im Vollherbst sind die Eicheln reif. Im Spätherbst verfärben sich die Blätter der Eiche.
+
+## Goldene Tage
+Ende September oder Anfang Oktober gibt es oft ruhiges, sonniges Wetter. Diese Zeit heißt Altweibersommer. Man sieht dann feine Spinnfäden in der Luft. Woher der Name kommt, ist nicht sicher.
+
+- Die Blätter verfärben sich.
+- Das Laub raschelt unter den Füßen.
+- Die Kinder sammeln Kastanien.
+
+Ein Blatt kann man zählen. „Das Laub“ bedeutet: alle Blätter zusammen. Das Wort hat keinen Plural.
+
+## Nebel am Morgen
+In klaren und ruhigen Nächten kühlt der Boden ab. Dann kann sich Nebel bilden. Von Nebel spricht man, wenn man weniger als 1.000 Meter weit sieht. Im Herbst löst er sich oft am Vormittag auf.
+
+Auf der Straße gilt dann allgemein: langsam fahren, mehr Abstand halten und das Licht einschalten.
+
+## Wenn der Wind stärker wird
+Der DWD unterscheidet Böen nach ihrer Geschwindigkeit (Stand 2026):
+
+| Wort | Geschwindigkeit |
+| Sturmböen | 65 bis 89 km/h |
+| schwere Sturmböen | 90 bis 104 km/h |
+| orkanartige Böen | 105 bis 119 km/h |
+| Orkanböen | ab 120 km/h |
+
+> Geh bei Sturm nicht in den Wald. Auch Tage später können noch Äste herunterfallen.
+
+Bei Sturm fallen manchmal Züge aus. Frag am Bahnhof: „Fährt der Zug trotz des Sturms?“ Wörter für normalen Regen findest du beim [Aprilwetter](tag:04-09). Und wann beginnt der Frühling? Auch dafür gibt es [mehrere Antworten](tag:03-01).
+
+quiz: Im Wetterbericht heißt es: „Der Nebel löst sich am Vormittag auf.“ Was passiert?
+- [ ] Der Nebel wird am Vormittag dichter.
+- [x] Der Nebel verschwindet am Vormittag.
+- [ ] Der Nebel kommt am Abend zurück.
+! „Sich auflösen“ bedeutet hier: verschwinden. Der Vormittag ist die Zeit zwischen dem Morgen und dem Mittag.
+=== ar
+titel: الخريف في ألمانيا: ألوان وضباب وعواصف
+seo: الخريف في ألمانيا: متى يبدأ وكيف يكون الطقس؟
+meta: متى يبدأ الخريف في ألمانيا، ولماذا يشبه سبتمبر الصيف أحيانًا، وماذا تعني تحذيرات الضباب والعواصف، مع الكلمات الألمانية التي تسمعها في النشرة.
+alt: راكب دراجة يحمل حقيبة ظهر يمر بلافتة على طريق ريفي وأوراق الخريف تتطاير
+---
+قد يبدأ يوم من أواخر سبتمبر في ألمانيا بضباب رمادي، ثم تسطع الشمس ظهرًا، ثم تحتاج مساءً إلى معطف. إذا جئت من بلد خريفه قصير ودافئ، فستحتاج إلى كلمات جديدة لهذا الفصل المتقلب.
+
+## متى يبدأ الخريف؟
+لخبراء الإحصاء الجوي يبدأ الخريف في 1 سبتمبر. وفي التقويم يبدأ مع الاعتدال الخريفي {die Tagundnachtgleiche} يوم 22 أو 23 سبتمبر: في 2027 يوم 23، وفي 2028 يوم 22.
+
+وللطبيعة موعدها أيضًا. فهيئة الأرصاد الألمانية {Deutscher Wetterdienst} (DWD) تراقب النباتات: الخريف المبكر حين ينضج ثمر البلسان، والخريف الكامل حين ينضج ثمر البلوط، والخريف المتأخر حين يتغير لون أوراقه. والفكرة نفسها تجدها في مقال [بداية الربيع](tag:03-01).
+
+## أيام ذهبية
+في أواخر سبتمبر أو أوائل أكتوبر تأتي غالبًا فترة هادئة مشمسة اسمها {der Altweibersommer}، تطفو فيها خيوط العنكبوت في الهواء ويلمع عليها الندى. وأصل الاسم موضع خلاف. وإن طال الصحو قليلًا تحدث الناس عن {ein goldener Oktober}، أي أكتوبر ذهبي.
+
+- {Die Blätter verfärben sich.} يتغير لون الأوراق.
+- {Das Laub raschelt unter den Füßen.} تخشخش الأوراق تحت الأقدام.
+- {Die Kinder sammeln Kastanien.} يجمع الأطفال ثمار الكستناء.
+
+كلمة {das Blatt} تعني ورقة واحدة، أما {das Laub} فاسم جامع لأوراق الشجر كلها ولا جمع له.
+
+## ضباب الصباح
+في الليالي الصافية الساكنة تبرد الأرض فيتكون الضباب. ويسمى {Nebel} إذا قلّ مدى الرؤية عن 1000 متر. وفي الخريف ينقشع غالبًا قبل الظهر: {Der Nebel löst sich auf.}
+
+والنصيحة العامة على الطريق: خفف السرعة، واترك مسافة أكبر، وشغّل الأضواء. وإن كنت ماشيًا أو على دراجة فاحرص على أن يراك الآخرون.
+
+## حين تشتد الريح
+تسمّي هيئة الأرصاد هبّات الريح بحسب سرعتها (حتى عام 2026):
+
+| الكلمة | السرعة |
+| {Sturmböen} | من 65 إلى 89 كم/س |
+| {schwere Sturmböen} | من 90 إلى 104 كم/س |
+| {orkanartige Böen} | من 105 إلى 119 كم/س |
+| {Orkanböen} | من 120 كم/س فأكثر |
+
+> لا تدخل الغابة أثناء العاصفة. وقد تسقط أغصان مكسورة حتى بعد أيام، فالتزم بلافتات الإغلاق.
+
+قد تتأخر القطارات أو تُلغى أيضًا. اسأل في المحطة: {Fährt der Zug trotz des Sturms?} هل يسير القطار رغم العاصفة؟ أما للمطر العادي فتكفيك [كلمات طقس أبريل](tag:04-09).
+
+quiz: تقول النشرة: {Der Nebel löst sich am Vormittag auf.} ماذا سيحدث؟
+- [ ] سيزداد الضباب كثافة قبل الظهر.
+- [x] سيختفي الضباب خلال فترة ما قبل الظهر.
+- [ ] سيعود الضباب في المساء.
+! الفعل {sich auflösen} يعني هنا أن يتلاشى الشيء ويختفي. و{der Vormittag} هو الوقت بين الصباح الباكر والظهر.

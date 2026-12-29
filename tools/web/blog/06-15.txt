@@ -1,0 +1,175 @@
+tag: 06-15
+stufe: A1
+slug_de: obst-und-gemuese-auf-deutsch
+links: vocabulary, a1, beginners
+siehe: 01-20, 02-15, 01-28
+vokabeln:
+- der Apfel, ¨- | apple | تفاحة
+- die Birne, -n | pear | إجاصة، كمثرى
+- die Erdbeere, -n | strawberry | حبة فراولة
+- die Kartoffel, -n | potato | حبة بطاطا
+- die Zwiebel, -n | onion | بصلة
+- die Gurke, -n | cucumber | خيارة
+- der Knoblauch | garlic | ثوم
+- reif | ripe | ناضج
+=== en
+titel: Fruit and vegetables in German
+seo: Fruit and vegetables in German with articles
+meta: Learn German words for fruit and vegetables with article and plural, plus one rule that saves you work, regional names and sentences for the market.
+alt: A woman with a shopping basket stands at a shop counter beside crates of apples and bananas
+---
+Here is a rule that saves you a lot of learning: most German fruit names that end in {-e} are feminine, and their plural ends in {-n}. {Die Banane, die Bananen}. If you know one, you know ten.
+
+## Fruit: das Obst
+
+| Fits the rule | Different |
+| {die Banane, -n} banana | {der Apfel, ¨-} apple |
+| {die Birne, -n} pear | {der Pfirsich, -e} peach |
+| {die Orange, -n} orange | {die Kiwi, -s} kiwi |
+| {die Zitrone, -n} lemon | {die Mango, -s} mango |
+| {die Kirsche, -n} cherry | {der Granatapfel, ¨-} pomegranate |
+| {die Erdbeere, -n} strawberry | {die Ananas} pineapple |
+
+Words with {-beere} at the end follow the rule too: {die Himbeere} (raspberry), {die Johannisbeere} (currant). {Die Ananas} usually stays the same in the plural.
+
+## Vegetables: das Gemüse
+Many vegetables are feminine as well:
+
+- {die Tomate, die Gurke, die Karotte, die Aubergine} (plural {-n})
+- {die Kartoffel, die Zwiebel} (plural {-n})
+- {die Zucchini, die Paprika} (often no change in the plural)
+
+Some important ones are masculine: {der Salat}, {der Kohl}, {der Spinat}, {der Spargel}, {der Knoblauch}. You normally use them in the singular: {Der Spinat ist frisch.}
+
+{Das Obst} and {das Gemüse} are singular too, even when the basket is full: {Das Obst ist teuer.} Not {sind}.
+
+## At the market
+You say the amount and then the word. There is no "of":
+
+- {Ein Kilo Äpfel, bitte.}
+- {Eine Schale Erdbeeren, bitte.} A punnet of strawberries, please.
+- {Ein Bund Radieschen, bitte.} A bunch of radishes, please.
+- {Sind die Pfirsiche schon reif?} Are the peaches ripe yet?
+
+The seller may ask {Darf es noch etwas sein?} (Anything else?). You answer {Nein, danke, das ist alles.} More words for the shop are in our [supermarket list](tag:01-20).
+
+In June you can find strawberries, cherries, raspberries, peas, new potatoes and asparagus from Germany.
+
+## One thing, two names
+Names change with the region. {Die Karotte} is also {die Möhre}. In Austria {die Kartoffel} is often {der Erdapfel}, {die Aprikose} is {die Marille}, and {die Tomate} can be {der Paradeiser}. Learn one word and recognise the other.
+
+> {Die Birne} is also the light bulb. And {Äpfel mit Birnen vergleichen} means to compare two things that do not belong together.
+
+Umlauts in the plural, as in {Apfel, Äpfel}, are explained in [German plural forms](tag:02-15).
+
+quiz: Complete the sentence: {Ich möchte zwei Kilo ___, bitte.}
+- [ ] {Apfel}
+- [x] {Äpfel}
+- [ ] {Apfels}
+! Two kilos means more than one apple, so you need the plural. The plural of {der Apfel} is {die Äpfel}, with an umlaut and no extra ending.
+=== de
+titel: Obst und Gemüse auf Deutsch
+seo: Obst und Gemüse auf Deutsch: Wörter mit Artikel
+meta: Lerne Wörter für Obst und Gemüse mit Artikel und Plural. Dazu gibt es eine einfache Regel und kurze Sätze für den Einkauf auf dem Markt.
+alt: Eine Frau mit Einkaufskorb steht im Laden neben Kisten mit Äpfeln und Bananen
+---
+Diese Regel hilft dir: Viele Namen für Obst enden auf -e. Dann ist der Artikel meistens „die“. Der Plural endet auf -n: die Banane, die Bananen.
+
+## Das Obst
+
+| Artikel „die“, Plural mit -n | anders |
+| die Banane, die Bananen | der Apfel, die Äpfel |
+| die Birne, die Birnen | der Pfirsich, die Pfirsiche |
+| die Orange, die Orangen | der Granatapfel, die Granatäpfel |
+| die Kirsche, die Kirschen | die Mango, die Mangos |
+| die Erdbeere, die Erdbeeren | die Ananas, die Ananas |
+
+## Das Gemüse
+Viele Wörter haben auch hier den Artikel „die“:
+
+- die Tomate, die Gurke, die Karotte
+- die Kartoffel, die Zwiebel, die Paprika
+
+Einige Wörter haben den Artikel „der“:
+
+- der Salat, der Kohl, der Spinat
+- der Spargel, der Knoblauch
+
+„Das Obst“ und „das Gemüse“ sind Singular. Du sagst also: Das Obst **ist** frisch.
+
+## Auf dem Markt
+- Ein Kilo Äpfel, bitte.
+- Eine Schale Erdbeeren, bitte.
+- Ein Bund Radieschen, bitte.
+- Sind die Pfirsiche schon reif?
+
+Der Verkäufer fragt: „Darf es noch etwas sein?“ Du sagst: „Nein, danke, das ist alles.“ Mehr Wörter findest du im Text über den [Supermarkt](tag:01-20).
+
+Im Juni gibt es viel Obst und Gemüse aus Deutschland, zum Beispiel Erdbeeren, Kirschen, Erbsen und Spargel.
+
+## Ein Ding, zwei Namen
+Die Karotte heißt auch Möhre. In Österreich sagen viele Menschen Erdapfel statt Kartoffel und Marille statt Aprikose.
+
+> Die Birne ist Obst. Aber auch in der Lampe ist eine Birne.
+
+Warum heißt es Apfel, aber Äpfel? Das liest du im Text über den [Plural](tag:02-15).
+
+quiz: Ergänze: Ich möchte zwei Kilo ___, bitte.
+- [ ] Apfel
+- [x] Äpfel
+- [ ] Apfels
+! Zwei Kilo sind viele Äpfel. Du brauchst also den Plural: der Apfel, die Äpfel.
+=== ar
+titel: الفواكه والخضار بالألمانية مع أدوات التعريف
+seo: أسماء الفواكه والخضار بالألمانية مع der وdie وdas
+meta: تعلم أسماء الفواكه والخضار بالألمانية مع أداة التعريف والجمع، وقاعدة واحدة توفر عليك الحفظ، وجملًا قصيرة للشراء من السوق.
+alt: امرأة تحمل سلة تسوق في متجر بجانب صناديق التفاح والموز
+---
+قاعدة واحدة توفر عليك حفظًا كثيرًا: معظم أسماء الفواكه التي تنتهي بحرف {-e} مؤنثة، وجمعها بإضافة {-n}. مثال ذلك {die Banane, die Bananen}. فإذا حفظت كلمة واحدة عرفت نمط عشر كلمات.
+
+## الفواكه: das Obst
+
+| تتبع القاعدة | تختلف |
+| {die Banane, -n} موز | {der Apfel, ¨-} تفاح |
+| {die Birne, -n} إجاص (كمثرى) | {der Pfirsich, -e} دراق (خوخ) |
+| {die Orange, -n} برتقال | {der Granatapfel, ¨-} رمان |
+| {die Zitrone, -n} ليمون | {die Mango, -s} مانجو |
+| {die Kirsche, -n} كرز | {die Ananas} أناناس |
+| {die Erdbeere, -n} فراولة | {die Kiwi, -s} كيوي |
+
+وكل كلمة آخرها {-beere} تتبع القاعدة، مثل {die Himbeere} (توت العليق). وانتبه إلى فرق آخر: العربية تقول «أحب الكرز» بصيغة تدل على الجنس كله، أما الألمانية فتستعمل الجمع: {Ich esse gern Kirschen.}
+
+## الخضار: das Gemüse
+كثير من الخضار مؤنث أيضًا:
+
+- {die Tomate} طماطم، {die Gurke} خيار، {die Karotte} جزر، {die Aubergine} باذنجان
+- {die Kartoffel} بطاطا، {die Zwiebel} بصل، {die Paprika} فليفلة
+
+وبعضها مذكر: {der Salat} خس أو سلطة، و{der Kohl} ملفوف، و{der Spinat} سبانخ، و{der Knoblauch} ثوم. وتستعمل هذه الكلمات عادة بالمفرد.
+
+انتبه: {das Obst} و{das Gemüse} مفردان دائمًا في الاستعمال اليومي، فنقول {Das Obst ist frisch} ولا نقول {sind}.
+
+## في السوق
+تذكر الكمية ثم الاسم مباشرة، كما في قولك «كيلو تفاح»:
+
+- {Ein Kilo Äpfel, bitte.} كيلو تفاح من فضلك.
+- {Eine Schale Erdbeeren, bitte.} علبة فراولة من فضلك.
+- {Ein Bund Petersilie, bitte.} حزمة بقدونس من فضلك.
+- {Sind die Pfirsiche schon reif?} هل نضج الدراق؟
+
+وقد يسألك البائع: {Darf es noch etwas sein?} أي: هل تريد شيئًا آخر؟ فتجيب: {Nein, danke, das ist alles.} وتجد كلمات أخرى في [قائمة السوبرماركت](tag:01-20).
+
+في يونيو تجد من الإنتاج الألماني الفراولة والكرز والبازلاء والهليون والبطاطا الجديدة.
+
+## شيء واحد واسمان
+الجزر {die Karotte} يسمى أيضًا {die Möhre}. وفي النمسا يقول كثيرون {der Erdapfel} للبطاطا و{die Marille} للمشمش بدلًا من {die Aprikose}. وهذا مألوف لك، ففي العربية أيضًا تختلف أسماء الخضار من بلد إلى آخر.
+
+> {Die Birne} تعني الإجاصة وتعني أيضًا مصباح الإضاءة.
+
+وسبب التغير من {Apfel} إلى {Äpfel} مشروح في مقال [جمع الأسماء](tag:02-15).
+
+quiz: أكمل الجملة: {Ich möchte zwei Kilo ___, bitte.}
+- [ ] {Apfel}
+- [x] {Äpfel}
+- [ ] {Apfels}
+! نقول بالعربية «كيلوان من التفاح»، أما الألمانية فتطلب الجمع هنا: {der Apfel, die Äpfel}.

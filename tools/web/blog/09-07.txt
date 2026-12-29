@@ -1,0 +1,138 @@
+tag: 09-07
+stufe: B2
+slug_de: deutscher-mittelstand-hidden-champions
+links: work, b2, reading
+siehe: 01-22, 02-07, 09-04
+vokabeln:
+- der Mittelstand (singular) | owner-run small and medium-sized firms | الشركات الصغيرة والمتوسطة التي يديرها مالكوها
+- das Unternehmen, - | company | شركة
+- der Umsatz, ¨-e | turnover, revenue | حجم المبيعات
+- der Inhaber, - / die Inhaberin, -nen | owner | مالك / مالكة
+- das Familienunternehmen, - | family business | شركة عائلية
+- der Weltmarktführer, - | world market leader | شركة رائدة في السوق العالمية
+- die Nische, -n | niche | مجال متخصص ضيق
+- der Zulieferer, - | supplier | مورّد
+=== en
+titel: The Mittelstand: Germany's hidden champions
+seo: What is the German Mittelstand? Hidden champions
+meta: What Germans mean by Mittelstand, why size is not the main point, how many firms belong to it, and where the term hidden champions comes from.
+alt: Three people in white protective clothing work on a small satellite in a laboratory
+---
+Ask for ten German companies and most people name cars, sportswear and software. Hardly anyone names the firm that makes a valve, a sensor or a hinge that is used all over the world. That firm may well have 200 employees, a head office in a small town and an owner who knows many of them by name.
+
+## Mittelstand is not the middle class
+The word looks like "middle class", but in business {der Mittelstand} means companies. For people with a middle income, German says {die Mittelschicht}.
+
+There is no single official definition. For the {Institut für Mittelstandsforschung} (IfM) in Bonn, size is not decisive. What counts is that ownership and management are in the same hands: up to two people or their families hold at least half of the shares, and they also run the company. By this rule a family firm with 2,000 employees belongs to the Mittelstand, and a small branch of a large group does not.
+
+## KMU: the numbers
+Statistics need limits that can be counted. So you will meet a second term, {KMU}, short for {kleine und mittlere Unternehmen}. The IfM draws the line at fewer than 500 employees and at most 50 million euros in turnover. For 2024 it reports:
+
+| Share of KMU | 2024 |
+| of all companies | 99.2 percent |
+| of employees | about 54 percent |
+| of turnover | about 29 percent |
+
+About two thirds of all trainees learn in firms with fewer than 250 employees. If you are looking for an [Ausbildung](tag:01-22), names you have never heard of are worth a second look.
+
+## Hidden champions
+The management scholar Hermann Simon introduced this term in 1990. By his definition, a hidden champion is among the top three in its world market, has a turnover below five billion euros and is little known to the public. In 2022 he counted almost 4,000 worldwide, around 1,600 of them in Germany. Other counts use other rules and reach other totals.
+
+Why does nobody know them? Most do not sell to you. They supply other companies with machines, parts or measuring instruments.
+
+Not every small firm is a champion, of course. Finding staff and handing the company to the next generation are typical worries.
+
+## Words for reading and applying
+- {ein mittelständisches Unternehmen}: the adjective you will see in job adverts
+- {inhabergeführt}: run by the owner
+- {in dritter Generation}: in the third generation of the family
+
+> In an interview with such a firm, this question works well: {Was stellen Sie genau her, und wer sind Ihre Kunden?}
+
+More phrases are in [a job interview in German](tag:09-04).
+
+quiz: {Die Firma ist inhabergeführt.} What does it mean?
+- [ ] The firm belongs to the state.
+- [x] The person who owns the firm also runs it.
+- [ ] The firm is listed on the stock exchange.
+! {Der Inhaber} is the owner, {führen} means to lead or run. That is the core of the Mittelstand idea.
+=== de
+titel: Der Mittelstand: Deutschlands heimliche Weltmarktführer
+seo: Was ist der Mittelstand? Einfach erklärt mit Zahlen
+meta: Was bedeutet Mittelstand, was sind KMU und warum heißen manche Firmen Hidden Champions? Zahlen, Begriffe und Wörter für die Jobsuche.
+alt: Drei Personen in weißer Schutzkleidung arbeiten in einem Labor an einem kleinen Satelliten
+---
+Viele deutsche Automarken sind weltweit bekannt. Aber wer kennt die Firma, die ein Ventil oder einen Sensor für Maschinen in aller Welt herstellt? Solche Unternehmen sitzen oft in einer kleinen Stadt und gehören einer Familie. Man zählt sie zum Mittelstand.
+
+## Was gehört zum Mittelstand?
+Mit „Mittelstand“ meint man in der Wirtschaft Unternehmen. Menschen mit mittlerem Einkommen gehören dagegen zur Mittelschicht.
+
+Eine einheitliche offizielle Definition gibt es nicht. Für das Institut für Mittelstandsforschung (IfM) in Bonn ist nicht die Größe entscheidend, sondern die Führung: Bis zu zwei Personen oder ihre Familien besitzen mindestens die Hälfte des Unternehmens und leiten es auch. Eine Familienfirma mit 2.000 Beschäftigten kann also zum Mittelstand gehören, die kleine Tochterfirma eines Konzerns dagegen nicht.
+
+## KMU: die Zahlen
+Für Statistiken braucht man klare Grenzen. Deshalb spricht man auch von KMU, das heißt: kleine und mittlere Unternehmen. Beim IfM sind das Firmen mit weniger als 500 Beschäftigten und höchstens 50 Millionen Euro Jahresumsatz. Für 2024 nennt das Institut diese Werte:
+
+| Anteil der KMU | 2024 |
+| an allen Unternehmen | 99,2 Prozent |
+| an den Beschäftigten | rund 54 Prozent |
+| am Umsatz | rund 29 Prozent |
+
+Etwa zwei Drittel aller Auszubildenden lernen in Betrieben mit weniger als 250 Beschäftigten. Wenn du eine [Ausbildung](tag:01-22) suchst, lohnt sich also auch ein Blick auf unbekannte Firmen.
+
+## Hidden Champions
+Diesen Begriff hat der Wirtschaftswissenschaftler Hermann Simon 1990 eingeführt. Nach seiner Definition gehört ein Hidden Champion zu den drei wichtigsten Firmen auf seinem Weltmarkt, macht weniger als fünf Milliarden Euro Umsatz und ist in der Öffentlichkeit kaum bekannt. 2022 zählte Simon weltweit knapp 4.000 solche Unternehmen, rund 1.600 davon in Deutschland. Andere Zählungen kommen zu anderen Ergebnissen.
+
+Bekannt sind sie kaum, weil die meisten nicht an Privatpersonen verkaufen. Sie liefern Maschinen, Teile oder Messgeräte an andere Firmen.
+
+## Wörter für die Jobsuche
+- ein mittelständisches Unternehmen: So steht es oft in Stellenanzeigen.
+- inhabergeführt: Der Besitzer leitet die Firma selbst.
+- in dritter Generation: Schon die Großeltern haben die Firma geführt.
+
+> Eine gute Frage im [Vorstellungsgespräch](tag:09-04): Was stellen Sie genau her, und wer sind Ihre Kunden?
+
+quiz: „Die Firma ist inhabergeführt.“ Was bedeutet das?
+- [ ] Die Firma gehört dem Staat.
+- [x] Wer die Firma besitzt, leitet sie auch.
+- [ ] Die Aktien der Firma kann man an der Börse kaufen.
+! Der Inhaber ist der Besitzer, und „führen“ heißt hier „leiten“. Genau das ist typisch für den Mittelstand.
+=== ar
+titel: ما هو Mittelstand؟ أبطال الاقتصاد الألماني المجهولون
+seo: ما معنى Mittelstand؟ الشركات المتوسطة في ألمانيا
+meta: ماذا يقصد الألمان بكلمة Mittelstand، وما الفرق بينها وبين KMU، ومن أين جاء مصطلح Hidden Champions؟ أرقام حديثة وكلمات تفيدك في البحث عن عمل.
+alt: ثلاثة أشخاص بملابس واقية بيضاء يعملون على قمر صناعي صغير في مختبر
+---
+يعرف العالم سيارات ألمانيا، لكن قلة تعرف الشركة التي تصنع صمامًا أو حساسًا يدخل في آلات تعمل في قارات كثيرة. قد يكون مقر هذه الشركة في بلدة صغيرة، وقد تملكها أسرة واحدة منذ عقود. وعلى أمثالها تُطلق الألمانية اسم {der Mittelstand}.
+
+## ليست «الطبقة الوسطى»
+الترجمة الحرفية تخدعك. فالمقصود بـ{Mittelstand} في الاقتصاد شركات لا أشخاص، أما الطبقة الوسطى في المجتمع فاسمها {die Mittelschicht}.
+
+ولا يوجد تعريف رسمي واحد. يرى معهد أبحاث {Mittelstand} في بون ({IfM Bonn}) أن الحجم ليس هو الفيصل، بل اجتماع الملكية والإدارة: يملك شخصان على الأكثر، أو أسرتاهما، نصف الشركة على الأقل، ويشاركان في إدارتها. وعليه قد تنتمي إليه شركة عائلية فيها 2000 موظف، ولا ينتمي إليه فرع صغير تابع لمجموعة كبرى.
+
+## {KMU}: لغة الأرقام
+تحتاج الإحصاءات إلى حدود واضحة، ولهذا يُستعمل اختصار آخر هو {KMU}، أي {kleine und mittlere Unternehmen}: الشركات الصغيرة والمتوسطة. وهي عند المعهد ما يقل عدد العاملين فيها عن 500 ولا تتجاوز مبيعاتها السنوية 50 مليون يورو. وهذه أرقامه لعام 2024:
+
+| حصة الشركات الصغيرة والمتوسطة | 2024 |
+| من مجموع الشركات | 99.2 في المئة |
+| من العاملين | نحو 54 في المئة |
+| من المبيعات | نحو 29 في المئة |
+
+ويتعلم نحو ثلثي المتدربين في منشآت يقل عدد العاملين فيها عن 250. فإذا كنت تبحث عن [تدريب مهني Ausbildung](tag:01-22) فلا تهمل الأسماء التي لم تسمع بها.
+
+## الأبطال المجهولون
+أدخل هذا المصطلح، {Hidden Champions}، الباحث في الإدارة هيرمان زيمون عام 1990. والشركة من هذا النوع، بحسب تعريفه، واحدة من أهم ثلاث شركات في سوقها العالمية، ومبيعاتها أقل من خمسة مليارات يورو، ولا يكاد الجمهور يعرفها. وقد أحصى زيمون عام 2022 قرابة 4000 شركة في العالم، منها نحو 1600 في ألمانيا. وتصل إحصاءات أخرى إلى أعداد مختلفة لأنها تتبع معايير أخرى.
+
+وسبب خفائها بسيط: معظمها لا يبيع للأفراد، بل يورّد الآلات والقطع وأجهزة القياس إلى شركات أخرى.
+
+## كلمات تنفعك في إعلانات الوظائف
+- {ein mittelständisches Unternehmen}: شركة من هذا القطاع
+- {inhabergeführt}: يديرها مالكها
+- {in dritter Generation}: يديرها الجيل الثالث من الأسرة
+
+> سؤال جيد في [مقابلة العمل](tag:09-04): {Was stellen Sie genau her, und wer sind Ihre Kunden?} أي: ماذا تصنعون بالتحديد، ومن هم عملاؤكم؟
+
+quiz: {Die Firma ist inhabergeführt.} ماذا تعني الجملة؟
+- [ ] الشركة ملك للدولة.
+- [x] مالك الشركة هو من يديرها.
+- [ ] أسهم الشركة مطروحة في البورصة.
+! {der Inhaber} هو المالك، و{führen} تعني هنا يدير. وهذا جوهر فكرة {Mittelstand}.

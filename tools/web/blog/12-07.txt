@@ -1,0 +1,165 @@
+tag: 12-07
+stufe: A2
+slug_de: deutsch-lernen-mit-weihnachtsliedern
+links: listening, a2, grammar
+siehe: 02-22, 09-22, 11-27
+vokabeln:
+- das Lied, -er | song | أغنية
+- die Strophe, -n | verse | مقطع (من أغنية)
+- der Text, -e | text, here: lyrics | نص، كلمات الأغنية
+- mitsingen, singt mit, hat mitgesungen | to sing along | يغني مع الآخرين
+- summen, summt, hat gesummt | to hum | يدندن
+- still | silent, quiet | هادئ، ساكن
+- leise | quiet(ly), soft(ly) | بصوت خافت، بهدوء
+- der Schnee (nur Singular) | snow | ثلج
+=== en
+titel: Learn German with Christmas songs: four titles, four rules
+seo: Learn German with Christmas songs: grammar in titles
+meta: Stille Nacht, O Tannenbaum, Leise rieselt der Schnee: what four German Christmas song titles teach you, who wrote them and how to join in.
+alt: A man with headphones and closed eyes smiles on a tram, a river and old buildings are outside the window
+---
+From late November you hear the same songs in shops, at markets and on the radio. That makes them unusually good teachers. You do not even need the whole text, because the titles alone contain useful grammar.
+
+## Four titles and what they teach
+
+| Title | What to notice |
+| {Stille Nacht} | adjective without an article |
+| {Alle Jahre wieder} | time in the accusative |
+| {Leise rieselt der Schnee} | verb in second place |
+| {O Tannenbaum} | a compound noun |
+
+- {Die Nacht ist still}, but {stille Nacht}. Before a noun the adjective needs an ending, here the {-e} of {die}.
+- {Alle Jahre wieder} means "every year again". Time expressions without a preposition are usually in the accusative: {jeden Tag, letzten Winter}.
+- In {Leise rieselt der Schnee} the snow is the subject, yet it comes third. The adverb is first and the verb stays in [second position](tag:01-11). {Rieseln} describes very small things falling gently.
+- {Die Tanne} is the fir and {der Baum} the tree, so it is {der Tannenbaum}.
+
+## Who wrote them?
+{Stille Nacht} comes from Austria. The priest Joseph Mohr wrote the words in 1816, and Franz Xaver Gruber composed the melody in 1818. {O Tannenbaum} began as a sad love song. August Zarnack published it in 1819, and in 1824 the Leipzig teacher Ernst Anschütz turned it into a Christmas song.
+
+The words of {Alle Jahre wieder} are by Wilhelm Hey (1837), and the best-known melody is by Friedrich Silcher. Eduard Ebel published {Leise rieselt der Schnee} in 1895, but who wrote its melody is not certain.
+
+Some of these songs are religious, others are mostly about winter and trees. Choose what suits you. For language practice, a snow song is as good as any.
+
+## One song, one week
+Take one verse, not the whole song.
+
+1. Read the verse aloud slowly, without music.
+2. Mark long vowels. In a song you hear them clearly, as in {Schnee} and {Jahre}.
+3. Turn old or poetic lines into a normal sentence: {Der Schnee rieselt leise.}
+
+Older texts contain forms that nobody uses in daily life. Understand them, but do not put them in an email. A full method for any kind of song is in [learning German with songs](tag:02-22).
+
+> Sing the title in the shower and say the normal sentence afterwards. You will remember both word orders.
+
+## When everyone starts singing
+- {Singst du mit?} Will you sing along?
+- {Ich kenne den Text nicht.} I don't know the words.
+- {Ich summe einfach mit.} I'll just hum along.
+- {Kannst du mir den Text zeigen?} Can you show me the words?
+
+Nobody has to sing. Listening and smiling is a perfectly good part.
+
+quiz: Say it as a normal sentence that starts with the snow. Which one is right?
+- [x] {Der Schnee rieselt leise.}
+- [ ] {Der Schnee leise rieselt.}
+- [ ] {Rieselt der Schnee leise.}
+! In a statement the verb is in second place. {Der Schnee} is first, {rieselt} second and {leise} follows.
+=== de
+titel: Mit Weihnachtsliedern Deutsch lernen: vier Titel
+seo: Deutsch lernen mit Weihnachtsliedern: Tipps für A2
+meta: Stille Nacht, O Tannenbaum und zwei andere Lieder: Lerne Grammatik aus vier Titeln, und erfahre, wer die Lieder geschrieben hat.
+alt: Ein Mann mit Kopfhörern sitzt in der Straßenbahn, hat die Augen geschlossen und lächelt
+---
+Im Dezember hörst du in Geschäften und auf Märkten oft die gleichen Lieder. Das ist gut für dein Deutsch, denn du hörst die Wörter immer wieder. Schon die Titel zeigen dir wichtige Regeln.
+
+## Vier Titel, vier Regeln
+
+| Titel | Regel |
+| Stille Nacht | Adjektiv ohne Artikel: die Nacht, stille Nacht |
+| Alle Jahre wieder | Zeit im Akkusativ, wie „jeden Tag“ |
+| Leise rieselt der Schnee | Das Verb steht auf Platz zwei. |
+| O Tannenbaum | die Tanne + der Baum = der Tannenbaum |
+
+„Rieseln“ bedeutet: Etwas Kleines fällt langsam und leise. Mehr über das Verb auf Platz zwei liest du im Text zur [Wortstellung](tag:01-11).
+
+## Wer hat die Lieder geschrieben?
+„Stille Nacht“ kommt aus Österreich. Joseph Mohr schrieb 1816 den Text. Franz Xaver Gruber machte 1818 die Melodie dazu.
+
+„O Tannenbaum“ war zuerst ein trauriges Liebeslied. Ernst Anschütz aus Leipzig machte 1824 ein Weihnachtslied daraus.
+
+Der Text von „Alle Jahre wieder“ ist von Wilhelm Hey (1837). „Leise rieselt der Schnee“ ist von Eduard Ebel (1895). Wer die Melodie gemacht hat, weiß man nicht genau.
+
+Einige Lieder sind religiös. In anderen geht es mehr um den Winter. Nimm ein Lied, das dir gefällt.
+
+## Eine Strophe in einer Woche
+1. Lies die Strophe langsam und laut, ohne Musik.
+2. Such die langen Vokale, zum Beispiel in „Schnee“ und „Jahre“.
+3. Mach aus einer Zeile einen normalen Satz: Der Schnee rieselt leise.
+
+> In alten Liedern gibt es Formen, die man heute nicht mehr sagt. Du musst sie nur verstehen.
+
+Eine Methode für alle Lieder findest du im Text [Deutsch lernen mit Musik](tag:02-22).
+
+## Wenn alle singen
+- Singst du mit?
+- Ich kenne den Text nicht.
+- Ich summe einfach mit.
+- Kannst du mir den Text zeigen?
+
+Du möchtest nicht singen? Zuhören ist auch schön.
+
+quiz: Wie heißt der normale Satz? Er beginnt mit „der Schnee“.
+- [x] Der Schnee rieselt leise.
+- [ ] Der Schnee leise rieselt.
+- [ ] Rieselt der Schnee leise.
+! Im Aussagesatz steht das Verb auf Platz zwei: Der Schnee (1) rieselt (2) leise.
+=== ar
+titel: تعلّم الألمانية بأغاني الشتاء وعيد الميلاد
+seo: تعلّم الألمانية بأغاني عيد الميلاد: أربع قواعد
+meta: ماذا تعلّمك عناوين مثل Stille Nacht وO Tannenbaum من قواعد الألمانية؟ ومن كتب هذه الأغاني، وماذا تقول إذا بدأ الجميع بالغناء حولك؟
+alt: رجل يضع سماعات ويغمض عينيه مبتسمًا في الترام، وخلف النافذة نهر ومبانٍ قديمة
+---
+في ديسمبر تتكرر الأغاني نفسها في المتاجر والأسواق، حتى يحفظ المرء ألحانها من غير أن يقصد. استفد من هذا التكرار، سواء كنت تحتفل بالعيد أم لا. ولا تحتاج إلى النص كله، ففي العناوين وحدها قواعد تستعملها كل يوم.
+
+## أربعة عناوين وأربع قواعد
+
+| العنوان | القاعدة |
+| {Stille Nacht} | صفة قبل اسم بلا أداة |
+| {Alle Jahre wieder} | الزمن في {Akkusativ} |
+| {Leise rieselt der Schnee} | الفعل في الموقع الثاني |
+| {O Tannenbaum} | اسم مركّب |
+
+- {Stille Nacht} معناها «ليلة ساكنة». نقول {Die Nacht ist still} بلا نهاية، لكن الصفة قبل الاسم تأخذ {-e} هنا لأن {die Nacht} مؤنثة، وهي مؤنثة في العربية أيضًا.
+- {Alle Jahre wieder} أي «كل عام من جديد». وكلمات الزمن من دون حرف جر تأتي عادة في {Akkusativ}، مثل {jeden Tag}. وهذا يشبه ظرف الزمان المنصوب عندنا: «كلَّ يومٍ».
+- {Leise rieselt der Schnee} أي «يتساقط الثلج بهدوء». بدأت الجملة بالظرف، فجاء الفعل ثانيًا والفاعل بعده. راجع قاعدة [الفعل في الموقع الثاني](tag:01-11).
+- {Der Tannenbaum} مركّب من {die Tanne}، أي شجرة التنّوب، و{der Baum}، أي الشجرة. والأداة من الجزء الأخير.
+
+## من كتبها؟
+{Stille Nacht} أغنية نمساوية. كتب كلماتها القس يوزف مور عام 1816، ولحّنها فرانتس كسافر غروبر عام 1818. أما {O Tannenbaum} فكانت في الأصل أغنية حب حزينة نشرها أوغست تسارناك عام 1819، ثم حوّلها المعلم إرنست أنشوتس من لايبزيغ إلى أغنية للعيد عام 1824.
+
+وكلمات {Alle Jahre wieder} لفيلهلم هاي (1837)، وأشهر ألحانها لفريدريش زيلشر. ونشر إدوارد إيبل {Leise rieselt der Schnee} عام 1895، ولا يُعرف ملحنها على وجه اليقين.
+
+بعض هذه الأغاني ديني، وبعضها عن الشتاء والشجر، فاختر ما يناسبك.
+
+## مقطع واحد في أسبوع
+1. اقرأ المقطع بصوت مسموع وببطء، من غير موسيقى.
+2. ابحث عن الحركات الطويلة، كما في {Schnee} و{Jahre}، فالغناء يبرزها.
+3. حوّل السطر الشعري إلى جملة عادية: {Der Schnee rieselt leise.}
+
+> في الأغاني القديمة صيغ لا يستعملها أحد اليوم. يكفي أن تفهمها، ولا تكتبها في رسائلك.
+
+وتجد طريقة كاملة لأي أغنية في مقال [تعلّم الألمانية بالأغاني](tag:02-22).
+
+## إذا بدأ الجميع بالغناء
+- {Singst du mit?} هل تغني معنا؟
+- {Ich kenne den Text nicht.} لا أعرف الكلمات.
+- {Ich summe einfach mit.} سأدندن معكم فقط.
+- {Kannst du mir den Text zeigen?} هل يمكنك أن تريني الكلمات؟
+
+ولا أحد ملزم بالغناء، فالاستماع مشاركة أيضًا.
+
+quiz: ما الجملة العادية الصحيحة التي تبدأ بكلمة {der Schnee}؟
+- [x] {Der Schnee rieselt leise.}
+- [ ] {Der Schnee leise rieselt.}
+- [ ] {Rieselt der Schnee leise.}
+! في الجملة الخبرية يأتي الفعل ثانيًا: {Der Schnee} أولًا، ثم {rieselt}، ثم {leise}.

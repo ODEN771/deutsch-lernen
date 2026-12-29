@@ -1,0 +1,132 @@
+tag: 08-07
+stufe: B1
+slug_de: carl-benz-bertha-benz-erste-fernfahrt
+links: reading, b1, vocabulary
+siehe: 02-07, 07-11, 04-14
+vokabeln:
+- das Patent, -e | patent | براءة اختراع
+- die Fernfahrt, -en | long-distance drive | رحلة طويلة بالسيارة
+- der Treibstoff, -e | fuel | وقود
+- tanken, tankt, hat getankt | to fill up with fuel | يملأ الوقود
+- die Panne, -n | breakdown | عطل في الطريق
+- bremsen, bremst, hat gebremst | to brake | يفرمل
+- schieben, schiebt, hat geschoben | to push | يدفع
+- heimlich | secretly | سرًّا
+=== en
+titel: Carl Benz, Bertha Benz and the first long drive
+seo: Carl Benz and Bertha Benz: the first long car drive
+meta: A patent in January 1886, a secret journey in August 1888 and fuel from a pharmacy: how the car took to the road, with German driving words.
+alt: A young woman at the wheel of a learner car, her driving instructor points the way
+---
+One August morning in 1888, Bertha Benz left Mannheim in a car with three wheels. Her sons Eugen and Richard came along. Her husband Carl did not know about the trip, although the car was his invention.
+
+## A patent from Mannheim
+On 29 January 1886, Carl Benz had applied for a patent on a {Fahrzeug mit Gasmotorenbetrieb}, a vehicle with a gas engine. The patent has the number 37435 and is often called the birth certificate of the car. In the summer of the same year, newspapers reported a first public drive.
+
+Bertha Benz had supported the work from the beginning. Before their wedding she had her dowry paid out early to help his business.
+
+## About a hundred kilometres
+Her destination was Pforzheim, the town where she was born. There were no petrol stations, no road signs for cars and hardly any smooth roads. Sources give different figures for the exact date and route, but they agree on the main points: August 1888, roughly 100 kilometres, and more than twelve hours on the road.
+
+The car needed ligroin, a cleaning liquid that was sold in pharmacies. So Bertha Benz bought fuel at the pharmacy in Wiesloch, which now likes to call itself the first filling station in the world.
+
+Many details of the journey are told again and again. She is said to have cleaned a blocked fuel pipe with her hatpin. On steep hills the car had to be pushed. A few days later the three drove back to Mannheim, and the trip showed that a car was good for more than a ride around the block.
+
+The names Benz and Daimler, by the way, came together only in 1926, when two rival firms merged.
+
+## "Is said to have": the verb sollen
+German marks a story that you cannot prove with {sollen}: {Sie soll die Leitung mit einer Hutnadel gereinigt haben.} You report what others say and do not promise that it is true. You will meet this in many newspaper texts.
+
+## Words from then for today's driving lesson
+
+| German | Example |
+| {tanken} | {Wir müssen noch tanken.} |
+| {bremsen} | {Brems bitte, die Ampel ist rot!} |
+| {die Panne} | {Wir hatten eine Panne auf der Autobahn.} |
+| {schieben} | {Wir mussten das Auto schieben.} |
+
+> {Fahren} takes {sein} when you move from place to place: {Sie ist nach Pforzheim gefahren.} With an object it takes {haben}: {Sie hat den Wagen selbst gefahren.}
+
+If you want to drive yourself, read [getting a driving licence in Germany](tag:04-14). More everyday objects with a German history are in [eight German inventions](tag:02-07).
+
+quiz: Your car stops on the road and will not start again. What do you say on the phone?
+- [ ] {Ich habe eine Hutnadel.}
+- [x] {Ich habe eine Panne.}
+- [ ] {Ich habe ein Patent.}
+! {Die Panne} is a breakdown. {Die Hutnadel} is a hatpin, and {das Patent} protects an invention.
+=== de
+titel: Carl und Bertha Benz: die erste lange Autofahrt
+seo: Bertha Benz und die erste Fernfahrt mit dem Auto
+meta: 1886 das Patent, 1888 die Fahrt nach Pforzheim: die Geschichte von Carl und Bertha Benz, dazu nützliche Wörter rund ums Autofahren.
+alt: Eine junge Frau sitzt am Steuer eines Fahrschulautos, der Fahrlehrer zeigt ihr den Weg
+---
+An einem Morgen im August 1888 fuhr Bertha Benz in Mannheim los. Ihr Wagen hatte nur drei Räder. Ihre Söhne Eugen und Richard fuhren mit. Ihr Mann Carl wusste nichts davon.
+
+## Ein Patent aus Mannheim
+Am 29. Januar 1886 meldete Carl Benz ein „Fahrzeug mit Gasmotorenbetrieb“ zum Patent an. Das Patent mit der Nummer 37435 nennt man oft die Geburtsurkunde des Autos. Bertha Benz hatte seine Firma schon vor der Hochzeit mit dem Geld aus ihrer Mitgift unterstützt.
+
+## Rund hundert Kilometer
+Das Ziel war Pforzheim, die Geburtsstadt von Bertha Benz. Es gab keine Tankstellen und kaum gute Straßen. Zum genauen Tag und zur genauen Strecke gibt es verschiedene Angaben. Sicher ist: Die Fahrt war im August 1888, sie war ungefähr 100 Kilometer lang und dauerte mehr als zwölf Stunden.
+
+Das Auto brauchte Ligroin. Das war ein Reinigungsmittel aus der Apotheke. Deshalb kaufte Bertha Benz ihren Treibstoff in der Apotheke in Wiesloch. Eine verstopfte Leitung soll sie mit ihrer Hutnadel gereinigt haben. An steilen Bergen musste man den Wagen schieben.
+
+Ein paar Tage später fuhren die drei zurück. Die Reise zeigte: Mit dem Auto kommt man auch in eine andere Stadt.
+
+## „Sie soll … haben“
+Mit „sollen“ kannst du sagen, was andere erzählen: Sie soll die Leitung mit einer Hutnadel gereinigt haben. Das heißt: Man erzählt es so, aber ich weiß nicht sicher, ob es stimmt.
+
+## Wörter für die Fahrstunde
+
+| Wort | Beispiel |
+| tanken | Wir müssen noch tanken. |
+| bremsen | Brems bitte, die Ampel ist rot! |
+| die Panne | Wir hatten eine Panne auf der Autobahn. |
+| schieben | Wir mussten das Auto schieben. |
+
+> Achtung beim Perfekt: Sie ist nach Pforzheim gefahren. Aber: Sie hat den Wagen selbst gefahren.
+
+Du möchtest selbst fahren? Dann lies den Text über den [Führerschein](tag:04-14). Andere Ideen aus Deutschland findest du bei den [acht Erfindungen](tag:02-07).
+
+quiz: Dein Auto bleibt stehen und fährt nicht mehr. Was sagst du am Telefon?
+- [ ] Ich habe eine Hutnadel.
+- [x] Ich habe eine Panne.
+- [ ] Ich habe ein Patent.
+! Eine Panne ist ein Defekt unterwegs. Mit einer Hutnadel macht man einen Hut fest, und ein Patent schützt eine Erfindung.
+=== ar
+titel: كارل بنز وبيرتا بنز وأول رحلة طويلة بالسيارة
+seo: بيرتا بنز وأول رحلة طويلة بالسيارة عام 1888
+meta: براءة اختراع في يناير 1886، ورحلة سرية في أغسطس 1888، ووقود من الصيدلية: قصة أول رحلة طويلة بالسيارة مع كلمات ألمانية عن القيادة.
+alt: شابة تقود سيارة تعليم القيادة والمدرب بجانبها يشير إلى الطريق
+---
+في صباح أحد أيام أغسطس 1888 انطلقت بيرتا بنز من مدينة مانهايم بسيارة ذات ثلاث عجلات، ومعها ابناها أويغن وريتشارد. أما زوجها كارل، مخترع السيارة، فلم يكن يعلم شيئًا.
+
+## براءة اختراع من مانهايم
+في 29 يناير 1886 تقدّم كارل بنز بطلب براءة اختراع لمركبة تعمل بمحرك غاز: {Fahrzeug mit Gasmotorenbetrieb}. وتُسمى هذه البراءة، ورقمها 37435، «شهادة ميلاد السيارة». وكانت بيرتا قد دعمت عمله منذ البداية، إذ طلبت قبل الزواج صرف مهرها، أي المال الذي تقدمه أسرة العروس بحسب عادة ذلك الزمن، لتساعد شركته.
+
+## نحو مئة كيلومتر
+كانت الوجهة {Pforzheim}، المدينة التي وُلدت فيها. لم تكن هناك محطات وقود، ولا طرق ممهدة إلا القليل. تختلف المصادر في اليوم المحدد وفي طول الطريق، لكنها تتفق على الأهم: أغسطس 1888، ونحو مئة كيلومتر، وأكثر من اثنتي عشرة ساعة على الطريق.
+
+كان المحرك يعمل بسائل تنظيف اسمه {Ligroin} يُباع في الصيدليات. فاشترت بيرتا الوقود من صيدلية في بلدة {Wiesloch}، ولذلك توصف هذه الصيدلية بأنها أول محطة وقود في العالم. ويُروى أنها نظفت أنبوب الوقود المسدود بدبوس قبعتها. وفي المرتفعات كان لا بد من دفع السيارة باليد.
+
+وبعد أيام عاد الثلاثة إلى مانهايم، وقد ثبت أن السيارة تصلح للسفر بين المدن.
+
+## كيف تقول «يُروى أن» بالألمانية؟
+تستعمل الألمانية لذلك الفعل {sollen}: {Sie soll die Leitung mit einer Hutnadel gereinigt haben.} أي «يُقال إنها نظفت الأنبوب بدبوس قبعة». أنت تنقل ما يقوله الآخرون ولا تؤكد صحته. وستجد هذا الأسلوب كثيرًا في الصحف.
+
+## كلمات تنفعك في درس القيادة
+
+| الكلمة | مثال |
+| {tanken} يملأ الوقود | {Wir müssen noch tanken.} |
+| {bremsen} يفرمل | {Brems bitte, die Ampel ist rot!} |
+| {die Panne} العطل | {Wir hatten eine Panne auf der Autobahn.} |
+| {schieben} يدفع | {Wir mussten das Auto schieben.} |
+
+> فعل {fahren} يأخذ {sein} عند الانتقال من مكان إلى آخر: {Sie ist nach Pforzheim gefahren.} ويأخذ {haben} مع مفعول به: {Sie hat den Wagen selbst gefahren.}
+
+هل تريد أن تقود بنفسك؟ اقرأ عن [رخصة القيادة في ألمانيا](tag:04-14). ولقصص أخرى من هذا النوع اقرأ [ثمانية اختراعات ألمانية](tag:02-07).
+
+quiz: توقفت سيارتك في الطريق ولم تعد تعمل. ماذا تقول في الهاتف؟
+- [ ] {Ich habe eine Hutnadel.}
+- [x] {Ich habe eine Panne.}
+- [ ] {Ich habe ein Patent.}
+! {Die Panne} هي العطل في الطريق. أما {die Hutnadel} فدبوس القبعة، و{das Patent} براءة الاختراع.

@@ -1,0 +1,148 @@
+tag: 08-09
+stufe: A2
+slug_de: laendernamen-mit-artikel
+links: grammar, a2, exercises
+siehe: 05-10, 03-10, 08-01
+vokabeln:
+- das Land, ¨-er | country | بلد
+- die Schweiz | Switzerland | سويسرا
+- die Türkei | Turkey | تركيا
+- die Niederlande (Plural) | the Netherlands | هولندا
+- der Libanon | Lebanon | لبنان
+- die Heimat (meist Singular) | home, homeland | الوطن
+- die Grenze, -n | border | حدود
+=== en
+titel: Die Türkei, der Iran: German countries with articles
+seo: German countries with articles: die, der, plural
+meta: Why is it nach Syrien but in die Türkei? The short list of German country names with an article, plus the right forms for Wohin, Wo and Woher.
+alt: A woman pushes a bicycle over a bridge under the flags of Germany, Switzerland and France, a tram beside her
+---
+{Ich fahre nach Frankreich, und morgen fahre ich in die Schweiz.} Two countries, one bicycle, two different prepositions. The reason is small: {Frankreich} is used without an article, {die Schweiz} always has one.
+
+## Most countries: no article
+The great majority of country names are neuter and stand alone: {Deutschland, Ägypten, Syrien, Marokko, Polen, Indien}. An article appears only when you add a description: {das schöne Marokko}.
+
+## The ones with an article
+**Feminine:** {die Schweiz, die Türkei, die Ukraine, die Slowakei, die Mongolei}. These always keep their article.
+
+**Plural:** {die USA, die Niederlande, die Philippinen, die Vereinigten Arabischen Emirate}. These always keep it too.
+
+**Masculine:** {der Irak, der Iran, der Jemen, der Libanon, der Sudan}. Here usage varies.
+
+Some official names contain an ordinary noun, and that noun brings its article: {die Bundesrepublik Deutschland, das Vereinigte Königreich, die Tschechische Republik}. The short form {Tschechien} has none.
+
+## Iran or der Iran?
+In everyday language the article is very common: {Sie kommt aus dem Iran.} You will also read and hear {aus Iran}, for example in some news media, and the country list of the German Foreign Office uses these masculine names without an article. Both are correct. Use the version with the article if you like, but do not mix the two systems:
+
+- {in den Irak} or {nach Irak}
+- not: {nach dem Irak}
+
+If you talk to somebody from one of these countries, listen to the form that person uses.
+
+## Wohin, wo, woher
+
+| | {Wohin?} | {Wo?} | {Woher?} |
+| no article | {nach Syrien} | {in Syrien} | {aus Syrien} |
+| feminine | {in die Türkei} | {in der Türkei} | {aus der Türkei} |
+| masculine | {in den Libanon} | {im Libanon} | {aus dem Libanon} |
+| plural | {in die USA} | {in den USA} | {aus den USA} |
+
+The rule behind the table is the normal one: {in} takes the accusative for a direction and the dative for a place, as in all [two-way prepositions](tag:03-10). {Aus} always takes the dative, like the other [dative prepositions](tag:05-10).
+
+> Learn the article with your own answer. {Ich komme aus der Ukraine} or {Ich komme aus Ägypten} is a sentence you will say hundreds of times.
+
+A quick test for every country: do I say {die}, {der} or nothing? If nothing, use {nach}. If there is an article, use {in}. That one step prevents a very common mistake, {nach die Schweiz}.
+
+Then write three sentences: where you come from, where you live and where you would like to go.
+
+quiz: Complete the sentence: {Meine Tante fliegt morgen ___ Türkei.}
+- [ ] {nach}
+- [ ] {in der}
+- [x] {in die}
+! {Die Türkei} has an article, so {nach} is not possible. The question is {Wohin?}, so you need the accusative: {in die Türkei}.
+=== de
+titel: Ländernamen mit Artikel: die Schweiz, der Iran, die USA
+seo: Länder mit Artikel: in die Türkei, nach Syrien
+meta: Warum sagt man „nach Syrien“, aber „in die Türkei“? Hier findest du wichtige Länder mit Artikel und eine Tabelle für wohin, wo und woher.
+alt: Eine Frau schiebt ihr Fahrrad über eine Brücke, über ihr die Fahnen von Deutschland, der Schweiz und Frankreich
+---
+Ich fahre nach Frankreich. Morgen fahre ich in die Schweiz. Warum einmal „nach“ und einmal „in die“? „Frankreich“ steht ohne Artikel. „Die Schweiz“ hat immer einen Artikel.
+
+## Die meisten Länder: kein Artikel
+Deutschland, Ägypten, Syrien, Marokko, Polen, Indien: Diese Namen stehen allein. Nur mit einem Adjektiv brauchst du „das“: das schöne Marokko.
+
+## Länder mit Artikel
+- **feminin:** die Schweiz, die Türkei, die Ukraine, die Slowakei, die Mongolei
+- **Plural:** die USA, die Niederlande, die Philippinen, die Vereinigten Arabischen Emirate
+- **maskulin:** der Irak, der Iran, der Jemen, der Libanon, der Sudan
+
+Bei den femininen Namen und bei den Pluralnamen steht der Artikel immer. Bei den maskulinen Namen gibt es zwei Möglichkeiten.
+
+## Iran oder der Iran?
+Im Alltag hört man oft den Artikel: Sie kommt aus dem Iran. Aber auch „aus Iran“ ist richtig. Diese Form findest du zum Beispiel in manchen Nachrichten und in der Länderliste des Auswärtigen Amts. Mische die Formen nicht:
+
+- richtig: in den Irak oder nach Irak
+- falsch: nach dem Irak
+
+## Wohin, wo, woher?
+
+| | Wohin? | Wo? | Woher? |
+| ohne Artikel | nach Syrien | in Syrien | aus Syrien |
+| feminin | in die Türkei | in der Türkei | aus der Türkei |
+| maskulin | in den Libanon | im Libanon | aus dem Libanon |
+| Plural | in die USA | in den USA | aus den USA |
+
+Bei „wohin“ steht „in“ mit Akkusativ, bei „wo“ mit Dativ. Das kennst du von den [Wechselpräpositionen](tag:03-10). „Aus“ steht immer mit [Dativ](tag:05-10).
+
+> Lerne zuerst den Satz über dich: Ich komme aus der Ukraine. Ich komme aus Ägypten.
+
+Schreib dann drei Sätze: Woher kommst du? Wo wohnst du? Wohin möchtest du reisen?
+
+quiz: Ergänze: Meine Tante fliegt morgen ___ Türkei.
+- [ ] nach
+- [ ] in der
+- [x] in die
+! „Die Türkei“ hat einen Artikel, deshalb passt „nach“ nicht. Die Frage ist „wohin?“, also Akkusativ: in die Türkei.
+=== ar
+titel: أسماء البلدان مع أداة التعريف: die Türkei وder Iran
+seo: البلدان مع أداة التعريف بالألمانية: in die أم nach؟
+meta: لماذا نقول nach Syrien لكن in die Türkei؟ قائمة قصيرة بالبلدان التي تأخذ أداة تعريف في الألمانية، وجدول واضح لأسئلة إلى أين وأين ومن أين.
+alt: امرأة تدفع دراجتها على جسر تحت أعلام ألمانيا وسويسرا وفرنسا وبجانبها ترام
+---
+نقول في العربية «العراق» و«السودان» و«المغرب» بأل، ونقول «سوريا» و«لبنان» و«تركيا» من دونها. ولا أحد يسأل لماذا، فقد حفظناها هكذا. وفي الألمانية أيضًا بلدان بأداة وبلدان بلا أداة، لكن القائمتين لا تتطابقان: {Marokko} بلا أداة، و{der Libanon} و{die Türkei} بأداة.
+
+## معظم البلدان بلا أداة
+{Deutschland, Ägypten, Syrien, Marokko, Jordanien, Tunesien}: أسماء محايدة تقف وحدها. ولا تظهر الأداة إلا مع وصف: {das schöne Marokko} المغرب الجميل.
+
+## بلدان تأخذ أداة
+- **المؤنث:** {die Schweiz} سويسرا، {die Türkei} تركيا، {die Ukraine} أوكرانيا، {die Slowakei} سلوفاكيا، {die Mongolei} منغوليا.
+- **الجمع:** {die USA} الولايات المتحدة، {die Niederlande} هولندا، {die Philippinen} الفلبين، {die Vereinigten Arabischen Emirate} الإمارات العربية المتحدة.
+- **المذكر:** {der Irak} العراق، {der Iran} إيران، {der Jemen} اليمن، {der Libanon} لبنان، {der Sudan} السودان.
+
+الأداة لازمة مع المؤنث والجمع. أما مع المذكر ففي الأمر سعة.
+
+## {Irak} أم {der Irak}؟
+الأداة شائعة جدًا في الكلام اليومي: {Ich komme aus dem Irak.} وستقرأ أيضًا {aus Irak} في بعض وسائل الإعلام، وقائمة البلدان لدى وزارة الخارجية الألمانية تذكر هذه الأسماء المذكرة بلا أداة. الصيغتان صحيحتان، فاختر واحدة ولا تخلط بينهما:
+
+- صحيح: {in den Irak} أو {nach Irak}
+- خطأ: {nach dem Irak}
+
+## إلى أين؟ أين؟ من أين؟
+
+| | {Wohin?} | {Wo?} | {Woher?} |
+| بلا أداة | {nach Syrien} | {in Syrien} | {aus Syrien} |
+| مؤنث | {in die Türkei} | {in der Türkei} | {aus der Türkei} |
+| مذكر | {in den Libanon} | {im Libanon} | {aus dem Libanon} |
+| جمع | {in die USA} | {in den USA} | {aus den USA} |
+
+القاعدة هي المعروفة: {in} مع {Akkusativ} للاتجاه ومع {Dativ} للمكان، كما في [حروف الجر ذات الحالتين](tag:03-10). أما {aus} فتأخذ {Dativ} دائمًا، مثل [بقية حروف الجر مع Dativ](tag:05-10).
+
+> احفظ أولًا الجملة التي ستقولها مئات المرات: من أين أنت؟ {Ich komme aus dem Sudan. Ich komme aus Jordanien.}
+
+واختبر نفسك مع كل بلد: هل له أداة؟ إن لم تكن له أداة فقل {nach}، وإن كانت له أداة فقل {in} مع الأداة. ثم اكتب ثلاث جمل: من أين أنت، وأين تسكن، وإلى أين تود أن تسافر.
+
+quiz: أكمل الجملة: {Meine Tante fliegt morgen ___ Türkei.}
+- [ ] {nach}
+- [ ] {in der}
+- [x] {in die}
+! {Die Türkei} لها أداة، فلا تصلح {nach}. والسؤال هو «إلى أين؟»، فنحتاج إلى {Akkusativ}: {in die Türkei}.

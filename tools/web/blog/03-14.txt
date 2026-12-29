@@ -1,0 +1,140 @@
+tag: 03-14
+stufe: B1
+slug_de: albert-einstein-geboren-in-ulm
+links: reading, b1, listening
+siehe: 02-07, 01-08, 03-21
+vokabeln:
+- geboren werden, wird geboren, wurde geboren | to be born | يولد
+- der Physiker, - | physicist | عالم فيزياء
+- das Licht (usually singular) | light | ضوء
+- die Entdeckung, -en | discovery | اكتشاف
+- der Nobelpreis, -e | Nobel Prize | جائزة نوبل
+- das Patentamt, ¨-er | patent office | مكتب براءات الاختراع
+- erhalten, erhält, hat erhalten | to receive | يحصل على، ينال
+=== en
+titel: Albert Einstein: born in Ulm on Pi Day
+seo: Albert Einstein and Ulm: born on 14 March 1879
+meta: Albert Einstein was born in Ulm on 14 March 1879 and left as a baby. His life in key dates, what the Nobel Prize was for, and how to say years in German.
+alt: A scientist explains an experiment to two students
+---
+Write 14 March the American way and you get 3/14, the first digits of the number pi. That is why maths fans celebrate Pi Day, and why they like the birthday of Albert Einstein: he was born on 14 March 1879. In Germany the joke needs explaining, because there the date is written 14.3.
+
+## Fifteen months in Ulm
+Einstein was born in {Ulm}, a city on the Danube, into a Jewish family. The house stood in {Bahnhofstraße}. He never got to know the city as a child: after about 15 months the family moved to Munich.
+
+The house was destroyed in an air raid in December 1944. Ulm still remembers him, with a fountain, a memorial near the station and, since 2024, a museum about the family called {Die Einsteins}.
+
+## Stations of a life
+
+| Year | What happened |
+| 1902 | begins work at the patent office in Bern |
+| 1905 | publishes several papers that change physics |
+| 1914 | moves to Berlin |
+| 1922 | receives the Nobel Prize for 1921 |
+| 1933 | does not return to Germany after the Nazis take power |
+| 1955 | dies in Princeton, USA |
+
+In 1905 he was not a professor. He checked patents during the day, and among the papers he wrote that year was the special theory of relativity.
+
+## The prize was not for relativity
+Einstein received the Nobel Prize in Physics above all for explaining the photoelectric effect. When light hits a metal, it can knock out electrons. Einstein described light as small packets of energy, and that explained what other physicists had measured.
+
+The years confuse many people. The committee did not award the 1921 prize on time, so he received it a year later, in 1922.
+
+## Say it in German
+A biography in German uses the simple past: {Albert Einstein wurde am 14. März 1879 in Ulm geboren.} For people who are still alive, {ist geboren} is common too: {Ich bin 1998 in Kairo geboren.}
+
+Years before 2000 are read in hundreds: 1879 is {achtzehnhundertneunundsiebzig}. There is no {und} after {hundert}, and no {in} in front of the year. You say {1905 arbeitete er in Bern} or {im Jahr 1905}, but not {in 1905}.
+
+> Many clever sentences online carry Einstein's name without any source. Before you share one, check where and when he is supposed to have said it.
+
+More numbers are waiting in [numbers and prices](tag:01-08), and more ideas from German-speaking workshops in [eight inventions](tag:02-07).
+
+quiz: Which sentence is correct German?
+- [ ] {Einstein wurde in 1879 in Ulm geboren.}
+- [x] {Einstein wurde 1879 in Ulm geboren.}
+- [ ] {Einstein war 1879 in Ulm gebären.}
+! A year stands alone or after {im Jahr}, never after {in}. The participle of {gebären} is {geboren}, and it is used with {wurde} here.
+=== de
+titel: Albert Einstein: geboren am 14. März in Ulm
+seo: Albert Einstein aus Ulm: Leben und Nobelpreis
+meta: Albert Einstein wurde am 14. März 1879 in Ulm geboren. Lies über die wichtigsten Stationen seines Lebens und lerne, wie man Jahreszahlen sagt.
+alt: Ein Wissenschaftler erklärt zwei Studierenden ein Experiment
+---
+Am 14. März feiern viele Mathematikfans den Pi-Tag. In den USA schreibt man das Datum nämlich 3/14, und die Zahl Pi beginnt mit 3,14. Am selben Tag hat Albert Einstein Geburtstag: Er wurde am 14. März 1879 in Ulm geboren.
+
+## Nur 15 Monate in Ulm
+Ulm liegt an der Donau. Einsteins Familie war jüdisch und wohnte in der Bahnhofstraße. Nach etwa 15 Monaten zog sie nach München. Das Geburtshaus gibt es nicht mehr, denn es wurde im Dezember 1944 bei einem Luftangriff zerstört. Heute erinnern ein Brunnen, ein Denkmal und seit 2024 das Museum „Die Einsteins“ an ihn und seine Familie.
+
+## Stationen seines Lebens
+
+| Jahr | Ereignis |
+| 1902 | Er beginnt am Patentamt in Bern. |
+| 1905 | Er veröffentlicht mehrere wichtige Arbeiten. |
+| 1914 | Er zieht nach Berlin. |
+| 1922 | Er erhält den Nobelpreis für das Jahr 1921. |
+| 1933 | Die Nazis kommen an die Macht. Er kehrt nicht nach Deutschland zurück. |
+| 1955 | Er stirbt in Princeton in den USA. |
+
+## Wofür bekam er den Nobelpreis?
+Viele denken an die Relativitätstheorie. Einstein bekam den Preis aber vor allem für seine Erklärung des photoelektrischen Effekts. Wenn Licht auf ein Metall trifft, kann es Elektronen herauslösen. Einstein beschrieb das Licht als kleine Energiepakete. So konnte er den Effekt erklären.
+
+## Jahreszahlen richtig sagen
+- 1879: achtzehnhundertneunundsiebzig
+- 1905: neunzehnhundertfünf
+- 2027: zweitausendsiebenundzwanzig
+
+Vor der Jahreszahl steht kein „in“. Du sagst: „1905 arbeitete er in Bern“ oder „Im Jahr 1905 arbeitete er in Bern“. Mehr Übung bekommst du bei den [Zahlen und Preisen](tag:01-08).
+
+> Im Internet gibt es viele Zitate von Einstein ohne Quelle. Prüfe zuerst, ob er das wirklich gesagt hat.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Einstein wurde in 1879 in Ulm geboren.
+- [x] Einstein wurde 1879 in Ulm geboren.
+- [ ] Einstein war 1879 in Ulm gebären.
+! Die Jahreszahl steht allein oder nach „im Jahr“. Das Partizip von „gebären“ heißt „geboren“.
+=== ar
+titel: ألبرت أينشتاين: وُلد في أولم يوم 14 مارس
+seo: ألبرت أينشتاين ومدينة أولم: حياته وجائزة نوبل
+meta: وُلد ألبرت أينشتاين في مدينة أولم الألمانية في 14 مارس 1879. أهم محطات حياته، وسبب منحه جائزة نوبل، وكيف تُقرأ السنوات بالألمانية.
+alt: عالِم يشرح تجربة لطالبين
+---
+مدينة ألمانية على نهر الدانوب تفخر بطفل غادرها قبل أن يتعلم الكلام جيدًا. إنها أولم {Ulm}، وفيها وُلد ألبرت أينشتاين يوم 14 مارس 1879.
+
+ولهذا التاريخ قصة أخرى: يكتبه الأمريكيون 3/14، وهي أولى أرقام العدد π، فصار يومًا يحتفل فيه محبو الرياضيات. أما الألمان فيكتبون اليوم قبل الشهر كما نفعل في العربية: 14.3.
+
+## خمسة عشر شهرًا في أولم
+كانت أسرة أينشتاين يهودية وتسكن في شارع {Bahnhofstraße}. وبعد نحو 15 شهرًا من ولادته انتقلت إلى ميونخ. دُمّر البيت في غارة جوية في ديسمبر 1944، لكن المدينة تذكره بنافورة ونصب قرب المحطة، ومنذ عام 2024 بمتحف عن عائلته اسمه {Die Einsteins}.
+
+## محطات في حياته
+
+| السنة | الحدث |
+| 1902 | يبدأ العمل في مكتب براءات الاختراع في برن |
+| 1905 | ينشر عدة أبحاث غيّرت الفيزياء |
+| 1914 | ينتقل إلى برلين |
+| 1922 | يتسلم جائزة نوبل عن عام 1921 |
+| 1933 | يصل النازيون إلى الحكم فلا يعود إلى ألمانيا |
+| 1955 | يتوفى في برينستون بالولايات المتحدة |
+
+## الجائزة لم تكن عن النسبية
+نال أينشتاين جائزة نوبل في الفيزياء قبل كل شيء لتفسيره التأثير الكهروضوئي {der photoelektrische Effekt}. فعندما يسقط الضوء على معدن، قد ينتزع منه إلكترونات. وصف أينشتاين الضوء بأنه حزم صغيرة من الطاقة، ففسّر بذلك ما قاسه غيره من العلماء.
+
+ولم تُمنح جائزة عام 1921 في موعدها، فحصل عليها في العام التالي.
+
+## كيف تقولها بالألمانية؟
+{Albert Einstein wurde am 14. März 1879 in Ulm geboren.} في العربية نقول «وُلد» بفعل واحد مبني للمجهول، أما الألمانية فتحتاج إلى جزأين: {wurde} في الموقع الثاني و{geboren} في آخر الجملة.
+
+وانتبه إلى أمرين في السنوات:
+
+- تُقرأ السنوات قبل 2000 بالمئات: 1879 هي {achtzehnhundertneunundsiebzig}، أي «ثماني عشرة مئة وتسعة وسبعون».
+- نقول «في عام 1905»، لكن الألمانية لا تضع {in} قبل السنة وحدها. قل {1905 arbeitete er in Bern} أو {im Jahr 1905}.
+
+> تنتشر على الإنترنت أقوال كثيرة منسوبة إلى أينشتاين بلا مصدر. تحقق قبل أن تشارك واحدًا منها.
+
+ولمزيد من التدريب اقرأ [الأرقام والأسعار بالألمانية](tag:01-08)، ثم تعرّف على [ثمانية اختراعات ألمانية](tag:02-07).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Einstein wurde in 1879 in Ulm geboren.}
+- [x] {Einstein wurde 1879 in Ulm geboren.}
+- [ ] {Einstein war 1879 in Ulm gebären.}
+! تأتي السنة وحدها أو بعد {im Jahr}، ولا تأتي بعد {in}. واسم المفعول من {gebären} هو {geboren}.

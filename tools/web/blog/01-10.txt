@@ -1,0 +1,154 @@
+tag: 01-10
+stufe: A2
+slug_de: deutschlandticket-fahrkarten-und-zonen
+links: a2, vocabulary, listening
+siehe: 01-25, 01-12, 01-04
+vokabeln:
+- die Fahrkarte, -n | ticket | تذكرة السفر
+- der Automat, -en | ticket machine | آلة بيع التذاكر
+- entwerten | to validate, to stamp | يختم التذكرة
+- umsteigen | to change (trains, buses) | يبدّل القطار أو الحافلة
+- der Nahverkehr | local and regional transport | النقل المحلي والإقليمي
+- das Abo, -s | subscription | الاشتراك
+- kündigen | to cancel (a contract) | يلغي العقد أو الاشتراك
+- die Kontrolle, -n | inspection | التفتيش
+=== en
+titel: German public transport: tickets, zones and the Deutschlandticket
+seo: Deutschlandticket 2027: price, zones and German tickets
+meta: The Deutschlandticket costs 66.80 euros a month from January 2027. See where it is valid, when a day ticket is cheaper and how to buy one in German.
+alt: People buy tickets and wait in a railway station.
+---
+From 1 January 2027 the {Deutschlandticket} costs 66.80 euros a month, up from 63 euros in 2026. For that you can use buses, trams, underground and regional trains across the country. If you only ride now and then, a normal ticket may be the better deal.
+
+## Which ticket fits your trip?
+
+| Ticket | Good for |
+| {die Einzelfahrkarte} | one trip in one direction |
+| {die Tageskarte} | several trips on one day |
+| {die Gruppenkarte} | small groups on one day |
+| {das Deutschlandticket} | regular travel, also between cities |
+
+Names and prices differ from city to city, because regional transport associations ({Verkehrsverbünde}) set them. What Berlin calls a {24-Stunden-Karte} may be a {Tageskarte} elsewhere, and the two do not end at the same time: one runs 24 hours, the other usually until the end of the service day.
+
+## What a zone is
+
+Many networks divide their area into zones, rings or price levels. The more you cross, the more you pay. You do not need to understand the whole map. Choose your destination in the app or at the machine, and it works out the fare.
+
+Some paper tickets are only valid after you stamp them. Look for the sentence {Bitte vor Fahrtantritt entwerten} and a small box on the platform or in the bus.
+
+> Buy and, if necessary, stamp your ticket before you travel. "I didn't know" rarely helps during a {Fahrkartenkontrolle}.
+
+## The small print of the Deutschlandticket
+
+- It is a monthly subscription. With most providers you must cancel by the 10th to end it at the end of that month.
+- It covers local and regional transport such as {S-Bahn}, {RB} and {RE}, second class.
+- It is not valid on long-distance trains such as {ICE}, {IC} and {EC}, or on FlixTrain and FlixBus.
+- It is personal, so you cannot lend it. Rules for dogs and bicycles depend on the region.
+
+These are the rules as of the end of 2026. If you have an older subscription, check whether your provider needs your consent to the new price.
+
+## Sentences for the counter and the platform
+
+- {Eine Fahrkarte nach Potsdam, bitte.} A ticket to Potsdam, please.
+- {Einfach oder hin und zurück?} Single or return?
+- {Muss ich umsteigen?} Do I have to change?
+- {Gilt das Ticket auch im Bus?} Is the ticket valid on the bus too?
+- {Von welchem Gleis fährt der Zug ab?} Which platform does the train leave from?
+
+Once you arrive, you may need to [ask for directions](tag:01-25). Announcements are harder than any of this, so practise them with short [listening exercises](page:listening).
+
+quiz: The machine says: {Bitte vor Fahrtantritt entwerten.} What should you do?
+- [ ] buy a second ticket on the train
+- [x] stamp the ticket before the trip
+- [ ] throw the ticket away after the trip
+! {Entwerten} means to validate or stamp, and {vor Fahrtantritt} means before you start your trip.
+=== de
+titel: Bus und Bahn: Fahrkarten, Zonen und das Deutschlandticket
+seo: Deutschlandticket 2027: Preis, Regeln und Fahrkarten
+meta: Das Deutschlandticket kostet ab Januar 2027 66,80 Euro im Monat. Hier liest du in einfachem Deutsch, wo es gilt und welche Fahrkarten es sonst noch gibt.
+alt: Menschen kaufen in einem Bahnhof Fahrkarten und warten.
+---
+Das Deutschlandticket kostet ab Januar 2027 66,80 Euro im Monat. 2026 waren es noch 63 Euro. Aber nicht jeder braucht dieses Ticket.
+
+## Welche Fahrkarte brauchst du?
+
+- **Einzelfahrkarte:** Du fährst einmal in eine Richtung.
+- **Tageskarte:** Du fährst an einem Tag mehrmals.
+- **Gruppenkarte:** Ihr fahrt zusammen.
+- **Deutschlandticket:** Du fährst oft oder in verschiedenen Städten.
+
+Die Namen und Preise sind in jeder Region anders. Viele Städte haben Zonen. Fährst du durch mehrere Zonen, dann kostet die Fahrkarte mehr. Am Automaten wählst du einfach dein Ziel, und er zeigt dir den Preis.
+
+> Manche Fahrkarten musst du vor der Fahrt entwerten. Das heißt: Du steckst sie in einen kleinen Kasten und bekommst einen Stempel.
+
+## Wo gilt das Deutschlandticket?
+
+Es gilt im Nahverkehr in ganz Deutschland: in Bussen, Straßenbahnen, U-Bahnen, S-Bahnen und Regionalzügen (RB, RE). Im ICE, IC oder EC gilt es nicht.
+
+Das Ticket ist ein Abo. Bei den meisten Anbietern musst du bis zum 10. kündigen, dann endet es am Ende des Monats. Nur du darfst mit deinem Ticket fahren. Für Hunde und Fahrräder gibt es je nach Region andere Regeln (Stand: Ende 2026).
+
+## Sätze für die Reise
+
+- Eine Fahrkarte nach Potsdam, bitte.
+- Einfach oder hin und zurück?
+- Muss ich umsteigen?
+- Gilt das Ticket auch im Bus?
+- Von welchem Gleis fährt der Zug ab?
+
+Du bist angekommen und kennst den Weg nicht? Dann lies, wie du [nach dem Weg fragst](tag:01-25). Durchsagen am Bahnhof sind oft schwer. Übe sie mit kurzen [Hörtexten](page:listening).
+
+quiz: Auf der Fahrkarte steht: „Bitte vor Fahrtantritt entwerten.“ Was machst du?
+- [ ] Ich kaufe im Zug eine zweite Fahrkarte.
+- [x] Ich stemple die Fahrkarte vor der Fahrt.
+- [ ] Ich werfe die Fahrkarte nach der Fahrt weg.
+! „Entwerten“ heißt hier: einen Stempel auf die Fahrkarte machen. „Vor Fahrtantritt“ heißt: bevor du losfährst.
+=== ar
+titel: المواصلات في ألمانيا: التذاكر والمناطق وتذكرة ألمانيا
+seo: تذكرة ألمانيا Deutschlandticket 2027: السعر والشروط
+meta: سعر تذكرة ألمانيا 66.80 يورو شهرياً ابتداءً من يناير 2027. اعرف أين تصلح وأين لا تصلح، ومتى تكفيك تذكرة يومية، وكيف تشتري تذكرتك بالألمانية.
+alt: أشخاص يشترون التذاكر وينتظرون في محطة قطار.
+---
+ارتفع سعر تذكرة ألمانيا {Deutschlandticket} من 63 يورو في عام 2026 إلى 66.80 يورو شهرياً ابتداءً من 1 يناير 2027. تتيح لك ركوب الحافلات والترام والمترو والقطارات الإقليمية في البلاد كلها، لكنها ليست الخيار الأوفر لكل شخص.
+
+## أي تذكرة تناسبك؟
+
+| التذكرة | متى تفيدك؟ |
+| {die Einzelfahrkarte} | رحلة واحدة في اتجاه واحد |
+| {die Tageskarte} | عدة رحلات في يوم واحد |
+| {die Gruppenkarte} | مجموعة صغيرة في يوم واحد |
+| {das Deutschlandticket} | تنقّل متكرر، وبين المدن أيضاً |
+
+احسبها ببساطة: كم رحلة تقوم بها في الشهر، وكم تدفع ثمن التذكرة المفردة في مدينتك؟ تختلف الأسماء والأسعار من منطقة إلى أخرى، لأن لكل منطقة اتحاد نقل خاصاً بها.
+
+## ما معنى المناطق؟
+
+تقسّم مدن كثيرة شبكتها إلى مناطق {Zonen}، وكلما عبرت مناطق أكثر دفعت أكثر. لا حاجة إلى حفظ الخريطة: اختر وجهتك في التطبيق أو على الآلة {der Automat} وسيظهر لك السعر.
+
+وهناك تذاكر ورقية لا تصبح صالحة إلا بعد ختمها في جهاز صغير على الرصيف أو داخل الحافلة. ابحث عن عبارة {Bitte vor Fahrtantritt entwerten}.
+
+> اشترِ التذكرة واختمها إن لزم الأمر قبل الركوب. فعبارة «لم أكن أعرف» نادراً ما تفيد عند التفتيش.
+
+## شروط تذكرة ألمانيا باختصار
+
+- هي اشتراك شهري. ولدى معظم الشركات يجب الإلغاء حتى اليوم العاشر لينتهي الاشتراك في آخر الشهر نفسه.
+- تصلح في {S-Bahn} والقطارات الإقليمية {RB} و{RE} في الدرجة الثانية.
+- لا تصلح في قطارات المسافات الطويلة مثل {ICE} و{IC} و{EC}، ولا في حافلات FlixBus وقطارات FlixTrain.
+- هي شخصية ولا يجوز إعارتها، أما الدراجات والكلاب فلها قواعد تختلف حسب المنطقة.
+
+هذه الشروط سارية حتى نهاية عام 2026. وإذا كان لديك اشتراك قديم فتأكد من شركتك هل تحتاج إلى موافقتك على السعر الجديد.
+
+## جمل للشباك والرصيف
+
+- {Eine Fahrkarte nach Potsdam, bitte.} تذكرة إلى بوتسدام من فضلك.
+- {Einfach oder hin und zurück?} ذهاب فقط أم ذهاب وإياب؟
+- {Muss ich umsteigen?} هل عليّ أن أبدّل القطار؟
+- {Gilt das Ticket auch im Bus?} هل تصلح التذكرة في الحافلة أيضاً؟
+- {Von welchem Gleis fährt der Zug ab?} من أي رصيف ينطلق القطار؟
+
+بعد الوصول قد تحتاج إلى [السؤال عن الطريق](tag:01-25). ولفهم إعلانات المحطة تدرّب على [نصوص استماع قصيرة](page:listening).
+
+quiz: تقرأ على التذكرة: {Bitte vor Fahrtantritt entwerten.} ماذا تفعل؟
+- [ ] أشتري تذكرة ثانية في القطار
+- [x] أختم التذكرة قبل الرحلة
+- [ ] أرمي التذكرة بعد الرحلة
+! الفعل {entwerten} يعني هنا ختم التذكرة، و{vor Fahrtantritt} تعني قبل بدء الرحلة.

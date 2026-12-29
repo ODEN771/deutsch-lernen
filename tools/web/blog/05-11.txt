@@ -1,0 +1,154 @@
+tag: 05-11
+stufe: A2
+slug_de: deutsche-grammatik-leichter-lernen
+links: grammar, a2, exercises, beginners
+siehe: 01-28, 01-11, 02-21
+vokabeln:
+- die Regel, -n | rule | قاعدة
+- das Beispiel, -e | example | مثال
+- der Fehler, - | mistake | خطأ
+- der Satz, ¨-e | sentence | جملة
+- verstehen, versteht, hat verstanden | to understand | يفهم
+- verbessern, verbessert, hat verbessert | to correct, to improve | يصحّح، يحسّن
+- wiederholen, wiederholt, hat wiederholt | to repeat, to review | يكرّر، يراجع
+=== en
+titel: How to learn German grammar more easily
+seo: How to learn German grammar more easily: 4 steps
+meta: Learn German grammar with one model sentence instead of long tables: a four-step method, a worked example and an order of topics for A1 and A2.
+alt: A man at a desk full of books is pleased because he has understood something
+---
+You can know a rule perfectly and still get the sentence wrong when you speak. That is normal: understanding a rule and using it are two different skills. The second one needs sentences, not more explanations.
+
+## One sentence, four steps
+Take one new topic and give it four short steps.
+
+1. **Notice.** Find two or three examples in a text you already understand.
+2. **Name it.** Say the rule in your own language, in one line.
+3. **Change it.** Take one example and replace a single part each time.
+4. **Use it.** Write one sentence that is true for you.
+
+Many learners stop after step 2. Steps 3 and 4 are where the rule starts to work for you.
+
+## What this looks like with the Perfekt
+The model sentence is {Ich habe gestern Brot gekauft.} The rule in one line: {haben} is in second place, the participle is at the end. Now change one thing at a time:
+
+- another person: {Wir haben gestern Brot gekauft.}
+- another time: {Am Montag haben wir Brot gekauft.}
+- another verb: {Am Montag haben wir Pizza gegessen.}
+- a question: {Wann habt ihr Pizza gegessen?}
+
+After five minutes you have practised verb endings, word order and a participle without opening a table. For the verbs that need {sein}, read [Perfekt with haben or sein](tag:02-21) next.
+
+## Which topics come first?
+You do not need everything at once. This order gives you useful sentences early:
+
+| Level | Learn this first | It can wait |
+| A1 | verb in second place, present tense, {der, die, das}, accusative | adjective endings |
+| A2 | Perfekt, dative, {weil} and {dass} | genitive |
+
+Some phrases work before you know the grammar in them. {Ich hätte gern einen Tee} contains a subjunctive, and you can order with it in week one.
+
+## Turn mistakes into a short list
+Write down only mistakes you make again and again, always with the corrected sentence. Three lines are enough. When a line has been right for a week, cross it out and add a new one.
+
+> Ten minutes with one topic on five days are easier to keep up than one long grammar evening.
+
+If nouns are your weak point, start with [six ways to remember der, die and das](tag:01-28). All topics are listed on the [grammar page](page:grammar).
+
+quiz: Change the model sentence {Wir haben gestern Pizza gegessen} into a question. Which one is correct?
+- [ ] {Wann ihr habt Pizza gegessen?}
+- [x] {Wann habt ihr Pizza gegessen?}
+- [ ] {Wann habt ihr gegessen Pizza?}
+! After {wann} the verb {habt} comes in second place, and the participle {gegessen} goes to the end.
+=== de
+titel: Grammatik leichter lernen: Ein Satz und vier Schritte
+seo: Deutsche Grammatik leichter lernen: vier Schritte
+meta: Lerne Grammatik mit einem Beispielsatz: vier einfache Schritte, ein Beispiel mit dem Perfekt und Tipps, welche Themen du zuerst brauchst.
+alt: Ein Mann sitzt an einem Tisch mit vielen Büchern und freut sich, weil er etwas verstanden hat
+---
+Du kennst die Regel, aber beim Sprechen machst du trotzdem Fehler? Das ist normal. Eine Regel verstehen und eine Regel benutzen: Das sind zwei verschiedene Dinge.
+
+## Vier Schritte
+1. **Finden:** Such zwei oder drei Beispiele in einem leichten Text.
+2. **Erklären:** Sag die Regel mit deinen Worten, in einem Satz.
+3. **Ändern:** Nimm ein Beispiel und ändere immer nur einen Teil.
+4. **Benutzen:** Schreib einen Satz über dich.
+
+Viele hören nach Schritt 2 auf. Aber erst mit Schritt 3 und 4 übst du wirklich.
+
+## Ein Beispiel: das Perfekt
+Der Satz heißt: Ich habe gestern Brot gekauft. Die Regel: „Haben“ steht auf Position 2, das Partizip steht am Ende. Jetzt änderst du den Satz:
+
+- Wir haben gestern Brot gekauft.
+- Am Montag haben wir Brot gekauft.
+- Am Montag haben wir Pizza gegessen.
+- Wann habt ihr Pizza gegessen?
+
+Manche Verben brauchen „sein“. Das lernst du im Text über das [Perfekt mit haben oder sein](tag:02-21).
+
+## Was kommt zuerst?
+
+| Niveau | Das ist wichtig | Das kann warten |
+| A1 | Verb auf Position 2, Präsens, der/die/das, Akkusativ | Adjektivendungen |
+| A2 | Perfekt, Dativ, weil und dass | Genitiv |
+
+Manche Sätze kannst du sofort benutzen, zum Beispiel: Ich hätte gern einen Tee. Die Grammatik dazu lernst du später.
+
+## Eine kleine Fehlerliste
+Schreib nur Fehler auf, die du oft machst. Schreib immer den richtigen Satz dazu. Drei Zeilen sind genug. Machst du einen Fehler eine Woche lang nicht mehr? Dann streich ihn durch.
+
+> Lern lieber an fünf Tagen je zehn Minuten als an einem Abend sehr lange.
+
+Hast du Probleme mit den Artikeln? Dann helfen dir [sechs Tipps für der, die und das](tag:01-28).
+
+quiz: Mach aus dem Satz „Wir haben gestern Pizza gegessen“ eine Frage. Was ist richtig?
+- [ ] Wann ihr habt Pizza gegessen?
+- [x] Wann habt ihr Pizza gegessen?
+- [ ] Wann habt ihr gegessen Pizza?
+! Nach „wann“ steht das Verb „habt“ auf Position 2. Das Partizip „gegessen“ steht am Ende.
+=== ar
+titel: كيف تتعلم قواعد الألمانية بسهولة أكبر؟
+seo: تعلم قواعد اللغة الألمانية بسهولة: أربع خطوات
+meta: طريقة من أربع خطوات لتعلم قواعد الألمانية من جملة واحدة بدل الجداول الطويلة، مع مثال كامل على الماضي وترتيب للموضوعات في A1 وA2.
+alt: رجل أمام مكتب مليء بالكتب يبدو مسرورًا لأنه فهم شيئًا
+---
+قد تحفظ القاعدة حفظًا تامًا ثم تخطئ فيها عند الكلام. هذا طبيعي، ونحن نعرفه من العربية أيضًا: كم من شخص يعرف قاعدة الفاعل والمفعول به ويتردد عند القراءة بصوت عالٍ. فهم القاعدة شيء واستعمالها شيء آخر، والثاني لا يأتي إلا بالجمل.
+
+## جملة واحدة وأربع خطوات
+1. **لاحظ:** ابحث عن مثالين أو ثلاثة في نص تفهمه.
+2. **لخّص:** قل القاعدة بالعربية في سطر واحد.
+3. **غيّر:** خذ مثالًا واحدًا وبدّل فيه جزءًا واحدًا كل مرة.
+4. **استعمل:** اكتب جملة صحيحة عن حياتك أنت.
+
+يتوقف كثيرون عند الخطوة الثانية، مع أن التدريب الحقيقي يبدأ في الثالثة.
+
+## مثال كامل: الماضي {Perfekt}
+الجملة النموذجية هي {Ich habe gestern Brot gekauft.} أي: اشتريت أمس خبزًا. والقاعدة في سطر: {haben} في الموقع الثاني، واسم المفعول {gekauft} في آخر الجملة. الآن غيّر شيئًا واحدًا كل مرة:
+
+- الشخص: {Wir haben gestern Brot gekauft.}
+- الزمان: {Am Montag haben wir Brot gekauft.}
+- الفعل: {Am Montag haben wir Pizza gegessen.}
+- سؤال: {Wann habt ihr Pizza gegessen?}
+
+هكذا تدرّبت في خمس دقائق على التصريف وترتيب الكلمات معًا. وفي العربية يكفي فعل واحد للماضي، أما هنا فانتبه دائمًا إلى الجزأين. وبعض الأفعال يأخذ {sein}، وتجد شرحه في مقال [الماضي مع haben أو sein](tag:02-21).
+
+## بماذا تبدأ؟
+
+| المستوى | الأهم أولًا | يمكن أن ينتظر |
+| A1 | الفعل في الموقع الثاني، المضارع، {der, die, das}، {Akkusativ} | نهايات الصفات |
+| A2 | {Perfekt} و{Dativ} و{weil} و{dass} | {Genitiv} |
+
+وهناك عبارات تستعملها قبل أن تعرف قاعدتها، مثل {Ich hätte gern einen Tee} أي: أود كوبًا من الشاي.
+
+## قائمة قصيرة للأخطاء
+لا تكتب كل خطأ، بل الأخطاء التي تتكرر فقط، ومعها الجملة الصحيحة. ثلاثة أسطر تكفي. وإذا مر أسبوع من دون أن يعود الخطأ فاشطبه وضع غيره.
+
+> عشر دقائق في خمسة أيام أسهل في الاستمرار من سهرة طويلة واحدة مع القواعد.
+
+إذا كانت أدوات التعريف تتعبك فابدأ بمقال [ست طرق لحفظ der وdie وdas](tag:01-28)، وتجد بقية الموضوعات في [صفحة القواعد](page:grammar).
+
+quiz: حوّل الجملة {Wir haben gestern Pizza gegessen} إلى سؤال. ما الصحيح؟
+- [ ] {Wann ihr habt Pizza gegessen?}
+- [x] {Wann habt ihr Pizza gegessen?}
+- [ ] {Wann habt ihr gegessen Pizza?}
+! بعد {wann} يأتي الفعل {habt} في الموقع الثاني، ويذهب اسم المفعول {gegessen} إلى آخر الجملة.

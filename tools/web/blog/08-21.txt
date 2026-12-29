@@ -1,0 +1,137 @@
+tag: 08-21
+stufe: A2
+slug_de: wie-funktioniert-ein-biergarten
+links: speaking, a2, vocabulary
+siehe: 05-15, 01-19, 01-24
+vokabeln:
+- der Biergarten, ¨- | beer garden | حديقة مطعم بافارية (حرفيًا: حديقة الجعة)
+- die Brotzeit, -en | cold snack (southern Germany) | وجبة خفيفة باردة (في جنوب ألمانيا)
+- mitbringen, bringt mit, hat mitgebracht | to bring along | يُحضر معه
+- die Selbstbedienung (nur Singular) | self-service | خدمة ذاتية
+- die Bedienung, -en | service, waiter or waitress | خدمة الزبائن، النادل أو النادلة
+- die Apfelschorle, -n | apple juice with sparkling water | عصير تفاح بالماء الغازي
+- alkoholfrei | alcohol-free | خالٍ من الكحول
+- der Schatten, - | shade, shadow | ظل
+=== en
+titel: How a beer garden works, with or without beer
+seo: German beer garden rules: food, seats and drinks
+meta: Can you bring your own food to a Bavarian beer garden? Where to sit, how self-service works and what to order if you do not drink alcohol.
+alt: People sit at long tables under big trees with lanterns while a brass band plays
+---
+You may unpack your own cheese, bread and tomatoes in a traditional Bavarian beer garden, and nobody will charge you for it. Drinks are different: you buy those there. Once you know this one rule, the rest is easy to pick up.
+
+## Why you can bring your own food
+In January 1812 the Bavarian king allowed the brewers around Munich to sell beer at their cellars in summer. Apart from bread, they were not allowed to serve food. So people brought it with them. Chestnut trees grew above many cellars, because their shade kept the beer cool.
+
+The custom is still part of the definition. Bavaria has had a beer garden ordinance since 1999. It mainly deals with noise and closing times near homes. The official explanation names two marks of a real beer garden: it feels like a garden, and guests can eat {die eigene Brotzeit} free of charge.
+
+> Cold food is the custom. A pizza delivery or a whole buffet is not welcome everywhere, so look at the signs or ask: {Darf man hier eigenes Essen mitbringen?}
+
+## Two kinds of table
+
+| What you see | What it means |
+| bare wooden tables | {Selbstbedienung}: get your own drinks, your own food is fine |
+| tablecloths or menus | {Bedienung}: somebody serves you, and you order food here |
+
+Tables are often shared. {Ist hier noch frei?} is all you need to say. In self-service areas you may pay a deposit on the glass, {das Pfand}. The idea is the same as with [German bottles](tag:01-24).
+
+## Not drinking alcohol is normal
+Children, drivers and many other guests order something else. Under the German restaurant act, at least one alcohol-free drink must not cost more than the cheapest alcoholic one (as of 2026; some states have their own rules).
+
+- {eine Apfelschorle}: apple juice with sparkling water
+- {ein Spezi}: cola mixed with orange lemonade
+- {ein Mineralwasser, mit oder ohne Kohlensäure}: water, sparkling or still
+
+Two words need care. {Ein Radler} sounds harmless, but it is half beer and half lemonade. And {alkoholfreies Bier} may contain up to 0.5 percent alcohol. If you want none at all, look for {0,0 %}. The cheese spread {Obatzda} is often made with a little beer, so ask about that too.
+
+## Outside Bavaria
+In other regions, {Biergarten} often just means the outdoor area of a pub. There you usually order your food from the menu, as in [a restaurant](tag:01-19). If you are planning a trip, our article on [Munich](tag:05-15) has more ideas for a summer day.
+
+quiz: You do not drink alcohol. Which order is right for you?
+- [ ] {Ein Radler, bitte.}
+- [x] {Eine Apfelschorle, bitte.}
+- [ ] {Eine Maß Bier, bitte.}
+! {Die Apfelschorle} is juice and water. {Das Radler} is made with beer, and {eine Maß} is a whole litre of it.
+=== de
+titel: So funktioniert ein Biergarten
+seo: Biergarten: Regeln, Essen und Getränke einfach erklärt
+meta: Darfst du im Biergarten dein eigenes Essen essen? Wo sitzt du richtig, und was bestellst du ohne Alkohol? Einfache Regeln und Sätze.
+alt: Menschen sitzen an langen Tischen unter großen Bäumen, hinten spielt eine Blaskapelle
+---
+In einem traditionellen bayerischen Biergarten darfst du dein eigenes Essen auspacken. Das kostet nichts. Nur die Getränke musst du dort kaufen.
+
+## Warum ist das so?
+Im Januar 1812 sagte der bayerische König: Die Brauer bei München dürfen im Sommer an ihren Kellern Bier verkaufen. Essen durften sie dort aber nicht verkaufen, nur Brot. Deshalb brachten die Gäste ihr Essen mit.
+
+Seit 1999 gibt es in Bayern eine Biergartenverordnung. Darin geht es vor allem um Lärm und um Uhrzeiten. In der Erklärung dazu steht auch: Im Biergarten kann man die eigene Brotzeit kostenlos essen. Eine Brotzeit ist ein kaltes Essen, zum Beispiel Brot, Käse und Tomaten.
+
+> Du bist nicht sicher? Dann frag: „Darf man hier eigenes Essen mitbringen?“
+
+## Wo sitzt du richtig?
+
+| Das siehst du | Das bedeutet es |
+| Holztische ohne Tischdecke | Selbstbedienung: Du holst die Getränke selbst. Dein Essen ist erlaubt. |
+| Tischdecken oder Speisekarten | Bedienung: Jemand kommt zu dir. Du bestellst auch das Essen hier. |
+
+Oft sitzen fremde Leute an einem Tisch zusammen. Frag einfach: „Ist hier noch frei?“ Für das Glas bezahlst du manchmal [Pfand](tag:01-24).
+
+## Getränke ohne Alkohol
+Viele Gäste trinken kein Bier. Das ist ganz normal. Du kannst zum Beispiel sagen:
+
+- Eine Apfelschorle, bitte.
+- Ein Spezi, bitte. (Das ist Cola mit Orangenlimonade.)
+- Ein Mineralwasser ohne Kohlensäure, bitte.
+
+Pass bei zwei Wörtern auf: Ein Radler ist halb Bier und halb Limonade. Und alkoholfreies Bier kann bis zu 0,5 Prozent Alkohol haben. Du möchtest gar keinen Alkohol? Dann such „0,0 %“.
+
+Außerhalb von Bayern ist ein Biergarten oft nur der Garten von einem Lokal. Dort bestellst du das Essen meistens wie [im Restaurant](tag:01-19).
+
+quiz: Du trinkst keinen Alkohol. Was bestellst du?
+- [ ] Ein Radler, bitte.
+- [x] Eine Apfelschorle, bitte.
+- [ ] Eine Maß Bier, bitte.
+! Eine Apfelschorle ist Saft mit Wasser. Im Radler ist Bier, und eine Maß ist ein Liter Bier.
+=== ar
+titel: كيف يعمل Biergarten البافاري؟ الطعام والمقاعد والمشروبات
+seo: ما هو Biergarten في ألمانيا؟ الطعام والمقاعد والمشروبات
+meta: هل يحق لك إحضار طعامك إلى Biergarten في بافاريا؟ أين تجلس، وكيف تطلب، وماذا تختار إن كنت لا تشرب الكحول؟ مع جمل ألمانية جاهزة.
+alt: أشخاص يجلسون إلى طاولات طويلة تحت أشجار كبيرة وفي الخلف فرقة نفخ موسيقية
+---
+في {Biergarten} البافاري التقليدي يمكنك أن تُخرج من سلتك خبزًا وجبنًا وزيتونًا وتأكل دون أن تدفع شيئًا. المشروبات وحدها تُشترى من المكان. ومع أن الاسم يعني «حديقة الجعة»، فإن العائلات والأطفال ومن لا يشربون الكحول يجلسون فيه أيضًا.
+
+## لماذا يُسمح بالطعام من البيت؟
+في يناير 1812 سمح ملك بافاريا لصانعي الجعة حول ميونخ ببيعها صيفًا عند أقبيتهم، لكنه لم يسمح لهم بتقديم طعام غير الخبز. فصار الناس يحضرون طعامهم معهم. وكانت أشجار الكستناء تُزرع فوق الأقبية ليبقى ما تحتها باردًا في ظلها.
+
+وبقيت العادة. فمنذ عام 1999 لدى بافاريا لائحة خاصة بهذه الحدائق، وموضوعها الأساسي الضوضاء ومواعيد الإغلاق قرب المساكن. ويذكر الشرح الرسمي لها علامتين تميزان المكان: طابع الحديقة، وإمكان أن يأكل الضيف طعامه الخاص مجانًا. واسم هذه الوجبة الباردة {die Brotzeit}.
+
+> الطعام البارد هو المألوف. أما طلب بيتزا إلى الطاولة فلا يُرحَّب به في كل مكان. اسأل: {Darf man hier eigenes Essen mitbringen?} هل يمكن إحضار الطعام إلى هنا؟
+
+## أين تجلس؟
+
+| ماذا ترى؟ | ماذا يعني؟ |
+| طاولات خشبية بلا مفارش | {Selbstbedienung}: تحضر مشروبك بنفسك، وطعامك مسموح |
+| مفارش أو قوائم طعام | {Bedienung}: يأتي إليك من يخدمك، وتطلب الطعام من المكان |
+
+من المعتاد أن يتشارك الغرباء طاولة واحدة. قل: {Ist hier noch frei?} هل هذا المكان شاغر؟ وقد تدفع تأمينًا عن الكأس اسمه {das Pfand}، على مبدأ [تأمين الزجاجات](tag:01-24) نفسه.
+
+## إن كنت لا تشرب الكحول
+طلبك عادي ولا يحتاج إلى تبرير. وبحسب قانون المطاعم الألماني يجب ألا يزيد سعر مشروب واحد على الأقل بلا كحول على سعر أرخص مشروب كحولي (حتى عام 2026، ولبعض الولايات قواعدها الخاصة).
+
+- {eine Apfelschorle}: عصير تفاح بالماء الغازي
+- {ein Spezi}: كولا مع ليمونادة البرتقال
+- {ein Mineralwasser ohne Kohlensäure}: ماء معدني بلا غاز
+
+وانتبه إلى ثلاثة أسماء:
+
+- {das Radler} نصفه جعة ونصفه ليمونادة.
+- {alkoholfreies Bier} قد يحتوي على كحول حتى 0.5 في المئة. إن أردته بلا كحول فابحث عن عبارة {0,0 %}.
+- {Obatzda} جبن للدهن يُضاف إليه في كثير من الوصفات قليل من الجعة.
+
+## خارج بافاريا
+في مناطق أخرى تعني كلمة {Biergarten} غالبًا الجلسة الخارجية لمطعم أو حانة، وهناك تطلب طعامك من القائمة [كما في أي مطعم](tag:01-19). وإن كنت تخطط لزيارة الجنوب، ففي مقال [ميونخ](tag:05-15) أفكار ليوم صيفي.
+
+quiz: أنت لا تشرب الكحول. أي طلب يناسبك؟
+- [ ] {Ein Radler, bitte.}
+- [x] {Eine Apfelschorle, bitte.}
+- [ ] {Eine Maß Bier, bitte.}
+! {Die Apfelschorle} عصير وماء. أما {das Radler} ففيه جعة، و{eine Maß} لتر كامل منها.

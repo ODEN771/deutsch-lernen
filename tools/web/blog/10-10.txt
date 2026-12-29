@@ -1,0 +1,145 @@
+tag: 10-10
+stufe: B1
+slug_de: redewendungen-koerper-und-gesundheit
+links: vocabulary, b1, speaking
+siehe: 02-08, 04-21, 10-27
+vokabeln:
+- die Redewendung, -en | idiom | تعبير اصطلاحي
+- die Niere, -n | kidney | كلية
+- die Leber, -n | liver | كبد
+- der Nerv, -en | nerve | عصب
+- gesund | healthy | سليم، معافى
+- schlecht gelaunt | in a bad mood | سيئ المزاج
+- wörtlich | literal(ly) | حرفي، حرفيًا
+=== en
+titel: German health and body idioms you will really hear
+seo: German body idioms: from Hals- und Beinbruch to Nieren
+meta: Why do Germans wish you a broken neck, and what is a louse doing on the liver? Twelve idioms with meaning, examples and the right grammar.
+alt: A doctor with a clipboard talks to a smiling patient who is sitting on an examination table
+---
+Your exam is in an hour and a friend says {Hals- und Beinbruch!} That is "break of neck and leg", and it is meant kindly. Like the English "break a leg", it wishes you luck before something difficult.
+
+## Healthy or not quite
+- {fit wie ein Turnschuh} (as fit as a trainer): very fit. {Meine Oma ist achtzig und fit wie ein Turnschuh.}
+- {nicht auf dem Damm sein}: to feel unwell. {Ich war letzte Woche nicht auf dem Damm.}
+- {wieder auf den Beinen sein}: to be up and about again. {Schön, dass du wieder auf den Beinen bist!}
+
+All three are fine among friends and colleagues. For a sick note or a form, use plain words such as {krank} and {gesund}.
+
+## When something gets to you
+
+| Idiom | Literally | Meaning |
+| {Das geht mir an die Nieren.} | goes to my kidneys | It upsets me deeply. |
+| {Du gehst mir auf die Nerven.} | go on my nerves | You annoy me. |
+| {Ihm ist eine Laus über die Leber gelaufen.} | a louse ran over his liver | He is in a bad mood. |
+| {Ich zerbreche mir den Kopf.} | I break my head | I am thinking very hard. |
+
+Do not mix up the first two. Sad news goes to your kidneys. A dripping tap goes on your nerves.
+
+## Arms, feet and eyes
+- {jemanden auf den Arm nehmen}: to pull somebody's leg. {Eine Million? Du nimmst mich auf den Arm!}
+- {jemandem unter die Arme greifen}: to help somebody out. {Meine Schwester hat mir beim Umzug unter die Arme gegriffen.}
+- {kalte Füße bekommen}: to get cold feet, just as in English.
+- {ein Auge zudrücken}: to turn a blind eye. {Der Lehrer hat ein Auge zugedrückt.}
+
+The two arm idioms look alike and mean very different things. The preposition and the case make the difference: {auf den Arm} for the joke, {unter die Arme} for the help.
+
+## The small words matter
+Most of these idioms need a person in the dative or accusative. Learn the pattern with a name in it: {Das geht **Lena** an die Nieren. Er nimmt **Lena** auf den Arm.} Then replace the name: {Das geht ihr an die Nieren. Er nimmt sie auf den Arm.}
+
+> At the doctor's, avoid idioms. If you say that something "goes to your kidneys", you may get a question about your kidneys. Say where it hurts instead.
+
+For that conversation, use the [words for the body and pain](tag:02-08). More pictures of this kind wait in our [idioms with animals](tag:04-21).
+
+quiz: Tom says he has met a talking dog. What do you answer?
+- [ ] {Du greifst mir unter die Arme!}
+- [ ] {Du gehst mir an die Nieren!}
+- [x] {Du nimmst mich auf den Arm!}
+! {Jemanden auf den Arm nehmen} means to joke with somebody by telling something untrue. {Unter die Arme greifen} means to help.
+=== de
+titel: Hals- und Beinbruch! Redewendungen mit dem Körper
+seo: Redewendungen mit Körperteilen: Bedeutung und Beispiele
+meta: Was bedeutet Hals- und Beinbruch? Und was macht die Laus auf der Leber? Zwölf Redewendungen, einfach erklärt, mit Beispielen.
+alt: Eine Ärztin mit einem Klemmbrett spricht mit einem Patienten, der auf einer Liege sitzt und lächelt
+---
+Du hast gleich eine Prüfung, und eine Freundin sagt: „Hals- und Beinbruch!“ Keine Sorge, das ist nett gemeint. Sie wünscht dir viel Glück.
+
+## Gesund oder krank?
+- **fit wie ein Turnschuh sein:** sehr fit sein. Meine Oma ist achtzig und fit wie ein Turnschuh.
+- **nicht auf dem Damm sein:** sich nicht gut fühlen. Ich war letzte Woche nicht auf dem Damm.
+- **wieder auf den Beinen sein:** wieder gesund sein. Schön, dass du wieder auf den Beinen bist!
+
+Das sagt man im Alltag, aber nicht in einem formellen Brief.
+
+## Gefühle und schlechte Laune
+
+| Redewendung | Bedeutung |
+| Das geht mir an die Nieren. | Das macht mich sehr traurig. |
+| Du gehst mir auf die Nerven. | Du nervst mich. |
+| Ihm ist eine Laus über die Leber gelaufen. | Er hat schlechte Laune. |
+| Ich zerbreche mir den Kopf. | Ich denke lange über ein Problem nach. |
+
+## Arme, Füße und Augen
+- **jemanden auf den Arm nehmen:** einen Spaß mit jemandem machen. Eine Million? Du nimmst mich auf den Arm!
+- **jemandem unter die Arme greifen:** jemandem helfen. Meine Schwester hat mir beim Umzug unter die Arme gegriffen.
+- **kalte Füße bekommen:** plötzlich Angst vor etwas bekommen, das man geplant hat.
+- **ein Auge zudrücken:** nicht so streng sein. Der Lehrer hat ein Auge zugedrückt.
+
+## So lernst du die Sätze
+Lerne immer die Person mit: Das geht **mir** an die Nieren. Er nimmt **mich** auf den Arm. Einmal brauchst du den Dativ und einmal den Akkusativ.
+
+> Benutze beim Arzt lieber keine Redewendungen. Sag direkt, wo es wehtut.
+
+Die Wörter dafür findest du im Text über [Körper und Schmerzen](tag:02-08). Kennst du auch schon die [Redewendungen mit Tieren](tag:04-21)?
+
+quiz: Tom sagt, dass er einen sprechenden Hund getroffen hat. Was antwortest du?
+- [ ] Du greifst mir unter die Arme!
+- [ ] Du gehst mir an die Nieren!
+- [x] Du nimmst mich auf den Arm!
+! „Jemanden auf den Arm nehmen“ heißt: Man erzählt aus Spaß etwas, das nicht stimmt. „Unter die Arme greifen“ bedeutet „helfen“.
+=== ar
+titel: تعابير ألمانية عن الجسم والصحة ستسمعها فعلًا
+seo: تعابير ألمانية بأعضاء الجسم: المعنى والأمثلة
+meta: لماذا يتمنى لك الألماني كسر الرقبة والساق؟ وماذا تفعل القملة على الكبد؟ اثنا عشر تعبيرًا ألمانيًا عن الجسم والصحة مع المعنى والأمثلة.
+alt: طبيبة تحمل لوح كتابة وتتحدث مع مريض مبتسم يجلس على سرير الفحص
+---
+أمامك امتحان بعد ساعة، ويقول لك صديق: {Hals- und Beinbruch!} الترجمة الحرفية «كسر الرقبة والساق»، لكن المقصود لطيف جدًا: حظًا موفقًا! يقال هذا قبل أمر صعب.
+
+## بصحة جيدة أو أقل قليلًا
+- {fit wie ein Turnschuh} حرفيًا «لائق كحذاء رياضي»، أي في كامل اللياقة: {Meine Oma ist achtzig und fit wie ein Turnschuh.}
+- {nicht auf dem Damm sein} أي متوعك الصحة: {Ich war letzte Woche nicht auf dem Damm.}
+- {wieder auf den Beinen sein} أي عاد واقفًا على قدميه بعد مرض: {Schön, dass du wieder auf den Beinen bist!}
+
+هذه تعابير للأصدقاء والزملاء، لا للرسائل الرسمية.
+
+## المشاعر والمزاج
+في العربية يحترق القلب ويفور الدم، وفي الألمانية تتألم الكلى:
+
+| التعبير | المعنى |
+| {Das geht mir an die Nieren.} | هذا يؤثر فيّ ويحزنني كثيرًا |
+| {Du gehst mir auf die Nerven.} | أنت تثير أعصابي |
+| {Ihm ist eine Laus über die Leber gelaufen.} | مزاجه سيئ (حرفيًا: مشت قملة على كبده) |
+| {Ich zerbreche mir den Kopf.} | أفكر طويلًا في حل مشكلة |
+
+والتعبير الثاني قريب جدًا من العربية، فاحفظه أولًا.
+
+## الذراع والقدم والعين
+- {jemanden auf den Arm nehmen} يمازح شخصًا بكلام غير صحيح: {Eine Million? Du nimmst mich auf den Arm!}
+- {jemandem unter die Arme greifen} يمد له يد العون: {Meine Schwester hat mir beim Umzug unter die Arme gegriffen.}
+- {kalte Füße bekommen} يتردد ويخاف قبل خطوة خطط لها.
+- {ein Auge zudrücken} يغض الطرف: {Der Lehrer hat ein Auge zugedrückt.}
+
+انتبه: تعبيرا الذراع متشابهان في الشكل ومختلفان تمامًا في المعنى، وحرف الجر هو الفاصل بينهما.
+
+## الضمير جزء من التعبير
+احفظ التعبير مع الشخص: {Das geht mir an die Nieren} مع {Dativ}، و{Er nimmt mich auf den Arm} مع {Akkusativ}.
+
+> عند الطبيب تجنّب التعابير المجازية. إذا قلت إن أمرًا «وصل إلى كليتيك» فقد يسألك عن الكلى حقًا.
+
+للحديث مع الطبيب استعمل [كلمات الجسم والألم](tag:02-08). ولمزيد من الصور الطريفة اقرأ [تعابير الحيوانات](tag:04-21).
+
+quiz: يقول توم إنه التقى كلبًا يتكلم. بماذا تجيبه؟
+- [ ] {Du greifst mir unter die Arme!}
+- [ ] {Du gehst mir an die Nieren!}
+- [x] {Du nimmst mich auf den Arm!}
+! {Jemanden auf den Arm nehmen} يعني أن تمازح شخصًا بكلام غير صحيح. أما {unter die Arme greifen} فيعني المساعدة.

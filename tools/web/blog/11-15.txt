@@ -1,0 +1,150 @@
+tag: 11-15
+stufe: C1
+slug_de: anspruchsvolle-texte-lesen-von-b2-zu-c1
+links: c1, b2, reading
+siehe: 10-02, 11-04, 11-08
+vokabeln:
+- anspruchsvoll | demanding | عالي المستوى، يتطلب جهدًا
+- der Nominalstil | nominal style (many nouns) | الأسلوب الاسمي
+- die Kernaussage, -n | central statement | الفكرة الجوهرية
+- vermeintlich | supposed, seeming | ما يُظن أنه كذلك
+- andeuten, deutet an, hat angedeutet | to hint at | يلمّح إلى
+- sich erschließen, erschließt sich, hat sich erschlossen | to become clear | يتضح (المعنى)
+- die Haltung, -en | attitude, stance | موقف
+=== en
+titel: From B2 to C1: how to read demanding German texts
+seo: C1 German reading: how to handle demanding texts
+meta: Long sentences, nominal style, hidden opinions: learn how to take demanding German texts apart and read what the author suggests but does not say.
+alt: A dark library with wooden desks, green reading lamps and an open book in front of a tall window at dusk
+---
+At B2 you ask what a text says. At C1 a second question joins it: what does the author want me to think? The Common European Framework describes this level with demanding, longer texts and with meaning that is implied, not stated. New words alone will not get you there.
+
+## Turn nouns back into verbs
+Academic and official German packs actions into nouns. Unpack them and the sentence becomes ordinary again:
+
+- {Nach Abschluss der Untersuchung erfolgt die Veröffentlichung der Ergebnisse.}
+- {Wenn die Untersuchung abgeschlossen ist, werden die Ergebnisse veröffentlicht.}
+
+Ask who does what. If the text does not say, that may be worth noticing. Nominal style is good at hiding the person who acts.
+
+## Find the noun at the end
+{Die in den letzten Jahren vor allem in Großstädten stark gestiegenen Mieten belasten viele Haushalte.}
+
+Between {die} and its noun stand ten words. When an article is followed by a preposition, jump ahead to the noun: {die Mieten}. Then read what is in between as a relative clause: {die Mieten, die in den letzten Jahren vor allem in Großstädten stark gestiegen sind}.
+
+## Read the author's attitude
+Opinions in serious texts are often a matter of one small word.
+
+| Signal | What it tells you |
+| {angeblich} | others claim it, the author keeps a distance |
+| {vermeintlich} | it seems so, but the author thinks it is not |
+| {dürfte} | the author considers it probable |
+| {zwar …, aber …} | the point after {aber} carries the weight |
+| {immerhin} | not perfect, but worth something |
+
+The subjunctive of [reported speech](tag:11-04) belongs here too. {Die Methode sei sicher} is someone else's statement, and the author does not vouch for it.
+
+## Three rounds with one text
+1. **Map.** Read the title, the first and last paragraphs and the first sentence of each paragraph in between. Write the {Kernaussage} in one sentence.
+2. **Knots.** Go back to the two or three sentences that stopped you. Unpack nouns, find the verb, find the subject.
+3. **Voice.** Mark every word that shows an attitude. Then say in two sentences what the author thinks and how you know.
+
+One text a week done like this is worth more than five you only skim. Choose newspaper commentaries, essays or introductions to non-fiction books, and take subjects you do not know as well.
+
+> Look up a word only if it returns or if a whole paragraph depends on it. Write it down with its partner: {eine These aufstellen, eine These widerlegen}.
+
+If an exam is your aim: reading in the Goethe-Zertifikat C1 has four parts and takes 65 minutes (rules of September 2025). For working against the clock, see our [reading exam strategies](tag:11-08). What our own lessons cover is on the [C1 page](page:c1).
+
+quiz: An article speaks of {die vermeintlich einfache Lösung}. What does the author think?
+- [ ] The solution really is simple.
+- [x] The solution only looks simple.
+- [ ] There is no need for a solution.
+! {Vermeintlich} marks something that people wrongly assume. The author doubts that the solution is simple.
+=== de
+titel: Von B2 zu C1: anspruchsvolle Texte verstehen
+seo: Anspruchsvolle Texte lesen: von B2 zu C1
+meta: Nominalstil auflösen, lange Attribute entschlüsseln, Haltungen erkennen: So liest du auf C1-Niveau auch das, was nur zwischen den Zeilen steht.
+alt: Eine dunkle Bibliothek mit grünen Leselampen, auf einem Tisch liegt ein aufgeschlagenes Buch
+---
+Auf B2 fragst du, was ein Text sagt. Auf C1 kommt eine zweite Frage hinzu: Was will mir die Autorin oder der Autor nahelegen? Der Gemeinsame Europäische Referenzrahmen verbindet das Niveau C1 mit anspruchsvollen, längeren Texten und mit Bedeutungen, die nicht ausdrücklich genannt werden.
+
+## Nomen in Verben zurückverwandeln
+Wissenschaftliche und amtliche Texte verpacken Handlungen gern in Nomen. Löst man sie auf, wird der Satz sofort zugänglicher:
+
+- Nach Abschluss der Untersuchung erfolgt die Veröffentlichung der Ergebnisse.
+- Wenn die Untersuchung abgeschlossen ist, werden die Ergebnisse veröffentlicht.
+
+Frag dabei stets, wer eigentlich handelt. Der Nominalstil verschweigt das oft.
+
+## Das Nomen am Ende suchen
+„Die in den letzten Jahren vor allem in Großstädten stark gestiegenen Mieten belasten viele Haushalte.“ Folgt auf den Artikel eine Präposition, springst du am besten gleich zum Nomen: die Mieten. Den Rest liest du wie einen Relativsatz: die Mieten, die in den letzten Jahren vor allem in Großstädten stark gestiegen sind.
+
+## Haltungen erkennen
+
+| Signal | Bedeutung |
+| angeblich | Andere behaupten es, der Text geht auf Distanz. |
+| vermeintlich | Es scheint so, trifft aber nach Ansicht des Textes nicht zu. |
+| dürfte | Der Text hält es für wahrscheinlich. |
+| zwar …, aber … | Das Gewicht liegt auf dem zweiten Teil. |
+
+Auch der Konjunktiv der [indirekten Rede](tag:11-04) gehört hierher. „Die Methode sei sicher“ gibt eine fremde Aussage wieder, für die der Text keine Verantwortung übernimmt.
+
+## Drei Durchgänge
+1. **Überblick:** Lies den Titel, den ersten und den letzten Absatz sowie die Anfänge der übrigen Absätze. Formuliere die Kernaussage in einem Satz.
+2. **Knoten:** Kehre zu den zwei oder drei Sätzen zurück, an denen du hängen geblieben bist.
+3. **Stimme:** Markiere alle Wörter, die eine Haltung verraten, und begründe deinen Eindruck.
+
+> Schlag nur Wörter nach, die wiederkehren oder von denen ein ganzer Absatz abhängt. Notiere sie mit ihrem Partner: eine These aufstellen, eine These widerlegen.
+
+Wer eine Prüfung plant: Das Lesen im Goethe-Zertifikat C1 umfasst vier Teile und dauert 65 Minuten (Stand September 2025). Tipps für das Arbeiten unter Zeitdruck stehen im Text über [Strategien für das Leseverstehen](tag:11-08).
+
+quiz: In einem Artikel steht „die vermeintlich einfache Lösung“. Was denkt die Autorin?
+- [ ] Die Lösung ist wirklich einfach.
+- [x] Die Lösung sieht nur einfach aus.
+- [ ] Eine Lösung ist gar nicht nötig.
+! „Vermeintlich“ kennzeichnet etwas, das man irrtümlich annimmt. Die Autorin bezweifelt also, dass die Lösung einfach ist.
+=== ar
+titel: من B2 إلى C1: كيف تقرأ النصوص الألمانية الصعبة؟
+seo: قراءة النصوص الألمانية الصعبة: من B2 إلى C1
+meta: جمل طويلة وأسلوب اسمي وآراء مضمرة: تعلّم كيف تفكك النص الألماني الصعب وتقرأ ما يلمّح إليه الكاتب من دون أن يصرّح به.
+alt: مكتبة معتمة فيها طاولات خشبية ومصابيح قراءة خضراء وكتاب مفتوح أمام نافذة عالية وقت الغروب
+---
+في مستوى B2 تسأل: ماذا يقول النص؟ وفي C1 يضاف سؤال ثانٍ: ماذا يريد الكاتب أن أستنتج؟ يربط الإطار الأوروبي المرجعي هذا المستوى بنصوص طويلة عالية المتطلبات وبمعانٍ مضمرة لا يصرّح بها النص. ولن توصلك إليه المفردات الجديدة وحدها.
+
+## أعد الأسماء إلى أفعال
+يميل الأسلوب العلمي والإداري الألماني إلى حشر الأفعال في أسماء، ويسمى ذلك {Nominalstil}. وهو يشبه في العربية قولنا «تم إجراء دراسة» بدلًا من «درس الباحثون». فكّك الأسماء وستصبح الجملة مألوفة:
+
+- {Nach Abschluss der Untersuchung erfolgt die Veröffentlichung der Ergebnisse.}
+- {Wenn die Untersuchung abgeschlossen ist, werden die Ergebnisse veröffentlicht.} عندما تنتهي الدراسة تُنشر النتائج.
+
+واسأل دائمًا: من الفاعل؟ فكثيرًا ما يخفيه هذا الأسلوب.
+
+## اقفز إلى الاسم
+{Die in den letzten Jahren vor allem in Großstädten stark gestiegenen Mieten belasten viele Haushalte.}
+
+في العربية يأتي الموصوف أولًا ثم وصفه مهما طال. أما هنا فالوصف كله محشور بين {die} و{Mieten}. إذا رأيت حرف جر بعد أداة التعريف مباشرة فاقفز إلى الاسم، ثم اقرأ ما بينهما كأنه جملة موصولة: الإيجارات التي ارتفعت كثيرًا في السنوات الأخيرة، ولا سيما في المدن الكبرى.
+
+## اقرأ موقف الكاتب
+
+| الإشارة | ما تكشفه |
+| {angeblich} | غيره يزعم ذلك، والكاتب لا يتبناه |
+| {vermeintlich} | يبدو الأمر كذلك، والكاتب يراه غير صحيح |
+| {dürfte} | يراه الكاتب مرجّحًا |
+| {zwar …, aber …} | الأهم هو ما بعد {aber} |
+
+ومثلها صيغة [الكلام المنقول](tag:11-04): {Die Methode sei sicher} قول منسوب إلى غير الكاتب، ولا يتحمل الكاتب مسؤوليته.
+
+## ثلاث جولات مع نص واحد
+1. **الخريطة:** اقرأ العنوان والفقرتين الأولى والأخيرة وبداية كل فقرة بينهما، ثم اكتب الفكرة الجوهرية في جملة.
+2. **العُقد:** عد إلى الجملتين أو الثلاث التي أوقفتك وفكّكها.
+3. **الصوت:** علّم كل كلمة تكشف موقفًا، ثم قل ما رأي الكاتب وكيف عرفت.
+
+> لا تبحث في القاموس إلا عن كلمة تتكرر أو تتوقف عليها فقرة كاملة، ودوّنها مع رفيقتها: {eine These aufstellen} يطرح فرضية، {eine These widerlegen} يدحضها.
+
+وإذا كنت تستعد لامتحان، فقسم القراءة في {Goethe-Zertifikat C1} أربعة أجزاء مدتها 65 دقيقة (وفق لائحة سبتمبر 2025). وللقراءة تحت ضغط الوقت انظر [استراتيجيات امتحان القراءة](tag:11-08).
+
+quiz: ورد في مقال: {die vermeintlich einfache Lösung}. ما رأي الكاتب؟
+- [ ] الحل سهل فعلًا.
+- [x] الحل يبدو سهلًا فقط.
+- [ ] لا حاجة إلى حل أصلًا.
+! تدل {vermeintlich} على أمر يظنه الناس خطأً. فالكاتب يشك في أن الحل سهل.

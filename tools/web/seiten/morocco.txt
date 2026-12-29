@@ -1,0 +1,146 @@
+links: arabic, ausbildung, goethe, beginners
+=== en
+titel: Learning German in Morocco: Darija and French help you
+seo: Learn German in Morocco: exams, levels and tips
+meta: Learn German in Morocco: why Darija and French give you a head start, where you can take the Goethe exam and what the embassy in Rabat asks for.
+alt: A man and a woman introduce themselves in front of a world map
+---
+If you grew up with Darija and learned French at school, you already have several sounds that other Arabic speakers must practise for weeks. Here is how to use them, and where you can take an exam in Morocco.
+
+## Sounds you already know
+| German | From French or Darija | Example |
+| {ü} | u in “tu” | {Tür, fünf} |
+| {ö} | eu in “peu” | {schön, hören} |
+| {p} | p in “poste” | {Post, Pass} |
+| {w} | v in “voiture” | {Wasser, Woche} |
+| {ch} in {acht} | khā’ | {Nacht, Buch} |
+
+Darija also allows several consonants in a row, as in “ktbt” (I wrote). That helps with German words such as {Strumpf} and {Herbst}. Do not add a vowel between the letters.
+
+Two French habits get in the way: German pronounces the {h} in {Haus}, and most final consonants are heard.
+
+quiz: Which sound do you need for {für}?
+- [ ] ou as in “vous”
+- [x] u as in “tu”
+- [ ] eu as in “peu”
+! {ü} is the French u in “tu”. The French “ou” is the German {u}, as in {gut}.
+
+## French words that help, and some that mislead
+{das Büro, das Restaurant, der Friseur} and {die Garage} look familiar. Learn the article again, because it can change: “le garage” is {die Garage}. A few words mislead: {das Gymnasium} is a secondary school, not a sports hall, and {die Infusion} is a drip in hospital, not a herbal tea.
+
+## Where to take the exam
+- **Goethe-Institut:** exams from A1 to C2 in Rabat and Casablanca. Rabat serves the city, the north, Meknès, Fès and Oujda; Casablanca serves its region and the south. You register online.
+- **Fees:** the official list, dated January 2024, gives 1,950 dirhams for A1 and 2,500 for B1 for external candidates. Check the current price before you pay.
+- **ÖSD and telc** also work with partners in Morocco. Look up the current centres on osd.at and telc.net.
+
+The [Goethe exam page](page:goethe) shows the parts and points.
+
+## For the visa
+The German embassy in Rabat names B1 for vocational training and A1 for joining a spouse. As a rule, certificates must not be older than one year. Documents that are not in German, English or French need a translation. Ask the embassy how Moroccan certificates must be authenticated, because the rules differ by type of document.
+
+> Planning an {Ausbildung}? The page about [Ausbildung for Arabs](page:ausbildung) explains level, money and steps.
+=== de
+titel: Deutsch lernen in Marokko: Darija und Französisch helfen
+seo: Deutsch lernen in Marokko: Prüfung, Niveau, Tipps
+meta: Deutsch lernen in Marokko: Diese Laute kennst du schon aus Darija und Französisch, hier gibt es Goethe-Prüfungen und das verlangt die Botschaft.
+alt: Ein Mann und eine Frau stellen sich vor einer Weltkarte vor
+---
+Du sprichst Darija und hast in der Schule Französisch gelernt? Dann kennst du schon viele deutsche Laute.
+
+## Diese Laute kennst du
+| Deutsch | Französisch oder Darija | Beispiel |
+| ü | u in „tu“ | Tür, fünf |
+| ö | eu in „peu“ | schön, hören |
+| p | p in „poste“ | Post, Pass |
+| w | v in „voiture“ | Wasser, Woche |
+
+In Darija stehen oft mehrere Konsonanten zusammen. Das hilft bei Wörtern wie „Strumpf“ und „Herbst“. Sprich aber das h in „Haus“: Im Französischen hört man es nicht, im Deutschen schon.
+
+quiz: Welchen Laut brauchst du für „für“?
+- [ ] ou wie in „vous“
+- [x] u wie in „tu“
+- [ ] eu wie in „peu“
+! Das deutsche ü klingt wie das französische u in „tu“.
+
+## Stell dich vor
+- Ich komme aus Marokko, aus Fès.
+- Ich bin Marokkaner. / Ich bin Marokkanerin.
+- Ich spreche Darija, Tamazight und Französisch.
+
+Länder wie Marokko haben keinen Artikel. Die Sprache schreibt man groß: Ich lerne Deutsch.
+
+## Wörter aus dem Französischen
+Das Büro, das Restaurant und der Friseur sind leicht. Lerne aber den Artikel neu: Auf Französisch heißt es „le garage“, auf Deutsch „die Garage“. Vorsicht: Ein Gymnasium ist eine Schule und keine Sporthalle.
+
+## Prüfungen in Marokko
+- **Goethe-Institut:** Prüfungen von A1 bis C2 in Rabat und Casablanca. Man meldet sich online an.
+- **Preise:** Die offizielle Liste vom Januar 2024 nennt für Externe 1.950 Dirham für A1 und 2.500 Dirham für B1. Prüfe den aktuellen Preis.
+- **ÖSD und telc:** Aktuelle Zentren findest du auf osd.at und telc.net.
+
+Mehr zur Prüfung steht auf der [Goethe-Seite](page:goethe).
+
+## Für das Visum
+Die deutsche Botschaft in Rabat nennt B1 für die Ausbildung und A1 für den Ehegattennachzug. Das Zertifikat soll in der Regel nicht älter als ein Jahr sein. Mehr über Geld und Bewerbung liest du auf der Seite über die [Ausbildung](page:ausbildung).
+=== ar
+titel: تعلم الألمانية في المغرب: الدارجة والفرنسية في صالحك
+seo: تعلم الألمانية للمغاربة: الامتحان والمستوى والنطق
+meta: تعلم الألمانية للمغاربة من الصفر: كيف تساعدك الدارجة والفرنسية في النطق، وأين تجتاز امتحان غوته في الرباط والدار البيضاء، وما تطلبه السفارة.
+alt: رجل وامرأة يعرّفان بنفسيهما أمام خريطة العالم
+---
+إذا كنت تتكلم الدارجة ودرست الفرنسية في المدرسة، فأنت تعرف أصواتًا يتدرب عليها غيرك من العرب أسابيع. نبيّن لك هنا كيف تستفيد من لغاتك، وأين تجتاز الامتحان في المغرب، وأي مستوى تحتاج إليه للسفر إلى ألمانيا.
+
+## أصوات تعرفها من قبل
+| الألمانية | من الفرنسية أو الدارجة | مثال |
+| {ü} | حرف u في «tu» | {Tür, fünf} |
+| {ö} | الصوت eu في «peu» | {schön, hören} |
+| {p} | حرف p في «poste» | {Post, Pass} |
+| {w} | حرف v في «voiture» | {Wasser, Woche} |
+| {ch} في {acht} | حرف الخاء | {Nacht, Buch} |
+
+وللدارجة فضل آخر: فيها تتجاور الصوامت من دون حركة، كما في «كتبت» حين تُنطق {ktbt}. ولهذا يسهل عليك نطق كلمات مثل {Strumpf} و{Herbst}، فلا تُدخل حركة بين الحروف.
+
+وانتبه إلى عادتين من الفرنسية: الألمان ينطقون حرف {h} في {Haus}، وينطقون معظم الحروف في آخر الكلمة.
+
+quiz: أي صوت تحتاج إليه في كلمة {für}؟
+- [ ] الصوت ou كما في «vous»
+- [x] الصوت u كما في «tu»
+- [ ] الصوت eu كما في «peu»
+! حرف {ü} هو u الفرنسية في «tu». أما «ou» الفرنسية فتقابل {u} الألمانية كما في {gut}.
+
+## عرّف بنفسك وبلدك
+- {Ich komme aus Marokko, aus Fès.} أنا من المغرب، من فاس.
+- {Ich bin Marokkaner.} أنا مغربي. {Ich bin Marokkanerin.} أنا مغربية.
+- {Ich spreche Darija, Tamazight und Französisch.} أتكلم الدارجة والأمازيغية والفرنسية.
+
+لا أداة قبل الجنسية هنا: نقول {Ich bin Marokkaner} وليس {Ich bin ein Marokkaner}.
+
+## كلمات فرنسية تساعدك وأخرى تخدعك
+كلمات مثل {das Büro} و{das Restaurant} و{der Friseur} مألوفة لك. لكن احفظ الأداة من جديد، فقد يتغير الجنس: «le garage» مذكر بالفرنسية، وبالألمانية {die Garage} مؤنث.
+
+وهناك كلمات تتشابه في الشكل وتختلف في المعنى:
+
+- {das Gymnasium} مدرسة ثانوية، وليس قاعة رياضة.
+- {die Infusion} محلول طبي في الوريد، وليس شاي أعشاب.
+
+> ميزة من العربية: «الشمس» مؤنثة و«القمر» مذكر، وكذلك {die Sonne} و{der Mond}. الفرنسية هي التي تعكسهما، ففي هذا المثال ثق بلغتك الأم.
+
+## أين تجتاز امتحان الألمانية في المغرب؟
+- **معهد غوته:** امتحانات من A1 إلى C2 في الرباط والدار البيضاء. يستقبل معهد الرباط سكان المدينة والشمال ومكناس وفاس ووجدة، ويستقبل معهد الدار البيضاء جهته والجنوب. ولا يوجد معهد غوته في مراكش. التسجيل عبر الإنترنت.
+- **الرسوم:** القائمة الرسمية المؤرخة في يناير 2024 تذكر للمترشحين من خارج المعهد 1950 درهمًا لامتحان A1 و2500 درهم لامتحان B1. تأكد من السعر الحالي قبل الدفع.
+- **امتحانا ÖSD وtelc:** لهما شركاء في المغرب أيضًا. ابحث عن المراكز الحالية في osd.at وtelc.net.
+
+وتجد أجزاء الامتحان ونقاطه في [صفحة امتحان غوته](page:goethe).
+
+## ماذا تطلب السفارة الألمانية في الرباط؟
+- **الأوسبيلدونغ:** مستوى B1.
+- **الالتحاق بالزوج أو الزوجة:** مستوى A1.
+- **عمر الشهادة:** لا يزيد في العادة على سنة واحدة.
+- **الترجمة:** لكل وثيقة ليست بالألمانية أو الإنجليزية أو الفرنسية.
+
+أما التصديق على الوثائق المغربية فتختلف قواعده بحسب نوع الوثيقة، فاسأل السفارة قبل أن تدفع لأي وسيط. هذه المعلومات حتى ديسمبر 2026.
+
+## خطة بداية تناسبك
+1. راجع الحروف والأصوات بسرعة، فمعظمها عندك، وركّز على {ch} في {ich}.
+2. احفظ كل اسم مع {der} أو {die} أو {das} ولا تنقل الجنس من الفرنسية.
+3. اقرأ عن [الأخطاء الشائعة عند العرب](page:arabic)، وأهمها نسيان فعل {sein}.
+4. إذا كان هدفك التكوين المهني فاقرأ [دليل الأوسبيلدونغ](page:ausbildung) من البداية، لأن الموعد والمال يحتاجان إلى تخطيط.

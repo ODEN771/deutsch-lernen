@@ -1,0 +1,123 @@
+tag: 01-27
+stufe: B2
+slug_de: 27-januar-gedenktag-opfer-nationalsozialismus
+links: reading, b2, blog
+siehe: 01-04, 01-16
+vokabeln:
+- das Gedenken (no plural) | remembrance, commemoration | إحياء الذكرى
+- der Gedenktag, -e | day of remembrance | يوم الذكرى
+- das Opfer, - | victim | الضحية
+- die Befreiung, -en | liberation | التحرير
+- die Gedenkstätte, -n | memorial site | موقع تذكاري
+- der Überlebende, -n | survivor | الناجي
+- der Stolperstein, -e | memorial stone in the pavement | حجر تذكاري في الرصيف
+- erinnern an, erinnert, hat erinnert (+ Akkusativ) | to remind of, commemorate | يُذكّر بـ
+=== en
+titel: 27 January: how Germany remembers
+seo: 27 January in Germany: Holocaust Remembrance Day
+meta: Why Germany remembers the victims of National Socialism on 27 January, what happens on this day and which German words are used to speak about it.
+alt: Two people look at a model of a building in a history museum
+---
+On 27 January 1945, soldiers of the Red Army reached the Auschwitz concentration and extermination camp in occupied Poland. They found about 7,000 prisoners still alive. Around 1.1 million people had been murdered there, most of them Jews.
+
+## The date and its name
+In January 1996, Federal President Roman Herzog declared 27 January a national day of remembrance. Its official German name is {Tag des Gedenkens an die Opfer des Nationalsozialismus}: Day of Remembrance of the Victims of National Socialism.
+
+In 2005 the United Nations made the same date an international day in memory of the victims of the Holocaust. In German the short form {Holocaust-Gedenktag} is also common.
+
+National Socialist Germany and its helpers murdered about six million European Jews. The day also remembers Sinti and Roma, people with disabilities or mental illness, political opponents, homosexual people, Jehovah's Witnesses, prisoners of war, forced labourers and others who were persecuted and killed.
+
+## What happens on this day
+27 January is not a public holiday. Shops, schools and offices are open. Flags on public buildings fly at half-mast.
+
+The {Bundestag}, the German parliament, holds a ceremony each year on or near this date. Survivors and their relatives have often spoken there. Many towns, schools and memorial sites organise readings, talks or a moment of silence.
+
+## Places of remembrance
+Former concentration camps such as Dachau, Buchenwald and Sachsenhausen are memorial sites today, in German {Gedenkstätten}. In Berlin, the Memorial to the Murdered Jews of Europe stands near the Brandenburg Gate.
+
+Smaller signs can be found in ordinary streets. {Stolpersteine} are brass-covered stones set into the pavement, usually in front of the last home a person chose freely. They carry a name, a year of birth and what is known of the person's fate. The artist Gunter Demnig began the project in the 1990s. Many inscriptions start with the words {Hier wohnte}, "here lived".
+
+## The language of remembrance
+Some words belong to a formal register and are used with care.
+
+- {Wir gedenken der Opfer.} We remember the victims. The verb {gedenken} takes the genitive.
+- {Der Tag erinnert an die Opfer.} The day commemorates the victims. {Erinnern an} takes the accusative.
+- {Die Überlebenden berichten von ihrer Verfolgung.} The survivors tell of their persecution.
+
+In German texts you will also read {die Shoah}, a Hebrew word that many people prefer to {Holocaust}.
+
+> If you visit a memorial site, speak quietly and check the rules on photography. Many sites offer information in several languages.
+
+For more practice with factual texts, see [reading in German](page:reading). The structure of the country today is explained in our article on [the 16 federal states](tag:01-04).
+
+quiz: Which event does 27 January refer to?
+- [ ] {das Ende des Zweiten Weltkriegs in Europa}
+- [x] {die Befreiung von Auschwitz im Jahr 1945}
+- [ ] {die Gründung der Bundesrepublik Deutschland}
+! Auschwitz was liberated on 27 January 1945. The war in Europe ended in May 1945, and the Federal Republic was founded in 1949.
+=== de
+titel: 27. Januar: Tag des Gedenkens
+seo: 27. Januar: Gedenktag für die Opfer des NS
+meta: Was am 27. Januar 1945 geschah, seit wann Deutschland an diesem Tag der Opfer des Nationalsozialismus gedenkt und welche Wörter dazugehören.
+alt: Zwei Personen betrachten in einem historischen Museum das Modell eines Gebäudes
+---
+Am 27. Januar 1945 erreichten Soldaten der Roten Armee das Konzentrations- und Vernichtungslager Auschwitz im besetzten Polen. Etwa 7.000 Gefangene waren dort noch am Leben. Rund 1,1 Millionen Menschen waren in Auschwitz ermordet worden, die meisten von ihnen Juden.
+
+## Seit wann gibt es den Gedenktag?
+Im Januar 1996 erklärte Bundespräsident Roman Herzog den 27. Januar zum „Tag des Gedenkens an die Opfer des Nationalsozialismus“. Seit 2005 ist das Datum durch einen Beschluss der Vereinten Nationen auch ein internationaler Gedenktag.
+
+Das nationalsozialistische Deutschland und seine Helfer ermordeten etwa sechs Millionen europäische Juden. Der Tag erinnert auch an die anderen Verfolgten und Ermordeten, darunter Sinti und Roma, Menschen mit Behinderungen, politische Gegner, Homosexuelle, Zeugen Jehovas, Kriegsgefangene und Zwangsarbeiter.
+
+## Wie wird der Tag begangen?
+Der 27. Januar ist kein gesetzlicher Feiertag. Die Flaggen an öffentlichen Gebäuden wehen auf halbmast. Im Bundestag findet jedes Jahr an diesem Tag oder in zeitlicher Nähe eine Gedenkstunde statt. Oft haben dort Überlebende oder ihre Angehörigen gesprochen. Auch viele Schulen, Städte und Gedenkstätten laden zu Lesungen und Vorträgen ein.
+
+## Orte der Erinnerung
+Ehemalige Konzentrationslager wie Dachau, Buchenwald und Sachsenhausen sind heute Gedenkstätten. In Berlin steht nahe dem Brandenburger Tor das Denkmal für die ermordeten Juden Europas.
+
+In vielen Straßen liegen Stolpersteine. Sie erinnern an Menschen, die dort gewohnt haben. Der Künstler Gunter Demnig begann das Projekt in den 1990er-Jahren. Viele Inschriften beginnen mit den Worten „Hier wohnte“.
+
+## Wörter und Grammatik
+- Wir gedenken der Opfer. („gedenken“ steht mit dem Genitiv.)
+- Der Tag erinnert an die Opfer. („erinnern an“ steht mit dem Akkusativ.)
+- Die Überlebenden berichten von ihrer Verfolgung.
+
+Neben „Holocaust“ liest man auch das hebräische Wort „Shoah“. Weitere Sachtexte kannst du mit unseren Hinweisen zum [Lesen auf Deutsch](page:reading) üben.
+
+quiz: Auf welches Ereignis bezieht sich der 27. Januar?
+- [ ] das Ende des Zweiten Weltkriegs in Europa
+- [x] die Befreiung von Auschwitz im Jahr 1945
+- [ ] die Gründung der Bundesrepublik Deutschland
+! Auschwitz wurde am 27. Januar 1945 befreit. Der Krieg in Europa endete im Mai 1945, die Bundesrepublik wurde 1949 gegründet.
+=== ar
+titel: 27 يناير: كيف تحيي ألمانيا ذكرى الضحايا
+seo: 27 يناير في ألمانيا: ذكرى ضحايا النازية
+meta: ماذا حدث في 27 يناير 1945، ولماذا تحيي ألمانيا في هذا اليوم ذكرى ضحايا النازية، وما الكلمات الألمانية المستخدمة عند الحديث عنه.
+alt: شخصان ينظران إلى نموذج مبنى في متحف تاريخي
+---
+في 27 يناير 1945 وصل جنود الجيش الأحمر إلى معسكر الاعتقال والإبادة أوشفيتز في بولندا المحتلة، ووجدوا فيه نحو 7000 سجين على قيد الحياة. وكان قد قُتل هناك قرابة 1.1 مليون إنسان، معظمهم من اليهود.
+
+## التاريخ والتسمية
+في يناير 1996 أعلن الرئيس الألماني رومان هرتسوغ يوم 27 يناير يومًا وطنيًا للذكرى. واسمه الرسمي {Tag des Gedenkens an die Opfer des Nationalsozialismus}، أي يوم إحياء ذكرى ضحايا النازية. وفي عام 2005 اعتمدت الأمم المتحدة التاريخ نفسه يومًا دوليًا لإحياء ذكرى ضحايا المحرقة.
+
+قتلت ألمانيا النازية وأعوانها نحو ستة ملايين يهودي أوروبي. ويشمل هذا اليوم أيضًا ذكرى غيرهم من المضطهدين والقتلى، ومنهم السنتي والروما، وذوو الإعاقة، والمعارضون السياسيون، والمثليون، وشهود يهوه، وأسرى الحرب، وعمال السخرة.
+
+## ما الذي يحدث في هذا اليوم؟
+ليس 27 يناير عطلة رسمية، فالمدارس والمتاجر تعمل كالمعتاد. وتُنكّس الأعلام على المباني العامة. ويقيم البرلمان الألماني {Bundestag} كل عام مراسم في هذا اليوم أو في موعد قريب منه، وكثيرًا ما تحدث فيها ناجون أو أقارب لهم. كما تنظم مدن ومدارس كثيرة قراءات ومحاضرات.
+
+## أماكن الذاكرة
+أصبحت معسكرات اعتقال سابقة، مثل داخاو وبوخنفالد وزاكسنهاوزن، مواقع تذكارية تسمى {Gedenkstätten}. وفي برلين يقع النصب التذكاري لليهود القتلى في أوروبا قرب بوابة براندنبورغ.
+
+وفي شوارع كثيرة ترى {Stolpersteine}، وهي أحجار صغيرة مغطاة بالنحاس الأصفر في الرصيف، توضع عادة أمام آخر بيت اختار الضحية السكن فيه بحرية. وتحمل الاسم وسنة الميلاد وما يُعرف عن مصير الشخص. بدأ الفنان غونتر ديمنيغ هذا المشروع في تسعينيات القرن الماضي، وتبدأ نقوش كثيرة بعبارة {Hier wohnte} أي «هنا سكن».
+
+## كلمات تُستخدم في هذا السياق
+- {Wir gedenken der Opfer.} نحيي ذكرى الضحايا. يأتي بعد {gedenken} المضاف إليه {Genitiv}.
+- {Der Tag erinnert an die Opfer.} يذكّر هذا اليوم بالضحايا. يأتي بعد {erinnern an} حالة {Akkusativ}.
+- {Die Überlebenden berichten von ihrer Verfolgung.} يروي الناجون ما تعرضوا له من اضطهاد.
+
+وتستخدم النصوص الألمانية أيضًا الكلمة العبرية {Shoah} إلى جانب {Holocaust}. ولمواصلة التدرب على النصوص المعلوماتية انظر صفحة [القراءة بالألمانية](page:reading).
+
+quiz: إلى أي حدث يشير يوم 27 يناير؟
+- [ ] {das Ende des Zweiten Weltkriegs in Europa}
+- [x] {die Befreiung von Auschwitz im Jahr 1945}
+- [ ] {die Gründung der Bundesrepublik Deutschland}
+! تحرر معسكر أوشفيتز في 27 يناير 1945. وانتهت الحرب في أوروبا في مايو 1945، وتأسست جمهورية ألمانيا الاتحادية عام 1949.

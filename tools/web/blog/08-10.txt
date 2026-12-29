@@ -1,0 +1,172 @@
+tag: 08-10
+stufe: A2
+slug_de: ueber-das-wochenende-sprechen
+links: speaking, a2, exercises
+siehe: 02-21, 06-20, 01-02
+vokabeln:
+- das Wochenende, -n | weekend | عطلة نهاية الأسبوع
+- sich ausruhen, ruht sich aus, hat sich ausgeruht | to rest | يستريح
+- ausschlafen, schläft aus, hat ausgeschlafen | to sleep in | ينام حتى يشبع
+- der Ausflug, ¨-e | day trip, outing | نزهة، رحلة قصيرة
+- unternehmen, unternimmt, hat unternommen | to do (an activity) | يقوم بنشاط
+- anstrengend | tiring | متعب
+- gleichfalls | likewise, same to you | ولك بالمثل
+=== en
+titel: How to talk about your weekend in German
+seo: Talk about your weekend in German: easy phrases
+meta: Answer Wie war dein Wochenende? with more than gut. Simple German sentences for busy and quiet weekends, plus questions to ask back.
+alt: Three friends with cinema tickets stand by a red carpet in front of a brightly lit building at night
+---
+Monday, nine o'clock, the coffee machine is running. {Und, wie war dein Wochenende?} The question is short and so is the time you have to answer. Three sentences are plenty: one feeling, one activity, one question back.
+
+## A three-sentence answer
+{Schön! Ich war am Samstag mit Freunden im Kino. Und bei dir?}
+
+That is a complete small conversation. The first word gives the mood. Choose what fits:
+
+- {Super!} or {Sehr schön!}
+- {Ganz gut.} Quite good.
+- {Ruhig.} Quiet.
+- {Ein bisschen anstrengend.} A bit tiring.
+
+## What did you do?
+For activities use the {Perfekt}; for {sein} and {haben} the short forms {war} and {hatte} are more natural.
+
+| Activity | Sentence |
+| going out | {Wir sind ins Kino gegangen.} |
+| a trip | {Wir haben einen Ausflug an den See gemacht.} |
+| family | {Ich habe meine Eltern besucht.} |
+| housework | {Ich habe die Wohnung geputzt.} |
+| guests | {Wir hatten Besuch.} |
+
+Not sure if you need {haben} or {sein}? Read [our article on the two helper verbs](tag:02-21).
+
+Nothing happened? A quiet weekend is a perfectly good answer: {Nichts Besonderes. Ich habe ausgeschlafen und gelesen.} Or: {Ich habe mich einfach ausgeruht.} You do not have to invent a mountain tour, and you do not have to share private things. {Ruhig, danke. Und deins?} is friendly and closes the subject.
+
+## Tell it in order
+For a longer story, use time words and put the verb straight after them:
+
+{Zuerst haben wir Pizza gegessen. Dann sind wir ins Kino gegangen. Danach waren wir noch in einem Café. Am Sonntag habe ich lange geschlafen.}
+
+The time word is in position one, the verb in position two and the subject behind it. {Dann wir sind gegangen} is a very common mistake.
+
+## Keep the other person talking
+- {Was hast du gemacht?} What did you do?
+- {Wie war der Film?} How was the film?
+- {Mit wem warst du dort?} Who were you there with?
+- {Das klingt gut!} That sounds good!
+
+> On Friday the talk goes the other way: {Hast du am Wochenende etwas vor?} Do you have plans? And when you leave: {Schönes Wochenende!} The answer is {Danke, gleichfalls!}
+
+One word depends on the region: Saturday is {Samstag} for most speakers, but in parts of the north and east you will also hear {Sonnabend}.
+
+If the talk moves on to what you like doing in general, continue with [talking about hobbies](tag:06-20).
+
+quiz: A colleague asks: {Wie war dein Wochenende?} Which answer fits?
+- [ ] {Ja, sehr gern!}
+- [x] {Schön! Ich war mit Freunden im Kino.}
+- [ ] {Am Samstag um acht.}
+! {Wie war …?} asks for an opinion or a description. {Ja, sehr gern} accepts an offer, and {Am Samstag um acht} answers the question {Wann?}
+=== de
+titel: Wie war dein Wochenende? So kannst du antworten
+seo: Über das Wochenende sprechen: einfache Sätze
+meta: Mehr als nur „gut“: einfache Antworten auf die Frage nach dem Wochenende, mit Perfekt, Zeitangaben und Fragen für ein kurzes Gespräch.
+alt: Drei Freunde mit Kinokarten stehen nachts am roten Teppich vor einem hell beleuchteten Gebäude
+---
+Es ist Montag, und eine Kollegin fragt: „Wie war dein Wochenende?“ Du brauchst nur drei Sätze: Wie war es? Was hast du gemacht? Und dann fragst du zurück.
+
+## Drei Sätze sind genug
+„Schön! Ich war am Samstag mit Freunden im Kino. Und bei dir?“
+
+Am Anfang passt auch:
+
+- Super!
+- Ganz gut.
+- Ruhig.
+- Ein bisschen anstrengend.
+
+## Was hast du gemacht?
+- Wir sind ins Kino gegangen.
+- Wir haben einen Ausflug an den See gemacht.
+- Ich habe meine Eltern besucht.
+- Ich habe die Wohnung geputzt.
+- Wir hatten Besuch.
+
+Für die meisten Verben brauchst du das Perfekt. Bei „sein“ und „haben“ sagt man oft „war“ und „hatte“. Hilfe beim Perfekt gibt der Text [haben oder sein](tag:02-21).
+
+Es war nichts los? Auch das ist eine gute Antwort: „Nichts Besonderes. Ich habe ausgeschlafen und gelesen.“ Oder: „Ich habe mich einfach ausgeruht.“ Du musst nichts Privates erzählen.
+
+## Der Reihe nach erzählen
+Zuerst haben wir Pizza gegessen. Dann sind wir ins Kino gegangen. Danach waren wir noch in einem Café. Am Sonntag habe ich lange geschlafen.
+
+Achte auf das Verb: Es steht direkt nach der Zeitangabe. Also nicht „Dann wir sind gegangen“, sondern „Dann sind wir gegangen“.
+
+## Fragen für das Gespräch
+- Was hast du gemacht?
+- Wie war der Film?
+- Mit wem warst du dort?
+- Das klingt gut! Erzähl mal!
+
+> Am Freitag fragt man: „Hast du am Wochenende etwas vor?“ Zum Abschied sagt man: „Schönes Wochenende!“ Du antwortest: „Danke, gleichfalls!“
+
+Für Samstag hörst du im Norden und Osten manchmal auch „Sonnabend“. Was du in deiner Freizeit gern machst, kannst du mit dem Text über [Hobbys](tag:06-20) üben.
+
+quiz: Ein Kollege fragt: „Wie war dein Wochenende?“ Welche Antwort passt?
+- [ ] Ja, sehr gern!
+- [x] Schön! Ich war mit Freunden im Kino.
+- [ ] Am Samstag um acht.
+! „Wie war …?“ fragt nach deiner Meinung. „Ja, sehr gern“ passt zu einem Angebot, und „Am Samstag um acht“ passt zu der Frage „Wann?“.
+=== ar
+titel: كيف تتحدث عن عطلة نهاية الأسبوع بالألمانية؟
+seo: التحدث عن عطلة نهاية الأسبوع بالألمانية: جمل سهلة
+meta: سألك زميلك Wie war dein Wochenende؟ إليك جملًا ألمانية بسيطة لعطلة حافلة أو هادئة، وترتيب الأحداث، وأسئلة تعيدها إلى من يسألك.
+alt: ثلاثة أصدقاء يحملون تذاكر سينما عند سجادة حمراء أمام مبنى مضاء ليلًا
+---
+صباح الاثنين أمام آلة القهوة يسألك زميلك: {Und, wie war dein Wochenende?} لا ينتظر منك تقريرًا مفصلًا، ولا كلمة {gut} وحدها. ثلاث جمل تكفي: شعور، ونشاط، وسؤال تعيده إليه.
+
+## جواب من ثلاث جمل
+{Schön! Ich war am Samstag mit Freunden im Kino. Und bei dir?} جميلة! كنت يوم السبت مع أصدقائي في السينما. وأنت؟
+
+وللبداية خيارات أخرى:
+
+- {Super!} رائعة!
+- {Ganz gut.} لا بأس بها.
+- {Ruhig.} هادئة.
+- {Ein bisschen anstrengend.} متعبة قليلًا.
+
+## ماذا فعلت؟
+استعمل {Perfekt} للأنشطة، واستعمل {war} و{hatte} مع فعلي {sein} و{haben} لأنهما أقرب إلى الكلام الطبيعي.
+
+| النشاط | الجملة |
+| خروج | {Wir sind ins Kino gegangen.} |
+| نزهة | {Wir haben einen Ausflug an den See gemacht.} |
+| العائلة | {Ich habe meine Eltern besucht.} |
+| أعمال البيت | {Ich habe die Wohnung geputzt.} |
+| ضيوف | {Wir hatten Besuch.} |
+
+وإذا ترددت في الفعل المساعد فارجع إلى مقال [haben أو sein](tag:02-21).
+
+لم يحدث شيء؟ العطلة الهادئة جواب مقبول تمامًا: {Nichts Besonderes. Ich habe ausgeschlafen und gelesen.} لا شيء مميز، نمت حتى شبعت وقرأت. أو {Ich habe mich einfach ausgeruht.} استرحت فحسب. ولست مضطرًا إلى ذكر أمور خاصة.
+
+## رتّب الأحداث
+{Zuerst haben wir Pizza gegessen. Dann sind wir ins Kino gegangen. Danach waren wir noch in einem Café.} أولًا أكلنا البيتزا، ثم ذهبنا إلى السينما، وبعد ذلك جلسنا في مقهى.
+
+لاحظ أن الفعل يأتي مباشرة بعد كلمة الزمن، ثم الفاعل. وهذا يشبه قولنا «ثم ذهبنا» أكثر مما يشبه «ثم نحن ذهبنا». فقل {Dann sind wir gegangen} لا {Dann wir sind gegangen}.
+
+## اجعل الحديث يستمر
+- {Was hast du gemacht?} ماذا فعلت؟
+- {Wie war der Film?} كيف كان الفيلم؟
+- {Mit wem warst du dort?} مع من كنت هناك؟
+- {Das klingt gut!} يبدو هذا جميلًا!
+
+> يوم الجمعة ينقلب السؤال إلى المستقبل: {Hast du am Wochenende etwas vor?} هل لديك خطط؟ وعند الوداع: {Schönes Wochenende!} والرد: {Danke, gleichfalls!} شكرًا، ولك بالمثل.
+
+وقد تسمع في بعض مناطق الشمال والشرق كلمة {Sonnabend} بدل {Samstag}، والمعنى واحد: السبت. وتذكّر أن عطلة نهاية الأسبوع في ألمانيا هي السبت والأحد.
+
+وإذا انتقل الحديث إلى ما تحب فعله عمومًا، فتابع مع [التحدث عن الهوايات](tag:06-20).
+
+quiz: يسألك زميل: {Wie war dein Wochenende?} أي جواب مناسب؟
+- [ ] {Ja, sehr gern!}
+- [x] {Schön! Ich war mit Freunden im Kino.}
+- [ ] {Am Samstag um acht.}
+! السؤال بـ{Wie war …?} يطلب رأيًا أو وصفًا. أما {Ja, sehr gern} فقبول لعرض، و{Am Samstag um acht} جواب عن السؤال {Wann?}

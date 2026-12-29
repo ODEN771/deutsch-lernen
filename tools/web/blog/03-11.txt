@@ -1,0 +1,151 @@
+tag: 03-11
+stufe: A1
+slug_de: goethe-a1-pruefung-vorbereiten
+links: goethe, exams, a1, egypt, morocco
+siehe: 01-15, 01-07, 01-13
+vokabeln:
+- die Prüfung, -en | exam | امتحان
+- der Antwortbogen, ¨- | answer sheet | ورقة الإجابات
+- die Aufgabe, -n | task | مهمة، سؤال
+- das Formular, -e | form | استمارة
+- der Ausweis, -e | identity card | بطاقة هوية
+- üben, übt, hat geübt | to practise | يتدرّب
+- bestehen, besteht, hat bestanden | to pass (an exam) | ينجح في الامتحان
+=== en
+titel: How to prepare for the Goethe A1 exam
+seo: Goethe A1 exam preparation: a four-week plan
+meta: A four-week plan for the Goethe A1 exam: what to practise for listening, reading, writing and speaking, and how the answer sheet eats into your time.
+alt: A man with headphones fills in an answer sheet
+---
+Around five of the 20 minutes in the listening test are not for listening. You need them to copy your answers onto the answer sheet, {der Antwortbogen}. Knowing details like this before exam day saves nerves, so start with the rules and then practise.
+
+## What you should know first
+The exam is called Goethe-Zertifikat A1: Start Deutsch 1. The rules below are as of 2026.
+
+- The written exam takes 65 minutes: listening about 20, reading 25, writing 20. It usually begins with listening.
+- You may do reading and writing in the order you like. Plan about five minutes for copying your answers.
+- Speaking takes 15 minutes in a group of up to four people. There is no preparation time.
+- You pass with 60 of 100 points. Each part gives up to 25, and a strong part can make up for a weaker one. But you must take all four.
+
+All task types are listed on our [Goethe-Zertifikat page](page:goethe).
+
+## A plan for the last four weeks
+This plan is for people who have already worked through most of A1. If you are just starting, take more time.
+
+| Week | Focus | A concrete task |
+| 1 | find your gaps | do one full practice test with a clock |
+| 2 | listening and reading | numbers, times, signs, short ads |
+| 3 | writing and speaking | one form and one message a day, spoken aloud |
+| 4 | whole exam | two more tests, then only light review |
+
+On most days 30 minutes are enough for one focus. The Goethe-Institut offers free practice material for A1 on its website.
+
+## Small points that are easy to win
+**Writing.** The message has about 30 words and three points. Write at least one sentence for each point, then add a greeting and your name: {Liebe Anna, … Viele Grüße, Omar}.
+
+**Speaking.** Practise spelling your surname and saying your phone number until you no longer have to think. Then practise requests with everyday objects: {Können Sie mir bitte einen Stift geben?} A good answer is {Ja, gern. Hier, bitte.} A clear [introduction](tag:01-07) helps in the first part.
+
+**Listening.** Announcements are played only once. Read the question before the recording starts and mark an answer even if you are not sure.
+
+> Bring a valid identity document. Everyone has to show one before the exam starts. Ask your test centre what else you need.
+
+## The day before
+Do not open a new grammar topic. Check the address and your route, put your ID in your bag and read your own model message once more. If you had to stop early in the practice tests, train with a clock again, not with more vocabulary.
+
+quiz: In the speaking test you want to borrow a pen. Which request is correct?
+- [ ] {Können Sie mir bitte ein Stift geben?}
+- [x] {Können Sie mir bitte einen Stift geben?}
+- [ ] {Können Sie mich bitte einen Stift geben?}
+! {Der Stift} is masculine, so the accusative is {einen Stift}. The person who receives it is in the dative: {mir}.
+=== de
+titel: Goethe-Prüfung A1: So bereitest du dich vor
+seo: Goethe A1 Prüfung: Vorbereitung in vier Wochen
+meta: Du machst bald die Goethe-Prüfung A1? Hier findest du einen Plan für vier Wochen und einfache Tipps zum Hören, Lesen, Schreiben und Sprechen.
+alt: Ein Mann mit Kopfhörern füllt einen Antwortbogen aus
+---
+Das Hören dauert ungefähr 20 Minuten. Am Ende schreibst du deine Antworten auf den Antwortbogen. Dafür brauchst du etwa fünf Minuten. Übe das auch zu Hause.
+
+## Die Prüfung in Kürze
+Die Prüfung heißt Goethe-Zertifikat A1: Start Deutsch 1 (Stand 2026).
+
+- Hören: ca. 20 Minuten
+- Lesen: 25 Minuten
+- Schreiben: 20 Minuten
+- Sprechen: 15 Minuten, bis zu vier Personen zusammen
+
+Du brauchst 60 von 100 Punkten. Du musst alle vier Teile machen. Mehr Informationen findest du auf der Seite [Goethe-Zertifikat](page:goethe).
+
+## Dein Plan für vier Wochen
+Der Plan ist gut für dich, wenn du schon viel von A1 kannst.
+
+| Woche | Thema | Aufgabe |
+| 1 | Was kann ich schon? | einen ganzen Test machen, mit Uhr |
+| 2 | Hören und Lesen | Zahlen, Uhrzeiten, Schilder |
+| 3 | Schreiben und Sprechen | jeden Tag ein Formular und eine Nachricht |
+| 4 | die ganze Prüfung | zwei Tests machen, dann wenig lernen |
+
+Das Goethe-Institut hat auf seiner Webseite kostenlose Übungen für A1.
+
+## Tipps für die Prüfung
+- **Hören:** Lies zuerst die Frage. Die Durchsagen hörst du nur einmal.
+- **Schreiben:** Die Nachricht hat ca. 30 Wörter und drei Punkte. Schreib zu jedem Punkt einen Satz.
+- **Sprechen:** Buchstabiere deinen Namen und sag deine Telefonnummer. Übe auch Bitten: Können Sie mir bitte einen Stift geben? Ja, gern. Hier, bitte.
+
+In Teil 1 sprichst du über dich. Hier kannst du die [Vorstellung](tag:01-07) üben.
+
+> Bring deinen Ausweis mit. Du musst ihn vor der Prüfung zeigen.
+
+## Ein Tag vor der Prüfung
+Lern heute nichts Neues. Such die Adresse und den Weg. Leg deinen Ausweis in die Tasche. Dann mach etwas Schönes und geh früh schlafen.
+
+quiz: Du brauchst in der Prüfung einen Stift. Was ist richtig?
+- [ ] Können Sie mir bitte ein Stift geben?
+- [x] Können Sie mir bitte einen Stift geben?
+- [ ] Können Sie mich bitte einen Stift geben?
+! Es heißt: der Stift. Im Akkusativ sagst du: einen Stift. Die Person steht im Dativ: mir.
+=== ar
+titel: كيف تستعد لامتحان Goethe A1؟ خطة من أربعة أسابيع
+seo: الاستعداد لامتحان Goethe A1: خطة أربعة أسابيع
+meta: خطة من أربعة أسابيع للاستعداد لامتحان Goethe A1: ماذا تتدرّب عليه في الاستماع والقراءة والكتابة والتحدث، وكيف توزّع وقتك يوم الامتحان.
+alt: رجل يضع سماعات على أذنيه ويملأ ورقة إجابات
+---
+نحو خمس دقائق من وقت الاستماع ليست للاستماع، بل لنقل إجاباتك إلى ورقة الإجابات {der Antwortbogen}. من يعرف ذلك مسبقًا لا يفاجئه الوقت. لذلك ابدأ بقواعد الامتحان ثم انتقل إلى التدريب.
+
+## ما يجب أن تعرفه أولًا
+اسم الامتحان {Goethe-Zertifikat A1: Start Deutsch 1}، وهذه قواعده (حتى عام 2026):
+
+- مدة الامتحان الكتابي 65 دقيقة: الاستماع نحو 20، والقراءة 25، والكتابة 20. ويبدأ عادة بالاستماع.
+- يمكنك أن تبدأ بالقراءة أو بالكتابة كما تشاء، واحسب نحو خمس دقائق لنقل الإجابات.
+- التحدث 15 دقيقة في مجموعة من أربعة أشخاص على الأكثر، ومن دون وقت للتحضير.
+- تنجح إذا جمعت 60 نقطة من 100. لكل قسم 25 نقطة كحد أقصى، ويمكن لقسم قوي أن يعوّض قسمًا أضعف، لكن عليك أداء الأقسام الأربعة كلها.
+
+تجد أنواع الأسئلة كاملة في صفحة [امتحان Goethe](page:goethe).
+
+## خطة الأسابيع الأربعة الأخيرة
+هذه الخطة لمن أنهى معظم مستوى A1. إن كنت في البداية فامنح نفسك وقتًا أطول.
+
+| الأسبوع | التركيز | مهمة محددة |
+| 1 | اكتشاف نقاط الضعف | اختبار تدريبي كامل مع ساعة |
+| 2 | الاستماع والقراءة | الأرقام والأوقات واللافتات والإعلانات القصيرة |
+| 3 | الكتابة والتحدث | استمارة ورسالة كل يوم، ثم قراءتها بصوت مسموع |
+| 4 | الامتحان كاملًا | اختباران آخران، ثم مراجعة خفيفة |
+
+يوفّر Goethe-Institut على موقعه مواد تدريب مجانية لمستوى A1.
+
+## نقاط يسهل كسبها
+**الكتابة:** الرسالة نحو 30 كلمة وفيها ثلاث نقاط. اكتب جملة واحدة على الأقل لكل نقطة، ولا تنس التحية والاسم: {Liebe Anna, … Viele Grüße, Omar}.
+
+**التحدث:** تهجئة الاسم تحتاج إلى تدريب خاص، لأن الاسم العربي قد يُكتب بالحروف اللاتينية بأكثر من طريقة. اعتمد الكتابة الموجودة في جواز سفرك وتدرّب عليها وحدها. ثم تدرّب على الطلب: {Können Sie mir bitte einen Stift geben?} والرد: {Ja, gern. Hier, bitte.} ويفيدك في الجزء الأول أن تتقن [التعريف بنفسك](tag:01-07).
+
+**الاستماع:** تُشغَّل الإعلانات الصوتية مرة واحدة فقط. اقرأ السؤال قبل بدء التسجيل، واختر إجابة حتى لو لم تكن متأكدًا.
+
+> أحضر وثيقة هوية سارية، فعلى الجميع إبرازها قبل بدء الامتحان. واسأل مركز الامتحانات عن أي شيء آخر تحتاج إليه.
+
+## قبل الامتحان بيوم
+لا تفتح درسًا جديدًا في القواعد. تأكد من العنوان والطريق، وضع هويتك في حقيبتك، واقرأ رسالتك النموذجية مرة أخيرة.
+
+quiz: تريد أن تطلب قلمًا في امتحان التحدث. أي جملة صحيحة؟
+- [ ] {Können Sie mir bitte ein Stift geben?}
+- [x] {Können Sie mir bitte einen Stift geben?}
+- [ ] {Können Sie mich bitte einen Stift geben?}
+! كلمة {der Stift} مذكرة، فتصبح في {Akkusativ}: {einen Stift}. أما الشخص الذي يستلم القلم فيأتي في {Dativ}: {mir}.

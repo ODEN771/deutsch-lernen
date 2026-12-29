@@ -1,0 +1,125 @@
+tag: 08-05
+stufe: A2
+slug_de: einschulung-und-schultuete
+links: vocabulary, a2, reading
+siehe: 01-16, 07-01, 05-28
+vokabeln:
+- die Einschulung, -en | first day at primary school, enrolment | بداية المدرسة للصف الأول
+- die Schultüte, -n | school cone | قمع المدرسة (هدية اليوم الأول)
+- der Schulranzen, - | school bag | حقيبة مدرسية للأطفال
+- das Schulkind, -er | schoolchild | طفل في المدرسة
+- die Süßigkeiten (Plural) | sweets | حلويات
+- basteln, bastelt, hat gebastelt | to make by hand, do crafts | يصنع أشغالًا يدوية
+- aufgeregt | excited, nervous | متحمس ومتوتر
+=== en
+titel: Einschulung and the Schultüte: a German first day
+seo: Schultüte and Einschulung: the German first school day
+meta: Why German six-year-olds carry a huge paper cone, where the Schultüte comes from, when school starts in each region and what you can say to the family.
+alt: A boy with a red school bag looks at three paths leading to three different school buildings
+---
+A small child, a big bag and a paper cone that is almost as tall as its owner: this is a typical photo from a German {Einschulung}. The cone is {die Schultüte}, and it makes the first day of school sweeter, in every sense.
+
+## What happens on the day
+{Die Einschulung} is the start of primary school, usually at the age of six. Many schools hold a small ceremony. Older pupils sing or act, and then the new class goes to its room for a first short lesson while the family waits.
+
+Afterwards the family often eats together. The cone is usually filled with a mixture of sweets and small useful things: pencils, a book, a ball.
+
+## Where the cone comes from
+The custom is older than most people think. The earliest known report is from Saxony, from 1781 or 1782, and there are more from Saxony and Thuringia in the following decades, for example from Jena in 1817. Children were told about a tree at the teacher's house. When the cones on it were big enough, it was time to go to school.
+
+In parts of the east, people still say {die Zuckertüte}. There the cone is often six-sided, while in the west it is usually round. The tradition reached many western and southern regions only in the 20th century.
+
+## Not on the same day everywhere
+Each state has its own calendar. In 2027, for example, the summer holidays in Hesse end on 6 August and in Bavaria on 13 September. So some children know half the alphabet before others have packed their bags. The reason is explained in [why the holidays start at different times](tag:07-01).
+
+The day of the week differs too. In Saxony, families usually celebrate on the Saturday before lessons begin. In many other places the ceremony is on a weekday. The invitation from the school tells you the exact day.
+
+## What to say and what to ask
+- {Alles Gute zur Einschulung!} All the best for your first day at school!
+- {Viel Spaß in der Schule!} Have fun at school!
+- {Freust du dich schon auf die Schule?} Are you looking forward to school?
+- {Was war in deiner Schultüte?} What was in your school cone?
+
+If your own child starts school, ask at the {Kindergarten}: {Basteln die Kinder ihre Schultüten selbst?} In some groups the parents make them together. You can also buy one ready-made.
+
+> In conversation, {ein Schulkind} is a proud word for a six-year-old. {Jetzt bist du ein Schulkind!} is a lovely thing to hear.
+
+What comes after primary school is another story. You can read it in [how the German school system works](tag:01-16).
+
+quiz: A neighbour tells you: {Unsere Tochter wird am Samstag eingeschult.} What happens on Saturday?
+- [ ] She finishes school.
+- [x] She starts primary school.
+- [ ] She changes to another class.
+! {Eingeschult werden} means to start school in year one. Finishing school would be {die Schule abschließen}.
+=== de
+titel: Die Einschulung: Warum Kinder eine Schultüte bekommen
+seo: Einschulung und Schultüte: Tradition einfach erklärt
+meta: Was passiert bei der Einschulung, woher kommt die Schultüte und warum beginnt die Schule nicht überall am gleichen Tag? Einfach erklärt.
+alt: Ein Junge mit rotem Schulranzen steht vor drei Wegen zu drei verschiedenen Schulen
+---
+Ein kleines Kind trägt einen neuen Schulranzen und eine große bunte Tüte. Es ist aufgeregt, denn es ist sein erster Schultag. Die Tüte heißt Schultüte.
+
+## So läuft der Tag ab
+Die meisten Kinder kommen mit sechs Jahren in die Schule. Viele Schulen machen eine kleine Feier. Ältere Kinder singen oder spielen Theater. Danach geht die neue Klasse in ihr Zimmer und hat die erste kurze Stunde.
+
+Eltern, Großeltern und Paten kommen oft mit. In der Schultüte sind Süßigkeiten und kleine Geschenke, zum Beispiel Stifte, ein Buch oder ein Ball.
+
+## Woher kommt die Schultüte?
+Die Tradition ist alt. Der älteste bekannte Bericht kommt aus Sachsen, aus dem Jahr 1781 oder 1782. Auch in Thüringen kannte man sie früh. Man erzählte den Kindern von einem Baum beim Lehrer. An diesem Baum wuchsen Tüten. Waren sie groß genug, dann begann die Schule.
+
+Im Osten sagen viele Menschen „Zuckertüte“. Dort hat die Tüte oft sechs Ecken. Im Westen ist sie meistens rund.
+
+## Nicht überall am gleichen Tag
+Jedes Bundesland hat andere Ferien. 2027 enden die Sommerferien in Hessen am 6. August, in Bayern erst am 13. September. In Sachsen feiern die Familien meistens am Samstag vor dem ersten Schultag. An vielen anderen Orten ist die Feier an einem Wochentag. Mehr dazu steht im Text über die [Sommerferien](tag:07-01).
+
+## Was kann man sagen?
+- Alles Gute zur Einschulung!
+- Viel Spaß in der Schule!
+- Freust du dich schon auf die Schule?
+- Was war in deiner Schultüte?
+
+> Dein Kind kommt bald in die Schule? Frag im Kindergarten: „Basteln die Kinder ihre Schultüten selbst?“
+
+Wie es nach der Grundschule weitergeht, liest du im Text über das [Schulsystem](tag:01-16).
+
+quiz: Eine Nachbarin sagt: „Unsere Tochter wird am Samstag eingeschult.“ Was passiert am Samstag?
+- [ ] Die Tochter ist mit der Schule fertig.
+- [x] Die Tochter kommt in die erste Klasse.
+- [ ] Die Tochter wechselt die Klasse.
+! „Eingeschult werden“ heißt: Ein Kind beginnt mit der Schule.
+=== ar
+titel: اليوم الأول في المدرسة الألمانية وقصة Schultüte
+seo: ما هي Schultüte؟ اليوم الأول في المدرسة الألمانية
+meta: لماذا يحمل الأطفال في ألمانيا قمعًا ورقيًا كبيرًا في أول يوم مدرسي؟ أصل Schultüte، ومواعيد بدء الدراسة، وعبارات التهنئة بالألمانية.
+alt: طفل يحمل حقيبة مدرسية حمراء ويقف أمام ثلاثة طرق تؤدي إلى ثلاث مدارس مختلفة
+---
+إذا رأيت في أواخر الصيف طفلًا يحمل قمعًا ورقيًا ملونًا يكاد يبلغ طوله، فقد بدأ حياته المدرسية. القمع اسمه {die Schultüte}، واليوم اسمه {die Einschulung}، وهو عند كثير من الأسر عيد صغير.
+
+## ماذا يحدث في هذا اليوم؟
+يدخل معظم الأطفال المدرسة في السادسة. تقيم مدارس كثيرة حفلًا قصيرًا يغني فيه التلاميذ الأكبر سنًا أو يمثلون، ثم يذهب الأطفال الجدد إلى صفهم لحصة أولى قصيرة، والأهل والأجداد ينتظرونهم في الخارج.
+
+وفي القمع حلويات وأشياء صغيرة نافعة: أقلام، أو كتاب، أو كرة. وكثيرًا ما تأكل العائلة معًا بعد ذلك.
+
+## من أين جاءت العادة؟
+أقدم خبر معروف عنها من ساكسونيا، ويعود إلى عام 1781 أو 1782. ثم تكررت الأخبار من ساكسونيا وتورينغن، ومنها خبر من مدينة {Jena} عام 1817. وكان الكبار يحكون للأطفال عن شجرة في بيت المعلم تنمو عليها الأقماع، فإذا كبرت بما يكفي حان وقت المدرسة.
+
+وما زال كثيرون في شرق ألمانيا يسمونها {die Zuckertüte}، أي «قمع السكر»، وهي هناك سداسية الأضلاع في الغالب، بينما هي مستديرة عادةً في الغرب. ولم تصل العادة إلى مناطق كثيرة في الغرب والجنوب إلا في القرن العشرين.
+
+## لا تبدأ المدرسة في يوم واحد
+لكل ولاية تقويمها. ففي عام 2027 مثلًا تنتهي العطلة الصيفية في هيسن يوم 6 أغسطس، وفي بافاريا يوم 13 سبتمبر. وفي ساكسونيا تحتفل الأسر عادةً يوم السبت السابق لبدء الدروس، أما في أماكن كثيرة أخرى فالحفل في يوم من أيام الأسبوع. اعتمد على رسالة المدرسة، وتجد سبب اختلاف المواعيد في [مقال العطلة الصيفية](tag:07-01).
+
+## ماذا تقول للطفل وأهله؟
+- {Alles Gute zur Einschulung!} أطيب التمنيات بمناسبة دخول المدرسة!
+- {Viel Spaß in der Schule!} أتمنى لك وقتًا ممتعًا في المدرسة!
+- {Freust du dich schon auf die Schule?} هل أنت متشوق إلى المدرسة؟
+- {Was war in deiner Schultüte?} ماذا كان في قمعك؟
+
+> إن كان طفلك سيدخل المدرسة قريبًا فاسأل في الروضة: {Basteln die Kinder ihre Schultüten selbst?} هل يصنع الأطفال أقماعهم بأنفسهم؟ ويمكنك أيضًا شراؤها جاهزة.
+
+أما ما يأتي بعد المرحلة الابتدائية فتقرؤه في [مقال النظام المدرسي الألماني](tag:01-16).
+
+quiz: تقول لك جارتك: {Unsere Tochter wird am Samstag eingeschult.} ماذا سيحدث يوم السبت؟
+- [ ] تنهي ابنتها المدرسة.
+- [x] تبدأ ابنتها الصف الأول.
+- [ ] تنتقل ابنتها إلى صف آخر.
+! {Eingeschult werden} تعني أن يبدأ الطفل المدرسة في الصف الأول.

@@ -1,0 +1,154 @@
+tag: 04-09
+stufe: A2
+slug_de: aprilwetter-woerter-fuer-wechselhaftes-wetter
+links: vocabulary, a2, listening
+siehe: 01-14, 03-01, 04-01
+vokabeln:
+- der Schauer, - | shower (of rain) | زخّة مطر
+- wechselhaft | changeable | متقلّب
+- die Wolke, -n | cloud | غيمة، سحابة
+- bewölkt | cloudy | غائم
+- der Regenbogen, ¨- | rainbow | قوس قزح
+- das Gewitter, - | thunderstorm | عاصفة رعدية
+- der Regenschirm, -e | umbrella | مظلة
+- aufhören, hört auf, hat aufgehört | to stop | يتوقف
+=== en
+titel: Aprilwetter: German words for changeable weather
+seo: German weather words for April: Schauer, Wolke & co.
+meta: Schauer, heiter, wechselhaft, Graupeln: German words for April weather, how to read a forecast and why sun and hail can share one afternoon.
+alt: A child with an umbrella stands under big clouds while paper falls from the sky
+---
+{Schirm auf, Schirm zu, Schirm auf.} Umbrella up, umbrella down, umbrella up. That is a walk in April, and German has a rhyme for it: {April, April, der macht, was er will.} April does what it wants. The weather itself is called {das Aprilwetter}, and people use the word in other months too.
+
+## What can happen in one hour
+- {Die Sonne scheint.} The sun is shining.
+- {Es ist bewölkt.} It is cloudy.
+- {Es gibt einen Schauer.} There is a shower.
+- {Der Regen hört auf.} The rain stops.
+- {Man sieht einen Regenbogen.} You can see a rainbow.
+
+A {Schauer} is short and begins suddenly. {Der Dauerregen} is the opposite: it rains for hours. If there is lightning and thunder, it is {das Gewitter}. {Es blitzt und donnert.}
+
+One word belongs to spring in particular: {die Graupeln} (plural). These are small, soft white balls of ice, something between snow and hail. If you need the words for real snow and ice, they are in our list for [winter weather](tag:01-14).
+
+## Reading the forecast
+Forecasts love short phrases without a verb. Four of them come up all the time in spring:
+
+| Forecast | Meaning |
+| {heiter bis wolkig} | sun and clouds, mostly friendly |
+| {wechselhaft} | changeable |
+| {vereinzelt Schauer} | showers in a few places |
+| {zeitweise Regen} | rain at times |
+
+{Heiter} also describes a person in a cheerful mood. On a weather map it means that there are only a few clouds.
+
+## Why April is like this
+In spring the sun is already strong enough to warm the ground. High up, cold air from the north can still flow in. The warm air rises quickly, thick clouds form, a shower falls, and soon the sun is back. So a dry street and a wet street may be only a few minutes apart.
+
+> Germans call the right clothes for this {der Zwiebellook}, the onion look: several thin layers that you can put on and take off. {Zieh lieber eine Jacke mehr an!}
+
+## Sentences for the bus stop
+- {Eben hat noch die Sonne geschienen!} The sun was shining just a moment ago!
+- {Hast du einen Schirm dabei?} Do you have an umbrella with you?
+- {Typisch April!} Typical April!
+- {Morgen soll es besser werden.} It is supposed to get better tomorrow.
+
+Try a small exercise this week. Look out of the window three times a day and write one sentence each time. After a few days you will have used most of these words. Spring has calmer sides as well, and [the beginning of spring](tag:03-01) has more than one date.
+
+quiz: The forecast says: {Morgen wird es wechselhaft.} What should you expect?
+- [ ] {Es regnet den ganzen Tag.}
+- [x] {Mal scheint die Sonne, mal regnet es.}
+- [ ] {Die Sonne scheint den ganzen Tag.}
+! {Wechselhaft} comes from {wechseln}, to change. {Mal …, mal …} means "now this, now that".
+=== de
+titel: Aprilwetter: Wörter für Sonne, Regen und alles dazwischen
+seo: Aprilwetter: Wörter und Sätze für wechselhaftes Wetter
+meta: Schauer, bewölkt, wechselhaft: Lerne Wörter für das Wetter im April, verstehe kurze Wetterberichte und sprich an der Haltestelle über das Wetter.
+alt: Ein Kind mit Regenschirm steht unter großen Wolken, Blätter aus Papier fallen vom Himmel
+---
+Schirm auf, Schirm zu, Schirm auf: So ist ein Spaziergang im April. Ein bekannter Reim sagt: „April, April, der macht, was er will.“
+
+## Das Wetter in einer Stunde
+- Die Sonne scheint.
+- Es ist bewölkt.
+- Es gibt einen Schauer.
+- Der Regen hört auf.
+- Man sieht einen Regenbogen.
+
+Ein Schauer ist kurz und beginnt plötzlich. Dauerregen ist das Gegenteil: Es regnet viele Stunden. Bei einem Gewitter blitzt und donnert es.
+
+Im Frühling fallen manchmal auch Graupeln. Das sind kleine, weiche Kugeln aus Eis. Wörter für Schnee und Eis findest du beim [Winterwetter](tag:01-14).
+
+## Den Wetterbericht verstehen
+
+| Im Wetterbericht | Das bedeutet |
+| heiter bis wolkig | Es gibt Sonne und Wolken. |
+| wechselhaft | Das Wetter ändert sich oft. |
+| vereinzelt Schauer | An wenigen Orten regnet es kurz. |
+| zeitweise Regen | Manchmal regnet es. |
+
+## Warum ist das im April so?
+Die Sonne ist schon stark und macht den Boden warm. Oben ist die Luft aber oft noch sehr kalt. Die warme Luft steigt schnell nach oben, und es entstehen dicke Wolken. Dann regnet es kurz, und bald scheint wieder die Sonne.
+
+> Viele Leute tragen im April den Zwiebellook: mehrere dünne Kleidungsstücke übereinander, wie bei einer Zwiebel.
+
+## Sätze für die Haltestelle
+- Eben hat noch die Sonne geschienen!
+- Hast du einen Schirm dabei?
+- Typisch April!
+- Morgen soll es besser werden.
+
+Schau diese Woche dreimal am Tag aus dem Fenster und schreib jedes Mal einen Satz. Du willst wissen, wann der Frühling anfängt? Das steht [in diesem Text über den Frühlingsanfang](tag:03-01).
+
+quiz: Im Wetterbericht hörst du: „Morgen wird es wechselhaft.“ Was passiert morgen?
+- [ ] Es regnet den ganzen Tag.
+- [x] Mal scheint die Sonne, mal regnet es.
+- [ ] Die Sonne scheint den ganzen Tag.
+! „Wechselhaft“ kommt von „wechseln“. Das Wetter bleibt nicht gleich, sondern ändert sich oft.
+=== ar
+titel: طقس أبريل بالألمانية: كلمات للجو المتقلب
+seo: كلمات الطقس المتقلب بالألمانية: Aprilwetter
+meta: كلمات ألمانية لطقس الربيع المتقلب مثل Schauer وwechselhaft وheiter، وكيف تفهم النشرة الجوية، وجمل بسيطة للحديث عن الجو عند موقف الحافلة.
+alt: طفل يحمل مظلة تحت غيوم كبيرة وأوراق تتساقط من السماء
+---
+{Schirm auf, Schirm zu, Schirm auf.} تفتح المظلة ثم تغلقها ثم تفتحها من جديد: هكذا تكون النزهة في أبريل. ويقول الألمان في ذلك قولًا مسجوعًا: {April, April, der macht, was er will.} أي إن أبريل يفعل ما يشاء. ومن هنا كلمة {das Aprilwetter} للجو الذي لا يستقر على حال.
+
+## ما قد يحدث في ساعة واحدة
+- {Die Sonne scheint.} الشمس ساطعة.
+- {Es ist bewölkt.} الجو غائم.
+- {Es gibt einen Schauer.} تهطل زخّة مطر.
+- {Der Regen hört auf.} يتوقف المطر.
+- {Man sieht einen Regenbogen.} يظهر قوس قزح.
+
+{Der Schauer} قصير ويبدأ فجأة، وعكسه {der Dauerregen}، أي مطر يستمر ساعات. وإذا رافقه برق ورعد فهو {das Gewitter}: {Es blitzt und donnert.} لاحظ أن الألمانية تستعمل هنا ضمير {es} فاعلًا، بينما نقول في العربية «أبرقت السماء وأرعدت».
+
+وفي الربيع قد تسقط {die Graupeln}، وهي حبيبات جليد بيضاء صغيرة وطرية بين الثلج والبرَد. أما كلمات الثلج والجليد فتجدها في [كلمات طقس الشتاء](tag:01-14).
+
+## افهم النشرة الجوية
+تحب النشرات الجوية العبارات القصيرة بلا فعل:
+
+| في النشرة | المعنى |
+| {heiter bis wolkig} | شمس مع بعض الغيوم |
+| {wechselhaft} | متقلّب |
+| {vereinzelt Schauer} | زخّات في أماكن قليلة |
+| {zeitweise Regen} | مطر بين حين وآخر |
+
+وكلمة {heiter} تصف أيضًا إنسانًا مرحًا، أما في النشرة فمعناها أن الغيوم قليلة.
+
+## لماذا يتقلب الجو في أبريل؟
+الشمس في الربيع قوية بما يكفي لتدفئة الأرض، بينما قد يصل في الطبقات العليا هواء بارد من الشمال. يصعد الهواء الدافئ بسرعة فتتكون غيوم كثيفة، ثم تهطل زخّة، وبعد قليل تعود الشمس.
+
+> اللباس المناسب لهذا الجو اسمه {der Zwiebellook}، أي «مظهر البصلة»: طبقات رقيقة تلبسها وتخلعها بحسب الحاجة.
+
+## جمل عند موقف الحافلة
+- {Eben hat noch die Sonne geschienen!} كانت الشمس ساطعة قبل لحظة!
+- {Hast du einen Schirm dabei?} هل معك مظلة؟
+- {Morgen soll es besser werden.} يُتوقع أن يتحسن الجو غدًا.
+
+انظر من النافذة ثلاث مرات في اليوم هذا الأسبوع واكتب جملة في كل مرة. وللمزيد عن هذا الفصل اقرأ [متى يبدأ الربيع في ألمانيا](tag:03-01).
+
+quiz: تسمع في النشرة: {Morgen wird es wechselhaft.} ماذا تتوقع غدًا؟
+- [ ] {Es regnet den ganzen Tag.}
+- [x] {Mal scheint die Sonne, mal regnet es.}
+- [ ] {Die Sonne scheint den ganzen Tag.}
+! {Wechselhaft} من الفعل {wechseln}، أي يتبدل. وعبارة {mal …, mal …} معناها «تارةً كذا وتارةً كذا».

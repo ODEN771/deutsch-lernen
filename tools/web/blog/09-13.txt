@@ -1,0 +1,148 @@
+tag: 09-13
+stufe: B1
+slug_de: bundestagswahl-einfach-erklaert
+links: b1, reading, exams
+siehe: 03-13, 05-23, 05-09
+vokabeln:
+- die Wahl, -en | election; choice | انتخابات؛ اختيار
+- die Stimme, -n | vote; voice | صوت (انتخابي، بشري)
+- der Wahlkreis, -e | constituency | دائرة انتخابية
+- der Stimmzettel, - | ballot paper | ورقة الاقتراع
+- der Kandidat, -en / die Kandidatin, -nen | candidate | مرشح / مرشحة
+- wahlberechtigt | entitled to vote | له حق الانتخاب
+- die Briefwahl (Sg.) | postal voting | التصويت بالبريد
+=== en
+titel: How German elections work: two votes, one parliament
+seo: How German elections work: the two votes explained
+meta: First vote, second vote, the 5 percent rule and 630 seats: how the election of the Bundestag works, who may vote and which German words you will need.
+alt: Three friends put envelopes into a ballot box, with the Reichstag building behind them
+---
+On a German ballot paper for the national election you make two crosses. The one on the right matters more for the result, although it is called the second vote. Once you understand this, most election reports become readable.
+
+This article describes the rules as of the end of 2026. What the elected parliament does is explained in [how Germany is governed](tag:03-13).
+
+## Two votes on one paper
+
+| | {Erststimme} | {Zweitstimme} |
+| You choose | a person in your constituency | a party's list in your state |
+| Side of the paper | left | right |
+| Effect | who may represent the {Wahlkreis} | how many seats each party gets |
+
+There are 299 constituencies. The {Bundestag} has had a fixed size of 630 seats since a reform in 2023, first used in the election of 2025.
+
+The reform has another consequence. Winning a constituency is no longer a guarantee. A party candidate only gets the seat if the party has enough second votes to cover it. {Die Zweitstimme entscheidet über die Sitze.}
+
+## The 5 percent rule
+Not every party on the ballot enters parliament. A party normally needs at least 5 percent of the valid second votes in the whole country. This is {die Fünf-Prozent-Hürde}.
+
+There is an exception: a party below 5 percent still takes part if its candidates come first in at least three constituencies. Parliament had removed this exception, but in 2024 the Federal Constitutional Court ordered that it stays until there is a new law. Parties of national minorities are exempt from the hurdle.
+
+Politicians have been discussing another reform. Before the next regular election, due in 2029, check the current rules at {bundeswahlleiterin.de}.
+
+## Who may vote?
+- **National election:** German citizens aged 18 or over who have lived in Germany for at least three months. Special rules apply to Germans abroad.
+- **Local elections:** citizens of other EU countries may vote in the place where they live, too. The minimum age is 16 in many states and 18 in others.
+- **State elections:** German citizens. Each state sets the age.
+
+People without German or EU citizenship cannot vote in any of these. You do not have to vote in Germany: there is a right, but no duty.
+
+## Words around election day
+Voters get a letter, {die Wahlbenachrichtigung}. They go to {das Wahllokal}, the polling station, or choose {die Briefwahl} and vote by post. After polling closes at 6 p.m. you hear {die Prognose} and later {die Hochrechnung}, projections made before the final result.
+
+> {Wählen} takes the accusative, {stimmen} needs {für} or {gegen}: {Sie wählt eine Partei. Er stimmt für den Vorschlag.}
+
+quiz: Which vote decides how many seats a party gets in the {Bundestag}?
+- [ ] {die Erststimme}
+- [x] {die Zweitstimme}
+- [ ] {die Briefwahl}
+! The {Zweitstimme} goes to a party list and decides the share of seats. {Die Briefwahl} is only a way of voting: by post.
+=== de
+titel: Bundestagswahl: zwei Stimmen, ein Parlament
+seo: Bundestagswahl einfach erklärt: Erst- und Zweitstimme
+meta: Was ist die Erststimme, was ist die Zweitstimme und wer darf wählen? Die Bundestagswahl in einfachem Deutsch, mit Tabelle, Wörtern und einem kleinen Quiz.
+alt: Drei Freunde stecken Umschläge in eine Wahlurne, hinter ihnen steht das Reichstagsgebäude
+---
+Bei der Bundestagswahl macht man zwei Kreuze auf dem Stimmzettel. Das zweite Kreuz ist für das Ergebnis besonders wichtig. Hier liest du, warum das so ist. Alle Regeln haben den Stand Ende 2026.
+
+## Zwei Stimmen
+
+| | Erststimme | Zweitstimme |
+| Man wählt | eine Person im Wahlkreis | die Landesliste einer Partei |
+| Auf dem Stimmzettel | links | rechts |
+| Wirkung | Wer kann den Wahlkreis vertreten? | Wie viele Sitze bekommt eine Partei? |
+
+Es gibt 299 Wahlkreise. Der Bundestag hat 630 Sitze. So steht es seit der Reform von 2023 im Gesetz.
+
+Wer für eine Partei im Wahlkreis gewinnt, bekommt nicht automatisch einen Sitz. Die Partei braucht dafür auch genug Zweitstimmen.
+
+## Die Fünf-Prozent-Hürde
+Eine Partei braucht normalerweise mindestens fünf Prozent der gültigen Zweitstimmen. Mit weniger Stimmen bekommt sie keine Sitze. Es gibt eine Ausnahme: Die Partei liegt mit ihren Kandidatinnen und Kandidaten in mindestens drei Wahlkreisen auf Platz eins. Diese Regel gilt nach einem Urteil des Bundesverfassungsgerichts von 2024, bis es ein neues Gesetz gibt. Für Parteien nationaler Minderheiten gilt die Hürde nicht.
+
+Die Politik diskutiert über eine weitere Reform. Die nächste reguläre Wahl ist 2029. Prüf vorher die aktuellen Regeln auf bundeswahlleiterin.de.
+
+## Wer darf wählen?
+- **Bundestagswahl:** Deutsche ab 18 Jahren, die seit mindestens drei Monaten in Deutschland wohnen. Für Deutsche im Ausland gibt es besondere Regeln.
+- **Kommunalwahl:** Hier dürfen auch Bürgerinnen und Bürger aus anderen EU-Ländern wählen. In vielen Bundesländern geht das ab 16, in anderen ab 18.
+- **Landtagswahl:** Hier wählen deutsche Staatsangehörige. Das Alter bestimmt jedes Land selbst.
+
+Wählen ist in Deutschland ein Recht, aber keine Pflicht.
+
+## Wörter für den Wahltag
+Vor der Wahl kommt ein Brief: die Wahlbenachrichtigung. Man wählt im Wahllokal oder per Briefwahl. Um 18 Uhr schließen die Wahllokale. Dann hört man die erste Prognose und später eine Hochrechnung.
+
+> Wählen + Akkusativ: Sie wählt eine Partei. Stimmen für + Akkusativ: Er stimmt für den Vorschlag.
+
+Was der Bundestag nach der Wahl macht, steht im Artikel über [Bund, Länder und Gemeinden](tag:03-13).
+
+quiz: Welche Stimme entscheidet, wie viele Sitze eine Partei im Bundestag bekommt?
+- [ ] die Erststimme
+- [x] die Zweitstimme
+- [ ] die Briefwahl
+! Die Zweitstimme geht an die Liste einer Partei. Sie bestimmt die Zahl der Sitze. Bei der Briefwahl wählt man mit der Post.
+=== ar
+titel: كيف تجري الانتخابات في ألمانيا؟ صوتان وبرلمان واحد
+seo: الانتخابات الألمانية: ما الفرق بين الصوتين؟
+meta: شرح محايد لانتخابات البرلمان الألماني: الصوت الأول والصوت الثاني، ونسبة الخمسة في المئة، وعدد المقاعد، ومن يحق له التصويت، مع أهم المفردات.
+alt: ثلاثة أصدقاء يضعون مظاريف في صندوق اقتراع وخلفهم مبنى الرايخستاغ
+---
+من ينتخب في ألمانيا نواب البرلمان الاتحادي يضع علامتين على الورقة نفسها. وقد يبدو الاسم مضللًا: فالصوت «الثاني» هو الذي يحدد نصيب كل حزب من المقاعد. ما يلي هو القواعد السارية حتى نهاية عام 2026.
+
+## صوتان على ورقة واحدة
+
+| | {Erststimme} | {Zweitstimme} |
+| تختار | شخصًا في دائرتك الانتخابية | قائمة حزب في ولايتك |
+| مكانه في الورقة | اليسار | اليمين |
+| أثره | من قد يمثل الدائرة | عدد مقاعد كل حزب |
+
+في ألمانيا 299 دائرة انتخابية، وعدد مقاعد {Bundestag} ثابت عند 630 مقعدًا منذ إصلاح عام 2023، وقد طُبّق أول مرة في انتخابات عام 2025.
+
+ومن نتائج هذا الإصلاح أن الفوز في الدائرة لم يعد يضمن المقعد: لا يدخل مرشح الحزب البرلمان إلا إذا كانت أصوات حزبه الثانية تكفي لتغطية مقعده.
+
+## حاجز الخمسة في المئة
+يحتاج الحزب عادة إلى 5 في المئة على الأقل من الأصوات الثانية الصحيحة في البلاد كلها. وهذا هو {die Fünf-Prozent-Hürde}، وكلمة {Hürde} تعني حاجزًا يُقفز فوقه كما في الرياضة.
+
+وهناك استثناء: يشارك الحزب في توزيع المقاعد وإن لم يبلغ هذه النسبة، إذا حلّ مرشحوه في المركز الأول في ثلاث دوائر على الأقل. وقد أبقت المحكمة الدستورية الاتحادية هذا الاستثناء في حكمها عام 2024 إلى أن يصدر قانون جديد. كما أن أحزاب الأقليات القومية معفاة من الحاجز.
+
+والنقاش في إصلاح آخر ما زال جاريًا، والانتخابات العادية المقبلة موعدها عام 2029. فراجع القواعد حينها في الموقع الرسمي {bundeswahlleiterin.de}.
+
+## من يحق له التصويت؟
+- **الانتخابات الاتحادية:** المواطنون الألمان من سن 18 عامًا، بشرط الإقامة في ألمانيا ثلاثة أشهر على الأقل. وللألمان في الخارج قواعد خاصة.
+- **الانتخابات المحلية:** يحق كذلك لمواطني دول الاتحاد الأوروبي الأخرى التصويت حيث يسكنون. والسن الأدنى 16 عامًا في ولايات كثيرة و18 في غيرها.
+- **انتخابات الولايات:** المواطنون الألمان، وتحدد كل ولاية السن.
+
+أما من لا يحمل الجنسية الألمانية ولا جنسية دولة من الاتحاد الأوروبي فلا يصوّت في هذه الانتخابات. والتصويت في ألمانيا حق وليس واجبًا.
+
+## كلمات يوم الانتخاب
+تصل إلى الناخب رسالة اسمها {die Wahlbenachrichtigung}، فيذهب إلى مركز الاقتراع {das Wahllokal} أو يصوّت بالبريد {die Briefwahl}. وبعد إغلاق المراكز في السادسة مساءً تسمع في الأخبار {die Prognose} ثم {die Hochrechnung}، وهما تقديران يسبقان النتيجة النهائية.
+
+ومن اللطيف أن {die Stimme} مثل كلمة «صوت» في العربية تمامًا: صوت الإنسان، وصوته في الانتخابات.
+
+> {wählen} يأخذ {Akkusativ} مباشرة: {Sie wählt eine Partei.} أما {stimmen} فيحتاج إلى حرف جر: {Er stimmt für den Vorschlag.}
+
+ولتعرف ما يفعله البرلمان بعد انتخابه، اقرأ [كيف تُحكم ألمانيا](tag:03-13).
+
+quiz: أي صوت يحدد عدد مقاعد الحزب في {Bundestag}؟
+- [ ] {die Erststimme}
+- [x] {die Zweitstimme}
+- [ ] {die Briefwahl}
+! يذهب {die Zweitstimme} إلى قائمة الحزب ويحدد نصيبه من المقاعد. أما {die Briefwahl} فهي طريقة للتصويت بالبريد فقط.

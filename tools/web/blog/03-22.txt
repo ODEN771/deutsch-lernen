@@ -1,0 +1,164 @@
+tag: 03-22
+stufe: A1
+slug_de: heute-gestern-uebermorgen-zeitwoerter
+links: vocabulary, a1, beginners
+siehe: 01-11, 01-08, 03-27
+vokabeln:
+- heute | today | اليوم
+- gestern | yesterday | أمس
+- morgen | tomorrow | غدًا
+- übermorgen | the day after tomorrow | بعد غد
+- vorgestern | the day before yesterday | أول أمس
+- der Kalender, - | calendar | التقويم
+- die Woche, -n | week | الأسبوع
+- der Termin, -e | appointment | الموعد
+=== en
+titel: Heute, gestern, übermorgen: German time words
+seo: German time words: heute, gestern, übermorgen and more
+meta: Learn German time expressions from vorgestern to übermorgen, tell morgen from Morgen, and use vor and in for "two days ago" and "in two days".
+alt: A wall calendar and an open diary beside a window
+---
+German has one word for "the day after tomorrow": {übermorgen}. People really use it, just like its partner {vorgestern}, the day before yesterday. Together with three words you may already know, they cover five days.
+
+## Five days in five words
+
+| Word | If today is Wednesday |
+| {vorgestern} | {Montag} |
+| {gestern} | {Dienstag} |
+| {heute} | {Mittwoch} |
+| {morgen} | {Donnerstag} |
+| {übermorgen} | {Freitag} |
+
+{Über} means "over" here: you jump over tomorrow. {Heute arbeite ich, morgen lerne ich, und übermorgen habe ich frei.}
+
+## {Morgen} or {Morgen}?
+With a small letter, {morgen} is "tomorrow". With a capital, {der Morgen} is "the morning". You can combine a day with a part of the day:
+
+- {heute Morgen} – this morning
+- {heute Abend} – this evening, tonight
+- {gestern Abend} – yesterday evening
+- {morgen Nachmittag} – tomorrow afternoon
+- {morgen früh} – tomorrow morning
+
+The last one avoids {morgen Morgen}, which sounds strange to most people.
+
+## Counting forwards and backwards
+For "ago", German puts {vor} in front of the time. For the future you need {in}. Both take the dative here, so the plural gets an extra -n: {Tage}, but {Tagen}.
+
+- {vor zwei Tagen} – two days ago
+- {vor einer Woche} – a week ago
+- {in drei Tagen} – in three days
+- {in einem Monat} – in a month
+
+For weeks, months and years you can also say {letzte Woche} (last week), {diese Woche} (this week) and {nächste Woche} (next week).
+
+> {Am Montag} is one particular Monday. {Montags}, with a small letter and an -s, means every Monday: {Montags gehe ich schwimmen.}
+
+## Where the time goes in the sentence
+Put the time word first if you like, but then the verb comes next and the subject moves behind it: {Morgen gehe ich zum Arzt.} You can also say {Ich gehe morgen zum Arzt.} The rule behind it is explained in [why the German verb comes second](tag:01-11).
+
+Now open your own diary and write five sentences, one for each word in the table. Real appointments are easier to remember than invented ones: {Gestern war ich beim Friseur. Übermorgen habe ich einen Termin.} You will find more everyday topics on the [German vocabulary page](page:vocabulary).
+
+quiz: {Heute ist Montag. Welcher Tag ist übermorgen?}
+- [ ] {Dienstag}
+- [x] {Mittwoch}
+- [ ] {Samstag}
+! {Morgen} is {Dienstag}, and {übermorgen} is one day later: {Mittwoch}. {Samstag} was {vorgestern}.
+=== de
+titel: Gestern, heute, morgen: Zeitwörter für jeden Tag
+seo: Zeitwörter auf Deutsch: gestern, heute, übermorgen
+meta: Vorgestern, gestern, heute, morgen, übermorgen: Lerne die wichtigsten Zeitwörter mit einer Tabelle und mit kurzen Sätzen für deinen Kalender.
+alt: Ein Kalender an der Wand und ein offener Terminkalender am Fenster
+---
+Welcher Tag ist heute? Schau in deinen Kalender. Mit fünf Wörtern kannst du über fünf Tage sprechen.
+
+## Fünf Tage
+
+| Wort | Tag |
+| vorgestern | Montag |
+| gestern | Dienstag |
+| heute | Mittwoch |
+| morgen | Donnerstag |
+| übermorgen | Freitag |
+
+Heute arbeite ich. Morgen lerne ich. Übermorgen habe ich frei.
+
+## morgen und der Morgen
+Das Wort „morgen“ ist der nächste Tag. „Der Morgen“ ist ein Teil vom Tag. Man schreibt ihn groß.
+
+- Heute Morgen trinke ich Tee.
+- Heute Abend koche ich.
+- Morgen früh fahre ich nach Köln.
+- Gestern Abend war ich im Kino.
+
+## vor und in
+Für die Vergangenheit sagst du „vor“. Für die Zukunft sagst du „in“.
+
+- vor zwei Tagen
+- vor einer Woche
+- in drei Tagen
+- in einem Monat
+
+Du kannst auch sagen: letzte Woche, diese Woche, nächste Woche.
+
+> Am Montag = an einem Montag. Montags = jeden Montag. Montags gehe ich schwimmen.
+
+## Der Satz
+Das Zeitwort kann am Anfang stehen. Dann kommt das Verb und danach die Person: Morgen gehe ich zum Arzt. Du kannst auch sagen: Ich gehe morgen zum Arzt. Mehr dazu liest du im Artikel über [das Verb auf Position 2](tag:01-11).
+
+Schreib jetzt fünf Sätze über deine Woche. Zum Beispiel: Übermorgen habe ich einen Termin.
+
+quiz: Heute ist Montag. Welcher Tag ist übermorgen?
+- [ ] Dienstag
+- [x] Mittwoch
+- [ ] Samstag
+! Morgen ist Dienstag. Übermorgen ist Mittwoch.
+=== ar
+titel: heute و gestern و übermorgen: كلمات الزمن بالألمانية
+seo: كلمات الزمن بالألمانية: اليوم وأمس وغدًا وبعد غد
+meta: تعلّم كلمات الزمن الألمانية من أول أمس إلى بعد غد، والفرق بين morgen و Morgen، وكيف تقول «قبل يومين» و«بعد يومين» في جمل قصيرة وسهلة.
+alt: تقويم معلق على الجدار ومفكرة مفتوحة بجانب نافذة
+---
+«بعد غد» و«أول أمس» عبارتان نستخدمهما كل يوم، ولكل منهما في الألمانية كلمة واحدة: {übermorgen} و{vorgestern}. الفكرة موجودة في لغتك، فلم يبقَ إلا حفظ الكلمة.
+
+## خمسة أيام في خمس كلمات
+
+| الكلمة | المعنى | إذا كان اليوم الأربعاء |
+| {vorgestern} | أول أمس | {Montag} |
+| {gestern} | أمس | {Dienstag} |
+| {heute} | اليوم | {Mittwoch} |
+| {morgen} | غدًا | {Donnerstag} |
+| {übermorgen} | بعد غد | {Freitag} |
+
+مثال: {Heute arbeite ich, morgen lerne ich, und übermorgen habe ich frei.} اليوم أعمل، وغدًا أدرس، وبعد غد عندي عطلة.
+
+## حرف كبير يغيّر المعنى
+{morgen} بحرف صغير تعني «غدًا»، أما {der Morgen} بحرف كبير فتعني «الصباح». ويمكنك أن تجمع اليوم مع جزء منه:
+
+- {heute Morgen} صباح اليوم
+- {heute Abend} مساء اليوم
+- {gestern Abend} مساء أمس
+- {morgen früh} صباح الغد
+
+في العربية نبدأ بجزء اليوم فنقول «مساء أمس»، وفي الألمانية يأتي اليوم أولًا: {gestern Abend}. ويقول الناس {morgen früh} لأن {morgen Morgen} تبدو غريبة.
+
+## «قبل يومين» و«بعد يومين»
+للماضي نستخدم {vor} وللمستقبل {in}:
+
+- {vor zwei Tagen} قبل يومين
+- {vor einer Woche} قبل أسبوع
+- {in drei Tagen} بعد ثلاثة أيام
+- {in einem Monat} بعد شهر
+
+انتبه: {in} هنا تعني «بعد» وليست «في». فإذا قال لك أحد {in zwei Stunden}، فالموعد بعد ساعتين من الآن. ولا يوجد مثنى في الألمانية، فتقول {zwei Tage} بصيغة الجمع، وتصبح {zwei Tagen} بعد {vor} و{in}.
+
+> {Am Montag} يوم اثنين محدد، أما {montags} فتعني كل يوم اثنين: {Montags gehe ich schwimmen.}
+
+## أين تضع كلمة الزمن؟
+يمكنك أن تبدأ بها، وعندئذ يأتي الفعل بعدها مباشرة ثم الفاعل: {Morgen gehe ich zum Arzt.} والسبب تجده في مقال [ترتيب الجملة الألمانية](tag:01-11). والآن افتح مفكرتك واكتب خمس جمل عن أسبوعك، مثل {Übermorgen habe ich einen Termin.}
+
+quiz: {Heute ist Montag. Welcher Tag ist übermorgen?}
+- [ ] {Dienstag}
+- [x] {Mittwoch}
+- [ ] {Samstag}
+! {morgen} هو {Dienstag}، و{übermorgen} هو اليوم الذي يليه، أي {Mittwoch}. أما {Samstag} فكان {vorgestern}.

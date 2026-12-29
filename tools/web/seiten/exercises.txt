@@ -1,0 +1,244 @@
+links: grammar, a1, a2, b1
+=== en
+titel: German exercises online: six free questions from A1 to B1
+seo: German exercises online free: A1 to B1 with answers
+meta: Test your German with six free exercises from A1 to B1: articles, verb position, cases, Perfekt, prepositions and connectors, each with an explanation.
+alt: A woman holds a checklist next to a stopwatch
+---
+Six questions show you quite quickly where your German is solid and where it is not. They get harder from A1 to B1, and each answer comes with an explanation. You need no account: choose an option and read why it is right or wrong.
+
+## A1: articles and verb position
+The article belongs to the word, but some endings give it away. Nouns with {-ung}, {-heit} and {-keit} are feminine; small forms with {-chen} have a fixed gender too.
+
+quiz: Which article fits? {___ Mädchen heißt Lina.}
+- [ ] {Der}
+- [ ] {Die}
+- [x] {Das}
+! The ending {-chen} for small things makes a noun neuter, even for a girl: {das Mädchen}, {das Brötchen}. In {der Kuchen}, {-chen} is not an ending but part of the word.
+
+In a statement, the conjugated verb is the second element. That stays true when you begin with a time or a place.
+
+quiz: Which sentence is correct?
+- [ ] {Morgen ich fahre nach Bonn.}
+- [x] {Morgen fahre ich nach Bonn.}
+- [ ] {Morgen ich nach Bonn fahre.}
+! {Morgen} takes the first position, so the verb {fahre} comes second and {ich} follows it.
+
+If one of these was difficult, read the rules in the [German grammar overview](page:grammar) first and come back.
+
+## A2: cases, Perfekt and prepositions
+Some verbs always take the dative, although English uses a normal object: {helfen, danken, gefallen, gehören, antworten}. It is worth learning them as a small group.
+
+quiz: Which form fits? {Ich helfe ___.}
+- [ ] {mein Nachbar}
+- [ ] {meinen Nachbarn}
+- [x] {meinem Nachbarn}
+! {helfen} takes the dative. Masculine {mein} becomes {meinem}, and {Nachbar} adds {-n} in every case except the nominative singular.
+
+In the Perfekt you choose between {haben} and {sein}. Movement to a place and a change of state take {sein}. So do two very common verbs without any movement.
+
+quiz: Which word fits? {Wir ___ gestern zu Hause geblieben.}
+- [ ] {haben}
+- [x] {sind}
+- [ ] {werden}
+! {bleiben} forms the Perfekt with {sein}, although nothing moves. The other verb is {sein} itself: {Ich bin krank gewesen.}
+
+With {in}, {an}, {auf} and six other prepositions, the question decides: where to (accusative) or where (dative)? You will find more pairs in [Akkusativ or Dativ](tag:01-23).
+
+quiz: Which words fit? {Stell die Flasche bitte ___ Tisch.}
+- [x] {auf den}
+- [ ] {auf dem}
+- [ ] {auf der}
+! The bottle moves to a new place: where to? {der Tisch} becomes {den Tisch} in the accusative. Afterwards it stands {auf dem Tisch}.
+
+## B1: connecting sentences
+At B1 you link ideas. The connector must fit in meaning and in word order: {obwohl} and {weil} send the verb to the end, while {trotzdem} and {deshalb} are followed directly by the verb.
+
+quiz: Which word fits? {___ es stark regnete, gingen wir zwei Stunden spazieren.}
+- [ ] {Weil}
+- [ ] {Trotzdem}
+- [x] {Obwohl}
+! Heavy rain is a reason to stay at home, so you need a contrast. {Trotzdem} has the right meaning, but the verb would have to follow it: {Trotzdem gingen wir spazieren.}
+
+## What your result tells you
+- **Fewer than two correct answers:** work on A1 topics first, especially verb position and the accusative.
+- **Two or three correct:** A1 is mostly there. The dative and the Perfekt are good next steps.
+- **Four or five correct:** you are on the way through A2. Repeat the topic you missed before you start something new.
+- **All six correct:** try longer texts and your own sentences with {obwohl}, {trotzdem} and {deshalb}.
+
+Six questions are a hint, not a level test.
+
+> Turn every mistake into a sentence of your own. If you missed {auf den Tisch}, write three sentences with {stellen}, {legen} and {hängen}.
+
+## Exercises on Deutsch Step by Step
+The lessons use nine types of exercise. Each answer is checked immediately, with an explanation. Beyond the lessons there are dictations, flashcards with spaced repetition, a notebook that collects your mistakes, and eight learning games, for example for articles and sentence building. Every lesson ends with a test.
+
+The first ten lessons of the basic course are free and work without an account. The A1 to C1 lessons, games, tests and tools are part of Premium.
+
+faq: How often should I do exercises?
+Ten to fifteen minutes on most days works better than one long session a week. Mix old and new topics so that you have to choose the rule yourself.
+
+faq: Are exercises enough to learn German?
+They make forms secure, but you also need to use them. After each exercise, say or write two sentences about your own life with the same structure.
+=== de
+titel: Deutsch-Übungen: sechs Aufgaben von A1 bis B1
+seo: Deutsch-Übungen online kostenlos: A1 bis B1 mit Lösung
+meta: Teste dein Deutsch mit sechs kostenlosen Übungen: Artikel, Verbposition, Fälle, Perfekt, Präpositionen und Konnektoren. Mit Lösung und Erklärung.
+alt: Eine Frau hält eine Checkliste, neben ihr ist eine Stoppuhr
+---
+Mit sechs Aufgaben siehst du schnell, was du schon gut kannst. Die Aufgaben werden von A1 bis B1 schwerer. Zu jeder Antwort gibt es eine Erklärung. Du brauchst kein Konto.
+
+## A1: Artikel und Verbposition
+Manche Endungen zeigen den Artikel. Nomen mit -ung, -heit und -keit sind feminin. Auch die Verkleinerung mit -chen hat immer den gleichen Artikel.
+
+quiz: Welcher Artikel passt? ___ Mädchen heißt Lina.
+- [ ] Der
+- [ ] Die
+- [x] Das
+! Die Endung -chen macht ein Nomen klein und neutral: das Mädchen, das Brötchen. Bei „der Kuchen“ ist -chen keine Endung, es gehört zum Wort.
+
+Im Aussagesatz steht das konjugierte Verb auf Position 2. Das gilt auch, wenn der Satz mit einer Zeit beginnt.
+
+quiz: Welcher Satz ist richtig?
+- [ ] Morgen ich fahre nach Bonn.
+- [x] Morgen fahre ich nach Bonn.
+- [ ] Morgen ich nach Bonn fahre.
+! „Morgen“ steht auf Position 1. Dann kommt das Verb „fahre“ und danach „ich“.
+
+War das schwer? Dann lies zuerst die Regeln in der [Übersicht zur deutschen Grammatik](page:grammar).
+
+## A2: Fälle, Perfekt und Präpositionen
+Einige Verben brauchen immer den Dativ: helfen, danken, gefallen, gehören, antworten. Lerne sie als kleine Gruppe.
+
+quiz: Was passt? Ich helfe ___.
+- [ ] mein Nachbar
+- [ ] meinen Nachbarn
+- [x] meinem Nachbarn
+! „Helfen“ braucht den Dativ: mein → meinem. „Nachbar“ bekommt ein -n in allen Formen außer im Nominativ Singular.
+
+Im Perfekt nimmst du „haben“ oder „sein“. Bei Bewegung an einen Ort und bei einer Veränderung steht „sein“. Auch zwei sehr häufige Verben ohne Bewegung brauchen „sein“.
+
+quiz: Was passt? Wir ___ gestern zu Hause geblieben.
+- [ ] haben
+- [x] sind
+- [ ] werden
+! „Bleiben“ bildet das Perfekt mit „sein“. Das andere Verb ist „sein“: Ich bin krank gewesen.
+
+Bei „in“, „an“, „auf“ und sechs anderen Präpositionen fragst du: Wohin? (Akkusativ) oder Wo? (Dativ). Mehr Beispiele findest du bei [Akkusativ oder Dativ](tag:01-23).
+
+quiz: Was passt? Stell die Flasche bitte ___ Tisch.
+- [x] auf den
+- [ ] auf dem
+- [ ] auf der
+! Die Flasche kommt an einen neuen Ort: Wohin? Also Akkusativ. Danach steht sie auf dem Tisch.
+
+## B1: Sätze verbinden
+Ein Konnektor muss zum Sinn und zur Wortstellung passen. Nach „obwohl“ und „weil“ steht das Verb am Ende. Nach „trotzdem“ und „deshalb“ kommt direkt das Verb.
+
+quiz: Was passt? ___ es stark regnete, gingen wir zwei Stunden spazieren.
+- [ ] Weil
+- [ ] Trotzdem
+- [x] Obwohl
+! Bei starkem Regen bleibt man eher zu Hause. Du brauchst also einen Gegensatz. Nach „trotzdem“ müsste direkt das Verb stehen: Trotzdem gingen wir spazieren.
+
+## Dein Ergebnis
+- **Weniger als zwei richtig:** Übe zuerst A1, vor allem Verbposition und Akkusativ.
+- **Zwei oder drei richtig:** Lerne als Nächstes Dativ und Perfekt.
+- **Vier oder fünf richtig:** Du bist auf dem Weg durch A2. Wiederhole das Thema mit dem Fehler.
+- **Alle sechs richtig:** Lies längere Texte und schreib eigene Sätze mit „obwohl“, „trotzdem“ und „deshalb“.
+
+Das ist nur ein erster Hinweis und kein Einstufungstest.
+
+> Mach aus jedem Fehler einen eigenen Satz. So merkst du dir die Regel besser.
+
+## Übungen bei Deutsch Step by Step
+In den Lektionen gibt es neun Arten von Übungen. Du siehst sofort, ob deine Antwort richtig ist, und bekommst eine Erklärung. Dazu gibt es Diktate, Karteikarten, ein Fehlerheft und acht Lernspiele. Jede Lektion endet mit einem Test.
+
+Die ersten zehn Lektionen im Grundkurs sind kostenlos, auch ohne Konto. Die Lektionen von A1 bis C1, Spiele, Tests und Werkzeuge gehören zu Premium.
+
+faq: Wie oft soll ich üben?
+Übe an den meisten Tagen zehn bis fünfzehn Minuten. Das ist besser als einmal pro Woche sehr lange. Mische alte und neue Themen.
+
+faq: Reichen Übungen zum Deutschlernen?
+Übungen machen dich bei den Formen sicher. Sprich oder schreib danach noch zwei eigene Sätze mit der gleichen Struktur.
+=== ar
+titel: تمارين ألمانية مجانية من A1 إلى B1 مع الحلول
+seo: تمارين اللغة الألمانية مجانًا مع الحلول A1–B1
+meta: اختبر لغتك الألمانية بستة تمارين مجانية من A1 إلى B1: الأدوات وموقع الفعل والحالات والماضي وحروف الجر وأدوات الربط، ومع كل جواب شرح واضح.
+alt: امرأة تحمل قائمة مهام وبجانبها ساعة توقيت
+---
+ستة أسئلة تكفي لتعرف بسرعة أين تقف لغتك الألمانية على أرض ثابتة وأين تحتاج إلى مراجعة. تزداد الصعوبة من A1 إلى B1، ومع كل جواب شرح. لا تحتاج إلى حساب: اختر الجواب واقرأ السبب.
+
+## A1: الأدوات وموقع الفعل
+الأداة جزء من الكلمة، لكن بعض النهايات تكشفها. فالأسماء المنتهية بـ {-ung} و{-heit} و{-keit} مؤنثة، ولصيغة التصغير بـ {-chen} جنس ثابت أيضًا.
+
+quiz: ما الأداة المناسبة؟ {___ Mädchen heißt Lina.}
+- [ ] {Der}
+- [ ] {Die}
+- [x] {Das}
+! نهاية التصغير {-chen} تجعل الاسم محايدًا، حتى إن دل على فتاة: {das Mädchen} و{das Brötchen}. أما في {der Kuchen} فهي جزء من الكلمة وليست نهاية تصغير.
+
+في الجملة الخبرية يأتي الفعل المصرّف في الموقع الثاني، ويبقى هناك حتى إن بدأت الجملة بالزمان أو المكان.
+
+quiz: أي جملة صحيحة؟
+- [ ] {Morgen ich fahre nach Bonn.}
+- [x] {Morgen fahre ich nach Bonn.}
+- [ ] {Morgen ich nach Bonn fahre.}
+! {Morgen} تشغل الموقع الأول، فيأتي الفعل {fahre} ثانيًا وبعده {ich}.
+
+إذا وجدت صعوبة هنا فاقرأ القواعد أولًا في [النظرة الشاملة على قواعد الألمانية](page:grammar) ثم عد إلى التمارين.
+
+## A2: الحالات والماضي وحروف الجر
+بعض الأفعال يأخذ {Dativ} دائمًا، مع أن مقابله العربي قد يأخذ مفعولًا به عاديًا: {helfen, danken, gefallen, gehören, antworten}. احفظها مجموعةً واحدة.
+
+quiz: ما الصيغة المناسبة؟ {Ich helfe ___.}
+- [ ] {mein Nachbar}
+- [ ] {meinen Nachbarn}
+- [x] {meinem Nachbarn}
+! الفعل {helfen} يأخذ {Dativ}، فتصبح {mein} للمذكر {meinem}. والاسم {Nachbar} يأخذ {-n} في كل الصيغ ما عدا المفرد في {Nominativ}.
+
+في {Perfekt} تختار بين {haben} و{sein}. الانتقال إلى مكان وتغيّر الحالة يأخذان {sein}، وهناك فعلان شائعان جدًا بلا حركة يأخذانه أيضًا.
+
+quiz: ما الكلمة المناسبة؟ {Wir ___ gestern zu Hause geblieben.}
+- [ ] {haben}
+- [x] {sind}
+- [ ] {werden}
+! الفعل {bleiben} يكوّن الماضي مع {sein} مع أنه لا يدل على حركة. والفعل الآخر هو {sein} نفسه: {Ich bin krank gewesen.}
+
+مع {in} و{an} و{auf} وستة حروف أخرى يحسم السؤال الحالة: إلى أين؟ ({Akkusativ}) أم أين؟ ({Dativ}). وتجد أمثلة أخرى في [متى نسأل «إلى أين؟» ومتى نسأل «أين؟»](tag:01-23).
+
+quiz: ما المناسب؟ {Stell die Flasche bitte ___ Tisch.}
+- [x] {auf den}
+- [ ] {auf dem}
+- [ ] {auf der}
+! الزجاجة تنتقل إلى مكان جديد، والسؤال «إلى أين؟»، فيصبح {der Tisch} في {Akkusativ} {den Tisch}. وبعد ذلك تكون {auf dem Tisch}.
+
+## B1: ربط الجمل
+في B1 تربط الأفكار بعضها ببعض. ويجب أن تناسب أداة الربط المعنى وترتيب الكلمات معًا: بعد {obwohl} و{weil} يذهب الفعل إلى آخر الجملة، وبعد {trotzdem} و{deshalb} يأتي الفعل مباشرة.
+
+quiz: ما الكلمة المناسبة؟ {___ es stark regnete, gingen wir zwei Stunden spazieren.}
+- [ ] {Weil}
+- [ ] {Trotzdem}
+- [x] {Obwohl}
+! المطر الشديد سبب للبقاء في البيت، فنحتاج إلى أداة تدل على التناقض: «مع أن». أما {trotzdem} فمعناها قريب، لكن الفعل يأتي بعدها مباشرة: {Trotzdem gingen wir spazieren.}
+
+## ماذا تعني نتيجتك؟
+- **أقل من جوابين صحيحين:** ابدأ بموضوعات A1، وخاصة موقع الفعل و{Akkusativ}.
+- **جوابان أو ثلاثة:** أساس A1 موجود في معظمه، والخطوة التالية هي {Dativ} و{Perfekt}.
+- **أربعة أو خمسة:** أنت في الطريق عبر A2. راجع الموضوع الذي أخطأت فيه قبل أن تبدأ موضوعًا جديدًا.
+- **الأجوبة الستة صحيحة:** جرّب نصوصًا أطول، واكتب جملًا من عندك مع {obwohl} و{trotzdem} و{deshalb}.
+
+ستة أسئلة تعطيك إشارة أولى فقط، وليست اختبارًا لتحديد المستوى.
+
+> حوّل كل خطأ إلى جملة من عندك. إذا أخطأت في {auf den Tisch} فاكتب ثلاث جمل مع {stellen} و{legen} و{hängen}.
+
+## التمارين في Deutsch Step by Step
+في الدروس تسعة أنواع من التمارين، ويُفحص كل جواب فورًا مع شرح. وإلى جانب الدروس هناك إملاء، وبطاقات للمراجعة المتباعدة، ودفتر يجمع أخطاءك، وثماني ألعاب تعليمية، منها ألعاب للأدوات ولتركيب الجمل. وينتهي كل درس باختبار.
+
+الدروس العشرة الأولى من الدورة الأساسية مجانية وتعمل بلا حساب. أما دروس A1 إلى C1 والألعاب والاختبارات والأدوات فضمن Premium.
+
+faq: كم مرة أتدرب؟
+عشر دقائق إلى خمس عشرة دقيقة في معظم الأيام أفضل من جلسة طويلة واحدة في الأسبوع. واخلط الموضوعات القديمة بالجديدة حتى تختار القاعدة بنفسك.
+
+faq: هل تكفي التمارين لتعلم الألمانية؟
+التمارين تثبّت الصيغ، لكنك تحتاج إلى استعمالها أيضًا. بعد كل تمرين قل أو اكتب جملتين عن حياتك بالتركيب نفسه.

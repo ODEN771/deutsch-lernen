@@ -1,0 +1,152 @@
+tag: 11-28
+stufe: B1
+slug_de: allein-deutsch-sprechen-ueben
+links: speaking, b1, exercises
+siehe: 05-04, 03-30, 02-16
+vokabeln:
+- das Selbstgespräch, -e | conversation with oneself | حديث مع النفس
+- die Aufnahme, -n | recording | تسجيل
+- laut | aloud, loud | بصوت مسموع
+- nacherzählen, erzählt nach, hat nacherzählt | to retell | يعيد رواية قصة بكلماته
+- die Lücke, -n | gap | فجوة، نقص
+- flüssig | fluent | طليق، سلس
+- der Zettel, - | slip of paper, note | ورقة صغيرة
+=== en
+titel: How to practise speaking German on your own
+seo: Practise speaking German alone: four exercises
+meta: No partner, no class, still speaking German: four exercises for practising alone, from the three-round answer to playing both roles in a phone call.
+alt: A woman with headphones speaks into a microphone, a mirror stands beside her on the desk
+---
+You understand the podcast, you can fill in the exercise, and then a neighbour asks something simple and nothing comes out. Recognising a sentence and producing one are different skills. The second one only grows when you produce, and for that you do not need an audience.
+
+## 1. The same answer three times
+Pick a question, for example {Was hast du letzte Woche gelernt?} Set a timer.
+
+1. **Two minutes.** Speak without stopping. Gaps are allowed.
+2. **Pause.** Look up a maximum of three words you were missing.
+3. **Ninety seconds.** Give the same answer again, with those words.
+4. **One minute.** Say it a last time, only the essentials.
+
+By the third round you no longer search for content, so your head is free for the language. That is the whole trick.
+
+## 2. Say what you are doing
+Cooking, tidying, walking to the bus: describe it as it happens. {Ich schneide die Zwiebeln. Jetzt muss ich das Wasser kochen. Wo ist denn der Deckel?} The sentences are plain, but they are your own daily life, and that is what people ask about.
+
+To make it harder, change the tense: {Zuerst habe ich die Zwiebeln geschnitten.}
+
+## 3. Play both roles
+Think of a conversation you will have soon: a phone call to a workshop, a talk with a teacher. Speak both parts, and make the other person difficult now and then:
+
+- {Guten Tag, ich möchte einen Termin vereinbaren.}
+- {Diese Woche ist leider alles voll.}
+- {Hm. Haben Sie vielleicht eine Warteliste?}
+
+Move to another chair for the other role if it helps. When the real call comes, you will have said your first sentences before.
+
+## 4. Retell something short
+Read or listen to a short text, put it away and tell it in your own words. Five sentences are enough. Then compare. Which important word did you avoid? That is the one to learn.
+
+## What you cannot do alone
+Nobody corrects you, and nobody surprises you. So use a recording as your second pair of ears, and listen for one thing only: this week verb position, next week articles. Write what you notice on a slip of paper and start the next session with it.
+
+In our lessons you can record yourself, listen and compare with the audio; you judge the result yourself. For rhythm, there is [shadowing](tag:05-04). For real reactions you still need people, for example [a tandem partner](tag:02-16).
+
+> Ten minutes on four days a week is a plan you can keep. Tie it to something fixed, such as the walk home.
+
+If shyness is the bigger problem, read [how to speak with more confidence](tag:03-30).
+
+quiz: You want to retell a story. Which sentence is correct?
+- [ ] {Zuerst die Frau hat den Schlüssel verloren.}
+- [x] {Zuerst hat die Frau den Schlüssel verloren.}
+- [ ] {Zuerst hat die Frau verloren den Schlüssel.}
+! {Zuerst} takes the first position, so the verb {hat} comes next and the subject after it. The participle {verloren} goes to the end.
+=== de
+titel: Allein Deutsch sprechen: vier Übungen
+seo: Deutsch sprechen üben ohne Partner: vier Übungen
+meta: Sprechen üben ohne Kurs und ohne Partner: eine Antwort in drei Runden, Selbstgespräche, Rollenspiele und Nacherzählen. So kannst du anfangen.
+alt: Eine Frau mit Kopfhörern spricht in ein Mikrofon, neben ihr steht ein Spiegel auf dem Tisch
+---
+Du verstehst viel, aber beim Sprechen fehlen dir die Wörter? Das ist normal, denn Verstehen und Sprechen sind zwei verschiedene Fähigkeiten. Sprechen lernst du nur, wenn du sprichst. Das geht auch allein.
+
+## 1. Eine Antwort, drei Runden
+Nimm eine Frage, zum Beispiel: Was hast du letzte Woche gelernt?
+
+1. Sprich zwei Minuten ohne Pause. Lücken sind erlaubt.
+2. Such höchstens drei Wörter, die dir gefehlt haben.
+3. Beantworte die Frage noch einmal in 90 Sekunden.
+4. Sag das Wichtigste in einer Minute.
+
+Beim dritten Mal musst du nicht mehr über den Inhalt nachdenken. Deshalb kannst du besser auf die Sprache achten.
+
+## 2. Beschreib, was du tust
+Sprich beim Kochen oder Aufräumen: „Ich schneide die Zwiebeln. Jetzt muss ich das Wasser kochen. Wo ist denn der Deckel?“ Danach kannst du alles in der Vergangenheit erzählen: „Zuerst habe ich die Zwiebeln geschnitten.“
+
+## 3. Spiel beide Rollen
+Du musst bald in einer Werkstatt anrufen? Dann übe das Gespräch vorher und sprich beide Personen:
+
+- Guten Tag, ich möchte einen Termin vereinbaren.
+- Diese Woche ist leider alles voll.
+- Hm. Haben Sie vielleicht eine Warteliste?
+
+## 4. Erzähl einen Text nach
+Lies einen kurzen Text und leg ihn weg. Erzähl ihn in fünf Sätzen. Vergleich danach: Welches wichtige Wort hast du nicht benutzt? Das solltest du lernen.
+
+## Was allein nicht geht
+Niemand korrigiert dich, und niemand überrascht dich mit einer Frage. Nimm dich deshalb auf und achte beim Hören nur auf eine Sache, zum Beispiel auf die Position des Verbs. Schreib auf einen Zettel, was dir auffällt.
+
+Für echte Gespräche brauchst du trotzdem andere Menschen, zum Beispiel in einem [Sprachtandem](tag:02-16). Den Rhythmus kannst du mit [Shadowing](tag:05-04) trainieren.
+
+> Zehn Minuten an vier Tagen in der Woche sind ein guter Anfang.
+
+quiz: Du erzählst eine Geschichte nach. Welcher Satz ist richtig?
+- [ ] Zuerst die Frau hat den Schlüssel verloren.
+- [x] Zuerst hat die Frau den Schlüssel verloren.
+- [ ] Zuerst hat die Frau verloren den Schlüssel.
+! „Zuerst“ steht auf Position 1, deshalb kommt danach sofort das Verb „hat“. Das Partizip „verloren“ steht am Ende.
+=== ar
+titel: كيف تتدرب على التحدث بالألمانية وحدك؟
+seo: التدرب على التحدث بالألمانية وحدك: أربعة تمارين
+meta: بلا شريك ولا دورة: أربعة تمارين للتحدث بالألمانية وحدك، من الإجابة على ثلاث جولات إلى تمثيل دورين في مكالمة هاتفية، مع خطة أسبوعية بسيطة.
+alt: امرأة تضع سماعات وتتحدث أمام ميكروفون، وعلى الطاولة بجانبها مرآة
+---
+تفهم ما تسمع وتحل التمارين، ثم يسألك جارك سؤالًا بسيطًا فيغيب عنك الكلام. السبب أن فهم الجملة مهارة وإنتاجها مهارة أخرى، والثانية لا تنمو إلا بالكلام نفسه. والخبر المريح أن الكلام لا يشترط وجود مستمع.
+
+## 1. إجابة واحدة في ثلاث جولات
+اختر سؤالًا، مثل {Was hast du letzte Woche gelernt?} ماذا تعلمت الأسبوع الماضي؟ واضبط المؤقت:
+
+1. **دقيقتان:** تكلم من دون توقف، ولا بأس بالفجوات.
+2. **استراحة:** ابحث عن ثلاث كلمات على الأكثر مما نقصك.
+3. **تسعون ثانية:** أعد الإجابة مستعملًا هذه الكلمات.
+4. **دقيقة واحدة:** قل الأهم فقط.
+
+في الجولة الأخيرة لا تعود تبحث عن الأفكار، فيتفرغ ذهنك للغة.
+
+## 2. صف ما تفعله
+وأنت تطبخ أو ترتب البيت قل ما تفعله: {Ich schneide die Zwiebeln. Jetzt muss ich das Wasser kochen.} أقطّع البصل، والآن عليّ أن أغلي الماء. الجمل بسيطة، لكنها من حياتك أنت. ولتصعيب التمرين احكِ الأمر نفسه بالماضي: {Zuerst habe ich die Zwiebeln geschnitten.}
+
+## 3. مثّل الدورين
+فكّر في محادثة تنتظرك، كمكالمة مع ورشة تصليح، وتكلم عن الطرفين. واجعل الطرف الآخر صعبًا أحيانًا:
+
+- {Guten Tag, ich möchte einen Termin vereinbaren.} أود حجز موعد.
+- {Diese Woche ist leider alles voll.} هذا الأسبوع محجوز كله للأسف.
+- {Hm. Haben Sie vielleicht eine Warteliste?} هل لديكم قائمة انتظار؟
+
+حين تأتي المكالمة الحقيقية تكون قد نطقت جملك الأولى من قبل.
+
+## 4. احكِ نصًا بكلماتك
+اقرأ نصًا قصيرًا ثم ضعه جانبًا واروِه في خمس جمل، ثم قارن. الكلمة المهمة التي تهربت منها هي الكلمة التي ينبغي أن تتعلمها. ولا تترجم الحكاية في رأسك من العربية جملة جملة، فترتيب الكلام مختلف: بعد {Zuerst} مثلًا يأتي الفعل المصرَّف فورًا.
+
+## ما لا يمكنك فعله وحدك
+لن يصحح لك أحد ولن يفاجئك أحد بسؤال. لذلك سجّل صوتك، واستمع وأنت تراقب شيئًا واحدًا فقط: هذا الأسبوع موضع الفعل، والأسبوع القادم أدوات التعريف.
+
+في دروس منصتنا يمكنك أن تسجل صوتك وتقارنه بالتسجيل الأصلي، والحكم لك أنت. ولتدريب الإيقاع اقرأ عن [طريقة Shadowing](tag:05-04). أما ردود الفعل الحقيقية فتحتاج إلى الناس، مثل [شريك تبادل لغوي](tag:02-16).
+
+> عشر دقائق في أربعة أيام من الأسبوع خطة يمكنك الالتزام بها. اربطها بعادة ثابتة، كطريق العودة إلى البيت.
+
+وإن كان الخجل هو العائق الأكبر فاقرأ [كيف تتحدث بثقة أكبر](tag:03-30).
+
+quiz: تريد أن تحكي قصة. أي جملة صحيحة؟
+- [ ] {Zuerst die Frau hat den Schlüssel verloren.}
+- [x] {Zuerst hat die Frau den Schlüssel verloren.}
+- [ ] {Zuerst hat die Frau verloren den Schlüssel.}
+! تحتل {Zuerst} الموضع الأول، فيأتي بعدها الفعل {hat} ثم الفاعل، ويذهب {verloren} إلى آخر الجملة.

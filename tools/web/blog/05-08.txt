@@ -1,0 +1,125 @@
+tag: 05-08
+stufe: B1
+slug_de: achter-mai-1945-kriegsende-befreiung
+links: reading, b1, vocabulary
+siehe: 01-27, 05-23, 05-09
+vokabeln:
+- das Kriegsende (Sg.) | end of the war | نهاية الحرب
+- die Befreiung, -en | liberation | تحرير
+- befreien, befreit, hat befreit (von + Dat.) | to liberate, to free (from) | يحرّر (من)
+- die Kapitulation, -en | surrender | استسلام
+- das Opfer, - | victim | ضحية
+- der Gedenktag, -e | day of remembrance | يوم ذكرى
+- die Rede, -n | speech | خطاب، كلمة
+=== en
+titel: 8 May 1945: what the day means in Germany
+seo: 8 May 1945 in Germany: end of war and liberation
+meta: What happened on 8 May 1945, why Germany now speaks of a day of liberation, what Weizsäcker said in 1985 and whether the date is a public holiday.
+alt: The Brandenburg Gate in evening light, with people walking past a painted section of wall
+---
+On 8 May 1945 the Second World War ended in Europe. It had begun on 1 September 1939 with the German attack on Poland. More than 60 million people worldwide lost their lives in it.
+
+## Two signatures
+The German armed forces surrendered unconditionally. The document was signed in Reims, France, early on 7 May, and it took effect on 8 May at 23:01 Central European Time. A second signing followed in Berlin-Karlshorst, shortly after midnight, on a document dated 8 May. In Moscow it was already 9 May, which is why Russia and some other countries mark that date.
+
+The war in Asia continued until September 1945.
+
+## Remembering the victims
+The end of the war was also the end of National Socialist rule. Germany had murdered about six million Jews. Sinti and Roma, people with disabilities or mental illness, homosexual people, political opponents and people persecuted for their faith were killed as well. Many millions of people died in the Soviet Union and in Poland, among them very many civilians.
+
+Survivors of the camps, prisoners of war and forced labourers were free, but many had lost their families and homes.
+
+## From defeat to liberation
+For a long time many people in West Germany spoke mainly of defeat or collapse. The GDR used the term "day of liberation" early on, as part of its state politics. On 8 May 1985, forty years after the war, Federal President Richard von Weizsäcker gave a speech in the {Bundestag} in Bonn. One sentence became famous: {Der 8. Mai war ein Tag der Befreiung.}
+
+He named the groups of victims one by one. He also said that the date must not be separated from 30 January 1933, the day Hitler came to power. The cause of the flight, expulsion and lack of freedom that followed for many, he said, lay in the beginning of that rule. The painted wall in our picture is a reminder of the later division of Berlin.
+
+## A holiday or not?
+As of 2026, 8 May is not a public holiday in any German state. Berlin made it a holiday only twice, in 2020 and 2025, for the 75th and 80th anniversaries. In the GDR it was a public holiday from 1950 to 1966 and once more in 1985. In some states, such as Mecklenburg-Vorpommern, it is an official day of remembrance. Many places hold ceremonies.
+
+## Words to use with care
+- {die Befreiung vom Nationalsozialismus}: {befreien von} takes the dative.
+- {Viele Menschen gedenken der Opfer.} {Gedenken} takes the genitive and belongs to formal language.
+
+> {Der Feiertag} is a day off work. {Der Gedenktag} is a day of remembrance, and most people work.
+
+The remembrance of the victims has its own date in January; see [27 January](tag:01-27). How a new constitution followed four years later is told in [23 May 1949](tag:05-23).
+
+quiz: Complete the sentence: {1945 wurden die Menschen ___ Nationalsozialismus befreit.}
+- [ ] {zum}
+- [ ] {am}
+- [x] {vom}
+! The verb is {befreien von} with the dative. {Von dem} becomes {vom}.
+=== de
+titel: Der 8. Mai 1945: Kriegsende und Befreiung
+seo: 8. Mai 1945: Bedeutung, Kriegsende und Befreiung
+meta: Was geschah am 8. Mai 1945? Warum spricht man vom Tag der Befreiung, und ist der 8. Mai ein Feiertag? Ein sachlicher Text auf dem Niveau B1.
+alt: Das Brandenburger Tor im Abendlicht, Menschen gehen an einem bemalten Mauerstück vorbei
+---
+Am 8. Mai 1945 endete in Europa der Zweite Weltkrieg. Er hatte am 1. September 1939 mit dem deutschen Überfall auf Polen begonnen. Weltweit verloren mehr als 60 Millionen Menschen ihr Leben.
+
+## Was geschah an diesem Tag?
+Die deutsche Wehrmacht kapitulierte bedingungslos. Das Dokument wurde am 7. Mai im französischen Reims unterschrieben und galt ab dem 8. Mai um 23:01 Uhr. Kurz nach Mitternacht wurde in Berlin-Karlshorst ein zweites Dokument unterschrieben. In Moskau war es schon der 9. Mai. Deshalb erinnern Russland und einige andere Länder an diesem Tag an das Kriegsende. In Asien dauerte der Krieg noch bis September.
+
+## Die Opfer
+Mit dem Krieg endete auch die Herrschaft der Nationalsozialisten. Deutschland hatte etwa sechs Millionen Juden ermordet. Getötet wurden auch Sinti und Roma, Menschen mit Behinderungen, Homosexuelle, politische Gegner und Menschen, die wegen ihres Glaubens verfolgt wurden. Viele Millionen Menschen starben in der Sowjetunion und in Polen.
+
+Die Überlebenden der Lager, Kriegsgefangene und Zwangsarbeiter waren nun frei. Viele hatten aber ihre Familie und ihr Zuhause verloren.
+
+## Niederlage oder Befreiung?
+In Westdeutschland sprachen viele Menschen lange vor allem von der Niederlage. In der DDR sagte der Staat schon früh „Tag der Befreiung“ und nutzte das Datum für seine Politik.
+
+Am 8. Mai 1985 hielt Bundespräsident Richard von Weizsäcker im Bundestag eine Rede. Ein Satz wurde bekannt: „Der 8. Mai war ein Tag der Befreiung.“ Er nannte die verschiedenen Gruppen der Opfer. Außerdem sagte er, man dürfe den 8. Mai 1945 nicht vom 30. Januar 1933 trennen. An diesem Tag war Hitler an die Macht gekommen.
+
+## Ist der 8. Mai ein Feiertag?
+Nein, in keinem Bundesland ist der Tag ein regelmäßiger Feiertag (Stand 2026). Nur in Berlin war er zweimal arbeitsfrei: 2020 und 2025. In der DDR war er von 1950 bis 1966 und noch einmal 1985 ein Feiertag. In einigen Ländern, zum Beispiel in Mecklenburg-Vorpommern, ist er ein offizieller Gedenktag. An vielen Orten legt man Kränze nieder.
+
+> An einem Feiertag haben die meisten Menschen frei. An einem Gedenktag erinnert man an etwas, aber man arbeitet meistens.
+
+Über den Gedenktag für die Opfer liest du mehr im Text zum [27. Januar](tag:01-27). Vier Jahre nach dem Krieg entstand das [Grundgesetz](tag:05-23).
+
+quiz: Ergänze: 1945 wurden die Menschen ___ Nationalsozialismus befreit.
+- [ ] zum
+- [ ] am
+- [x] vom
+! Das Verb heißt „befreien von“ und steht mit dem Dativ. Aus „von dem“ wird „vom“.
+=== ar
+titel: 8 مايو 1945: ماذا يعني هذا اليوم في ألمانيا؟
+seo: 8 مايو 1945 في ألمانيا: نهاية الحرب والتحرير
+meta: ماذا حدث في 8 مايو 1945، ولماذا يوصف اليوم في ألمانيا بأنه يوم التحرير من النازية، وماذا قال الرئيس فايتسكر عام 1985، وهل هو عطلة رسمية؟
+alt: بوابة براندنبورغ في ضوء المساء، وأناس يمرون قرب جزء من جدار عليه رسوم
+---
+في 8 مايو 1945 انتهت الحرب العالمية الثانية في أوروبا. وكانت قد بدأت في الأول من سبتمبر 1939 بالهجوم الألماني على بولندا، وفقد فيها أكثر من 60 مليون إنسان حياتهم في أنحاء العالم.
+
+## وثيقتان وتاريخان
+استسلمت القوات المسلحة الألمانية دون قيد أو شرط. وُقّعت الوثيقة في مدينة رانس الفرنسية فجر 7 مايو، وبدأ سريانها في 8 مايو الساعة 23:01 بتوقيت وسط أوروبا. ثم جرى توقيع ثانٍ في حي كارلسهورست ببرلين بعد منتصف الليل بقليل. وكان التاريخ في موسكو قد أصبح 9 مايو، ولهذا تحيي روسيا ودول أخرى الذكرى في ذلك اليوم. أما في آسيا فاستمرت الحرب حتى سبتمبر.
+
+## الضحايا
+كانت نهاية الحرب نهاية للحكم النازي أيضًا. لقد قتلت ألمانيا نحو ستة ملايين يهودي. وقُتل كذلك السنتي والروما، وذوو الإعاقة والمرضى النفسيون، والمثليون، والمعارضون السياسيون، ومن اضطُهدوا بسبب عقيدتهم. ومات ملايين كثيرة من الناس في الاتحاد السوفييتي وبولندا، وكان بينهم عدد كبير جدًا من المدنيين.
+
+استعاد الناجون من المعسكرات وأسرى الحرب وعمال السخرة حريتهم، لكن كثيرين منهم كانوا قد فقدوا أهلهم وبيوتهم.
+
+## من «الهزيمة» إلى «التحرير»
+ظل كثيرون في ألمانيا الغربية زمنًا طويلًا يتحدثون عن الهزيمة قبل كل شيء. أما ألمانيا الشرقية فاستخدمت عبارة «يوم التحرير» مبكرًا وجعلتها جزءًا من سياسة الدولة.
+
+وفي 8 مايو 1985 ألقى الرئيس الاتحادي ريشارد فون فايتسكر خطابًا في البرلمان، واشتهرت منه جملة: {Der 8. Mai war ein Tag der Befreiung.} أي: كان الثامن من مايو يوم تحرير. وذكر فايتسكر فئات الضحايا واحدة بعد أخرى، وقال إن هذا التاريخ لا يجوز فصله عن 30 يناير 1933، يوم وصول هتلر إلى الحكم.
+
+ويذكّر الجدار الملون في الصورة بما جاء لاحقًا، أي تقسيم برلين.
+
+## هل هو عطلة رسمية؟
+لا، فهو ليس عطلة رسمية منتظمة في أي ولاية ألمانية (حتى عام 2026). وقد جعلته برلين عطلة مرتين فقط، في عامي 2020 و2025. وكان عطلة في ألمانيا الشرقية من 1950 إلى 1966 ثم مرة أخرى عام 1985. وهو في بعض الولايات، مثل مكلنبورغ-فوربومرن، يوم ذكرى رسمي. وتوضع فيه أكاليل الزهور، وتقام مراسم في مواقع تذكارية ومدن مختلفة.
+
+## كلمات تُستخدم بعناية
+- {die Befreiung vom Nationalsozialismus}: التحرر من النازية. يأتي بعد {befreien von} حالة {Dativ}.
+- {Viele Menschen gedenken der Opfer.} يحيي كثيرون ذكرى الضحايا. عبارة رسمية مع {Genitiv}.
+- {das Kriegsende}: نهاية الحرب، وهي كلمة محايدة.
+
+> {der Feiertag} يوم عطلة، أما {der Gedenktag} فيوم ذكرى يعمل فيه معظم الناس.
+
+وللضحايا يوم ذكرى خاص في يناير، تقرأ عنه في مقال [27 يناير](tag:01-27). وبعد الحرب بأربع سنوات صدر [القانون الأساسي](tag:05-23).
+
+quiz: أكمل الجملة: {1945 wurden die Menschen ___ Nationalsozialismus befreit.}
+- [ ] {zum}
+- [ ] {am}
+- [x] {vom}
+! الفعل هو {befreien von} مع {Dativ}، وتندمج {von dem} في كلمة واحدة هي {vom}.

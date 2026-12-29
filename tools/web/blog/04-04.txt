@@ -1,0 +1,112 @@
+tag: 04-04
+stufe: A2
+slug_de: ostern-in-deutschland-braeuche
+links: a2, reading, vocabulary
+siehe: 04-02, 04-03, 03-05
+vokabeln:
+- der Brauch, ¨-e | custom | عادة، تقليد
+- feiern, feiert, hat gefeiert | to celebrate | يحتفل
+- das Osterfeuer, - | Easter bonfire | نار الفصح
+- der Hefezopf, ¨-e | plaited yeast bread | خبز مضفور بالخميرة
+- der Brunnen, - | well, fountain | بئر، نافورة
+- der Gottesdienst, -e | church service | قدّاس، صلاة في الكنيسة
+- der Zweig, -e | branch, twig | غصن
+- bemalen, bemalt, hat bemalt | to paint (on something) | يلوّن، يزخرف
+=== en
+titel: How Germans celebrate Easter: at home and by region
+seo: Easter traditions in Germany: eggs, bonfires and wells
+meta: Egg hunts, long breakfasts, bonfires, decorated wells and processions on horseback: German Easter customs at home and in the regions, simply explained.
+alt: Grandparents, parents and children eat together at a long table
+---
+Now and then a chocolate egg turns up in July, behind the books or inside a rubber boot. Hiding is the easy part of Easter. Remembering all the places is harder.
+
+## At home
+In many families with children the main event is the egg hunt, {das Ostereiersuchen}. Adults hide eggs and sweets in the garden, in the flat or in a park, and officially {der Osterhase} did it. The eggs are boiled and dyed, or made of chocolate.
+
+People also put branches in a vase and hang painted eggs on them. A long breakfast or lunch with relatives is common. Typical things on the table are coloured eggs, {der Hefezopf} (a sweet plaited bread), a cake in the shape of a lamb, or roast lamb. On Good Friday many people eat fish, including some who never go to church.
+
+For Christians Easter is the festival of the resurrection of Jesus. Many churches hold a service in the night before Easter Sunday or early in the morning, often with candles. Other people simply enjoy a few free days. Not everybody in Germany celebrates Easter, and nobody will find it odd if you ask: {Feiert ihr Ostern?}
+
+## In the regions
+**Bonfires.** {Das Osterfeuer} is lit in many places, especially in the north, often on Saturday evening. Neighbours, clubs or the fire brigade organise it. Conservationists ask people to move the pile of wood shortly before lighting it, because hedgehogs like to sleep inside.
+
+**Decorated wells.** In {die Fränkische Schweiz}, an area in northern Bavaria, villages cover their wells and fountains with green branches and painted eggs. Such a well is called {der Osterbrunnen}.
+
+**Riders in top hats.** In Upper Lusatia in Saxony, Catholic Sorbs ride from village to village on Easter Sunday in black coats and top hats. They sing and bring the message of Easter. In 2026 more than 1,000 riders took part. The Sorbs are a recognised minority with their own Slavic language.
+
+## Since when does the hare bring eggs?
+A medical text from Heidelberg mentions the hare with the eggs as early as 1682. Its author described how children looked for the eggs in the garden. Why it had to be a hare is not certain, although there are many theories.
+
+> If you are invited, a small present is enough: chocolate eggs, flowers or something homemade. Ask before you come: {Soll ich etwas mitbringen?}
+
+Easter moves with the first full moon in spring. Easter Sunday is 28 March in 2027 and 16 April in 2028. Which days are free is explained under [Easter public holidays](tag:04-02). For the vocabulary, go to our [Easter words](tag:04-03).
+
+quiz: {Was ist ein Osterbrunnen?}
+- [ ] {ein großes Feuer am Samstagabend}
+- [ ] {ein süßes Brot aus Hefeteig}
+- [x] {ein Brunnen mit Zweigen und bunten Eiern}
+! {Der Brunnen} is a well or fountain. The fire is {das Osterfeuer}, and the sweet bread is {der Hefezopf}.
+=== de
+titel: So feiern viele Menschen in Deutschland Ostern
+seo: Ostern in Deutschland: Bräuche einfach erklärt
+meta: Eier suchen, lange frühstücken, am Osterfeuer stehen: Lies in einfachem Deutsch, was viele Familien an Ostern machen und welche Bräuche regional sind.
+alt: Großeltern, Eltern und Kinder essen zusammen an einem langen Tisch
+---
+„Hier ist noch ein Ei!“ Manchmal findet man es erst im Juli, zum Beispiel im Gummistiefel. Eier verstecken ist leicht. Aber man muss sich auch alle Plätze merken.
+
+## In der Familie
+Viele Kinder suchen an Ostern Eier und Süßigkeiten. Die Erwachsenen verstecken sie im Garten, in der Wohnung oder im Park. Sie sagen aber: „Das war der Osterhase.“
+
+Viele Leute stellen auch Zweige in eine Vase und hängen bemalte Eier daran. Oft gibt es ein langes Frühstück oder Mittagessen mit bunten Eiern, Hefezopf oder Lammbraten. Am Karfreitag essen viele Menschen Fisch.
+
+Christen feiern an Ostern die Auferstehung von Jesus und gehen vielleicht in den Gottesdienst. Andere genießen einfach die freien Tage. Nicht alle Menschen in Deutschland feiern Ostern. Du kannst ruhig fragen: „Feiert ihr Ostern?“
+
+## In den Regionen
+- **Osterfeuer:** Besonders im Norden gibt es große Feuer, oft am Samstagabend. Vorher soll man das Holz umschichten, denn darin schlafen manchmal Igel.
+- **Osterbrunnen:** In der Fränkischen Schweiz in Bayern schmücken viele Dörfer ihre Brunnen mit grünen Zweigen und bemalten Eiern.
+- **Osterreiten:** In der Oberlausitz in Sachsen reiten katholische Sorben am Ostersonntag von Dorf zu Dorf. Sie tragen schwarze Kleidung und einen Zylinder. 2026 waren es mehr als 1.000 Reiter.
+
+## Seit wann gibt es den Osterhasen?
+Ein Text aus Heidelberg erzählt schon 1682 vom Hasen und den Eiern. Warum es ein Hase ist, weiß man nicht sicher.
+
+> Bist du eingeladen? Schokoladeneier oder Blumen sind ein gutes Geschenk. Frag vorher: „Soll ich etwas mitbringen?“
+
+Ostern ist am ersten Sonntag nach dem ersten Vollmond im Frühling, 2027 am 28. März und 2028 am 16. April. Welche Tage frei sind, steht im Text über die [Osterfeiertage](tag:04-02). Neue Wörter lernst du beim [Osterwortschatz](tag:04-03).
+
+quiz: Was ist ein Osterbrunnen?
+- [ ] ein großes Feuer am Samstagabend
+- [ ] ein süßes Brot aus Hefeteig
+- [x] ein Brunnen mit Zweigen und bunten Eiern
+! Aus einem Brunnen kommt Wasser. Das Feuer heißt Osterfeuer, und das süße Brot heißt Hefezopf.
+=== ar
+titel: كيف يحتفل الناس في ألمانيا بعيد الفصح؟
+seo: عيد الفصح في ألمانيا: عادات البيت والمناطق
+meta: البحث عن البيض، والفطور الطويل، ونار الفصح، والآبار المزيّنة، ومواكب الخيول: عادات عيد الفصح في ألمانيا داخل البيوت وفي المناطق المختلفة.
+alt: أجداد وآباء وأطفال يأكلون معًا حول مائدة طويلة
+---
+قد يجد أحدهم في يوليو بيضة شوكولاتة منسية خلف الكتب أو داخل حذاء مطاطي. إخفاء البيض في عيد الفصح سهل، والصعب أن تتذكر أين أخفيته.
+
+## في البيت
+أهم لحظة عند كثير من العائلات التي لديها أطفال هي البحث عن البيض: {das Ostereiersuchen}. يخبّئ الكبار البيض والحلوى في الحديقة أو الشقة أو المتنزّه، ثم يقولون إن الفاعل هو {der Osterhase}، أي أرنب الفصح. وقد يكون البيض مسلوقًا ومصبوغًا أو من الشوكولاتة. ومن يعرف عادات شم النسيم في مصر سيجد البيض الملوّن مألوفًا.
+
+ويضع كثيرون أغصانًا في مزهرية ويعلّقون عليها بيضًا ملوّنًا. ثم يأتي فطور طويل أو غداء مع الأقارب، وعلى المائدة {der Hefezopf}، وهو خبز حلو مضفور، أو كعكة على شكل حَمَل، أو لحم الضأن. وفي يوم الجمعة العظيمة يأكل كثيرون السمك.
+
+وعيد الفصح عند المسيحيين هو عيد قيامة المسيح، وتقيم كنائس كثيرة صلاة في الليلة السابقة للأحد أو في الصباح الباكر. ومن الناس من يستمتع بأيام العطلة فحسب، ومنهم من لا يحتفل. ولا حرج في أن تسأل: {Feiert ihr Ostern?}
+
+## في المناطق
+- **نار الفصح {das Osterfeuer}:** تُشعل في أماكن كثيرة، وخصوصًا في الشمال، مساء السبت غالبًا. ويطلب حماة الطبيعة تقليب كومة الحطب قبل إشعالها، لأن القنافذ تنام فيها أحيانًا.
+- **بئر الفصح {der Osterbrunnen}:** في منطقة {die Fränkische Schweiz} شمال بافاريا تزيّن القرى آبارها ونوافيرها بأغصان خضراء وبيض ملوّن.
+- **فرسان الفصح {das Osterreiten}:** في منطقة {Oberlausitz} في ساكسونيا يركب رجال من الصوربيين الكاثوليك خيولهم يوم الأحد من قرية إلى أخرى، بملابس سوداء وقبعات عالية، وهم ينشدون. وقد شارك أكثر من 1000 فارس في عام 2026. والصوربيون أقلية معترف بها لها لغة سلافية خاصة.
+
+## منذ متى يأتي الأرنب بالبيض؟
+يذكر نص طبي من هايدلبرغ الأرنب وبيضه منذ عام 1682، ويصف كيف يبحث الأطفال عنه في الحدائق. أما لماذا اختير الأرنب بالذات فلا جواب مؤكدًا.
+
+> إذا دُعيت إلى بيت أحدهم فتكفي هدية صغيرة، كالشوكولاتة أو الزهور. واسأل قبل الزيارة: {Soll ich etwas mitbringen?} هل أحضر شيئًا معي؟
+
+يتحدد موعد الفصح بأول أحد بعد أول بدر في الربيع: 28 مارس في 2027 و16 أبريل في 2028. ولمعرفة أيام العطلة اقرأ عن [عطلة الفصح الرسمية](tag:04-02)، وللمفردات انتقل إلى [كلمات الفصح](tag:04-03).
+
+quiz: {Was ist ein Osterbrunnen?}
+- [ ] {ein großes Feuer am Samstagabend}
+- [ ] {ein süßes Brot aus Hefeteig}
+- [x] {ein Brunnen mit Zweigen und bunten Eiern}
+! {Der Brunnen} هو البئر أو النافورة. أما النار فاسمها {das Osterfeuer}، والخبز الحلو اسمه {der Hefezopf}.

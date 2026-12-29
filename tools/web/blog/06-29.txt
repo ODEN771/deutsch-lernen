@@ -1,0 +1,125 @@
+tag: 06-29
+stufe: B1
+slug_de: fuenf-deutsche-burgen-und-schloesser
+links: reading, b1, vocabulary
+siehe: 02-13, 03-07, 07-17
+vokabeln:
+- die Burg, -en | castle, fortress | قلعة
+- das Schloss, ¨-er | palace, castle | قصر
+- die Sage, -n | legend | أسطورة
+- der König, -e | king | ملك
+- die Ruine, -n | ruin | أطلال
+- das Fass, ¨-er | barrel | برميل
+- zerstören, zerstört, hat zerstört | to destroy | يدمّر
+- bauen, baut, hat gebaut | to build | يبني
+=== en
+titel: Five German castles and their stories
+seo: Five German castles and the stories behind them
+meta: Neuschwanstein, Wartburg, Eltz, Heidelberg and Hohenzollern: what really happened there, which stories are legends, and Burg or Schloss in German.
+alt: An old town with towers on a hill above a river with a stone bridge
+---
+Two of Germany's most famous "medieval" castles were built in the 19th century. Others are truly old, and one has belonged to the same family for more than 800 years. Here are five, with the facts first and the legends marked as legends.
+
+## Burg or Schloss?
+English has one word where German has two. {Die Burg} was built for protection, often high on a rock. {Das Schloss} was built for living and for showing power. {Das Schloss} is also the lock on your door.
+
+## Two that look older than they are
+**Neuschwanstein** in Bavaria is a {Schloss}. King Ludwig II had the foundation stone laid in 1869. According to the castle's own website he only ever saw it as a building site. Seven weeks after his death in 1886 it was opened to visitors. Since July 2025 it has been part of a UNESCO World Heritage Site, together with Linderhof, Schachen and Herrenchiemsee.
+
+**Hohenzollern** stands on a hill in Baden-Württemberg and is the third castle in that place. The first was destroyed in 1423, after a siege of ten months. The building you see today was started in 1850 for the Prussian king Friedrich Wilhelm IV and finished in 1867.
+
+## Three with a long memory
+**The Wartburg** near Eisenach was founded in 1067, says the legend. The first document that mentions it is from 1080. In 1521 and 1522 Martin Luther translated the New Testament into German here. People like to tell that he threw an inkpot at the devil, but that is only a story. In 1999 the Wartburg became a World Heritage Site.
+
+**Burg Eltz** lies in a valley near the Moselle. It was first mentioned in 1157 and is now in the hands of the 34th generation. It was never destroyed in a war.
+
+**Heidelberg Castle** is a famous ruin. It was blown up by French troops in 1693. In 1764 lightning struck, and it burned again. In the cellar stands an enormous wine barrel for about 220,000 litres. A wooden figure of the court jester Perkeo guards it. He was a real person. That he died after drinking a glass of water by mistake is a legend.
+
+> For stories that you cannot check, German has the verb {sollen}: {Luther soll ein Tintenfass geworfen haben.} He is said to have thrown an inkpot.
+
+## Sentences for your visit
+- {Wann beginnt die nächste Führung?}
+- {Gibt es die Führung auch auf Englisch?}
+- {Wie lange geht man zu Fuß zur Burg?}
+
+Check opening times on the castle's website before you travel. Another building with a long story is [Cologne Cathedral](tag:02-13), and more places are in our article on [UNESCO sites](tag:07-17).
+
+quiz: {Auf welcher Burg übersetzte Martin Luther das Neue Testament?}
+- [ ] {auf Burg Eltz}
+- [x] {auf der Wartburg}
+- [ ] {auf Burg Hohenzollern}
+! Luther translated it at the Wartburg in 1521 and 1522. Burg Eltz is known for its family, and Burg Hohenzollern was rebuilt in the 19th century.
+=== de
+titel: Fünf Burgen und Schlösser und ihre Geschichten
+seo: Burgen und Schlösser in Deutschland: 5 Geschichten
+meta: Neuschwanstein, Hohenzollern, Wartburg, Eltz und Heidelberg: Was ist wirklich passiert, und was ist nur eine Sage? Kurze Texte auf B1-Niveau.
+alt: Eine Altstadt mit Türmen auf einem Hügel über einem Fluss mit einer Steinbrücke
+---
+Nicht jede Burg ist so alt, wie sie aussieht. Zwei berühmte Beispiele stammen erst aus dem 19. Jahrhundert. Andere sind wirklich viele Jahrhunderte alt.
+
+## Burg oder Schloss?
+Eine Burg sollte die Menschen schützen. Deshalb steht sie oft auf einem Felsen. In einem Schloss wollte man schön wohnen und seine Macht zeigen. Das Wort „Schloss“ hat noch eine Bedeutung: Auch an der Tür gibt es ein Schloss.
+
+## Jünger, als man denkt
+**Neuschwanstein** in Bayern ließ König Ludwig II. bauen. Der Grundstein wurde 1869 gelegt. Der König sah das Schloss nur als Baustelle. Er starb 1886, und sieben Wochen später durften Besucher hinein. Seit Juli 2025 gehört Neuschwanstein mit drei anderen Schlössern des Königs zum UNESCO-Welterbe.
+
+**Burg Hohenzollern** in Baden-Württemberg ist schon die dritte Burg an diesem Ort. Die erste wurde 1423 zerstört. Die heutige Burg entstand zwischen 1850 und 1867.
+
+## Wirklich alt
+**Die Wartburg** bei Eisenach wurde nach einer Sage 1067 gegründet. Sicher ist: 1080 steht sie zum ersten Mal in einem Dokument. Martin Luther übersetzte hier 1521 und 1522 das Neue Testament ins Deutsche. Er soll ein Tintenfass nach dem Teufel geworfen haben, aber das ist nur eine Legende. Seit 1999 ist die Wartburg Welterbe.
+
+**Burg Eltz** in der Nähe der Mosel wurde 1157 zum ersten Mal erwähnt. Sie gehört noch immer derselben Familie, heute in der 34. Generation. In einem Krieg wurde sie nie zerstört.
+
+**Das Heidelberger Schloss** ist heute eine berühmte Ruine. Es wurde 1693 von französischen Soldaten gesprengt. 1764 schlug der Blitz ein, und es brannte wieder. Im Keller liegt ein riesiges Weinfass für etwa 220.000 Liter. Eine Holzfigur des Hofnarren Perkeo bewacht es. Man erzählt, dass er an einem Glas Wasser gestorben ist. Auch das ist eine Legende.
+
+> Bei Geschichten, die nicht sicher sind, benutzt man „sollen“: Perkeo soll sehr viel Wein getrunken haben.
+
+## Sätze für deinen Besuch
+- Wann beginnt die nächste Führung?
+- Gibt es die Führung auch auf Englisch?
+- Wie lange geht man zu Fuß zur Burg?
+
+Ein anderes berühmtes Gebäude ist der [Kölner Dom](tag:02-13). Noch mehr Orte findest du im Text über das [UNESCO-Welterbe](tag:07-17).
+
+quiz: Auf welcher Burg übersetzte Martin Luther das Neue Testament?
+- [ ] auf Burg Eltz
+- [x] auf der Wartburg
+- [ ] auf Burg Hohenzollern
+! Luther arbeitete 1521 und 1522 auf der Wartburg an seiner Übersetzung.
+=== ar
+titel: خمس قلاع وقصور ألمانية وحكاياتها
+seo: قلاع ألمانيا الشهيرة: خمس قلاع وقصور وحكاياتها
+meta: نويشفانشتاين وفارتبورغ وإلتس وهايدلبرغ وهوهنتسولرن: ما الذي حدث فعلًا وما الذي هو أسطورة؟ مع الفرق بين Burg وSchloss بالألمانية.
+alt: مدينة قديمة ذات أبراج على تلة فوق نهر يعبره جسر حجري
+---
+بعض أشهر القلاع الألمانية أحدث مما تبدو. فاثنتان من هذه الخمس بُنيتا في القرن التاسع عشر، بينما ظلت أخرى في يد عائلة واحدة أكثر من ثمانمئة عام.
+
+## Burg أم Schloss؟
+الفرق قريب من الفرق بين «قلعة» و«قصر». {die Burg} بُنيت للحماية، وكثيرًا ما تقف على صخرة عالية. و{das Schloss} بُني للسكن وإظهار القوة. وللكلمة معنى آخر يومي: قفل الباب.
+
+## أحدث مما تبدو
+**نويشفانشتاين** {Neuschwanstein} في بافاريا قصر. وُضع حجر أساسه عام 1869 بأمر الملك لودفيغ الثاني، لكنه لم يره إلا ورشة بناء. وبعد وفاته عام 1886 بسبعة أسابيع فُتح للزوار. ومنذ يوليو 2025 صار مع ثلاثة قصور أخرى للملك نفسه ضمن التراث العالمي لليونسكو.
+
+**هوهنتسولرن** {Burg Hohenzollern} في بادن فورتمبيرغ هي القلعة الثالثة في المكان نفسه. دُمّرت الأولى عام 1423 بعد حصار دام عشرة أشهر، وبُنيت القلعة الحالية بين 1850 و1867.
+
+## قديمة حقًا
+**فارتبورغ** {die Wartburg} قرب مدينة آيزناخ. تقول الأسطورة إنها تأسست عام 1067، والثابت أن أول وثيقة تذكرها تعود إلى عام 1080. وفيها ترجم مارتن لوثر العهد الجديد إلى الألمانية في عامي 1521 و1522، وكان لترجمته أثر كبير في اللغة الألمانية المكتوبة. ويُحكى أنه رمى الشيطان بمحبرة، وهي مجرد حكاية. وهي من التراث العالمي منذ عام 1999.
+
+**إلتس** {Burg Eltz} في وادٍ قرب نهر الموزل. ذُكرت أول مرة عام 1157، وما زالت ملك العائلة نفسها، وهي اليوم في يد الجيل الرابع والثلاثين. ولم تُدمَّر في أي حرب.
+
+**قصر هايدلبرغ** {Schloss Heidelberg} اليوم أطلال شهيرة. فجّره جنود فرنسيون عام 1693، ثم أصابته صاعقة عام 1764 فاحترق من جديد. وفي قبوه برميل هائل يتسع لنحو 220 ألف لتر، يحرسه تمثال خشبي لمهرج البلاط {Perkeo}. كان المهرج شخصًا حقيقيًا، أما موته بسبب كأس ماء شربها خطأً فأسطورة.
+
+> عندما تنقل حكاية غير مؤكدة استعمل الفعل {sollen}: {Luther soll ein Tintenfass geworfen haben.} يُقال إن لوثر رمى محبرة. وهو يشبه قولنا «يُحكى أن».
+
+## جمل لزيارتك
+- {Wann beginnt die nächste Führung?} متى تبدأ الجولة القادمة مع المرشد؟
+- {Gibt es die Führung auch auf Englisch?} هل توجد الجولة بالإنجليزية أيضًا؟
+- {Wie lange geht man zu Fuß zur Burg?} كم يستغرق المشي إلى القلعة؟
+
+راجع أوقات الزيارة في موقع القلعة قبل السفر. وإن كنت تحب المباني ذات التاريخ الطويل فاقرأ عن [كاتدرائية كولونيا](tag:02-13) وعن [مواقع اليونسكو في ألمانيا](tag:07-17).
+
+quiz: {Auf welcher Burg übersetzte Martin Luther das Neue Testament?}
+- [ ] {auf Burg Eltz}
+- [x] {auf der Wartburg}
+- [ ] {auf Burg Hohenzollern}
+! ترجم لوثر العهد الجديد في {Wartburg} في عامي 1521 و1522. أما {Burg Eltz} فتشتهر بعائلتها التي ما زالت تملكها.

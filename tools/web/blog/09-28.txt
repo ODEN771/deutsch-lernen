@@ -1,0 +1,167 @@
+tag: 09-28
+stufe: B1
+slug_de: tekamolo-regel-satzbau
+links: grammar, b1, exercises
+siehe: 01-11, 12-30, 04-10
+vokabeln:
+- die Angabe, -n | detail, piece of information (in a sentence) | معلومة إضافية في الجملة
+- die Reihenfolge, -n | order, sequence | ترتيب
+- temporal | relating to time | زمني
+- kausal | relating to the reason | سببي
+- modal | relating to the manner | متعلق بالكيفية
+- lokal | relating to place | مكاني
+- betonen, betont, hat betont | to stress, to emphasise | يشدّد على، يبرز
+=== en
+titel: Te-ka-mo-lo: how to order the details in a German sentence
+seo: Tekamolo: German word order for time, reason and place
+meta: Time, reason, manner, place: Tekamolo helps you order the details in a German sentence. With a table, typical mistakes and the cases where it bends.
+alt: Three friends talk at a container port, behind them a cargo ship, an aeroplane and a globe
+---
+When? Why? How? Where? Put your details in this order and most German sentences will sound right. The memory word is {Tekamolo}, built from {temporal}, {kausal}, {modal} and {lokal}.
+
+## The pattern
+
+| | Te: when? | Ka: why? | Mo: how? | Lo: where (to)? |
+| {Lena fährt} | {morgen} | {wegen der Arbeit} | {mit dem Zug} | {nach Hamburg.} |
+
+A sentence with all four is rare, and a little heavy. Usually you have two or three, and the order stays the same:
+
+- {Wir treffen uns um acht vor dem Kino.} (Te, Lo)
+- {Er bleibt wegen des Regens zu Hause.} (Ka, Lo)
+- {Ich fahre jeden Morgen mit dem Bus zur Arbeit.} (Te, Mo, Lo)
+
+The last one is where English speakers slip. English says "to work by bus every morning". German turns it around: time early, place late.
+
+## One detail can move to the front
+Position one is free for whatever you want to start with. The verb stays second, and the remaining details keep their order:
+
+- {Morgen fährt Lena wegen der Arbeit mit dem Zug nach Hamburg.}
+- {Wegen der Arbeit fährt Lena morgen mit dem Zug nach Hamburg.}
+
+For the basics, see [the verb in second position](tag:01-11).
+
+## Where do the objects go?
+Tekamolo says nothing about objects. Two habits will take you a long way.
+
+1. Short pronouns come early, before the details: {Ich schicke dir morgen das Paket.}
+2. A noun with new information often stands after the time: {Ich habe gestern im Hafen ein Schiff fotografiert.}
+
+And if you have two times, go from the large to the small: {am Montag um neun Uhr}.
+
+## A guide, not an iron rule
+German speakers move details all the time. What is new or important tends to go further to the right, and what is already known goes to the left. Compare:
+
+- {Ich fahre am Freitag mit dem Auto nach Bremen.} neutral
+- {Ich fahre mit dem Auto am Freitag nach Bremen.} possible if the car is already the topic
+
+The steadiest part is the end. A destination that belongs to the verb, like {nach Bremen} with {fahren}, usually stays at the end of the middle part, just before a second verb: {Ich möchte am Freitag mit dem Auto nach Bremen fahren.}
+
+> When you speak, remember only two of the four: time early, place late. That already covers most everyday sentences.
+
+To practise, write one trip you make regularly, for example {Ich gehe samstags zu Fuß zum Markt.} Add a reason. Then start the sentence with each detail in turn. For a whole clause with the reason, you need [weil and the verb at the end](tag:04-10).
+
+quiz: {Omar fliegt im Mai wegen einer Hochzeit mit seiner Familie nach Beirut.} Which part is the "Ka"?
+- [ ] {im Mai}
+- [x] {wegen einer Hochzeit}
+- [ ] {mit seiner Familie}
+! Ka stands for {kausal}, the reason: why is Omar flying? {Im Mai} answers when, {mit seiner Familie} answers how or with whom.
+=== de
+titel: Tekamolo: die Reihenfolge der Angaben im Satz
+seo: Tekamolo einfach erklärt: Angaben im Satz ordnen
+meta: Wann, warum, wie, wo? Mit Tekamolo ordnest du die Angaben im deutschen Satz. Mit Tabelle, Beispielen und Hinweisen, wann es anders geht.
+alt: Drei Freunde unterhalten sich an einem Containerhafen, dahinter ein Frachtschiff, ein Flugzeug und eine Weltkugel
+---
+Wann? Warum? Wie? Wo oder wohin? In dieser Reihenfolge klingen viele deutsche Sätze gut. Das Merkwort heißt Tekamolo: temporal, kausal, modal, lokal.
+
+## Das Muster
+
+| | Te: wann? | Ka: warum? | Mo: wie? | Lo: wo(hin)? |
+| Lena fährt | morgen | wegen der Arbeit | mit dem Zug | nach Hamburg. |
+
+Meistens hat ein Satz nur zwei oder drei Angaben:
+
+- Wir treffen uns um acht vor dem Kino.
+- Er bleibt wegen des Regens zu Hause.
+- Ich fahre jeden Morgen mit dem Bus zur Arbeit.
+
+## Eine Angabe kann am Anfang stehen
+Das Verb bleibt auf Position zwei. Die anderen Angaben behalten ihre Reihenfolge:
+
+- Morgen fährt Lena wegen der Arbeit mit dem Zug nach Hamburg.
+- Wegen der Arbeit fährt Lena morgen mit dem Zug nach Hamburg.
+
+Mehr dazu steht im Artikel über das [Verb auf Position zwei](tag:01-11).
+
+## Und die Objekte?
+1. Kurze Pronomen stehen früh: Ich schicke dir morgen das Paket.
+2. Ein Nomen mit neuer Information steht oft nach der Zeit: Ich habe gestern im Hafen ein Schiff fotografiert.
+
+Gibt es zwei Zeitangaben? Dann kommt die größere zuerst: am Montag um neun Uhr.
+
+## Eine Hilfe, kein Gesetz
+Tekamolo zeigt die neutrale Reihenfolge. Möchtest du etwas betonen, dann kannst du Angaben verschieben. Bekanntes steht eher links, Neues eher rechts.
+
+Ein Ziel wie „nach Bremen“ steht aber meistens weit hinten: Ich möchte am Freitag mit dem Auto nach Bremen fahren.
+
+> Beim Sprechen reichen zwei Regeln: Zeit früh, Ort spät.
+
+Schreib einen Satz über einen Weg, den du oft gehst: „Ich gehe samstags zu Fuß zum Markt.“ Beginne ihn dann mit einer anderen Angabe. Willst du den Grund in einem Nebensatz nennen, hilft dir der Artikel über [weil und dass](tag:04-10).
+
+quiz: „Omar fliegt im Mai wegen einer Hochzeit mit seiner Familie nach Beirut.“ Welcher Teil ist „Ka“?
+- [ ] im Mai
+- [x] wegen einer Hochzeit
+- [ ] mit seiner Familie
+! „Ka“ steht für kausal, also für den Grund: Warum fliegt Omar? „Im Mai“ sagt, wann er fliegt. „Mit seiner Familie“ sagt, wie oder mit wem.
+=== ar
+titel: قاعدة Tekamolo: ترتيب المعلومات في الجملة الألمانية
+seo: قاعدة Tekamolo: ترتيب الزمان والسبب والمكان
+meta: الزمان ثم السبب ثم الكيفية ثم المكان: كلمة Tekamolo تساعدك على ترتيب الجملة الألمانية. مع جدول وأمثلة وتوضيح للحالات التي يتغير فيها الترتيب.
+alt: ثلاثة أصدقاء يتحدثون في ميناء حاويات، وخلفهم سفينة شحن وطائرة ومجسم للكرة الأرضية
+---
+«أسافر غدًا بالقطار إلى هامبورغ» و«أسافر إلى هامبورغ بالقطار غدًا»: كلتا الجملتين سليمة في العربية. الألمانية مرنة هي الأخرى، لكنها تميل إلى ترتيب محدد، ولحفظه كلمة واحدة: {Tekamolo}.
+
+## من أين جاءت الكلمة؟
+من بدايات أربع كلمات: {temporal} للزمان، {kausal} للسبب، {modal} للكيفية، {lokal} للمكان.
+
+| الجزء | السؤال | المثال |
+| {Te} | متى؟ | {morgen} |
+| {Ka} | لماذا؟ | {wegen der Arbeit} |
+| {Mo} | كيف؟ | {mit dem Zug} |
+| {Lo} | أين أو إلى أين؟ | {nach Hamburg} |
+
+والجملة كاملة: {Lena fährt morgen wegen der Arbeit mit dem Zug nach Hamburg.} تسافر لينا غدًا بسبب العمل بالقطار إلى هامبورغ.
+
+نادرًا ما تجتمع الأربعة. يكفي عادة اثنان أو ثلاثة:
+
+- {Wir treffen uns um acht vor dem Kino.} نلتقي في الثامنة أمام السينما.
+- {Er bleibt wegen des Regens zu Hause.} يبقى في البيت بسبب المطر.
+- {Ich fahre jeden Morgen mit dem Bus zur Arbeit.} أذهب كل صباح بالحافلة إلى العمل.
+
+## انقل جزءًا إلى البداية
+يمكنك أن تبدأ بأي معلومة، بشرط أن يبقى الفعل في الموقع الثاني. وتحافظ بقية المعلومات على ترتيبها:
+
+- {Morgen fährt Lena wegen der Arbeit mit dem Zug nach Hamburg.}
+- {Wegen der Arbeit fährt Lena morgen mit dem Zug nach Hamburg.}
+
+راجع عند الحاجة [موقع الفعل الثاني](tag:01-11).
+
+## وأين المفعول به؟
+لا تقول القاعدة شيئًا عنه، لكن هاتين العادتين تكفيان في البداية:
+
+1. الضمير القصير يأتي مبكرًا: {Ich schicke dir morgen das Paket.} أرسل إليك الطرد غدًا.
+2. الاسم الذي يحمل معلومة جديدة يأتي غالبًا بعد الزمان: {Ich habe gestern im Hafen ein Schiff fotografiert.} صوّرت أمس سفينة في الميناء.
+
+وإذا اجتمع زمانان فابدأ بالأكبر: {am Montag um neun Uhr}.
+
+## دليل لا قانون
+هذا هو الترتيب المحايد. والمتحدثون يغيّرونه لإبراز شيء ما: المعروف يميل إلى أول الجملة، والجديد إلى آخرها. أما أكثر الأجزاء ثباتًا فهو الوجهة، فهي تبقى عادة قرب النهاية وقبل الفعل الثاني مباشرة: {Ich möchte am Freitag mit dem Auto nach Bremen fahren.}
+
+> أثناء الكلام تذكّر نصف القاعدة فقط: الزمان مبكرًا والمكان متأخرًا.
+
+اكتب جملة عن مشوار تقوم به كل أسبوع، مثل {Ich gehe samstags zu Fuß zum Markt.}، ثم ابدأها في كل مرة بمعلومة مختلفة. وإن أردت ذكر السبب في جملة كاملة فاقرأ عن [weil وdass](tag:04-10).
+
+quiz: {Omar fliegt im Mai wegen einer Hochzeit mit seiner Familie nach Beirut.} أي جزء هو {Ka}؟
+- [ ] {im Mai}
+- [x] {wegen einer Hochzeit}
+- [ ] {mit seiner Familie}
+! {Ka} من {kausal}، أي السبب: لماذا يسافر عمر؟ أما {im Mai} فتجيب عن «متى»، و{mit seiner Familie} عن «كيف» أو «مع من».

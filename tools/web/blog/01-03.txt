@@ -1,0 +1,151 @@
+tag: 01-03
+stufe: A2
+slug_de: deutsche-woerter-schneller-lernen
+links: vocabulary, exercises, pricing
+siehe: 01-28, 01-15, 01-21
+vokabeln:
+- die Vokabel, -n | vocabulary word | مفردة
+- die Karteikarte, -n | flashcard | بطاقة تعليمية
+- sich merken | to memorise, to remember | يحفظ في ذاكرته
+- vergessen | to forget | ينسى
+- die Pause, -n | break | استراحة
+- das Beispiel, -e | example | مثال
+- der Zettel, - | slip of paper, note | ورقة صغيرة
+=== en
+titel: How to memorise German vocabulary faster
+seo: Learn German vocabulary faster: a simple method
+meta: Test yourself, repeat at growing intervals and learn whole phrases: a clear method for remembering German words, with a one-week plan to copy.
+alt: A man holds picture flashcards next to a small card box and an hourglass.
+---
+Cover the translation and try to recall the word before you look. That one change does more than reading a list five times. Remembering is a skill, and you train it by pulling words out of your head.
+
+## Why rereading feels better than it works
+
+When you read a list again, everything looks familiar. You confuse recognising with knowing. In a real conversation nobody shows you the list.
+
+Psychologists call the solution retrieval practice: people who test themselves usually remember more later than people who only reread. Mistakes are part of it. A word you got wrong and then corrected often sticks well.
+
+## Put more on the card than one word
+
+A good card for a noun has three pieces of information, and a sentence.
+
+| Weak card | Strong card |
+| {Schlüssel} | {der Schlüssel, die Schlüssel – Ich finde meinen Schlüssel nicht.} |
+| {warten} | {warten auf + Akkusativ – Ich warte auf den Bus.} |
+| {Entscheidung} | {eine Entscheidung treffen} |
+
+Verbs often travel with a preposition, and nouns with a certain verb. If you learn the pair, you do not have to build it later. For the gender itself, try these [ways to remember articles](tag:01-28).
+
+## A plan for ten words
+
+1. **Day 1, morning:** Choose ten words from a text or lesson. Make the cards.
+2. **Day 1, evening:** Test yourself. Put the wrong ones on a separate pile.
+3. **Day 2:** Test all ten again.
+4. **Day 4:** Test from English to German, which is harder.
+5. **Day 7:** Use at least five of the words in a short text about your week.
+
+The gaps grow because a word is best repeated when you have almost forgotten it. This is called spaced repetition. If you add new words daily, five to ten are enough for most people. Otherwise the reviews pile up and you give up.
+
+## Tricks for stubborn words
+
+- **Picture:** {der Handschuh} is a "hand shoe", so imagine a shoe on your hand.
+- **Place:** Put a note on the object at home: {der Spiegel}, {die Tür}.
+- **Opposite:** Learn {leihen} together with {zurückgeben}.
+- **Voice:** Say the word aloud with its article, three times, at different speeds.
+
+> Do not learn {der Löffel, die Gabel, das Messer} for the first time on the same day if you keep mixing them up. Spread similar words over a week.
+
+You can do all this with paper. If you prefer a screen, Deutsch Step by Step has flashcards with spaced repetition as part of Premium. The page on [German vocabulary](page:vocabulary) shows which word topics suit your level.
+
+quiz: Which card helps you most when you want to use the word in a sentence?
+- [ ] {Bus}
+- [ ] {warten, Bus}
+- [x] {warten auf – Ich warte auf den Bus.}
+! The third card shows the preposition and the case: {warten auf} takes the accusative, so {der Bus} becomes {den Bus}.
+=== de
+titel: Deutsche Wörter schneller lernen und behalten
+seo: Deutsche Wörter schneller lernen: So geht es
+meta: Teste dich selbst, mach Pausen zwischen den Wiederholungen und lerne Wörter im Satz: eine einfache Methode mit einem Plan für eine Woche.
+alt: Ein Mann hält Karteikarten mit Bildern, daneben stehen ein kleiner Karteikasten und eine Sanduhr.
+---
+Decke die Übersetzung zu und such das Wort zuerst im Kopf. Das hilft mehr, als eine Liste fünfmal zu lesen. Beim Lesen kennst du jedes Wort. Beim Sprechen ist es plötzlich weg.
+
+## Eine gute Karteikarte
+
+Schreib nie nur ein Wort auf die Karte.
+
+| Nicht so gut | Besser |
+| Schlüssel | der Schlüssel, die Schlüssel – Ich finde meinen Schlüssel nicht. |
+| warten | warten auf + Akkusativ – Ich warte auf den Bus. |
+
+Für der, die und das gibt es eigene Tricks. Lies dazu, [wie du dir Artikel merkst](tag:01-28).
+
+## Der Plan für zehn Wörter
+
+1. **Tag 1, am Morgen:** Wähl zehn Wörter aus einem Text und schreib die Karten.
+2. **Tag 1, am Abend:** Teste dich.
+3. **Tag 2:** Teste alle Wörter noch einmal.
+4. **Tag 4:** Teste dich von deiner Sprache ins Deutsche. Das ist schwerer.
+5. **Tag 7:** Schreib einen kurzen Text mit fünf dieser Wörter.
+
+Die Pausen werden immer länger. So wiederholst du ein Wort kurz vor dem Vergessen. Fünf bis zehn neue Wörter am Tag sind genug.
+
+## Hilfe bei schweren Wörtern
+
+- **Bild:** Ein Handschuh ist ein „Schuh für die Hand“.
+- **Zettel:** Kleb das Wort zu Hause an den Gegenstand: die Tür, der Spiegel.
+- **Stimme:** Sprich das Wort laut, immer mit Artikel.
+
+> Du verwechselst ähnliche Wörter? Lern sie nicht am gleichen Tag.
+
+Papier reicht für diese Methode. Welche Themen zu deinem Niveau passen, siehst du auf der Seite zum [Wortschatz](page:vocabulary).
+
+quiz: Welche Karte hilft dir am meisten, wenn du einen Satz sagen willst?
+- [ ] Bus
+- [ ] warten, Bus
+- [x] warten auf – Ich warte auf den Bus.
+! Hier siehst du die Präposition und den Kasus: „warten auf“ braucht den Akkusativ, also „den Bus“.
+=== ar
+titel: كيف تحفظ الكلمات الألمانية بسرعة أكبر؟
+seo: حفظ الكلمات الألمانية بسرعة: طريقة وخطة أسبوع
+meta: طريقة عملية لحفظ مفردات اللغة الألمانية: اختبر نفسك، وكرّر على فترات متباعدة، واحفظ الاسم مع أداته وجملته، مع خطة أسبوع لعشر كلمات.
+alt: رجل يحمل بطاقات مصورة وبجانبه صندوق بطاقات صغير وساعة رملية.
+---
+غطِّ الترجمة وحاول أن تتذكر الكلمة قبل أن تنظر. هذه الخطوة أنفع من قراءة القائمة خمس مرات، لأن القراءة تجعل الكلمة مألوفة فقط، أما الاسترجاع فيدرّبك على استعمالها.
+
+## ماذا تكتب على البطاقة؟
+
+للاسم الألماني ثلاثة أجزاء تُحفظ معًا: الأداة والمفرد والجمع. والجمع يشبه جمع التكسير في العربية، فلا يمكن دائمًا توقعه، ولهذا احفظه من اليوم الأول.
+
+| بطاقة ضعيفة | بطاقة قوية |
+| {Schlüssel} | {der Schlüssel, die Schlüssel – Ich finde meinen Schlüssel nicht.} |
+| {warten} | {warten auf + Akkusativ – Ich warte auf den Bus.} |
+| {Entscheidung} | {eine Entscheidung treffen} |
+
+لاحظ المثال الثاني: نقول في العربية «أنتظر الحافلة» بلا حرف جر، أما الألمانية فتحتاج إلى {auf}. الترجمة الحرفية تخدعك، والجملة الكاملة تحميك. ولحفظ الجنس تحديدًا جرّب [طرق تذكّر أدوات التعريف](tag:01-28).
+
+## خطة أسبوع لعشر كلمات
+
+1. **اليوم الأول صباحًا:** اختر عشر كلمات من نص قرأته واكتب البطاقات.
+2. **اليوم الأول مساءً:** اختبر نفسك واعزل الكلمات التي أخطأت فيها.
+3. **اليوم الثاني:** اختبر الكلمات كلها مرة أخرى.
+4. **اليوم الرابع:** انتقل من العربية إلى الألمانية، فهذا أصعب.
+5. **اليوم السابع:** اكتب نصًا قصيرًا عن أسبوعك بخمس من هذه الكلمات.
+
+تتباعد المراجعات عمدًا، فأفضل وقت للتكرار هو حين توشك على النسيان. ومن خمس إلى عشر كلمات جديدة في اليوم تكفي معظم الناس.
+
+## حيل للكلمات العنيدة
+
+- **الصورة:** {der Handschuh} (القفاز) معناه الحرفي «حذاء اليد». تخيّل حذاءً في يدك.
+- **المكان:** ألصق ورقة على الباب مكتوبًا عليها {die Tür}.
+- **الصوت:** قل الكلمة مع أداتها ثلاث مرات بصوت مسموع.
+
+> إذا كنت تخلط بين كلمات متشابهة فلا تبدأ بها كلها في يوم واحد.
+
+الورق يكفي لهذه الطريقة. ولمعرفة الموضوعات المناسبة لمستواك زر صفحة [المفردات الألمانية](page:vocabulary).
+
+quiz: أي بطاقة تساعدك أكثر على تكوين جملة؟
+- [ ] {Bus}
+- [ ] {warten, Bus}
+- [x] {warten auf – Ich warte auf den Bus.}
+! تُظهر البطاقة الثالثة حرف الجر والحالة الإعرابية: {warten auf} مع {Akkusativ}، فتصبح {der Bus} في الجملة {den Bus}.

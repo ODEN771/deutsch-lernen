@@ -1,0 +1,127 @@
+tag: 12-14
+stufe: A2
+slug_de: lebkuchen-und-stollen
+links: vocabulary, a2, reading
+siehe: 12-10, 05-14, 11-26
+vokabeln:
+- der Lebkuchen, - | spiced gingerbread | كعك التوابل
+- der Stollen, - | rich fruit loaf | كعكة الميلاد بالزبيب
+- die Mandel, -n | almond | لوزة
+- die Nuss, ¨-e | nut | جوزة، مكسّرات
+- die Rosine, -n | raisin | زبيبة
+- das Gewürz, -e | spice | توابل
+- die Zutat, -en | ingredient | مكوّن
+- enthalten, enthält, hat enthalten | to contain | يحتوي على
+=== en
+titel: Lebkuchen and Stollen: names, rules and ingredients
+seo: Lebkuchen and Stollen: what is inside and what is not
+meta: What makes a Nuremberg Lebkuchen or a Dresden Christstollen genuine, why the Stollen was once dry, and how to ask about alcohol and nuts in German.
+alt: A baker hands a customer a paper bag over a counter full of bread, rolls and pretzels
+---
+One is flat, dark and smells of cinnamon and cloves. The other looks like a loaf that fell into icing sugar. {Lebkuchen} and {Stollen} fill the shops long before Christmas, and two cities guard their names carefully.
+
+## Lebkuchen from Nuremberg
+Lebkuchen bakers in Nuremberg are documented from 1395. Since 1996 the name {Nürnberger Lebkuchen} has been protected in the EU, so it may only be used for Lebkuchen made in the city. The ingredients can come from elsewhere.
+
+You often see the word {Elisenlebkuchen}. It stands for top quality: at least 25 per cent almonds, hazelnuts or walnuts in the mixture, and very little flour, ten per cent at most. The thin white disc underneath is {die Oblate}, a wafer. You eat it, too.
+
+## Stollen from Dresden
+A {Stollen} is made from yeast dough with butter or another fat and a lot of dried fruit. Its beginnings were poorer. In 1474 Stollen is mentioned as food for the fasting weeks, made of flour, yeast and water. Butter was forbidden in Advent, until a letter from the Pope allowed it around 1490.
+
+{Dresdner Christstollen} is also a protected name. It comes from bakeries in Dresden and a few places nearby, and you recognise it by a golden seal. The dough contains sultanas, candied peel and both sweet and bitter almonds.
+
+> {Der Stollen} is also a tunnel in a mine. What mining has to do with Christmas is another story, told in [the Ore Mountains](tag:12-09).
+
+## Is there alcohol in it? Are there nuts?
+Sometimes, so ask. A Dresden recipe from Saxony's tourist board, for example, soaks the sultanas in rum. Almonds belong in Dresdner Christstollen, and nuts or almonds in every Elisenlebkuchen.
+
+| You want to know | You ask |
+| about alcohol | {Ist da Alkohol drin, zum Beispiel Rum?} |
+| about nuts | {Enthält der Lebkuchen Nüsse oder Mandeln?} |
+| about gelatine | {Ist da Gelatine drin?} |
+| about everything | {Haben Sie eine Liste mit den Zutaten?} |
+
+On packed food, look for {Zutaten}. Allergens such as nuts and almonds must stand out in this list, often in bold. Shops must also inform you about allergens in unpacked cakes (as of 2026). Alcohol may be listed as {Rum} or {Weinbrand}, which is brandy. If you have an allergy, follow your doctor's advice and read [food allergies in German](tag:05-14).
+
+## Cutting and sharing
+{Darf ich dir ein Stück Stollen anbieten?} People usually cut a Stollen into slices and eat it with coffee or tea. If you prefer to bake something smaller yourself, begin with [Plätzchen](tag:12-10).
+
+quiz: You want to know whether there is rum in the Stollen. What do you ask at the bakery?
+- [ ] {Haben Sie heute Alkohol getrunken?}
+- [x] {Ist in dem Stollen Alkohol drin?}
+- [ ] {Kann ich hier Alkohol kaufen?}
+! {In dem Stollen … drin} asks about the contents. The first question is about the person, and the third is about what the shop sells.
+=== de
+titel: Lebkuchen und Stollen: Was ist drin?
+seo: Lebkuchen und Stollen: Zutaten und Geschichte
+meta: Was ist ein Elisenlebkuchen, woher kommt der Dresdner Christstollen, und wie fragst du nach Alkohol und Nüssen? Einfach erklärt für A2.
+alt: Ein Bäcker gibt einer Kundin eine Papiertüte über die Theke, überall liegen Brote, Brötchen und Brezeln
+---
+Lebkuchen riechen nach Zimt und anderen Gewürzen. Ein Stollen ist ein süßes Brot mit viel weißem Zucker. Beide isst man vor allem im Advent und an Weihnachten.
+
+## Lebkuchen aus Nürnberg
+Schon 1395 gab es in Nürnberg Lebkuchenbäcker. Seit 1996 ist der Name „Nürnberger Lebkuchen“ in der EU geschützt. Nur Lebkuchen aus der Stadt Nürnberg dürfen so heißen.
+
+Eine besondere Sorte heißt „Elisenlebkuchen“. Sie enthält mindestens 25 Prozent Mandeln, Haselnüsse oder Walnüsse und nur sehr wenig Mehl. Unten ist oft eine dünne weiße Oblate. Die kann man essen.
+
+## Stollen aus Dresden
+Früher war Stollen ein einfaches Essen: Mehl, Hefe und Wasser. So steht es in einem Text aus dem Jahr 1474. Butter war im Advent verboten. Um 1490 erlaubte der Papst die Butter.
+
+Auch „Dresdner Christstollen“ ist ein geschützter Name. Er kommt aus Dresden und einigen Orten in der Nähe und hat ein goldenes Siegel. Im Teig sind Rosinen und Mandeln.
+
+## Fragen in der Bäckerei
+In manchen Rezepten liegen die Rosinen in Rum. Rum ist Alkohol. Frag deshalb nach:
+
+| Thema | Frage |
+| Alkohol | Ist da Alkohol drin, zum Beispiel Rum? |
+| Nüsse | Enthält der Lebkuchen Nüsse oder Mandeln? |
+| Gelatine | Ist da Gelatine drin? |
+| alles | Haben Sie eine Liste mit den Zutaten? |
+
+Auf der Packung steht das Wort „Zutaten“. Nüsse und Mandeln sind dort besonders markiert, oft fett gedruckt. Hast du eine Allergie? Dann lies auch den Text über [Allergien beim Essen](tag:05-14) und frag deine Ärztin oder deinen Arzt.
+
+> „Der Stollen“ ist auch ein langer Gang in einem Berg. Mehr über Bergleute und Weihnachten liest du im Text über das [Erzgebirge](tag:12-09).
+
+quiz: Du möchtest wissen: Ist Rum im Stollen? Was fragst du in der Bäckerei?
+- [ ] Haben Sie heute Alkohol getrunken?
+- [x] Ist in dem Stollen Alkohol drin?
+- [ ] Kann ich hier Alkohol kaufen?
+! Mit „Ist … drin?“ fragst du nach den Zutaten. Die anderen Fragen sind über die Person oder über das Geschäft.
+=== ar
+titel: ليبكوخن وشتولن: حلويات الميلاد الألمانية ومكوّناتها
+seo: Lebkuchen وStollen: المكونات والكحول والمكسرات
+meta: ما الذي يميز كعك نورنبرغ وشتولن دريسدن؟ وهل فيهما كحول أو مكسرات؟ تعرّف على القصة وعلى أسئلة ألمانية تطرحها في المخبز قبل الشراء.
+alt: خبّاز يناول زبونة كيسًا ورقيًا فوق طاولة بيع مليئة بالخبز والمعجنات
+---
+يضع زميلك في المكتب طبقًا فيه كعك داكن تفوح منه رائحة القرفة، وشرائح مغطاة بالسكر الناعم. الأول {Lebkuchen} والثاني {Stollen}. وقبل أن تمد يدك قد تسأل: هل فيه كحول؟ السؤال في محله، وجوابه يختلف من وصفة إلى أخرى.
+
+## كعك التوابل من نورنبرغ
+ورد ذكر خبّازي {Lebkuchen} في نورنبرغ منذ عام 1395. ومنذ 1996 صار اسم {Nürnberger Lebkuchen} محميًا في الاتحاد الأوروبي، فلا يحمله إلا ما يُصنع داخل المدينة، أما المكونات فقد تأتي من مكان آخر.
+
+وأجود الأنواع هو {Elisenlebkuchen}: لا تقل فيه نسبة اللوز أو البندق أو الجوز عن 25 بالمئة، والدقيق فيه قليل جدًا. وتحته غالبًا رقاقة بيضاء رفيعة اسمها {die Oblate}، وهي تؤكل.
+
+## شتولن من دريسدن
+كانت بداية {Stollen} متواضعة. ففي عام 1474 ذُكر طعامًا للصيام المسيحي من دقيق وخميرة وماء، لأن الزبدة كانت ممنوعة في أسابيع ما قبل العيد. ثم سمح بها البابا نحو عام 1490، فصار الشتولن غنيًا بالزبدة والزبيب.
+
+واسم {Dresdner Christstollen} محمي أيضًا. يُصنع في دريسدن وبعض البلدات القريبة، وتعرفه من ختم ذهبي، وفي عجينه زبيب ولوز وقشور حمضيات مسكّرة.
+
+## اسأل قبل أن تشتري
+في بعض الوصفات يُنقع الزبيب في الروم، ومنها وصفة منشورة لدى هيئة السياحة في ساكسونيا. فاسأل البائع:
+
+| الموضوع | السؤال |
+| الكحول | {Ist da Alkohol drin, zum Beispiel Rum?} |
+| المكسرات | {Enthält der Lebkuchen Nüsse oder Mandeln?} |
+| الجيلاتين | {Ist da Gelatine drin?} |
+| كل المكونات | {Haben Sie eine Liste mit den Zutaten?} |
+
+وعلى العبوة ابحث عن كلمة {Zutaten}. يجب أن تكون مسببات الحساسية كاللوز والمكسرات بارزة في القائمة، بخط عريض مثلًا. وقد يظهر الكحول باسم {Rum} أو {Weinbrand}. وفي المخبز أيضًا يجب أن تتاح لك معلومات عن مسببات الحساسية (حتى عام 2026). وإن كانت لديك حساسية فاتبع نصيحة طبيبك، واقرأ [حساسية الطعام بالألمانية](tag:05-14).
+
+> كلمة {der Stollen} تعني أيضًا نفقًا في منجم. ولعلاقة المناجم بعيد الميلاد اقرأ عن [جبال الإرتس](tag:12-09).
+
+وإذا أردت أن تخبز بنفسك وتعرف كل ما في العجين فابدأ بـ[بسكويت Plätzchen](tag:12-10).
+
+quiz: تريد أن تعرف هل في الشتولن روم. ماذا تسأل في المخبز؟
+- [ ] {Haben Sie heute Alkohol getrunken?}
+- [x] {Ist in dem Stollen Alkohol drin?}
+- [ ] {Kann ich hier Alkohol kaufen?}
+! السؤال بـ{Ist … drin?} يخص المكونات. أما السؤال الأول فعن الشخص نفسه، والثالث عما يبيعه المتجر.

@@ -1,0 +1,163 @@
+tag: 04-27
+stufe: A2
+slug_de: adjektive-um-menschen-zu-beschreiben
+links: vocabulary, a2, speaking
+siehe: 02-20, 03-17, 03-02
+vokabeln:
+- zuverlässig | reliable | موثوق، يُعتمد عليه
+- geduldig | patient | صبور
+- schüchtern | shy | خجول
+- großzügig | generous | كريم
+- neugierig | curious | فضولي
+- ehrlich | honest | صادق
+- fleißig | hard-working | مجتهد
+- die Eigenschaft, -en | quality, characteristic | صفة
+=== en
+titel: German adjectives to describe people
+seo: German adjectives to describe people and character
+meta: Describe how someone looks and what they are like in German: useful pairs of opposites, the sympathisch trap and polite ways to mention a weakness.
+alt: A woman paints a portrait of herself
+---
+How would you paint yourself in words? {Ich bin 34, habe kurze Haare und bin ziemlich ungeduldig.} That sentence already mixes two different things, looks and character. German asks a different question for each.
+
+## Two questions, two answers
+- {Wie sieht sie aus?} What does she look like? {Sie ist groß und hat lockige Haare.}
+- {Wie ist sie?} What is she like? {Sie ist offen und humorvoll.}
+
+Do not mix them up with {Wie geht es ihr?} That one asks how she is feeling today.
+
+For looks, {sein} and {haben} do most of the work: {Er ist schlank. Er hat blaue Augen und einen Bart. Er trägt eine Brille.} Glasses are singular in German: {eine Brille}.
+
+## Character in pairs
+Opposites are easier to remember than single words. Often a small {un-} is enough.
+
+| Quality | Opposite |
+| {geduldig} (patient) | {ungeduldig} |
+| {zuverlässig} (reliable) | {unzuverlässig} |
+| {ehrlich} (honest) | {unehrlich} |
+| {fleißig} (hard-working) | {faul} (lazy) |
+| {großzügig} (generous) | {geizig} (stingy) |
+| {offen} (open, outgoing) | {schüchtern} (shy) |
+
+Many of these words end in {-ig} or {-lich}. If you see such an ending, you are probably looking at an adjective.
+
+## Sympathisch is not sympathetic
+{Sie ist sympathisch} means that she is likeable: you enjoy being around her. A sympathetic person who understands your problems is {mitfühlend} or {verständnisvoll}. You can also say {Er ist mir sympathisch}, with the dative, for "I like him". It is friendly and not romantic. More words like this are in our list of [false friends](tag:02-20).
+
+## Say it kindly
+Direct words for weaknesses can hurt. Small words make the sentence softer:
+
+- {Er ist **ein bisschen** chaotisch.}
+- {Sie ist **manchmal** etwas ungeduldig.}
+- {Er ist **nicht gerade** ordentlich.} He is not exactly tidy.
+
+Be careful with comments on someone's body. {Dick} and {alt} are correct words, but few people like to hear them about themselves.
+
+> In a job interview you may be asked about your strengths: {Was sind Ihre Stärken?} Prepare one adjective and one example: {Ich bin zuverlässig. Ich gebe meine Aufgaben immer pünktlich ab.}
+
+After {sein} the adjective has no ending. Before a noun it needs one: {ein geduldiger Lehrer, eine geduldige Lehrerin}. How that works is explained in our [introduction to adjective endings](tag:03-17). Try it with someone you know well and write five sentences without using {nett}.
+
+quiz: {Sara kommt immer pünktlich und macht, was sie versprochen hat.} Which word describes her?
+- [ ] {schüchtern}
+- [ ] {geizig}
+- [x] {zuverlässig}
+! You can count on Sara, so she is {zuverlässig}. {Schüchtern} means shy and {geizig} means stingy.
+=== de
+titel: Menschen beschreiben: Adjektive für Aussehen und Charakter
+seo: Menschen beschreiben: wichtige Adjektive für A2
+meta: Geduldig, ehrlich, schüchtern: Lerne Adjektive für Aussehen und Charakter mit ihrem Gegenteil und höfliche Sätze, um Menschen zu beschreiben.
+alt: Eine Frau malt ein Bild von sich selbst
+---
+„Ich bin 34, habe kurze Haare und bin ziemlich ungeduldig.“ Kannst du dich auch so beschreiben? In diesem Satz stehen zwei Dinge: das Aussehen und der Charakter.
+
+## Zwei Fragen
+- Wie sieht sie aus? – Sie ist groß und hat lockige Haare.
+- Wie ist sie? – Sie ist offen und humorvoll.
+
+Die Frage „Wie geht es ihr?“ bedeutet etwas anderes. Hier möchtest du wissen, ob es ihr gut oder schlecht geht.
+
+Für das Aussehen brauchst du oft „sein“, „haben“ und „tragen“: Er ist schlank. Er hat einen Bart. Er trägt eine Brille.
+
+## Der Charakter
+Lerne immer zwei Wörter zusammen:
+
+| Eigenschaft | Gegenteil |
+| geduldig | ungeduldig |
+| zuverlässig | unzuverlässig |
+| ehrlich | unehrlich |
+| fleißig | faul |
+| großzügig | geizig |
+| offen | schüchtern |
+
+Ein zuverlässiger Mensch macht, was er sagt. Ein großzügiger Mensch gibt gern. Ein schüchterner Mensch spricht nicht gern vor vielen Leuten.
+
+„Sympathisch“ ist ein sehr nützliches Wort. Du magst eine Person? Dann sag: „Sie ist mir sympathisch.“
+
+## Höflich bleiben
+Mit kleinen Wörtern klingt Kritik freundlicher:
+
+- Er ist **ein bisschen** chaotisch.
+- Sie ist **manchmal** etwas ungeduldig.
+- Er ist **nicht gerade** ordentlich.
+
+Sei vorsichtig mit Wörtern wie „dick“ und „alt“. Viele Menschen hören sie nicht gern.
+
+> Im Vorstellungsgespräch hörst du vielleicht: „Was sind Ihre Stärken?“ Nenne ein Adjektiv und ein Beispiel: Ich bin zuverlässig. Ich gebe meine Aufgaben immer pünktlich ab.
+
+Vor einem Nomen braucht das Adjektiv eine Endung: ein geduldiger Lehrer, eine geduldige Lehrerin. Mehr dazu steht im Artikel über [Adjektivendungen](tag:03-17).
+
+Beschreib jetzt eine Person aus deiner Familie. Schreib fünf Sätze, aber benutze das Wort „nett“ nicht.
+
+quiz: Sara kommt immer pünktlich und macht, was sie versprochen hat. Welches Wort passt?
+- [ ] schüchtern
+- [ ] geizig
+- [x] zuverlässig
+! Auf Sara kann man sich verlassen. Sie ist zuverlässig. Wer schüchtern ist, spricht nicht gern mit Fremden. Wer geizig ist, gibt nicht gern Geld aus.
+=== ar
+titel: صفات ألمانية لوصف الأشخاص: الشكل والطباع
+seo: صفات ألمانية لوصف الأشخاص وطباعهم
+meta: تعلّم وصف شكل الإنسان وطباعه بالألمانية: صفات مع أضدادها، والفرق بين Wie ist er وWie sieht er aus، وكيف تذكر عيبًا بلطف دون إحراج.
+alt: امرأة ترسم صورة لنفسها
+---
+لو طُلب منك أن ترسم نفسك بالكلمات، فماذا تقول؟ {Ich bin 34, habe kurze Haare und bin ziemlich ungeduldig.} عمري 34 عامًا وشعري قصير وأنا قليل الصبر. في هذه الجملة شكل وطبع، ولكل منهما في الألمانية سؤال خاص.
+
+## سؤالان لا سؤال واحد
+- {Wie sieht sie aus?} كيف تبدو؟ {Sie ist groß und hat lockige Haare.} طويلة وشعرها مجعد.
+- {Wie ist sie?} كيف طباعها؟ {Sie ist offen und humorvoll.} منفتحة وخفيفة الظل.
+
+ولا تخلط بينهما وبين {Wie geht es ihr?} التي تسأل عن حالها اليوم. فالسؤال العربي «كيف هي؟» قد يحتمل المعنيين، أما في الألمانية فالفرق واضح.
+
+ولوصف الشكل تكفيك الأفعال {sein} و{haben} و{tragen}: {Er ist schlank. Er hat einen Bart. Er trägt eine Brille.} هو نحيف وله لحية ويضع نظارة.
+
+## الطباع مع أضدادها
+احفظ الصفة مع ضدها، وكثيرًا ما تكفي البادئة {un-}:
+
+| الصفة | الضد |
+| {geduldig} صبور | {ungeduldig} |
+| {zuverlässig} يُعتمد عليه | {unzuverlässig} |
+| {ehrlich} صادق | {unehrlich} |
+| {fleißig} مجتهد | {faul} كسول |
+| {großzügig} كريم | {geizig} بخيل |
+| {offen} منفتح | {schüchtern} خجول |
+
+وهناك كلمة ستسمعها كثيرًا: {sympathisch}، أي لطيف المعشر يرتاح إليه الناس. وتقول {Er ist mir sympathisch} إذا ارتحت لشخص ما، وليس في العبارة معنى الحب.
+
+## كيف تذكر العيب بلطف؟
+كلمة صغيرة واحدة تخفف وقع النقد:
+
+- {Er ist ein bisschen chaotisch.} هو فوضوي قليلًا.
+- {Sie ist manchmal etwas ungeduldig.} ينفد صبرها أحيانًا.
+- {Er ist nicht gerade ordentlich.} ليس مرتبًا تمامًا.
+
+وتجنب التعليق على أجسام الناس وأعمارهم. {dick} و{alt} كلمتان صحيحتان لغويًا، لكنهما قد تجرحان.
+
+> في مقابلة العمل قد تُسأل: {Was sind Ihre Stärken?} ما نقاط قوتك؟ جهّز صفة ومثالًا: {Ich bin zuverlässig. Ich gebe meine Aufgaben immer pünktlich ab.}
+
+## الصفة قبل الاسم
+بعد {sein} تبقى الصفة بلا نهاية للمذكر والمؤنث معًا: {Er ist geduldig, sie ist geduldig.} أما قبل الاسم فتأخذ نهاية: {ein geduldiger Lehrer, eine geduldige Lehrerin}. ستجد الشرح في مقال [نهايات الصفات](tag:03-17). والآن اكتب خمس جمل عن شخص تعرفه جيدًا دون أن تستعمل {nett}.
+
+quiz: {Sara kommt immer pünktlich und macht, was sie versprochen hat.} أي صفة تناسب سارة؟
+- [ ] {schüchtern}
+- [ ] {geizig}
+- [x] {zuverlässig}
+! سارة تلتزم بمواعيدها ووعودها، فهي {zuverlässig}. أما {schüchtern} فمعناها خجول، و{geizig} بخيل.

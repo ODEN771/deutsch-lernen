@@ -1,0 +1,166 @@
+tag: 10-04
+stufe: A1
+slug_de: tiere-und-tierlaute-auf-deutsch
+links: a1, beginners, vocabulary
+siehe: 04-21, 02-15, 07-06
+vokabeln:
+- der Hund, -e | dog | كلب
+- die Katze, -n | cat | قطة
+- das Pferd, -e | horse | حصان
+- die Kuh, ¨-e | cow | بقرة
+- das Huhn, ¨-er | chicken | دجاجة
+- das Kaninchen, - | rabbit | أرنب
+- füttern, füttert, hat gefüttert | to feed | يُطعم
+- fressen, frisst, hat gefressen | to eat (animals) | يأكل (للحيوان)
+=== en
+titel: Animals in German and the sounds they make
+seo: German animal words and animal sounds for beginners
+meta: German roosters say Kikeriki and dogs say wau wau. Learn common animal names with article and plural, their sounds and the verb fressen.
+alt: A woman feeds a rabbit a carrot on a farm, surrounded by a dog, a cat, a cow, a horse and a hen
+---
+A German rooster does not say cock-a-doodle-doo. He says {Kikeriki}. Animal sounds are fun to compare, and they are also a good way to remember the names, because you learn each word together with a noise.
+
+## Animals and their sounds
+
+| Animal | Plural | Sound |
+| {der Hund} (dog) | {die Hunde} | {wau wau, wuff} |
+| {die Katze} (cat) | {die Katzen} | {miau} |
+| {die Kuh} (cow) | {die Kühe} | {muh} |
+| {das Schaf} (sheep) | {die Schafe} | {mäh} |
+| {die Ente} (duck) | {die Enten} | {quak} |
+| {der Hahn} (rooster) | {die Hähne} | {kikeriki} |
+| {der Vogel} (bird) | {die Vögel} | {piep} |
+
+Children ask: {Wie macht die Kuh?} The answer is: {Die Kuh macht muh.} You can use the same two sentences for every animal in the table. The frog also says {quak}, so in German it shares a sound with the duck.
+
+## Some animals have their own verb
+- {Der Hund bellt.} The dog barks.
+- {Die Katze miaut.} The cat miaows.
+- {Der Hahn kräht.} The rooster crows.
+- {Das Pferd wiehert.} The horse neighs.
+- {Der Vogel singt.} The bird sings.
+
+{Bellen} is the one you need most often: {Der Hund von nebenan bellt sehr laut.}
+
+## People eat, animals {fressen}
+German has two verbs for eating. {Essen} is for people and {fressen} is for animals: {Ich esse eine Karotte. Das Kaninchen frisst eine Karotte.} Be careful with {fressen} for a person. It is rude or a very rough joke.
+
+When you give an animal food, the verb is {füttern}: {Sie füttert das Kaninchen.} Drinking is simpler, because {trinken} works for both.
+
+## Rabbit, hare and little ones
+{Das Kaninchen} is the rabbit that many people keep as a pet. {Der Hase} is the wild hare with longer ears and legs. In everyday talk people often mix the two.
+
+Young animals have names of their own: {das Kalb} (calf), {das Fohlen} (foal), {das Küken} (chick). For many others you can add {-chen}: {das Kätzchen, das Hündchen}. Words with {-chen} always take {das}.
+
+> Put three animals on a sticky note, one each with {der}, {die} and {das}: {der Hund, die Katze, das Pferd}. Add a new one to the right group every day.
+
+The plurals look very different here, and [five patterns for the plural](tag:02-15) bring order to them. When the words feel easy, try some [idioms with animals](tag:04-21).
+
+quiz: Complete the sentence: {Die Katze ___ Fisch.}
+- [ ] {füttert}
+- [x] {frisst}
+- [ ] {bellt}
+! The cat eats, so you need {fressen}: {die Katze frisst}. {Füttern} means to give food to somebody, and only dogs {bellen}.
+=== de
+titel: Tiere auf Deutsch: Wie macht die Kuh?
+seo: Tiere und Tierlaute auf Deutsch: Wörter für A1
+meta: Der Hund macht wau wau, der Hahn macht kikeriki. Lerne Tiere mit Artikel und Plural, ihre Laute und den Unterschied von essen und fressen.
+alt: Eine Frau gibt einem Kaninchen eine Karotte, um sie herum sind ein Hund, eine Katze, eine Kuh, ein Pferd und ein Huhn
+---
+Wie macht der Hahn? In Deutschland macht er „kikeriki“. Und in deiner Sprache? Lerne die Tiere zusammen mit ihren Lauten. Das macht Spaß und hilft beim Lernen.
+
+## Tiere und Laute
+
+| Tier | Plural | Laut |
+| der Hund | die Hunde | wau wau |
+| die Katze | die Katzen | miau |
+| die Kuh | die Kühe | muh |
+| das Schaf | die Schafe | mäh |
+| die Ente | die Enten | quak |
+| der Hahn | die Hähne | kikeriki |
+| der Vogel | die Vögel | piep |
+
+Kinder fragen oft: Wie macht die Kuh? Die Antwort ist: Die Kuh macht muh.
+
+## Was machen die Tiere?
+- Der Hund **bellt**.
+- Die Katze **miaut**.
+- Der Hahn **kräht**.
+- Der Vogel **singt**.
+
+Das Wort „bellen“ ist sehr wichtig: Der Hund bellt laut.
+
+## Essen und fressen
+Menschen essen. Tiere fressen.
+
+- Ich esse eine Karotte.
+- Das Kaninchen frisst eine Karotte.
+
+Sag nicht „fressen“ zu Menschen. Das ist nicht höflich. Trinken ist einfach: Menschen trinken und Tiere trinken auch.
+
+Du gibst einem Tier Essen? Das heißt „füttern“: Die Frau füttert das Kaninchen.
+
+## Kleine Tiere
+Das Kind von der Kuh heißt „das Kalb“. Das Kind vom Pferd heißt „das Fohlen“. Eine kleine Katze ist ein Kätzchen. Wörter mit -chen haben immer den Artikel „das“.
+
+> Schreib drei Tiere auf einen Zettel: der Hund, die Katze, das Pferd. Schreib jeden Tag ein neues Tier dazu.
+
+Der Plural ist schwer? Hier findest du [fünf Regeln für den Plural](tag:02-15).
+
+quiz: Ergänze: Die Katze ___ Fisch.
+- [ ] füttert
+- [x] frisst
+- [ ] bellt
+! Tiere fressen: Die Katze frisst Fisch. „Füttern“ heißt: Man gibt einem Tier Essen. Und nur der Hund bellt.
+=== ar
+titel: الحيوانات بالألمانية وأصواتها
+seo: أسماء الحيوانات بالألمانية وأصواتها للمبتدئين
+meta: الديك الألماني يقول Kikeriki والكلب wau wau. تعلّم أسماء الحيوانات مع أداة التعريف والجمع، وأصواتها، والفرق بين essen وfressen.
+alt: امرأة تُطعم أرنبًا جزرة في مزرعة، وحولها كلب وقطة وبقرة وحصان ودجاجة
+---
+يصيح الديك عندنا «كوكو كوكو»، أما في الألمانية فيقول {Kikeriki}. اربط اسم كل حيوان بصوته، فالكلمة التي لها صوت أسهل في الحفظ.
+
+## الحيوان وصوته
+
+| الحيوان | الجمع | الصوت |
+| {der Hund} كلب | {die Hunde} | {wau wau} |
+| {die Katze} قطة | {die Katzen} | {miau} |
+| {die Kuh} بقرة | {die Kühe} | {muh} |
+| {das Schaf} خروف | {die Schafe} | {mäh} |
+| {die Ente} بطة | {die Enten} | {quak} |
+| {der Hahn} ديك | {die Hähne} | {kikeriki} |
+| {der Vogel} طائر | {die Vögel} | {piep} |
+
+يسأل الأطفال: {Wie macht die Kuh?} أي: ما صوت البقرة؟ والجواب: {Die Kuh macht muh.} وتصلح الجملتان لكل حيوان في الجدول.
+
+## أفعال خاصة ببعض الحيوانات
+في العربية ينبح الكلب ويموء القط ويصهل الحصان، وفي الألمانية أفعال مثلها:
+
+- {Der Hund bellt.} الكلب ينبح.
+- {Die Katze miaut.} القطة تموء.
+- {Der Hahn kräht.} الديك يصيح.
+- {Das Pferd wiehert.} الحصان يصهل.
+- {Der Vogel singt.} الطائر يغرد.
+
+وأكثرها استعمالًا {bellen}: {Der Hund bellt sehr laut.}
+
+## الإنسان isst والحيوان frisst
+في العربية فعل واحد هو «أكل». أما الألمانية ففيها فعلان: {essen} للإنسان و{fressen} للحيوان.
+
+- {Ich esse eine Karotte.} أنا آكل جزرة.
+- {Das Kaninchen frisst eine Karotte.} الأرنب يأكل جزرة.
+
+لا تستعمل {fressen} مع الناس، فهي كلمة فظة. وإذا قدّمت أنت الطعام للحيوان فالفعل {füttern}: {Sie füttert das Kaninchen.} أما {trinken}، أي يشرب، فيصلح للاثنين.
+
+## الصغار
+للعجل اسم خاص هو {das Kalb}، وللمهر {das Fohlen}، وللصوص {das Küken}. ومع حيوانات كثيرة تكفي النهاية {-chen}: {das Kätzchen} قطة صغيرة. وهذا يشبه التصغير في العربية مثل «كُلَيب». وكل كلمة تنتهي بـ{-chen} أداتها {das}.
+
+> لا تنقل جنس الكلمة من العربية. البطة مؤنثة في اللغتين، أما الحصان فمذكر عندنا ومحايد في الألمانية: {das Pferd}.
+
+ستجد نظامًا لصيغ الجمع في مقال [خمسة أنماط للجمع](tag:02-15)، وبعد ذلك جرّب [تعابير ألمانية عن الحيوانات](tag:04-21).
+
+quiz: أكمل الجملة: {Die Katze ___ Fisch.}
+- [ ] {füttert}
+- [x] {frisst}
+- [ ] {bellt}
+! القطة تأكل، والفعل للحيوان {fressen}: {die Katze frisst}. أما {füttern} فمعناه أن تُطعم غيرك، والنباح {bellen} للكلب.

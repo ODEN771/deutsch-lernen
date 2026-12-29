@@ -1,0 +1,163 @@
+tag: 06-16
+stufe: A2
+slug_de: datum-und-ordnungszahlen-auf-deutsch
+links: grammar, a2, exercises
+siehe: 03-22, 01-08, 05-10
+vokabeln:
+- das Datum, Daten | date | تاريخ
+- der Geburtstag, -e | birthday | عيد ميلاد
+- der Monat, -e | month | شهر
+- das Jahr, -e | year | سنة
+- erste, erster, erstes | first | أول
+- dritte, dritter, drittes | third | ثالث
+- feiern, feiert, hat gefeiert | to celebrate | يحتفل
+=== en
+titel: Der erste, am ersten: dates in German
+seo: Dates in German: ordinal numbers made simple
+meta: Say and write German dates correctly: how to build der erste and der zwanzigste, why it is am ersten, and what to do with weekdays, years and commas.
+alt: Colleagues surprise a woman with a chocolate cake, a present and a framed certificate
+---
+A cake, a present, a certificate: every celebration needs a date. In German the date is a small adjective with an ending, and there are really only two endings you need, {-e} and {-en}.
+
+## Build the number
+A German full stop after a number means "-th". You write {16.} and say {sechzehnte}.
+
+| Numbers | Ending | Examples |
+| 1 to 19 | {-te} | {zweite, vierte, zehnte, sechzehnte} |
+| from 20 | {-ste} | {zwanzigste, einundzwanzigste, dreißigste} |
+| irregular | | {erste} (1st), {dritte} (3rd), {siebte} (7th), {achte} (8th) |
+
+## Two questions, two endings
+Which date is it? You name the day itself, in the nominative:
+
+- {Welcher Tag ist heute? Heute ist der sechzehnte Juni.}
+
+When does something happen? Use {am} plus {-en}:
+
+- {Wann hast du Geburtstag? Am dritten Mai.}
+- {Die Feier ist am zwanzigsten Juni.}
+
+The word behind this is {der Tag}, so the article is {der}, and after {an} with a time you need the dative: {an dem} becomes {am}. The same dative appears in periods: {vom ersten bis zum fünften Juli}.
+
+## Writing it down
+Day first, then month, then year: {16.06.2027} or {16. Juni 2027}. At the top of a letter you often see {Berlin, den 16. Juni 2027}, which is an old accusative form.
+
+With a weekday you need a comma:
+
+- {Der Kurs beginnt am Montag, dem 5. Juli, um neun Uhr.}
+
+{Am Montag, den 5. Juli} is also correct. The Duden dictionary accepts both.
+
+The year stands alone, without {in}: {Ich bin 2024 nach Köln gezogen.} If you want a longer version, say {im Jahr 2024}. A year like 1998 is read in hundreds: {neunzehnhundertachtundneunzig}.
+
+## Two typical slips
+- There is no word for "of" before the month: {der 16. Juni}, not {der 16. von Juni}.
+- Birth dates need {am}: {Ich bin am 3. Mai 1998 geboren.}
+
+> {Zwei} and {drei} sound alike on a bad phone line. Many people say {zwo} for 2, and some say {der zwote} in a date.
+
+Try it with five birthdays from your family. Say the full sentence each time: {Meine Schwester hat am einundzwanzigsten März Geburtstag.} For the plain numbers, go back to [numbers and prices](tag:01-08). For {heute}, {morgen} and {übermorgen}, see [German time words](tag:03-22).
+
+quiz: Complete the sentence: {Wir feiern am ___ Juni.} (20.)
+- [ ] {zwanzigste}
+- [x] {zwanzigsten}
+- [ ] {zwanzigten}
+! After {am} the ending is {-en}. From 20 on, the number also needs {-st-}: {zwanzigsten}.
+=== de
+titel: Der erste, am ersten: das Datum auf Deutsch
+seo: Das Datum auf Deutsch: Ordnungszahlen mit Übung
+meta: Heute ist der erste Juni, wir feiern am ersten Juni: So bildest du Ordnungszahlen und schreibst das Datum richtig, mit Tabelle und Quiz.
+alt: Kolleginnen und Kollegen überraschen eine Frau mit Torte, Geschenk und Urkunde
+---
+Für jede Feier brauchst du ein Datum. Heute ist **der** erste Juni, aber wir feiern **am** ersten Juni. Du brauchst nur zwei Endungen: -e und -en.
+
+## Die Zahl bilden
+Nach der Zahl steht ein Punkt. Du schreibst „16.“ und sagst „sechzehnte“.
+
+| Zahl | Endung | Beispiele |
+| 1 bis 19 | -te | zweite, vierte, zehnte, sechzehnte |
+| ab 20 | -ste | zwanzigste, einundzwanzigste, dreißigste |
+| unregelmäßig | | erste, dritte, siebte, achte |
+
+## Zwei Fragen
+Welcher Tag ist heute?
+
+- Heute ist der sechzehnte Juni.
+
+Wann ist die Feier? Hier brauchst du „am“ und die Endung -en:
+
+- Die Feier ist am zwanzigsten Juni.
+- Ich habe am dritten Mai Geburtstag.
+
+„Am“ ist kurz für „an dem“. Das ist Dativ. Auch hier steht der Dativ: vom ersten bis zum fünften Juli.
+
+## Das Datum schreiben
+Zuerst kommt der Tag, dann der Monat, dann das Jahr: 16.06.2027 oder 16. Juni 2027.
+
+Mit einem Wochentag brauchst du ein Komma:
+
+- Der Kurs beginnt am Montag, dem 5. Juli, um neun Uhr.
+
+„Am Montag, den 5. Juli“ ist auch richtig.
+
+Vor dem Jahr steht kein „in“: Ich bin 2024 nach Köln gezogen. Du kannst auch sagen: im Jahr 2024.
+
+> Am Telefon klingen „zwei“ und „drei“ ähnlich. Deshalb sagen viele Menschen „zwo“ für 2.
+
+## Übe mit deiner Familie
+Wann haben deine Eltern, Geschwister oder Freunde Geburtstag? Sag immer den ganzen Satz: Meine Schwester hat am einundzwanzigsten März Geburtstag.
+
+Die Zahlen kannst du im Text über [Zahlen und Preise](tag:01-08) wiederholen. Wörter wie „gestern“ und „übermorgen“ findest du bei den [Zeitwörtern](tag:03-22).
+
+quiz: Ergänze: Wir feiern am ___ Juni. (20.)
+- [ ] zwanzigste
+- [x] zwanzigsten
+- [ ] zwanzigten
+! Nach „am“ ist die Endung -en. Ab 20 braucht die Zahl auch -st-: zwanzigsten.
+=== ar
+titel: التاريخ بالألمانية: der erste أم am ersten؟
+seo: كتابة التاريخ بالألمانية والأعداد الترتيبية بسهولة
+meta: تعلم قول التاريخ وكتابته بالألمانية: كيف تُبنى الأعداد الترتيبية، ولماذا نقول am ersten، وأين تضع الفاصلة مع يوم الأسبوع، مع جدول واختبار.
+alt: زملاء يفاجئون امرأة بكعكة شوكولاتة وهدية وشهادة
+---
+في العربية نقول «السادس عشر من يونيو» أو نكتفي في الكلام بـ«ستة عشر يونيو». الألمانية لا تقبل الصيغة الثانية: التاريخ فيها عدد ترتيبي دائمًا، وله نهاية. ولحسن الحظ تكفيك نهايتان: {-e} و{-en}.
+
+## كيف تبني العدد؟
+النقطة بعد الرقم تجعله ترتيبيًا. تكتب {16.} وتقرأ {sechzehnte}.
+
+| الأعداد | النهاية | أمثلة |
+| من 1 إلى 19 | {-te} | {zweite, vierte, zehnte, sechzehnte} |
+| من 20 فصاعدًا | {-ste} | {zwanzigste, einundzwanzigste, dreißigste} |
+| صيغ خاصة | | {erste} الأول، {dritte} الثالث، {siebte} السابع، {achte} الثامن |
+
+## سؤالان ونهايتان
+ما تاريخ اليوم؟ هنا تسمّي اليوم نفسه بـ{der}:
+
+- {Heute ist der sechzehnte Juni.} اليوم هو السادس عشر من يونيو.
+
+متى يحدث شيء ما؟ هنا تستعمل {am} مع النهاية {-en}:
+
+- {Ich habe am dritten Mai Geburtstag.} عيد ميلادي في الثالث من مايو.
+- {Die Feier ist am zwanzigsten Juni.} الحفل في العشرين من يونيو.
+
+السبب أن {am} اختصار {an dem}، وهذا {Dativ}. وتجد الحالة نفسها في الفترات: {vom ersten bis zum fünften Juli} أي: من الأول إلى الخامس من يوليو. ولا توجد كلمة مقابل «من» قبل اسم الشهر.
+
+## كيف تكتبه؟
+اليوم أولًا ثم الشهر ثم السنة، كما اعتدت: {16.06.2027} أو {16. Juni 2027}. وإذا ذكرت يوم الأسبوع فضع فاصلة:
+
+- {Der Kurs beginnt am Montag, dem 5. Juli, um neun Uhr.}
+
+ويجيز قاموس {Duden} أيضًا {am Montag, den 5. Juli}.
+
+أما السنة فتأتي وحدها من دون {in}: {Ich bin 2024 nach Köln gezogen.} وإن أردت مقابل «في عام» فقل {im Jahr 2024}. أما سنة مثل 1998 فتُقرأ بالمئات: {neunzehnhundertachtundneunzig}، أي «تسع عشرة مئة وثمانية وتسعون».
+
+> تتشابه {zwei} و{drei} في الهاتف، لذلك يقول كثيرون {zwo} بدل {zwei}.
+
+## تدرّب على مواعيد عائلتك
+خذ خمسة أعياد ميلاد وقل الجملة كاملة كل مرة: {Meine Schwester hat am einundzwanzigsten März Geburtstag.} وإن احتجت إلى مراجعة الأعداد نفسها فارجع إلى مقال [الأرقام والأسعار](tag:01-08). أما «أمس» و«بعد غد» وأمثالهما فتجدها في مقال [كلمات الزمن](tag:03-22).
+
+quiz: أكمل الجملة: {Wir feiern am ___ Juni.} (20.)
+- [ ] {zwanzigste}
+- [x] {zwanzigsten}
+- [ ] {zwanzigten}
+! بعد {am} تكون النهاية {-en}، ومن العدد 20 تُضاف {-st-} أيضًا: {zwanzigsten}.

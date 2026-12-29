@@ -49,8 +49,8 @@ export function wege(nr) {
 // ---- Gespräche der Lektion (für Dialog-Szenen und Comics) ----
 function gespraeche(l) {
   const g = [];
-  for (const s of l.sprechen || []) if (s.typ === 'dialog' && s.zeilen?.length >= 3) g.push(s.zeilen.map((z) => ({ rolle: z.rolle, text: z.text })));
-  for (const t of l.hoeren || []) if (t.skript?.length >= 3 && t.skript.every((z) => z.rolle)) g.push(t.skript.map((z) => ({ rolle: z.rolle, text: z.text })));
+  for (const s of l.sprechen || []) if (s.typ === 'dialog' && s.zeilen?.length >= 3) g.push(s.zeilen.map((z) => ({ rolle: z.rolle, text: z.text, sid: z.sid })));
+  for (const t of l.hoeren || []) if (t.skript?.length >= 3 && t.skript.every((z) => z.rolle)) g.push(t.skript.map((z) => ({ rolle: z.rolle, text: z.text, sid: z.sid })));
   return g;
 }
 const kurz = (t) => t.length <= 70;

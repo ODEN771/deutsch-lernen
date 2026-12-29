@@ -1,0 +1,133 @@
+tag: 01-22
+stufe: B1
+slug_de: was-ist-eine-ausbildung
+links: work, b1, courses, ausbildung
+siehe: 01-16, 01-18, 01-07
+vokabeln:
+- die Ausbildung, -en | vocational training | التدريب المهني
+- der Betrieb, -e | company, business | الشركة، المنشأة
+- die Berufsschule, -n | vocational school | المدرسة المهنية
+- der Vertrag, ¨-e | contract | العقد
+- die Vergütung, -en | pay, remuneration | الأجر
+- die Probezeit, -en | probation period | فترة التجربة
+- die Abschlussprüfung, -en | final exam | الامتحان النهائي
+- sich bewerben, bewirbt sich, hat sich beworben | to apply | يتقدم بطلب
+=== en
+titel: What is an Ausbildung in Germany?
+seo: What is an Ausbildung? German training explained
+meta: How the German Ausbildung works: company and vocational school, minimum pay for 2027, length, entry requirements and the level of German you need.
+alt: Split picture: a student reads in a library, three young people build a robot in a workshop
+---
+An electrician, a bank clerk and a baker in Germany may have one thing in common: none of them needed a university for their profession. They did an {Ausbildung}, a recognised vocational training with a contract, a monthly wage and a state-regulated exam.
+
+## Two places to learn
+The best-known form is {die duale Ausbildung}. "Dual" means that you learn in two places. In {der Betrieb}, the company, you do practical work. In {die Berufsschule}, the vocational school, you study the theory and general subjects. Some trainees go to school one or two days a week, others in blocks of several weeks.
+
+There are also school-based programmes, for example in some social and health professions. Nursing has its own law and its own mix of school and practice. Always check the rules for the exact profession.
+
+## The facts in short
+- **Choice:** The official 2026 directory lists 324 recognised occupations in the dual system.
+- **Length:** Usually two to three and a half years.
+- **Pay:** For a dual {Ausbildung} that starts in 2027, the legal minimum is 764 euros gross a month in the first year. It rises every year. Many collective agreements pay more, some may pay less.
+- **Probation:** {Die Probezeit} lasts between one and four months.
+- **Start:** Often in August or September. Many large companies choose people about a year earlier.
+
+> The person in training is called {der/die Auszubildende}. In everyday language almost everyone says {Azubi}.
+
+## Who can apply?
+For most dual occupations the law does not demand a certain school certificate. The company decides whom it takes, and many ask for a {Hauptschulabschluss}, a {mittlerer Schulabschluss} or {Abitur}. How these certificates fit together is explained in our article on [the German school system](tag:01-16).
+
+If you come from a country outside the EU, you may need a residence permit for training. As of 2026, German at level B1 is normally expected, and some nursing courses ask for B2. The rules have exceptions, so check with the German embassy or the official portal "Make it in Germany".
+
+## German for the first contact
+A phone call or e-mail to the company is a good beginning. These sentences work in both:
+
+- {Ich interessiere mich für eine Ausbildung als Elektronikerin.} I am interested in training as an electronics technician.
+- {Bieten Sie auch ein Praktikum an?} Do you also offer a work placement?
+- {Bis wann kann ich mich bewerben?} What is the deadline for applications?
+
+A short {Praktikum} helps both sides to see if the job fits. To prepare the language, start with [German for work](page:work).
+
+quiz: Which sentence is correct?
+- [ ] {Ich interessiere mich an eine Ausbildung.}
+- [x] {Ich interessiere mich für eine Ausbildung.}
+- [ ] {Ich interessiere für eine Ausbildung.}
+! The verb is {sich interessieren für} with the accusative. You need both the pronoun {mich} and the preposition {für}.
+=== de
+titel: Was ist eine Ausbildung?
+seo: Ausbildung in Deutschland: Ablauf, Dauer und Geld
+meta: Betrieb und Berufsschule, Dauer, Mindestvergütung 2027 und Sprachniveau: So funktioniert die duale Ausbildung in Deutschland, einfach erklärt.
+alt: Geteiltes Bild: eine Studentin liest in der Bibliothek, drei junge Leute bauen in der Werkstatt einen Roboter
+---
+Wer in Deutschland Bäckerin, Elektroniker oder Bankkaufmann werden will, muss nicht studieren. Der normale Weg ist eine Ausbildung: Man lernt einen Beruf, arbeitet mit und bekommt jeden Monat Geld.
+
+## Betrieb und Berufsschule
+Die bekannteste Form ist die **duale Ausbildung**. „Dual“ bedeutet, dass man an zwei Orten lernt. Im Betrieb macht man praktische Arbeit. In der Berufsschule lernt man Theorie. Manche Azubis haben an ein oder zwei Tagen pro Woche Unterricht, andere mehrere Wochen am Stück.
+
+Einige Berufe lernt man vor allem an einer Schule. Für die Pflege gibt es ein eigenes Gesetz.
+
+## Das Wichtigste in Zahlen
+- **Berufe:** 324 anerkannte duale Ausbildungsberufe (Verzeichnis 2026)
+- **Dauer:** meistens zwei bis dreieinhalb Jahre
+- **Geld:** mindestens 764 Euro brutto im Monat im ersten Jahr, wenn die Ausbildung 2027 beginnt. In einigen Tarifverträgen gibt es Ausnahmen.
+- **Probezeit:** ein bis vier Monate
+- **Beginn:** oft im August oder September
+
+> „Azubi“ ist die kurze Form von „Auszubildende“ oder „Auszubildender“. Man benutzt sie im Alltag fast immer.
+
+## Was braucht man dafür?
+Für die meisten dualen Berufe schreibt das Gesetz keinen bestimmten Schulabschluss vor. Der Betrieb entscheidet. Mehr über die Abschlüsse liest du im Artikel über [das Schulsystem](tag:01-16).
+
+Kommst du aus einem Land außerhalb der EU? Dann brauchst du vielleicht eine Aufenthaltserlaubnis. Normalerweise wird Deutsch auf dem Niveau B1 erwartet (Stand 2026). Frag am besten die deutsche Botschaft.
+
+## Der erste Kontakt
+- Ich interessiere mich für eine Ausbildung als Elektronikerin.
+- Bieten Sie auch ein Praktikum an?
+- Bis wann kann ich mich bewerben?
+
+Weitere Hilfe findest du auf der Seite [Deutsch für den Beruf](page:work).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich interessiere mich an eine Ausbildung.
+- [x] Ich interessiere mich für eine Ausbildung.
+- [ ] Ich interessiere für eine Ausbildung.
+! Das Verb heißt „sich interessieren für“ und steht mit Akkusativ. Du brauchst „mich“ und „für“.
+=== ar
+titel: ما هو التدريب المهني Ausbildung في ألمانيا؟
+seo: التدريب المهني في ألمانيا Ausbildung: شرح مبسط
+meta: كيف يعمل التدريب المهني المزدوج في ألمانيا؟ الشركة والمدرسة المهنية والمدة والحد الأدنى للأجر عام 2027 ومستوى اللغة الألمانية المطلوب.
+alt: صورة مقسومة: طالبة تقرأ في مكتبة، وثلاثة شباب يركّبون روبوتًا في ورشة
+---
+يمكنك في ألمانيا أن تصبح كهربائيًا أو خبازًا أو موظفًا في بنك من دون دراسة جامعية. الطريق المعتاد هو {die Ausbildung}: تدريب مهني معترف به، بعقد وأجر شهري وامتحان رسمي في النهاية.
+
+## التعلم في مكانين
+أشهر أشكاله {die duale Ausbildung} أي التدريب المزدوج. تتعلم العمل نفسه في الشركة {der Betrieb}، وتدرس الجانب النظري في المدرسة المهنية {die Berufsschule}. يذهب بعض المتدربين إلى المدرسة يومًا أو يومين في الأسبوع، ويدرس آخرون عدة أسابيع متتالية.
+
+وهناك مهن تُدرَّس في المدارس أساسًا، ومنها بعض المهن الاجتماعية والصحية. وللتمريض قانون خاص به، لذلك راجع شروط المهنة التي تريدها تحديدًا.
+
+## أهم المعلومات باختصار
+- **المهن:** يضم الدليل الرسمي لعام 2026 عدد 324 مهنة معترفًا بها في النظام المزدوج.
+- **المدة:** من سنتين إلى ثلاث سنوات ونصف في الغالب.
+- **الأجر:** لا يقل عن 764 يورو شهريًا قبل الاقتطاعات في السنة الأولى، إذا بدأ التدريب المزدوج عام 2027. وتسمح بعض الاتفاقيات الجماعية باستثناءات.
+- **فترة التجربة:** من شهر إلى أربعة أشهر، واسمها {die Probezeit}.
+- **البداية:** في أغسطس أو سبتمبر غالبًا، وتختار شركات كبيرة كثيرة متدربيها قبل ذلك بنحو سنة.
+
+> يسمى المتدرب رسميًا {der Auszubildende} والمتدربة {die Auszubildende}، لكنك ستسمع في الحياة اليومية كلمة {Azubi}.
+
+## من يستطيع التقديم؟
+لا يشترط القانون شهادة مدرسية معينة لمعظم المهن المزدوجة، بل تقرر الشركة من تقبل. وللتعرف على الشهادات الألمانية اقرأ عن [نظام المدارس في ألمانيا](tag:01-16).
+
+إذا كنت من خارج الاتحاد الأوروبي فقد تحتاج إلى تصريح إقامة للتدريب. والمطلوب عادة حتى عام 2026 هو المستوى B1، وقد يُطلب B2 في بعض برامج التمريض. توجد استثناءات، فاسأل السفارة الألمانية أو راجع البوابة الرسمية "Make it in Germany".
+
+## جمل للتواصل الأول
+- {Ich interessiere mich für eine Ausbildung als Elektronikerin.} أنا مهتمة بالتدريب في مهنة فنية إلكترونيات.
+- {Bieten Sie auch ein Praktikum an?} هل تقدمون تدريبًا عمليًا قصيرًا أيضًا؟
+- {Bis wann kann ich mich bewerben?} حتى متى يمكنني التقديم؟
+
+يساعدك التدريب القصير على معرفة ما إذا كانت المهنة تناسبك. ولتحضير لغتك ابدأ بصفحة [الألمانية للعمل](page:work).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich interessiere mich an eine Ausbildung.}
+- [x] {Ich interessiere mich für eine Ausbildung.}
+- [ ] {Ich interessiere für eine Ausbildung.}
+! الفعل هو {sich interessieren für} ويأتي بعده {Akkusativ}. تحتاج إلى الضمير {mich} وإلى حرف الجر {für} معًا.

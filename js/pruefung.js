@@ -3,33 +3,21 @@
 import { h, clear, btn, bar, pct } from './ui.js';
 import { renderExercise, feedback } from './exercise.js';
 import { checkExercise, punkte } from './check.js';
-import { speakDialog, stopSpeak, resetRollen, speak } from './audio.js';
+import { stopSpeak, speak } from './audio.js';
 import { store } from './storage.js';
-import { steuerung } from './steuerung.js';
+import { hoerleiste } from './hoerleiste.js';
 
 const offen = (ex) => ex.typ === 'freiesSchreiben' || ex.typ === 'sprechaufgabe';
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 
 // Hörtext-Player mit begrenzter Anzahl an Durchgängen (wie in der Prüfung)
-export function pruefungsPlayer(m, tempo) {
-  const max = m.maxWiederholungen || 2; let uebrig = max, laeuft = false, abbruch = false;
-  const info = h('span', { class: 'klein', 'aria-live': 'polite' }, max === 1 ? 'Du hörst den Text einmal.' : `Du hörst den Text ${max}-mal.`);
-  const play = btn('▶ Hörtext abspielen', async () => {
-    if (laeuft || uebrig <= 0) return;
-    laeuft = true; abbruch = false; uebrig--; play.disabled = true; info.textContent = 'Läuft …';
-    st.an(); resetRollen(); await speakDialog(m.skript, { rate: tempo, abbruch: () => abbruch }); st.aus();
-    laeuft = false; play.disabled = uebrig <= 0;
-    info.textContent = uebrig > 0 ? `Noch ${uebrig}× abspielbar` : 'Kein weiterer Durchgang.';
-  });
-  const st = steuerung({ onStopp: () => { abbruch = true; } });
-  return h('div', { class: 'player' }, play, st.el, info, h('span', { class: 'klein' }, '(Computerstimme)'));
-}
+export const pruefungsPlayer = (m) => hoerleiste(m.skript, { name: 'Hörtext abspielen', max: m.maxWiederholungen || 2, pruefung: true });
 
 export function material(m, imTest = true) {
   if (!m) return null;
   const box = h('div', { class: 'pr-material' });
   if (m.art === 'hoeren') {
-    box.append(m.situation ? h('p', { class: 'klein', lang: 'de' }, m.situation) : '', pruefungsPlayer(m, store.s.profile.tempo || 1));
+    box.append(m.situation ? h('p', { class: 'klein', lang: 'de' }, m.situation) : '', pruefungsPlayer(m));
     if (!imTest) box.append(h('details', {}, h('summary', {}, 'Transkript anzeigen'), h('div', { lang: 'de' }, m.skript.map((z) => h('p', {}, h('strong', {}, z.rolle + ': '), z.text)))));
     return box;
   }

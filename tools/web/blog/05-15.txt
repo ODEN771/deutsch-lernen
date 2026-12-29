@@ -1,0 +1,113 @@
+tag: 05-15
+stufe: B1
+slug_de: muenchen-isar-museen-biergaerten
+links: b1, reading, vocabulary
+siehe: 04-20, 01-10, 02-25
+vokabeln:
+- der Fluss, ¨-e | river | نهر
+- das Ufer, - | bank, shore | ضفة
+- der Eintritt (no plural) | admission | رسم الدخول
+- die Dauerausstellung, -en | permanent exhibition | معرض دائم
+- der Biergarten, ¨- | beer garden | حديقة مطعم تقدّم الجعة ومشروبات أخرى
+- die Brotzeit, -en | cold snack (southern German) | وجبة خفيفة باردة
+- mitbringen, bringt mit, hat mitgebracht | to bring along | يُحضر معه
+- der Turm, ¨-e | tower | برج
+=== en
+titel: Munich: Isar, museums and beer gardens
+seo: Munich for German learners: Isar, museums, tips
+meta: A day in Munich for German learners: the Isar and its gravel banks, one-euro museum Sundays, how a beer garden works and the words you will hear.
+alt: Friends play football in a park, with a two-towered church behind them
+---
+Start at the river. The Isar flows through Munich for about 14 kilometres, and on a warm evening its gravel banks are full of people with blankets, books and footballs. With about 1.6 million residents (end of 2025), Munich is Germany's third-largest city after Berlin and Hamburg.
+
+## A river that got its space back
+For a long time the Isar ran through a straight, narrow bed. From 2000 to 2011 the city and the state rebuilt about eight kilometres of it. The banks became flatter, and gravel islands appeared again. The work gives the river more room during floods, and people more room in summer.
+
+Swimming is allowed only on certain stretches, and the current can be strong. After heavy rain, stay out. The words to know are {Baden verboten} (no swimming) and {Lebensgefahr} (danger to life).
+
+## A museum day for one euro
+Many state museums charge only one euro for the permanent collection on Sundays, among them the {Pinakothek der Moderne} and the {Museum Brandhorst} (as of 2026). During large special exhibitions a museum may ask for more, so check its website first. Many museums are closed on Mondays.
+
+{Das Deutsche Museum} is about science and technology and stands on an island in the Isar. A day ticket for adults costs 18 euros (as of December 2026).
+
+## How a beer garden works
+In a traditional {Biergarten} you may bring your own food, but you buy the drinks there. You sit at long tables, often with people you do not know. Ask {Ist hier noch frei?} and sit down. At tables with a tablecloth there is usually service, and there you order food too. Nobody has to drink beer: {eine Apfelschorle}, apple juice with sparkling water, is just as normal.
+
+> Bring bread, cheese and radishes, and you have a {Brotzeit}, the southern German word for a cold snack.
+
+## Looking up, and listening
+The two towers of the {Frauenkirche} are a little under 99 metres high. In 2004 the people of Munich voted that new buildings should not be taller. On {Marienplatz} the {Glockenspiel} plays at 11 and 12 o'clock, from March to October also at 5 p.m.
+
+You will hear {Servus} for hello and goodbye, {Grüß Gott} in shops, and {Semmel} for a bread roll. Why German sounds different in each region is explained in [our article on dialects](tag:02-25). For getting around, read about [zones and tickets](tag:01-10).
+
+quiz: You read: {Das Glockenspiel spielt um 11 und 12 Uhr, von März bis Oktober auch um 17 Uhr.} You are there in December. What is true?
+- [ ] You can hear it only at 5 p.m.
+- [x] You can hear it at 11 and at 12.
+- [ ] It does not play in winter.
+! The 5 p.m. show runs only {von März bis Oktober}. The other two times apply all year.
+=== de
+titel: München: ein Tag an der Isar, im Museum und im Biergarten
+seo: München entdecken: Isar, Museen und Biergärten
+meta: Kiesstrände an der Isar, Museen für einen Euro am Sonntag und die Regeln im Biergarten: ein Tag in München mit Wörtern, die du dort hörst.
+alt: Freunde spielen in einem Park Fußball, dahinter steht eine Kirche mit zwei Türmen
+---
+Beginne am Fluss. Die Isar fließt etwa 14 Kilometer durch München. An warmen Abenden sitzen viele Leute auf den Kiesbänken, lesen, essen oder spielen Ball. München hat rund 1,6 Millionen Einwohner (Ende 2025) und ist nach Berlin und Hamburg die drittgrößte Stadt Deutschlands.
+
+## Mehr Platz für den Fluss
+Früher floss die Isar gerade und schmal durch die Stadt. Von 2000 bis 2011 wurden etwa acht Kilometer umgebaut. Die Ufer sind jetzt flacher, und es gibt wieder Inseln aus Kies. So hat der Fluss bei Hochwasser mehr Platz.
+
+Baden darf man nur an bestimmten Stellen. Die Strömung kann stark sein. Geh nach starkem Regen nicht ins Wasser und achte auf Schilder wie „Baden verboten“.
+
+## Ins Museum für einen Euro
+Viele staatliche Museen kosten am Sonntag nur einen Euro, zum Beispiel die Pinakothek der Moderne und das Museum Brandhorst (Stand 2026). Das gilt meistens für die Dauerausstellung. Bei großen Sonderausstellungen kann es teurer sein. Am Montag sind viele Museen geschlossen.
+
+Das Deutsche Museum zeigt Technik und Naturwissenschaft. Es steht auf einer Insel in der Isar. Eine Tageskarte für Erwachsene kostet 18 Euro (Stand Dezember 2026).
+
+## So funktioniert ein Biergarten
+In einem traditionellen Biergarten darfst du dein eigenes Essen mitbringen. Die Getränke kaufst du dort. Man sitzt an langen Tischen, oft auch neben fremden Leuten. Frag einfach: „Ist hier noch frei?“ An Tischen mit Tischdecke wird meistens bedient. Du musst kein Bier trinken. Eine Apfelschorle ist genauso normal.
+
+> Brot, Käse und Radieschen: Das ist in Bayern eine Brotzeit.
+
+## Türme und Wörter
+Die zwei Türme der Frauenkirche sind knapp 99 Meter hoch. 2004 stimmten die Münchner dafür, dass neue Gebäude nicht höher sein sollen. Am Marienplatz spielt das Glockenspiel um 11 und 12 Uhr, von März bis Oktober auch um 17 Uhr.
+
+In München hörst du oft „Servus“ und „Grüß Gott“. Ein Brötchen heißt hier „Semmel“. Mehr darüber liest du im Text über die [deutschen Dialekte](tag:02-25). Informationen zu [Fahrkarten und Zonen](tag:01-10) gibt es auch.
+
+quiz: Du liest: „Das Glockenspiel spielt um 11 und 12 Uhr, von März bis Oktober auch um 17 Uhr.“ Du bist im Dezember dort. Was stimmt?
+- [ ] Du kannst es nur um 17 Uhr hören.
+- [x] Du kannst es um 11 und um 12 Uhr hören.
+- [ ] Im Winter spielt es nicht.
+! Um 17 Uhr spielt es nur von März bis Oktober. Die anderen Zeiten gelten das ganze Jahr.
+=== ar
+titel: ميونخ: يوم بين نهر الإيزار والمتاحف والحدائق
+seo: ميونخ لمتعلمي الألمانية: الإيزار والمتاحف
+meta: يوم في ميونخ: ضفاف نهر الإيزار، ومتاحف بيورو واحد يوم الأحد، وكيف تجلس في حديقة Biergarten من دون أن تشرب الجعة، وكلمات تسمعها هناك.
+alt: أصدقاء يلعبون كرة القدم في حديقة وخلفهم كنيسة ذات برجين
+---
+ابدأ من النهر. يعبر نهر الإيزار {die Isar} ميونخ لمسافة نحو 14 كيلومترًا، وفي المساء الدافئ تمتلئ ضفافه الحصوية بمن يقرؤون أو يأكلون أو يلعبون الكرة. يسكن المدينة نحو 1.6 مليون نسمة (نهاية 2025)، وهي ثالث أكبر مدينة في ألمانيا بعد برلين وهامبورغ.
+
+## نهر استعاد مجراه
+ظل النهر زمنًا طويلًا يجري في مجرى ضيق ومستقيم. وبين عامي 2000 و2011 أُعيد تشكيل نحو ثمانية كيلومترات منه، فصارت الضفاف أقل انحدارًا وعادت الجزر الحصوية. وبذلك صار للنهر مكان أوسع وقت الفيضان، وللناس مكان أوسع في الصيف.
+
+السباحة مسموحة في أجزاء محددة فقط، وقد يكون التيار قويًا. لا تنزل إلى الماء بعد المطر الغزير، وانتبه إلى لافتتين: {Baden verboten} أي السباحة ممنوعة، و{Lebensgefahr} أي خطر على الحياة.
+
+## متحف بيورو واحد
+في أيام الأحد يكلف الدخول إلى المعرض الدائم في كثير من متاحف الولاية يورو واحدًا، ومنها {Pinakothek der Moderne} و{Museum Brandhorst} (حتى عام 2026). وقد يرتفع السعر أثناء المعارض الخاصة الكبيرة، فراجع موقع المتحف أولًا. وتغلق متاحف كثيرة يوم الاثنين.
+
+أما {das Deutsche Museum} فهو متحف العلوم والتقنية، ويقع على جزيرة في النهر. وسعر التذكرة اليومية للبالغين 18 يورو (ديسمبر 2026).
+
+## كيف تجلس في {Biergarten}؟
+الاسم يعني حرفيًا «حديقة الجعة»، لكنه مكان تلتقي فيه العائلات والأصدقاء، ولا يلزمك أن تشرب الكحول: {eine Apfelschorle}، أي عصير التفاح مع الماء الغازي، طلب عادي تمامًا. في الحديقة التقليدية يجوز لك أن تحضر طعامك من البيت، على أن تشتري المشروبات من المكان. تجلس إلى طاولات طويلة، وربما بجانب غرباء، فاسأل: {Ist hier noch frei?} أما الطاولات المغطاة بمفارش فتكون عادة مع خدمة نادل.
+
+> خبز وجبن وفجل: هذه في بافاريا {eine Brotzeit}، أي وجبة خفيفة باردة.
+
+## أبراج وكلمات
+يبلغ ارتفاع برجي {die Frauenkirche} أقل بقليل من 99 مترًا، وقد صوّت سكان ميونخ عام 2004 على ألا تعلو المباني الجديدة عليهما. وفي {Marienplatz} يعزف {das Glockenspiel} الساعة 11 و12، ومن مارس إلى أكتوبر الساعة الخامسة مساءً أيضًا.
+
+ستسمع {Servus} للتحية والوداع، و{Grüß Gott} في المتاجر، و{Semmel} بدل {Brötchen}. ولأننا نعرف في العربية معنى أن تتغير الكلمات من بلد إلى آخر، فقد يعجبك مقال [اللهجات الألمانية](tag:02-25). وللتنقل اقرأ عن [التذاكر والمناطق](tag:01-10).
+
+quiz: تقرأ: {Das Glockenspiel spielt um 11 und 12 Uhr, von März bis Oktober auch um 17 Uhr.} وأنت هناك في ديسمبر. ما الصحيح؟
+- [ ] يمكنك سماعه الساعة الخامسة مساءً فقط.
+- [x] يمكنك سماعه الساعة 11 والساعة 12.
+- [ ] لا يعزف في الشتاء.
+! عزف الساعة الخامسة يكون {von März bis Oktober} فقط، أما الموعدان الآخران فعلى مدار السنة.

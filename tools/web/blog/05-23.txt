@@ -1,0 +1,132 @@
+tag: 05-23
+stufe: B2
+slug_de: 23-mai-1949-grundgesetz
+links: b2, reading, vocabulary
+siehe: 03-13, 05-08, 01-27
+vokabeln:
+- das Grundgesetz (singular) | Basic Law, the German constitution | القانون الأساسي (دستور ألمانيا)
+- die Verfassung, -en | constitution | دستور
+- die Würde (singular) | dignity | كرامة
+- unantastbar | inviolable | مصون لا يُمس
+- das Grundrecht, -e | fundamental right | حق أساسي
+- verkünden, verkündet, hat verkündet | to proclaim | يعلن رسميًا
+- die Meinungsfreiheit (singular) | freedom of opinion | حرية الرأي
+- gleichberechtigt | having equal rights | متساوٍ في الحقوق
+=== en
+titel: 23 May 1949: the Grundgesetz in plain words
+seo: Grundgesetz: Germany's Basic Law of 23 May 1949
+meta: Why Germany's constitution is called a Basic Law, what its most famous sentences say, and why some rights begin with Jeder and others with Alle Deutschen.
+alt: Visitors walk up the ramps inside the glass dome of the Reichstag
+---
+{Die Würde des Menschen ist unantastbar.} Six words, a subject, a verb and one difficult adjective: with this sentence Article 1 of the German constitution begins. {Unantastbar} contains {antasten}, to touch or to violate. Human dignity is something nobody may lay hands on.
+
+## How it came about
+Four years after the end of the war and of Nazi rule, West Germany needed a new political order. {Der Parlamentarische Rat} in Bonn worked on the text. It had 65 voting members, and only four of them were women. One of the four, Elisabeth Selbert, fought for a short sentence that now stands in Article 3: {Männer und Frauen sind gleichberechtigt.}
+
+The council passed the text on 8 May 1949 and proclaimed it on 23 May. It came into force at the end of that day. Two thirds of the state parliaments had to accept it first. Bavaria's voted no, but recognised the law as binding.
+
+## Why not simply "constitution"?
+The country was divided. The founders did not want to deepen the division, so they avoided the word {Verfassung} and chose {Grundgesetz}, basic law, for a provisional order. In 1990 East Germany joined the Federal Republic. The name stayed, and today the {Grundgesetz} is the constitution of the whole country.
+
+## Four sentences worth reading
+
+| Article | Text |
+| 3 | {Alle Menschen sind vor dem Gesetz gleich.} |
+| 4 | {Die ungestörte Religionsausübung wird gewährleistet.} |
+| 5 | {Eine Zensur findet nicht statt.} |
+| 20 | {Alle Staatsgewalt geht vom Volke aus.} |
+
+Each of these is part of a longer article, and several rights have limits that the text names as well. {Vom Volke} shows an old dative ending; in modern German you would say {vom Volk}.
+
+Look at the first words, too. Freedom of opinion begins with {Jeder hat das Recht}: everyone. The freedom of assembly in Article 8 begins with {Alle Deutschen haben das Recht}. Other laws give non-Germans the right to assemble as well, but this article speaks of citizens.
+
+## What cannot be changed
+Parliament can amend the {Grundgesetz} with two thirds of the votes in both {Bundestag} and {Bundesrat}, and it has done so many times. Article 79 sets a limit. The principles laid down in Articles 1 and 20 may not be touched, nor may the division of the country into states. How those states work together is described in [Bund, Länder, Gemeinden](tag:03-13).
+
+> The full text is free at gesetze-im-internet.de. Read Articles 1 to 5 aloud; their words appear again and again in the news.
+
+23 May is not a public holiday. In Berlin you can visit the dome above the {Bundestag}. Entry is free, but you normally have to register beforehand (as of 2026).
+
+quiz: What does {unantastbar} mean in Article 1?
+- [ ] Human dignity can be changed by any law.
+- [x] Nobody may violate human dignity.
+- [ ] Human dignity applies only to citizens.
+! {Un-} negates, {antasten} means to touch or violate, and {-bar} means "can be". The sentence speaks of {der Mensch}, so it covers everyone.
+=== de
+titel: Der 23. Mai 1949: ein Gesetz für den Anfang
+seo: 23. Mai 1949: das Grundgesetz einfach erklärt
+meta: Warum heißt die deutsche Verfassung Grundgesetz? Entstehung, wichtige Sätze und die Frage, was man nicht ändern darf – verständlich auf B2.
+alt: Besucher gehen die Rampen in der Glaskuppel des Reichstags hinauf
+---
+„Die Würde des Menschen ist unantastbar.“ So beginnt Artikel 1 des Grundgesetzes. „Unantastbar“ bedeutet, dass niemand diese Würde verletzen darf, auch der Staat nicht.
+
+## Wie das Grundgesetz entstand
+1949 lagen das Ende des Krieges und der nationalsozialistischen Diktatur erst vier Jahre zurück. In Bonn arbeitete der Parlamentarische Rat an einer neuen Ordnung für Westdeutschland. Er hatte 65 stimmberechtigte Mitglieder, darunter nur vier Frauen. Eine von ihnen, Elisabeth Selbert, setzte sich für einen Satz ein, der heute in Artikel 3 steht: „Männer und Frauen sind gleichberechtigt.“
+
+Am 8. Mai 1949 wurde der Text beschlossen, am 23. Mai wurde er verkündet. Zwei Drittel der Landesparlamente mussten zustimmen. Der bayerische Landtag lehnte ihn ab, erkannte ihn aber als verbindlich an.
+
+## Warum nicht „Verfassung“?
+Deutschland war geteilt. Um die Teilung nicht zu vertiefen, vermied man das Wort „Verfassung“ und sprach von einem Grundgesetz. Es sollte ein Provisorium sein. 1990 trat die DDR der Bundesrepublik bei, und der Name blieb. Heute ist das Grundgesetz die Verfassung für ganz Deutschland.
+
+## Vier kurze Sätze
+
+| Artikel | Text |
+| 3 | Alle Menschen sind vor dem Gesetz gleich. |
+| 4 | Die ungestörte Religionsausübung wird gewährleistet. |
+| 5 | Eine Zensur findet nicht statt. |
+| 20 | Alle Staatsgewalt geht vom Volke aus. |
+
+Achte auch auf den Anfang der Sätze. Die Meinungsfreiheit gilt für alle: „Jeder hat das Recht …“ In Artikel 8 über Versammlungen heißt es dagegen: „Alle Deutschen haben das Recht …“ Andere Gesetze erlauben auch Menschen ohne deutschen Pass, sich zu versammeln.
+
+## Was man nicht ändern darf
+Mit zwei Dritteln der Stimmen in Bundestag und Bundesrat kann das Grundgesetz geändert werden. Die Grundsätze der Artikel 1 und 20 dürfen aber nicht berührt werden. Auch die Gliederung in Länder ist geschützt. Mehr dazu liest du im Artikel über [Bund, Länder und Gemeinden](tag:03-13).
+
+> Lies die Artikel 1 bis 5 laut. Den ganzen Text findest du kostenlos auf gesetze-im-internet.de.
+
+Der 23. Mai ist übrigens kein gesetzlicher Feiertag.
+
+quiz: Was bedeutet „unantastbar“ in Artikel 1?
+- [ ] Jedes Gesetz kann die Würde des Menschen ändern.
+- [x] Niemand darf die Würde des Menschen verletzen.
+- [ ] Die Würde des Menschen gilt nur für Staatsbürger.
+! „Antasten“ bedeutet hier „verletzen“. Die Vorsilbe „un-“ verneint das Wort. Außerdem spricht der Satz vom Menschen, also von allen.
+=== ar
+titel: 23 مايو 1949: دستور ألمانيا الذي لم يُسمَّ دستورًا
+seo: القانون الأساسي الألماني Grundgesetz: شرح مبسط
+meta: لماذا يسمى دستور ألمانيا Grundgesetz؟ قصة 23 مايو 1949، وأشهر جمل القانون الأساسي بالألمانية مع معانيها، وما الذي لا يجوز تغييره فيه.
+alt: زوار يصعدون الممرات داخل القبة الزجاجية لمبنى الرايخستاغ
+---
+للألمانية كلمة صريحة تعني «دستور»، هي {die Verfassung}. ومع ذلك يحمل دستور ألمانيا اسمًا آخر: {das Grundgesetz}، أي القانون الأساسي. والسبب يعود إلى ربيع عام 1949.
+
+## اسم مؤقت بقي
+كانت البلاد مقسمة، ولم يُرد واضعو النص أن يعمّقوا الانقسام بدستور كامل لغرب ألمانيا وحده، فاختاروا اسمًا يدل على أنه مؤقت. وفي عام 1990 انضمت ألمانيا الشرقية إلى الجمهورية الاتحادية، وبقي الاسم. وهو اليوم دستور البلاد كلها.
+
+كتب النص المجلس البرلماني {der Parlamentarische Rat} في مدينة بون، بعد أربع سنوات من نهاية الحرب والحكم النازي. ضم المجلس 65 عضوًا لهم حق التصويت، منهم أربع نساء فقط. وناضلت إحداهن، إليزابيت زلبرت، من أجل جملة نقرؤها اليوم في المادة 3: {Männer und Frauen sind gleichberechtigt.} أي: الرجال والنساء متساوون في الحقوق.
+
+أقر المجلس النص في 8 مايو 1949 وأعلنه رسميًا في 23 مايو. وكان لا بد من موافقة ثلثي برلمانات الولايات. أما برلمان بافاريا فرفضه، لكنه اعترف بأنه ملزم.
+
+## الجملة الأولى
+{Die Würde des Menschen ist unantastbar.} كرامة الإنسان مصونة لا تُمس. فكّك الصفة تفهمها: {antasten} تعني يمس أو ينتهك، و{-bar} تفيد الإمكان، و{un-} للنفي.
+
+## جمل أخرى تستحق القراءة
+
+| المادة | النص | المعنى |
+| 3 | {Alle Menschen sind vor dem Gesetz gleich.} | الناس جميعًا سواء أمام القانون |
+| 4 | {Die ungestörte Religionsausübung wird gewährleistet.} | تُكفل ممارسة الدين من دون إزعاج |
+| 5 | {Eine Zensur findet nicht statt.} | لا رقابة |
+| 20 | {Alle Staatsgewalt geht vom Volke aus.} | الشعب مصدر كل السلطات |
+
+هذه جمل من مواد أطول، ولبعض الحقوق حدود يذكرها النص نفسه. ولاحظ بداية الجملة: حرية الرأي تبدأ بعبارة {Jeder hat das Recht}، أي لكل إنسان الحق. أما حرية التجمع في المادة 8 فتبدأ بعبارة {Alle Deutschen haben das Recht}، أي لجميع الألمان. وتتيح قوانين أخرى لغير الألمان أن يتجمعوا أيضًا.
+
+## ما لا يجوز تغييره
+يمكن تعديل القانون الأساسي بأغلبية الثلثين في {Bundestag} و{Bundesrat}، وقد عُدّل مرات كثيرة. لكن المادة 79 تمنع المساس بالمبادئ الواردة في المادتين 1 و20، وبتقسيم البلاد إلى ولايات. وعن هذا التقسيم اقرأ [كيف تُحكم ألمانيا](tag:03-13).
+
+> النص الكامل متاح مجانًا في موقع gesetze-im-internet.de. اقرأ المواد من 1 إلى 5 بصوت عالٍ، فكلماتها تتكرر في الأخبار.
+
+ليس 23 مايو عطلة رسمية. وإذا زرت برلين فيمكنك صعود القبة فوق {Bundestag} مجانًا، بشرط التسجيل المسبق عادة (حتى عام 2026).
+
+quiz: ماذا تعني كلمة {unantastbar} في المادة الأولى؟
+- [ ] يمكن لأي قانون أن يغيّر كرامة الإنسان.
+- [x] لا يجوز لأحد أن ينتهك كرامة الإنسان.
+- [ ] كرامة الإنسان للمواطنين فقط.
+! البادئة {un-} تنفي معنى {antasten} وهو المساس أو الانتهاك. والجملة تتحدث عن {der Mensch}، أي عن كل إنسان.

@@ -1,0 +1,150 @@
+tag: 07-24
+stufe: B1
+slug_de: wiederkehrende-deutschfehler-verbessern
+links: exercises, writing, b1, grammar
+siehe: 01-09, 04-06, 04-10
+vokabeln:
+- der Fehler, - | mistake | خطأ
+- verbessern, verbessert, hat verbessert | to correct, to improve | يصحح، يحسّن
+- die Ursache, -n | cause | سبب
+- wiederholen, wiederholt, hat wiederholt | to repeat, to review | يكرر، يراجع
+- die Gewohnheit, -en | habit | عادة
+- auffallen, fällt auf, ist aufgefallen | to be noticeable, to strike | يلفت النظر
+- die Regel, -n | rule | قاعدة
+=== en
+titel: How to fix German mistakes that keep coming back
+seo: Recurring German mistakes: a method to fix them
+meta: You know the rule, and the same German mistake returns? Find out whether it is a slip or a gap, then work on one pattern with a two-week plan.
+alt: A woman helps two learners with a book in an evening class
+---
+{Weil ich habe keine Zeit.} You notice it half a second after you have said it. You could even explain the rule. Mistakes like this do not need another explanation. They need a different kind of practice.
+
+## Slip or gap?
+Take a corrected text of yours and cover the corrections. Can you find and repair the mistake alone?
+
+- **Yes:** it is a slip. You know the rule, but your habit is faster. Practise speed and attention.
+- **No:** it is a gap. Go back to the rule first, with two or three clear examples.
+
+If you treat a slip like a gap, you read the same grammar page for the fifth time and nothing changes.
+
+## Give the mistake a name
+Collect ten corrected sentences and sort them. A sentence is a single event, a pattern is something you can work on.
+
+| You wrote | Better | Pattern |
+| {weil ich habe keine Zeit} | {weil ich keine Zeit habe} | verb position |
+| {Ich habe nach Hause gegangen.} | {Ich bin nach Hause gegangen.} | {haben} or {sein} |
+| {Ich fahre mit den Bus.} | {Ich fahre mit dem Bus.} | case after {mit} |
+
+Count the lines per pattern. The most frequent one wins, and the others have to wait. If your list is full of verb positions, the article on [weil and dass](tag:04-10) covers the rule.
+
+## Two weeks for one pattern
+1. **Days 1–3:** write five true sentences a day with the pattern. {Ich bleibe zu Hause, weil ich müde bin.} Read them aloud.
+2. **Days 4–7:** answer questions without writing first. {Warum lernst du Deutsch? Warum fährst du mit dem Rad?} Speak slowly enough to get it right.
+3. **Week 2:** talk or write about anything you like, and check only this one point afterwards.
+
+The third step matters most, because in real life nobody tells you which rule comes next.
+
+## A signal instead of a rule
+Rules are too long for a conversation. Turn yours into a tiny signal: "{weil}: wait with the verb", or one fixed example such as {mit dem Bus}. When you catch yourself, repeat the sentence correctly once and carry on. {Weil ich habe … weil ich keine Zeit habe.}
+
+You can also tell a friend exactly what to listen for: {Kannst du mich bitte nur beim Verb korrigieren?} One type of correction is much easier to use than twenty.
+
+> Look at the old list again after a month. A mistake that has become rare is a success, even if it still turns up when you are tired.
+
+If you are just starting out, the [five typical beginner mistakes](tag:01-09) are a good first list. To bring your corrected sentences back at the right time, use the idea of [spaced repetition](tag:04-06).
+
+quiz: Which sentence is correct?
+- [ ] {Ich bleibe hier, weil ich muss noch arbeiten.}
+- [x] {Ich bleibe hier, weil ich noch arbeiten muss.}
+- [ ] {Ich bleibe hier, weil muss ich noch arbeiten.}
+! After {weil} the conjugated verb goes to the end. Here that is {muss}, after the infinitive {arbeiten}.
+=== de
+titel: Immer derselbe Fehler? So wirst du ihn los
+seo: Deutschfehler verbessern: Methode für zwei Wochen
+meta: Du kennst die Regel und machst den Fehler trotzdem? Sortiere deine Fehler, wähle ein Muster aus und übe es zwei Wochen lang mit diesem Plan.
+alt: Eine Frau hilft in einem Abendkurs zwei Lernenden mit einem Buch
+---
+„Weil ich habe keine Zeit.“ Du merkst den Fehler sofort und kennst sogar die Regel. Dann brauchst du keine neue Erklärung. Du brauchst eine andere Übung.
+
+## Kannst du den Fehler selbst finden?
+Nimm einen korrigierten Text und decke die Korrekturen ab.
+
+- **Du findest den Fehler:** Du kennst die Regel, aber die alte Gewohnheit ist schneller. Übe, bis der richtige Satz automatisch kommt.
+- **Du findest ihn nicht:** Dir fehlt noch Wissen. Lies zuerst die Regel und zwei oder drei Beispiele.
+
+## Suche das Muster
+Sammle zehn korrigierte Sätze und ordne sie.
+
+| Falsch | Richtig | Muster |
+| weil ich habe keine Zeit | weil ich keine Zeit habe | Position des Verbs |
+| Ich habe nach Hause gegangen. | Ich bin nach Hause gegangen. | haben oder sein |
+| Ich fahre mit den Bus. | Ich fahre mit dem Bus. | Fall nach „mit“ |
+
+Welches Muster kommt am häufigsten vor? Damit fängst du an. Die anderen Fehler müssen warten. Die Regel zum ersten Beispiel steht im Artikel über [weil und dass](tag:04-10).
+
+## Zwei Wochen, ein Muster
+1. **Tag 1 bis 3:** Schreib jeden Tag fünf wahre Sätze mit diesem Muster und lies sie laut.
+2. **Tag 4 bis 7:** Beantworte Fragen mündlich, zum Beispiel: Warum lernst du Deutsch? Sprich langsam.
+3. **Woche 2:** Sprich oder schreib über ein freies Thema. Prüfe danach nur diesen einen Punkt.
+
+## Ein kurzes Signal
+Eine lange Regel hilft dir im Gespräch nicht. Merk dir lieber ein Signal, zum Beispiel „mit dem Bus“. Du hast den Fehler wieder gemacht? Sag den Satz einmal richtig und sprich weiter.
+
+Bitte auch Freunde um Hilfe: „Kannst du mich bitte nur beim Verb korrigieren?“ Eine Art von Korrektur kannst du dir leichter merken als zwanzig.
+
+> Schau nach einem Monat wieder auf deine Liste. Wenn ein Fehler seltener wird, ist das ein Erfolg.
+
+Du lernst noch nicht lange? Dann lies über [fünf typische Anfängerfehler](tag:01-09). Beim Wiederholen hilft dir das [Lernen mit Karteikarten](tag:04-06).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Ich bleibe hier, weil ich muss noch arbeiten.
+- [x] Ich bleibe hier, weil ich noch arbeiten muss.
+- [ ] Ich bleibe hier, weil muss ich noch arbeiten.
+! Nach „weil“ steht das konjugierte Verb am Ende. Das ist hier „muss“, und es steht nach „arbeiten“.
+=== ar
+titel: كيف تتخلص من خطأ يتكرر في لغتك الألمانية؟
+seo: الأخطاء المتكررة في الألمانية: خطة لتصحيحها
+meta: تعرف القاعدة ومع ذلك يعود الخطأ نفسه؟ اكتشف هل هو عادة أم نقص في المعرفة، ثم اعمل على نمط واحد فقط بخطة واضحة لمدة أسبوعين.
+alt: امرأة تساعد متعلمَين أمام كتاب في صف مسائي
+---
+{Weil ich habe keine Zeit.} تنتبه إلى الخطأ بعد نصف ثانية من نطقه، بل تستطيع شرح القاعدة. خطأ كهذا لا يحتاج إلى شرح جديد، بل إلى تدريب من نوع آخر.
+
+## عادة أم نقص؟
+خذ نصًا لك مصحَّحًا وغطِّ التصحيحات. هل تجد الخطأ وتصلحه وحدك؟
+
+- **نعم:** أنت تعرف القاعدة، لكن العادة أسرع منك. تحتاج إلى السرعة والانتباه.
+- **لا:** ينقصك جزء من المعرفة. ارجع أولًا إلى القاعدة مع مثالين أو ثلاثة.
+
+كثيرون يعالجون النوع الأول بعلاج الثاني، فيقرؤون صفحة القواعد للمرة الخامسة ولا يتغير شيء.
+
+## سمِّ الخطأ باسمه
+اجمع عشر جمل مصحَّحة وصنّفها. الجملة حادثة واحدة، أما النمط فشيء يمكن العمل عليه:
+
+| ما كتبته | الصواب | النمط |
+| {weil ich habe keine Zeit} | {weil ich keine Zeit habe} | موقع الفعل |
+| {Ich habe nach Hause gegangen.} | {Ich bin nach Hause gegangen.} | {haben} أم {sein} |
+| {Ich fahre mit den Bus.} | {Ich fahre mit dem Bus.} | الحالة بعد {mit} |
+
+بعض هذه الأنماط له سبب في لغتنا: لا تبني العربية الماضي بفعل مساعد، فلا نفكر تلقائيًا في الاختيار بين {haben} و{sein}. ابدأ بالنمط الأكثر تكرارًا ودع غيره ينتظر. وقاعدة المثال الأول تجدها في مقال [weil وdass](tag:04-10).
+
+## أسبوعان لنمط واحد
+1. **الأيام 1–3:** اكتب كل يوم خمس جمل حقيقية عن حياتك بهذا النمط، مثل {Ich bleibe zu Hause, weil ich müde bin.} واقرأها بصوت عالٍ.
+2. **الأيام 4–7:** أجب شفهيًا من دون كتابة: {Warum lernst du Deutsch?} تكلم ببطء يكفي لتصيب.
+3. **الأسبوع الثاني:** تحدث أو اكتب في أي موضوع، ثم راجع هذه النقطة وحدها.
+
+الخطوة الثالثة هي الأهم، ففي الحياة لا يخبرك أحد أي قاعدة ستحتاج إليها بعد قليل.
+
+## إشارة بدل القاعدة
+القاعدة أطول من أن تتذكرها وسط الحديث. اختصرها في إشارة: «{weil}: أخِّر الفعل»، أو في مثال ثابت مثل {mit dem Bus}. وإذا أخطأت فأعد الجملة صحيحة مرة واحدة وتابع كلامك.
+
+ويمكنك أن تحدد لصديقك ما يصححه: {Kannst du mich bitte nur beim Verb korrigieren?} هل يمكنك أن تصحح لي الفعل فقط؟
+
+> عد إلى قائمتك بعد شهر. إذا صار الخطأ نادرًا فهذا نجاح، حتى لو ظهر أحيانًا وأنت متعب.
+
+إن كنت في البداية فاقرأ [خمسة أخطاء شائعة للمبتدئين](tag:01-09)، ولمراجعة جملك في الوقت المناسب اقرأ عن [التكرار المتباعد](tag:04-06).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Ich bleibe hier, weil ich muss noch arbeiten.}
+- [x] {Ich bleibe hier, weil ich noch arbeiten muss.}
+- [ ] {Ich bleibe hier, weil muss ich noch arbeiten.}
+! بعد {weil} يذهب الفعل المصرَّف إلى النهاية، وهو هنا {muss}، ويأتي بعد المصدر {arbeiten}.

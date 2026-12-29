@@ -1,0 +1,111 @@
+tag: 08-28
+stufe: B1
+slug_de: wer-war-johann-wolfgang-von-goethe
+links: reading, b1, goethe
+siehe: 08-23, 03-11, 07-05
+vokabeln:
+- der Dichter, - | poet, writer | شاعر، أديب
+- der Roman, -e | novel | رواية
+- das Gedicht, -e | poem | قصيدة
+- das Theaterstück, -e | play | مسرحية
+- der Teufel, - | devil | شيطان
+- berühmt | famous | مشهور
+- erscheinen, erscheint, ist erschienen | to be published, to appear | يصدر (كتاب)
+=== en
+titel: Goethe: who was he?
+seo: Who was Goethe? Life, works and phrases still in use
+meta: Goethe in five minutes: a young bestseller, a job at court in Weimar, Faust, an interest in Persian poetry, and phrases Germans still quote.
+alt: A desk with old books, a fountain pen and glasses, and a Gothic tower outside the window
+---
+You meet Goethe long before you read him. His name is on language certificates, streets, schools and the institute that promotes German around the world. The man behind it was born in Frankfurt am Main on 28 August 1749 and died in Weimar on 22 March 1832.
+
+## A bestseller in his twenties
+Goethe studied law, as his father wished, but he preferred to write. In 1774 he published {Die Leiden des jungen Werthers}, a novel in letters about a young man who is unhappily in love. It made him famous across Europe almost at once.
+
+A year later the young Duke Carl August invited him to Weimar, then a small town with big ambitions. Goethe stayed. He worked there as a minister and later ran the court theatre. The {von} in his name came in 1782, when he was made a nobleman.
+
+## Faust, and two lines you can use tomorrow
+He started {Faust} in his twenties. The first part came out in 1808, the second only after his death in 1832. The play is about a scholar who has studied everything and is still not satisfied. So he makes a deal with the devil, Mephistopheles.
+
+As a learner you can wait with the book: it is in verse, and the language is more than 200 years old. Some of its phrases, though, are still everyday German.
+
+- {des Pudels Kern}: the real point of a matter. In the play a black poodle follows Faust home and turns out to be the devil. Faust says: {„Das also war des Pudels Kern!“}
+- {etwas schwarz auf weiß haben}: to have it in writing. A student in the play is pleased that you can carry home what you own in black and white. The phrase is useful with contracts: {Ich möchte das schwarz auf weiß haben.}
+
+## Looking east
+In his sixties Goethe read the Persian poet Hafez in translation. The result was a large collection of poems, the {West-östlicher Divan} of 1819. He also practised writing Arabic letters, and some of these sheets still exist.
+
+## Where to begin
+Try a short poem and listen to it before you analyse it. {Wandrers Nachtlied} has only a few lines. If you travel, you can see the house of his childhood in Frankfurt. His home in Weimar closed in November 2026 for about three years of repairs. For the exam that carries his name, you need no literature at all: see [how to prepare for Goethe A1](tag:03-11).
+
+The two collectors of the German fairy tales lived at the same time. Their story is in [the Brothers Grimm](tag:08-23).
+
+quiz: A colleague says: {Das haben wir jetzt schwarz auf weiß.} What does she mean?
+- [ ] The printer has no colour left.
+- [x] We now have it in writing.
+- [ ] We see the matter in too simple a way.
+! {Schwarz auf weiß} means printed or written proof. Too simple a view would be {schwarz-weiß denken}.
+=== de
+titel: Wer war Johann Wolfgang von Goethe?
+seo: Goethe einfach erklärt: Leben, Werke, Redewendungen
+meta: Vom jungen Bestsellerautor zum Minister in Weimar: Goethes Leben, sein „Faust“ und zwei Ausdrücke, die man noch immer im Alltag hört.
+alt: Ein Schreibtisch mit alten Büchern, Füller und Brille, vor dem Fenster ein gotischer Turm
+---
+Goethes Name steht auf Straßenschildern, an Schulen und auf Sprachzertifikaten. Er wurde am 28. August 1749 in Frankfurt am Main geboren und starb am 22. März 1832 in Weimar.
+
+## Früh berühmt
+Goethe studierte Jura, weil sein Vater es wollte. Lieber schrieb er. 1774 erschien sein Roman „Die Leiden des jungen Werthers“. Er erzählt in Briefen von einem jungen Mann, der unglücklich verliebt ist. Das Buch machte Goethe schnell in ganz Europa bekannt.
+
+1775 ging er nach Weimar. Dort arbeitete er für Herzog Carl August als Minister und leitete später auch das Theater. Seit 1782 durfte er sich „von Goethe“ nennen.
+
+## „Faust“
+An diesem Theaterstück arbeitete er mit Pausen fast sein ganzes Leben. Der erste Teil erschien 1808, der zweite erst nach seinem Tod im Jahr 1832. Faust ist ein Gelehrter. Er hat viel studiert und ist trotzdem unzufrieden. Deshalb schließt er einen Pakt mit dem Teufel Mephisto.
+
+## Zwei Ausdrücke aus „Faust“
+- **des Pudels Kern:** der wichtigste Punkt einer Sache. Im Stück läuft ein schwarzer Pudel mit Faust nach Hause. In dem Hund steckt der Teufel. Faust sagt: „Das also war des Pudels Kern!“
+- **etwas schwarz auf weiß haben:** etwas schriftlich haben. Das passt zum Beispiel bei Verträgen: Ich möchte das schwarz auf weiß haben.
+
+## Blick nach Osten
+Mit über sechzig Jahren las Goethe den persischen Dichter Hafis in einer Übersetzung. Danach schrieb er selbst viele Gedichte. Sie erschienen 1819 als „West-östlicher Divan“. Er übte sogar arabische Buchstaben.
+
+Möchtest du etwas von ihm lesen? Fang mit einem kurzen Gedicht an, zum Beispiel mit „Wandrers Nachtlied“. Für die [Goethe-Prüfung A1](tag:03-11) brauchst du seine Werke aber nicht. Zur gleichen Zeit lebten auch die [Brüder Grimm](tag:08-23).
+
+quiz: Eine Kollegin sagt: „Das haben wir jetzt schwarz auf weiß.“ Was meint sie?
+- [ ] Der Drucker hat keine Farbe mehr.
+- [x] Wir haben es jetzt schriftlich.
+- [ ] Wir sehen die Sache zu einfach.
+! „Schwarz auf weiß“ bedeutet: Es ist geschrieben oder gedruckt. Wer etwas zu einfach sieht, denkt „schwarz-weiß“.
+=== ar
+titel: من هو غوته؟ شاعر ألمانيا الذي نظر إلى الشرق
+seo: من هو غوته؟ حياته وأعماله والديوان الشرقي
+meta: يوهان فولفغانغ فون غوته في خمس دقائق: رواية فيرتر، وفايمار، وفاوست، والديوان الغربي الشرقي، وعبارات من أدبه يستعملها الألمان حتى الآن.
+alt: مكتب عليه كتب قديمة وقلم حبر ونظارة ويظهر من النافذة برج قوطي
+---
+قبل أكثر من مئتي عام جلس أشهر أدباء ألمانيا يتدرب على كتابة الحروف العربية. اسمه {Johann Wolfgang von Goethe}. وُلد في فرانكفورت في 28 أغسطس 1749 وتوفي في فايمار في 22 مارس 1832، ويحمل اسمه المعهد الذي ينشر اللغة الألمانية في العالم.
+
+## الديوان الغربي الشرقي
+كان غوته قد تجاوز الستين حين قرأ شعر حافظ الشيرازي مترجمًا إلى الألمانية، فرأى فيه توأمًا له. ومن هذا اللقاء خرجت مجموعته الشعرية الكبيرة {West-östlicher Divan} التي صدرت عام 1819. وكلمة {Divan} هي «ديوان» نفسها. وعلى صفحة الكتاب الأولى المصورة عنوان بالعربية: «الديوان الشرقي للمؤلف الغربي».
+
+وقد بقيت من تلك الفترة أوراق تدرّب فيها على الخط العربي.
+
+## شهرة مبكرة
+درس غوته القانون كما أراد والده، لكنه كان يفضل الكتابة. في عام 1774 صدرت روايته {Die Leiden des jungen Werthers}، «آلام الشاب فيرتر»، وهي رسائل شاب تعيس في حبه. وسرعان ما عرفته أوروبا كلها.
+
+في العام التالي انتقل إلى مدينة فايمار الصغيرة، فعمل وزيرًا لدى الدوق {Carl August} ثم أدار مسرح البلاط. أما كلمة {von} في اسمه فتعود إلى عام 1782 حين مُنح لقب النبالة.
+
+## فاوست: عمل العمر
+بدأ غوته مسرحية {Faust} شابًا، وصدر جزؤها الأول عام 1808، ولم يصدر الثاني إلا بعد وفاته عام 1832. تحكي عن عالِم درس كل شيء ولم يجد الرضا، فعقد اتفاقًا مع الشيطان {Mephistopheles}.
+
+ومن المسرحية عبارات دخلت اللغة اليومية:
+
+- {des Pudels Kern}: حرفيًا «لبّ كلب البودل»، أي جوهر المسألة. في المسرحية يتبع فاوست كلب أسود ثم يظهر أنه الشيطان، فيقول فاوست: {„Das also war des Pudels Kern!“}
+- {etwas schwarz auf weiß haben}: أن يكون الأمر مكتوبًا أمامك، أسود على أبيض. وهي مفيدة عند العقود: {Ich möchte das schwarz auf weiß haben.}
+
+## من أين تبدأ؟
+لغة {Faust} شعرية وقديمة، فلا تبدأ بها. جرّب قصيدة قصيرة مثل {Wandrers Nachtlied} واستمع إليها قبل أن تحللها. أما [امتحان Goethe A1](tag:03-11) فلا يحتاج إلى أي معرفة بأدبه. وفي زمنه عاش أيضًا جامعا الحكايات [الأخوان غريم](tag:08-23).
+
+quiz: تقول زميلة: {Das haben wir jetzt schwarz auf weiß.} ماذا تقصد؟
+- [ ] نفد الحبر الملون من الطابعة.
+- [x] صار الأمر مكتوبًا لدينا.
+- [ ] ننظر إلى الأمر نظرة مبسطة.
+! {schwarz auf weiß} تعني أن الأمر مكتوب أو مطبوع. أما النظرة المبسطة فهي {schwarz-weiß denken}.

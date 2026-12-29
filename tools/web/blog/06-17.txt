@@ -1,0 +1,119 @@
+tag: 06-17
+stufe: B2
+slug_de: 17-juni-1953-volksaufstand-ddr
+links: b2, reading, vocabulary
+siehe: 05-08, 05-23, 01-27
+vokabeln:
+- der Aufstand, ¨-e | uprising | انتفاضة
+- der Streik, -s | strike | إضراب
+- die Arbeitsnorm, -en | work quota | معيار الإنتاج المطلوب
+- die Forderung, -en | demand | مطلب
+- niederschlagen, schlägt nieder, hat niedergeschlagen | to crush, to put down | يقمع
+- der Ausnahmezustand, ¨-e | state of emergency | حالة الطوارئ
+- verhaften, verhaftet, hat verhaftet | to arrest | يعتقل
+- gedenken (+ Genitiv), gedenkt, hat gedacht | to commemorate | يحيي ذكرى
+=== en
+titel: 17 June 1953: the uprising in East Germany
+seo: 17 June 1953: the East German uprising explained
+meta: Why people across the GDR went on strike on 17 June 1953, what they demanded, how Soviet tanks ended the uprising and how the day is remembered.
+alt: A dark, quiet library in the evening, with green desk lamps and an open book
+---
+On 17 June 1953 about one million people in more than 700 towns and villages of the German Democratic Republic ({DDR}) went on strike or took to the streets. Soviet troops and East German police put the uprising down. At least 55 people died.
+
+## How it began
+In 1952 the ruling party, the {SED}, had decided to build socialism on the Soviet model. Heavy industry came first, and food and everyday goods were scarce. Many people left: around 182,000 in 1952 alone.
+
+On 28 May 1953 the work quotas ({Arbeitsnormen}) were raised by ten per cent. That meant more work for the same pay. On 16 June construction workers in East Berlin stopped work and marched in protest. The leadership backed down on the quotas that day, but by then the workers were calling for a general strike.
+
+## The seventeenth of June
+Early in the morning, marches formed in many places, among them Berlin, Leipzig, Halle and Magdeburg. The demands went far beyond wages. People wanted the government to resign, free and secret elections and the unity of Germany. In some towns crowds entered prisons, police stations and party offices.
+
+Around half past eleven Soviet tanks moved towards the centre of East Berlin. In the afternoon the Soviet occupying power declared a state of emergency in 167 of 217 districts. Gatherings were banned, and nobody was allowed outside at night. The Western powers did not intervene.
+
+## The victims
+Researchers have documented 55 deaths from the sources, as the Federal Agency for Civic Education ({bpb}) reports. Thirty-four of them were demonstrators, passers-by and onlookers who were shot or died of their wounds. Seven people were sentenced to death and executed. Others died in prison. Five members of the security forces were also killed. Older publications give different numbers, and some cases remain unclear.
+
+About 10,000 people were arrested within three weeks. By 1955 around 1,800 had been sentenced.
+
+## How the day is remembered
+The {SED} called the uprising an attempted fascist coup and played it down. West Germany made 17 June a public holiday in the same year, the {Tag der deutschen Einheit}. It remained one until 1990, when 3 October took its place. Today 17 June is a day of remembrance, and people work as usual. In Berlin, the {Straße des 17. Juni} leads west from the Brandenburg Gate.
+
+> {Gedenken} takes the genitive: {Wir gedenken der Opfer des 17. Juni 1953.}
+
+The {bpb} website offers articles in German on this subject. For the years before, see [8 May 1945](tag:05-08) and [the Grundgesetz of 1949](tag:05-23).
+
+quiz: Why did construction workers in East Berlin stop work on 16 June 1953?
+- [ ] A wall was being built through the city.
+- [x] They had to work more for the same pay.
+- [ ] The day was a public holiday.
+! The work quotas had been raised by ten per cent. The Berlin Wall was built only in 1961, and the holiday in West Germany was introduced after the uprising.
+=== de
+titel: Der 17. Juni 1953: Volksaufstand in der DDR
+seo: 17. Juni 1953: der Volksaufstand in der DDR
+meta: Warum streikten am 17. Juni 1953 so viele Menschen in der DDR, was forderten sie, und wie wird heute an den Volksaufstand erinnert?
+alt: Eine dunkle, stille Bibliothek am Abend mit grünen Lampen und einem offenen Buch
+---
+Am 17. Juni 1953 streikten oder demonstrierten in der DDR rund eine Million Menschen in mehr als 700 Orten. Sowjetische Truppen und die Volkspolizei schlugen den Aufstand nieder. Mindestens 55 Menschen kamen ums Leben.
+
+## Die Vorgeschichte
+1952 hatte die Staatspartei SED beschlossen, den Sozialismus nach sowjetischem Vorbild aufzubauen. Vor allem die Schwerindustrie wurde gefördert, während Lebensmittel und Waren für den Alltag knapp waren. Viele Menschen verließen das Land.
+
+Am 28. Mai 1953 wurden die Arbeitsnormen um zehn Prozent erhöht. Das bedeutete mehr Arbeit für den gleichen Lohn. Am 16. Juni legten Bauarbeiter in Ost-Berlin die Arbeit nieder und zogen protestierend durch die Stadt. Die Führung gab bei den Normen noch am selben Tag nach, doch nun riefen die Arbeiter zum Generalstreik auf.
+
+## Der 17. Juni
+Am frühen Morgen bildeten sich in vielen Städten Demonstrationszüge. Die Menschen forderten den Rücktritt der Regierung, freie und geheime Wahlen und die Einheit Deutschlands. An einigen Orten drangen sie in Gefängnisse, Polizeistationen und Parteibüros ein.
+
+Gegen 11:30 Uhr fuhren sowjetische Panzer in Richtung Zentrum von Ost-Berlin. Am Nachmittag verhängte die Besatzungsmacht in 167 von 217 Kreisen den Ausnahmezustand. Versammlungen wurden verboten, und nachts durfte niemand auf die Straße.
+
+## Die Opfer
+Nach Angaben der Bundeszentrale für politische Bildung (bpb) sind 55 Todesopfer durch Quellen belegt. 34 von ihnen waren Demonstranten, Passanten und Zuschauer, die erschossen wurden oder an ihren Verletzungen starben. Sieben Menschen wurden zum Tode verurteilt und hingerichtet. Andere starben in der Haft. Auch fünf Angehörige der Sicherheitsorgane wurden getötet. In älteren Texten stehen andere Zahlen, und einige Fälle sind bis heute ungeklärt.
+
+Innerhalb von drei Wochen wurden etwa 10.000 Menschen verhaftet.
+
+## Die Erinnerung
+Die SED sprach von einem faschistischen Putschversuch. Die Bundesrepublik erklärte den 17. Juni noch 1953 zum „Tag der deutschen Einheit“. Er blieb bis 1990 ein gesetzlicher Feiertag, dann trat der 3. Oktober an seine Stelle. Heute ist der 17. Juni ein Gedenktag, an dem gearbeitet wird. In Berlin erinnert die Straße des 17. Juni an den Aufstand.
+
+> „Gedenken“ steht mit dem Genitiv: Wir gedenken der Opfer des 17. Juni 1953.
+
+Mehr über die Jahre davor liest du in den Texten zum [8. Mai 1945](tag:05-08) und zum [Grundgesetz](tag:05-23).
+
+quiz: Warum legten Bauarbeiter in Ost-Berlin am 16. Juni 1953 die Arbeit nieder?
+- [ ] Durch die Stadt wurde eine Mauer gebaut.
+- [x] Sie sollten für den gleichen Lohn mehr arbeiten.
+- [ ] Der Tag war ein gesetzlicher Feiertag.
+! Die Arbeitsnormen waren um zehn Prozent erhöht worden. Die Berliner Mauer wurde erst 1961 gebaut, und der Feiertag in der Bundesrepublik entstand erst nach dem Aufstand.
+=== ar
+titel: 17 يونيو 1953: الانتفاضة الشعبية في ألمانيا الشرقية
+seo: انتفاضة 17 يونيو 1953 في ألمانيا الشرقية
+meta: لماذا أضرب الناس في ألمانيا الشرقية يوم 17 يونيو 1953، وبماذا طالبوا، وكيف أنهت الدبابات السوفييتية الانتفاضة، وكيف تُحيا ذكراها اليوم.
+alt: مكتبة هادئة معتمة في المساء، فيها مصابيح خضراء وكتاب مفتوح على الطاولة
+---
+في 17 يونيو 1953 أضرب عن العمل أو خرج إلى الشوارع نحو مليون إنسان في أكثر من 700 مدينة وبلدة في جمهورية ألمانيا الديمقراطية، المعروفة اختصارًا بـ{DDR}. وقمعت القوات السوفييتية وشرطة ألمانيا الشرقية الانتفاضة، وفقد 55 شخصًا على الأقل حياتهم.
+
+## كيف بدأت؟
+كان الحزب الحاكم {SED} قد قرر عام 1952 بناء الاشتراكية على النموذج السوفييتي. فذهبت الموارد إلى الصناعات الثقيلة، وشحّت الأغذية وحاجات الحياة اليومية. وغادر البلاد في ذلك العام وحده نحو 182 ألف شخص.
+
+وفي 28 مايو 1953 رُفعت معايير الإنتاج {Arbeitsnormen} بنسبة عشرة في المئة، أي عمل أكثر بالأجر نفسه. وفي 16 يونيو توقف عمال البناء في برلين الشرقية عن العمل وساروا محتجين. وتراجعت القيادة في مسألة المعايير في اليوم نفسه، لكن العمال كانوا قد بدؤوا يدعون إلى إضراب عام.
+
+## يوم السابع عشر من يونيو
+منذ الصباح الباكر خرجت المسيرات في أماكن كثيرة، منها برلين ولايبزيغ وهاله وماغديبورغ. وتجاوزت المطالب مسألة الأجور: استقالة الحكومة، وانتخابات حرة وسرية، ووحدة ألمانيا. وفي بعض المدن دخلت الحشود سجونًا ومراكز شرطة ومكاتب للحزب.
+
+وفي نحو الحادية عشرة والنصف تقدمت الدبابات السوفييتية نحو وسط برلين الشرقية. وبعد الظهر أعلنت سلطة الاحتلال السوفييتية حالة الطوارئ في 167 دائرة من أصل 217، فمُنعت التجمعات وفُرض حظر التجول ليلًا. ولم تتدخل القوى الغربية.
+
+## الضحايا
+تذكر المؤسسة الاتحادية للتثقيف السياسي {bpb} أن 55 حالة وفاة موثقة بالمصادر. كان 34 من الضحايا متظاهرين ومارة ومتفرجين قُتلوا بالرصاص أو ماتوا متأثرين بجراحهم. وحُكم على سبعة أشخاص بالإعدام ونُفذ فيهم الحكم، ومات آخرون في السجن. وقُتل كذلك خمسة من أفراد الأجهزة الأمنية. وتورد منشورات أقدم أعدادًا مختلفة، وما زالت بعض الحالات غير محسومة.
+
+واعتُقل نحو عشرة آلاف شخص خلال ثلاثة أسابيع، وصدرت حتى عام 1955 أحكام بحق نحو 1800 شخص.
+
+## كيف تُحيا الذكرى؟
+وصف الحزب الحاكم الانتفاضة بأنها محاولة انقلاب فاشية وقلّل من حجمها. أما ألمانيا الغربية فجعلت 17 يونيو في العام نفسه عطلة رسمية باسم {Tag der deutschen Einheit}، أي يوم الوحدة الألمانية. وبقي كذلك حتى عام 1990، حين حلّ محله 3 أكتوبر. واليوم هو يوم ذكرى يعمل فيه الناس كالمعتاد. ويحمل شارع كبير يمتد غربًا من بوابة براندنبورغ في برلين اسم {Straße des 17. Juni}.
+
+> يأتي بعد الفعل {gedenken} حالة {Genitiv}: {Wir gedenken der Opfer des 17. Juni 1953.} أي: نحيي ذكرى ضحايا 17 يونيو 1953.
+
+ولفهم السنوات السابقة اقرأ مقالَي [8 مايو 1945](tag:05-08) و[القانون الأساسي لعام 1949](tag:05-23).
+
+quiz: لماذا توقف عمال البناء في برلين الشرقية عن العمل في 16 يونيو 1953؟
+- [ ] لأن جدارًا كان يُبنى وسط المدينة.
+- [x] لأنهم طولبوا بعمل أكثر مقابل الأجر نفسه.
+- [ ] لأن اليوم كان عطلة رسمية.
+! كانت معايير الإنتاج قد رُفعت بنسبة عشرة في المئة. أما جدار برلين فبُني عام 1961، والعطلة في ألمانيا الغربية أُقرت بعد الانتفاضة.

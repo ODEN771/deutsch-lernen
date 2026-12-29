@@ -1,0 +1,145 @@
+tag: 03-20
+stufe: B1
+slug_de: was-ist-ein-schrebergarten
+links: reading, b1, vocabulary
+siehe: 03-28, 02-01, 03-15
+vokabeln:
+- der Schrebergarten, ¨- | allotment garden | حديقة صغيرة مستأجرة
+- der Verein, -e | club, association | جمعية، نادٍ
+- pachten, pachtet, hat gepachtet | to lease (land) | يستأجر أرضًا
+- die Laube, -n | garden hut | كوخ الحديقة
+- das Beet, -e | (vegetable/flower) bed | حوض زراعة
+- ernten, erntet, hat geerntet | to harvest | يحصد
+- sich erholen, erholt sich, hat sich erholt | to relax, recover | يستجم
+=== en
+titel: What is a Schrebergarten?
+seo: Schrebergarten: German allotment gardens explained
+meta: Small huts, neat beds, one club: what a Schrebergarten is, where the name comes from, what the law allows and which German words you hear at the fence.
+alt: Allotment gardens with vegetable beds in a hilly landscape
+---
+From a train window you may take it for a village of very small houses. Each has a fence, a few beds and perhaps an apple tree, but no one lives there. It is a colony of allotments, and each plot is a {Schrebergarten}.
+
+## A garden without a house
+The official name is {Kleingarten}, small garden. People in flats lease a plot, grow fruit and vegetables for themselves and spend their free time there. Nearly all plots belong to a colony with shared paths, run by a club, {der Verein}.
+
+The national federation of allotment associations counts about 867,000 gardens (as of March 2026).
+
+## Named after a man who never saw one
+Moritz Schreber was a doctor in Leipzig who wanted city children to move more in the open air. He died in 1861. Three years later the head teacher Ernst Innozenz Hauschild founded an association with parents and named it after Schreber. Its first project was a playground. Garden beds came later, first for the children, and soon whole families were digging.
+
+The club house of that first association still stands in Leipzig and is now a museum of allotment gardening.
+
+## What the rules say
+Allotments have a law of their own, the {Bundeskleingartengesetz}. As of 2026 it says:
+
+- A garden should not be larger than 400 square metres.
+- The hut, {die Laube}, may cover at most 24 square metres, including a roofed terrace.
+- It must not be suitable for living in permanently.
+- The garden is for your own use, not for selling vegetables.
+
+As a rule of thumb from court decisions and club rules, about a third of the plot should be used for growing fruit and vegetables. The club adds its own rules, for example on hedges and quiet hours.
+
+## Mieten or pachten?
+You {mieten} a flat, but you {pachten} a garden. The difference is the harvest: whoever leases land with a {Pachtvertrag} may also keep what grows on it. If you are interested, ask a club directly:
+
+- {Haben Sie gerade einen Garten frei?}
+- {Gibt es eine Warteliste?}
+- {Was kostet die Pacht im Jahr?}
+
+Outgoing gardeners often ask for a payment for the hut and the plants, so ask about that as well.
+
+> At the fence a simple sentence opens many conversations: {Ihre Tomaten sehen aber gut aus!} The little word {aber} shows pleasant surprise here, not a contradiction.
+
+Plant names are collected in [German garden words](tag:03-28). For the flat you go home to afterwards, there is the article on [renting in Germany](tag:02-01).
+
+quiz: What is not allowed in a {Schrebergarten} under the law?
+- [ ] {Gemüse für sich selbst anbauen}
+- [ ] {sich am Wochenende erholen}
+- [x] {dauerhaft in der Laube wohnen}
+! The law describes the garden as a place for growing things and relaxing. The hut must not be suited to permanent living.
+=== de
+titel: Was ist ein Schrebergarten?
+seo: Schrebergarten einfach erklärt: Name, Regeln, Verein
+meta: Woher kommt der Name Schrebergarten, wie groß darf der Garten sein, und warum darf man in der Laube nicht wohnen? Eine kurze Erklärung.
+alt: Kleingärten mit Gemüsebeeten in einer hügeligen Landschaft
+---
+Aus dem Zug sieht es aus wie ein Dorf mit sehr kleinen Häusern. Aber hier wohnt niemand. Es ist eine Kleingartenanlage, und jeder Garten darin ist ein Schrebergarten.
+
+## Ein Garten ohne Haus
+Offiziell heißt er Kleingarten. Viele Menschen in der Stadt haben eine Wohnung ohne Garten. Deshalb pachten sie ein kleines Stück Land. Dort bauen sie Obst und Gemüse an und erholen sich. Meistens gehört man dafür zu einem Verein.
+
+Der Bundesverband zählt rund 867.000 Kleingärten (Stand März 2026).
+
+## Woher kommt der Name?
+Moritz Schreber war Arzt in Leipzig. Er wollte, dass sich Kinder in der Stadt mehr an der frischen Luft bewegen. 1861 starb er. Drei Jahre später gründete der Schuldirektor Ernst Innozenz Hauschild mit Eltern einen Verein und gab ihm Schrebers Namen. Zuerst gab es nur einen Spielplatz. Die Beete kamen erst später dazu. Schreber selbst hat also nie einen Schrebergarten gesehen.
+
+## Was ist erlaubt?
+Für Kleingärten gibt es ein eigenes Gesetz (Stand 2026):
+
+- Der Garten soll nicht größer als 400 Quadratmeter sein.
+- Die Laube darf höchstens 24 Quadratmeter groß sein, mit überdachter Terrasse.
+- Sie darf nicht zum dauerhaften Wohnen geeignet sein.
+- Man baut Obst und Gemüse nur für sich selbst an.
+
+Ungefähr ein Drittel der Fläche soll man in der Regel für Obst und Gemüse nutzen. Dazu kommen die Regeln des Vereins.
+
+## Mieten oder pachten?
+Eine Wohnung mietet man, einen Garten pachtet man. Wer pachtet, darf auch ernten, was dort wächst. Möchtest du einen Garten? Dann frag beim Verein:
+
+- Haben Sie gerade einen Garten frei?
+- Gibt es eine Warteliste?
+- Was kostet die Pacht im Jahr?
+
+> Ein guter Satz am Gartenzaun: „Ihre Tomaten sehen aber gut aus!“
+
+Mehr Wörter findest du im Artikel über [Pflanzen und Garten](tag:03-28). Über Wohnungen liest du mehr im Text zum Thema [Miete](tag:02-01).
+
+quiz: Was ist in einem Schrebergarten nach dem Gesetz nicht erlaubt?
+- [ ] Gemüse für sich selbst anbauen
+- [ ] sich am Wochenende erholen
+- [x] dauerhaft in der Laube wohnen
+! Der Garten ist zum Anbauen und zum Erholen da. Die Laube darf nicht zum dauerhaften Wohnen geeignet sein.
+=== ar
+titel: ما هو Schrebergarten؟ حدائق صغيرة وسط المدن الألمانية
+seo: معنى Schrebergarten: الحدائق الصغيرة في ألمانيا
+meta: أكواخ صغيرة وأحواض خضار وجمعية تديرها: ما هو Schrebergarten، ومن أين جاء اسمه، وماذا يسمح به القانون، وكيف تسأل عن حديقة بالألمانية؟
+alt: حدائق صغيرة فيها أحواض خضار وسط طبيعة كثيرة التلال
+---
+من نافذة القطار تبدو كأنها قرية بيوتها صغيرة جدًا: سياج وبضعة أحواض وشجرة تفاح ربما، لكن لا أحد يسكن فيها. إنها حدائق يستأجرها سكان الشقق، وكل واحدة منها تسمى {Schrebergarten}.
+
+## حديقة بلا بيت
+الاسم الرسمي {Kleingarten}، أي «حديقة صغيرة». يزرع فيها الناس الخضار والفاكهة لأنفسهم ويقضون أوقات فراغهم. وتقع الحدائق عادة متجاورة في مجمّع واحد تديره جمعية {der Verein}.
+
+الفكرة قريبة من مزرعة صغيرة خارج المدينة يقصدها أهلها في العطلة، كما هو معروف في بعض البلدان العربية، لكنها هنا أصغر بكثير، ومستأجرة، ولها جيران وقواعد مشتركة.
+
+يحصي الاتحاد الألماني لجمعيات هذه الحدائق نحو 867 ألف حديقة (حتى مارس 2026).
+
+## سُمّيت باسم رجل لم يرَها
+كان {Moritz Schreber} طبيبًا في لايبزيغ، وأراد لأطفال المدينة أن يتحركوا أكثر في الهواء الطلق. توفي عام 1861، وبعد ثلاث سنوات أسس مدير المدرسة {Ernst Innozenz Hauschild} مع الأهالي جمعية تحمل اسمه. بدأت الجمعية بملعب للأطفال، ثم أضيفت أحواض الزراعة لاحقًا، وسرعان ما صارت العائلات كلها تعمل فيها. ومبنى تلك الجمعية في لايبزيغ اليوم متحف للحدائق الصغيرة.
+
+## ماذا يقول القانون؟
+لهذه الحدائق قانون خاص اسمه {Bundeskleingartengesetz}، وفيه (حتى عام 2026):
+
+- ينبغي ألا تزيد مساحة الحديقة على 400 متر مربع.
+- لا تتجاوز مساحة الكوخ {die Laube} 24 مترًا مربعًا، ومنها الشرفة المسقوفة.
+- يجب ألا يكون الكوخ صالحًا للسكن الدائم.
+- الزراعة للاستعمال الشخصي لا للبيع.
+
+والمتعارف عليه، استنادًا إلى أحكام القضاء وأنظمة الجمعيات، أن يُخصص نحو ثلث المساحة للخضار والفاكهة. وتضيف كل جمعية قواعدها الخاصة.
+
+## mieten أم pachten؟
+العربية تقول «استأجر» للشقة وللأرض. أما الألمانية فتستعمل {mieten} للشقة و{pachten} للحديقة، لأن من يستأجر الأرض بعقد {Pachtvertrag} يحق له أن يأخذ محصولها أيضًا. وإن أردت حديقة فاسأل الجمعية:
+
+- {Haben Sie gerade einen Garten frei?} هل لديكم حديقة شاغرة الآن؟
+- {Gibt es eine Warteliste?} هل توجد قائمة انتظار؟
+- {Was kostet die Pacht im Jahr?} كم الإيجار السنوي؟
+
+> جملة تفتح الحديث عند السياج: {Ihre Tomaten sehen aber gut aus!} ما أجمل طماطمكم! كلمة {aber} هنا للإعجاب، لا بمعنى «لكن».
+
+ولأسماء النباتات اقرأ [كلمات الحديقة](tag:03-28)، وعن السكن اقرأ [استئجار شقة في ألمانيا](tag:02-01).
+
+quiz: ما الذي لا يسمح به القانون في {Schrebergarten}؟
+- [ ] {Gemüse für sich selbst anbauen}
+- [ ] {sich am Wochenende erholen}
+- [x] {dauerhaft in der Laube wohnen}
+! الحديقة مخصصة للزراعة والاستجمام، ويجب ألا يكون الكوخ صالحًا للسكن الدائم.

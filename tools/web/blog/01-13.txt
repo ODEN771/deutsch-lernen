@@ -1,0 +1,176 @@
+tag: 01-13
+stufe: A2
+slug_de: arzttermin-auf-deutsch-vereinbaren
+links: a2, speaking, vocabulary
+siehe: 01-12, 01-07, 01-25
+vokabeln:
+- der Termin, -e | appointment | الموعد
+- die Praxis, Praxen | doctor's surgery, practice | العيادة
+- die Überweisung, -en | referral | التحويل الطبي
+- die Versichertenkarte, -n | health insurance card | بطاقة التأمين الصحي
+- der Schmerz, -en | pain | الألم
+- das Fieber | fever | الحمّى
+- der Notfall, ¨-e | emergency | الحالة الطارئة
+- absagen | to cancel | يلغي (موعداً)
+=== en
+titel: How to make a doctor's appointment in German
+seo: How to make a doctor's appointment in German (phrases)
+meta: A sample phone call, the questions the receptionist will ask and the words for your symptoms. Plus the difference between 116117 and 112.
+alt: A doctor talks with a patient in a surgery.
+---
+The call usually takes two minutes, and the receptionist asks nearly the same questions every time. Prepare four things: your name, your date of birth, your insurance and one sentence about the problem.
+
+## A typical phone call
+
+- **{Praxis:}** {Praxis Doktor Seidel, guten Tag.}
+- **{Du:}** {Guten Tag, mein Name ist Omar Haddad. Ich hätte gern einen Termin.}
+- **{Praxis:}** {Waren Sie schon einmal bei uns?}
+- **{Du:}** {Nein, ich bin neu.}
+- **{Praxis:}** {Worum geht es denn?}
+- **{Du:}** {Ich habe seit drei Tagen Husten und Fieber.}
+- **{Praxis:}** {Sind Sie gesetzlich oder privat versichert?}
+- **{Du:}** {Gesetzlich.}
+- **{Praxis:}** {Können Sie morgen um zehn Uhr fünfzehn kommen?}
+- **{Du:}** {Ja, das passt. Vielen Dank.}
+
+{Worum geht es?} means "What is it about?" You do not have to tell the whole story. {Gesetzlich} is public health insurance, {privat} is private.
+
+## Say where it hurts
+
+- {Mir tut der Rücken weh.} My back hurts.
+- {Ich habe Kopfschmerzen.} I have a headache.
+- {Mir ist schwindelig.} I feel dizzy.
+- {Ich bin gegen Penizillin allergisch.} I am allergic to penicillin.
+
+Tell them how long it has lasted with {seit}: {seit gestern}, {seit einer Woche}. The verb stays in the present tense, because the problem is still there.
+
+## Your line when you get stuck
+
+Phone German is hard, since you see no face. These three sentences buy you time:
+
+1. {Können Sie bitte langsamer sprechen?}
+2. {Ich wiederhole: morgen um Viertel nach zehn. Ist das richtig?}
+3. {Können Sie mir den Termin per E-Mail schicken?}
+
+Many practices also offer online booking, so look at the website first.
+
+> Write your answers on paper before you call. Reading your first sentence aloud is completely fine.
+
+## Who to call when it cannot wait
+
+**112** is for emergencies, when life is in danger or serious harm is possible. The call is free.
+
+**116117** is the medical on-call service, for example at night or at the weekend, when it is not an emergency but cannot wait until your doctor opens. The same service helps people with public insurance find appointments. As of 2026, you usually need a referral with a special code for a quick specialist appointment.
+
+## On the day
+
+Bring your insurance card ({Versichertenkarte}), a list of your medicines and your referral, if you have one. If you cannot go, cancel in good time: {Ich muss meinen Termin am Freitag leider absagen.} It also helps to know [what "on time" means in Germany](tag:01-12). More everyday dialogues are waiting at [level A2](page:a2).
+
+quiz: The doctor asks: {Was tut Ihnen weh?} Which answer is correct?
+- [ ] {Ich tue den Rücken weh.}
+- [x] {Mir tut der Rücken weh.}
+- [ ] {Mich tut der Rücken weh.}
+! The body part is the subject, so the verb is {tut}. The person stands in the dative: {mir}.
+=== de
+titel: Einen Arzttermin auf Deutsch vereinbaren
+seo: Arzttermin vereinbaren: Dialog und wichtige Sätze
+meta: Mit diesem Dialog bekommst du am Telefon einen Termin beim Arzt. Dazu Sätze für Schmerzen, Hilfe beim Verstehen und die Nummern 116117 und 112.
+alt: Ein Arzt spricht in der Praxis mit einem Patienten.
+---
+Am Telefon fragt die Praxis fast immer das Gleiche. Schreib vorher vier Dinge auf: deinen Namen, dein Geburtsdatum, deine Versicherung und dein Problem.
+
+## So kann das Gespräch sein
+
+- **Praxis:** Praxis Doktor Seidel, guten Tag.
+- **Omar:** Guten Tag, mein Name ist Omar Haddad. Ich hätte gern einen Termin.
+- **Praxis:** Waren Sie schon einmal bei uns?
+- **Omar:** Nein, ich bin neu.
+- **Praxis:** Worum geht es denn?
+- **Omar:** Ich habe seit drei Tagen Husten und Fieber.
+- **Praxis:** Sind Sie gesetzlich oder privat versichert?
+- **Omar:** Gesetzlich.
+- **Praxis:** Können Sie morgen um zehn Uhr fünfzehn kommen?
+- **Omar:** Ja, das passt. Vielen Dank.
+
+„Worum geht es?“ heißt: Was ist das Problem? Ein kurzer Satz ist genug.
+
+## Was tut dir weh?
+
+- Mir tut der Rücken weh.
+- Ich habe Kopfschmerzen.
+- Mir ist schwindelig.
+- Ich bin gegen Penizillin allergisch.
+
+Sag auch, wie lange du das schon hast: seit gestern, seit einer Woche.
+
+## Du verstehst etwas nicht?
+
+- Können Sie bitte langsamer sprechen?
+- Ich wiederhole: morgen um Viertel nach zehn. Ist das richtig?
+
+> Bei vielen Praxen kannst du den Termin auch online buchen.
+
+## 112 oder 116117?
+
+Bei einem Notfall rufst du die **112** an. Dann ist die Situation sehr gefährlich.
+
+Die **116117** ist der ärztliche Bereitschaftsdienst. Du brauchst nachts oder am Wochenende einen Arzt, aber es ist kein Notfall? Dann ist diese Nummer richtig.
+
+Nimm zum Termin deine Versichertenkarte mit. Du kannst nicht kommen? Dann sag den Termin früh ab. Warum das wichtig ist, liest du im Text über [Pünktlichkeit](tag:01-12). Mehr Dialoge findest du im [Kurs A2](page:a2).
+
+quiz: Die Ärztin fragt: „Was tut Ihnen weh?“ Welche Antwort ist richtig?
+- [ ] Ich tue den Rücken weh.
+- [x] Mir tut der Rücken weh.
+- [ ] Mich tut der Rücken weh.
+! Das Subjekt ist „der Rücken“. Deshalb steht das Verb in der Form „tut“. Die Person steht im Dativ: mir.
+=== ar
+titel: كيف تحجز موعداً عند الطبيب بالألمانية؟
+seo: حجز موعد عند الطبيب بالألمانية: حوار وجمل جاهزة
+meta: مكالمة نموذجية مع العيادة، والأسئلة التي ستسمعها، وجمل وصف الألم بالألمانية، والفرق بين الرقمين 116117 و112 في ألمانيا، مع اختبار قصير.
+alt: طبيب يتحدث مع مريض في العيادة.
+---
+جهّز أربعة أشياء قبل أن تتصل: اسمك، وتاريخ ميلادك، ونوع تأمينك، وجملة واحدة عن المشكلة. فأسئلة موظفة الاستقبال تكاد تكون نفسها في كل مكالمة.
+
+## مكالمة نموذجية
+
+- {Praxis Doktor Seidel, guten Tag.} عيادة الدكتور زايدل، مرحباً.
+- {Guten Tag, mein Name ist Omar Haddad. Ich hätte gern einen Termin.} مرحباً، اسمي عمر حداد. أودّ حجز موعد.
+- {Waren Sie schon einmal bei uns?} هل زرتنا من قبل؟
+- {Nein, ich bin neu.} لا، هذه أول مرة.
+- {Worum geht es denn?} ما المشكلة؟
+- {Ich habe seit drei Tagen Husten und Fieber.} عندي سعال وحمّى منذ ثلاثة أيام.
+- {Sind Sie gesetzlich oder privat versichert?} هل تأمينك حكومي أم خاص؟
+- {Können Sie morgen um zehn Uhr fünfzehn kommen?} هل يمكنك المجيء غداً في العاشرة والربع؟
+- {Ja, das passt. Vielen Dank.} نعم، هذا يناسبني. شكراً جزيلاً.
+
+## صف ألمك
+
+- {Mir tut der Rücken weh.} ظهري يؤلمني.
+- {Ich habe Kopfschmerzen.} عندي صداع.
+- {Mir ist schwindelig.} أشعر بدوار.
+- {Ich bin gegen Penizillin allergisch.} لديّ حساسية من البنسلين.
+
+الجملة الأولى قريبة من العربية: في «يؤلمني ظهري» الظهر هو الفاعل، وكذلك {der Rücken}. أما الشخص فيأتي في حالة {Dativ}: {mir}.
+
+## حين لا تفهم
+
+1. {Können Sie bitte langsamer sprechen?} هل يمكنك التحدث ببطء من فضلك؟
+2. {Ich wiederhole: morgen um Viertel nach zehn. Ist das richtig?} أكرّر: غداً في العاشرة والربع. هل هذا صحيح؟
+
+> اكتب جملتك الأولى على ورقة واقرأها عند الاتصال. وتتيح عيادات كثيرة الحجز عبر الإنترنت أيضاً.
+
+## 112 أم 116117؟
+
+الرقم **112** للحالات الطارئة، أي عند وجود خطر على الحياة أو احتمال ضرر جسيم.
+
+الرقم **116117** لخدمة الأطباء المناوبين، مثلاً ليلاً أو في عطلة نهاية الأسبوع، حين لا تكون الحالة طارئة لكنها لا تنتظر. وتساعد الخدمة نفسها أصحاب التأمين الحكومي في إيجاد موعد. وحتى عام 2026 تحتاج عادةً إلى تحويل عليه رمز خاص للحصول على موعد سريع عند طبيب مختص.
+
+## يوم الموعد
+
+خذ معك بطاقة التأمين {Versichertenkarte} وقائمة أدويتك والتحويل إن وُجد. وإن تعذّر حضورك فألغِ الموعد مبكراً: {Ich muss meinen Termin am Freitag leider absagen.} اقرأ أيضاً عن [احترام المواعيد في ألمانيا](tag:01-12)، وتابع الحوارات اليومية في [مستوى A2](page:a2).
+
+quiz: تسأل الطبيبة: {Was tut Ihnen weh?} أي إجابة صحيحة؟
+- [ ] {Ich tue den Rücken weh.}
+- [x] {Mir tut der Rücken weh.}
+- [ ] {Mich tut der Rücken weh.}
+! {der Rücken} هو الفاعل ولذلك نقول {tut}، والشخص المتألم يأتي في حالة {Dativ}: {mir}.

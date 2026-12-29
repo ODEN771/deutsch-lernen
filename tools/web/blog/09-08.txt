@@ -1,0 +1,159 @@
+tag: 09-08
+stufe: A2
+slug_de: deutsche-woerter-rund-ums-lernen
+links: vocabulary, a2, exercises
+siehe: 06-09, 07-15, 02-19
+vokabeln:
+- lernen, lernt, hat gelernt | to learn, to study (for something) | يتعلّم، يدرس
+- studieren, studiert, hat studiert | to study at a university | يدرس في الجامعة
+- üben, übt, hat geübt | to practise | يتدرّب
+- wiederholen, wiederholt, hat wiederholt | to revise, to repeat | يراجع، يكرر
+- vergessen, vergisst, hat vergessen | to forget | ينسى
+- beibringen, bringt bei, hat beigebracht | to teach (someone something) | يعلّم (شخصًا شيئًا)
+- auswendig | by heart | عن ظهر قلب
+- der Fortschritt, -e | progress | تقدّم
+=== en
+titel: German words about learning: lernen, üben, studieren
+seo: Lernen or studieren? German words about learning
+meta: Do you lernen, üben or studieren German? The differences in clear examples, the verbs around an exam, and how to say that you teach somebody.
+alt: A woman writes at a laptop between books, a microscope and test tubes, two people in lab coats behind her
+---
+{Ich studiere Deutsch} is a sentence many learners say in their first week. It is correct German, but it tells people that you are enrolled at a university and that German is your subject. If you sit at the kitchen table with an app and a notebook, you need another verb.
+
+## Three verbs for "to study"
+
+| Verb | You … | Example |
+| {lernen} | get new knowledge or a skill | {Ich lerne seit einem Jahr Deutsch.} |
+| {üben} | do it again and again | {Ich übe die Aussprache.} |
+| {studieren} | are at a university | {Sie studiert Biologie in Jena.} |
+
+{Lernen} also covers work before a test: {Ich muss heute Abend für die Prüfung lernen.} Even university students say that, because {studieren} describes their situation and not the evening at the desk.
+
+## What happens in your head
+These verbs describe the way from "new" to "known":
+
+- {verstehen}: {Jetzt verstehe ich die Regel.}
+- {sich etwas merken}: to keep something in mind. {Ich kann mir das Wort nicht merken.}
+- {wiederholen}: {Am Sonntag wiederhole ich alles.}
+- {vergessen}: {Ich habe den Artikel vergessen.}
+- {etwas auswendig lernen}: to learn by heart. {Er lernt das Gedicht auswendig.}
+
+## Teaching somebody
+{Lernen} never means "to teach". The learner {lernt}, and somebody else helps:
+
+- {unterrichten}: as a job. {Frau Kaya unterrichtet Mathematik.}
+- {beibringen}: anyone can do this. {Meine Oma hat mir das Kochen beigebracht.}
+
+{Beibringen} takes a person in the dative ({mir}) and a thing in the accusative ({das Kochen}).
+
+## Around the exam
+Two expressions are easily mixed up here. {Eine Prüfung machen} means you take it. {Eine Prüfung bestehen} means you pass it.
+
+1. {Ich melde mich zur Prüfung an.}
+2. {Ich mache die Prüfung im Mai.}
+3. {Ich habe bestanden!} or {Ich bin leider durchgefallen.}
+
+After number three you can always say {Ich versuche es noch einmal.}
+
+> A proverb for slow days: {Übung macht den Meister.} Practice makes perfect.
+
+A small exercise: describe your learning this week in five sentences, with five different verbs from this page. Words for the classroom itself are in [school and classroom words](tag:06-09), and if university is your plan, read [studying in Germany](tag:02-19).
+
+quiz: Your friend showed you how to swim. What do you say?
+- [ ] {Mein Freund hat mich Schwimmen gelernt.}
+- [x] {Mein Freund hat mir das Schwimmen beigebracht.}
+- [ ] {Mein Freund hat das Schwimmen studiert.}
+! In standard German the person who teaches {bringt etwas bei}, and the learner stands in the dative: {mir}.
+=== de
+titel: Lernen, üben, studieren: Wörter rund ums Lernen
+seo: Lernen oder studieren? Der Unterschied einfach erklärt
+meta: Lernst du Deutsch oder studierst du Deutsch? Lies einfache Beispiele zu lernen, üben und beibringen und Wörter für die Prüfung. Mit Quiz.
+alt: Eine Frau schreibt am Laptop zwischen Büchern, Mikroskop und Reagenzgläsern, hinter ihr stehen zwei Personen in weißen Kitteln
+---
+„Ich studiere Deutsch.“ Viele sagen das am Anfang. Der Satz ist richtig, aber er bedeutet: Ich bin an einer Universität, und mein Fach ist Deutsch. Lernst du zu Hause oder im Sprachkurs? Dann sag: „Ich lerne Deutsch.“
+
+## Drei Verben
+
+| Verb | Bedeutung | Beispiel |
+| lernen | etwas Neues verstehen und behalten | Ich lerne seit einem Jahr Deutsch. |
+| üben | etwas oft machen | Ich übe die Aussprache. |
+| studieren | an einer Universität sein | Sie studiert Biologie in Jena. |
+
+Vor einem Test sagen alle „lernen“, auch Studentinnen und Studenten: Ich muss heute für die Prüfung lernen.
+
+## So kommt das Wort in den Kopf
+- verstehen: Jetzt verstehe ich die Regel.
+- sich merken: Ich kann mir das Wort nicht merken.
+- wiederholen: Am Sonntag wiederhole ich alles.
+- vergessen: Ich habe den Artikel vergessen.
+- auswendig lernen: Er lernt das Gedicht auswendig.
+
+## Eine Person hilft
+Eine Lehrerin unterrichtet. Das ist ihr Beruf: Frau Kaya unterrichtet Mathematik. Aber jeder Mensch kann einem anderen etwas beibringen: Meine Oma hat mir das Kochen beigebracht.
+
+Bei „beibringen“ steht die Person im Dativ (mir) und die Sache im Akkusativ (das Kochen).
+
+## Die Prüfung
+1. Ich melde mich zur Prüfung an.
+2. Ich mache die Prüfung im Mai.
+3. Ich habe bestanden! Oder: Ich bin leider durchgefallen.
+
+„Eine Prüfung bestehen“ heißt: Das Ergebnis ist gut genug. Hat es nicht geklappt? Dann sag: „Ich versuche es noch einmal.“
+
+> Ein Sprichwort sagt: Übung macht den Meister.
+
+Schreib jetzt fünf Sätze über deine Woche: Was hast du gelernt, geübt, wiederholt oder vergessen? Wörter für den Kurs findest du im Text über [Schule und Unterricht](tag:06-09). Du möchtest an eine Universität? Dann lies den Text über das [Studium in Deutschland](tag:02-19).
+
+quiz: Dein Freund hat dir gezeigt, wie man schwimmt. Was sagst du?
+- [ ] Mein Freund hat mich Schwimmen gelernt.
+- [x] Mein Freund hat mir das Schwimmen beigebracht.
+- [ ] Mein Freund hat das Schwimmen studiert.
+! Du hast es gelernt, und dein Freund hat es dir beigebracht. Nach „beibringen“ steht die Person im Dativ: mir.
+=== ar
+titel: كلمات ألمانية عن التعلّم: lernen وüben وstudieren
+seo: الفرق بين lernen وstudieren في الألمانية بأمثلة
+meta: هل تقول Ich lerne Deutsch أم Ich studiere Deutsch؟ تعرّف إلى الفرق بأمثلة واضحة، وإلى أفعال الحفظ والمراجعة والتعليم وكلمات الامتحان.
+alt: امرأة تكتب على حاسوب محمول بين كتب ومجهر وأنابيب اختبار، وخلفها شخصان بمعطفين أبيضين
+---
+في العربية نقول «أدرس الألمانية» في البيت وفي الجامعة على السواء. أما في الألمانية فإن {Ich studiere Deutsch} تعني أنك طالب جامعي وأن الألمانية تخصصك. فإذا كنت تدرس في دورة أو وحدك فقل: {Ich lerne Deutsch.}
+
+## ثلاثة أفعال وثلاث حالات
+
+| الفعل | متى تستعمله؟ | مثال |
+| {lernen} | لاكتساب معرفة أو مهارة | {Ich lerne seit einem Jahr Deutsch.} |
+| {üben} | للتدرّب والتكرار | {Ich übe die Aussprache.} |
+| {studieren} | للدراسة في الجامعة | {Sie studiert Biologie in Jena.} |
+
+والاستعداد لاختبار اسمه {lernen} أيضًا، حتى عند طلاب الجامعة: {Ich muss heute Abend für die Prüfung lernen.} أي: عليّ أن أدرس الليلة من أجل الامتحان.
+
+## من الجديد إلى المحفوظ
+- {verstehen} يفهم: {Jetzt verstehe ich die Regel.}
+- {sich etwas merken} يثبّت في ذاكرته: {Ich kann mir das Wort nicht merken.}
+- {wiederholen} يراجع: {Am Sonntag wiederhole ich alles.}
+- {vergessen} ينسى: {Ich habe den Artikel vergessen.}
+- {etwas auswendig lernen} يحفظ عن ظهر قلب: {Er lernt das Gedicht auswendig.}
+
+## «تعلّم» و«علّم»
+في العربية يكفي تغيير الوزن لننتقل من «تعلّم» إلى «علّم». أما الألمانية فتستعمل أفعالًا مختلفة، ولا يأتي {lernen} بمعنى «علّم» في اللغة الفصحى:
+
+- {unterrichten} للتدريس مهنةً: {Frau Kaya unterrichtet Mathematik.}
+- {beibringen} لكل من يعلّم غيره شيئًا: {Meine Oma hat mir das Kochen beigebracht.} علّمتني جدتي الطبخ.
+
+بعد {beibringen} يكون الشخص في حالة {Dativ} ({mir})، والشيء في حالة {Akkusativ} ({das Kochen}).
+
+## حول الامتحان
+1. {Ich melde mich zur Prüfung an.} أسجّل في الامتحان.
+2. {Ich mache die Prüfung im Mai.} أتقدّم إلى الامتحان في مايو.
+3. {Ich habe bestanden!} نجحت. أو {Ich bin leider durchgefallen.} رسبت للأسف.
+
+وبعد الرسوب جملة تفتح الباب من جديد: {Ich versuche es noch einmal.} سأحاول مرة أخرى.
+
+> مثل ألماني لأيام التعب: {Übung macht den Meister.} أي إن التدريب هو الذي يصنع الماهر.
+
+اكتب خمس جمل عن دراستك هذا الأسبوع بخمسة أفعال مختلفة. وتجد كلمات الصف في مقال [كلمات المدرسة والدورة](tag:06-09)، ومعلومات الجامعة في مقال [الدراسة في ألمانيا](tag:02-19).
+
+quiz: علّمك صديقك السباحة. ماذا تقول؟
+- [ ] {Mein Freund hat mich Schwimmen gelernt.}
+- [x] {Mein Freund hat mir das Schwimmen beigebracht.}
+- [ ] {Mein Freund hat das Schwimmen studiert.}
+! من يعلّم غيره شيئًا نعبّر عنه بالفعل {beibringen}، والشخص الذي يتعلّم يكون في حالة {Dativ}: {mir}.

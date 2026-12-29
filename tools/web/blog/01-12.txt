@@ -1,0 +1,143 @@
+tag: 01-12
+stufe: A2
+slug_de: puenktlichkeit-in-deutschland
+links: a2, speaking, work
+siehe: 01-13, 01-18, 01-30
+vokabeln:
+- pünktlich | on time | في الموعد
+- die Verspätung, -en | delay | التأخير
+- sich verspäten | to be late | يتأخر
+- der Termin, -e | appointment | الموعد
+- die Einladung, -en | invitation | الدعوة
+- Bescheid sagen | to let someone know | يُعلِم، يُخبر
+- halb acht | half past seven | السابعة والنصف
+=== en
+titel: Why punctuality matters in Germany, and when it matters less
+seo: Punctuality in Germany: what "on time" really means
+meta: How early to arrive for a job interview, a doctor or a dinner in Germany, what to say when you are late, and why halb acht is not half past eight.
+alt: A man looks at his watch as he arrives at a flat; the host opens the door.
+---
+A friend writes: {Komm um halb acht zum Essen.} You arrive at half past eight, pleased with yourself, and the food is cold. {Halb acht} is 7:30, halfway to eight. A good part of being punctual in Germany is simply reading the clock correctly.
+
+## "On time" depends on the door
+
+There is no single rule, but these habits are widespread:
+
+- **Job interview:** arrive five to ten minutes early.
+- **Doctor or public office:** be there at the time given, or a little before if there are forms to fill in. You may still have to wait.
+- **Work meeting:** at 10:00 people expect to begin, so you are in the room by then.
+- **Dinner at someone's home:** on time or a few minutes after. Early is awkward, because the hosts may still be cooking.
+- **A big party:** {ab 20 Uhr} means "from eight", and few people look at the clock.
+
+Of course families, regions and workplaces differ. Among close friends ten minutes may not matter. If you are unsure, being on time is never wrong.
+
+## What stands behind it
+
+For many people, punctuality is a matter of respect: your time is worth as much as mine. A lot of daily life also runs by appointment. If the hairdresser has booked someone every thirty minutes, one late customer moves the whole afternoon.
+
+It is an expectation, though, and not a talent. Germans are late too, and complaining about delayed trains is a popular topic of conversation.
+
+> At some universities you will see {c.t.} after a time. It stands for the Latin {cum tempore}: the lecture starts fifteen minutes later. {s.t.} means exactly on the hour.
+
+## Late? Send a message early
+
+A short message usually saves the situation. Give a new time, and keep the excuse brief.
+
+- {Ich verspäte mich um zehn Minuten.} I'll be ten minutes late.
+- {Tut mir leid, mein Zug hat Verspätung.} Sorry, my train is delayed.
+- {Ich bin gegen Viertel nach drei da.} I'll be there around quarter past three.
+- {Entschuldigen Sie bitte die Verspätung.} Please excuse the delay. (formal, on arrival)
+
+For an appointment you cannot keep, call and cancel. {Ich muss den Termin leider absagen} is enough, and some practices charge for missed appointments. See also [how to make a doctor's appointment](tag:01-13).
+
+## Friendly answers for the other side
+
+If someone else is late, you can say {Kein Problem} or {Macht nichts}. Say such short replies aloud until they come by themselves; our page on [speaking German](page:speaking) shows how to practise alone.
+
+quiz: Your friend writes: {Wir treffen uns um halb sechs.} When do you meet?
+- [x] 5:30
+- [ ] 6:30
+- [ ] 6:00
+! {Halb sechs} means half of the sixth hour has passed: 5:30. German looks ahead to the next full hour.
+=== de
+titel: Pünktlich sein in Deutschland: Was heißt das genau?
+seo: Pünktlichkeit in Deutschland: Regeln und Sätze
+meta: Wann musst du genau pünktlich sein, und wann sind ein paar Minuten egal? Tipps für Arbeit, Arzt und Einladung und Sätze, wenn du zu spät kommst.
+alt: Ein Mann kommt zu einer Wohnung und schaut auf seine Uhr, der Gastgeber öffnet die Tür.
+---
+Ein Freund schreibt: „Komm um halb acht zum Essen.“ Wann kommst du? Um 7:30 Uhr abends, also um 19:30 Uhr. „Halb acht“ ist nicht 8:30 Uhr!
+
+## Wann kommst du am besten?
+
+- **Vorstellungsgespräch:** fünf bis zehn Minuten früher.
+- **Arzt oder Amt:** zur genauen Zeit oder ein bisschen früher. Vielleicht musst du trotzdem warten.
+- **Besprechung bei der Arbeit:** Um 10 Uhr geht es los. Dann sitzt du schon im Raum.
+- **Essen bei Freunden:** pünktlich oder ein paar Minuten später. Komm nicht zu früh, denn vielleicht kochen deine Freunde noch.
+- **Große Party:** „Ab 20 Uhr“ heißt: Du kannst auch später kommen.
+
+Nicht alle Menschen sehen das gleich. In manchen Familien sind zehn Minuten kein Problem. Du bist nicht sicher? Dann komm pünktlich.
+
+## Warum ist das wichtig?
+
+Viele Menschen finden: Wer pünktlich ist, zeigt Respekt. Außerdem gibt es im Alltag viele feste Termine. Kommt beim Friseur eine Person zu spät, dann müssen auch die nächsten Kunden warten.
+
+## Du kommst zu spät? Sag Bescheid!
+
+Schreib eine kurze Nachricht und nenn eine neue Uhrzeit:
+
+- Ich verspäte mich um zehn Minuten.
+- Tut mir leid, mein Zug hat Verspätung.
+- Ich bin gegen Viertel nach drei da.
+- Entschuldigen Sie bitte die Verspätung.
+
+> Du kannst gar nicht kommen? Ruf an und sag: „Ich muss den Termin leider absagen.“
+
+Die andere Person antwortet vielleicht: „Kein Problem“ oder „Macht nichts“. Wie du beim Arzt einen Termin bekommst, liest du im Text über den [Arzttermin](tag:01-13). Tipps zum lauten Üben findest du auf der Seite [Sprechen](page:speaking).
+
+quiz: Deine Freundin schreibt: „Wir treffen uns um halb sechs.“ Wann trefft ihr euch?
+- [x] 5:30
+- [ ] 6:30
+- [ ] 6:00
+! „Halb sechs“ ist dreißig Minuten vor sechs, also 5:30. Am Nachmittag ist das 17:30 Uhr.
+=== ar
+titel: الالتزام بالمواعيد في ألمانيا: متى يهمّ حقاً؟
+seo: المواعيد في ألمانيا: متى تصل وماذا تقول إن تأخرت؟
+meta: كم دقيقة تصل قبل مقابلة العمل؟ وهل تصل مبكراً إلى العشاء؟ دليل عملي لاحترام المواعيد في ألمانيا مع جمل الاعتذار ومعنى halb acht الصحيح.
+alt: رجل ينظر إلى ساعته وهو يصل إلى شقة، وصاحب البيت يفتح الباب.
+---
+كتب لك صديق: {Komm um halb acht zum Essen.} قد تفهمها «الثامنة والنصف»، لكنها السابعة والنصف. في العربية نضيف النصف إلى الساعة التي مضت، وفي الألمانية يُحسب النصف من الساعة القادمة. هذا الفرق وحده كافٍ لتتأخر ساعة كاملة.
+
+## كم دقيقة قبل الموعد؟
+
+لا توجد قاعدة واحدة، لكن هذه عادات واسعة الانتشار:
+
+- **مقابلة عمل:** قبل الموعد بخمس إلى عشر دقائق.
+- **الطبيب أو الدائرة الحكومية:** في الوقت المحدد أو قبله بقليل، وقد تنتظر مع ذلك.
+- **اجتماع في العمل:** إذا كان في العاشرة فمن المتوقع أن يبدأ في العاشرة وأنت في مكانك.
+- **عشاء في بيت أحدهم:** في الموعد أو بعده بدقائق قليلة. الوصول المبكر قد يُحرج المضيف وهو لا يزال يطبخ.
+- **حفلة كبيرة:** عبارة {ab 20 Uhr} تعني «ابتداءً من الثامنة مساءً»، والوقت هنا مرن.
+
+تختلف العائلات والمناطق وأماكن العمل، وقد لا يبالي الأصدقاء المقرّبون بعشر دقائق. وإن لم تكن متأكداً فالوصول في الموعد هو الخيار الآمن.
+
+## ما السبب؟
+
+يرى كثيرون أن الالتزام بالموعد احترام لوقت الآخر. كما أن جزءاً كبيراً من الحياة اليومية يسير بالحجز المسبق، فتأخُّر زبون واحد عند الحلّاق يؤخر كل من بعده. ومع ذلك يتأخر الألمان أيضاً، والشكوى من تأخر القطارات حديث مألوف بينهم.
+
+## إن تأخرت فأخبرهم مبكراً
+
+رسالة قصيرة فيها وقت الوصول الجديد أفضل من اعتذار طويل:
+
+- {Ich verspäte mich um zehn Minuten.} سأتأخر عشر دقائق.
+- {Tut mir leid, mein Zug hat Verspätung.} آسف، قطاري متأخر.
+- {Ich bin gegen Viertel nach drei da.} سأصل نحو الثالثة والربع.
+- {Entschuldigen Sie bitte die Verspätung.} أرجو المعذرة على التأخير (بصيغة رسمية عند الوصول).
+
+> إن لم تستطع الحضور فاتصل وقل: {Ich muss den Termin leider absagen.} بعض العيادات تطلب أجراً عن الموعد الفائت.
+
+وقد تسمع في الرد {Kein Problem} أو {Macht nichts}، أي: لا بأس. اقرأ أيضاً كيف [تحجز موعداً عند الطبيب](tag:01-13)، وكيف [تتدرب على التحدث](page:speaking) وحدك.
+
+quiz: كتبت صديقتك: {Wir treffen uns um halb sechs.} متى تلتقيان؟
+- [x] 5:30
+- [ ] 6:30
+- [ ] 6:00
+! {halb sechs} تعني الخامسة والنصف، لأن الألمانية تنظر إلى الساعة القادمة لا إلى الساعة الماضية.

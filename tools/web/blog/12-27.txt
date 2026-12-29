@@ -1,0 +1,164 @@
+tag: 12-27
+stufe: A2
+slug_de: weihnachtsgeschenk-umtauschen
+links: speaking, a2, vocabulary
+siehe: 03-31, 01-31, 05-26
+vokabeln:
+- umtauschen, tauscht um, hat umgetauscht | to exchange | يستبدل
+- zurückgeben, gibt zurück, hat zurückgegeben | to give back, to return | يُرجع، يعيد
+- der Kassenbon, -s | receipt | إيصال الشراء
+- der Gutschein, -e | voucher | قسيمة شراء
+- das Etikett, -en | label, tag | بطاقة السعر أو المقاس
+- die Größe, -n | size | مقاس
+- passen, passt, hat gepasst (+ Dat.) | to fit | يناسب (المقاس)
+=== en
+titel: Exchanging a Christmas present in German
+seo: Exchange a Christmas present in German: words, dialogue
+meta: The jumper is too small? Learn the difference between umtauschen and zurückgeben, follow a shop dialogue and see what a German shop has to accept.
+alt: A man with a receipt holds up a blue patterned jumper at a shop counter and talks to the shop assistant
+---
+The jumper is lovely, soft and two sizes too small. In the days after Christmas, German shops hear the same sentence again and again: {Ich möchte das gern umtauschen.} Before you say it, decide what you want instead.
+
+## {Umtauschen} or {zurückgeben}?
+
+| Verb | What happens | Example |
+| {umtauschen} | you get another item | {Ich möchte den Pullover umtauschen.} |
+| {zurückgeben} | you bring the item back and do not want another | {Ich möchte den Pullover zurückgeben.} |
+
+Both verbs are separable. With {möchte} they stay together at the end. Otherwise they split: {Ich tausche den Pullover um. Ich gebe das Buch zurück.}
+
+To say what you want in return, use {gegen} with the accusative: {Ich möchte die Jacke gegen eine andere umtauschen.}
+
+## Does the shop have to agree?
+
+If the item has no fault and was bought in a shop, there is no general legal right to an exchange or a refund. Many shops do it voluntarily, and then their own conditions apply. It is different if the shop promised the exchange in writing at the time of purchase, for example on the receipt. This is how the consumer advice centres explain it (as of 2026).
+
+Ask:
+
+- {Bis wann kann ich das umtauschen?} Until when can I exchange this?
+- {Brauche ich den Kassenbon?} Do I need the receipt?
+- {Bekomme ich Geld oder einen Gutschein?} Do I get money or a voucher?
+
+A present that is broken is another matter, and so is one ordered online. Both are explained in [returning something in Germany](tag:03-31). This is language help, not legal advice.
+
+## A dialogue at the counter
+
+- {Guten Tag! Ich möchte diesen Pullover umtauschen. Er ist mir zu klein.}
+- {Haben Sie den Kassenbon dabei?}
+- {Ja, hier. Es war ein Geschenk. Haben Sie ihn auch in L?}
+- {In Blau leider nicht. In Grün haben wir ihn noch.}
+- {Dann nehme ich den grünen.}
+- {Gern. Ist das Etikett noch dran?}
+- {Ja, ich habe ihn nur anprobiert.}
+
+{Dran} means that the label is still on it.
+
+## Telling the person who gave it to you
+
+You may need the receipt from them. Start with thanks, then give the reason: {Der Pullover ist wirklich schön, aber er passt mir leider nicht. Hast du noch den Kassenbon?}
+
+> Leave the label on until you have tried the item on.
+
+If the talk at the counter becomes difficult, the steps in [how to complain politely](tag:05-26) help. And if the present came by post, look for the {Lieferschein} described in [online orders in German](tag:11-24).
+
+quiz: The jumper is too small. You want the same one in a bigger size. What do you say?
+- [x] {Ich möchte den Pullover umtauschen.}
+- [ ] {Ich möchte den Pullover anziehen.}
+- [ ] {Ich möchte den Pullover einpacken.}
+! {Umtauschen} means that you give one item back and get another one for it. {Anziehen} is to put on, and {einpacken} is to wrap.
+=== de
+titel: Ein Weihnachtsgeschenk umtauschen: Wörter und Dialog
+seo: Geschenk umtauschen: Wörter, Sätze und ein Dialog
+meta: Der Pullover ist zu klein? Lerne den Unterschied zwischen umtauschen und zurückgeben und lies einen kurzen Dialog aus dem Geschäft.
+alt: Ein Mann mit Kassenbon zeigt einer Verkäuferin an der Kasse einen blauen Pullover mit Muster
+---
+Der Pullover ist schön, aber zu klein. Nach Weihnachten gehen viele Menschen mit einem Geschenk noch einmal ins Geschäft. Was sagst du dort?
+
+## „Umtauschen“ oder „zurückgeben“?
+
+| Verb | Bedeutung |
+| umtauschen | Du gibst etwas ab und bekommst etwas anderes. |
+| zurückgeben | Du bringst etwas zurück und möchtest nichts Neues. |
+
+Beide Verben sind trennbar: Ich tausche den Pullover um. Ich gebe das Buch zurück. Mit „möchte“ stehen sie am Ende: Ich möchte den Pullover umtauschen.
+
+Nach „gegen“ steht der Akkusativ: Ich möchte die Jacke gegen eine andere umtauschen.
+
+## Muss das Geschäft das machen?
+Die Ware ist in Ordnung und kommt aus einem Geschäft? Dann gibt es kein allgemeines Recht auf Umtausch oder Geld. Viele Geschäfte machen es aber freiwillig. Hat das Geschäft den Umtausch beim Kauf schriftlich versprochen, dann gilt das auch (Stand 2026). Frag so:
+
+- Bis wann kann ich das umtauschen?
+- Brauche ich den Kassenbon?
+- Bekomme ich Geld oder einen Gutschein?
+
+Ist das Geschenk kaputt oder online gekauft? Dann gelten andere Regeln. Sie stehen im Text über [Umtausch und Reklamation](tag:03-31). Dieser Text hilft dir bei der Sprache und ist keine Rechtsberatung.
+
+## Im Geschäft
+- Guten Tag! Ich möchte diesen Pullover umtauschen. Er ist mir zu klein.
+- Haben Sie den Kassenbon dabei?
+- Ja, hier. Es war ein Geschenk. Haben Sie ihn auch in L?
+- In Blau leider nicht. In Grün haben wir ihn noch.
+- Dann nehme ich den grünen.
+- Gern. Ist das Etikett noch dran?
+- Ja, ich habe ihn nur anprobiert.
+
+## Freundlich nach dem Kassenbon fragen
+Vielleicht hat deine Freundin noch den Kassenbon. Sag zuerst etwas Nettes: „Der Pullover ist wirklich schön, aber er passt mir leider nicht. Hast du noch den Kassenbon?“
+
+> Lass das Etikett am Pullover, bis du ihn anprobiert hast.
+
+Es gibt Probleme im Geschäft? Dann hilft dir der Text über [höfliche Beschwerden](tag:05-26). Zu Paketen passt der Text über [Bestellungen im Internet](tag:11-24).
+
+quiz: Der Pullover ist zu klein. Du möchtest ihn eine Nummer größer. Was sagst du?
+- [x] Ich möchte den Pullover umtauschen.
+- [ ] Ich möchte den Pullover anziehen.
+- [ ] Ich möchte den Pullover einpacken.
+! „Umtauschen“ heißt: Du gibst etwas ab und bekommst dafür etwas anderes.
+=== ar
+titel: كيف تستبدل هدية عيد الميلاد في متجر ألماني؟
+seo: استبدال الهدايا في ألمانيا: umtauschen وzurückgeben
+meta: السترة صغيرة أو اللون لا يعجبك؟ تعرّف على الفرق بين umtauschen وzurückgeben، واقرأ حوارًا قصيرًا في المتجر، واعرف متى يقبل المتجر الاستبدال.
+alt: رجل يحمل إيصالًا ويعرض سترة زرقاء مزخرفة على بائعة عند طاولة البيع
+---
+وصلتك سترة جميلة، لكنها أصغر من مقاسك. قبل أن تذهب إلى المتجر حدّد ما تريد: سترة أخرى أم إعادة الهدية؟ فلكل حالة فعل مختلف في الألمانية.
+
+## {umtauschen} أم {zurückgeben}؟
+
+| الفعل | المعنى | مثال |
+| {umtauschen} | تعطي السلعة وتأخذ غيرها | {Ich möchte den Pullover umtauschen.} |
+| {zurückgeben} | تعيد السلعة ولا تريد بديلًا | {Ich möchte den Pullover zurückgeben.} |
+
+الفعلان من الأفعال المنفصلة: {Ich tausche den Pullover um. Ich gebe das Buch zurück.} ومع {möchte} يبقى الفعل كلمة واحدة في آخر الجملة.
+
+في العربية تدخل الباء على الشيء المتروك في الاستعمال الفصيح: «استبدل الجديد بالقديم». أما الألمانية فتضع {gegen} مع {Akkusativ} قبل الشيء الذي تريد أخذه: {Ich möchte die Jacke gegen eine andere umtauschen.} أريد أن أعطي هذه السترة وآخذ غيرها.
+
+## هل المتجر ملزم بالقبول؟
+إذا كانت السلعة سليمة واشتُريت من متجر، فلا يوجد حق قانوني عام في استبدالها أو استرداد ثمنها. كثير من المتاجر تقبل ذلك طوعًا وبشروطها. لكن إذا وعد المتجر كتابيًا عند الشراء بإمكانية الاستبدال، فعليه أن يلتزم بوعده. هكذا تشرح مراكز حماية المستهلك الأمر (حتى عام 2026). لذلك اسأل:
+
+- {Bis wann kann ich das umtauschen?} حتى متى يمكنني الاستبدال؟
+- {Brauche ich den Kassenbon?} هل أحتاج إلى الإيصال؟
+- {Bekomme ich Geld oder einen Gutschein?} هل أسترد النقود أم أحصل على قسيمة؟
+
+أما الهدية المعطلة أو المشتراة عبر الإنترنت فلها قواعد أخرى تجدها في [إرجاع المشتريات في ألمانيا](tag:03-31). وهذا المقال مساعدة لغوية وليس استشارة قانونية.
+
+## حوار في المتجر
+- {Guten Tag! Ich möchte diesen Pullover umtauschen. Er ist mir zu klein.} أريد استبدال هذه السترة، فهي صغيرة عليّ.
+- {Haben Sie den Kassenbon dabei?} هل الإيصال معك؟
+- {Ja, hier. Es war ein Geschenk. Haben Sie ihn auch in L?} نعم، تفضلي. كانت هدية. هل لديكم مقاس L؟
+- {In Blau leider nicht. In Grün haben wir ihn noch.} بالأزرق لا للأسف، لكنها متوفرة بالأخضر.
+- {Dann nehme ich den grünen.} إذن آخذ الخضراء.
+- {Gern. Ist das Etikett noch dran?} بكل سرور. هل ما زالت البطاقة عليها؟
+- {Ja, ich habe ihn nur anprobiert.} نعم، قستها فقط.
+
+## كيف تطلب الإيصال ممن أهداك؟
+ابدأ بالمديح ثم اذكر السبب: {Der Pullover ist wirklich schön, aber er passt mir leider nicht. Hast du noch den Kassenbon?} السترة جميلة حقًا، لكن مقاسها لا يناسبني للأسف. هل ما زال الإيصال معك؟
+
+> لا تنزع البطاقة قبل أن تقيس السترة، واحتفظ بالعلبة.
+
+وإذا لم يسر الحديث كما تريد فستفيدك جمل [الشكوى المهذبة](tag:05-26). وإن وصلت الهدية في طرد فاقرأ عن [الطلب عبر الإنترنت](tag:11-24).
+
+quiz: السترة صغيرة وتريدها بمقاس أكبر. ماذا تقول؟
+- [x] {Ich möchte den Pullover umtauschen.}
+- [ ] {Ich möchte den Pullover anziehen.}
+- [ ] {Ich möchte den Pullover einpacken.}
+! {umtauschen} تعني أن تعطي شيئًا وتأخذ غيره بدلًا منه. أما {anziehen} فتعني يلبس، و{einpacken} تعني يغلّف.

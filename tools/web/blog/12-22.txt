@@ -1,0 +1,151 @@
+tag: 12-22
+stufe: A2
+slug_de: dinner-for-one-deutsch-lernen
+links: listening, speaking, a2
+siehe: 12-31, 08-10, 04-18
+vokabeln:
+- der Sketch, -e | (comedy) sketch | مشهد كوميدي قصير
+- der Butler, - | butler | كبير الخدم
+- der Gang, ¨-e | course (of a meal) | طبق من أطباق الوجبة، مرحلة من الوجبة
+- der Schellfisch, -e | haddock | سمك الحدوق
+- stolpern, stolpert, ist gestolpert | to stumble, to trip | يتعثّر
+- einschenken, schenkt ein, hat eingeschenkt | to pour (a drink) | يصبّ (شرابًا)
+- nacherzählen, erzählt nach, hat nacherzählt | to retell | يعيد سرد (قصة)
+=== en
+titel: Dinner for One: an English sketch for your German
+seo: Dinner for One: learn German with the New Year sketch
+meta: Why Germans watch an English sketch on New Year's Eve, what happens in Dinner for One, and how to retell the story and its four courses in German.
+alt: Three actors in historical costumes and a woman with a headset and clipboard talk backstage in a theatre
+---
+An old lady, a butler, a long table and four empty chairs: that is the whole set of {Dinner for One}. Many people in Germany watch this short sketch every year on 31 December. The odd part for a learner is that the actors speak English.
+
+## An English sketch on German television
+
+The broadcaster NDR recorded the sketch in Hamburg in 1963, in black and white. The British comedian Freddie Frinton plays the butler James, and May Warden plays Miss Sophie. A presenter explains the situation in German first. Then the two actors perform in English for about 18 minutes.
+
+In Britain the sketch remained almost unknown for decades. In Germany it became part of [Silvester](tag:12-31), and its English line about the "same procedure" is a common joke at family parties.
+
+## What happens?
+
+Miss Sophie is celebrating her 90th birthday. She has invited four old friends, but all of them died long ago. So James serves the food, plays the guests and drinks for every one of them. With each round he walks less steadily, and the head of a tiger skin on the floor gets in his way.
+
+## The four courses in German
+
+| Course | Food | Drink |
+| {der erste Gang} | {die Suppe} | {der Sherry} |
+| {der zweite Gang} | {der Schellfisch} | {der Weißwein} |
+| {der dritte Gang} | {das Hähnchen} | {der Champagner} |
+| {der vierte Gang} | {das Obst} | {der Portwein} |
+
+A sentence with {zu} joins the two columns: {Zum Fisch gibt es Weißwein. Zur Suppe gibt es Sherry.}
+
+## Retell it in five sentences
+
+You hear English, but you can answer in German. Watch a scene, pause, and say what you saw. The present tense is enough:
+
+1. {Miss Sophie hat Geburtstag.}
+2. {James serviert die Suppe.}
+3. {Er schenkt den Gästen Sherry ein.}
+4. {Er trinkt alle Gläser aus.}
+5. {Dann stolpert er über den Tiger.}
+
+Now connect them with {zuerst, dann, danach} and {am Ende}. The verb stays in second position: {Zuerst serviert James die Suppe.} Record yourself, listen once, and tell it again without notes.
+
+> Because the same actions return four times, you repeat the same verbs four times. That is good practice, and nobody has to write you an exercise.
+
+For more practice with stories, try [telling people about your weekend](tag:08-10).
+
+quiz: Complete the sentence: {Dann ___ James über den Tiger.}
+- [ ] {schenkt}
+- [x] {stolpert}
+- [ ] {serviert}
+! {Stolpern über} means to trip over something. {Einschenken} is to pour a drink, and {servieren} is to serve food.
+=== de
+titel: Dinner for One: Erzähl den Sketch auf Deutsch
+seo: Dinner for One: mit dem Sketch Deutsch üben
+meta: Der Sketch ist auf Englisch, aber du kannst damit Deutsch üben: die Geschichte, die vier Gänge und fünf einfache Sätze zum Nacherzählen.
+alt: Drei Schauspieler in historischen Kostümen sprechen hinter der Bühne mit einer Frau mit Headset
+---
+Eine alte Dame, ein Butler, ein langer Tisch und vier leere Stühle: Mehr braucht „Dinner for One“ nicht. Viele Menschen in Deutschland sehen diesen kurzen Sketch jedes Jahr am 31. Dezember.
+
+## Englisch im deutschen Fernsehen
+Der Sender NDR hat den Sketch 1963 in Hamburg aufgenommen. Freddie Frinton spielt den Butler James, und May Warden spielt Miss Sophie. Am Anfang erklärt ein Mann die Geschichte auf Deutsch. Danach sprechen die Schauspieler Englisch. Der Sketch dauert ungefähr 18 Minuten und gehört für viele zu [Silvester](tag:12-31).
+
+## Was passiert?
+Miss Sophie wird 90 Jahre alt. Sie hat vier Freunde eingeladen, aber die Freunde sind schon lange tot. Deshalb spielt James auch die Gäste. Er trinkt für alle vier und kann bald nicht mehr gut laufen. Auf dem Boden liegt ein Tigerfell. James stolpert immer wieder über den Kopf.
+
+## Die vier Gänge
+
+| Gang | Essen | Getränk |
+| der erste Gang | die Suppe | der Sherry |
+| der zweite Gang | der Schellfisch | der Weißwein |
+| der dritte Gang | das Hähnchen | der Champagner |
+| der vierte Gang | das Obst | der Portwein |
+
+So kannst du es sagen: Zur Suppe gibt es Sherry. Zum Fisch gibt es Weißwein.
+
+## Erzähl die Geschichte
+Sieh dir eine Szene an, mach eine Pause und sprich:
+
+1. Miss Sophie hat Geburtstag.
+2. James serviert die Suppe.
+3. Er schenkt den Gästen Sherry ein.
+4. Er trinkt alle Gläser aus.
+5. Dann stolpert er über den Tiger.
+
+Benutze auch „zuerst“, „dann“, „danach“ und „am Ende“. Das Verb steht auf Position 2: Zuerst serviert James die Suppe.
+
+> Nimm deine Geschichte mit dem Handy auf. Hör sie an und erzähl sie dann noch einmal.
+
+Mehr Hilfe beim Erzählen findest du im Text über das [Wochenende](tag:08-10).
+
+quiz: Ergänze: Dann ___ James über den Tiger.
+- [ ] schenkt
+- [x] stolpert
+- [ ] serviert
+! „Stolpern über“ passt hier. Ein Getränk schenkt man ein, und das Essen serviert man.
+=== ar
+titel: Dinner for One: مشهد إنجليزي تتدرب به على الألمانية
+seo: Dinner for One: تعلّم الألمانية مع مشهد رأس السنة
+meta: لماذا يشاهد كثيرون في ألمانيا مشهدًا بالإنجليزية ليلة رأس السنة؟ تعرّف على القصة وأطباقها الأربعة، ثم أعد سردها بخمس جمل ألمانية سهلة.
+alt: ثلاثة ممثلين بأزياء تاريخية يتحدثون خلف الكواليس في مسرح مع امرأة تضع سماعة رأس
+---
+سيدة مسنة وخادم وطاولة طويلة وأربعة كراسٍ فارغة، وهذا كل ما يحتاج إليه {Dinner for One}. يشاهد كثيرون في ألمانيا هذا المشهد الكوميدي القصير في 31 ديسمبر من كل عام، مع أن الممثلين يتكلمان الإنجليزية لا الألمانية.
+
+## مشهد إنجليزي على شاشة ألمانية
+سجّلت قناة NDR المشهد في هامبورغ عام 1963 بالأبيض والأسود. يؤدي الكوميدي البريطاني Freddie Frinton دور الخادم James، وتؤدي May Warden دور Miss Sophie. يشرح مقدّم القصة بالألمانية أولًا، ثم يستمر التمثيل بالإنجليزية نحو 18 دقيقة. وقد بقي المشهد شبه مجهول في بريطانيا عقودًا، أما في ألمانيا فصار جزءًا من [ليلة رأس السنة](tag:12-31).
+
+## ماذا يحدث؟
+تحتفل Miss Sophie بعيد ميلادها التسعين، وقد دعت أربعة أصدقاء رحلوا عن الدنيا منذ زمن طويل. لذلك يقدّم James الطعام ويمثّل أدوار الضيوف ويشرب نيابة عنهم جميعًا. ومع كل طبق تضطرب خطواته أكثر، ويتعثر برأس جلد نمر مفروش على الأرض.
+
+## الأطباق الأربعة
+كلمة {der Gang} تعني هنا مرحلة من مراحل الوجبة:
+
+| المرحلة | الطعام | الشراب |
+| {der erste Gang} | {die Suppe} الحساء | {der Sherry} |
+| {der zweite Gang} | {der Schellfisch} السمك | {der Weißwein} |
+| {der dritte Gang} | {das Hähnchen} الدجاج | {der Champagner} |
+| {der vierte Gang} | {das Obst} الفاكهة | {der Portwein} |
+
+ولربط الطعام بالشراب نستعمل {zu}: {Zum Fisch gibt es Weißwein.} مع السمك يُقدَّم النبيذ الأبيض.
+
+## احكِ القصة بالألمانية
+شاهد مقطعًا قصيرًا ثم أوقفه وصف ما رأيت. يكفيك زمن المضارع:
+
+1. {Miss Sophie hat Geburtstag.} اليوم عيد ميلاد Miss Sophie.
+2. {James serviert die Suppe.} يقدّم James الحساء.
+3. {Er schenkt den Gästen Sherry ein.} يصبّ الشراب للضيوف.
+4. {Er trinkt alle Gläser aus.} يشرب الكؤوس كلها.
+5. {Dann stolpert er über den Tiger.} ثم يتعثر بالنمر.
+
+اربط الجمل بكلمات مثل {zuerst} (أولًا) و{danach} (بعد ذلك) و{am Ende} (في النهاية). وانتبه إلى أن الفعل يبقى في الموقع الثاني، فيأتي الفاعل بعده: {Zuerst serviert James die Suppe.}
+
+> تتكرر الأحداث نفسها أربع مرات، فتتكرر معها الأفعال نفسها. سجّل صوتك، واستمع إليه، ثم احكِ القصة مرة أخرى من دون ورقة.
+
+ولمزيد من التدرب على السرد اقرأ [كيف تحكي عن عطلة نهاية الأسبوع](tag:08-10).
+
+quiz: أكمل الجملة: {Dann ___ James über den Tiger.}
+- [ ] {schenkt}
+- [x] {stolpert}
+- [ ] {serviert}
+! {stolpern über} تعني يتعثر بشيء. أما {einschenken} فللشراب، و{servieren} لتقديم الطعام.

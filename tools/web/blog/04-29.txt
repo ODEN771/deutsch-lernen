@@ -1,0 +1,149 @@
+tag: 04-29
+stufe: B1
+slug_de: krankenversicherung-in-deutschland-einfach-erklaert
+links: b1, work, reading
+siehe: 01-13, 02-24, 05-21
+vokabeln:
+- die Krankenversicherung, -en | health insurance | تأمين صحي
+- die Krankenkasse, -n | public health insurance fund | صندوق التأمين الصحي
+- der Beitrag, ¨-e | contribution | قسط، اشتراك
+- gesetzlich versichert | publicly insured | مؤمَّن في النظام القانوني (الحكومي)
+- privat versichert | privately insured | مؤمَّن تأمينًا خاصًا
+- die Familienversicherung (Sg.) | free cover for family members | تأمين أفراد الأسرة
+- der Arbeitgeber, - | employer | صاحب العمل
+- das Einkommen, - | income | دخل
+=== en
+titel: Health insurance in Germany explained
+seo: Health insurance in Germany: public, private and costs
+meta: Public or private, 14.6 percent plus extra, family cover: how German health insurance works, with the figures for 2026 and 2027 and the words you need.
+alt: A doctor, a nurse and two relatives at a patient's bed in hospital
+---
+Everyone who lives in Germany must have health insurance. New employees often notice it when the personnel office asks: {Bei welcher Krankenkasse sind Sie?} If you have no answer yet, this overview helps. It explains language and basics and is not insurance advice.
+
+## Two systems
+**{Gesetzlich versichert}** means public insurance. Most people belong to this system. It is run by many different funds, {die Krankenkassen}. You pay according to your income, not your age or health, and doctors usually settle the bill directly with the fund.
+
+**{Privat versichert}** means a contract with a private company. The price depends on age, health and the services you choose. Patients usually receive the bill themselves and then claim the money back. Employees can only choose this if they earn above a legal limit. Other rules apply to the self-employed and civil servants. Going back to public insurance later can be difficult, so get independent advice first.
+
+## What it costs
+Public funds charge the same general rate plus an additional contribution, {der Zusatzbeitrag}, which each fund sets itself. Figures as of December 2026:
+
+| Figure | 2026 | 2027 |
+| general rate | 14.6 % | 14.6 % |
+| additional contribution (official average) | 2.9 % | 2.9 % |
+| income counted up to, per month | €5,812.50 | €6,375 |
+| yearly limit for private insurance (employees) | €77,400 | €84,150 |
+
+Employer and employee each pay half. An example: with a gross salary of 3,000 euros and a fund that charges exactly 2.9 percent, the total is 525 euros and your half is 262.50 euros. Long-term care insurance, {die Pflegeversicherung}, comes on top.
+
+## Family members
+Children can be covered free of charge through a parent, up to 18, or up to 25 during school or training. A spouse with little or no income can be covered free too, but a law passed in 2026 limits this from 2028. Free cover then mainly remains for certain groups, such as parents of children under 12. Ask your fund what applies to you.
+
+## Choosing a fund
+By law, around 95 percent of the services are the same everywhere. Compare the additional contribution, the opening hours and the languages of the advice service, and the extras.
+
+- {Ich möchte bei Ihnen Mitglied werden.} I'd like to become a member.
+- {Wie hoch ist Ihr Zusatzbeitrag?} How high is your additional contribution?
+- {Kann ich meine Kinder mitversichern?} Can I include my children?
+
+You can normally change funds after twelve months. When you start a new job, you may choose a new one within 14 days.
+
+> Your fund sends you {die Gesundheitskarte}, a card with your photo. Take it to every [doctor's appointment](tag:01-13).
+
+What a prescription costs is explained in [at the pharmacy](tag:02-24), and where the contribution appears each month in [reading a payslip](tag:05-21).
+
+quiz: A letter says: {Der Zusatzbeitrag steigt ab Januar.} What does that mean?
+- [ ] The fund pays for more services.
+- [x] The insurance becomes more expensive.
+- [ ] You have to change your doctor.
+! {Steigen} means to go up, and {der Zusatzbeitrag} is the part of the contribution that each fund sets itself.
+=== de
+titel: Krankenversicherung in Deutschland: das Wichtigste
+seo: Krankenversicherung in Deutschland einfach erklärt
+meta: Gesetzlich oder privat? Lies, wie die Beiträge 2026 und 2027 funktionieren, wer in der Familie mitversichert ist und wie du eine Kasse wählst.
+alt: Ein Arzt, eine Pflegerin und zwei Angehörige am Bett einer Patientin
+---
+„Bei welcher Krankenkasse sind Sie?“ Diese Frage hörst du oft, wenn du eine neue Arbeit beginnst. Wer in Deutschland lebt, muss krankenversichert sein. Dieser Text erklärt die wichtigsten Wörter. Er ist keine Beratung.
+
+## Gesetzlich oder privat?
+Die meisten Menschen sind gesetzlich versichert. Der Beitrag hängt vom Einkommen ab, nicht vom Alter oder von der Gesundheit. Der Arzt rechnet in der Regel direkt mit der Krankenkasse ab.
+
+Bei einer privaten Versicherung spielen Alter, Gesundheit und Leistungen eine Rolle. Die Rechnung bekommt meistens der Patient. Angestellte können sich nur privat versichern, wenn ihr Einkommen über einer bestimmten Grenze liegt. Der Weg zurück in die gesetzliche Versicherung ist oft schwierig.
+
+## Was kostet das?
+Alle Krankenkassen haben den gleichen allgemeinen Beitragssatz. Dazu kommt der Zusatzbeitrag. Ihn legt jede Kasse selbst fest (Stand Dezember 2026).
+
+| Wert | 2026 | 2027 |
+| allgemeiner Beitragssatz | 14,6 % | 14,6 % |
+| Zusatzbeitrag (offizieller Durchschnitt) | 2,9 % | 2,9 % |
+| Beiträge höchstens auf ein Einkommen von (Monat) | 5.812,50 € | 6.375 € |
+| Einkommensgrenze für die private Versicherung (Jahr) | 77.400 € | 84.150 € |
+
+Du bezahlst die eine Hälfte, dein Arbeitgeber die andere. Ein Beispiel: Du verdienst 3.000 Euro brutto, und deine Kasse verlangt genau 2,9 Prozent Zusatzbeitrag. Dann beträgt der ganze Beitrag 525 Euro. Dein Teil sind 262,50 Euro. Die Pflegeversicherung kommt noch dazu.
+
+## Die Familie
+Kinder sind oft kostenlos über die Eltern versichert: bis 18, in Schule oder Ausbildung bis 25. Auch für Ehepartner mit wenig oder keinem Einkommen ist das möglich. Ab 2028 gelten dafür aber strengere Regeln (Gesetz von 2026). Frag am besten deine Krankenkasse.
+
+## Eine Krankenkasse wählen
+Rund 95 Prozent der Leistungen sind überall gleich. Vergleiche deshalb den Zusatzbeitrag, den Service und die Extras.
+
+- Ich möchte bei Ihnen Mitglied werden.
+- Wie hoch ist Ihr Zusatzbeitrag?
+- Kann ich meine Kinder mitversichern?
+
+Nach zwölf Monaten kannst du normalerweise wechseln. Bei einer neuen Arbeit hast du 14 Tage Zeit, um eine andere Kasse zu wählen.
+
+> Bring deine Gesundheitskarte zu jedem [Arzttermin](tag:01-13) mit.
+
+Wie viel du für ein Medikament bezahlst, liest du im Artikel über die [Apotheke](tag:02-24). Deinen Beitrag findest du jeden Monat auf der [Gehaltsabrechnung](tag:05-21).
+
+quiz: In einem Brief steht: „Der Zusatzbeitrag steigt ab Januar.“ Was bedeutet das?
+- [ ] Die Kasse bezahlt mehr Leistungen.
+- [x] Die Versicherung wird teurer.
+- [ ] Du musst einen neuen Arzt suchen.
+! „Steigen“ heißt: höher werden. Der Zusatzbeitrag ist der Teil des Beitrags, den jede Kasse selbst festlegt.
+=== ar
+titel: التأمين الصحي في ألمانيا: شرح مبسط
+seo: التأمين الصحي في ألمانيا: الأنواع والتكلفة والأسرة
+meta: الفرق بين التأمين القانوني والخاص في ألمانيا، ونسب الاشتراك في 2026 و2027، وتأمين الزوج والأطفال، وكيف تختار صندوقًا، مع الكلمات المهمة.
+alt: طبيب وممرضة واثنان من الأقارب بجانب سرير مريضة في المستشفى
+---
+{Bei welcher Krankenkasse sind Sie?} لدى أي صندوق صحي أنت مؤمَّن؟ هذا من أوائل الأسئلة التي يطرحها صاحب العمل، لأن التأمين الصحي إلزامي لكل من يعيش في ألمانيا. يشرح هذا المقال الأساسيات والمفردات، وهو ليس استشارة تأمينية.
+
+## نظامان مختلفان
+**{gesetzlich versichert}** هو النظام القانوني العام، وإليه ينتمي معظم الناس. تديره صناديق كثيرة اسمها {Krankenkassen}. يعتمد الاشتراك على دخلك لا على عمرك أو صحتك، ويحاسب الطبيب الصندوق مباشرة في العادة.
+
+**{privat versichert}** هو عقد مع شركة خاصة، ويتوقف سعره على العمر والحالة الصحية والخدمات المختارة. وغالبًا تصل الفاتورة إلى المريض ثم يستردّ المبلغ. ولا يستطيع الموظف اختياره إلا إذا تجاوز دخله حدًا قانونيًا. وقد تكون العودة منه إلى النظام العام صعبة، فاطلب مشورة مستقلة قبل القرار.
+
+## كم تدفع؟
+النسبة العامة واحدة لدى كل الصناديق، ويضاف إليها اشتراك إضافي {der Zusatzbeitrag} يحدده كل صندوق بنفسه. الأرقام التالية حتى ديسمبر 2026:
+
+| البند | 2026 | 2027 |
+| النسبة العامة | 14,6 % | 14,6 % |
+| الاشتراك الإضافي (المتوسط الرسمي) | 2,9 % | 2,9 % |
+| أعلى دخل شهري يُحسب منه الاشتراك | 5.812,50 يورو | 6.375 يورو |
+| حد الدخل السنوي للتأمين الخاص | 77.400 يورو | 84.150 يورو |
+
+يدفع صاحب العمل النصف وتدفع أنت النصف. فإذا كان راتبك الإجمالي 3000 يورو وكان الاشتراك الإضافي في صندوقك 2,9 في المئة بالضبط، بلغ المجموع 525 يورو، وحصتك منه 262,50 يورو. ويضاف إلى ذلك تأمين الرعاية {die Pflegeversicherung}.
+
+## تأمين الأسرة
+يمكن تأمين الأطفال مجانًا عن طريق أحد الوالدين حتى سن 18، وحتى 25 أثناء المدرسة أو التدريب المهني أو الدراسة. ويمكن أيضًا تأمين الزوج أو الزوجة مجانًا إذا كان الدخل قليلًا أو معدومًا. لكن قانونًا أُقر عام 2026 يضيّق ذلك ابتداءً من 2028، فيبقى مجانيًا لفئات محددة أساسًا، مثل من لديهم أطفال دون الثانية عشرة. اسأل صندوقك عن وضعك.
+
+## كيف تختار الصندوق؟
+نحو 95 في المئة من الخدمات متطابقة بحكم القانون. قارن إذن بين الاشتراك الإضافي ولغات خدمة المشورة والمزايا الإضافية.
+
+- {Ich möchte bei Ihnen Mitglied werden.} أود أن أصبح عضوًا لديكم.
+- {Wie hoch ist Ihr Zusatzbeitrag?} كم اشتراككم الإضافي؟
+- {Kann ich meine Kinder mitversichern?} هل يمكنني تأمين أطفالي معي؟
+
+يمكنك تغيير الصندوق عادة بعد اثني عشر شهرًا. وعند بدء عمل جديد أمامك 14 يومًا لاختيار صندوق آخر.
+
+> يرسل إليك الصندوق بطاقة عليها صورتك اسمها {die Gesundheitskarte}. أحضرها معك إلى كل [موعد طبي](tag:01-13).
+
+أما ثمن الدواء بالوصفة فاقرأ عنه في مقال [الصيدلية](tag:02-24).
+
+quiz: وصلتك رسالة فيها: {Der Zusatzbeitrag steigt ab Januar.} ماذا تعني؟
+- [ ] سيغطي الصندوق خدمات أكثر.
+- [x] سيصبح التأمين أغلى.
+- [ ] عليك أن تغيّر طبيبك.
+! {steigen} تعني «يرتفع»، و{der Zusatzbeitrag} هو الجزء الذي يحدده كل صندوق بنفسه من الاشتراك.

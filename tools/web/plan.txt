@@ -1,0 +1,366 @@
+01-01|kultur|german-new-year-traditions|How Germans celebrate New Year: Neujahr traditions and wishes
+01-02|woerter|german-words-for-small-talk|Five German phrases that keep small talk going
+01-03|tipps|learn-german-vocabulary-faster|How to memorise German vocabulary faster
+01-04|wissen|sixteen-german-states|The 16 German states explained in five minutes
+01-05|grammatik|der-die-das-explained|Der, die, das explained simply
+01-06|kultur|three-kings-day-germany|Dreikönigstag: who are the Sternsinger?
+01-07|alltag|introduce-yourself-in-german|How to introduce yourself in German
+01-08|woerter|german-numbers-and-prices|German numbers and prices without panic
+01-09|tipps|five-beginner-mistakes-in-german|Five common mistakes German beginners make
+01-10|wissen|german-public-transport-tickets|German public transport: tickets, zones and the Deutschlandticket
+01-11|grammatik|german-word-order-verb-second|German word order: the verb is always second
+01-12|kultur|why-punctuality-matters-in-germany|Why punctuality matters in Germany
+01-13|alltag|make-a-doctors-appointment-in-german|How to make a doctor's appointment in German
+01-14|woerter|german-words-for-winter-weather|German words for winter weather
+01-15|tipps|daily-german-routine-15-minutes|A 15-minute daily German routine that works
+01-16|wissen|how-the-german-school-system-works|How the German school system works
+01-17|grammatik|german-present-tense-endings|German present tense: endings and vowel changes
+01-18|kultur|what-does-feierabend-mean|What does Feierabend mean?
+01-19|alltag|order-food-in-a-german-restaurant|How to order food in a German restaurant
+01-20|woerter|german-supermarket-vocabulary|German supermarket vocabulary: 20 words you need
+01-21|tipps|improve-german-listening-skills|How to improve your German listening skills
+01-22|wissen|what-is-ausbildung-in-germany|What is an Ausbildung in Germany?
+01-23|grammatik|akkusativ-or-dativ|Akkusativ or Dativ? The difference made clear
+01-24|kultur|pfand-bottle-deposit-germany|Pfand: why Germans return their bottles
+01-25|alltag|ask-for-directions-in-german|How to ask for directions in German
+01-26|woerter|german-family-words|German family words from Oma to Patchworkfamilie
+01-27|wissen|holocaust-remembrance-day-germany|27 January: how Germany remembers
+01-28|tipps|remember-german-articles|Six ways to remember der, die and das
+01-29|grammatik|german-separable-verbs|German separable verbs made easy
+01-30|kultur|kaffee-und-kuchen|Kaffee und Kuchen: the German afternoon ritual
+01-31|alltag|shopping-for-clothes-in-german|How to shop for clothes in German
+02-01|wissen|renting-a-flat-in-germany|Renting in Germany: Kaltmiete, Warmmiete and Kaution
+02-02|woerter|german-words-for-the-home|German words for rooms and furniture
+02-03|grammatik|german-modal-verbs|German modal verbs: können, müssen, wollen and friends
+02-04|tipps|improve-german-pronunciation|How to improve your German pronunciation
+02-05|kultur|german-bread-culture|Why Germany is so proud of its bread
+02-06|alltag|at-the-bakery-in-german|At the bakery: ordering rolls like a local
+02-07|wissen|famous-german-inventions|Eight German inventions you use every day
+02-08|woerter|german-body-parts|German words for the body and pain
+02-09|grammatik|nicht-or-kein|Nicht or kein? German negation explained
+02-10|tipps|understand-native-german-speakers|How to understand native German speakers
+02-11|kultur|karneval-fasching-fastnacht|Karneval, Fasching, Fastnacht: what is the difference?
+02-12|alltag|register-your-address-in-germany|Anmeldung: how to register your address
+02-13|wissen|cologne-cathedral-facts|Cologne Cathedral: 632 years of building
+02-14|woerter|german-words-of-love|German words of love for Valentine's Day
+02-15|grammatik|german-plural-forms|The German plural: five patterns that help
+02-16|tipps|language-tandem-partner|How to find and use a tandem partner
+02-17|kultur|why-germans-separate-rubbish|Why Germans separate their rubbish
+02-18|alltag|german-phone-calls|How to make a phone call in German
+02-19|wissen|studying-in-germany-basics|Studying in Germany: the basics
+02-20|woerter|german-false-friends|Ten German false friends for English speakers
+02-21|grammatik|german-perfekt-haben-or-sein|Perfekt with haben or sein?
+02-22|tipps|learn-german-with-music|How to learn German with songs
+02-23|kultur|du-or-sie|Du or Sie? How Germans choose
+02-24|alltag|at-the-pharmacy-in-german|At the German pharmacy: what to say
+02-25|wissen|why-germany-has-so-many-dialects|Why Germany has so many dialects
+02-26|woerter|german-compound-words|How German builds such long words
+02-27|grammatik|german-imperative|The German imperative: giving instructions politely
+02-28|tipps|keep-a-german-diary|Keep a tiny German diary
+02-29|kultur|leap-day-schaltjahr-germany|29 February: Schaltjahr and leap-day birthdays
+03-01|wissen|spring-in-germany|When does spring begin in Germany?
+03-02|woerter|german-words-for-feelings|German words for feelings beyond gut
+03-03|grammatik|german-question-words|German question words: wer, wie, was and more
+03-04|tipps|think-in-german|How to start thinking in German
+03-05|kultur|german-breakfast|What is a typical German breakfast?
+03-06|alltag|introduce-your-family-in-german|How to talk about your family in German
+03-07|wissen|german-rivers|Rhine, Elbe, Danube: German rivers to know
+03-08|kultur|womens-day-germany|International Women's Day in Germany
+03-09|woerter|german-office-vocabulary|German office vocabulary
+03-10|grammatik|german-two-way-prepositions|Two-way prepositions: in, an, auf and Wo or Wohin?
+03-11|tipps|plan-your-goethe-a1-exam|How to prepare for the Goethe A1 exam
+03-12|alltag|open-a-bank-account-in-germany|Opening a bank account in German
+03-13|wissen|german-federal-system|How Germany is governed: Bund, Länder, Gemeinden
+03-14|wissen|albert-einstein-ulm|Albert Einstein: born in Ulm on Pi Day
+03-15|kultur|german-hausordnung-quiet-hours|Hausordnung and quiet hours
+03-16|woerter|german-kitchen-vocabulary|German kitchen and cooking words
+03-17|grammatik|german-adjective-endings-introduction|German adjective endings: a calm introduction
+03-18|tipps|use-german-subtitles|German subtitles: when they help and when they hurt
+03-19|alltag|say-sorry-in-german|Entschuldigung! Ways to say sorry in German
+03-20|kultur|german-schrebergarten|What is a Schrebergarten?
+03-21|wissen|johann-sebastian-bach|Johann Sebastian Bach and the city of Leipzig
+03-22|woerter|german-time-expressions|Heute, gestern, übermorgen: German time words
+03-23|grammatik|german-dative-verbs|Verbs that take the dative: helfen, danken, gefallen
+03-24|tipps|german-reading-for-beginners|What to read as a German beginner
+03-25|alltag|german-job-application-documents|Applying for a job in Germany: the documents
+03-26|kultur|german-fruehjahrsputz|Frühjahrsputz: spring cleaning and Kehrwoche
+03-27|wissen|time-change-germany|Zeitumstellung: when Germany changes the clocks
+03-28|woerter|german-garden-words|German words for plants and the garden
+03-29|grammatik|german-possessive-articles|Mein, dein, sein, ihr: possessive articles
+03-30|tipps|speak-german-with-confidence|How to speak German with more confidence
+03-31|alltag|return-an-item-in-germany|How to return something in a German shop
+04-01|kultur|april-fools-germany|In den April schicken: April Fools in Germany
+04-02|wissen|german-easter-holidays|Karfreitag to Ostermontag: the Easter public holidays
+04-03|woerter|german-easter-vocabulary|German Easter words
+04-04|kultur|easter-traditions-germany|How Germans celebrate Easter
+04-05|grammatik|german-comparatives|Schneller, höher, besser: comparing in German
+04-06|tipps|spaced-repetition-german|Spaced repetition: why flashcards work
+04-07|alltag|talk-about-health-in-german|How to describe symptoms in German
+04-08|wissen|black-forest-facts|The Black Forest: more than cake
+04-09|woerter|german-weather-words-spring|Aprilwetter: German words for changeable weather
+04-10|grammatik|german-subordinate-clauses-weil|Weil and dass: why the verb goes to the end
+04-11|tipps|write-emails-in-german|How to write a good German email
+04-12|kultur|spargelzeit|Spargelzeit: Germany's asparagus season
+04-13|alltag|at-the-hairdresser-in-german|At the hairdresser in German
+04-14|wissen|german-driving-licence|Getting a driving licence in Germany
+04-15|woerter|german-money-words|German words about money
+04-16|grammatik|german-praeteritum|Präteritum: when Germans really use it
+04-17|tipps|learn-german-on-the-train|How to learn German on your commute
+04-18|kultur|german-table-manners|German table manners: Guten Appetit and Prost
+04-19|alltag|neighbour-small-talk-german|How to talk to your neighbours
+04-20|wissen|hamburg-city-guide|Hamburg: port, bridges and Speicherstadt
+04-21|woerter|german-animal-idioms|German idioms with animals
+04-22|kultur|germans-and-nature|Why Germans love the forest
+04-23|wissen|german-beer-purity-law|23 April: the beer purity law of 1516
+04-24|grammatik|german-reflexive-verbs|German reflexive verbs: sich freuen, sich waschen
+04-25|tipps|goethe-a2-exam-tips|How to prepare for the Goethe A2 exam
+04-26|alltag|buy-train-tickets-in-german|Buying a train ticket in German
+04-27|woerter|german-adjectives-for-people|German adjectives to describe people
+04-28|kultur|german-vereine|Vereine: why Germans join clubs
+04-29|wissen|german-health-insurance|Health insurance in Germany explained
+04-30|kultur|tanz-in-den-mai|Tanz in den Mai and Walpurgis Night
+05-01|kultur|first-of-may-germany|1 May: maypoles and Labour Day
+05-02|woerter|german-work-phrases|German phrases for your first week at work
+05-03|grammatik|german-personal-pronouns|Mich, mir, dich, dir: German pronouns
+05-04|tipps|german-shadowing-technique|Shadowing: copy the rhythm of German
+05-05|alltag|invite-someone-in-german|How to invite someone in German
+05-06|wissen|german-newspapers-and-media|German newspapers, radio and TV
+05-07|woerter|german-bicycle-vocabulary|German bicycle words
+05-08|wissen|eighth-of-may-germany|8 May 1945: what the day means in Germany
+05-09|wissen|germany-in-the-eu|Germany and Europe Day
+05-10|grammatik|german-prepositions-with-dative|Aus, bei, mit, nach: dative prepositions
+05-11|tipps|german-grammar-without-fear|How to learn German grammar more easily
+05-12|kultur|fathers-day-germany|Vatertag and Himmelfahrt: hiking with a handcart
+05-13|alltag|talk-to-teachers-in-german|Talking to your child's teacher in German
+05-14|woerter|german-words-for-food-allergies|Food allergies and diets in German
+05-15|wissen|munich-city-guide|Munich: Isar, museums and beer gardens
+05-16|grammatik|german-prepositions-with-accusative|Durch, für, gegen, ohne, um: accusative prepositions
+05-17|kultur|why-cycling-is-popular-in-germany|Why cycling is popular in Germany
+05-18|tipps|german-exam-day-tips|What to do on the day of your German exam
+05-19|alltag|flat-viewing-in-german|At a flat viewing: questions to ask
+05-20|woerter|german-connectors|Deshalb, trotzdem, außerdem: useful connectors
+05-21|wissen|german-minimum-wage-and-payslip|How to read a German payslip
+05-22|kultur|german-grillen|Grillen: the German barbecue
+05-23|wissen|grundgesetz-day|23 May 1949: the Grundgesetz
+05-24|grammatik|german-konjunktiv-2-polite|Könnten Sie …? Polite German with Konjunktiv II
+05-25|tipps|beat-the-intermediate-plateau|How to get past the B1 plateau
+05-26|alltag|complain-politely-in-german|How to complain politely in German
+05-27|woerter|german-travel-phrases|German phrases for travelling
+05-28|kultur|german-kindergarten|Kindergarten: a German idea
+05-29|wissen|german-forests-and-national-parks|German national parks
+05-30|grammatik|german-weak-nouns|Der Student, den Studenten: the n-declension
+05-31|tipps|use-ai-to-learn-german|How to use AI tools wisely for German
+06-01|kultur|childrens-day-germany|Children's Day in Germany: June or September?
+06-02|alltag|at-the-post-office-in-german|Sending a parcel in German
+06-03|woerter|german-summer-vocabulary|German summer words
+06-04|grammatik|german-relative-clauses|Der Mann, der …: relative clauses
+06-05|wissen|renewable-energy-germany|Energiewende: Germany's energy transition
+06-06|tipps|german-podcasts-how-to|How to learn with German podcasts
+06-07|kultur|german-freibad|Freibad: summer at the outdoor pool
+06-08|alltag|first-day-at-work-german|Your first day at a German job
+06-09|woerter|german-school-vocabulary|German school and classroom words
+06-10|grammatik|german-passive-voice|The German passive: wird gemacht
+06-11|wissen|german-football-culture|German football: more than the Bundesliga
+06-12|tipps|telc-or-goethe|telc or Goethe: which exam suits you?
+06-13|kultur|german-directness|Are Germans really so direct?
+06-14|alltag|report-a-problem-to-your-landlord|Writing to your landlord in German
+06-15|woerter|german-fruit-and-vegetables|Fruit and vegetables in German
+06-16|grammatik|german-ordinal-numbers-dates|Der erste, am ersten: dates in German
+06-17|wissen|17-june-1953|17 June 1953: the uprising in East Germany
+06-18|tipps|set-realistic-german-goals|How long does it take to learn German?
+06-19|kultur|german-abiball-and-graduation|Abitur and Abiball: finishing school in Germany
+06-20|alltag|talk-about-hobbies-in-german|How to talk about hobbies in German
+06-21|woerter|german-words-hard-to-translate|Fernweh, Gemütlichkeit: words that are hard to translate
+06-22|grammatik|german-wenn-or-als|Wenn or als?
+06-23|wissen|baltic-and-north-sea|North Sea or Baltic Sea?
+06-24|kultur|johannistag-and-midsummer|Johannistag: midsummer in Germany
+06-25|tipps|german-writing-practice-b1|How to pass the B1 writing module
+06-26|alltag|buy-a-sim-card-in-german|Buying a SIM card in German
+06-27|woerter|german-filler-words|Doch, mal, halt: small words with a big effect
+06-28|grammatik|german-genitive|The German genitive: still alive?
+06-29|wissen|german-castles|Five German castles and their stories
+06-30|tipps|half-year-german-review|Review your first half-year of German
+07-01|kultur|german-sommerferien|Why German summer holidays start at different times
+07-02|woerter|german-packing-list|A German packing list
+07-03|grammatik|german-um-zu-damit|Um … zu or damit? Saying why
+07-04|alltag|hotel-check-in-german|Checking in at a hotel in German
+07-05|wissen|dresden-and-leipzig|Dresden and Leipzig: two Saxon cities
+07-06|tipps|german-with-children|Learning German together with your children
+07-07|kultur|german-straussenwirtschaft|Wine villages and Straußenwirtschaften
+07-08|woerter|german-beach-and-nature-words|German words for beach, lake and mountains
+07-09|grammatik|german-future|Will the future need werden?
+07-10|alltag|emergency-calls-in-german|Emergency calls in German: 112 and 110
+07-11|wissen|german-autobahn-facts|The Autobahn: rules and myths
+07-12|tipps|train-german-vowels|Ü, ö, ä: training the umlauts
+07-13|kultur|german-ice-cream-history|Spaghettieis and the Italian ice cream parlours
+07-14|woerter|german-directions-words|Links, rechts, geradeaus: words for finding your way
+07-15|grammatik|german-verb-prefixes|Verstehen, bestehen, entstehen: inseparable prefixes
+07-16|alltag|cancel-a-contract-in-german|How to cancel a contract: die Kündigung
+07-17|wissen|german-unesco-sites|Remarkable UNESCO sites in Germany
+07-18|tipps|learn-german-for-work|German for work: what level do you need?
+07-19|kultur|german-schuetzenfest|What is a Schützenfest?
+07-20|woerter|german-slang-everyday|Everyday German slang that is safe to use
+07-21|grammatik|german-zu-infinitive|Infinitive with zu
+07-22|alltag|visit-friends-in-germany|Visiting German friends: what to say and bring
+07-23|wissen|berlin-city-guide|Berlin: districts and history
+07-24|tipps|fix-recurring-german-mistakes|How to fix mistakes that keep coming back
+07-25|kultur|bayreuth-and-german-music-festivals|Bayreuth, Wacken and German festivals
+07-26|woerter|german-media-vocabulary|Words for news, apps and media
+07-27|grammatik|german-indirect-questions|Ob, wann, warum: indirect questions
+07-28|alltag|talk-about-the-weather-in-german|How to talk about the weather in German
+07-29|wissen|german-lakes|Lake Constance and other German lakes
+07-30|kultur|freundschaft-in-germany|Freunde or Bekannte? Friendship in Germany
+07-31|tipps|german-during-the-holidays|Keep your German alive in the holidays
+08-01|wissen|swiss-national-day-german|German in Switzerland: Swiss National Day
+08-02|woerter|german-numbers-idioms|German idioms with numbers
+08-03|grammatik|german-perfekt-participles|How to build the past participle
+08-04|alltag|german-small-repairs|Asking a tradesperson for help in German
+08-05|kultur|german-einschulung|Einschulung and the Schultüte
+08-06|tipps|german-listening-exam-strategies|Listening exam strategies
+08-07|wissen|german-car-history|Carl Benz and the first long drive
+08-08|woerter|german-clothes-vocabulary|German words for clothes and materials
+08-09|grammatik|german-articles-with-countries|Die Türkei, der Iran: countries with articles
+08-10|alltag|talk-about-your-weekend|How to talk about your weekend
+08-11|kultur|german-volksfeste|Volksfeste beyond Oktoberfest
+08-12|tipps|german-vocabulary-by-theme|Learn words in families, not in lists
+08-13|wissen|berlin-wall-13-august|13 August 1961: the Berlin Wall
+08-14|woerter|german-recipe-words|Reading a German recipe
+08-15|kultur|maria-himmelfahrt-bavaria|Mariä Himmelfahrt: a holiday in some regions
+08-16|grammatik|german-obwohl-trotzdem|Obwohl or trotzdem?
+08-17|alltag|call-in-sick-in-german|Calling in sick in German
+08-18|wissen|german-universities|German universities: types and traditions
+08-19|tipps|german-speaking-exam-tips|Speaking exam: how to work with your partner
+08-20|woerter|german-housing-ad-abbreviations|Reading a German flat ad
+08-21|kultur|german-biergarten|How a beer garden works
+08-22|grammatik|german-lassen|The many uses of lassen
+08-23|wissen|brothers-grimm|The Brothers Grimm: fairy tales and a dictionary
+08-24|alltag|at-the-library-in-german|At the public library in German
+08-25|tipps|german-with-fairy-tales|Learn German with fairy tales
+08-26|woerter|german-opposites|Forty German opposites
+08-27|grammatik|german-past-perfect|Plusquamperfekt: the past before the past
+08-28|wissen|johann-wolfgang-von-goethe|Goethe: who was he?
+08-29|kultur|german-hiking-culture|Wandern: why Germans hike
+08-30|alltag|parent-evening-german|At the Elternabend
+08-31|tipps|restart-german-after-a-break|How to restart after a break
+09-01|wissen|first-september-1939|1 September: Germany's Anti-War Day
+09-02|woerter|german-words-with-several-meanings|Bank, Schloss, Birne: words with two meanings
+09-03|grammatik|german-je-desto|Je … desto: the more, the better
+09-04|alltag|job-interview-in-german|A job interview in German
+09-05|kultur|german-weinfest|Wine festivals and Federweißer
+09-06|tipps|goethe-b1-exam-preparation|How to prepare for the Goethe B1 exam
+09-07|wissen|german-mittelstand|The Mittelstand: Germany's hidden champions
+09-08|woerter|german-words-for-learning|German words about learning
+09-09|grammatik|german-adjective-endings-no-article|Adjective endings without an article
+09-10|alltag|give-your-opinion-in-german|How to give your opinion in German
+09-11|kultur|tag-des-offenen-denkmals|Open Monument Day
+09-12|tipps|use-a-dictionary-well|How to use a German dictionary
+09-13|wissen|german-elections|How German elections work
+09-14|woerter|german-computer-words|German computer and internet words
+09-15|grammatik|german-verbs-with-prepositions|Warten auf, denken an: verbs with prepositions
+09-16|alltag|colleagues-in-german|How to talk with German colleagues
+09-17|kultur|oktoberfest-explained|What is Oktoberfest?
+09-18|tipps|improve-german-spelling|How to improve your German spelling
+09-19|wissen|german-regional-food|Regional food from Labskaus to Maultaschen
+09-20|kultur|weltkindertag|Weltkindertag in Thuringia
+09-21|woerter|german-music-words|German words for music
+09-22|grammatik|german-lets-and-suggestions|Lass uns …: making suggestions
+09-23|wissen|autumn-in-germany|Autumn in Germany: colours, fog and storms
+09-24|alltag|at-the-citizens-office|At the Bürgeramt
+09-25|tipps|note-taking-in-german|Taking notes in German
+09-26|kultur|day-of-languages|European Day of Languages and the languages of Germany
+09-27|woerter|german-tourist-vocabulary|German sightseeing words
+09-28|grammatik|german-tekamolo|Te-ka-mo-lo: the order of details
+09-29|wissen|german-pension-and-tax-id|Tax ID and social security number
+09-30|alltag|talk-about-plans-in-german|How to talk about plans
+10-01|kultur|erntedankfest|Erntedankfest: German harvest festival
+10-02|tipps|german-b2-how-to-reach|What changes at B2?
+10-03|wissen|german-unity-day|3 October: Day of German Unity
+10-04|woerter|german-animal-words|Animals in German and the sounds they make
+10-05|grammatik|german-konjunktiv-2-wishes|Wenn ich Zeit hätte: wishes and dreams
+10-06|alltag|buy-a-used-item-in-german|Buying second-hand in German
+10-07|wissen|east-germany-gdr|The GDR in ten facts
+10-08|kultur|german-tatort-sunday|Tatort: the Sunday crime ritual
+10-09|tipps|learn-german-with-films|How to learn with German films
+10-10|woerter|german-health-idioms|German health and body idioms
+10-11|grammatik|german-noun-gender-endings|Noun endings that reveal the gender
+10-12|alltag|at-the-gym-in-german|Joining a gym in German
+10-13|wissen|frankfurt-book-fair|The Frankfurt Book Fair and Gutenberg
+10-14|kultur|sunday-rest-germany|Sonntagsruhe: a typical Sunday in Germany
+10-15|tipps|telc-b1-preparation|How to prepare for telc Deutsch B1
+10-16|woerter|german-science-words|German words from science
+10-17|grammatik|german-statt-trotz-waehrend|Während, wegen, trotz: genitive prepositions
+10-18|alltag|describe-a-picture-in-german|How to describe a picture in German
+10-19|wissen|volga-to-berlin-migration|Germany as a country of immigration
+10-20|kultur|german-laternen-and-drachen|Drachen steigen: autumn with children
+10-21|tipps|german-vocabulary-for-b1|How many words do you need for B1?
+10-22|woerter|german-autumn-words|German autumn words
+10-23|grammatik|german-definite-adjective-endings|Adjective endings after der, die, das
+10-24|alltag|talk-about-your-country|Talking about your home country
+10-25|wissen|frankfurt-and-german-banks|Frankfurt: skyline, airport and apple wine
+10-26|kultur|german-hausschuhe|Slippers, airing rooms and other home habits
+10-27|tipps|learn-german-idioms|How to learn idioms without sounding strange
+10-28|woerter|german-crime-and-story-words|Words for telling a story
+10-29|grammatik|german-sentence-bracket|The sentence bracket: Satzklammer
+10-30|alltag|dentist-in-german|At the dentist in German
+10-31|kultur|reformation-day-and-halloween|31 October: Reformation Day and Halloween
+11-01|kultur|allerheiligen-germany|Allerheiligen: a quiet day
+11-02|tipps|study-german-in-winter|Study better on dark evenings
+11-03|woerter|german-words-for-discussions|Words for a good discussion
+11-04|grammatik|german-reported-speech|Er sagt, er sei …: reported speech
+11-05|alltag|insurance-basics-in-german|Private liability insurance: what to ask
+11-06|wissen|german-regional-holidays|Why public holidays differ by state
+11-07|woerter|german-tea-and-coffee-words|Coffee, tea and cake: ordering words
+11-08|tipps|german-reading-exam-strategies|Reading exam strategies
+11-09|wissen|ninth-of-november|9 November: Germany's day of fate
+11-10|grammatik|german-dass-or-das|Das or dass?
+11-11|kultur|st-martins-day|Sankt Martin: lanterns and geese
+11-12|alltag|talk-about-the-news|How to talk about the news
+11-13|wissen|german-recycling-numbers|Mülltrennung in practice: bins and colours
+11-14|woerter|german-doctor-specialists|Which doctor? German names for specialists
+11-15|tipps|german-c1-academic|From B2 to C1: reading demanding texts
+11-16|kultur|german-stammtisch|What is a Stammtisch?
+11-17|grammatik|german-noun-verb-phrases|Entscheidungen treffen: nouns and their verbs
+11-18|alltag|negotiate-a-date-in-german|Finding a time that suits everyone
+11-19|wissen|german-womens-vote-history|How women won the vote in 1918
+11-20|kultur|german-buerokratie|Papers, stamps and folders: German bureaucracy
+11-21|woerter|german-words-from-french-and-arabic|Zucker, Kaffee, Koffer: loanwords in German
+11-22|tipps|german-pronunciation-r-and-ch|The German r and ch
+11-23|grammatik|german-participles-as-adjectives|Der lachende Mann: participles as adjectives
+11-24|alltag|order-online-in-german|Online orders and delivery notes in German
+11-25|wissen|german-social-market-economy|The social market economy
+11-26|kultur|german-christmas-markets|German Christmas markets
+11-27|woerter|german-christmas-vocabulary|German Christmas words
+11-28|tipps|practise-german-alone|How to practise speaking alone
+11-29|grammatik|german-both-connectors|Sowohl … als auch: two-part connectors
+11-30|kultur|adventskranz|The Adventskranz and its four candles
+12-01|kultur|adventskalender|Adventskalender: a German invention
+12-02|woerter|german-gift-words|German words for giving presents
+12-03|wissen|people-with-disabilities-germany|Barrierefreiheit: accessible Germany
+12-04|kultur|barbaratag|Barbaratag: branches that bloom at Christmas
+12-05|grammatik|german-dative-accusative-order|Ich gebe dir das Buch: two objects
+12-06|kultur|nikolaustag|Nikolaus: boots at the door
+12-07|tipps|german-christmas-songs-learning|Learn German with Christmas songs
+12-08|alltag|christmas-party-at-work|At the company Christmas party
+12-09|wissen|ore-mountains-christmas-crafts|The Ore Mountains and their wooden figures
+12-10|woerter|german-baking-words|Plätzchen baking words
+12-11|grammatik|german-article-words|Dieser, jeder, welcher: article words
+12-12|alltag|write-a-german-christmas-card|How to write a German Christmas card
+12-13|wissen|german-nobel-laureates|Röntgen to Nüsslein-Volhard: German Nobel laureates
+12-14|kultur|lebkuchen-and-stollen|Lebkuchen and Stollen
+12-15|tipps|plan-next-year-german|Plan next year's German in one hour
+12-16|wissen|ludwig-van-beethoven|Ludwig van Beethoven from Bonn
+12-17|woerter|german-party-words|German words for parties and toasts
+12-18|grammatik|german-irregular-verbs|German irregular verbs in patterns
+12-19|alltag|buy-a-gift-in-german|Asking for advice in a shop
+12-20|kultur|german-raclette-and-fondue|Raclette and festive meals
+12-21|wissen|winter-in-germany|The shortest day and winter in Germany
+12-22|tipps|german-film-dinner-for-one|Dinner for One: Germany's New Year sketch
+12-23|woerter|german-wishes-phrases|German wishes for every occasion
+12-24|kultur|heiligabend|Heiligabend: Christmas Eve in Germany
+12-25|kultur|german-christmas-days|The first and second Christmas days
+12-26|woerter|german-family-visit-phrases|Phrases for a family visit
+12-27|alltag|exchange-christmas-gifts-german|Exchanging a Christmas present in German
+12-28|kultur|zwischen-den-jahren|Zwischen den Jahren: the days between the years
+12-29|wissen|german-fireworks-rules|Fireworks in Germany: rules and debate
+12-30|grammatik|german-sentence-review|German sentence structure: a year-end review
+12-31|kultur|silvester-in-germany|Silvester: Guten Rutsch and lead pouring

@@ -1,0 +1,172 @@
+tag: 10-30
+stufe: A2
+slug_de: beim-zahnarzt-auf-deutsch
+links: speaking, a2, vocabulary
+siehe: 01-13, 04-07, 04-29
+vokabeln:
+- der Zahnarzt, ¨-e / die Zahnärztin, -nen | dentist | طبيب أسنان / طبيبة أسنان
+- der Zahn, ¨-e | tooth | سن
+- die Füllung, -en | filling | حشوة
+- die Betäubung, -en | local anaesthetic | تخدير موضعي
+- das Zahnfleisch (nur Singular) | gums | لثة
+- die Zahnreinigung, -en | professional teeth cleaning | تنظيف الأسنان
+- ausspülen, spült aus, hat ausgespült | to rinse | يتمضمض، يشطف
+- wehtun, tut weh, hat wehgetan | to hurt | يؤلم
+=== en
+titel: At the dentist in German: phrases from door to chair
+seo: At the dentist in German: useful phrases and words
+meta: Describe a toothache in German, understand what the dentist asks you to do and find out what you have to pay yourself before the treatment starts.
+alt: A doctor with a stethoscope talks to a patient who is sitting on a treatment couch
+---
+With cotton wool in your mouth, you cannot ask what a word means. So learn the sentences before you sit in the chair. There are not many, because most of the time the dentist speaks and you listen.
+
+## Say where and how it hurts
+{Ich habe Zahnschmerzen} is enough to get an appointment. In the room you need two more details: the place and the kind of pain.
+
+- {Unten rechts, ganz hinten.} Bottom right, at the very back.
+- {Es tut beim Kauen weh.} It hurts when I chew.
+- {Der Zahn ist empfindlich, wenn ich etwas Kaltes trinke.} The tooth is sensitive when I drink something cold.
+- {Mir ist eine Füllung herausgefallen.} I've lost a filling.
+- {Mein Zahnfleisch blutet.} My gums bleed.
+
+If it is only a check-up: {Ich komme zur Kontrolle.} How to phone a practice is covered in [making a doctor's appointment](tag:01-13).
+
+## Understand the short commands
+
+| You hear | You do |
+| {Bitte weit aufmachen.} | open your mouth wide |
+| {Bitte zubeißen.} | bite your teeth together |
+| {Bitte einmal ausspülen.} | rinse your mouth |
+| {Es piekst jetzt kurz.} | expect a small prick |
+
+{Aufmachen} and {zubeißen} are infinitives, but they work as polite instructions here.
+
+## If you are afraid, say so
+Many people are nervous, and the team can only react if they know.
+
+- {Ich habe Angst vor der Behandlung.} I'm afraid of the treatment.
+- {Kann ich eine Betäubung bekommen?} Can I have an anaesthetic?
+- {Ich hebe die Hand, wenn es wehtut.} I'll raise my hand if it hurts.
+
+Also mention allergies, medicines and pregnancy, even if nobody asks. Afterwards you may want to know: {Wann darf ich wieder essen?}
+
+## Ask about the cost first
+As of December 2026, public insurance pays for one check-up every half-year for adults and for removing tartar, {Zahnstein}, once a year. Fillings are covered in a basic form, and other materials cost extra. {Die professionelle Zahnreinigung} is not a standard benefit, but many insurers pay part of it.
+
+For crowns or dentures, the insurer has to approve a plan with the costs first, {der Heil- und Kostenplan}. Have your yearly check-ups recorded in the {Bonusheft}. From January 2027 the insurer's fixed share for dentures falls to 50 percent of the standard treatment, 60 percent after five years of check-ups without a gap and 65 percent after ten. Each step is ten points lower than in 2026.
+
+Your best question is: {Was zahlt die Kasse, und was muss ich selbst bezahlen?}
+
+> For strong pain at night or at the weekend, search for {zahnärztlicher Notdienst} and the name of your town.
+
+This article helps with language and does not replace advice from your dentist or your insurer. The basics of the system are in [health insurance in Germany](tag:04-29).
+
+quiz: The dentist says: {Bitte einmal zubeißen.} What do you do?
+- [ ] I open my mouth wide.
+- [x] I bite my teeth together.
+- [ ] I rinse my mouth with water.
+! {Zubeißen} comes from {beißen}, to bite, and {zu}, closed. Opening is {aufmachen}, rinsing is {ausspülen}.
+=== de
+titel: Beim Zahnarzt: Sätze für die Praxis
+seo: Beim Zahnarzt auf Deutsch: Wörter und Sätze
+meta: Zahnschmerzen beschreiben, Anweisungen verstehen und nach den Kosten fragen: einfache Sätze für deinen Termin beim Zahnarzt.
+alt: Ein Arzt mit Stethoskop spricht mit einer Patientin, die auf einer Liege sitzt
+---
+Mit offenem Mund kann man schlecht fragen. Lern die wichtigsten Sätze deshalb schon vor dem Termin. Es sind nicht viele.
+
+## Wo tut es weh?
+Am Telefon reicht: „Ich habe Zahnschmerzen.“ In der Praxis erklärst du es genauer:
+
+- Unten rechts, ganz hinten.
+- Es tut beim Kauen weh.
+- Der Zahn tut weh, wenn ich etwas Kaltes trinke.
+- Mir ist eine Füllung herausgefallen.
+- Mein Zahnfleisch blutet.
+
+Du hast keine Schmerzen? Dann sag: „Ich komme zur Kontrolle.“ Sätze für das Telefon findest du im Artikel über den [Arzttermin](tag:01-13).
+
+## Das sagt die Zahnärztin
+
+| Sie sagt | Du machst das |
+| Bitte weit aufmachen. | Du öffnest den Mund. |
+| Bitte zubeißen. | Du machst die Zähne fest zusammen. |
+| Bitte einmal ausspülen. | Du nimmst Wasser in den Mund und spuckst es aus. |
+| Es piekst jetzt kurz. | Du bekommst eine Spritze. |
+
+## Hast du Angst?
+Viele Menschen haben Angst vor dem Zahnarzt. Sag es am Anfang:
+
+- Ich habe Angst vor der Behandlung.
+- Kann ich eine Betäubung bekommen?
+- Ich hebe die Hand, wenn es wehtut.
+
+Sag auch: Welche Medikamente nimmst du? Hast du Allergien? Bist du schwanger?
+
+## Was kostet das?
+Die gesetzliche Krankenkasse bezahlt für Erwachsene eine Kontrolle pro Halbjahr (Stand Dezember 2026). Die professionelle Zahnreinigung musst du oft selbst bezahlen. Viele Kassen geben aber etwas Geld dazu. Frag vorher:
+
+- Was zahlt die Kasse, und was muss ich selbst bezahlen?
+
+Lass deine Kontrollen jedes Jahr in das Bonusheft eintragen. Brauchst du später Zahnersatz, zahlt die Kasse dann mehr: ab Januar 2027 normalerweise 50 Prozent der Standardbehandlung, nach fünf Jahren mit allen Kontrollen 60 und nach zehn Jahren 65 Prozent.
+
+> Du hast nachts oder am Wochenende starke Schmerzen? Such im Internet nach „zahnärztlicher Notdienst“ und deiner Stadt.
+
+Dieser Text hilft dir bei der Sprache. Fragen zu deinen Zähnen beantwortet die Praxis.
+
+quiz: Die Zahnärztin sagt: „Bitte einmal zubeißen.“ Was machst du?
+- [ ] Ich mache den Mund weit auf.
+- [x] Ich mache die Zähne fest zusammen.
+- [ ] Ich spüle den Mund mit Wasser aus.
+! „Zu“ heißt hier geschlossen. Das Gegenteil ist: den Mund aufmachen.
+=== ar
+titel: عند طبيب الأسنان بالألمانية: جمل من الباب إلى الكرسي
+seo: عند طبيب الأسنان بالألمانية: جمل ومفردات
+meta: كيف تصف ألم الأسنان بالألمانية، وتفهم تعليمات الطبيب مثل zubeißen وausspülen، وتسأل عمّا يدفعه التأمين وما تدفعه أنت قبل بدء العلاج؟
+alt: طبيب يحمل سماعة يتحدث مع مريضة تجلس على سرير الفحص
+---
+حين يكون فمك مفتوحًا لن تستطيع أن تسأل عن معنى كلمة. لذلك جهّز جمل طبيب الأسنان قبل الموعد. وهي قليلة، لأن الطبيب هو من يتكلم معظم الوقت.
+
+## أين الألم وكيف هو؟
+لحجز موعد تكفي {Ich habe Zahnschmerzen}، أي عندي ألم في الأسنان. وفي العيادة حدد المكان ونوع الألم:
+
+- {Unten rechts, ganz hinten.} في الأسفل يمينًا، في آخر الفك.
+- {Es tut beim Kauen weh.} يؤلمني عند المضغ.
+- {Der Zahn ist empfindlich, wenn ich etwas Kaltes trinke.} السن حساسة حين أشرب شيئًا باردًا.
+- {Mir ist eine Füllung herausgefallen.} سقطت حشوة من سني.
+- {Mein Zahnfleisch blutet.} لثتي تنزف.
+
+وإن كان الموعد للفحص الدوري فقل: {Ich komme zur Kontrolle.} أما المكالمة الهاتفية مع العيادة ففي مقال [حجز موعد عند الطبيب](tag:01-13).
+
+## تعليمات قصيرة ستسمعها
+
+| ما تسمعه | ما تفعله |
+| {Bitte weit aufmachen.} | تفتح فمك واسعًا |
+| {Bitte zubeißen.} | تطبق أسنانك بعضها على بعض |
+| {Bitte einmal ausspülen.} | تتمضمض بالماء |
+| {Es piekst jetzt kurz.} | ستشعر بوخزة قصيرة |
+
+## إن كنت خائفًا فقل ذلك
+الخوف من طبيب الأسنان شائع ولا حرج فيه، والفريق يراعيك إذا عرف به.
+
+- {Ich habe Angst vor der Behandlung.} أنا خائف من العلاج.
+- {Kann ich eine Betäubung bekommen?} هل يمكنني الحصول على تخدير؟
+- {Ich hebe die Hand, wenn es wehtut.} سأرفع يدي إذا آلمني.
+
+واذكر الحساسية والأدوية والحمل حتى إن لم يسألك أحد. وبعد العلاج اسأل: {Wann darf ich wieder essen?} متى يمكنني أن آكل؟
+
+## اسأل عن التكلفة أولًا
+ما يلي عن التأمين الصحي القانوني حتى ديسمبر 2026. يدفع التأمين للبالغين فحصًا واحدًا كل نصف سنة، وإزالة الجير {der Zahnstein} مرة في السنة، والحشوات بمواد أساسية. أما التنظيف الاحترافي {die professionelle Zahnreinigung} فليس من الخدمات الأساسية، لكن صناديق كثيرة تساهم في ثمنه.
+
+وفي التيجان والتركيبات يجب أن يوافق الصندوق أولًا على خطة العلاج والتكلفة {der Heil- und Kostenplan}. احرص على تسجيل فحصك السنوي في دفتر اسمه {das Bonusheft}. فابتداءً من يناير 2027 تنخفض مساهمة الصندوق في التركيبات إلى خمسين في المئة من تكلفة العلاج المعياري، وترتفع إلى 60 في المئة بعد خمس سنوات من الفحوص المنتظمة، وإلى 65 في المئة بعد عشر.
+
+السؤال الأهم: {Was zahlt die Kasse, und was muss ich selbst bezahlen?} ماذا يدفع الصندوق وماذا أدفع أنا؟
+
+> عند ألم شديد ليلًا أو في عطلة نهاية الأسبوع، ابحث عن {zahnärztlicher Notdienst} مع اسم مدينتك.
+
+هذا المقال للمساعدة اللغوية ولا يغني عن رأي الطبيب أو الصندوق. وأساسيات النظام في مقال [التأمين الصحي](tag:04-29).
+
+quiz: يقول الطبيب: {Bitte einmal zubeißen.} ماذا تفعل؟
+- [ ] أفتح فمي واسعًا.
+- [x] أطبق أسناني بعضها على بعض.
+- [ ] أتمضمض بالماء.
+! {beißen} تعني «يعضّ» و{zu} تعني هنا «مغلق». أما الفتح فهو {aufmachen} والمضمضة {ausspülen}.

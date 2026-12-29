@@ -1,0 +1,142 @@
+tag: 11-17
+stufe: B2
+slug_de: nomen-verb-verbindungen-entscheidung-treffen
+links: grammar, b2, writing
+siehe: 05-25, 09-15, 11-15
+vokabeln:
+- eine Entscheidung treffen, trifft, hat getroffen | to make a decision | يتخذ قرارًا
+- zur Verfügung stehen, steht, hat gestanden | to be available | يكون متاحًا
+- in Frage kommen, kommt, ist gekommen | to be an option | يكون واردًا، ممكنًا
+- Rücksicht nehmen auf + Akkusativ, nimmt, hat genommen | to show consideration for | يراعي
+- einen Antrag stellen, stellt, hat gestellt | to make an application | يقدّم طلبًا
+- einen Vortrag halten, hält, hat gehalten | to give a talk | يلقي محاضرة
+- Abschied nehmen, nimmt, hat genommen | to say goodbye | يودّع
+=== en
+titel: Entscheidungen treffen: German nouns and their verbs
+seo: German noun-verb phrases: eine Entscheidung treffen
+meta: Why do Germans "meet" a decision and "hold" a talk? Learn the most useful noun-verb phrases, the difference between stehen and stellen, and when to use them.
+alt: A person in a red coat holds a compass in front of a row of doors of different sizes, light falls through one that is open
+---
+In English you make a decision, in French you take one, and in German you meet it: {eine Entscheidung treffen}. The verb has nearly lost its own meaning here. The noun carries the content, and the verb is simply the partner it has always had.
+
+## Learn the pair, not the noun
+
+| Verb | Nouns that go with it |
+| {treffen} | {eine Entscheidung, eine Vereinbarung, Vorbereitungen} |
+| {stellen} | {eine Frage, einen Antrag, eine Bedingung} |
+| {halten} | {einen Vortrag, eine Rede, ein Versprechen} |
+| {führen} | {ein Gespräch, Verhandlungen, Tagebuch} |
+| {nehmen} | {Abschied, Rücksicht, Platz} |
+| {leisten} | {Hilfe, Widerstand, einen Beitrag} |
+
+{Machen} is a good friend in conversation, but {eine Entscheidung machen} is not idiomatic German. When you note a new noun, ask at once which verb it needs.
+
+## Stehen, stellen, kommen
+Some phrases have a preposition, and here the verb does matter. It shows whether something is so, or whether someone makes it so:
+
+- {Der Raum steht uns zur Verfügung.} The room is available to us.
+- {Die Schule stellt uns den Raum zur Verfügung.} The school makes it available.
+- {Das kommt nicht in Frage.} That is out of the question.
+- {Niemand stellt das in Frage.} Nobody questions that.
+
+Look at the last two. {In Frage kommen} and {in Frage stellen} share a noun and mean quite different things.
+
+## When a simple verb is better
+Often there is a plain verb next to the phrase: {sich entscheiden} and {eine Entscheidung treffen}, {beantragen} and {einen Antrag stellen}, {helfen} and {Hilfe leisten}. The longer version sounds more formal and is common in reports, letters and exams.
+
+It also has a practical advantage, because a noun can take an adjective: {Wir haben eine schwierige, aber richtige Entscheidung getroffen.} But a text made only of such phrases becomes heavy. In a chat with friends, {Ich habe mich entschieden} is the natural choice.
+
+> Negation depends on the phrase. With {ein} or {eine} you use {kein}: {Er hat keine Entscheidung getroffen.} With a preposition you use {nicht}: {Der Raum steht nicht zur Verfügung.}
+
+## Make them stick
+Take three phrases that belong to your week and build one sentence each: {Am Montag halte ich einen Vortrag. Vorher muss ich noch ein Gespräch führen.} In the {Perfekt}, the noun stays directly before the participle: {Ich habe gestern einen Antrag gestellt.}
+
+You will meet these phrases again in [demanding texts](tag:11-15), and why they help you past a standstill is explained in [the B1 plateau](tag:05-25).
+
+quiz: Complete the sentence: {Eine so teure Reise ___ für mich nicht in Frage.}
+- [ ] {trifft}
+- [x] {kommt}
+- [ ] {nimmt}
+! {In Frage kommen} means to be a possible option. {Treffen} goes with {eine Entscheidung}, and {nehmen} with {Rücksicht}.
+=== de
+titel: Eine Entscheidung treffen: Nomen und ihre Verben
+seo: Nomen-Verb-Verbindungen: Liste und Beispiele
+meta: Eine Entscheidung treffen, eine Rede halten, zur Verfügung stehen: Die wichtigsten Nomen-Verb-Verbindungen mit Beispielen und klaren Regeln.
+alt: Eine Person im roten Mantel steht mit einem Kompass vor verschieden großen Türen, eine Tür ist offen
+---
+Warum „trifft“ man eine Entscheidung? Das Verb hat hier seine eigentliche Bedeutung fast verloren. Der Inhalt steckt im Nomen. Deshalb solltest du beide Wörter immer zusammen lernen.
+
+## Feste Partner
+
+| Verb | Passende Nomen |
+| treffen | eine Entscheidung, eine Vereinbarung, Vorbereitungen |
+| stellen | eine Frage, einen Antrag, eine Bedingung |
+| halten | einen Vortrag, eine Rede, ein Versprechen |
+| führen | ein Gespräch, Verhandlungen, Tagebuch |
+| nehmen | Abschied, Rücksicht, Platz |
+| leisten | Hilfe, Widerstand, einen Beitrag |
+
+## Stehen, stellen oder kommen?
+Bei manchen Verbindungen macht das Verb einen wichtigen Unterschied:
+
+- Der Raum steht uns zur Verfügung. (Wir können ihn benutzen.)
+- Die Schule stellt uns den Raum zur Verfügung. (Sie gibt ihn uns.)
+- Das kommt nicht in Frage. (Das ist unmöglich.)
+- Niemand stellt das in Frage. (Niemand zweifelt daran.)
+
+## Wann passt ein einfaches Verb?
+Oft gibt es auch ein einfaches Verb: sich entscheiden, beantragen, helfen. Die längere Form klingt formeller und passt gut in Berichte, Briefe und Prüfungen. Außerdem kannst du das Nomen genauer beschreiben: „Wir haben eine schwierige, aber richtige Entscheidung getroffen.“
+
+Im Gespräch mit Freunden klingt „Ich habe mich entschieden“ natürlicher. Auch in einem formellen Text solltest du nicht zu viele solcher Verbindungen benutzen, sonst wird er schwer lesbar.
+
+> Verneinung: Statt „ein“ oder „eine“ benutzt du „kein“: Er hat keine Entscheidung getroffen. Mit Präposition benutzt du „nicht“: Der Raum steht nicht zur Verfügung.
+
+## So übst du
+Wähl drei Verbindungen aus, die zu deiner Woche passen, und bilde Sätze: „Am Montag halte ich einen Vortrag. Vorher muss ich noch ein Gespräch führen.“ Achte beim Lesen [anspruchsvoller Texte](tag:11-15) auf weitere Beispiele. Wie du mit solchen Ausdrücken weiterkommst, wenn dein Deutsch gerade stillsteht, liest du im Text über das [B1-Plateau](tag:05-25).
+
+quiz: Ergänze: Eine so teure Reise ___ für mich nicht in Frage.
+- [ ] trifft
+- [x] kommt
+- [ ] nimmt
+! „In Frage kommen“ bedeutet, dass etwas möglich ist. „Treffen“ passt zu „eine Entscheidung“, „nehmen“ passt zu „Rücksicht“.
+=== ar
+titel: كيف «يلتقي» الألمان بالقرار؟ الأسماء وأفعالها الثابتة
+seo: التراكيب الاسمية الفعلية: Entscheidung treffen
+meta: في العربية نتخذ قرارًا ونلقي محاضرة، وللألمانية أفعالها الخاصة: treffen وhalten وstellen. أهم التراكيب الثابتة مع أمثلة وقاعدة للنفي.
+alt: شخص بمعطف أحمر يمسك بوصلة أمام صف من الأبواب مختلفة الأحجام، وأحدها مفتوح يخرج منه الضوء
+---
+نقول بالعربية «يتخذ قرارًا» و«يلقي محاضرة» و«يقدّم طلبًا»، ولا يسأل أحد لماذا هذه الأفعال تحديدًا. وللألمانية أيضًا أزواج ثابتة، لكنها تختار أفعالًا أخرى: القرار «يُلتقى» {eine Entscheidung treffen}، والمحاضرة «تُمسَك» {einen Vortrag halten}. المعنى يحمله الاسم، أما الفعل فهو رفيقه الدائم.
+
+## احفظ الزوج كاملًا
+
+| الفعل | أسماء ترافقه |
+| {treffen} | {eine Entscheidung} قرار، {Vorbereitungen} استعدادات |
+| {stellen} | {eine Frage} سؤال، {einen Antrag} طلب، {eine Bedingung} شرط |
+| {halten} | {einen Vortrag} محاضرة، {eine Rede} خطاب، {ein Versprechen} وعد |
+| {führen} | {ein Gespräch} محادثة، {Verhandlungen} مفاوضات |
+| {nehmen} | {Abschied} وداع، {Rücksicht} مراعاة |
+| {leisten} | {Hilfe} مساعدة، {einen Beitrag} إسهام |
+
+لا تترجم الفعل العربي حرفيًا، ولا تلجأ إلى {machen} في كل مرة. فعبارة {eine Entscheidung machen} ليست ألمانية سليمة.
+
+## stehen أم stellen أم kommen؟
+في التراكيب التي فيها حرف جر يغيّر الفعل المعنى:
+
+- {Der Raum steht uns zur Verfügung.} القاعة متاحة لنا.
+- {Die Schule stellt uns den Raum zur Verfügung.} تضع المدرسة القاعة في تصرفنا.
+- {Das kommt nicht in Frage.} هذا غير وارد إطلاقًا.
+- {Niemand stellt das in Frage.} لا أحد يشكك في ذلك.
+
+## متى يكفي الفعل البسيط؟
+لكثير من هذه التراكيب فعل بسيط يقابلها: {sich entscheiden} و{beantragen} و{helfen}. الصيغة الطويلة أكثر رسمية وتناسب التقارير والرسائل والامتحانات، وتسمح لك بوصف الاسم: {Wir haben eine schwierige Entscheidung getroffen.} أما بين الأصدقاء فالأقرب إلى الطبيعي {Ich habe mich entschieden.}
+
+> النفي: مع الاسم الذي له أداة تنكير نستعمل {kein}: {Er hat keine Entscheidung getroffen.} ومع حرف الجر نستعمل {nicht}: {Der Raum steht nicht zur Verfügung.}
+
+## ثبّتها في ذاكرتك
+اختر ثلاثة تراكيب تناسب أسبوعك وركّب بكل منها جملة: {Am Montag halte ich einen Vortrag.} وفي {Perfekt} يبقى الاسم قبل اسم المفعول مباشرة: {Ich habe gestern einen Antrag gestellt.} وستصادف هذه التراكيب كثيرًا في [النصوص الصعبة](tag:11-15)، وهي تساعدك أيضًا على [تجاوز الركود في مستوى B1](tag:05-25).
+
+quiz: أكمل الجملة: {Eine so teure Reise ___ für mich nicht in Frage.}
+- [ ] {trifft}
+- [x] {kommt}
+- [ ] {nimmt}
+! {In Frage kommen} تعني أن يكون الأمر واردًا أو ممكنًا. أما {treffen} فمع {eine Entscheidung}، و{nehmen} مع {Rücksicht}.

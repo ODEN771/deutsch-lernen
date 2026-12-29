@@ -1,0 +1,139 @@
+tag: 12-28
+stufe: B1
+slug_de: zwischen-den-jahren-bedeutung
+links: reading, vocabulary, b1
+siehe: 12-31, 01-01, 01-06
+vokabeln:
+- die Redewendung, -en | idiom, set phrase | تعبير اصطلاحي
+- der Feiertag, -e | public holiday | يوم عطلة رسمية
+- der Brauch, ¨-e | custom | عادة، تقليد
+- der Kalender, - | calendar | تقويم
+- umtauschen | to exchange (goods) | يستبدل (سلعة)
+- sich erholen | to relax, to recover | يستريح، يستعيد نشاطه
+- die Ruhe (no plural) | quiet, rest | هدوء، راحة
+- erreichbar | reachable, available | يمكن الوصول إليه
+=== en
+titel: Zwischen den Jahren: the quiet days after Christmas
+seo: Zwischen den Jahren: meaning, origin and use
+meta: What Germans mean by "zwischen den Jahren", which days it covers, where the phrase may come from, and how to use it correctly in your own sentences.
+alt: A woman reads on a window seat on a winter evening, with books beside her.
+---
+If a German colleague writes {Ich melde mich zwischen den Jahren}, expect a message after Christmas and before New Year. Literally the phrase means "between the years", although there is of course no gap between 31 December and 1 January.
+
+## Which days are meant?
+
+Most people use {zwischen den Jahren} for the days from 27 to 31 December. Some start counting on Christmas Eve, and others stretch the time to 6 January. If a date matters, ask: {Meinst du vor oder nach Silvester?}
+
+In Germany 25 and 26 December are public holidays, and so is 1 January. The days in between are normal working days by law. Still, many people take leave, some companies close completely, and offices may be hard to reach.
+
+## Where the phrase may come from
+
+The usual explanation is a calendar problem. For centuries the new year did not begin on the same day everywhere. In some places it started at Christmas, in others on 6 January. The days between the two dates seemed to belong to neither year. In 1691 Pope Innocent XII settled on 1 January for the Catholic Church, but the old expression survived.
+
+Another old idea belongs to the same season: the {Rauhnächte}, the nights around the turn of the year. In parts of southern Germany and Austria, folk belief says you should not hang out washing during them. Some families still keep the custom, mostly with a smile.
+
+## What people do with the time
+
+- visit relatives: {Wir fahren zu meinen Großeltern.}
+- exchange presents: {Ich möchte diesen Pullover umtauschen.}
+- eat leftovers: {Es gibt noch Kartoffelsalat.}
+- do very little: {Ich will mich einfach erholen.}
+
+It is also a good moment for a book you have put off. Our tips on [reading in German](page:reading) help you choose a text at your level.
+
+## Using it in a sentence
+
+After {zwischen} you need the dative when you describe a time. The plural {die Jahre} therefore becomes {den Jahren}, with an extra {-n}.
+
+- {Zwischen den Jahren habe ich frei.}
+- {Unser Büro ist zwischen den Jahren geschlossen.}
+- {Was machst du zwischen den Jahren?}
+
+> If the phrase opens the sentence, the verb comes straight after it: {Zwischen den Jahren besuchen wir Freunde.}
+
+The last evening of this period has its own customs. Read about [Silvester in Germany](tag:12-31) before you go to a party.
+
+quiz: Which sentence is correct?
+- [ ] {Zwischen die Jahre habe ich frei.}
+- [x] {Zwischen den Jahren habe ich frei.}
+- [ ] {Zwischen den Jahre ich habe frei.}
+! For a time, {zwischen} takes the dative: {den Jahren}. The verb {habe} stands in second position, right after the whole phrase.
+=== de
+titel: Was bedeutet „zwischen den Jahren“?
+seo: Zwischen den Jahren: Bedeutung und Herkunft
+meta: Welche Tage meint man mit „zwischen den Jahren“, woher kommt der Ausdruck und wie benutzt du ihn richtig? Einfach erklärt mit vielen Beispielen.
+alt: Eine Frau liest an einem Winterabend auf einer Fensterbank, neben ihr liegen Bücher.
+---
+„Ich melde mich zwischen den Jahren.“ Wer das schreibt, meint die Tage nach Weihnachten und vor Neujahr. Eine Lücke im Kalender gibt es natürlich nicht.
+
+## Vom 27. bis zum 31. Dezember
+
+Die meisten Menschen meinen diese fünf Tage. Manche zählen schon ab Heiligabend, andere rechnen bis zum 6. Januar. Ist ein Termin wichtig? Dann frag nach: „Meinst du vor oder nach Silvester?“
+
+Der 25. und der 26. Dezember sind in Deutschland Feiertage, der 1. Januar auch. Dazwischen liegen normale Arbeitstage. Viele Leute nehmen aber Urlaub, und manche Firmen haben geschlossen.
+
+## Ein altes Kalenderproblem
+
+Das neue Jahr begann früher nicht überall am gleichen Tag. An manchen Orten begann es an Weihnachten, an anderen erst am 6. Januar. Die Tage dazwischen gehörten scheinbar zu keinem Jahr. So erklärt man den Ausdruck meistens. Im Jahr 1691 legte Papst Innozenz XII. den 1. Januar für die katholische Kirche fest. Der Ausdruck ist geblieben.
+
+## Besuche, Reste, Ruhe
+
+Viele besuchen Verwandte, tauschen Geschenke um oder essen die Reste vom Fest. Andere bleiben auf dem Sofa und erholen sich. Du möchtest in dieser Zeit etwas lesen? Hier findest du [Tipps zum Lesen auf Deutsch](page:reading).
+
+## Die Grammatik dahinter
+
+„Zwischen“ steht bei einer Zeitangabe mit dem Dativ: die Jahre, aber zwischen **den Jahren**.
+
+- Zwischen den Jahren habe ich frei.
+- Unser Büro ist zwischen den Jahren geschlossen.
+- Was machst du zwischen den Jahren?
+
+Am Ende dieser Tage wird es laut: Lies weiter über [Silvester in Deutschland](tag:12-31).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Zwischen die Jahre habe ich frei.
+- [x] Zwischen den Jahren habe ich frei.
+- [ ] Zwischen den Jahre ich habe frei.
+! Bei einer Zeitangabe steht „zwischen“ mit dem Dativ: den Jahren. Das Verb „habe“ steht auf Position 2.
+=== ar
+titel: ماذا يقصد الألمان بعبارة zwischen den Jahren؟
+seo: معنى zwischen den Jahren وأصل العبارة
+meta: تعرّف على معنى العبارة الألمانية zwischen den Jahren، والأيام التي تشملها، وأصلها المرجّح، وكيف تستعملها في جملة صحيحة مع حالة الجر Dativ.
+alt: امرأة تقرأ على مقعد بجانب النافذة في مساء شتوي وإلى جانبها كتب.
+---
+قد يكتب لك زميل ألماني: {Ich melde mich zwischen den Jahren}. هو يعدك بأن يتواصل معك بعد عيد الميلاد وقبل رأس السنة. المعنى الحرفي للعبارة هو «بين السنوات»، والمقصود الأيام الأخيرة الهادئة من السنة.
+
+## أي أيام بالضبط؟
+
+يقصد معظم الناس الأيام من 27 إلى 31 ديسمبر. لكن بعضهم يبدأ العدّ من ليلة عيد الميلاد، وبعضهم يمدّ الفترة حتى 6 يناير. إذا كان الموعد مهمًا فاسأل: {Meinst du vor oder nach Silvester?}
+
+يوما 25 و26 ديسمبر عطلة رسمية في ألمانيا، وكذلك الأول من يناير. أما الأيام بينهما فهي أيام عمل عادية، غير أن كثيرين يأخذون إجازة، وتغلق بعض الشركات أبوابها.
+
+## حكاية التقويم
+
+التفسير الشائع أن السنة الجديدة لم تكن تبدأ قديمًا في اليوم نفسه في كل مكان. ففي مناطق بدأت مع عيد الميلاد، وفي أخرى يوم 6 يناير، فبدت الأيام الواقعة بين التاريخين كأنها لا تنتمي إلى أي سنة. في عام 1691 اعتمد البابا إنوسنت الثاني عشر الأول من يناير للكنيسة الكاثوليكية، وبقيت العبارة على ألسنة الناس.
+
+## كيف يقضي الناس هذه الأيام؟
+
+- زيارة الأقارب: {Wir fahren zu meinen Großeltern.}
+- استبدال الهدايا: {Ich möchte diesen Pullover umtauschen.}
+- الراحة: {Ich will mich einfach erholen.}
+
+وهي فرصة جيدة لقراءة نص مؤجَّل. تجد هنا [نصائح للقراءة بالألمانية](page:reading) تناسب مستواك.
+
+## القاعدة في سطرين
+
+بعد {zwischen} يأتي {Dativ} عند الحديث عن الزمن، لذلك تتحول {die Jahre} إلى {den Jahren} بإضافة {-n}. وإذا بدأت الجملة بالعبارة جاء الفعل بعدها مباشرة:
+
+- {Zwischen den Jahren habe ich frei.}
+- {Unser Büro ist zwischen den Jahren geschlossen.}
+
+> في العربية يمكنك أن تقول «بين العيدين أنا في إجازة» دون فعل. في الألمانية لا بد من الفعل، ومكانه الثاني.
+
+تنتهي هذه الأيام بسهرة لها عاداتها الخاصة، اقرأ عن [ليلة رأس السنة في ألمانيا](tag:12-31).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Zwischen die Jahre habe ich frei.}
+- [x] {Zwischen den Jahren habe ich frei.}
+- [ ] {Zwischen den Jahre ich habe frei.}
+! مع الزمن تأخذ {zwischen} حالة {Dativ}، فنقول {den Jahren}. والفعل {habe} يقع في المركز الثاني بعد العبارة كلها.

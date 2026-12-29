@@ -1,0 +1,155 @@
+tag: 10-08
+stufe: B1
+slug_de: tatort-krimi-am-sonntag
+links: listening, b1, vocabulary
+siehe: 10-09, 05-06, 10-14
+vokabeln:
+- der Tatort, -e | crime scene | مسرح الجريمة
+- der Krimi, -s | crime story, crime film | قصة أو فيلم بوليسي
+- ermitteln, ermittelt, hat ermittelt | to investigate | يحقق في جريمة
+- der Kommissar, -e / die Kommissarin, -nen | detective inspector | المحقق / المحققة
+- die Spur, -en | trace, clue | أثر، خيط
+- der Täter, - / die Täterin, -nen | culprit | الجاني / الجانية
+- verdächtig | suspicious | مشتبه به، مريب
+- das Alibi, -s | alibi | حجة غياب
+=== en
+titel: Tatort: why Sunday evening belongs to a crime series
+seo: Tatort: Germany's Sunday crime series explained
+meta: Tatort has been on German television since 1970. How the series works, which crime words you need and how to follow an episode at B1 level.
+alt: A checked detective's cap and a magnifying glass with three coloured tags under the lens
+---
+{Wer ist der Mörder?} On Sunday evenings at quarter past eight, a lot of living rooms in Germany ask the same question. {Tatort}, literally "crime scene", has been running since 29 November 1970. The first film was called {Taxi nach Leipzig}.
+
+## One title, many teams
+{Tatort} is not one story with one hero. The regional stations of the public broadcaster ARD produce their own films, and each has its own investigators in its own city. Austria and Switzerland take part as well, with teams in Vienna and Zurich (as of 2026).
+
+That is useful for learners. Every film lasts about ninety minutes and tells a complete case, so you can start with any of them. You also hear how people sound in different regions, although most characters speak standard German.
+
+The opening has hardly changed: a pair of eyes, crosshairs, running legs. The music was written by the jazz musician Klaus Doldinger.
+
+East German television had its own answer from 1971, {Polizeiruf 110}. That series still exists.
+
+## Words for the case
+
+| German | English |
+| {die Leiche} | dead body |
+| {die Tatwaffe} | murder weapon |
+| {der Zeuge, die Zeugin} | witness |
+| {die Spurensicherung} | forensic team |
+| {das Motiv} | motive |
+
+Listen for these sentences too:
+
+- {Wo waren Sie gestern Abend zwischen acht und zehn?} Where were you yesterday evening between eight and ten?
+- {Kann das jemand bezeugen?} Can anybody confirm that?
+- {Sie sind vorläufig festgenommen.} You are under arrest.
+
+## How to watch at B1
+1. Read the short description of the episode first. Knowing the victim and the place helps a great deal.
+2. Switch on German subtitles.
+3. Stop after about twenty minutes and say who is suspicious and why: {Ich glaube, dass der Bruder lügt, weil …}
+4. At the end, explain the solution in three sentences.
+
+New films can also be found in the ARD's online library. Outside Germany, not everything is available.
+
+> {Der Tatort} has two meanings. {Die Polizei sperrt den Tatort ab} is about a real place. {Schaust du heute Tatort?} is about television, and people often drop the article.
+
+## Talking about it on Monday
+You can ask a colleague: {Hast du gestern den Tatort gesehen? Wie fandest du ihn?}
+
+What to do before and after any film is described in our tips on [learning with German films](tag:10-09). For the ARD and other broadcasters, see [newspapers, radio and TV](tag:05-06).
+
+quiz: The inspector asks: {Haben Sie ein Alibi?} What does she want to know?
+- [ ] whether you own a weapon
+- [ ] whether you saw the culprit
+- [x] whether you can prove that you were somewhere else
+! An {Alibi} shows that a person was in another place at the time of the crime. Somebody who saw something is {ein Zeuge} or {eine Zeugin}.
+=== de
+titel: Tatort: der Krimi am Sonntagabend
+seo: Was ist der Tatort? Der Sonntagskrimi erklärt
+meta: Seit 1970 läuft am Sonntag der Tatort. Lies, warum es so viele Teams gibt, welche Krimi-Wörter du brauchst und wie du eine Folge gut verstehst.
+alt: Eine karierte Detektivmütze und eine Lupe, unter der drei bunte Anhänger liegen
+---
+„Wer ist der Mörder?“ Das fragen sich am Sonntagabend viele Menschen vor dem Fernseher. Um Viertel nach acht beginnt im Ersten der Tatort. Die Reihe gibt es seit dem 29. November 1970. Der erste Film hieß „Taxi nach Leipzig“.
+
+## Ein Name, viele Teams
+Die Sender der ARD machen eigene Filme. Deshalb gibt es Teams in verschiedenen Städten. Auch Österreich und die Schweiz machen mit, zum Beispiel mit Filmen aus Wien und Zürich (Stand 2026).
+
+Jeder Film dauert etwa neunzig Minuten und erzählt einen ganzen Fall. Du musst also keine anderen Folgen kennen. Die bekannte Musik am Anfang ist von Klaus Doldinger.
+
+Im Fernsehen der DDR gab es ab 1971 eine ähnliche Reihe: „Polizeiruf 110“. Sie läuft bis heute.
+
+## Wichtige Wörter
+- die Leiche: ein toter Mensch
+- der Zeuge, die Zeugin: Diese Person hat etwas gesehen oder gehört.
+- das Motiv: der Grund für die Tat
+- die Tatwaffe: zum Beispiel ein Messer
+- das Alibi: Jemand war zur Tatzeit an einem anderen Ort.
+
+Diese Fragen hörst du oft:
+
+- Wo waren Sie gestern Abend zwischen acht und zehn?
+- Kann das jemand bezeugen?
+
+## So verstehst du mehr
+1. Lies vorher, worum es geht.
+2. Schalte deutsche Untertitel ein.
+3. Mach nach zwanzig Minuten eine Pause. Wer ist verdächtig, und warum?
+4. Erzähl am Ende die Lösung in drei Sätzen.
+
+> „Der Tatort“ hat zwei Bedeutungen: der Ort, an dem etwas passiert ist, und der Name der Krimireihe.
+
+Am Montag kannst du deine Kollegen fragen: Hast du gestern den Tatort gesehen? Wie fandest du ihn? Was du vor und nach einem Film machen kannst, liest du im Text über das [Lernen mit Filmen](tag:10-09).
+
+quiz: Die Kommissarin fragt: „Haben Sie ein Alibi?“ Was möchte sie wissen?
+- [ ] ob du eine Waffe hast
+- [ ] ob du den Täter gesehen hast
+- [x] ob du beweisen kannst, dass du woanders warst
+! Wer ein Alibi hat, war zur Tatzeit an einem anderen Ort. Wer etwas gesehen hat, ist ein Zeuge oder eine Zeugin.
+=== ar
+titel: Tatort: موعد مساء الأحد مع الجريمة على التلفزيون الألماني
+seo: مسلسل Tatort الألماني: تعلّم الألمانية مع الجريمة
+meta: يُعرض Tatort على التلفزيون الألماني منذ عام 1970. تعرّف إلى فكرة السلسلة، وكلمات التحقيق الأساسية، وأربع خطوات لفهم حلقة في مستوى B1.
+alt: قبعة محقق مربعة النقش وعدسة مكبرة تحتها ثلاث بطاقات ملونة
+---
+{Wer ist der Mörder?} من القاتل؟ سؤال يتكرر مساء الأحد في بيوت كثيرة في ألمانيا، حين تبدأ في الثامنة والربع سلسلة {Tatort}. ومعنى الاسم «مسرح الجريمة». عُرض أول أفلامها، {Taxi nach Leipzig}، في 29 نوفمبر 1970.
+
+## اسم واحد وفرق كثيرة
+ليست السلسلة قصة واحدة ببطل واحد. فالمحطات الإقليمية التابعة لهيئة ARD العامة تنتج أفلامها بنفسها، ولكل منها محققوها ومدينتها. وتشارك النمسا وسويسرا أيضًا بأفلام من فيينا وزيورخ (حتى عام 2026).
+
+وهذا يناسب المتعلم: مدة الفيلم نحو تسعين دقيقة، وفيه قضية كاملة، فتستطيع أن تبدأ بأي حلقة. أما موسيقى البداية المعروفة فقد ألّفها عازف الجاز كلاوس دولدينغر.
+
+وفي ألمانيا الشرقية ظهرت عام 1971 سلسلة مشابهة هي {Polizeiruf 110}، وما زالت تُعرض إلى اليوم.
+
+## كلمات تفتح لك القضية
+
+| الألمانية | المعنى |
+| {die Leiche} | الجثة |
+| {die Tatwaffe} | أداة الجريمة |
+| {der Zeuge, die Zeugin} | الشاهد، الشاهدة |
+| {das Motiv} | الدافع |
+| {das Alibi} | حجة الغياب |
+
+وستسمع هذه الجمل كثيرًا:
+
+- {Wo waren Sie gestern Abend zwischen acht und zehn?} أين كنت مساء أمس بين الثامنة والعاشرة؟
+- {Kann das jemand bezeugen?} هل يستطيع أحد أن يشهد بذلك؟
+- {Sie sind vorläufig festgenommen.} أنت موقوف مؤقتًا.
+
+## كيف تشاهد في مستوى B1؟
+1. اقرأ ملخص الحلقة قبل البداية.
+2. شغّل الترجمة المكتوبة بالألمانية.
+3. توقف بعد عشرين دقيقة وقل من تشتبه به ولماذا: {Ich glaube, dass der Bruder lügt, weil …}
+4. اشرح الحل في النهاية بثلاث جمل.
+
+تجد الأفلام الجديدة أيضًا في مكتبة ARD على الإنترنت، لكن ليس كل شيء متاحًا خارج ألمانيا.
+
+> لكلمة {Tatort} معنيان: المكان الذي وقعت فيه الجريمة، واسم السلسلة. والسياق يوضح المقصود: {Schaust du heute Tatort?}
+
+ويوم الاثنين اسأل زميلك: {Hast du gestern den Tatort gesehen?} ولمعرفة ما تفعله قبل أي فيلم وبعده اقرأ نصائح [التعلم بالأفلام الألمانية](tag:10-09). وللتعرف إلى ARD وغيرها اقرأ عن [الصحف والإذاعة والتلفزيون](tag:05-06).
+
+quiz: تسأل المحققة: {Haben Sie ein Alibi?} ماذا تريد أن تعرف؟
+- [ ] هل تملك سلاحًا
+- [ ] هل رأيت الجاني
+- [x] هل تستطيع أن تثبت أنك كنت في مكان آخر
+! {Das Alibi} دليل على أن الشخص كان في مكان آخر وقت الجريمة. أما من رأى شيئًا فهو {ein Zeuge} أو {eine Zeugin}.

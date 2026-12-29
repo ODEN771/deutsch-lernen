@@ -1,0 +1,175 @@
+tag: 02-02
+stufe: A1
+slug_de: zimmer-und-moebel-auf-deutsch
+links: vocabulary, a1, beginners
+siehe: 01-28, 01-05, 02-01
+vokabeln:
+- die Wohnung, -en | flat, apartment | شقة
+- das Zimmer, - | room | غرفة
+- die Küche, -n | kitchen | مطبخ
+- der Tisch, -e | table | طاولة
+- der Stuhl, ¨-e | chair | كرسي
+- das Bett, -en | bed | سرير
+- der Schrank, ¨-e | cupboard, wardrobe | خزانة
+- die Möbel (plural) | furniture | أثاث
+=== en
+titel: German words for rooms and furniture
+seo: Rooms and furniture in German: words with articles
+meta: Learn the German words for rooms and furniture with article and plural, say where things are, and turn your own flat into a vocabulary list.
+alt: A man sticks word labels on a clock, an armchair and a sofa in a living room
+---
+Take a pack of sticky notes and write {das Sofa} on the first one. Your flat already contains about thirty German nouns, and you walk past them every day.
+
+## The rooms
+Most rooms end in {-zimmer}. The last part of a German compound decides the article, so all of these are {das}:
+
+- {das Wohnzimmer} living room
+- {das Schlafzimmer} bedroom
+- {das Kinderzimmer} child's room
+- {das Badezimmer}, often just {das Bad}, bathroom
+
+Three common ones are different: {die Küche} (kitchen), {der Flur} (hall) and {der Balkon} (balcony).
+
+## The furniture
+
+| {der} | {die} | {das} |
+| {der Tisch, die Tische} | {die Lampe, die Lampen} | {das Bett, die Betten} |
+| {der Stuhl, die Stühle} | {die Uhr, die Uhren} | {das Sofa, die Sofas} |
+| {der Schrank, die Schränke} | {die Kommode, die Kommoden} | {das Regal, die Regale} |
+| {der Sessel, die Sessel} | {die Tür, die Türen} | {das Fenster, die Fenster} |
+
+The clock, the door and the window are not furniture, of course, but they belong on your labels. The word {Möbel} is a plural in everyday German: {Die Möbel sind neu.} English "furniture" is singular, so watch the verb.
+
+{Der Stuhl} is a plain chair and {der Sessel} is a soft armchair. In Austria, however, {Sessel} is the usual word for a plain chair.
+
+## Say where it is
+English uses "is" for almost everything. German likes to be more exact:
+
+- {Der Tisch steht in der Küche.} Things on legs or a base stand.
+- {Das Buch liegt auf dem Tisch.} Flat things lie.
+- {Die Uhr hängt an der Wand.} Things on the wall hang.
+
+{Der Tisch ist in der Küche} is correct too. Use it until the other verbs feel natural.
+
+## Describe your flat
+Three sentence starters are enough for a short description:
+
+1. {Meine Wohnung hat zwei Zimmer.}
+2. {Es gibt einen Balkon.} After {es gibt} you need the accusative, so {ein Balkon} becomes {einen Balkon}.
+3. {Im Schlafzimmer stehen ein Bett und ein Schrank.}
+
+> Write the label with article and plural, and use one colour for each article. Say the word whenever you touch the object. After a week, take the labels off and test yourself.
+
+More ideas for the colours are in [six ways to remember der, die and das](tag:01-28). Looking for a flat? Then read what [Kaltmiete and Warmmiete](tag:02-01) mean.
+
+quiz: Complete the sentence: {In der Wohnung gibt es ___ Balkon.}
+- [ ] {ein}
+- [ ] {eine}
+- [x] {einen}
+! {Balkon} is masculine, and {es gibt} takes the accusative: {einen Balkon}.
+=== de
+titel: Zimmer und Möbel: deutsche Wörter für die Wohnung
+seo: Zimmer und Möbel auf Deutsch: Wörter mit Artikel
+meta: Wie heißen die Zimmer und die Möbel auf Deutsch? Lerne wichtige Wörter mit Artikel und Plural und beschreibe deine Wohnung in kurzen Sätzen.
+alt: Ein Mann klebt Wortzettel an eine Uhr, einen Sessel und ein Sofa im Wohnzimmer
+---
+Nimm kleine Zettel und einen Stift. Schreib „das Sofa“ auf einen Zettel und kleb ihn an dein Sofa. So lernst du neue Wörter zu Hause.
+
+## Die Zimmer
+Viele Wörter enden auf -zimmer. Der Artikel ist dann immer das:
+
+- das Wohnzimmer
+- das Schlafzimmer
+- das Kinderzimmer
+- das Badezimmer oder kurz: das Bad
+
+Andere Artikel haben: die Küche, der Flur, der Balkon.
+
+## Die Möbel und mehr
+
+| der | die | das |
+| der Tisch, die Tische | die Lampe, die Lampen | das Bett, die Betten |
+| der Stuhl, die Stühle | die Uhr, die Uhren | das Sofa, die Sofas |
+| der Schrank, die Schränke | die Kommode, die Kommoden | das Regal, die Regale |
+| der Sessel, die Sessel | die Tür, die Türen | das Fenster, die Fenster |
+
+„Möbel“ ist ein Plural: Die Möbel sind neu.
+
+Ein Sessel ist weich und bequem. In Österreich ist ein Sessel aber meistens ein normaler Stuhl.
+
+## Wo ist das?
+- Der Tisch steht in der Küche.
+- Das Buch liegt auf dem Tisch.
+- Die Uhr hängt an der Wand.
+
+Du kannst auch sagen: Der Tisch ist in der Küche. Das ist auch richtig.
+
+## Meine Wohnung
+Beschreib deine Wohnung:
+
+1. Meine Wohnung hat zwei Zimmer.
+2. Es gibt einen Balkon.
+3. Im Schlafzimmer stehen ein Bett und ein Schrank.
+
+> Schreib immer den Artikel und den Plural auf den Zettel. Nimm für jeden Artikel eine Farbe.
+
+Ist der Artikel schwer? Lies die [sechs Tipps zu der, die und das](tag:01-28). Mehr Wörter gibt es auf der Seite [Wortschatz](page:vocabulary).
+
+quiz: Ergänze: In der Wohnung gibt es ___ Balkon.
+- [ ] ein
+- [ ] eine
+- [x] einen
+! Es heißt: der Balkon. Nach „es gibt“ steht der Akkusativ: einen Balkon.
+=== ar
+titel: أسماء الغرف والأثاث بالألمانية مع أدوات التعريف
+seo: الغرف والأثاث بالألمانية: كلمات مع الأداة والجمع
+meta: تعلّم أسماء غرف البيت وقطع الأثاث بالألمانية مع الأداة وصيغة الجمع، وكيف تقول أين يوجد الشيء، وكيف تصف شقتك في ثلاث جمل بسيطة.
+alt: رجل يلصق بطاقات كلمات على ساعة وكرسي وثير وأريكة في غرفة الجلوس
+---
+بيتك أفضل دفتر مفردات تملكه. اكتب {das Sofa} على ورقة لاصقة وضعها على الأريكة، ثم انتقل إلى الباب والطاولة والساعة. سترى هذه الكلمات عشرات المرات كل يوم من دون أن تفتح كتابًا.
+
+## الغرف
+في العربية نقول «غرفة النوم»، فتأتي كلمة «غرفة» أولًا. أما الألمانية فتضعها في آخر الكلمة المركبة، والجزء الأخير هو الذي يحدد الأداة. لذلك تأخذ هذه الكلمات كلها {das}:
+
+- {das Wohnzimmer} غرفة الجلوس
+- {das Schlafzimmer} غرفة النوم
+- {das Kinderzimmer} غرفة الأطفال
+- {das Badezimmer} أو باختصار {das Bad}، الحمام
+
+وتختلف عنها {die Küche} المطبخ، و{der Flur} الممر، و{der Balkon} الشرفة.
+
+## الأثاث وما حوله
+
+| {der} | {die} | {das} |
+| {der Tisch, die Tische} طاولة | {die Lampe, die Lampen} مصباح | {das Bett, die Betten} سرير |
+| {der Stuhl, die Stühle} كرسي | {die Uhr, die Uhren} ساعة | {das Sofa, die Sofas} أريكة |
+| {der Schrank, die Schränke} خزانة | {die Kommode, die Kommoden} خزانة أدراج | {das Regal, die Regale} رف |
+| {der Sessel, die Sessel} كرسي وثير | {die Tür, die Türen} باب | {das Fenster, die Fenster} نافذة |
+
+لا تعتمد على جنس الكلمة في العربية: «الطاولة» مؤنثة عندنا، لكنها مذكرة في الألمانية {der Tisch}. والباب مذكر بالعربية ومؤنث بالألمانية {die Tür}.
+
+كلمة {Möbel} تأتي في صيغة الجمع: {Die Möbel sind neu.} وفي النمسا تعني {Sessel} غالبًا الكرسي العادي.
+
+## أين يوجد الشيء؟
+نقول بالعربية «الطاولة في المطبخ» من دون فعل. الجملة الألمانية تحتاج إلى فعل، وهو يصف وضع الشيء:
+
+- {Der Tisch steht in der Küche.} شيء قائم على أرجل
+- {Das Buch liegt auf dem Tisch.} شيء ممدد
+- {Die Uhr hängt an der Wand.} شيء معلّق
+
+ويمكنك في البداية أن تستخدم {ist} في الجمل الثلاث.
+
+## صف شقتك
+1. {Meine Wohnung hat zwei Zimmer.} في شقتي غرفتان.
+2. {Es gibt einen Balkon.} توجد شرفة. بعد {es gibt} تأتي حالة {Akkusativ}.
+3. {Im Schlafzimmer stehen ein Bett und ein Schrank.} في غرفة النوم سرير وخزانة.
+
+> اكتب الأداة والجمع على كل بطاقة، واختر لونًا لكل أداة. بعد أسبوع انزع البطاقات واختبر نفسك.
+
+تجد أفكارًا أخرى في [ست طرق لحفظ أدوات التعريف](tag:01-28). وإن كنت تبحث عن شقة، فاقرأ عن [Kaltmiete و Warmmiete](tag:02-01).
+
+quiz: أكمل الجملة: {In der Wohnung gibt es ___ Balkon.}
+- [ ] {ein}
+- [ ] {eine}
+- [x] {einen}
+! كلمة {Balkon} مذكرة، و{es gibt} يأخذ {Akkusativ}، فتصبح الأداة {einen}.

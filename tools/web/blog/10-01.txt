@@ -1,0 +1,130 @@
+tag: 10-01
+stufe: A2
+slug_de: erntedankfest-in-deutschland
+links: vocabulary, a2, reading
+siehe: 06-15, 09-05, 10-03
+vokabeln:
+- die Ernte, -n | harvest | الحصاد، المحصول
+- ernten, erntet, hat geerntet | to harvest, to pick | يحصد، يجني
+- das Getreide | grain, cereals | الحبوب
+- die Erntekrone, -n | harvest crown | تاج الحصاد
+- der Altar, Altäre | altar | المذبح (في الكنيسة)
+- schmücken, schmückt, hat geschmückt | to decorate | يزيّن
+- spenden, spendet, hat gespendet | to donate | يتبرع
+=== en
+titel: Erntedankfest: the German harvest festival
+seo: Erntedankfest: the German harvest festival explained
+meta: When Erntedankfest takes place, what lies in front of the altar, how it differs from Thanksgiving and which German harvest words are worth knowing.
+alt: Five people sort bread, fruit and vegetables into wooden crates and baskets
+---
+Pumpkins, apples, loaves of bread and ears of wheat in front of a church altar: around the beginning of October, that means {Erntedankfest}. The name explains itself once you take it apart. {Die Ernte} is the harvest, {der Dank} is thanks, {das Fest} is the celebration.
+
+## When it takes place
+Most parishes celebrate on the first Sunday in October. The Catholic Church uses this date, and the Protestant rule, the first Sunday after 29 September, usually leads to the same day. Some villages choose another weekend.
+
+It is a church festival and not an additional public holiday. As it falls on a Sunday, most shops are closed anyway.
+
+## What people do
+There is a church service, and the altar is decorated with fruit, vegetables, grain and bread. In many places you also see {die Erntekrone}, a large crown made of ears of grain and flowers. Some regions add a procession with decorated wagons, music and traditional dress.
+
+Many parishes link the day with help for others. They collect money, or they give the food to people who need it.
+
+- {Wir schmücken den Altar mit Obst und Gemüse.} We decorate the altar with fruit and vegetables.
+- {Die Kinder bringen Äpfel und Kartoffeln mit.} The children bring apples and potatoes.
+- {Nach dem Gottesdienst gibt es Suppe.} After the service there is soup.
+
+## Not the German Thanksgiving
+The idea of giving thanks is similar, but the days feel different.
+
+| | {Erntedankfest} | Thanksgiving in the USA |
+| When | usually early October, on a Sunday | fourth Thursday in November |
+| Where | mainly in church and in the village | mainly at home |
+| Public holiday | no | yes |
+
+There is no fixed family meal either. If you ask a German colleague what they eat at {Erntedank}, the answer may well be: whatever we eat on any Sunday.
+
+## Words from the field
+{Ernten} is the verb for the whole process: {Im September ernten die Bauern Kartoffeln.} For single fruits, people often say {pflücken}: {Wir pflücken Äpfel.}
+
+The word also works outside the farm. {Man erntet, was man sät} means that you reap what you sow. And {Sie hat viel Lob geerntet} says that somebody received a lot of praise.
+
+> {Danken} takes the dative, {sich bedanken} needs {bei} and {für}: {Ich danke dir. Ich bedanke mich bei dir für die Hilfe.}
+
+Do you want to name everything on the table? Start with our list of [fruit and vegetables](tag:06-15). In wine regions, autumn has its own celebrations, which you will find under [wine festivals and Federweißer](tag:09-05).
+
+quiz: Complete the sentence: {Wir danken ___ für die schönen Äpfel.}
+- [ ] {die Bauern}
+- [x] {den Bauern}
+- [ ] {der Bauern}
+! {Danken} takes the dative. The dative plural of {die Bauern} is {den Bauern}.
+=== de
+titel: Das Erntedankfest: ein Fest für Brot, Obst und Gemüse
+seo: Erntedankfest: Bedeutung und Bräuche einfach erklärt
+meta: Wann ist das Erntedankfest, was liegt vor dem Altar und was ist eine Erntekrone? Ein einfacher Text auf A2 mit wichtigen Wörtern zur Ernte.
+alt: Fünf Personen legen Brot, Obst und Gemüse in Holzkisten und Körbe
+---
+Anfang Oktober liegen in vielen Kirchen Äpfel, Kürbisse, Brot und Getreide vor dem Altar. Dann ist Erntedankfest. Die Menschen sagen Danke für die Ernte und für das Essen.
+
+## Wann ist das Fest?
+Die meisten Gemeinden feiern am ersten Sonntag im Oktober. Manche Dörfer feiern an einem anderen Wochenende. Erntedank ist ein Fest der Kirche. Es ist kein extra Feiertag, denn es ist immer an einem Sonntag.
+
+## Was machen die Menschen?
+Es gibt einen Gottesdienst. Vorher schmücken die Leute den Altar mit Obst, Gemüse und Brot. Oft sieht man auch eine Erntekrone. Sie ist aus Getreide und Blumen. In manchen Regionen gibt es einen Umzug mit Musik und geschmückten Wagen.
+
+Viele Gemeinden helfen an diesem Tag anderen Menschen. Sie sammeln Geld oder spenden Lebensmittel.
+
+## Ist das wie Thanksgiving?
+Nur ein bisschen. Thanksgiving ist in den USA ein großer Feiertag im November. Viele Familien essen dann zusammen zu Hause. Erntedank feiert man vor allem in der Kirche und im Dorf. Ein festes Essen gibt es nicht.
+
+## Wörter zur Ernte
+- Im September **ernten** die Bauern Kartoffeln.
+- Wir **pflücken** Äpfel.
+- Die Kinder **bringen** Obst und Gemüse **mit**.
+
+Es gibt auch einen bekannten Satz: Man erntet, was man sät. Das heißt: Was du tust, kommt zu dir zurück.
+
+> „Danken“ steht mit Dativ: Ich danke dir. Wir danken den Bauern.
+
+Mehr Wörter findest du im Text über [Obst und Gemüse](tag:06-15).
+
+quiz: Ergänze: Wir danken ___ für die schönen Äpfel.
+- [ ] die Bauern
+- [x] den Bauern
+- [ ] der Bauern
+! „Danken“ braucht den Dativ. Im Dativ Plural heißt es „den Bauern“.
+=== ar
+titel: عيد شكر الحصاد في ألمانيا: Erntedankfest
+seo: عيد الحصاد في ألمانيا Erntedankfest: معناه وعاداته
+meta: متى يُحتفل بعيد الحصاد Erntedankfest في ألمانيا، ولماذا توضع الفواكه والخبز أمام المذبح، وما الفرق بينه وبين عيد الشكر الأمريكي، مع كلمات مفيدة.
+alt: خمسة أشخاص يرتبون الخبز والفواكه والخضار في صناديق خشبية وسلال
+---
+إذا دخلت كنيسة في ألمانيا في مطلع أكتوبر فقد تجد أمام المذبح تفاحًا ويقطينًا وخبزًا وسنابل قمح. إنه {das Erntedankfest}، واسمه مركّب من ثلاث كلمات: {die Ernte} الحصاد، و{der Dank} الشكر، و{das Fest} العيد.
+
+## متى يكون؟
+تحتفل به معظم الكنائس في أول يوم أحد من أكتوبر، وتختار بعض القرى موعدًا آخر. وهو مناسبة كنسية لا عطلة رسمية إضافية، ولأنه يقع يوم أحد فإن معظم المتاجر تكون مغلقة أصلًا.
+
+## ماذا يفعل الناس؟
+تُقام صلاة في الكنيسة، ويُزيَّن المذبح بالفواكه والخضار والحبوب والخبز. وترى في أماكن كثيرة {die Erntekrone}، وهي تاج كبير من السنابل والزهور. وتخرج في بعض المناطق مواكب فيها موسيقى وعربات مزينة.
+
+وتجعل كنائس كثيرة من هذا اليوم فرصة لمساعدة الآخرين، فتجمع التبرعات أو تقدّم الطعام لمن يحتاج إليه.
+
+- {Wir schmücken den Altar mit Obst und Gemüse.} نزيّن المذبح بالفواكه والخضار.
+- {Die Kinder bringen Äpfel und Kartoffeln mit.} يُحضر الأطفال معهم تفاحًا وبطاطا.
+
+## ليس عيد الشكر الأمريكي
+الفكرة متقاربة، لكن عيد الشكر في الولايات المتحدة عطلة رسمية في نوفمبر تجتمع فيها العائلات حول المائدة. أما {Erntedank} فمكانه الأساسي الكنيسة والقرية، وليست له وجبة عائلية ثابتة.
+
+## كلمات من الحقل
+الفعل العام هو {ernten}: {Im September ernten die Bauern Kartoffeln.} أي: يحصد المزارعون البطاطا في سبتمبر. ولقطف الثمار يقال غالبًا {pflücken}: {Wir pflücken Äpfel.}
+
+وكما نقول «من زرع حصد»، تقول الألمانية: {Man erntet, was man sät.}
+
+> نقول في العربية «شكرتُه» أو «شكرتُ له». أما الفعل {danken} فيأتي بعده {Dativ} دائمًا: {Ich danke dir.}
+
+لتسمّي كل ما على الطاولة ابدأ بقائمة [الفواكه والخضار بالألمانية](tag:06-15). ولمناطق النبيذ احتفالاتها الخريفية الخاصة، وتجدها في مقال [أعياد النبيذ](tag:09-05).
+
+quiz: أكمل الجملة: {Wir danken ___ für die schönen Äpfel.}
+- [ ] {die Bauern}
+- [x] {den Bauern}
+- [ ] {der Bauern}
+! يحتاج الفعل {danken} إلى {Dativ}، وصيغة الجمع في {Dativ} هي {den Bauern}.

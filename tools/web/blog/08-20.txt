@@ -1,0 +1,164 @@
+tag: 08-20
+stufe: A2
+slug_de: abkuerzungen-wohnungsanzeigen
+links: vocabulary, a2, reading
+siehe: 02-01, 05-19, 02-02
+vokabeln:
+- die Anzeige, -n | advert | إعلان
+- die Abkürzung, -en | abbreviation | اختصار
+- die Miete, -n | rent | إيجار
+- die Nebenkosten (Pl.) | service costs | تكاليف إضافية
+- die Einbauküche, -n | fitted kitchen | مطبخ مجهّز
+- das Erdgeschoss, -e | ground floor | الطابق الأرضي
+- der Aufzug, ¨-e | lift | مصعد
+- der Vermieter, - / die Vermieterin, -nen | landlord / landlady | مؤجّر / مؤجّرة
+=== en
+titel: Reading a German flat ad: the abbreviations
+seo: German flat ad abbreviations: KM, NK, EBK, WBS
+meta: 2 ZKB, 3. OG, EBK, KM + NK, WBS: decode German flat adverts with an example, a clear table of short forms and a text for your first message.
+alt: A man with a phone looks at flat adverts with tear-off strips on a notice board
+---
+{2 ZKB, 58 qm, 3. OG, Blk., EBK, KM 620 € + 180 € NK, 3 MM Kaution, ab 1.10.} This is not a password. It is a flat with two rooms and a balcony, and after this page you can read it aloud.
+
+## The example, decoded
+- {2 ZKB}: {2 Zimmer, Küche, Bad}. Kitchen and bathroom are not counted as rooms, so there is usually one living room and one bedroom.
+- {58 qm}: {58 Quadratmeter}, also written m².
+- {3. OG}: {drittes Obergeschoss}, three floors above the ground floor.
+- {Blk.}: {Balkon}.
+- {EBK}: {Einbauküche}, a fitted kitchen.
+- {KM 620 € + 180 € NK}: {Kaltmiete} plus {Nebenkosten}, together 800 euros.
+- {3 MM Kaution}: a deposit of three {Monatsmieten}.
+- {ab 1.10.}: free from 1 October.
+
+What these costs include is explained in [Kaltmiete, Warmmiete and Kaution](tag:02-01).
+
+## More short forms
+
+| Short | Long | Meaning |
+| {WM} | {Warmmiete} | rent with service costs and heating |
+| {EG, DG} | {Erdgeschoss, Dachgeschoss} | ground floor, top floor under the roof |
+| {Whg.} | {Wohnung} | flat |
+| {ZH} | {Zentralheizung} | central heating |
+| {TG} | {Tiefgarage} | underground car park |
+| {NR} | {Nichtraucher} | non-smokers |
+| {WG} | {Wohngemeinschaft} | shared flat |
+
+Not everyone uses the same letters. If something is unclear, ask: {Was bedeutet „WK“ in Ihrer Anzeige?} (It is a {Wohnküche}, a kitchen with room to sit and eat.)
+
+## WBS: a paper you need first
+{WBS erforderlich} means that you can only rent this flat with a {Wohnberechtigungsschein}. It is for subsidised flats with lower rents. You apply at the housing office of your town, and it depends mainly on your income. In Berlin, for example, it is normally valid for one year (as of 2026). The paper does not guarantee you a flat.
+
+## Your first message
+Owners often receive many messages. Say who you are, what you want and when you have time:
+
+{Guten Tag, ich interessiere mich für die 2-Zimmer-Wohnung in der Gartenstraße. Ich arbeite als Koch und möchte ab Oktober einziehen. Wann kann ich die Wohnung besichtigen?}
+
+> Do not send money for a flat you have not seen. A very low price with a story about an owner abroad is a warning sign.
+
+If the answer is yes, prepare your [questions for the viewing](tag:05-19). To describe the rooms, use our [words for the home](tag:02-02).
+
+quiz: You read: {3 ZKB, 2. OG, EBK, WM 950 €.} What is correct?
+- [ ] {Die Wohnung liegt im Erdgeschoss.}
+- [x] {Die Wohnung hat eine Einbauküche.}
+- [ ] {Man bezahlt noch Nebenkosten extra zu den 950 Euro.}
+! {EBK} is {Einbauküche}. {2. OG} is the second floor above the ground floor, and {WM} already includes the {Nebenkosten}.
+=== de
+titel: Wohnungsanzeigen lesen: KM, NK, EBK und mehr
+seo: Abkürzungen in Wohnungsanzeigen einfach erklärt
+meta: Was heißt 2 ZKB, EBK, KM, NK und WBS? Lies eine Wohnungsanzeige Schritt für Schritt und schreib danach deine erste Nachricht an den Vermieter.
+alt: Ein Mann mit Handy liest Wohnungsanzeigen mit Abreißzetteln an einem Schwarzen Brett
+---
+2 ZKB, 58 qm, 3. OG, Blk., EBK, KM 620 € + 180 € NK, 3 MM Kaution, ab 1.10.
+
+Das ist eine Wohnungsanzeige. Sie ist kurz, denn viele Wörter sind abgekürzt.
+
+## Die Anzeige in normalen Wörtern
+- 2 ZKB: 2 Zimmer, Küche, Bad
+- 58 qm: 58 Quadratmeter
+- 3. OG: drittes Obergeschoss
+- Blk.: Balkon
+- EBK: Einbauküche
+- KM 620 € + 180 € NK: Kaltmiete plus Nebenkosten, zusammen 800 Euro
+- 3 MM Kaution: Die Kaution ist drei Monatsmieten hoch.
+- ab 1.10.: Die Wohnung ist ab dem ersten Oktober frei.
+
+Küche und Bad zählen nicht als Zimmer. Mehr über die Kosten steht im Text über [Kaltmiete und Warmmiete](tag:02-01).
+
+## Weitere Abkürzungen
+
+| Kurz | Lang |
+| WM | Warmmiete (mit Nebenkosten und Heizung) |
+| EG, DG | Erdgeschoss, Dachgeschoss |
+| Whg. | Wohnung |
+| ZH | Zentralheizung |
+| TG | Tiefgarage |
+| NR | Nichtraucher |
+| WG | Wohngemeinschaft |
+
+Du verstehst etwas nicht? Frag einfach: Was bedeutet „WK“ in Ihrer Anzeige? (Das ist eine Wohnküche, also eine große Küche mit Platz zum Essen.)
+
+## Was ist ein WBS?
+WBS heißt Wohnberechtigungsschein. Mit diesem Papier darfst du eine Sozialwohnung mieten. Du beantragst es bei der Stadt. Wichtig ist vor allem dein Einkommen. In Berlin gilt der WBS normalerweise ein Jahr (Stand 2026).
+
+## Deine erste Nachricht
+Guten Tag, ich interessiere mich für die 2-Zimmer-Wohnung in der Gartenstraße. Ich arbeite als Koch und möchte ab Oktober einziehen. Wann kann ich die Wohnung besichtigen?
+
+> Bezahl kein Geld für eine Wohnung, die du nicht gesehen hast.
+
+Du hast einen Termin? Dann lies die [Fragen für die Besichtigung](tag:05-19).
+
+quiz: Du liest: 3 ZKB, 2. OG, EBK, WM 950 €. Was ist richtig?
+- [ ] Die Wohnung liegt im Erdgeschoss.
+- [x] Die Wohnung hat eine Einbauküche.
+- [ ] Man bezahlt noch Nebenkosten extra zu den 950 Euro.
+! EBK heißt Einbauküche. 2. OG ist das zweite Obergeschoss. In der Warmmiete (WM) sind die Nebenkosten schon enthalten.
+=== ar
+titel: اختصارات إعلانات الشقق في ألمانيا
+seo: اختصارات إعلانات الشقق الألمانية: KM وNK وEBK
+meta: ماذا تعني 2 ZKB وEBK وKM وNK وWBS؟ اقرأ إعلان شقة ألمانيًا خطوة خطوة، مع جدول للاختصارات ورسالة أولى جاهزة إلى المؤجّر.
+alt: رجل يحمل هاتفًا وينظر إلى إعلانات شقق بقصاصات ورقية على لوحة إعلانات
+---
+{2 ZKB, 58 qm, 3. OG, Blk., EBK, KM 620 € + 180 € NK, 3 MM Kaution, ab 1.10.} يبدو كأنه شيفرة سرية، لكنه إعلان عن شقة من غرفتين وشرفة. تعال نفكّه حرفًا حرفًا.
+
+## الإعلان بكلمات كاملة
+- {2 ZKB}: {2 Zimmer, Küche, Bad} أي غرفتان ومطبخ وحمّام. لا يُحسب المطبخ والحمّام ضمن الغرف، فالمقصود غالبًا غرفة جلوس وغرفة نوم.
+- {58 qm}: {58 Quadratmeter} أي 58 مترًا مربعًا.
+- {3. OG}: {drittes Obergeschoss} الطابق الثالث فوق الأرضي.
+- {Blk.}: {Balkon} شرفة.
+- {EBK}: {Einbauküche} مطبخ مجهّز. وبعض الشقق في ألمانيا تُؤجَّر بلا مطبخ، فهذه الحروف الثلاثة مهمة.
+- {KM 620 € + 180 € NK}: إيجار أساسي مع تكاليف إضافية، والمجموع 800 يورو.
+- {3 MM Kaution}: تأمين بقيمة إيجار ثلاثة أشهر {Monatsmieten}.
+- {ab 1.10.}: الشقة متاحة من الأول من أكتوبر.
+
+تفاصيل هذه التكاليف في مقال [Kaltmiete وWarmmiete](tag:02-01).
+
+## اختصارات أخرى
+
+| الاختصار | الكلمة | المعنى |
+| {WM} | {Warmmiete} | الإيجار مع التكاليف الإضافية والتدفئة |
+| {EG, DG} | {Erdgeschoss, Dachgeschoss} | الطابق الأرضي، الطابق تحت السقف |
+| {Whg.} | {Wohnung} | شقة |
+| {ZH} | {Zentralheizung} | تدفئة مركزية |
+| {TG} | {Tiefgarage} | مرأب تحت الأرض |
+| {NR} | {Nichtraucher} | لغير المدخنين |
+| {WG} | {Wohngemeinschaft} | سكن مشترك |
+
+وإذا لم تفهم حرفًا فاسأل: {Was bedeutet „WK“ in Ihrer Anzeige?} (والجواب {Wohnküche}: مطبخ واسع يتسع للجلوس والأكل.)
+
+## ما هو WBS؟
+عبارة {WBS erforderlich} تعني أنك لا تستطيع استئجار الشقة إلا بوثيقة اسمها {Wohnberechtigungsschein}. وهي للشقق المدعومة ذات الإيجار الأقل. تقدّم الطلب إلى دائرة السكن في مدينتك، والعامل الأهم هو دخلك. وتسري الوثيقة في برلين مثلًا سنة واحدة عادة (حتى عام 2026)، لكنها لا تضمن لك شقة.
+
+## رسالتك الأولى
+{Guten Tag, ich interessiere mich für die 2-Zimmer-Wohnung in der Gartenstraße. Ich arbeite als Koch und möchte ab Oktober einziehen. Wann kann ich die Wohnung besichtigen?}
+
+أي: أنا مهتم بالشقة ذات الغرفتين في شارع {Gartenstraße}، وأعمل طاهيًا وأودّ الانتقال ابتداءً من أكتوبر. متى يمكنني معاينتها؟
+
+> لا تدفع مالًا لشقة لم ترها. والسعر المنخفض جدًا مع قصة عن مالك مقيم في الخارج علامة تحذير.
+
+وإذا حصلت على موعد فجهّز [أسئلة المعاينة](tag:05-19)، وراجع [كلمات الغرف والأثاث](tag:02-02).
+
+quiz: تقرأ: {3 ZKB, 2. OG, EBK, WM 950 €.} ما الصحيح؟
+- [ ] {Die Wohnung liegt im Erdgeschoss.}
+- [x] {Die Wohnung hat eine Einbauküche.}
+- [ ] {Man bezahlt noch Nebenkosten extra zu den 950 Euro.}
+! {EBK} مطبخ مجهّز. و{2. OG} هو الطابق الثاني فوق الأرضي، والإيجار {WM} يشمل التكاليف الإضافية {Nebenkosten}.

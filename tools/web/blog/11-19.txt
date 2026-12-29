@@ -1,0 +1,152 @@
+tag: 11-19
+stufe: B1
+slug_de: wie-frauen-1918-das-wahlrecht-bekamen
+links: b1, reading, vocabulary
+siehe: 03-08, 09-13, 11-09
+vokabeln:
+- das Wahlrecht (nur Singular) | right to vote | حق الانتخاب
+- die Wahl, -en | election | انتخابات
+- die Abgeordnete, -n | (female) member of parliament | نائبة في البرلمان
+- die Forderung, -en | demand | مطلب
+- verbieten, verbietet, hat verboten | to forbid, to ban | يمنع، يحظر
+- gleichberechtigt | having equal rights | متساوٍ في الحقوق
+- der Verein, -e | association, club | جمعية
+- die Verfassung, -en | constitution | دستور
+=== en
+titel: How women in Germany won the vote in 1918
+seo: Women's suffrage in Germany: how the vote was won in 1918
+meta: From a ban on political clubs to 37 women in the National Assembly: how women in Germany won the vote in 1918, with dates and useful German words.
+alt: People of different ages queue and vote in a sports hall, one woman drops her ballot into the box
+---
+Until 1908, women in Prussia were not even allowed to join a political association. Ten years later they could vote and be elected. The change came with a revolution, but the demand was two generations older than that.
+
+## Before 1918: seventy years of asking
+During the revolution of 1848/49 the writer Louise Otto-Peters called for political rights for women. In 1876 Hedwig Dohm put the demand for the vote plainly in a book. In 1891 the Social Democrats took women's suffrage into their party programme.
+
+The law stood in the way. The Prussian association act of 1850 kept women out of political associations and parties, and other states had similar rules. A new act for the whole empire removed this ban in 1908. Women could now join a party. They still could not vote.
+
+## Ten weeks that changed the rules
+
+| Date | What happened |
+| 9 November 1918 | the monarchy ends |
+| 12 November 1918 | the new government announces equal voting rights for women and men aged 20 and over |
+| 30 November 1918 | the new electoral law is issued |
+| 5 January 1919 | women in Baden vote for the first time, in a state election |
+| 19 January 1919 | first national election with women |
+
+The government of those weeks was called {der Rat der Volksbeauftragten}, the Council of the People's Deputies. The background to the first line is told in [9 November](tag:11-09).
+
+## The first women in parliament
+About 300 women stood for the National Assembly, and 37 were elected on 19 January, out of 423 members. In February 1919 Marie Juchacz was the first woman to speak there. In Baden Marianne Weber had already addressed the state's assembly in January.
+
+Equal voting rights did not make everything else equal. The sentence {Männer und Frauen sind gleichberechtigt} entered the [Grundgesetz](tag:05-23) in 1949, after Elisabeth Selbert had fought hard for it.
+
+Compared with other European countries, Germany was neither first nor last. Finland gave women the vote in 1906, France in the 1940s, and Switzerland at national level only in 1971.
+
+## Two halves of one right
+German distinguishes two sides of {das Wahlrecht}:
+
+- {das aktive Wahlrecht}: you may vote
+- {das passive Wahlrecht}: you may be elected
+
+In 1918 women received both at once. In a sentence: {Seit 1918 dürfen Frauen wählen und gewählt werden.}
+
+> {Die Wahl haben} also means to have a choice. The saying {Wer die Wahl hat, hat die Qual} is about hard decisions, not about politics.
+
+The international side of the story is in [Women's Day in Germany](tag:03-08). How voting works now is explained in [German elections](tag:09-13).
+
+quiz: What does {das passive Wahlrecht} mean?
+- [ ] the right not to vote
+- [x] the right to stand for election and be elected
+- [ ] the right to vote by post
+! The passive form helps you remember it: {gewählt werden} means to be elected. Voting by post is {die Briefwahl}.
+=== de
+titel: 1918: Wie Frauen in Deutschland das Wahlrecht bekamen
+seo: Frauenwahlrecht 1918 in Deutschland einfach erklärt
+meta: Vom Verbot politischer Vereine bis zu 37 Frauen in der Nationalversammlung: die Geschichte des Frauenwahlrechts in einfachem Deutsch.
+alt: Menschen verschiedenen Alters warten und wählen in einer Turnhalle, eine Frau wirft ihren Stimmzettel in die Urne
+---
+Bis 1908 durften Frauen in Preußen nicht einmal Mitglied in einem politischen Verein sein. Zehn Jahre später konnten sie wählen und gewählt werden. Wie kam es dazu?
+
+## Eine alte Forderung
+Schon in der Revolution von 1848/49 verlangte die Schriftstellerin Louise Otto-Peters politische Rechte für Frauen. 1876 forderte Hedwig Dohm in einem Buch das Wahlrecht. 1891 nahm die SPD diese Forderung in ihr Programm auf.
+
+Aber die Gesetze standen im Weg. In Preußen durften Frauen seit 1850 keine Mitglieder in politischen Vereinen und Parteien sein. Erst 1908 fiel dieses Verbot im ganzen Reich. Frauen durften nun in eine Partei eintreten, wählen durften sie noch nicht.
+
+## Von November bis Januar
+
+| Datum | Was passierte |
+| 9. November 1918 | Die Monarchie endet. |
+| 12. November 1918 | Die neue Regierung kündigt das gleiche Wahlrecht für Frauen und Männer ab 20 Jahren an. |
+| 30. November 1918 | Das neue Wahlgesetz wird erlassen. |
+| 5. Januar 1919 | Die Frauen in Baden wählen zum ersten Mal, und zwar ein Landesparlament. |
+| 19. Januar 1919 | Frauen wählen zum ersten Mal in ganz Deutschland. |
+
+Mehr über den ersten Tag in dieser Tabelle liest du im Text über den [9. November](tag:11-09).
+
+## Die ersten Frauen im Parlament
+Bei der Wahl am 19. Januar bekamen 37 Frauen einen Platz in der Nationalversammlung. Insgesamt gab es 423 Abgeordnete. Im Februar 1919 sprach dort mit Marie Juchacz zum ersten Mal eine Frau.
+
+Gleiche Rechte in allen Bereichen bedeutete das noch nicht. Der Satz „Männer und Frauen sind gleichberechtigt“ steht seit 1949 im [Grundgesetz](tag:05-23). Die Juristin Elisabeth Selbert hatte sehr dafür gekämpft.
+
+## Aktiv und passiv
+- **Das aktive Wahlrecht:** Du darfst wählen.
+- **Das passive Wahlrecht:** Du darfst gewählt werden.
+
+Frauen bekamen 1918 beides gleichzeitig.
+
+> „Die Wahl haben“ bedeutet auch: Man kann zwischen mehreren Dingen entscheiden.
+
+Wie eine Wahl heute funktioniert, erklärt der Text über [Wahlen in Deutschland](tag:09-13).
+
+quiz: Was ist das passive Wahlrecht?
+- [ ] das Recht, nicht zu wählen
+- [x] das Recht, gewählt zu werden
+- [ ] das Recht, per Post zu wählen
+! „Gewählt werden“ ist eine Passivform. Das hilft beim Merken. Wer per Post wählt, macht Briefwahl.
+=== ar
+titel: كيف حصلت النساء في ألمانيا على حق الانتخاب عام 1918؟
+seo: حق المرأة في الانتخاب في ألمانيا: ماذا حدث عام 1918؟
+meta: من منع النساء من الجمعيات السياسية إلى 37 نائبة في الجمعية الوطنية: قصة حق المرأة في الانتخاب في ألمانيا بالتواريخ، مع كلمات ألمانية مفيدة.
+alt: أشخاص من أعمار مختلفة ينتظرون ويقترعون في صالة رياضية، وامرأة تضع ورقتها في الصندوق
+---
+حتى عام 1908 لم يكن يُسمح للمرأة في بروسيا بالانضمام إلى جمعية سياسية. وبعد عشر سنوات صار من حقها أن تنتخب وأن تُنتخب. جاء التغيير مع الثورة، لكن المطالبة به سبقتها بعقود طويلة.
+
+## مطلب عمره سبعون عامًا
+في ثورة 1848/1849 طالبت الكاتبة Louise Otto-Peters بحقوق سياسية للنساء. وفي عام 1876 طالبت Hedwig Dohm بحق الانتخاب صراحة في أحد كتبها. ثم أدرج الحزب الاشتراكي الديمقراطي هذا المطلب في برنامجه عام 1891.
+
+غير أن القانون كان عائقًا. فقد منع قانون الجمعيات البروسي منذ عام 1850 النساء من دخول الجمعيات والأحزاب السياسية، ولم يُرفع المنع في الإمبراطورية كلها إلا عام 1908. عندئذ جاز للمرأة أن تنضم إلى حزب، لكنها ظلت بلا صوت في الانتخابات.
+
+## أسابيع غيّرت القواعد
+
+| التاريخ | الحدث |
+| 9 نوفمبر 1918 | نهاية الحكم الملكي |
+| 12 نوفمبر 1918 | الحكومة الجديدة تعلن حق انتخاب متساويًا للنساء والرجال من سن العشرين |
+| 30 نوفمبر 1918 | صدور قانون الانتخاب الجديد |
+| 5 يناير 1919 | نساء ولاية بادن ينتخبن أول مرة، في انتخابات برلمان الولاية |
+| 19 يناير 1919 | أول انتخابات على مستوى البلاد تشارك فيها النساء |
+
+تجد خلفية السطر الأول في مقال [التاسع من نوفمبر](tag:11-09).
+
+## أول النائبات
+ترشحت نحو 300 امرأة للجمعية الوطنية، وفازت 37 منهن في 19 يناير من أصل 423 عضوًا. وفي فبراير 1919 كانت Marie Juchacz أول امرأة تلقي كلمة فيها، وكانت Marianne Weber قد تحدثت قبلها في مجلس ولاية بادن في يناير.
+
+لم تتحقق المساواة في سائر المجالات دفعة واحدة. فجملة {Männer und Frauen sind gleichberechtigt}، أي «الرجال والنساء متساوون في الحقوق»، دخلت [الدستور الألماني](tag:05-23) عام 1949 بعد جهد كبير بذلته Elisabeth Selbert.
+
+وللمقارنة: سبقت فنلندا ألمانيا إلى هذا الحق عام 1906، وتأخرت فرنسا إلى الأربعينيات، وسويسرا على المستوى الاتحادي إلى عام 1971.
+
+## حق واحد بوجهين
+- {das aktive Wahlrecht}: حقك في أن تنتخب
+- {das passive Wahlrecht}: حقك في أن تترشح وتُنتخب
+
+الفكرة نفسها في العربية بين «ينتخِب» و«يُنتخَب»، أي بين المبني للمعلوم والمبني للمجهول. قل مثلًا: {Seit 1918 dürfen Frauen wählen und gewählt werden.}
+
+> كلمة {die Wahl} تعني الانتخابات وتعني الاختيار أيضًا. {Du hast die Wahl} معناها: الخيار لك.
+
+للجانب الدولي من القصة اقرأ [يوم المرأة في ألمانيا](tag:03-08)، ولنظام التصويت الحالي اقرأ [الانتخابات الألمانية](tag:09-13).
+
+quiz: ما معنى {das passive Wahlrecht}؟
+- [ ] الحق في الامتناع عن التصويت
+- [x] الحق في أن تترشح وأن تُنتخب
+- [ ] الحق في التصويت بالبريد
+! {gewählt werden} صيغة مبني للمجهول معناها «أن يُنتخَب المرء». أما التصويت بالبريد فاسمه {die Briefwahl}.

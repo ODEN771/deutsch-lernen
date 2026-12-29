@@ -1,0 +1,153 @@
+tag: 07-26
+stufe: B1
+slug_de: wortschatz-nachrichten-apps-medien
+links: vocabulary, reading, listening, b1
+siehe: 05-06, 01-21, 05-31
+vokabeln:
+- die Nachricht, -en | piece of news, message | خبر، رسالة
+- die Schlagzeile, -n | headline | عنوان رئيسي
+- die Meldung, -en | short report, notification | خبر قصير، إشعار
+- die Quelle, -n | source | مصدر
+- herunterladen, lädt herunter, hat heruntergeladen | to download | يحمّل (ملفًا)
+- teilen, teilt, hat geteilt | to share | يشارك (منشورًا)
+- veröffentlichen, veröffentlicht, hat veröffentlicht | to publish | ينشر
+- behaupten, behauptet, hat behauptet | to claim | يزعم
+=== en
+titel: German words for news, apps and media
+seo: German media vocabulary: news, apps and posts
+meta: From die Schlagzeile to herunterladen: German words for news, phones and social media, verbs that show who claims what, and a way to check a source.
+alt: A woman speaks at a lectern in front of flags while reporters film and take notes
+---
+{Ich habe eine Nachricht bekommen.} Did a friend write to you, or did something happen in the world? {Die Nachricht} can be both. In the plural with an article, {die Nachrichten} often means the news programme: {Ich höre um acht die Nachrichten.}
+
+## At the press conference
+The picture shows a typical scene, and it gives you a whole family of words. {Die Sprecherin} stands at the front. {Die Journalisten} ask questions. {Die Kamera läuft.} Later one of them writes {einen Artikel} or {einen Bericht}, the editorial team, {die Redaktion}, chooses {die Schlagzeile}, and the text is published: {Der Artikel wird veröffentlicht.}
+
+If the news is only two lines long, it is {eine Meldung}. If it has just come in, you read {Eilmeldung}.
+
+## On your phone
+
+| German | Example |
+| {herunterladen} | {Ich lade die App herunter.} |
+| {sich anmelden} | {Melde dich mit deiner E-Mail-Adresse an.} |
+| {teilen} | {Sie hat das Video geteilt.} |
+| {löschen} | {Ich habe den Beitrag gelöscht.} |
+| {abonnieren} | {Wir haben den Newsletter abonniert.} |
+
+{Der Beitrag} is a post or a contribution, and {der Kommentar} stands below it. You also hear English verbs with German endings: {posten, ich habe gepostet; liken, ich habe gelikt}. {Downloaden} exists too, but {herunterladen} is easier to use in a sentence.
+
+## Who says so?
+Three verbs look similar and tell you very different things:
+
+- {Die Firma teilt mit, dass …} The company announces that …
+- {Der Mann behauptet, dass …} The man claims that … We do not know whether it is true.
+- {Die Polizei bestätigt, dass …} The police confirm that …
+
+If you read {behaupten}, the writer is keeping a distance. In your own texts it helps you do the same.
+
+## Find the first source
+Many reports repeat another report. Look for the sentence that names the origin, for example {wie die Zeitung … berichtet}, and go there. Often the original says something smaller or more careful than the headline you clicked on.
+
+Then ask who runs the page. Most professional German websites must have {ein Impressum}, a page with the name and address of the people responsible. If you cannot find one, be careful.
+
+> Pictures travel without their dates. If a photo seems too perfect, use an image search and see where it appeared first.
+
+How the media landscape works, from public broadcasters to regional papers, is explained in [German newspapers, radio and TV](tag:05-06). For the spoken news, prepare your ears with these [listening tips](tag:01-21).
+
+quiz: You read: {Der Sänger behauptet, dass das Foto gefälscht ist.} What do you know for sure?
+- [ ] The photo is fake.
+- [ ] The photo is real.
+- [x] The singer says that the photo is fake.
+! {Behaupten} means to say that something is true without giving proof. The sentence does not tell you whether the singer is right.
+=== de
+titel: Wörter für Nachrichten, Apps und soziale Medien
+seo: Wortschatz Medien: Nachrichten, Apps und Quellen
+meta: Schlagzeile, Meldung, herunterladen, teilen, behaupten: Lerne wichtige Medienwörter mit Beispielen und finde heraus, woher eine Nachricht kommt.
+alt: Eine Frau spricht an einem Pult vor Fahnen, Journalisten filmen und schreiben mit
+---
+„Ich habe eine Nachricht bekommen.“ Hat dir eine Freundin geschrieben? Oder ist etwas in der Welt passiert? Das Wort „Nachricht“ passt für beides. „Die Nachrichten“ sind oft auch eine Sendung: Ich höre um acht die Nachrichten.
+
+## Bei der Pressekonferenz
+Vorn steht die Sprecherin. Die Journalisten stellen Fragen, und die Kamera läuft. Später schreibt jemand einen Artikel oder einen Bericht. Die Redaktion wählt eine Schlagzeile aus. Dann wird der Text veröffentlicht.
+
+Ein sehr kurzer Text heißt Meldung. Ist etwas gerade erst passiert, liest du manchmal das Wort „Eilmeldung“.
+
+## Auf dem Handy
+
+| Verb | Beispiel |
+| herunterladen | Ich lade die App herunter. |
+| sich anmelden | Melde dich mit deiner E-Mail-Adresse an. |
+| teilen | Sie hat das Video geteilt. |
+| löschen | Ich habe den Beitrag gelöscht. |
+| abonnieren | Wir haben den Newsletter abonniert. |
+
+Es gibt auch englische Verben mit deutschen Endungen, zum Beispiel posten: Ich habe ein Foto gepostet.
+
+## Wer sagt das?
+Achte in Texten auf diese drei Verben:
+
+- Die Firma **teilt mit**, dass sie umzieht. (Sie informiert.)
+- Der Mann **behauptet**, dass er nichts wusste. (Vielleicht stimmt es, vielleicht nicht.)
+- Die Polizei **bestätigt**, dass die Straße gesperrt ist. (Sie sagt: Ja, das ist richtig.)
+
+## Suche die erste Quelle
+Viele Texte wiederholen nur einen anderen Text. Suche deshalb einen Satz wie „wie die Zeitung berichtet“ und lies dort weiter. Das Original ist oft genauer als die Schlagzeile.
+
+Schau auch, wer die Seite macht. Die meisten professionellen Webseiten in Deutschland müssen ein Impressum haben. Dort stehen Name und Adresse. Findest du kein Impressum, dann sei vorsichtig.
+
+> Alte Fotos werden manchmal mit neuen Texten verbreitet. Mit einer Bildersuche kannst du sehen, wo ein Foto schon früher stand.
+
+Mehr über Sender und Zeitungen erfährst du im Artikel über [die deutschen Medien](tag:05-06). Gesprochene Nachrichten verstehst du mit diesen [Tipps zum Hören](tag:01-21) besser.
+
+quiz: Du liest: „Der Sänger behauptet, dass das Foto gefälscht ist.“ Was weißt du sicher?
+- [ ] Das Foto ist gefälscht.
+- [ ] Das Foto ist echt.
+- [x] Der Sänger sagt, dass das Foto gefälscht ist.
+! „Behaupten“ heißt: Jemand sagt etwas, aber es gibt noch keinen Beweis. Ob der Sänger recht hat, steht nicht im Satz.
+=== ar
+titel: مفردات الأخبار والتطبيقات والإعلام بالألمانية
+seo: مفردات الإعلام والأخبار بالألمانية مع أمثلة
+meta: من die Schlagzeile إلى herunterladen: كلمات ألمانية للأخبار والهاتف ومواقع التواصل، وأفعال تبيّن من يزعم ومن يؤكد، وطريقة لفحص المصدر.
+alt: امرأة تتحدث من منصة أمام أعلام وصحفيون يصوّرون ويكتبون
+---
+{Ich habe eine Nachricht bekommen.} هل كتب لك صديق أم حدث شيء في العالم؟ كلمة {die Nachricht} تحتمل المعنيين: «رسالة» و«خبر». أما {die Nachrichten} بالجمع فكثيرًا ما تعني نشرة الأخبار: {Ich höre um acht die Nachrichten.}
+
+## في المؤتمر الصحفي
+الصورة تعطيك عائلة كاملة من الكلمات. {Die Sprecherin} هي المتحدثة، و{die Journalisten} يطرحون الأسئلة، و{die Kamera läuft} أي الكاميرا تعمل. ثم يكتب أحدهم {einen Artikel} أو {einen Bericht}، وتختار هيئة التحرير {die Redaktion} العنوان {die Schlagzeile}، ويُنشر النص: {Der Artikel wird veröffentlicht.}
+
+الخبر القصير جدًا اسمه {die Meldung}، والخبر العاجل {die Eilmeldung}.
+
+## على هاتفك
+
+| الفعل | مثال | المعنى |
+| {herunterladen} | {Ich lade die App herunter.} | أحمّل التطبيق |
+| {sich anmelden} | {Melde dich mit deiner E-Mail-Adresse an.} | سجّل الدخول ببريدك |
+| {teilen} | {Sie hat das Video geteilt.} | شاركت الفيديو |
+| {löschen} | {Ich habe den Beitrag gelöscht.} | حذفت المنشور |
+| {abonnieren} | {Wir haben den Newsletter abonniert.} | اشتركنا في النشرة |
+
+وكما نقول في العامية «شيّرت» من الإنجليزية، تأخذ الألمانية الفعل الإنجليزي وتعطيه نهاياتها: {posten, ich habe gepostet}.
+
+## من يقول ذلك؟
+ثلاثة أفعال تتشابه في الظاهر وتختلف كثيرًا في المعنى:
+
+- {Die Firma teilt mit, dass …} تعلن الشركة أن …
+- {Der Mann behauptet, dass …} يزعم الرجل أن … ولا نعرف هل هذا صحيح.
+- {Die Polizei bestätigt, dass …} تؤكد الشرطة أن …
+
+الفرق بين {behaupten} و{bestätigen} هو الفرق نفسه بين «زعم» و«أكّد». فإذا رأيت الأول فالكاتب لا يضمن لك صحة الكلام.
+
+## ابحث عن المصدر الأول
+كثير من الأخبار ينقل عن خبر آخر. ابحث عن عبارة مثل {wie die Zeitung … berichtet}، أي «كما ذكرت الصحيفة»، واذهب إلى الأصل. وكثيرًا ما تجده أدق وأهدأ من العنوان الذي ضغطت عليه.
+
+ثم اسأل: من صاحب الموقع؟ معظم المواقع المهنية في ألمانيا ملزمة بصفحة اسمها {Impressum} فيها اسم المسؤول وعنوانه. إن لم تجدها فكن حذرًا.
+
+> الصور تنتقل من دون تواريخها. إذا شككت في صورة فاستعمل البحث بالصور لترى أين ظهرت من قبل.
+
+لتعرف الفرق بين القنوات العامة والخاصة اقرأ عن [الصحف والإذاعة والتلفزيون في ألمانيا](tag:05-06)، ولفهم الأخبار المسموعة جرّب [نصائح الاستماع](tag:01-21).
+
+quiz: تقرأ: {Der Sänger behauptet, dass das Foto gefälscht ist.} ما الذي تعرفه يقينًا؟
+- [ ] الصورة مزيفة.
+- [ ] الصورة حقيقية.
+- [x] المغني يقول إن الصورة مزيفة.
+! {Behaupten} تعني أن شخصًا يقول شيئًا من دون دليل. ولا تخبرنا الجملة هل المغني على حق.

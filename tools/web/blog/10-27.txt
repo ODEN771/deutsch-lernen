@@ -1,0 +1,161 @@
+tag: 10-27
+stufe: B1
+slug_de: redewendungen-lernen-und-richtig-benutzen
+links: vocabulary, speaking, b1
+siehe: 04-21, 08-02, 10-10
+vokabeln:
+- die Redewendung, -en | idiom | تعبير اصطلاحي
+- die Bedeutung, -en | meaning | معنى
+- wörtlich | literal, literally | حرفي، حرفيًا
+- umgangssprachlich | colloquial | عامّي، دارج
+- passen, passt, hat gepasst | to fit, to suit | يناسب
+- merken (sich), merkt sich, hat sich gemerkt | to remember, to memorise | يحفظ في ذاكرته
+- übertreiben, übertreibt, hat übertrieben | to overdo, to exaggerate | يبالغ
+- der Zusammenhang, ¨-e | context | سياق
+=== en
+titel: How to learn German idioms without sounding strange
+seo: How to learn German idioms and use them naturally
+meta: Understand many German idioms, use only a few: how to judge the tone, note an idiom so it stays, and test it safely, with four useful examples.
+alt: A woman and a man with coffee cups chat on a park bench, with empty speech bubbles above them
+---
+An idiom in the wrong place is worse than no idiom at all. Tell your new boss {Ich verstehe nur Bahnhof} and the grammar is perfect, but the tone is off. The good news: you need to understand many idioms, yet you can speak very well with only a handful.
+
+## Two lists, not one
+Divide what you meet into two groups.
+
+1. **To understand:** everything you hear in series, at work or on the train. Knowing the meaning is enough.
+2. **To use:** five to ten idioms that suit your life and that you have heard several times from different people.
+
+An idiom moves from list one to list two only when you know who says it, to whom, and in what mood.
+
+## Check the tone first
+
+| Idiom | Meaning | Where it fits |
+| {den Nagel auf den Kopf treffen} | to be exactly right | almost everywhere |
+| {ins Fettnäpfchen treten} | to say something embarrassing by mistake | friends, colleagues |
+| {nur Bahnhof verstehen} | to understand nothing | friends, relaxed teams |
+| {Das ist nicht mein Bier.} | That's not my problem. | close friends only, can sound rude |
+
+The dictionary helps. Look for the label {umgangssprachlich} or {ugs.}, which means colloquial. {Salopp} is even more casual, and {veraltet} means outdated. More about such labels is in [how to use a dictionary](tag:09-12).
+
+## Write down a scene
+A list with "idiom = translation" is soon forgotten. Note three things instead:
+
+- **The whole phrase with its verb:** {den Nagel auf den Kopf treffen}
+- **A sentence from your life:** {Mit deiner Kritik hast du den Nagel auf den Kopf getroffen.}
+- **Who said it:** Karim, in the break, laughing
+
+Keep the words exactly as they are. You change only the verb and the person: {Ich bin ins Fettnäpfchen getreten. Sie ist ins Fettnäpfchen getreten.} And do not translate idioms from your own language word for word. If you want to share one, announce it: {Bei uns sagt man: …} That often starts a nice conversation.
+
+## Test it safely
+Try a new idiom with somebody you know well, and ask straight away:
+
+- {Sagt man das so?} Do people say it like that?
+- {Klingt das altmodisch?} Does it sound old-fashioned?
+- {Kann ich das auch im Büro sagen?} Can I say that at the office too?
+
+> One idiom per conversation is plenty. Three in a row sound like a textbook.
+
+If you do not know an idiom, ask: {Was bedeutet das genau?} Nobody expects you to guess it from the words. For your first collection, try [idioms with animals](tag:04-21) or [idioms with numbers](tag:08-02).
+
+quiz: You are in a job interview and have not understood a question. Which sentence fits best?
+- [ ] {Ich verstehe nur Bahnhof.}
+- [ ] {Das ist nicht mein Bier.}
+- [x] {Könnten Sie die Frage bitte noch einmal wiederholen?}
+! In a formal situation a neutral, polite sentence is the safe choice. {Ich verstehe nur Bahnhof} is colloquial, and {Das ist nicht mein Bier} would sound rude.
+=== de
+titel: Redewendungen lernen: Welche passt wann?
+seo: Redewendungen lernen und richtig benutzen: Tipps
+meta: Viele Redewendungen verstehen, wenige benutzen: So erkennst du den Ton, schreibst dir gute Beispiele auf und probierst neue Ausdrücke aus.
+alt: Eine Frau und ein Mann mit Kaffeebechern unterhalten sich auf einer Parkbank, über ihnen sind leere Sprechblasen
+---
+„Ich verstehe nur Bahnhof“ ist ein guter Satz unter Freunden. Im Gespräch mit einer neuen Chefin passt er meistens nicht. Eine Redewendung muss also nicht nur richtig sein, sie muss auch zur Situation passen.
+
+## Zwei Listen
+1. **Verstehen:** Hier steht alles, was du hörst oder liest. Die Bedeutung reicht.
+2. **Benutzen:** Hier stehen nur fünf bis zehn Redewendungen. Du hast sie schon oft gehört, und sie passen zu deinem Leben.
+
+## Der Ton ist wichtig
+
+| Redewendung | Bedeutung | Wo passt sie? |
+| den Nagel auf den Kopf treffen | genau das Richtige sagen | fast überall |
+| ins Fettnäpfchen treten | aus Versehen etwas Peinliches sagen | bei Freunden und Kollegen |
+| nur Bahnhof verstehen | gar nichts verstehen | bei Freunden |
+| Das ist nicht mein Bier. | Das ist nicht mein Problem. | nur bei guten Freunden, klingt schnell unhöflich |
+
+Im Wörterbuch findest du oft die Abkürzung „ugs.“. Das heißt umgangssprachlich. Mehr dazu liest du im Artikel über das [Wörterbuch](tag:09-12).
+
+## Schreib eine Szene auf
+Notiere nicht nur die Übersetzung. Besser sind drei Informationen:
+
+- der ganze Ausdruck mit Verb: ins Fettnäpfchen treten
+- ein Satz aus deinem Leben: Gestern bin ich ins Fettnäpfchen getreten.
+- die Person, die es gesagt hat
+
+Ändere die Wörter nicht. Nur das Verb und die Person sind anders. Übersetze auch keine Redewendung aus deiner Sprache Wort für Wort. Du kannst aber sagen: „Bei uns sagt man: …“
+
+## Probier es aus
+Benutze eine neue Redewendung zuerst bei Menschen, die du gut kennst. Frag danach:
+
+- Sagt man das so?
+- Klingt das altmodisch?
+- Kann ich das auch im Büro sagen?
+
+> Eine Redewendung pro Gespräch ist genug.
+
+Für den Anfang gibt es Redewendungen [mit Tieren](tag:04-21) und [mit Zahlen](tag:08-02).
+
+quiz: Du bist in einem Vorstellungsgespräch und hast eine Frage nicht verstanden. Welcher Satz passt am besten?
+- [ ] Ich verstehe nur Bahnhof.
+- [ ] Das ist nicht mein Bier.
+- [x] Könnten Sie die Frage bitte noch einmal wiederholen?
+! In einer formellen Situation ist ein neutraler, höflicher Satz richtig. Die beiden anderen Sätze sind umgangssprachlich.
+=== ar
+titel: كيف تتعلم التعابير الألمانية وتستعملها في مكانها؟
+seo: تعلم التعابير الاصطلاحية الألمانية واستعمالها
+meta: افهم تعابير كثيرة واستعمل قليلًا منها: كيف تعرف إن كان التعبير رسميًا أم عاميًا، وكيف تحفظه في سياقه، وأربعة أمثلة ألمانية مع شرحها.
+alt: امرأة ورجل يحملان كوبي قهوة ويتحدثان على مقعد في حديقة وفوقهما فقاعات كلام فارغة
+---
+لو قال لك متعلم للعربية في اجتماع رسمي مثلًا شعبيًا من مسلسل، لفهمته وابتسمت، لكنك ستشعر أن المكان غير مناسب. هذا ما يحدث حين تقول لمديرك الجديد {Ich verstehe nur Bahnhof}. القواعد سليمة، والنبرة ليست كذلك.
+
+## قائمتان لا قائمة واحدة
+1. **للفهم:** كل ما تسمعه في المسلسلات والعمل والقطار. يكفي أن تعرف معناه.
+2. **للاستعمال:** من خمسة إلى عشرة تعابير تناسب حياتك، وسمعتها مرات من أشخاص مختلفين.
+
+لا تنقل تعبيرًا إلى القائمة الثانية قبل أن تعرف من يقوله ولمن وفي أي مزاج.
+
+## اعرف النبرة أولًا
+
+| التعبير | المعنى | أين يناسب؟ |
+| {den Nagel auf den Kopf treffen} | أصاب كبد الحقيقة | في كل مكان تقريبًا |
+| {ins Fettnäpfchen treten} | قال شيئًا محرجًا من غير قصد | مع الأصدقاء والزملاء |
+| {nur Bahnhof verstehen} | لم يفهم شيئًا | مع الأصدقاء |
+| {Das ist nicht mein Bier.} | هذا ليس شأني | مع المقربين فقط، وقد يبدو فظًا |
+
+ابحث في القاموس عن {umgangssprachlich} أو اختصارها {ugs.}، ومعناها «دارج»، وعن {veraltet} أي «قديم لم يعد مستعملًا». وتجد المزيد في مقال [استعمال القاموس](tag:09-12).
+
+## سجّل موقفًا لا ترجمة
+السطر الذي فيه تعبير وترجمته يُنسى سريعًا. اكتب بدلًا منه ثلاثة أشياء:
+
+- **التعبير كاملًا مع فعله:** {ins Fettnäpfchen treten}
+- **جملة من حياتك:** {Gestern bin ich ins Fettnäpfchen getreten.} أمس قلت شيئًا محرجًا.
+- **من قاله ومتى:** زميلك كريم، في الاستراحة، وهو يضحك
+
+لا تغيّر كلمات التعبير، فالمتغير هو الفعل والشخص فقط. ولا تترجم أمثالنا حرفيًا وتنتظر أن يفهمها السامع. قدّم لها بعبارة {Bei uns sagt man: …} أي «يقال عندنا»، وغالبًا ما يبدأ بها حديث لطيف.
+
+## جرّبه مع من تعرف
+استعمل التعبير الجديد أولًا مع شخص قريب منك، ثم اسأله:
+
+- {Sagt man das so?} هل يقال هكذا؟
+- {Klingt das altmodisch?} هل يبدو قديمًا؟
+- {Kann ich das auch im Büro sagen?} هل أستطيع قوله في المكتب أيضًا؟
+
+> تعبير واحد في الحديث يكفي. وإذا سمعت تعبيرًا لا تعرفه فاسأل ببساطة: {Was bedeutet das genau?} ماذا يعني هذا بالضبط؟
+
+يمكنك أن تبدأ مجموعتك من [تعابير الحيوانات](tag:04-21) أو [تعابير الأرقام](tag:08-02).
+
+quiz: أنت في مقابلة عمل ولم تفهم السؤال. أي جملة هي الأنسب؟
+- [ ] {Ich verstehe nur Bahnhof.}
+- [ ] {Das ist nicht mein Bier.}
+- [x] {Könnten Sie die Frage bitte noch einmal wiederholen?}
+! الموقف رسمي، فاختر جملة محايدة ومهذبة: «هل يمكنكم إعادة السؤال من فضلكم؟». الجملة الأولى دارجة، والثانية تبدو فظة.

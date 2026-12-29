@@ -1,0 +1,142 @@
+tag: 05-04
+stufe: B1
+slug_de: shadowing-deutsch-sprechen-ueben
+links: speaking, listening, b1
+siehe: 02-04, 01-21, 03-30
+vokabeln:
+- nachsprechen, spricht nach, hat nachgesprochen | to repeat aloud | يردّد بعد المتكلم
+- die Aufnahme, -n | recording | تسجيل
+- die Betonung, -en | stress, emphasis | النبر
+- betonen, betont, hat betont | to stress | يشدّد على
+- die Silbe, -n | syllable | مقطع لفظي
+- die Satzmelodie, -n | intonation | نغمة الجملة
+- flüssig | fluent, flowing | بطلاقة، سلس
+=== en
+titel: Shadowing: copy the rhythm of German
+seo: Shadowing in German: train rhythm and intonation
+meta: Shadowing means speaking along with a recording, a moment behind the voice. Learn how to do it with German audio in five steps and ten minutes a day.
+alt: A woman holds a long note, a metronome ticks and a man speaks short sounds
+---
+Put on headphones, start a recording and speak along, about half a second behind the voice. You do not wait for the end of the sentence. You follow it like a shadow, and that is where the name shadowing comes from.
+
+## What you are copying
+German has a beat. In every word one syllable is stronger than the others, and in a sentence only the important words carry the full weight. The syllables between them become short.
+
+Take {Ich fahre morgen nach Berlin.} The stress falls on **fah**, **mor** and **lin**. The endings of {fahre} and {morgen} almost disappear. With equal weight on every syllable, a sentence is hard to follow even if each sound is right.
+
+Stress can even change the meaning. {Umfahren} with the stress on **um** means to knock something over with a vehicle. With the stress on **fah** it means to drive around it.
+
+## Five steps, one short recording
+Choose 20 to 30 seconds of clear speech with a written text. You should already understand nearly all of it.
+
+1. **Listen** once without speaking.
+2. **Mark** the stressed syllables in the text and the places where the voice pauses.
+3. **Hum along.** Only the melody, no words.
+4. **Speak along** with the text in front of you, quietly at first.
+5. **Speak along without the text.** If you lose the voice, do not stop. Jump back in at the next pause.
+
+Record yourself in the last round and compare. Listen only for rhythm and pauses this time. Single sounds such as {ü} or {ch} are another job, described in our article on [German pronunciation](tag:02-04).
+
+## What you can expect
+Shadowing was used in the training of interpreters long before language learners discovered it. In a small study published in 2017 by Foote and McDonough, learners of English practised with short dialogues on a mobile device. Afterwards they were easier to understand and spoke more fluently, but their accent as such had not become significantly weaker. That is a sensible goal: be clear, not perfect.
+
+It does not replace conversation, because you never have to find your own words.
+
+## Three common mistakes
+- **The text is too hard.** If you do not know what you are saying, you only produce noise.
+- **The recording is too fast.** Start slower and finish at normal speed. In our lessons the audio can be set between 0.75 and 1.5.
+- **A new text every day.** Stay with one recording for a week.
+
+> Ten minutes are plenty. After that, ear and mouth get tired.
+
+If you often lose the voice because you cannot catch the words, first train with the [listening method in three rounds](tag:01-21). More ideas for practising aloud are on the page [speaking German](page:speaking).
+
+quiz: Which syllable is stressed in {bezahlen}?
+- [ ] {be-}
+- [x] {-zah-}
+- [ ] {-len}
+! The prefix {be-} is never stressed, and neither is the ending {-en}. The stress falls on the stem: be-ZAH-len.
+=== de
+titel: Shadowing: Sprich mit und lerne den Rhythmus
+seo: Shadowing auf Deutsch: So übst du den Rhythmus
+meta: Beim Shadowing sprichst du fast gleichzeitig mit einer Aufnahme mit. So trainierst du Betonung und Satzmelodie in fünf einfachen Schritten.
+alt: Eine Frau singt einen langen Ton, ein Metronom tickt, ein Mann spricht kurze Laute
+---
+Du hörst eine Aufnahme und sprichst mit, etwa eine halbe Sekunde später. Du wartest nicht, bis der Satz zu Ende ist. Wie ein Schatten folgst du der Stimme. Deshalb heißt die Methode „Shadowing“.
+
+## Was du dabei lernst
+Deutsch hat einen klaren Rhythmus. In jedem Wort ist eine Silbe stärker als die anderen. Im Satz „Ich fahre morgen nach Berlin“ betont man **fah**, **mor** und **lin**. Die Silben dazwischen sind kurz und schwach.
+
+Manchmal ändert die Betonung sogar die Bedeutung. Bei „umfahren“ mit Betonung auf **um** fährt man etwas um, und es liegt am Boden. Mit Betonung auf **fah** fährt man um etwas herum.
+
+## So geht es
+Nimm eine Aufnahme von 20 bis 30 Sekunden. Du solltest fast alles verstehen und den Text dazu haben.
+
+1. Hör einmal nur zu.
+2. Markiere die betonten Silben und die Pausen.
+3. Summe die Melodie mit, ohne Wörter.
+4. Sprich mit und lies dabei den Text.
+5. Sprich ohne Text mit. Wenn du nicht mehr mitkommst, steig nach der nächsten Pause wieder ein.
+
+Nimm dich beim letzten Mal auf und vergleiche. Achte dabei nur auf Rhythmus und Pausen. Wie du einzelne Laute übst, liest du im Text über die [Aussprache](tag:02-04).
+
+## Was die Methode kann
+In einer kleinen Studie aus dem Jahr 2017 übten Englischlernende mit kurzen Dialogen. Danach konnte man sie besser verstehen, und sie sprachen flüssiger. Ihr Akzent war aber nicht deutlich schwächer. Das ist kein Problem, denn du musst verständlich sprechen, nicht perfekt.
+
+Ein Gespräch ersetzt Shadowing nicht. Du sprichst ja nur fremde Sätze nach und suchst keine eigenen Wörter.
+
+## Typische Fehler
+- Der Text ist zu schwer.
+- Die Aufnahme ist zu schnell. Beginne langsamer.
+- Du nimmst jeden Tag einen neuen Text. Bleib lieber eine Woche bei demselben.
+
+> Zehn Minuten am Tag genügen. Danach werden Ohr und Mund müde.
+
+quiz: Welche Silbe betont man in „bezahlen“?
+- [ ] be-
+- [x] -zah-
+- [ ] -len
+! Die Vorsilbe „be-“ ist nie betont, die Endung „-en“ auch nicht. Man sagt: be-ZAH-len.
+=== ar
+titel: طريقة Shadowing: قلّد إيقاع الألمانية
+seo: طريقة Shadowing لتحسين النطق بالألمانية
+meta: تكلّم مع التسجيل في الوقت نفسه تقريبًا، كظلّ يتبع الصوت. خمس خطوات عملية لتتقن نبر الكلمات الألمانية ونغمة الجملة في عشر دقائق يوميًا.
+alt: امرأة تمدّ نغمة طويلة، وبندول إيقاع يدق، ورجل ينطق أصواتًا قصيرة
+---
+ضع السماعات، وشغّل تسجيلًا قصيرًا، وتكلّم مع المتحدث متأخرًا عنه نصف ثانية تقريبًا. لا تنتظر نهاية الجملة، بل اتبع الصوت كما يتبعك ظلك. ومن هنا جاء اسم الطريقة: {Shadowing}، من كلمة إنجليزية معناها الظل.
+
+## ما الذي تقلّده؟
+للألمانية إيقاع واضح. في كل كلمة مقطع أقوى من غيره، وما بين المقاطع القوية يُنطق قصيرًا وخفيفًا. في جملة {Ich fahre morgen nach Berlin} يقع النبر على {fah} و{mor} و{lin}.
+
+في العربية يمكن غالبًا توقّع موضع النبر من بنية الكلمة وطول مقاطعها، ولا يغيّر النبر المعنى عادةً. أما في الألمانية فقد يغيّره. الفعل {umfahren} بنبر على {um} يعني أن تصدم شيئًا بالسيارة فتوقعه، وبنبر على {fah} يعني أن تدور حوله.
+
+## خمس خطوات مع تسجيل واحد
+اختر مقطعًا من 20 إلى 30 ثانية له نص مكتوب، وتأكد من أنك تفهم معظمه.
+
+1. استمع مرة واحدة دون كلام.
+2. ضع علامة على المقاطع المنبورة وأماكن التوقف.
+3. دندن مع الصوت باللحن فقط، من دون كلمات.
+4. تكلّم مع التسجيل والنص أمامك.
+5. تكلّم من دون النص. إذا فاتك شيء فلا تتوقف، بل التحق بالصوت بعد الوقفة التالية.
+
+سجّل صوتك في المرة الأخيرة وقارن، وركّز على الإيقاع والوقفات وحدها. أما الأصوات المفردة مثل {ü} و{ch} فلها مقال خاص عن [نطق الألمانية](tag:02-04).
+
+## ماذا تتوقع؟
+في دراسة صغيرة نُشرت عام 2017 تدرّب متعلمون للإنجليزية بهذه الطريقة على حوارات قصيرة. وبعدها صار كلامهم أوضح وأكثر سلاسة، لكن لكنتهم لم تضعف بدرجة ملحوظة. وهذا هدف معقول: أن يفهمك الناس، لا أن تخفي أصلك.
+
+ولا تغني الطريقة عن المحادثة، لأنك تردد كلام غيرك ولا تبحث عن كلماتك.
+
+## أخطاء شائعة
+- نص أصعب من مستواك، فتردد أصواتًا لا تفهمها.
+- تسجيل سريع جدًا. ابدأ أبطأ ثم عُد إلى السرعة العادية، ويمكن ضبط سرعة الصوت في دروسنا بين 0.75 و1.5.
+- نص جديد كل يوم. الأفضل أن تبقى أسبوعًا مع التسجيل نفسه.
+
+> عشر دقائق تكفي، فبعدها يتعب السمع واللسان وتقل الفائدة.
+
+وإذا كنت لا تلتقط الكلمات أصلًا، فابدأ بـ [طريقة الاستماع في ثلاث جولات](tag:01-21).
+
+quiz: أي مقطع يقع عليه النبر في كلمة {bezahlen}؟
+- [ ] {be-}
+- [x] {-zah-}
+- [ ] {-len}
+! السابقة {be-} لا تُنبر أبدًا، وكذلك النهاية {-en}. يقع النبر على جذر الفعل: be-ZAH-len.

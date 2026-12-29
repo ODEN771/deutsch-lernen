@@ -1,0 +1,172 @@
+tag: 12-02
+stufe: A1
+slug_de: geschenke-wortschatz-deutsch
+links: vocabulary, a1, speaking
+siehe: 11-27, 02-20, 12-19
+vokabeln:
+- das Geschenk, -e | present, gift | هدية
+- schenken, schenkt, hat geschenkt | to give (as a present) | يُهدي
+- bekommen, bekommt, hat bekommen | to get, to receive | يحصل على
+- einpacken, packt ein, hat eingepackt | to wrap | يغلّف
+- auspacken, packt aus, hat ausgepackt | to unwrap | يفتح (هدية)
+- der Gutschein, -e | voucher | قسيمة
+- die Überraschung, -en | surprise | مفاجأة
+- sich wünschen, wünscht sich, hat sich gewünscht | to wish for | يتمنى
+=== en
+titel: German words for giving presents
+seo: German gift words: schenken, einpacken, auspacken
+meta: Geschenk, Schleife, Gutschein: simple German words for giving and getting presents, with short sentences for the moment you unwrap one.
+alt: A woman hands her friend a present with a red bow, a man claps, and a birthday cake with candles is on the table
+---
+{Für mich? Danke!} Two or three words are enough when someone puts a present into your hands. A few more help you to say what is inside, who it is for and whether you like it.
+
+## Four verbs, one present
+Follow the present from the shop to the table:
+
+1. {Ich kaufe ein Geschenk.} I buy a present.
+2. {Ich packe das Geschenk ein.} I wrap the present.
+3. {Ich schenke Mia das Buch.} I give Mia the book.
+4. {Mia packt das Geschenk aus.} Mia unwraps the present.
+
+{Ein} and {aus} are opposites here. {Einpacken} puts the paper on, {auspacken} takes it off. The small part goes to the end of the sentence, as with all [separable verbs](tag:01-29).
+
+{Schenken} is only for presents. If you pass the salt or a pen, say {geben}: {Ich gebe dir den Stift.}
+
+## Things you need
+
+| German | English |
+| {das Geschenkpapier} | wrapping paper |
+| {die Schleife, -n} | bow, ribbon |
+| {die Schere, -n} | scissors |
+| {die Karte, -n} | card |
+| {der Gutschein, -e} | voucher |
+
+{Die Schere} is singular in German: one thing, one word. And do not write {Gift} on your parcel. It is a real German word, but it means [poison](tag:02-20).
+
+## Ask what someone would like
+- {Was wünschst du dir?} What would you like?
+- {Ich wünsche mir ein Buch.} I would like a book.
+- {Ich brauche nichts, danke.} I don't need anything, thank you.
+
+Children often write a {Wunschzettel}. {Der Wunsch} is the wish and {der Zettel} is a piece of paper, so it is a list of wishes.
+
+No idea what to buy? A voucher is easy, and so is time together: {Ich schenke dir einen Gutschein für ein Abendessen.} You cook, your friend eats.
+
+## The moment you open it
+- {Darf ich es auspacken?} May I open it?
+- {Oh, wie schön! Vielen Dank!} Oh, how lovely! Thank you very much!
+- {Das ist eine tolle Überraschung.} That is a great surprise.
+- {Das ist genau richtig.} That is just right.
+
+> Is it not quite right? Thank the person first. A quiet question can wait until later: {Kann ich es umtauschen?} Can I exchange it?
+
+These sentences work all year, for birthdays, visits and holidays of every kind. For December there are more [Christmas words](tag:11-27).
+
+quiz: The present is on the table. You want to see what is inside. What do you do?
+- [ ] {Ich packe das Geschenk ein.}
+- [x] {Ich packe das Geschenk aus.}
+- [ ] {Ich kaufe das Geschenk.}
+! {Auspacken} means to take the paper off. {Einpacken} is the opposite: you put paper around the present.
+=== de
+titel: Geschenke: einfache Wörter und Sätze
+seo: Wortschatz Geschenke: schenken, einpacken, auspacken
+meta: Du möchtest etwas schenken oder bekommst ein Geschenk? Lerne wichtige Wörter wie Schleife, Gutschein und auspacken mit kurzen Sätzen für A1.
+alt: Eine Frau gibt ihrer Freundin ein Geschenk mit roter Schleife, ein Mann klatscht, auf dem Tisch steht ein Kuchen mit Kerzen
+---
+„Für mich? Danke!“ Das kannst du immer sagen, wenn du ein Geschenk bekommst. Hier findest du noch mehr Wörter und Sätze.
+
+## Vier Verben
+1. Ich kaufe ein Geschenk.
+2. Ich packe das Geschenk ein.
+3. Ich schenke Mia das Buch.
+4. Mia packt das Geschenk aus.
+
+Einpacken: Das Papier kommt um das Geschenk. Auspacken: Das Papier kommt weg. Das kleine Wort steht am Ende. Mehr dazu liest du bei den [trennbaren Verben](tag:01-29).
+
+„Schenken“ sagst du nur bei Geschenken. Deine Kollegin braucht kurz einen Stift? Dann sagst du: Ich gebe dir den Stift.
+
+## Das brauchst du
+
+| Wort | Das machst du damit |
+| das Geschenkpapier | Du packst das Geschenk ein. |
+| die Schere | Du schneidest das Papier. |
+| die Schleife | Sie macht das Geschenk schön. |
+| die Karte | Du schreibst einen Gruß. |
+
+Du hast keine Idee? Dann nimm einen Gutschein: Ich schenke dir einen Gutschein für ein Abendessen.
+
+## Was wünschst du dir?
+- Was wünschst du dir?
+- Ich wünsche mir ein Buch.
+- Ich brauche nichts, danke.
+
+Viele Kinder schreiben einen Wunschzettel. Auf dem Zettel stehen ihre Wünsche.
+
+## Du packst das Geschenk aus
+- Darf ich es auspacken?
+- Oh, wie schön! Vielen Dank!
+- Das ist eine tolle Überraschung.
+- Das ist genau richtig.
+
+> Das Geschenk passt nicht? Sag zuerst danke. Später kannst du fragen: Kann ich es umtauschen?
+
+Die Sätze passen das ganze Jahr, zum Beispiel am Geburtstag. Für den Dezember gibt es auch [Wörter zu Weihnachten](tag:11-27).
+
+quiz: Das Geschenk liegt auf dem Tisch. Du möchtest sehen, was drin ist. Was machst du?
+- [ ] Ich packe das Geschenk ein.
+- [x] Ich packe das Geschenk aus.
+- [ ] Ich kaufe das Geschenk.
+! „Auspacken“ heißt: Das Papier kommt weg. „Einpacken“ ist das Gegenteil: Das Papier kommt um das Geschenk.
+=== ar
+titel: كلمات الهدايا بالألمانية: من الشراء إلى فتح الهدية
+seo: كلمات الهدايا بالألمانية للمبتدئين مع جمل قصيرة
+meta: كيف تقول أغلّف الهدية وأفتحها وماذا تتمنى؟ كلمات ألمانية سهلة عن الهدايا مع أدواتها، وجمل قصيرة تقولها حين تقدّم هدية أو تستلمها.
+alt: امرأة تقدّم لصديقتها هدية بشريط أحمر ورجل يصفّق، وعلى الطاولة كعكة عيد ميلاد عليها شموع
+---
+{Für mich? Danke!} لي أنا؟ شكرًا! تكفيك هذه الكلمات حين يضع أحدهم هدية بين يديك. ومع بضع كلمات أخرى تستطيع أن تسأل عمّا بداخلها، وأن تعبّر عن فرحتك بها.
+
+## أربعة أفعال لهدية واحدة
+1. {Ich kaufe ein Geschenk.} أشتري هدية.
+2. {Ich packe das Geschenk ein.} أغلّف الهدية.
+3. {Ich schenke Mia das Buch.} أهدي ميا الكتاب.
+4. {Mia packt das Geschenk aus.} ميا تفتح الهدية.
+
+الفرق بين {einpacken} و{auspacken} في الجزء الأول فقط: {ein} لوضع الورق و{aus} لإزالته. وينتقل هذا الجزء إلى آخر الجملة، كما في كل [الأفعال المنفصلة](tag:01-29).
+
+وانتبه إلى الفرق بين {schenken} و{geben}. الأول معناه «يُهدي»، والثاني «يعطي». فإذا ناولت زميلك قلمًا فقل {Ich gebe dir den Stift}، وإلا ظن أنه صار له.
+
+## أدوات التغليف
+
+| بالألمانية | بالعربية |
+| {das Geschenkpapier} | ورق الهدايا |
+| {die Schleife, -n} | شريط معقود، فيونكة |
+| {die Schere, -n} | مقص |
+| {die Karte, -n} | بطاقة |
+| {der Gutschein, -e} | قسيمة هدية |
+
+الهدية مؤنثة عندنا، أما {das Geschenk} فمحايد. ولا تكتب كلمة {Gift} على الهدية، فمعناها بالألمانية [سمّ](tag:02-20).
+
+## اسأل عن الأمنيات
+- {Was wünschst du dir?} ماذا تتمنى أن تُهدى؟
+- {Ich wünsche mir ein Buch.} أتمنى كتابًا.
+- {Ich brauche nichts, danke.} لا أحتاج إلى شيء، شكرًا.
+
+يكتب أطفال كثيرون {Wunschzettel}، أي ورقة أمنيات: {der Wunsch} هو الأمنية و{der Zettel} هو الورقة الصغيرة.
+
+وإن لم تجد فكرة فأهدِ وقتك: {Ich schenke dir einen Gutschein für ein Abendessen.} أهديك قسيمة عشاء، أي أنك ستطبخ له.
+
+## لحظة فتح الهدية
+- {Darf ich es auspacken?} هل يمكنني أن أفتحها؟
+- {Oh, wie schön! Vielen Dank!} ما أجملها! شكرًا جزيلًا!
+- {Das ist eine tolle Überraschung.} إنها مفاجأة رائعة.
+- {Das ist genau richtig.} هذا هو المناسب تمامًا.
+
+> إن لم تناسبك الهدية فاشكر صاحبها أولًا، ثم اسأل لاحقًا بهدوء: {Kann ich es umtauschen?} هل يمكنني استبدالها؟
+
+تصلح هذه الجمل لأعياد الميلاد والزيارات وكل مناسبة. ولشهر ديسمبر جمعنا لك [كلمات عيد الميلاد](tag:11-27).
+
+quiz: الهدية على الطاولة وتريد أن ترى ما بداخلها. ماذا تفعل؟
+- [ ] {Ich packe das Geschenk ein.}
+- [x] {Ich packe das Geschenk aus.}
+- [ ] {Ich kaufe das Geschenk.}
+! {Auspacken} تعني إزالة الورق عن الهدية. و{einpacken} عكسها: تلفّ الهدية بالورق.

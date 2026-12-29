@@ -1,0 +1,144 @@
+tag: 02-21
+stufe: A2
+slug_de: perfekt-mit-haben-oder-sein
+links: grammar, a2, exercises
+siehe: 01-29, 01-11, 02-28
+vokabeln:
+- die Reise, -n | trip, journey | رحلة
+- der Koffer, - | suitcase | حقيبة سفر
+- fahren, fährt, ist gefahren | to go (by vehicle) | يذهب (بوسيلة نقل)
+- fliegen, fliegt, ist geflogen | to fly | يسافر بالطائرة
+- bleiben, bleibt, ist geblieben | to stay | يبقى
+- passieren, passiert, ist passiert | to happen | يحدث
+- einschlafen, schläft ein, ist eingeschlafen | to fall asleep | يغفو، ينام
+- packen, packt, hat gepackt | to pack | يحزم
+=== en
+titel: Perfekt with haben or sein?
+seo: Perfekt with haben or sein: the rule and examples
+meta: Ich habe gepackt, but ich bin gefahren. Learn when the German Perfekt takes sein, which three verbs to memorise and what changes in the south.
+alt: Two people plan a journey with a map, photos and a suitcase
+---
+{Ich habe den Koffer gepackt, und dann bin ich nach Wien gefahren.} One short story about a trip, and already both helper verbs appear. Most German verbs take {haben}. A smaller group takes {sein}, and you can recognise nearly all of it with two questions.
+
+## Start with {haben}
+If you do something to a thing or a person, the verb has an accusative object and takes {haben}: {Wir haben eine Karte gekauft. Ich habe Fotos gemacht.}
+
+Reflexive verbs take {haben} too: {Ich habe mich gefreut.} So do most activities that simply last for a while: {Ich habe gearbeitet. Du hast lange geschlafen.}
+
+## Two questions that lead to {sein}
+Look at verbs without an accusative object and ask:
+
+1. **Does someone get from A to B?** {Ich bin nach Hause gegangen. Sie ist nach Rom geflogen. Wir sind um acht angekommen.}
+2. **Does a state change?** {Das Kind ist eingeschlafen. Ich bin früh aufgewacht. Die Blumen sind schnell gewachsen.}
+
+Compare the pair {schlafen} and {einschlafen}. Sleeping is a state that goes on, so it takes {haben}. Falling asleep is the change from awake to asleep, so it takes {sein}.
+
+Three common verbs do not fit the picture. Learn them by heart: {sein} ({ich bin gewesen}), {bleiben} ({ich bin geblieben}) and {passieren} ({es ist passiert}).
+
+## The same trip, sorted
+
+| With {haben} | With {sein} |
+| {Ich habe Tickets gekauft.} | {Ich bin zum Bahnhof gegangen.} |
+| {Ich habe im Zug gelesen.} | {Ich bin im Zug eingeschlafen.} |
+| {Ich habe das Museum besucht.} | {Ich bin zwei Tage geblieben.} |
+
+## Two details worth knowing
+**An object can change the choice.** {Ich bin nach Köln gefahren} tells us where you went. In {Ich habe das Auto gefahren}, the car is the accusative object, so {haben} is right.
+
+**The south does one thing differently.** With {sitzen}, {stehen} and {liegen}, standard German in most of Germany uses {haben}: {Ich habe lange gesessen.} In southern Germany, Austria and Switzerland you will often hear {Ich bin lange gesessen}. That is normal there. If you are unsure, use {haben} with these three.
+
+> Write the full form on your flashcard: {ist gefahren}, {hat gekauft}. Then the helper verb comes to mind together with the participle.
+
+Verbs such as {ankommen} and {aufwachen} put {ge} in the middle. If that looks strange, read about [separable verbs](tag:01-29). More structures are explained on the [grammar page](page:grammar).
+
+quiz: Complete the sentence: {Der Film war langweilig. Ich ___ eingeschlafen.}
+- [ ] {habe}
+- [x] {bin}
+- [ ] {hat}
+! {Einschlafen} is a change of state, from awake to asleep. That is why it takes {sein}: {Ich bin eingeschlafen.}
+=== de
+titel: Perfekt mit haben oder sein?
+seo: Perfekt mit haben oder sein: Regel und Beispiele
+meta: Ich habe gepackt, aber ich bin gefahren: Mit zwei Fragen findest du das richtige Hilfsverb im Perfekt. Mit Tabelle, Beispielen und Quiz.
+alt: Zwei Personen planen eine Reise mit Karte, Fotos und Koffer
+---
+Ich habe den Koffer gepackt. Dann bin ich nach Wien gefahren. Warum einmal „habe“ und einmal „bin“? Die meisten Verben bilden das Perfekt mit haben. Eine kleinere Gruppe braucht sein.
+
+## Perfekt mit haben
+Hat das Verb ein Akkusativobjekt? Dann nimmst du haben: Wir haben eine Karte gekauft. Ich habe Fotos gemacht.
+
+Auch reflexive Verben und viele Aktivitäten brauchen haben: Ich habe mich gefreut. Ich habe gearbeitet. Du hast lange geschlafen.
+
+## Perfekt mit sein
+Das Verb hat kein Akkusativobjekt. Dann stell zwei Fragen:
+
+1. **Geht es von A nach B?** Ich bin nach Hause gegangen. Sie ist nach Rom geflogen.
+2. **Ist der Zustand danach anders?** Das Kind ist eingeschlafen. Ich bin früh aufgewacht.
+
+Drei wichtige Verben lernst du auswendig: sein (ich bin gewesen), bleiben (ich bin geblieben) und passieren (es ist passiert).
+
+## Eine Reise, zwei Hilfsverben
+
+| Mit haben | Mit sein |
+| Ich habe Tickets gekauft. | Ich bin zum Bahnhof gegangen. |
+| Ich habe im Zug gelesen. | Ich bin im Zug eingeschlafen. |
+| Ich habe das Museum besucht. | Ich bin zwei Tage geblieben. |
+
+## Zwei Besonderheiten
+Manchmal ändert das Objekt die Regel: Ich bin nach Köln gefahren. Aber: Ich habe das Auto gefahren. Das Auto ist hier das Akkusativobjekt.
+
+Bei sitzen, stehen und liegen sagt man meistens: Ich habe lange gesessen. In Süddeutschland, in Österreich und in der Schweiz hörst du oft: Ich bin lange gesessen. Das ist dort normal.
+
+> Lern immer die ganze Form: ist gefahren, hat gekauft.
+
+Warum steht „ge“ bei „eingeschlafen“ in der Mitte? Das liest du bei den [trennbaren Verben](tag:01-29). Mehr Regeln gibt es auf der Seite [Grammatik](page:grammar).
+
+quiz: Ergänze: Der Film war langweilig. Ich ___ eingeschlafen.
+- [ ] habe
+- [x] bin
+- [ ] hat
+! Zuerst bist du wach, dann schläfst du. Der Zustand ist anders. Deshalb brauchst du sein: Ich bin eingeschlafen.
+=== ar
+titel: متى نستخدم haben ومتى sein في الماضي Perfekt؟
+seo: الماضي Perfekt مع haben أو sein: القاعدة والأمثلة
+meta: لماذا نقول ich habe gepackt لكن ich bin gefahren؟ سؤالان يكفيان لاختيار الفعل المساعد الصحيح في الماضي الألماني، مع جدول وأمثلة وتمرين قصير.
+alt: شخصان يخططان لرحلة ومعهما خريطة وصور وحقيبة سفر
+---
+في العربية تكفي كلمة واحدة للماضي: «سافرتُ». أما الألمانية المحكية فتحتاج إلى كلمتين: فعل مساعد في الموقع الثاني واسم مفعول {Partizip II} في آخر الجملة. {Ich habe den Koffer gepackt. Dann bin ich nach Wien gefahren.} حزمت الحقيبة، ثم سافرت إلى فيينا. فمتى نختار {haben} ومتى نختار {sein}؟
+
+## الأصل هو {haben}
+معظم الأفعال تأخذ {haben}. وإذا كان للفعل مفعول به في حالة {Akkusativ} فاختر {haben}: {Wir haben eine Karte gekauft. Ich habe Fotos gemacht.}
+
+وكذلك الأفعال الانعكاسية مثل {Ich habe mich gefreut} (فرحت)، ومعظم الأنشطة التي تستمر مدة من الزمن: {Ich habe gearbeitet. Du hast lange geschlafen.}
+
+## سؤالان يقودانك إلى {sein}
+إذا لم يكن للفعل مفعول به مباشر، فاسأل نفسك:
+
+1. **هل ينتقل أحد من مكان إلى آخر؟** {Ich bin nach Hause gegangen. Sie ist nach Rom geflogen.}
+2. **هل تتغير الحالة؟** {Das Kind ist eingeschlafen. Ich bin früh aufgewacht.}
+
+لاحظ الفرق بين «نام» بمعنى قضى وقتًا في النوم و«غفا» بمعنى انتقل من اليقظة إلى النوم. الأول {schlafen} ويأخذ {haben}، والثاني {einschlafen} ويأخذ {sein}.
+
+وهناك ثلاثة أفعال شائعة تُحفظ كما هي: {sein} ({ich bin gewesen}) و{bleiben} ({ich bin geblieben}) و{passieren} ({es ist passiert}).
+
+## رحلة واحدة وفعلان مساعدان
+
+| مع {haben} | مع {sein} |
+| {Ich habe Tickets gekauft.} | {Ich bin zum Bahnhof gegangen.} |
+| {Ich habe im Zug gelesen.} | {Ich bin im Zug eingeschlafen.} |
+| {Ich habe das Museum besucht.} | {Ich bin zwei Tage geblieben.} |
+
+## حالتان خاصتان
+قد يغيّر المفعول به الاختيار. نقول {Ich bin nach Köln gefahren} لأننا نتحدث عن الانتقال، ونقول {Ich habe das Auto gefahren} لأن السيارة هنا مفعول به.
+
+ومع أفعال الجلوس والوقوف والاستلقاء {sitzen, stehen, liegen} تستخدم معظم مناطق ألمانيا {haben}: {Ich habe lange gesessen.} أما في جنوب ألمانيا والنمسا وسويسرا فستسمع كثيرًا {Ich bin lange gesessen}، وهذا طبيعي هناك. وإن ترددت فاستخدم {haben} مع هذه الأفعال الثلاثة.
+
+> اكتب الصيغة كاملة في بطاقاتك: {ist gefahren} و{hat gekauft}، فتتذكر الفعل المساعد مع اسم المفعول.
+
+هل استغربت موقع {ge} في وسط {eingeschlafen}؟ ستجد السبب في مقال [الأفعال المنفصلة](tag:01-29)، وبقية القواعد في صفحة [قواعد الألمانية](page:grammar).
+
+quiz: أكمل الجملة: {Der Film war langweilig. Ich ___ eingeschlafen.}
+- [ ] {habe}
+- [x] {bin}
+- [ ] {hat}
+! الفعل {einschlafen} يعني الانتقال من اليقظة إلى النوم، أي تغيّر الحالة، ولذلك يأخذ {sein}: {Ich bin eingeschlafen.}

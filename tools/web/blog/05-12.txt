@@ -1,0 +1,138 @@
+tag: 05-12
+stufe: B1
+slug_de: vatertag-christi-himmelfahrt
+links: vocabulary, b1, reading
+siehe: 04-02, 05-22, 04-22
+vokabeln:
+- der Vatertag, -e | Father's Day | عيد الأب
+- (Christi) Himmelfahrt | Ascension Day | عيد الصعود
+- der Bollerwagen, - | handcart, pull-along wagon | عربة يد تُجرّ
+- der Ausflug, ¨-e | outing, day trip | نزهة، رحلة قصيرة
+- der Feiertag, -e | public holiday | يوم عطلة رسمية
+- der Brückentag, -e | day off between a holiday and the weekend | يوم إجازة بين عطلة ونهاية الأسبوع
+- das Lagerfeuer, - | campfire | نار المخيم
+- unterwegs sein | to be out and about | يكون في الطريق، خارج البيت
+=== en
+titel: Vatertag and Himmelfahrt: one Thursday, two meanings
+seo: Father's Day in Germany: Vatertag and Himmelfahrt
+meta: Why Father's Day in Germany always falls on a Thursday, how to find the date each year, how the custom began in Berlin and how families spend it.
+alt: Friends sit around a campfire by a lake at sunset, with a tent and a van beside them
+---
+Father's Day in Germany has no fixed date. {Der Vatertag} is on Ascension Day, {Christi Himmelfahrt}, and that day moves with Easter. It is always a Thursday, 39 days after Easter Sunday.
+
+## How to find the date
+The day can fall between 30 April and 3 June, for example:
+
+| Year | {Himmelfahrt} and {Vatertag} |
+| 2027 | Thursday, 6 May |
+| 2028 | Thursday, 25 May |
+
+{Himmelfahrt} is a public holiday in all 16 states. {Der Vatertag} itself is not an official holiday. It simply uses the free day. Most shops are closed, so do your shopping on Wednesday. Many people also take the Friday off. This {Brückentag} turns one holiday into four free days. How the other moving holidays work is explained in the article on [Good Friday to Easter Monday](tag:04-02).
+
+## A church feast and a walk
+For Christians the day recalls the ascension of Jesus into heaven. Some parishes celebrate outdoors, in a park or on a hill.
+
+The other custom is younger. In the 19th century, groups of men in and around Berlin went on outings to the countryside on this day. These trips were called {Herrenpartien}. In some regions, above all in the north and east, people still say {Herrentag} or {Männertag}.
+
+## The handcart, and what it does not tell you
+The typical picture is a group of friends pulling a {Bollerwagen} with food, drinks and music. You will see such groups, but they are only one part of the day. Many fathers go out with their children, by bike, to a lake or to a barbecue. Others visit their own father, call him, or just enjoy a quiet day off.
+
+There is also a serious side. In 2024 the Federal Statistical Office counted 287 road accidents involving alcohol on this day, about three times the daily average. If you drink, leave the car and the bike at home.
+
+## Sentences for the day
+- {Was macht ihr an Himmelfahrt?} What are you doing on Ascension Day?
+- {Wir machen einen Ausflug an den See.} We are going on a trip to the lake.
+- {Kommt ihr mit? Wir grillen am Nachmittag.} Are you coming along?
+- {Alles Gute zum Vatertag, Papa!} Happy Father's Day, Dad!
+
+> It is {an Himmelfahrt} or {am Vatertag}. With {am}, the article is already inside: {an dem Vatertag}.
+
+If you are invited, have a look at the words for [a German barbecue](tag:05-22).
+
+quiz: A colleague says: {Am Donnerstag ist Feiertag, und am Freitag nehme ich einen Brückentag.} What is the plan?
+- [ ] They work on Friday and are free on Thursday only.
+- [x] They are free from Thursday to Sunday.
+- [ ] They are going to visit a bridge on Friday.
+! {Der Brückentag} is a day off between a public holiday and the weekend. It builds a "bridge" of free days.
+=== de
+titel: Vatertag und Himmelfahrt: ein Donnerstag, zwei Feste
+seo: Vatertag in Deutschland: Datum, Geschichte, Bräuche
+meta: Warum ist der Vatertag immer ein Donnerstag? Lies, wie sich das Datum ändert, woher der Brauch kommt und was viele Familien an dem Tag machen.
+alt: Freunde sitzen bei Sonnenuntergang an einem See um ein Lagerfeuer, daneben stehen ein Zelt und ein Campingbus
+---
+Der Vatertag hat in Deutschland kein festes Datum. Er ist immer an Christi Himmelfahrt, und dieser Tag hängt von Ostern ab: Es ist der Donnerstag 39 Tage nach dem Ostersonntag.
+
+## Wann ist Vatertag?
+Der Tag liegt zwischen dem 30. April und dem 3. Juni, zum Beispiel:
+
+| Jahr | Himmelfahrt und Vatertag |
+| 2027 | Donnerstag, 6. Mai |
+| 2028 | Donnerstag, 25. Mai |
+
+Himmelfahrt ist in allen 16 Bundesländern ein gesetzlicher Feiertag. Der Vatertag selbst ist kein offizieller Feiertag. Die meisten Geschäfte sind geschlossen. Viele Leute nehmen am Freitag frei. Dieser Brückentag macht aus einem Feiertag vier freie Tage.
+
+## Woher kommt der Brauch?
+Christen erinnern sich an diesem Tag daran, dass Jesus in den Himmel aufgestiegen ist. Manche Gemeinden feiern den Gottesdienst im Freien.
+
+Der andere Brauch ist jünger. Im 19. Jahrhundert machten Männergruppen in und um Berlin an diesem Tag Ausflüge aufs Land. Man nannte sie Herrenpartien. In manchen Regionen, vor allem im Norden und Osten, sagt man noch heute Herrentag oder Männertag.
+
+## Mit oder ohne Bollerwagen
+Oft sieht man auf Bildern Freunde, die einen Bollerwagen mit Essen, Getränken und Musik ziehen. Solche Gruppen gibt es, aber sie sind nur ein Teil des Tages. Viele Väter machen mit ihren Kindern eine Radtour, fahren an einen See oder grillen. Andere besuchen ihren eigenen Vater oder ruhen sich aus.
+
+Der Tag hat auch eine ernste Seite. 2024 zählte das Statistische Bundesamt am Vatertag 287 Verkehrsunfälle, bei denen Alkohol im Spiel war. Das waren etwa dreimal so viele wie an einem durchschnittlichen Tag. Wer trinkt, lässt Auto und Fahrrad stehen.
+
+## Sätze für den Tag
+- Was macht ihr an Himmelfahrt?
+- Wir machen einen Ausflug an den See.
+- Kommt ihr mit? Wir grillen am Nachmittag.
+- Alles Gute zum Vatertag, Papa!
+
+> Man sagt „an Himmelfahrt“, aber „am Vatertag“.
+
+Mehr über bewegliche Feiertage liest du im Text über [Karfreitag und Ostern](tag:04-02). Bist du eingeladen? Dann lies die Wörter zum Thema [Grillen](tag:05-22).
+
+quiz: Eine Kollegin sagt: „Am Donnerstag ist Feiertag, und am Freitag nehme ich einen Brückentag.“ Was bedeutet das?
+- [ ] Sie arbeitet am Freitag und hat nur am Donnerstag frei.
+- [x] Sie hat von Donnerstag bis Sonntag frei.
+- [ ] Sie besucht am Freitag eine Brücke.
+! Ein Brückentag ist ein freier Tag zwischen einem Feiertag und dem Wochenende.
+=== ar
+titel: عيد الأب في ألمانيا: لماذا يأتي دائمًا يوم خميس؟
+seo: عيد الأب في ألمانيا Vatertag: موعده وأصله
+meta: عيد الأب في ألمانيا يتغير تاريخه كل عام لأنه مرتبط بعيد الصعود. تعرّف إلى طريقة حسابه وأصل العادة وما تفعله العائلات، مع جمل مفيدة.
+alt: أصدقاء يجلسون حول نار مخيم عند بحيرة وقت الغروب، وبجانبهم خيمة وحافلة صغيرة
+---
+في عدد من البلدان العربية يُذكر عيد الأب في 21 يونيو. أما في ألمانيا فلا تاريخ ثابت له: {der Vatertag} يأتي في يوم عيد الصعود {Christi Himmelfahrt}، وهو دائمًا يوم خميس، بعد أحد الفصح بتسعة وثلاثين يومًا.
+
+## متى يأتي؟
+يتحرك اليوم بين 30 أبريل و3 يونيو تبعًا لعيد الفصح، مثلًا:
+
+| السنة | {Himmelfahrt} و{Vatertag} |
+| 2027 | الخميس 6 مايو |
+| 2028 | الخميس 25 مايو |
+
+{Himmelfahrt} عطلة رسمية في الولايات الست عشرة كلها، أما {der Vatertag} فليس عطلة بحد ذاته، بل يستفيد من اليوم نفسه. تغلق معظم المتاجر أبوابها، فاشترِ حاجاتك يوم الأربعاء. ويأخذ كثيرون يوم الجمعة إجازة أيضًا، واسمه {Brückentag}، أي «يوم الجسر»، فيحصلون على أربعة أيام متتالية.
+
+## عيد ديني ونزهة
+يذكر المسيحيون في هذا اليوم صعود المسيح إلى السماء، وتقيم بعض الكنائس الصلاة في الهواء الطلق. أما عادة الخروج فأحدث عهدًا: في القرن التاسع عشر كانت مجموعات من الرجال في برلين وما حولها تخرج في هذا اليوم إلى الريف، وسُميت تلك النزهات {Herrenpartien}. وما زال الناس في بعض المناطق، ولا سيما في الشمال والشرق، يقولون {Herrentag} أو {Männertag}، أي «يوم الرجال».
+
+## العربة الصغيرة ليست كل الحكاية
+الصورة المعروفة هي أصدقاء يجرّون عربة {Bollerwagen} فيها طعام ومشروبات وموسيقى. سترى مجموعات كهذه، لكنها جزء من اليوم فقط. كثير من الآباء يخرجون مع أطفالهم بالدراجة أو إلى بحيرة أو للشواء، وآخرون يزورون آباءهم أو يستريحون في البيت.
+
+ولليوم جانب جاد: سجّل المكتب الاتحادي للإحصاء في عيد الأب عام 2024 ما مجموعه 287 حادث سير مرتبطًا بالكحول، أي نحو ثلاثة أضعاف المعدل اليومي. فكن حذرًا على الطريق في ذلك اليوم.
+
+## جمل تفيدك
+- {Was macht ihr an Himmelfahrt?} ماذا ستفعلون في عيد الصعود؟
+- {Wir machen einen Ausflug an den See.} سنخرج في نزهة إلى البحيرة.
+- {Kommt ihr mit? Wir grillen am Nachmittag.} هل تأتون معنا؟ سنشوي بعد الظهر.
+- {Alles Gute zum Vatertag, Papa!} كل عام وأنت بخير يا أبي!
+
+> نقول {an Himmelfahrt} من دون أداة، لكن {am Vatertag}، لأن {am} تعني {an dem}.
+
+لمعرفة العطل الأخرى المرتبطة بالفصح اقرأ مقال [عطلة الفصح في ألمانيا](tag:04-02)، وإذا دُعيت إلى الشواء فراجع [كلمات الشواء الألمانية](tag:05-22).
+
+quiz: تقول زميلة: {Am Donnerstag ist Feiertag, und am Freitag nehme ich einen Brückentag.} ماذا تقصد؟
+- [ ] ستعمل يوم الجمعة، وعطلتها يوم الخميس فقط.
+- [x] عطلتها من الخميس إلى الأحد.
+- [ ] ستزور جسرًا يوم الجمعة.
+! {Der Brückentag} يوم إجازة يقع بين عطلة رسمية ونهاية الأسبوع، فيصل بينهما كالجسر.

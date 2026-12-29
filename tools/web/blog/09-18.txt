@@ -1,0 +1,165 @@
+tag: 09-18
+stufe: A2
+slug_de: deutsche-rechtschreibung-verbessern
+links: writing, a2, exercises
+siehe: 09-12, 07-12, 07-24
+vokabeln:
+- die Rechtschreibung (Sg.) | spelling | الإملاء
+- der Buchstabe, -n | letter (of the alphabet) | حرف
+- großschreiben, schreibt groß, hat großgeschrieben | to write with a capital letter | يكتب بحرف كبير
+- der Vokal, -e | vowel | حرف علة
+- der Konsonant, -en | consonant | حرف ساكن
+- das Diktat, -e | dictation | إملاء (تمرين)
+- der Fehler, - | mistake | خطأ
+=== en
+titel: How to improve your German spelling in small steps
+seo: Improve your German spelling: five rules that help
+meta: Capital letters, ss or ß, ie, double consonants and Hund with a d: five reliable rules for German spelling and a ten-minute dictation you can do alone.
+alt: A laughing woman holds an eraser and a pencil over a crossed-out word, with crumpled paper on the desk
+---
+German spelling is friendlier than its reputation. Many words are written the way they sound, and a handful of rules covers a large part of the mistakes learners make. Take one rule per day.
+
+## Rule 1: nouns are big, even the hidden ones
+Every noun starts with a capital letter: {der Fehler, die Schule}. Other words can become nouns. After {beim}, {zum} or {das}, a verb often turns into one:
+
+- {Ich esse gern.} Verb, small.
+- {Beim Essen lese ich nicht.} Noun, capital.
+- After {etwas}, {nichts} and {viel}, adjectives do it too: {etwas Neues, nichts Besonderes}.
+
+## Rules 2 and 3: listen to the vowel
+Is the stressed vowel long or short? The answer decides what follows.
+
+| You hear | You write | Examples |
+| short vowel | double consonant | {kommen, das Wetter, die Suppe} |
+| short vowel + sharp s | {ss} | {essen, der Fluss, müssen} |
+| long vowel or {ei, au, äu, eu} + sharp s | {ß} (or {s}) | {die Straße, heißen, draußen} |
+| long i | mostly {ie} | {die Liebe, spielen, sieben} |
+
+A double consonant is not spoken twice. It only tells you that the vowel before it is short: compare {die Hüte} and {die Hütte}. If two different consonants follow anyway, nothing is doubled: {die Welt}. Short words such as {mit} and {das} are exceptions. In Switzerland {ss} replaces {ß} everywhere.
+
+## Rules 4 and 5: longer forms and relatives
+**Make the word longer.** At the end of a word, {d} sounds like t, {b} like p and {g} mostly like k. Your ear cannot help you, but a longer form can:
+
+- {der Hund}, because {die Hunde}
+- {gelb}, because {gelbe Blumen}
+- {der Tag}, because {die Tage}
+
+**Look for the family.** {Ä} and {e} often sound the same. Look for a relative with {a}: {die Hände} comes from {die Hand}, {die Häuser} from {das Haus}. No relative? Then it is usually {e} or {eu}: {die Leute}.
+
+## Ten minutes of dictation
+1. Choose four sentences from a text with audio.
+2. Listen, stop, write.
+3. Compare letter by letter and mark each mistake with the number of the rule.
+4. Write the corrected word in a new sentence.
+
+After a week you see which number appears most often. That is your rule for next week. If the umlauts are the problem, train [ü, ö and ä](tag:07-12) with your mouth before your pen. Not sure about a word? A [dictionary](tag:09-12) settles it in seconds.
+
+> Turn on German spell check, but correct the word yourself before you click. A red line teaches you nothing if the computer repairs it alone.
+
+quiz: Which sentence is written correctly?
+- [ ] {Beim essen lese ich nicht.}
+- [x] {Beim Essen lese ich nicht.}
+- [ ] {Beim Essen Lese ich nicht.}
+! After {beim} the verb {essen} becomes a noun and gets a capital letter. {Lese} is still the verb of the sentence and stays small.
+=== de
+titel: Besser schreiben: fünf Regeln für die Rechtschreibung
+seo: Deutsche Rechtschreibung verbessern: fünf Regeln
+meta: Groß oder klein, ss oder ß, i oder ie? Fünf einfache Regeln für die deutsche Rechtschreibung mit Beispielen und einem kurzen Diktat für jeden Tag.
+alt: Eine Frau lacht, sie hält Radiergummi und Bleistift, vor ihr liegt ein Blatt mit einem durchgestrichenen Wort
+---
+Viele deutsche Wörter schreibt man so, wie man sie spricht. Für den Rest helfen dir ein paar Regeln. Lerne jeden Tag nur eine.
+
+## 1. Nomen schreibt man groß
+Das gilt auch, wenn ein Verb zum Nomen wird. Das passiert oft nach „beim“ und „zum“:
+
+- Ich esse gern. (Verb)
+- Beim Essen lese ich nicht. (Nomen)
+
+Auch nach „etwas“ und „nichts“ schreibt man Adjektive groß: etwas Neues, nichts Besonderes.
+
+## 2. und 3. Ist der Vokal kurz oder lang?
+
+| Du hörst | Du schreibst | Beispiele |
+| kurzer Vokal | zwei Konsonanten | kommen, das Wetter, die Suppe |
+| kurzer Vokal + scharfes s | ss | essen, der Fluss, müssen |
+| langer Vokal oder ei, au, äu, eu + scharfes s | ß (oder s) | die Straße, heißen, draußen |
+| langes i | meistens ie | die Liebe, spielen, sieben |
+
+Vergleiche: die Hüte und die Hütte. Folgen schon zwei verschiedene Konsonanten, schreibt man keinen doppelt: die Welt. Kleine Wörter wie „mit“ und „das“ sind Ausnahmen. In der Schweiz schreibt man immer ss, nie ß.
+
+## 4. und 5. Verwandte Wörter helfen
+**Mach das Wort länger.** Am Ende klingt d wie t, b wie p und g meistens wie k. Such deshalb eine längere Form:
+
+- der Hund: die Hunde
+- gelb: gelbe Blumen
+- der Tag: die Tage
+
+**Such die Wortfamilie.** Schreibst du „ä“ oder „e“? Such ein Wort mit „a“: die Hand, die Hände. Das Haus, die Häuser.
+
+## Ein kleines Diktat
+1. Wähle vier Sätze aus einem Text mit Audio.
+2. Hör zu, mach eine Pause und schreib.
+3. Vergleiche jeden Buchstaben.
+4. Schreib neben jeden Fehler die Nummer der Regel.
+
+So siehst du nach einer Woche, welche Regel du noch üben musst.
+
+> Du bist bei einem Wort unsicher? Schau ins [Wörterbuch](tag:09-12).
+
+Hast du Probleme mit ü, ö und ä? Dann hilft dir das [Training für die Umlaute](tag:07-12).
+
+quiz: Welcher Satz ist richtig geschrieben?
+- [ ] Beim essen lese ich nicht.
+- [x] Beim Essen lese ich nicht.
+- [ ] Beim Essen Lese ich nicht.
+! Nach „beim“ wird „essen“ zum Nomen. Deshalb schreibt man es groß. „Lese“ ist das Verb im Satz und bleibt klein.
+=== ar
+titel: كيف تحسّن إملاءك بالألمانية؟ خمس قواعد تكفي للبداية
+seo: تحسين الإملاء بالألمانية: خمس قواعد سهلة
+meta: متى تكتب الحرف الكبير، ومتى ss أو ß، ولماذا تنتهي Hund بحرف d؟ خمس قواعد إملائية بأمثلة واضحة وتمرين إملاء قصير تؤديه وحدك في عشر دقائق.
+alt: امرأة تضحك وتمسك ممحاة وقلمًا فوق ورقة عليها كلمة مشطوبة، وحولها أوراق مكورة
+---
+من تعلّم الكتابة بالعربية اعتاد ألا يكتب الحركات القصيرة. وفي الألمانية يُكتب كل صوت، حتى القصير، ومن هنا تأتي أخطاء كثيرة مثل نسيان حرف {e}. الخبر الجيد أن كثيرًا من الكلمات يُكتب كما يُنطق، والباقي تساعدك فيه خمس قواعد.
+
+## القاعدة 1: الاسم بحرف كبير
+ليس في العربية حروف كبيرة وصغيرة، فامنح هذه القاعدة وقتها. كل اسم يبدأ بحرف كبير: {der Fehler, die Schule}. وقد يصبح الفعل اسمًا، ولا سيما بعد {beim} و{zum}:
+
+- {Ich esse gern.} فعل، حرف صغير.
+- {Beim Essen lese ich nicht.} اسم، حرف كبير، مثل «عند الأكل».
+- وكذلك الصفة بعد {etwas} و{nichts}: {etwas Neues, nichts Besonderes}.
+
+## القاعدتان 2 و3: أصغِ إلى طول الحركة
+التفريق بين الحركة القصيرة والطويلة مألوف لك من «كتب» و«كاتب». وفي الألمانية يحدد هذا الطول طريقة الكتابة:
+
+| تسمع | تكتب | أمثلة |
+| حركة قصيرة | حرفًا ساكنًا مضاعفًا | {kommen, das Wetter, die Suppe} |
+| حركة قصيرة ثم سين حادة | {ss} | {essen, der Fluss, müssen} |
+| حركة طويلة أو {ei, au, äu, eu} ثم سين حادة | {ß} (أو {s}) | {die Straße, heißen, draußen} |
+| ياء طويلة | {ie} غالبًا | {die Liebe, spielen, sieben} |
+
+والحرف المضاعف ليس شدّة، فلا يُنطق مرتين، بل يدل على أن الحركة قبله قصيرة. قارن {die Hüte} (القبعات) بـ{die Hütte} (الكوخ). وإذا تلا الحركةَ حرفان ساكنان مختلفان فلا مضاعفة: {die Welt}. وتخرج عن القاعدة كلمات صغيرة مثل {mit} و{das}. وفي سويسرا يُكتب {ss} بدل {ß} دائمًا.
+
+## القاعدتان 4 و5: استعن بأقارب الكلمة
+**أطِل الكلمة.** في آخر الكلمة يُسمع {d} مثل التاء، و{b} مثل p، و{g} مثل الكاف غالبًا. فابحث عن صيغة أطول:
+
+- {der Hund} لأن الجمع {die Hunde}
+- {gelb} لأننا نقول {gelbe Blumen}
+- {der Tag} لأن الجمع {die Tage}
+
+**ابحث عن العائلة.** يتشابه صوت {ä} وصوت {e} كثيرًا. فإن وجدت قريبة للكلمة فيها {a} فاكتب {ä}: {die Hand} ثم {die Hände}، و{das Haus} ثم {die Häuser}. والفكرة قريبة من البحث عن الجذر في العربية.
+
+## إملاء في عشر دقائق
+1. اختر أربع جمل من نص له تسجيل صوتي.
+2. استمع، أوقف التسجيل، اكتب.
+3. قارن حرفًا حرفًا، واكتب بجانب كل خطأ رقم القاعدة.
+4. استعمل الكلمة المصححة في جملة جديدة.
+
+بعد أسبوع سترى أي رقم يتكرر، وهو موضوع تدريبك التالي. وإن كانت الصعوبة في {ü} و{ö} و{ä} فابدأ بـ[تدريب النطق](tag:07-12)، وعند الشك في كلمة ارجع إلى [القاموس](tag:09-12).
+
+> شغّل المدقق الإملائي الألماني، لكن حاول أن تصحح الكلمة بنفسك قبل أن تضغط على الاقتراح.
+
+quiz: أي جملة مكتوبة كتابة صحيحة؟
+- [ ] {Beim essen lese ich nicht.}
+- [x] {Beim Essen lese ich nicht.}
+- [ ] {Beim Essen Lese ich nicht.}
+! بعد {beim} يصبح {essen} اسمًا فيُكتب بحرف كبير. أما {lese} فهو فعل الجملة ويبقى بحرف صغير.

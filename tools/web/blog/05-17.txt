@@ -1,0 +1,140 @@
+tag: 05-17
+stufe: B1
+slug_de: warum-radfahren-in-deutschland-beliebt-ist
+links: b1, reading, vocabulary
+siehe: 05-07, 04-14, 01-10
+vokabeln:
+- das Fahrrad, ¨-er / das Rad, ¨-er | bicycle / bike | دراجة
+- Rad fahren, fährt Rad, ist Rad gefahren | to cycle | يركب الدراجة
+- der Radweg, -e | cycle path | مسار الدراجات
+- die Strecke, -n | route, distance | مسافة، طريق
+- der Arbeitsweg, -e | way to work | الطريق إلى العمل
+- der Helm, -e | helmet | خوذة
+- sicher | safe | آمن
+- umweltfreundlich | environmentally friendly | صديق للبيئة
+=== en
+titel: Why cycling is popular in Germany
+seo: Why cycling is popular in Germany: facts and words
+meta: Germany has more bicycles than people. Where the bike comes from, why many use it for short trips, why others do not, and the German words you need.
+alt: A man and a woman cycle through a town with old and new houses
+---
+Germany has more bicycles than people: about 90.6 million, including e-bikes, according to an estimate by the bicycle industry association ZIV for 2025. Many of them spend most of the year in a cellar. Still, around one in nine trips in the country is made by bike.
+
+## It began with a wooden machine
+In June 1817 Karl Drais rode out of Mannheim on a wooden vehicle with two wheels and no pedals. He pushed himself along with his feet. His {Laufmaschine} is seen as the ancestor of the bicycle, and children's balance bikes, {Laufräder}, still work in the same way.
+
+## Why the bike makes sense for many people
+**Short distances.** Half of all bike trips are no longer than about two kilometres. For a loaf of bread or the way to school, that is quick, and nobody has to look for a parking space.
+
+**Cost.** Compared with a car, a bike is cheap to buy and to repair, and you need no licence for it. Many employers also offer a {Dienstrad}, a leased company bike.
+
+**The electric motor.** More than 17 million of the bikes are e-bikes. They make hills and longer routes possible for people who would otherwise not cycle.
+
+## It depends on where you live
+
+| Place | Share of trips made by bike |
+| Germany (2023) | 11 % |
+| Münster (2022) | 47 % |
+
+Münster is a famous exception: flat, compact and with many cycle paths. In hilly areas or villages with long distances, the car clearly dominates. Across Germany, about half of all trips are made by car, as driver or passenger.
+
+Safety is a topic too. In a national survey in 2025, only about 60 per cent said they felt safe on a bike.
+
+## Talking about it
+- {Ich fahre meistens mit dem Rad zur Arbeit.} I usually cycle to work.
+- {Bei Regen nehme ich lieber den Bus.} When it rains, I prefer the bus.
+- {Gibt es hier einen Radweg?} Is there a cycle path here?
+
+> Watch the verb: {Ich fahre Rad}, but {Ich bin Rad gefahren}. The Perfekt uses {sein}.
+
+Words for the parts of a bike and for repairs are in [German bicycle vocabulary](tag:05-07). If you want to combine bike and train, check the [ticket rules](tag:01-10) first, because a bike often needs its own ticket.
+
+quiz: Someone says: {Ich fahre mit dem Rad in die Stadt, weil ich dann keinen Parkplatz suchen muss.} What is the reason?
+- [ ] The bike is cheaper than the bus.
+- [x] There is no need to look for a parking space.
+- [ ] There is no car park in the city.
+! {einen Parkplatz suchen} means to look for a parking space. With {keinen … muss} the speaker says this is not necessary.
+=== de
+titel: Warum Radfahren in Deutschland so beliebt ist
+seo: Radfahren in Deutschland: Zahlen und Gründe
+meta: In Deutschland gibt es mehr Fahrräder als Menschen. Warum viele kurze Wege mit dem Rad fahren, warum andere es nicht tun und welche Wörter du brauchst.
+alt: Ein Mann und eine Frau fahren mit dem Rad durch eine Stadt mit alten und neuen Häusern
+---
+In Deutschland gibt es mehr Fahrräder als Menschen. Der Branchenverband ZIV schätzt die Zahl für 2025 auf 90,6 Millionen, E-Bikes eingeschlossen. Viele davon stehen meistens im Keller. Trotzdem fahren die Menschen etwa jeden neunten Weg mit dem Rad.
+
+## Am Anfang war das Laufrad
+Im Juni 1817 fuhr Karl Drais in Mannheim mit einer Maschine aus Holz los. Sie hatte zwei Räder, aber keine Pedale. Er stieß sich mit den Füßen vom Boden ab. Diese Laufmaschine gilt als Vorläufer des Fahrrads.
+
+## Was für das Rad spricht
+**Kurze Wege.** Die Hälfte aller Radfahrten ist höchstens etwa zwei Kilometer lang. Auf dem Weg zum Bäcker oder zur Schule ist man mit dem Rad schnell, und man muss keinen Parkplatz suchen.
+
+**Die Kosten.** Ein Fahrrad ist viel billiger als ein Auto, und man braucht keinen Führerschein. Viele Firmen bieten außerdem ein geleastes Dienstrad an.
+
+**Der Elektromotor.** Mehr als 17 Millionen Räder sind E-Bikes. Damit schaffen auch Menschen längere Strecken und Berge, die sonst nicht fahren würden.
+
+## Es kommt auf den Ort an
+
+| Ort | Anteil der Wege mit dem Rad |
+| Deutschland (2023) | 11 % |
+| Münster (2022) | 47 % |
+
+Münster ist eine bekannte Ausnahme: Die Stadt ist flach und hat viele Radwege. Auf dem Land sind die Wege oft länger, deshalb nehmen dort viele das Auto. In ganz Deutschland macht man etwa die Hälfte aller Wege mit dem Auto.
+
+Nicht alle fühlen sich auf dem Rad wohl. In einer bundesweiten Umfrage von 2025 sagten nur rund 60 Prozent, dass sie sich beim Radfahren sicher fühlen.
+
+## Darüber sprechen
+- Ich fahre meistens mit dem Rad zur Arbeit.
+- Bei Regen nehme ich lieber den Bus.
+- Gibt es hier einen Radweg?
+
+> Das Perfekt bildet man mit „sein“: Ich bin gestern Rad gefahren.
+
+Wörter für die Teile am Fahrrad lernst du [hier im Text zum Fahrrad](tag:05-07). Willst du dein Rad im Zug mitnehmen? Dann informiere dich vorher über die [Fahrkarten](tag:01-10), denn oft braucht das Rad ein eigenes Ticket.
+
+quiz: Jemand sagt: „Ich fahre mit dem Rad in die Stadt, weil ich dann keinen Parkplatz suchen muss.“ Was ist der Grund?
+- [ ] Das Rad ist billiger als der Bus.
+- [x] Man muss keinen Platz für ein Auto finden.
+- [ ] In der Stadt gibt es keine Parkplätze.
+! Einen Parkplatz suchen heißt: einen Platz für das Auto finden. Mit dem Rad ist das nicht nötig.
+=== ar
+titel: لماذا يحب كثيرون في ألمانيا ركوب الدراجة؟
+seo: ركوب الدراجة في ألمانيا: أرقام وأسباب وكلمات
+meta: في ألمانيا دراجات أكثر من السكان. من أين جاءت الفكرة، ولماذا يختار كثيرون الدراجة للمسافات القصيرة، ولماذا يتردد آخرون، مع جمل مفيدة.
+alt: رجل وامرأة يركبان الدراجة في مدينة فيها بيوت قديمة وحديثة
+---
+عدد الدراجات في ألمانيا أكبر من عدد السكان: نحو 90.6 مليون دراجة مع الكهربائية، بحسب تقدير اتحاد صناعة الدراجات ZIV لعام 2025. صحيح أن كثيرًا منها يقف معظم السنة في القبو، لكن الناس يقطعون بالدراجة نحو رحلة واحدة من كل تسع رحلات.
+
+## البداية من الخشب
+في يونيو 1817 انطلق {Karl Drais} من مدينة مانهايم على آلة خشبية بعجلتين ومن دون دواسات، وكان يدفع نفسه بقدميه. تُعد هذه الآلة، {die Laufmaschine}، سلف الدراجة الحديثة. وما زالت دراجات الأطفال الصغار {Laufräder} تعمل بالفكرة نفسها.
+
+## لماذا تناسب كثيرين؟
+**المسافات القصيرة:** نصف الرحلات بالدراجة لا يزيد على كيلومترين تقريبًا. وإلى المخبز أو المدرسة تكون الدراجة سريعة، ولا تبحث عن موقف.
+
+**التكلفة:** شراؤها وإصلاحها أرخص بكثير من السيارة، ولا تحتاج إلى رخصة قيادة. وتعرض شركات كثيرة على موظفيها دراجة بنظام الاستئجار، واسمها {das Dienstrad}.
+
+**المحرك الكهربائي:** أكثر من 17 مليون دراجة كهربائية {E-Bikes} تجعل الطرق الطويلة والمرتفعات ممكنة لمن لم يكن ليركب من دونها.
+
+## الأمر يختلف من مكان إلى آخر
+
+| المكان | نسبة الرحلات بالدراجة |
+| ألمانيا (2023) | 11 % |
+| مدينة {Münster} (2022) | 47 % |
+
+مدينة مونستر استثناء معروف: أرضها منبسطة ومسارات الدراجات فيها كثيرة. أما في القرى والمناطق الجبلية فالسيارة هي الغالبة، وعلى مستوى البلاد يقطع الناس نحو نصف رحلاتهم بالسيارة. ولا يشعر الجميع بالأمان: في استطلاع على مستوى ألمانيا عام 2025 قال نحو 60 في المئة فقط إنهم يشعرون بالأمان على الدراجة.
+
+وإذا كنت لا تجيد ركوب الدراجة فلست وحدك، ففي مدن كثيرة دورات للكبار. اسأل عن {ein Radfahrkurs für Erwachsene}.
+
+## جمل للحديث
+- {Ich fahre meistens mit dem Rad zur Arbeit.} أذهب غالبًا إلى العمل بالدراجة.
+- {Bei Regen nehme ich lieber den Bus.} عند المطر أفضّل الحافلة.
+- {Gibt es hier einen Radweg?} هل يوجد هنا مسار للدراجات؟
+
+> الفعل هو {Rad fahren}، وماضيه مع {sein}: {Ich bin gestern Rad gefahren.}
+
+تجد أسماء أجزاء الدراجة في مقال [كلمات الدراجة بالألمانية](tag:05-07). وإذا أردت أن تأخذها في القطار فراجع أولًا [قواعد التذاكر](tag:01-10)، فكثيرًا ما تحتاج الدراجة إلى تذكرة خاصة.
+
+quiz: يقول شخص: {Ich fahre mit dem Rad in die Stadt, weil ich dann keinen Parkplatz suchen muss.} ما السبب؟
+- [ ] الدراجة أرخص من الحافلة.
+- [x] لا يضطر إلى البحث عن موقف للسيارة.
+- [ ] لا توجد مواقف في المدينة.
+! {einen Parkplatz suchen} تعني البحث عن موقف. وبوجود {keinen} يقول المتحدث إن ذلك ليس ضروريًا.

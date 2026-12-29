@@ -1,0 +1,143 @@
+tag: 03-05
+stufe: A2
+slug_de: typisches-fruehstueck-in-deutschland
+links: vocabulary, a2, speaking
+siehe: 01-30, 02-05, 02-06
+vokabeln:
+- das Frühstück, -e | breakfast | الفطور
+- frühstücken, frühstückt, hat gefrühstückt | to have breakfast | يتناول الفطور
+- das Brötchen, - | bread roll | خبز صغير مدوّر
+- der Käse (usually singular) | cheese | الجبن
+- der Aufschnitt (no plural) | sliced cold meat or cheese | شرائح لحم أو جبن باردة
+- das Ei, -er | egg | البيضة
+- die Marmelade, -n | jam | المربى
+- streichen, streicht, hat gestrichen | to spread | يدهن
+=== en
+titel: What is a typical German breakfast?
+seo: Typical German breakfast: what is on the table?
+meta: Rolls, cheese, eggs and coffee: what people in Germany eat for breakfast during the week and at the weekend, plus the German phrases for the table.
+alt: Three friends have breakfast with rolls, cheese, eggs and coffee
+---
+On a Tuesday it may be a bowl of muesli eaten standing up. On a Sunday it can last two hours. The picture of a table full of rolls, cheese and eggs is real, but for many households it belongs to the weekend.
+
+## The big weekend table
+A German breakfast is mostly cold. Bread and rolls are the centre, and everyone builds their own:
+
+- **Bread:** {das Brötchen}, {das Brot}, sometimes {das Croissant}
+- **Savoury:** {der Käse}, {der Aufschnitt} (sliced cold meat), {der Frischkäse}
+- **Sweet:** {die Marmelade}, {der Honig}, {der Schokoaufstrich}
+- **Extras:** {das Ei}, {die Tomate}, {das Obst}, {der Joghurt}
+- **Drinks:** {der Kaffee}, {der Tee}, {der Saft}
+
+The roll changes its name as you travel. In Bavaria you ask for {eine Semmel}, in Berlin you may hear {die Schrippe}, and in parts of the south-west {das Weckle}. Why bread matters so much is a [story of its own](tag:02-05).
+
+## Monday to Friday
+During the week many people keep it short: muesli, a slice of bread, or only coffee. Others buy a filled roll, {ein belegtes Brötchen}, on the way to work. Children often take {das Pausenbrot} to school, a sandwich for the morning break.
+
+## The egg question
+If you stay with friends, somebody may ask: {Möchtest du ein Ei? Weich oder hart?} That means a boiled egg with a soft or a hard yolk. Scrambled eggs are {das Rührei}, and a fried egg is {das Spiegelei}, literally "mirror egg".
+
+## What to say at the table
+
+| You want to … | Say |
+| ask for something | {Kannst du mir bitte die Butter geben?} |
+| know what is in it | {Ist da Schweinefleisch drin?} |
+| say what you eat | {Ich esse morgens nur Obst.} |
+| offer help | {Soll ich Brötchen holen?} |
+
+> {Der Aufschnitt} often contains pork. If you do not eat it, say so before the visit: {Ich esse kein Schweinefleisch.} It makes shopping easier for your hosts.
+
+"To have breakfast" is one verb in German: {frühstücken}. It looks separable because of {früh}, but it never splits: {Ich frühstücke um acht.} The past is {Ich habe gefrühstückt.}
+
+When friends invite you {zum Frühstück} at ten, fresh rolls are a welcome present. For the afternoon version of the same idea, read about [Kaffee und Kuchen](tag:01-30).
+
+quiz: Which sentence is correct?
+- [ ] {Am Sonntag stücken wir um zehn früh.}
+- [x] {Am Sonntag frühstücken wir um zehn.}
+- [ ] {Am Sonntag wir frühstücken um zehn.}
+! {Frühstücken} is not separable, and the verb stands in position two, directly after {am Sonntag}.
+=== de
+titel: Was isst man in Deutschland zum Frühstück?
+seo: Typisch deutsches Frühstück: Was kommt auf den Tisch?
+meta: Brötchen, Käse, Eier und Kaffee: So frühstücken viele Menschen in Deutschland am Wochenende. Mit Wörtern und Sätzen für den Frühstückstisch.
+alt: Drei Freunde frühstücken zusammen mit Brötchen, Käse, Eiern und Kaffee
+---
+Sonntag, zehn Uhr. Auf dem Tisch stehen Kaffee, Käse und Marmelade, und die Brötchen sind noch warm. So ein großes Frühstück gibt es in vielen Familien nur am Wochenende.
+
+## Was steht auf dem Tisch?
+Das Frühstück ist meistens kalt. Jeder nimmt, was er mag:
+
+- Brot, Brötchen oder Croissants
+- Käse, Frischkäse und Aufschnitt
+- Marmelade, Honig oder Schokoaufstrich
+- Eier, Tomaten, Obst und Joghurt
+- Kaffee, Tee oder Saft
+
+Das Brötchen hat viele Namen. In Bayern sagt man Semmel. In Berlin hörst du manchmal Schrippe, im Südwesten zum Beispiel Weckle.
+
+## Unter der Woche
+Von Montag bis Freitag haben viele Menschen wenig Zeit. Sie essen schnell ein Müsli oder eine Scheibe Brot. Manche trinken nur einen Kaffee. Andere kaufen unterwegs ein belegtes Brötchen. Viele Kinder nehmen ein Pausenbrot mit in die Schule.
+
+## Sätze für den Tisch
+- Möchtest du ein Ei? Weich oder hart?
+- Kannst du mir bitte die Butter geben?
+- Ist da Schweinefleisch drin?
+- Ich esse morgens nur Obst.
+- Soll ich Brötchen holen?
+
+> Isst du etwas nicht? Sag es deinen Gastgebern schon vor dem Besuch. Dann können sie besser einkaufen.
+
+## Ein Verb, das man nicht trennt
+„Frühstücken“ ist ein einziges Wort: Ich frühstücke um acht. Gestern habe ich um neun gefrühstückt.
+
+Lädt dich jemand zum Frühstück ein? Dann bring frische Brötchen mit. Wie du sie kaufst, liest du im Artikel [In der Bäckerei](tag:02-06). Am Nachmittag gibt es dann vielleicht [Kaffee und Kuchen](tag:01-30).
+
+quiz: Welcher Satz ist richtig?
+- [ ] Am Sonntag stücken wir um zehn früh.
+- [x] Am Sonntag frühstücken wir um zehn.
+- [ ] Am Sonntag wir frühstücken um zehn.
+! „Frühstücken“ kann man nicht trennen. Das Verb steht auf Position 2, direkt nach „am Sonntag“.
+=== ar
+titel: ماذا يأكل الناس على الفطور في ألمانيا؟
+seo: الفطور الألماني التقليدي: ماذا يوضع على المائدة؟
+meta: خبز صغير وجبن وبيض وقهوة: ماذا يأكل الناس في ألمانيا على الفطور خلال الأسبوع وفي العطلة، مع جمل ألمانية مفيدة إذا دُعيت إلى مائدة الفطور.
+alt: ثلاثة أصدقاء يتناولون الفطور ومعهم خبز وجبن وبيض وقهوة
+---
+إن اعتدت على فطور فيه فول أو أطباق ساخنة، فسيلفت نظرك أن الفطور الألماني بارد في معظمه، وأن الخبز هو بطله. يفتح كل شخص خبزته الصغيرة {das Brötchen} ويضع فيها ما يحب.
+
+## مائدة نهاية الأسبوع
+المائدة الكبيرة موجودة فعلًا، لكنها عند كثير من العائلات خاصة بيوم السبت أو الأحد:
+
+- الخبز: {das Brot} و{das Brötchen}
+- المالح: {der Käse} الجبن، و{der Aufschnitt} شرائح اللحم الباردة، و{der Frischkäse} الجبن الكريمي
+- الحلو: {die Marmelade} المربى، و{der Honig} العسل
+- إضافات: {das Ei} البيض، و{das Obst} الفاكهة، و{der Joghurt} الزبادي
+- المشروبات: {der Kaffee} و{der Tee} و{der Saft}
+
+ويتغير اسم الخبز الصغير من منطقة إلى أخرى: {die Semmel} في بافاريا، وقد تسمع {die Schrippe} في برلين و{das Weckle} في أجزاء من الجنوب الغربي.
+
+## من الاثنين إلى الجمعة
+في أيام العمل يكتفي كثيرون بالموسلي أو شريحة خبز أو فنجان قهوة. ويشتري آخرون في الطريق {ein belegtes Brötchen}، أي خبزًا محشوًا. ويأخذ كثير من الأطفال إلى المدرسة شطيرة اسمها {das Pausenbrot}.
+
+## إذا كنت ضيفًا
+
+| الموقف | ما تقوله |
+| تطلب شيئًا | {Kannst du mir bitte die Butter geben?} |
+| تسأل عن المكونات | {Ist da Schweinefleisch drin?} |
+| تتحدث عن عادتك | {Ich esse morgens nur Obst.} |
+| تعرض المساعدة | {Soll ich Brötchen holen?} |
+
+وقد يسألك المضيف: {Möchtest du ein Ei? Weich oder hart?} والمقصود بيضة مسلوقة، طرية الصفار أو ناضجة تمامًا.
+
+> كثيرًا ما يحتوي {der Aufschnitt} على لحم الخنزير. إن كنت لا تأكله، فأخبر مضيفك قبل الزيارة: {Ich esse kein Schweinefleisch.}
+
+## فعل واحد لا ينفصل
+كما تقول «أفطرتُ» بفعل واحد، تقول الألمانية {frühstücken}. ولا ينفصل هذا الفعل رغم أنه يبدأ بـ {früh}: {Ich frühstücke um acht}، وفي الماضي {Ich habe gefrühstückt}.
+
+وإن دُعيت {zum Frühstück}، فالخبز الطازج هدية لطيفة، وهذه [جمل الشراء من المخبز](tag:02-06). أما جلسة العصر فلها طقس آخر هو [القهوة والكعك](tag:01-30).
+
+quiz: أي جملة صحيحة؟
+- [ ] {Am Sonntag stücken wir um zehn früh.}
+- [x] {Am Sonntag frühstücken wir um zehn.}
+- [ ] {Am Sonntag wir frühstücken um zehn.}
+! الفعل {frühstücken} لا ينفصل، ويقع في الموقع الثاني مباشرة بعد {am Sonntag}.

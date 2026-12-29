@@ -1,0 +1,143 @@
+tag: 02-19
+stufe: B1
+slug_de: studieren-in-deutschland-grundlagen
+links: b1, b2, c1
+siehe: 01-16, 01-22, 02-12
+vokabeln:
+- das Studium, die Studien | university studies, degree course | الدراسة الجامعية
+- die Hochschule, -n | university, higher education institution | مؤسسة تعليم عالٍ
+- der Studiengang, ¨-e | degree programme | البرنامج الدراسي
+- sich bewerben, bewirbt sich, hat sich beworben (um/für) | to apply (for) | يتقدم بطلب (إلى)
+- die Bewerbungsfrist, -en | application deadline | آخر موعد للتقديم
+- der Semesterbeitrag, ¨-e | semester contribution | رسوم الفصل الدراسي
+- das Sperrkonto, die Sperrkonten | blocked account | الحساب المغلق
+=== en
+titel: Studying in Germany: the basics
+seo: Studying in Germany: costs, language and deadlines
+meta: Tuition, semester contribution, uni-assist, blocked account, language level: the basics of studying in Germany for international students, as of 2026.
+alt: Students sit in a lecture hall and one of them raises a hand
+---
+Most public universities in Germany charge no tuition fees for a first degree, and that includes many international students. It does not mean that studying is free. The items below are what you should put in your plan first.
+
+## What it costs (as of 2026)
+
+| Item | Amount |
+| Semester contribution | often about 100 to 400 euros per semester |
+| Tuition at state universities in Baden-Württemberg, non-EU students | 1,500 euros per semester |
+| Blocked account for a student visa | 11,904 euros for one year |
+
+The semester contribution, {der Semesterbeitrag}, pays for student services and at many places for a public transport ticket.
+
+There are exceptions to free tuition. Baden-Württemberg charges students from outside the EU, with exemptions for some groups. A few universities elsewhere do so too, for example the Technical University of Munich. Private universities set their own fees.
+
+If you need a visa, you must show that you can pay your living costs. The usual way is {das Sperrkonto}, an account from which you can take a fixed sum each month: 992 euros, unchanged for 2027. Scholarships and other proof can also count. The amount can change, so ask the German embassy before you transfer money.
+
+## Three questions before you apply
+1. **Is my school certificate accepted?** If it does not qualify you directly, a preparatory course, the {Studienkolleg}, may be the way in.
+2. **Where do I apply?** Some universities take applications directly, others through uni-assist. That service checks international documents. It charges 75 euros for the first course you choose in a semester and 30 euros for each further one (as of 2026).
+3. **When is the deadline?** For the winter semester it is often 15 July, for the summer semester 15 January. Many courses close earlier, so trust only the university's own page.
+
+## How much German you need
+For courses taught in German, universities usually ask for a certificate such as TestDaF with level 4 in all parts or DSH-2. That is roughly the area of B2 to C1. Some programmes, above all master's degrees, are taught in English. Even then, daily life at the office, in the shared flat and in a student job runs more easily in German.
+
+What waits at the higher levels is on our page about [German at C1](page:c1).
+
+## Words you will hear in the first week
+- {die Vorlesung}: a lecture, mostly listening
+- {das Seminar}: a smaller class with discussion
+- {sich einschreiben} or {sich immatrikulieren}: to enrol
+- {die Mensa}: the student canteen
+
+> {Studieren} is only for university. For homework or an exam, say {lernen}: {Ich studiere Biologie, und heute lerne ich für die Prüfung.}
+
+A degree is one path among several. Compare it with [an Ausbildung](tag:01-22), where you earn money from the start, and look up [how German schools prepare for university](tag:01-16).
+
+quiz: You are at home, preparing for tomorrow's test. What do you say?
+- [ ] {Ich studiere für den Test.}
+- [x] {Ich lerne für den Test.}
+- [ ] {Ich lehre für den Test.}
+! {Lernen} is the word for preparing for a test. {Studieren} means being at university, and {lehren} means to teach.
+=== de
+titel: Studieren in Deutschland: Was du zuerst wissen musst
+seo: Studieren in Deutschland: Kosten und Bewerbung
+meta: Was kostet ein Studium in Deutschland, wo bewirbst du dich und wie gut muss dein Deutsch sein? Die wichtigsten Punkte, Stand 2026.
+alt: Studierende sitzen in einem Hörsaal, eine Person hebt die Hand
+---
+An den meisten staatlichen Hochschulen in Deutschland bezahlst du für das erste Studium keine Studiengebühren. Kostenlos ist das Studium trotzdem nicht.
+
+## Was kostet es? (Stand 2026)
+
+| Was? | Wie viel? |
+| Semesterbeitrag | oft ungefähr 100 bis 400 Euro pro Semester |
+| Studiengebühren in Baden-Württemberg für Studierende von außerhalb der EU | 1.500 Euro pro Semester |
+| Sperrkonto für das Visum | 11.904 Euro für ein Jahr |
+
+In Baden-Württemberg gibt es Ausnahmen für einige Gruppen. Auch einige andere Hochschulen verlangen Gebühren, zum Beispiel die Technische Universität München. Private Hochschulen haben eigene Preise.
+
+Für ein Visum musst du zeigen, dass du genug Geld zum Leben hast. Viele benutzen dafür ein Sperrkonto. Von diesem Konto kannst du jeden Monat 992 Euro abheben, auch 2027. Der Betrag kann sich ändern. Frag deshalb vorher bei der deutschen Botschaft.
+
+## Die Bewerbung
+1. Prüfe, ob dein Schulabschluss anerkannt wird. Wenn er nicht reicht, kann ein Studienkolleg helfen.
+2. Lies, wo du dich bewirbst: direkt bei der Hochschule oder über uni-assist. Bei uni-assist kostet der erste Studiengang 75 Euro, jeder weitere im selben Semester 30 Euro (Stand 2026).
+3. Achte auf die Frist. Oft ist es der 15. Juli für das Wintersemester und der 15. Januar für das Sommersemester. Viele Fristen enden früher.
+
+## Wie gut muss dein Deutsch sein?
+Für ein Studium auf Deutsch brauchst du meistens ein Zertifikat, zum Beispiel TestDaF mit Stufe 4 in allen Teilen oder die DSH-2. Einige Studiengänge gibt es auf Englisch, vor allem im Master. Im Alltag hilft dir Deutsch aber immer. Was du auf den höheren Stufen lernst, steht auf der Seite [Deutsch C1](page:c1).
+
+> „Studieren“ passt nur für die Hochschule. Für eine Prüfung sagt man „lernen“: Ich studiere Biologie, und heute lerne ich für die Prüfung.
+
+## Wörter für die erste Woche
+- die Vorlesung: Eine Person spricht, viele hören zu.
+- das Seminar: Eine kleinere Gruppe diskutiert.
+- sich einschreiben: Man meldet sich an der Hochschule an.
+- die Mensa: Hier essen die Studierenden.
+
+Möchtest du lieber sofort Geld verdienen? Dann lies, [was eine Ausbildung ist](tag:01-22).
+
+quiz: Du bist zu Hause und bereitest dich auf den Test morgen vor. Was sagst du?
+- [ ] Ich studiere für den Test.
+- [x] Ich lerne für den Test.
+- [ ] Ich lehre für den Test.
+! Für einen Test lernt man. „Studieren“ heißt, dass man an einer Hochschule ist, und „lehren“ heißt unterrichten.
+=== ar
+titel: الدراسة في ألمانيا: ما تحتاج إلى معرفته أولًا
+seo: الدراسة في ألمانيا للأجانب: التكاليف وشروط اللغة
+meta: هل الدراسة في ألمانيا مجانية فعلًا؟ تعرّف على رسوم الفصل والحساب المغلق وموقع uni-assist ومستوى الألمانية المطلوب، بأرقام عام 2026.
+alt: طلاب في قاعة محاضرات، وأحدهم يرفع يده
+---
+«الدراسة في ألمانيا مجانية» جملة صحيحة إلى حد كبير، لكنها ناقصة. فمعظم الجامعات الحكومية لا تأخذ رسومًا دراسية عن الشهادة الأولى، حتى من كثير من الطلاب الأجانب. ومع ذلك تبقى هناك مبالغ يجب أن تحسبها قبل السفر.
+
+## التكاليف (حتى عام 2026)
+
+| البند | المبلغ |
+| رسوم الفصل {Semesterbeitrag} | نحو 100 إلى 400 يورو للفصل في الغالب |
+| الرسوم الدراسية في جامعات ولاية بادن-فورتمبيرغ الحكومية للطلاب من خارج الاتحاد الأوروبي | 1500 يورو للفصل |
+| الحساب المغلق لتأشيرة الدراسة | 11904 يورو للسنة |
+
+تغطي رسوم الفصل خدمات الطلاب، وتشمل في جامعات كثيرة تذكرة للمواصلات. وفي بادن-فورتمبيرغ إعفاءات لبعض الفئات. وهناك جامعات أخرى تأخذ رسومًا من الطلاب القادمين من خارج الاتحاد الأوروبي، مثل جامعة ميونخ التقنية. أما الجامعات الخاصة فتحدد رسومها بنفسها.
+
+وللحصول على التأشيرة يجب أن تثبت قدرتك على تغطية تكاليف المعيشة. والطريقة المعتادة هي {das Sperrkonto}، وهو حساب بنكي تودع فيه المبلغ مسبقًا، ثم تسحب منه 992 يورو كل شهر، ولم يتغير المبلغ في عام 2027. وقد تُقبل المنحة الدراسية أو إثباتات أخرى. المبلغ قابل للتغيير، فاسأل السفارة الألمانية في بلدك قبل أي تحويل.
+
+## ثلاثة أسئلة قبل التقديم
+1. **هل شهادتي الثانوية معترف بها؟** إن لم تؤهلك للجامعة مباشرة، فقد يكون الطريق سنة تحضيرية في {Studienkolleg}.
+2. **أين أقدّم الطلب؟** إلى الجامعة مباشرة أو عبر uni-assist، وهي جهة تفحص الوثائق الأجنبية. تأخذ 75 يورو عن أول تخصص في الفصل، و30 يورو عن كل تخصص إضافي (حتى عام 2026).
+3. **ما آخر موعد؟** كثيرًا ما يكون 15 يوليو للفصل الشتوي و15 يناير للفصل الصيفي، لكن مواعيد كثيرة تنتهي قبل ذلك. اعتمد على صفحة الجامعة وحدها.
+
+## مستوى الألمانية المطلوب
+للدراسة بالألمانية تطلب الجامعات عادة شهادة مثل TestDaF بمستوى 4 في كل الأقسام أو DSH-2، أي ما يقع تقريبًا بين B2 وC1. وهناك برامج بالإنجليزية، ولا سيما في الماجستير، غير أن الألمانية تسهّل عليك السكن والعمل ومراجعة الدوائر. ولترى ما ينتظرك في المستويات العليا، انظر صفحة [الألمانية في مستوى C1](page:c1).
+
+> انتبه: الفعل «يدرس» في العربية يصلح للجامعة وللاستعداد للامتحان. في الألمانية فعلان: {studieren} للجامعة، و{lernen} للمذاكرة: {Ich studiere Biologie, und heute lerne ich für die Prüfung.}
+
+## كلمات الأسبوع الأول
+- {die Vorlesung}: المحاضرة
+- {das Seminar}: حلقة دراسية أصغر فيها نقاش
+- {sich einschreiben}: يسجل في الجامعة
+- {die Mensa}: مطعم الطلاب
+
+والجامعة ليست الطريق الوحيد، فقارنها بـ[التدريب المهني Ausbildung](tag:01-22) الذي تتقاضى فيه أجرًا منذ البداية.
+
+quiz: أنت في البيت تستعد لاختبار الغد. ماذا تقول؟
+- [ ] {Ich studiere für den Test.}
+- [x] {Ich lerne für den Test.}
+- [ ] {Ich lehre für den Test.}
+! الاستعداد للاختبار هو {lernen}. أما {studieren} فللدراسة في الجامعة، و{lehren} معناه «يدرّس» غيره.

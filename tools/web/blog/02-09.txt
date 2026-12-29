@@ -1,0 +1,174 @@
+tag: 02-09
+stufe: A2
+slug_de: nicht-oder-kein-verneinung
+links: grammar, a2, exercises
+siehe: 01-05, 01-11, 02-03
+vokabeln:
+- die Verneinung, -en | negation | النفي
+- die Zeit (here singular) | time | الوقت
+- der Schlüssel, - | key | مفتاح
+- sondern | but (rather) | بل
+- noch nicht | not yet | ليس بعد
+- nicht mehr | no longer | لم يعد
+- doch | yes (after a negative question) | بلى
+=== en
+titel: Nicht or kein? German negation explained
+seo: Nicht or kein: German negation with clear rules
+meta: Nicht or kein? One question about the article gives you the answer. With a table of endings and simple rules for where nicht goes in the sentence.
+alt: A blue, a red and a green door with a target in front
+---
+Say the sentence in the positive first, then look at the noun. Does it have {ein, eine} or no article at all? Use {kein}. In almost every other case, use {nicht}.
+
+## Kein belongs to a noun
+{Kein} replaces the indefinite article or fills the empty place before a noun:
+
+- {Ich habe ein Auto.} → {Ich habe kein Auto.}
+- {Ich habe Zeit.} → {Ich habe keine Zeit.}
+- {Wir trinken Kaffee.} → {Wir trinken keinen Kaffee.}
+
+The endings are those of {ein}, and unlike {ein} it has a plural:
+
+| | Nominative | Accusative | Dative |
+| masculine | {kein} | {keinen} | {keinem} |
+| feminine | {keine} | {keine} | {keiner} |
+| neuter | {kein} | {kein} | {keinem} |
+| plural | {keine} | {keine} | {keinen} |
+
+## Nicht does the rest
+Use {nicht} when the noun has {der, die, das} or {mein, dein}, and when you negate a verb, an adjective or an adverb:
+
+- {Ich kenne den Mann nicht.}
+- {Das ist nicht mein Schlüssel.}
+- {Die Tür ist nicht blau.}
+
+## Where does nicht go?
+**At the end**, if you negate the whole sentence with a simple verb and its object: {Ich verstehe dich nicht. Ich finde den Schlüssel nicht.} Words for a definite time come earlier: {Ich arbeite heute nicht.}
+
+**Before these parts**, because they stay close to the end:
+
+1. adjective after {sein}: {Der Film ist nicht gut.}
+2. phrase with a preposition: {Ich wohne nicht in Berlin.}
+3. adverbs such as {gern, oft, schnell}: {Er kocht nicht gern.}
+4. the second part of the verb: {Ich rufe nicht an. Ich habe nicht geschlafen. Ich kann nicht kommen.}
+
+**Before a single word**, if only this word is wrong. The correction follows with {sondern}: {Nicht Lena hat angerufen, sondern Elif.}
+
+> Say the positive sentence and point at the noun. {Ein} or nothing in front of it means {kein}. Then decide on the ending.
+
+## Not yet and no longer
+- {Ich bin noch nicht fertig.} I'm not ready yet.
+- {Ich wohne nicht mehr in Köln.} I no longer live in Cologne.
+- {Wir haben kein Brot mehr.} We have no bread left.
+
+And one more small word: if someone asks a negative question and you disagree, answer with {doch}. {Hast du keine Zeit? – Doch!}
+
+Test yourself with five things you do not have and five things you do not do. If the gender is missing, start with [der, die and das](tag:01-05). For the difference between "don't have to" and "must not", see [modal verbs](tag:02-03).
+
+quiz: Complete the sentence: {Ich habe heute leider ___ Zeit.}
+- [ ] {nicht}
+- [ ] {kein}
+- [x] {keine}
+! {Zeit} has no article in the positive sentence ({Ich habe Zeit}), so you need {kein}. The noun is feminine: {keine Zeit}.
+=== de
+titel: Nicht oder kein? Die Verneinung einfach erklärt
+seo: Nicht oder kein? Regeln zur deutschen Verneinung
+meta: Wann sagt man „nicht“ und wann „kein“? Mit einer einfachen Frage findest du die Antwort. Dazu: alle Endungen und die Position von „nicht“.
+alt: Eine blaue, eine rote und eine grüne Tür, davor eine Zielscheibe
+---
+Sag den Satz zuerst positiv: Ich habe ein Auto. Steht vor dem Nomen ein, eine oder kein Artikel? Dann brauchst du „kein“: Ich habe kein Auto. Sonst brauchst du meistens „nicht“.
+
+## „Kein“ steht vor einem Nomen
+- Ich habe Zeit. → Ich habe keine Zeit.
+- Wir trinken Kaffee. → Wir trinken keinen Kaffee.
+- Hier ist ein Tisch. → Hier ist kein Tisch.
+
+| | Nominativ | Akkusativ | Dativ |
+| maskulin | kein | keinen | keinem |
+| feminin | keine | keine | keiner |
+| neutral | kein | kein | keinem |
+| Plural | keine | keine | keinen |
+
+## Wann sagt man „nicht“?
+Du brauchst „nicht“ bei Verben, bei Adjektiven und bei Nomen mit der, die, das oder mein, dein:
+
+- Ich kenne den Mann nicht.
+- Die Tür ist nicht blau.
+- Das ist nicht mein Schlüssel.
+
+## Wo steht „nicht“?
+**Am Ende** steht „nicht“ in einfachen Sätzen: Ich verstehe dich nicht. Ich arbeite heute nicht.
+
+**Vor** diesen Teilen steht „nicht“ auch:
+
+1. vor dem Adjektiv: Der Film ist nicht gut.
+2. vor einer Präposition: Ich wohne nicht in Berlin.
+3. vor Wörtern wie gern, oft, schnell: Er kocht nicht gern.
+4. vor dem zweiten Teil vom Verb: Ich rufe nicht an. Ich habe nicht geschlafen. Ich kann nicht kommen.
+
+Ist nur ein Wort falsch? Dann steht „nicht“ vor diesem Wort: Nicht Lena hat angerufen, sondern Elif.
+
+> Lern auch „noch nicht“ und „nicht mehr“: Ich bin noch nicht fertig. Ich wohne nicht mehr in Köln.
+
+Auf eine negative Frage antwortest du mit „doch“, wenn das Gegenteil stimmt: Hast du keine Zeit? – Doch!
+
+Jetzt du: Was hast du nicht? Was machst du nicht? Schreib je fünf Sätze. Den Artikel findest du mit den Regeln zu [der, die, das](tag:01-05). Bei [Modalverben](tag:02-03) ist die Verneinung besonders wichtig.
+
+quiz: Ergänze: Ich habe heute leider ___ Zeit.
+- [ ] nicht
+- [ ] kein
+- [x] keine
+! Der positive Satz heißt: Ich habe Zeit. Vor „Zeit“ steht kein Artikel, also brauchst du „kein“. Es heißt „die Zeit“, deshalb: keine Zeit.
+=== ar
+titel: nicht أم kein؟ النفي في الألمانية بقواعد بسيطة
+seo: الفرق بين nicht و kein بالألمانية مع أمثلة
+meta: متى تستخدم nicht ومتى تستخدم kein؟ سؤال واحد عن أداة الاسم يعطيك الجواب، مع جدول النهايات وقواعد واضحة لموضع nicht في الجملة.
+alt: باب أزرق وباب أحمر وباب أخضر، وأمامها لوحة تصويب
+---
+تنفي العربية بأدوات تتغير مع الزمن: لا أعمل، لم أعمل، لن أعمل. الألمانية لا تهتم هنا بالزمن، بل تسأل: هل تنفي اسمًا نكرة أم شيئًا آخر؟ ولهذا فيها كلمتان أساسيتان: {kein} و{nicht}.
+
+## استخدم {kein} مع الاسم النكرة
+قل الجملة المثبتة أولًا. إذا كان قبل الاسم {ein} أو {eine} أو لم تكن قبله أداة، فاستخدم {kein}:
+
+- {Ich habe ein Auto.} ← {Ich habe kein Auto.}
+- {Ich habe Zeit.} ← {Ich habe keine Zeit.}
+- {Wir trinken Kaffee.} ← {Wir trinken keinen Kaffee.}
+
+يشبه ذلك «لا» النافية للجنس في قولنا «لا وقتَ لديّ». لكن {kein} تتغير نهايتها مثل {ein}:
+
+| | {Nominativ} | {Akkusativ} | {Dativ} |
+| المذكر | {kein} | {keinen} | {keinem} |
+| المؤنث | {keine} | {keine} | {keiner} |
+| المحايد | {kein} | {kein} | {keinem} |
+| الجمع | {keine} | {keine} | {keinen} |
+
+## استخدم {nicht} في الحالات الأخرى
+مع الاسم المعرّف بـ {der, die, das} أو المسبوق بـ {mein, dein}، ومع الفعل والصفة والظرف:
+
+- {Ich kenne den Mann nicht.} لا أعرف الرجل.
+- {Das ist nicht mein Schlüssel.} هذا ليس مفتاحي.
+- {Die Tür ist nicht blau.} الباب ليس أزرق.
+
+## أين تضع {nicht}؟
+في العربية تأتي أداة النفي قبل الفعل. أما {nicht} فتأتي بعد الفعل المصرَّف، وكثيرًا ما تكون آخر كلمة في الجملة البسيطة: {Ich verstehe dich nicht. Ich arbeite heute nicht.}
+
+لكنها تسبق هذه الأجزاء:
+
+1. الصفة بعد {sein}: {Der Film ist nicht gut.}
+2. حرف الجر وما بعده: {Ich wohne nicht in Berlin.}
+3. كلمات مثل {gern, oft, schnell}: {Er kocht nicht gern.}
+4. الجزء الثاني من الفعل: {Ich rufe nicht an. Ich habe nicht geschlafen. Ich kann nicht kommen.}
+
+وإذا كان الخطأ في كلمة واحدة، فضع {nicht} قبلها وصحّح بـ {sondern}، أي «بل»: {Nicht Lena hat angerufen, sondern Elif.}
+
+> احفظ ثنائيتين: {noch nicht} بمعنى «ليس بعد»، و{nicht mehr} بمعنى «لم يعد». {Ich bin noch nicht fertig. Ich wohne nicht mehr in Köln.}
+
+## وماذا عن «بلى»؟
+للألمانية كلمة مثلها تمامًا: {doch}. إذا سألك أحدهم {Hast du keine Zeit?} وكان لديك وقت، فأجب {Doch!} لا {Ja}.
+
+اكتب الآن خمسة أشياء لا تملكها وخمسة أشياء لا تفعلها. وإن لم تكن واثقًا من جنس الاسم، فراجع [der و die و das](tag:01-05). وللنفي مع {müssen} و{dürfen} اقرأ مقال [Modalverben](tag:02-03).
+
+quiz: أكمل الجملة: {Ich habe heute leider ___ Zeit.}
+- [ ] {nicht}
+- [ ] {kein}
+- [x] {keine}
+! الجملة المثبتة هي {Ich habe Zeit} من دون أداة، فتحتاج إلى {kein}. وكلمة {Zeit} مؤنثة، لذلك {keine}.

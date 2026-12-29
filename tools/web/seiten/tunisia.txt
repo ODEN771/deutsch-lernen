@@ -1,0 +1,153 @@
+links: arabic, ausbildung, writing, goethe
+=== en
+titel: Learning German in Tunisia: exam, visa and first e-mail
+seo: Learn German in Tunisia: exam fees, visa level, tips
+meta: Learn German in Tunisia: Goethe exam fees in Tunis, the certificates the German embassy accepts and a model e-mail to a German training company.
+alt: Two people plan a journey with a map, photos and a suitcase
+---
+In Tunisia, German is often part of a clear plan: training, study or family. So this page starts with the exam and the embassy, and then shows the text you will need soon: a short e-mail to a company in Germany.
+
+## Exams in Tunis
+The Goethe-Institut in Tunis offers exams from A1 to C2. For 2026 its website listed these fees for adults:
+
+| Exam | Regular | After a recent Goethe course |
+| A1 | 335 dinars | 295 dinars |
+| B1 | 580 dinars | 530 dinars |
+
+Registration periods are short, so look at the dates on its website several months ahead. ÖSD and telc also have partners in Tunisia; the current centres are on osd.at and telc.net.
+
+## Introduce yourself
+- {Ich komme aus Tunesien, aus Sfax.} I am from Tunisia, from Sfax.
+- {Ich bin Tunesier.} (man) {Ich bin Tunesierin.} (woman)
+- {Ich spreche Arabisch und Französisch.} I speak Arabic and French.
+
+Note the difference between {Tunesien}, the country, and {Tunis}, the capital.
+
+## What the German embassy in Tunis accepts
+- **Vocational training:** a contract and German at B1.
+- **Language course before university:** at least A2 and a conditional place at a university.
+- **Joining a spouse:** A1.
+- **Providers:** Goethe-Institut, ÖSD, telc, ECL and TestDaF are named. As a rule the exam must not be more than one year ago.
+
+Documents are handed in as originals with copies and a German translation. The details change, so read the current information sheet of the embassy (as of December 2026).
+
+## Your first e-mail to a company
+{Sehr geehrte Frau Weber,}
+{ich komme aus Tunesien und lerne seit einem Jahr Deutsch. Im März mache ich die B1-Prüfung. Ich interessiere mich sehr für eine Ausbildung als Elektroniker in Ihrem Betrieb. Haben Sie für September noch freie Plätze?}
+{Mit freundlichen Grüßen}
+{Sami Ben Ali}
+
+Three points make it work: after the comma the text goes on with a small letter, {Sie} and {Ihr} have a capital letter, and there is one clear question. More models are on the [writing page](page:writing).
+
+quiz: How do you begin when you do not know the name?
+- [ ] {Hallo Firma,}
+- [x] {Sehr geehrte Damen und Herren,}
+- [ ] {Liebe Chefs,}
+! {Sehr geehrte Damen und Herren,} is the neutral formal greeting. {Liebe} and {Hallo} are for people you know.
+
+## Next step
+> How the contract, the monthly amount and the application fit together is on the page about [Ausbildung for Arabs](page:ausbildung).
+=== de
+titel: Deutsch lernen in Tunesien: Prüfung, Visum, erste E-Mail
+seo: Deutsch lernen in Tunesien: Prüfung und Visum
+meta: Deutsch lernen in Tunesien: Preise der Goethe-Prüfung in Tunis, Zertifikate für die deutsche Botschaft und eine Muster-E-Mail an einen Betrieb.
+alt: Zwei Menschen planen mit Karte, Fotos und Koffer eine Reise
+---
+Viele Menschen in Tunesien lernen Deutsch für eine Ausbildung, ein Studium oder die Familie. Hier findest du Prüfung, Visum und eine E-Mail zum Üben.
+
+## Prüfungen in Tunis
+Das Goethe-Institut in Tunis bietet Prüfungen von A1 bis C2 an. Preise für Erwachsene, Stand 2026:
+
+| Prüfung | Normal | Nach einem Goethe-Kurs |
+| A1 | 335 Dinar | 295 Dinar |
+| B1 | 580 Dinar | 530 Dinar |
+
+Melde dich früh an, denn die Fristen sind kurz. Auch ÖSD und telc haben Partner in Tunesien.
+
+## Stell dich vor
+- Ich komme aus Tunesien, aus Sfax.
+- Ich bin Tunesier. / Ich bin Tunesierin.
+- Ich spreche Arabisch und Französisch.
+
+Tunesien ist das Land, Tunis ist die Hauptstadt. Du sagst also: Ich wohne in Tunis, der Hauptstadt von Tunesien.
+
+## Das verlangt die Botschaft
+- **Ausbildung:** Vertrag und Deutsch B1.
+- **Sprachkurs vor dem Studium:** mindestens A2.
+- **Zum Ehepartner ziehen:** A1.
+- **Zertifikate:** Goethe-Institut, ÖSD, telc, ECL oder TestDaF. Die Prüfung soll nicht älter als ein Jahr sein.
+
+Lies vor dem Termin das aktuelle Merkblatt der Botschaft in Tunis.
+
+## Deine erste E-Mail
+Sehr geehrte Frau Weber,
+ich komme aus Tunesien und lerne seit einem Jahr Deutsch. Im März mache ich die B1-Prüfung. Ich interessiere mich sehr für eine Ausbildung als Elektroniker in Ihrem Betrieb. Haben Sie für September noch freie Plätze?
+Mit freundlichen Grüßen
+Sami Ben Ali
+
+Nach dem Komma schreibst du klein weiter. „Sie“ und „Ihr“ schreibst du groß. Mehr Beispiele gibt es beim [Schreiben](page:writing).
+
+quiz: Du kennst den Namen nicht. Wie beginnst du?
+- [ ] Hallo Firma,
+- [x] Sehr geehrte Damen und Herren,
+- [ ] Liebe Chefs,
+! „Sehr geehrte Damen und Herren,“ passt immer in formellen E-Mails.
+
+## Wie geht es weiter?
+Geld, Vertrag und Bewerbung erklärt die Seite über die [Ausbildung](page:ausbildung).
+=== ar
+titel: تعلم الألمانية في تونس: الامتحان والتأشيرة وأول رسالة
+seo: تعلم الألمانية في تونس: سعر الامتحان والتأشيرة
+meta: تعلم الألمانية للتونسيين: رسوم امتحان غوته في تونس، والشهادات التي تقبلها السفارة الألمانية، ونموذج رسالة بالألمانية إلى شركة تدريب مهني.
+alt: شخصان يخططان لرحلة ومعهما خريطة وصور وحقيبة سفر
+---
+من يتعلم الألمانية في تونس تكون لديه غالبًا خطة واضحة: تكوين مهني أو دراسة أو لمّ شمل الأسرة. لذلك نبدأ هنا بالامتحان والسفارة، ثم نكتب معًا النص الذي ستحتاج إليه قريبًا: رسالة قصيرة إلى شركة في ألمانيا.
+
+## امتحان الألمانية في تونس العاصمة
+يقدم معهد غوته في تونس امتحانات من A1 إلى C2. وقد ذكر موقعه لعام 2026 هذه الرسوم للكبار:
+
+| الامتحان | السعر العادي | بعد دورة حديثة في المعهد |
+| A1 | 335 دينارًا | 295 دينارًا |
+| B1 | 580 دينارًا | 530 دينارًا |
+
+فترات التسجيل قصيرة، فراجع المواعيد قبل عدة أشهر. ولامتحانات ÖSD وtelc شركاء في تونس أيضًا، وتجد المراكز الحالية في osd.at وtelc.net.
+
+## عرّف بنفسك وبلدك
+- {Ich komme aus Tunesien, aus Sfax.} أنا من تونس، من صفاقس.
+- {Ich bin Tunesier.} أنا تونسي. {Ich bin Tunesierin.} أنا تونسية.
+
+في العربية كلمة «تونس» للبلد والعاصمة معًا، أما الألمانية فتفرق بينهما: {Tunesien} البلد و{Tunis} العاصمة.
+
+## ماذا تقبل السفارة الألمانية في تونس؟
+- **الأوسبيلدونغ (التكوين المهني):** عقد تدريب ومستوى B1.
+- **دورة لغة قبل الجامعة:** مستوى A2 على الأقل مع قبول جامعي مشروط.
+- **الالتحاق بالزوج أو الزوجة:** مستوى A1.
+- **الجهات المذكورة:** معهد غوته وÖSD وtelc وECL وTestDaF. ويجب عادةً ألا يكون قد مضى على الامتحان أكثر من سنة.
+
+تُقدَّم الوثائق أصلية مع نسخ وترجمة إلى الألمانية. وقد تتغير التفاصيل، فاقرأ ورقة المعلومات الحالية في موقع السفارة قبل موعدك. هذه المعلومات حتى ديسمبر 2026.
+
+## أول رسالة إلى شركة ألمانية
+{Sehr geehrte Frau Weber,}
+{ich komme aus Tunesien und lerne seit einem Jahr Deutsch. Im März mache ich die B1-Prüfung. Ich interessiere mich sehr für eine Ausbildung als Elektroniker in Ihrem Betrieb. Haben Sie für September noch freie Plätze?}
+{Mit freundlichen Grüßen}
+{Sami Ben Ali}
+
+المعنى: السيدة فيبر المحترمة، أنا من تونس وأتعلم الألمانية منذ سنة. سأجتاز امتحان B1 في مارس. أهتم كثيرًا بتدريب مهني في مجال الإلكترونيات في شركتكم. هل ما زالت لديكم أماكن شاغرة لشهر سبتمبر؟
+
+ما الذي يجعل الرسالة جيدة؟
+
+- بعد الفاصلة يستمر النص بحرف صغير: {ich komme}.
+- تُكتب {Sie} و{Ihr} بحرف كبير لأنهما للمخاطبة الرسمية.
+- فيها سؤال واحد واضح يسهل الرد عليه.
+- لا فاصلة بعد {Mit freundlichen Grüßen}، بخلاف «Cordialement,» في الفرنسية.
+
+quiz: لا تعرف اسم الشخص. كيف تبدأ الرسالة؟
+- [ ] {Hallo Firma,}
+- [x] {Sehr geehrte Damen und Herren,}
+- [ ] {Liebe Chefs,}
+! {Sehr geehrte Damen und Herren,} هي التحية الرسمية المحايدة. أما {Liebe} و{Hallo} فلمن تعرفهم.
+
+تجد نماذج أخرى في [صفحة الكتابة](page:writing).
+
+## خطوتك التالية
+> العقد والمبلغ الشهري ومواعيد التقديم مشروحة في [دليل الأوسبيلدونغ للعرب](page:ausbildung). وإذا كنت في البداية تمامًا فاقرأ أولًا [الأخطاء الشائعة عند العرب](page:arabic).

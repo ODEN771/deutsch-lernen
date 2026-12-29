@@ -1,0 +1,215 @@
+links: a2, b1, vocabulary, exams
+=== en
+titel: German reading practice with texts, questions and answers
+seo: German reading exercises with answers (A2 and B1)
+meta: Two original German texts at A2 and B1 with questions, answers and explanations, plus reading strategies that help you in daily life and in exams.
+alt: A woman reads in an armchair with a cat on her lap
+---
+Read the text once without a dictionary, answer the questions, and only then look up words. This order trains what you need in real life: finding the meaning although some words are new. Below are one text for A2 and one for B1, both written for this page.
+
+## A2 text: a new way to work
+{Seit einem Monat arbeitet Samira in einer Bäckerei. Am Anfang ist sie immer mit dem Bus gefahren. Der Bus war aber oft voll, und manchmal ist er zu spät gekommen.}
+
+{Vor zwei Wochen hat Samira auf einem Flohmarkt ein gebrauchtes Fahrrad gekauft. Es ist blau und hat nur 60 Euro gekostet. Jetzt braucht sie nur noch zwanzig Minuten. Sie steht trotzdem früh auf, weil die Bäckerei schon um sechs Uhr öffnet.}
+
+{Nur wenn es stark regnet, nimmt sie wieder den Bus. Am Wochenende macht sie mit dem Fahrrad kleine Ausflüge.}
+
+Words that help: {der Flohmarkt} (flea market), {gebraucht} (used, second-hand), {der Ausflug} (day trip).
+
+quiz: {Warum steht Samira früh auf?}
+- [ ] {Weil der Bus oft voll ist.}
+- [x] {Weil die Bäckerei um sechs Uhr öffnet.}
+- [ ] {Weil sie einen Ausflug macht.}
+! The reason follows {weil}: {weil die Bäckerei schon um sechs Uhr öffnet}. The full bus is in the text too, but it explains why she bought the bicycle.
+
+Now decide: true or false?
+
+1. {Das Fahrrad ist neu.}
+2. {Samira hat das Fahrrad vor zwei Wochen gekauft.}
+3. {Samira fährt nie mehr mit dem Bus.}
+
+**Answers:** 1 is false, because the bicycle is {gebraucht}. 2 is true. 3 is false, because she takes the bus when it rains hard.
+
+## B1 text: Saturday at the repair café
+{Als Martins Toaster kaputtging, wollte er ihn zuerst wegwerfen. Ein neues Gerät hätte nicht viel gekostet. Dann erzählte ihm seine Nachbarin von einem Reparaturcafé, das einmal im Monat im Gemeindezentrum stattfindet. Dort helfen Freiwillige den Besuchern, alte Geräte, Kleidung oder Möbel selbst zu reparieren.}
+
+{Martin war zunächst skeptisch, weil er handwerklich nicht besonders begabt ist. Doch eine pensionierte Elektrikerin zeigte ihm Schritt für Schritt, wie man den Fehler findet. Nach einer Stunde funktionierte der Toaster wieder. Bezahlen musste Martin nur das Ersatzteil; für die Hilfe gab er freiwillig eine kleine Spende.}
+
+{Inzwischen geht er regelmäßig hin, obwohl bei ihm zu Hause gar nichts mehr kaputt ist. Er kocht Kaffee, begrüßt neue Gäste und hat viele Leute aus seinem Viertel kennengelernt. „Eigentlich bin ich wegen des Toasters gekommen“, sagt er, „aber geblieben bin ich wegen der Menschen.“}
+
+Words that help: {der Freiwillige} (volunteer), {das Ersatzteil} (spare part), {die Spende} (donation), {das Viertel} (neighbourhood).
+
+quiz: {Was musste Martin bezahlen?}
+- [ ] {Die Arbeitszeit der Elektrikerin}
+- [ ] {Einen neuen Toaster}
+- [x] {Das Ersatzteil}
+! The text says {Bezahlen musste Martin nur das Ersatzteil}. The donation was voluntary, so it is not something he had to pay.
+
+quiz: {Warum geht Martin heute noch ins Reparaturcafé?}
+- [ ] {Weil seine Geräte oft kaputtgehen.}
+- [x] {Weil er die Menschen dort mag.}
+- [ ] {Weil er dort Geld verdient.}
+! His last sentence gives the reason: {geblieben bin ich wegen der Menschen}. The clause with {obwohl} rules out the first answer.
+
+## Strategies for German texts
+**Start with the frame.** Title, picture, names and numbers tell you the topic before you read a full sentence.
+
+**Find the verb.** In long sentences, look at the second position and then at the end. The second part of the verb is often waiting there. The article on [German word order](tag:01-11) shows the pattern.
+
+**Follow the connectors.** {weil} announces a reason, {obwohl} a contrast, {deshalb} a result. Many exam questions are about exactly these places.
+
+**Take long words apart.** {Reparaturcafé} and {Ersatzteil} are easy once you see the two halves.
+
+**Look up only what blocks you.** If the sentence makes sense without the word, read on.
+
+## How to work with one text for a week
+On day one, read for the main idea and answer the questions. On day two, look up five to eight words and read aloud. Two days later, cover the text and retell it in four sentences. At the end of the week, read it once more and notice how much faster it goes.
+
+> Rewrite the A2 text in the {ich} form. {Samira arbeitet} becomes {Ich arbeite}, and you practise verbs and pronouns at the same time.
+
+If you are preparing for a test, compare the task types on the [German exams page](page:exams): adverts, e-mails, articles and signs need different ways of reading.
+
+faq: What should I read at A1?
+Short things with a clear purpose: signs, menus, timetables, adverts and messages. You need one piece of information from them, not every word.
+=== de
+titel: Lesen üben: zwei deutsche Texte mit Fragen und Lösungen
+seo: Deutsch lesen üben: Texte A2 und B1 mit Lösungen
+meta: Zwei eigene Lesetexte auf A2 und B1 mit Fragen, Lösungen und Erklärungen. Dazu einfache Strategien, mit denen du deutsche Texte besser verstehst.
+alt: Eine Frau liest in einem Sessel, auf ihrem Schoß liegt eine Katze
+---
+Lies den Text zuerst ohne Wörterbuch. Beantworte dann die Fragen. Suche erst danach neue Wörter. So lernst du, einen Text auch mit unbekannten Wörtern zu verstehen.
+
+## Text A2: Ein neuer Weg zur Arbeit
+Seit einem Monat arbeitet Samira in einer Bäckerei. Am Anfang ist sie immer mit dem Bus gefahren. Der Bus war aber oft voll, und manchmal ist er zu spät gekommen.
+
+Vor zwei Wochen hat Samira auf einem Flohmarkt ein gebrauchtes Fahrrad gekauft. Es ist blau und hat nur 60 Euro gekostet. Jetzt braucht sie nur noch zwanzig Minuten. Sie steht trotzdem früh auf, weil die Bäckerei schon um sechs Uhr öffnet.
+
+Nur wenn es stark regnet, nimmt sie wieder den Bus. Am Wochenende macht sie mit dem Fahrrad kleine Ausflüge.
+
+Wörter: der Flohmarkt = ein Markt für alte Sachen, gebraucht = nicht neu, der Ausflug = eine kurze Reise, oft nur einen Tag lang.
+
+quiz: Warum steht Samira früh auf?
+- [ ] Weil der Bus oft voll ist.
+- [x] Weil die Bäckerei um sechs Uhr öffnet.
+- [ ] Weil sie einen Ausflug macht.
+! Der Grund steht nach „weil“: weil die Bäckerei schon um sechs Uhr öffnet.
+
+Richtig oder falsch?
+
+1. Das Fahrrad ist neu.
+2. Samira hat das Fahrrad vor zwei Wochen gekauft.
+3. Samira fährt nie mehr mit dem Bus.
+
+**Lösungen:** 1 ist falsch, denn das Fahrrad ist gebraucht. 2 ist richtig. 3 ist falsch, denn bei starkem Regen nimmt sie den Bus.
+
+## Text B1: Samstag im Reparaturcafé
+Als Martins Toaster kaputtging, wollte er ihn zuerst wegwerfen. Ein neues Gerät hätte nicht viel gekostet. Dann erzählte ihm seine Nachbarin von einem Reparaturcafé, das einmal im Monat im Gemeindezentrum stattfindet. Dort helfen Freiwillige den Besuchern, alte Geräte, Kleidung oder Möbel selbst zu reparieren.
+
+Martin war zunächst skeptisch, weil er handwerklich nicht besonders begabt ist. Doch eine pensionierte Elektrikerin zeigte ihm Schritt für Schritt, wie man den Fehler findet. Nach einer Stunde funktionierte der Toaster wieder. Bezahlen musste Martin nur das Ersatzteil; für die Hilfe gab er freiwillig eine kleine Spende.
+
+Inzwischen geht er regelmäßig hin, obwohl bei ihm zu Hause gar nichts mehr kaputt ist. Er kocht Kaffee, begrüßt neue Gäste und hat viele Leute aus seinem Viertel kennengelernt. „Eigentlich bin ich wegen des Toasters gekommen“, sagt er, „aber geblieben bin ich wegen der Menschen.“
+
+Wörter: der Freiwillige = jemand, der ohne Geld hilft; das Ersatzteil = ein neues Teil für ein kaputtes Gerät; die Spende = Geld, das man freiwillig gibt.
+
+quiz: Was musste Martin bezahlen?
+- [ ] Die Arbeitszeit der Elektrikerin
+- [ ] Einen neuen Toaster
+- [x] Das Ersatzteil
+! Im Text steht: Bezahlen musste Martin nur das Ersatzteil. Die Spende war freiwillig.
+
+quiz: Warum geht Martin heute noch ins Reparaturcafé?
+- [ ] Weil seine Geräte oft kaputtgehen.
+- [x] Weil er die Menschen dort mag.
+- [ ] Weil er dort Geld verdient.
+! Den Grund nennt er im letzten Satz: „geblieben bin ich wegen der Menschen“.
+
+## Strategien für deutsche Texte
+**Schau zuerst auf Titel, Bild, Namen und Zahlen.** Dann kennst du schon das Thema.
+
+**Suche das Verb.** Es steht auf Position 2, und ein zweiter Teil steht oft am Ende. Mehr dazu liest du bei [Wortstellung im Deutschen](tag:01-11).
+
+**Achte auf kleine Verbindungswörter.** „Weil“ zeigt einen Grund, „obwohl“ einen Gegensatz, „deshalb“ eine Folge.
+
+**Teile lange Wörter.** Reparaturcafé = Reparatur + Café.
+
+## Eine Woche mit einem Text
+Lies am ersten Tag nur für das Thema und beantworte die Fragen. Suche am zweiten Tag fünf bis acht Wörter und lies laut. Erzähle den Text zwei Tage später in vier Sätzen. Lies ihn am Ende der Woche noch einmal.
+
+> Schreib den A2-Text mit „ich“ neu: Aus „Samira arbeitet“ wird „ich arbeite“.
+
+Lernst du für eine Prüfung? Dann vergleiche die Aufgaben auf der [Seite über Deutschprüfungen](page:exams).
+
+faq: Was kann ich mit A1 lesen?
+Lies kurze Texte aus dem Alltag: Schilder, Speisekarten, Fahrpläne, Anzeigen und Nachrichten. Du brauchst dort oft nur eine Information.
+=== ar
+titel: نصوص ألمانية للقراءة مع أسئلة وحلول (A2 وB1)
+seo: نصوص ألمانية للقراءة مع أسئلة وحلول A2 وB1
+meta: نصان ألمانيان كُتبا خصيصًا لهذه الصفحة لمستويي A2 وB1، مع أسئلة وحلول مشروحة واستراتيجيات قراءة تفيدك في الحياة اليومية وفي الامتحان.
+alt: امرأة تقرأ على كرسي مريح وفي حضنها قطة
+---
+اقرأ النص مرة بلا قاموس، ثم أجب عن الأسئلة، وبعد ذلك فقط ابحث عن الكلمات. بهذا الترتيب تتدرب على ما تحتاج إليه فعلًا: أن تفهم المعنى مع وجود كلمات جديدة. هنا نص لمستوى A2 وآخر لمستوى B1.
+
+## نص A2: طريق جديد إلى العمل
+{Seit einem Monat arbeitet Samira in einer Bäckerei. Am Anfang ist sie immer mit dem Bus gefahren. Der Bus war aber oft voll, und manchmal ist er zu spät gekommen.}
+
+{Vor zwei Wochen hat Samira auf einem Flohmarkt ein gebrauchtes Fahrrad gekauft. Es ist blau und hat nur 60 Euro gekostet. Jetzt braucht sie nur noch zwanzig Minuten. Sie steht trotzdem früh auf, weil die Bäckerei schon um sechs Uhr öffnet.}
+
+{Nur wenn es stark regnet, nimmt sie wieder den Bus. Am Wochenende macht sie mit dem Fahrrad kleine Ausflüge.}
+
+كلمات مساعدة: {der Flohmarkt} (سوق الأشياء المستعملة)، {gebraucht} (مستعمل)، {der Ausflug} (نزهة، رحلة قصيرة).
+
+quiz: {Warum steht Samira früh auf?}
+- [ ] {Weil der Bus oft voll ist.}
+- [x] {Weil die Bäckerei um sechs Uhr öffnet.}
+- [ ] {Weil sie einen Ausflug macht.}
+! السبب يأتي بعد {weil}: المخبز يفتح في السادسة. أما ازدحام الحافلة فمذكور في النص أيضًا، لكنه سبب شراء الدراجة.
+
+والآن قرر: صحيح أم خطأ؟
+
+1. {Das Fahrrad ist neu.}
+2. {Samira hat das Fahrrad vor zwei Wochen gekauft.}
+3. {Samira fährt nie mehr mit dem Bus.}
+
+**الحلول:** الجملة 1 خطأ لأن الدراجة مستعملة ({gebraucht}). الجملة 2 صحيحة. الجملة 3 خطأ لأنها تركب الحافلة عندما يشتد المطر.
+
+## نص B1: السبت في مقهى التصليح
+{Als Martins Toaster kaputtging, wollte er ihn zuerst wegwerfen. Ein neues Gerät hätte nicht viel gekostet. Dann erzählte ihm seine Nachbarin von einem Reparaturcafé, das einmal im Monat im Gemeindezentrum stattfindet. Dort helfen Freiwillige den Besuchern, alte Geräte, Kleidung oder Möbel selbst zu reparieren.}
+
+{Martin war zunächst skeptisch, weil er handwerklich nicht besonders begabt ist. Doch eine pensionierte Elektrikerin zeigte ihm Schritt für Schritt, wie man den Fehler findet. Nach einer Stunde funktionierte der Toaster wieder. Bezahlen musste Martin nur das Ersatzteil; für die Hilfe gab er freiwillig eine kleine Spende.}
+
+{Inzwischen geht er regelmäßig hin, obwohl bei ihm zu Hause gar nichts mehr kaputt ist. Er kocht Kaffee, begrüßt neue Gäste und hat viele Leute aus seinem Viertel kennengelernt. „Eigentlich bin ich wegen des Toasters gekommen“, sagt er, „aber geblieben bin ich wegen der Menschen.“}
+
+كلمات مساعدة: {der Freiwillige} (المتطوع)، {das Ersatzteil} (قطعة الغيار)، {die Spende} (التبرع)، {das Viertel} (الحي).
+
+quiz: {Was musste Martin bezahlen?}
+- [ ] {Die Arbeitszeit der Elektrikerin}
+- [ ] {Einen neuen Toaster}
+- [x] {Das Ersatzteil}
+! يقول النص: {Bezahlen musste Martin nur das Ersatzteil}. أما التبرع فكان باختياره ولم يكن واجبًا.
+
+quiz: {Warum geht Martin heute noch ins Reparaturcafé?}
+- [ ] {Weil seine Geräte oft kaputtgehen.}
+- [x] {Weil er die Menschen dort mag.}
+- [ ] {Weil er dort Geld verdient.}
+! السبب في جملته الأخيرة: {geblieben bin ich wegen der Menschen}. والجملة التي فيها {obwohl} تستبعد الجواب الأول.
+
+## استراتيجيات لقراءة النصوص الألمانية
+**ابدأ بالإطار.** العنوان والصورة والأسماء والأرقام تكشف لك الموضوع قبل أن تقرأ جملة كاملة.
+
+**ابحث عن الفعل.** انظر إلى الموقع الثاني ثم إلى آخر الجملة، فكثيرًا ما ينتظرك هناك الجزء الثاني من الفعل. تجد القاعدة في [ترتيب الجملة الألمانية](tag:01-11).
+
+**اتبع أدوات الربط.** {weil} تعلن سببًا، و{obwohl} تناقضًا، و{deshalb} نتيجة. وكثير من أسئلة الامتحانات يدور حول هذه المواضع.
+
+**قسّم الكلمات الطويلة.** {Reparaturcafé} و{Ersatzteil} سهلتان عندما ترى الجزأين.
+
+**لا تبحث إلا عن الكلمة التي توقفك.** إذا كانت الجملة مفهومة من دونها فتابع القراءة.
+
+## أسبوع مع نص واحد
+في اليوم الأول اقرأ من أجل الفكرة الرئيسية وأجب عن الأسئلة. وفي اليوم الثاني ابحث عن خمس إلى ثماني كلمات واقرأ بصوت مسموع. وبعد يومين غطِّ النص واروه في أربع جمل. وفي نهاية الأسبوع اقرأه مرة أخرى ولاحظ الفرق في السرعة.
+
+> أعد كتابة نص A2 بضمير المتكلم: {Samira arbeitet} تصبح {Ich arbeite}، فتتدرب على الأفعال والضمائر معًا.
+
+وإذا كنت تستعد لامتحان فقارن أنواع الأسئلة في صفحة [امتحانات اللغة الألمانية](page:exams)، فالإعلان والرسالة والمقال واللافتة يُقرأ كل منها بطريقة مختلفة.
+
+faq: ماذا أقرأ في مستوى A1؟
+اقرأ نصوصًا قصيرة لها غرض واضح: اللافتات وقوائم الطعام وجداول المواعيد والإعلانات والرسائل. أنت تحتاج منها إلى معلومة واحدة، لا إلى كل كلمة.

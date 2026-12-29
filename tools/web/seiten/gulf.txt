@@ -1,0 +1,147 @@
+links: arabic, goethe, courses, work
+=== en
+titel: Learning German in Saudi Arabia and the Gulf
+seo: Learn German in Saudi Arabia, the UAE and the Gulf
+meta: Learn German in Saudi Arabia, the UAE, Oman, Bahrain, Kuwait or Qatar: use your English, avoid false friends and find out where Goethe exams are held.
+alt: Three friends at a container port with a globe and an aeroplane behind them
+---
+If you live in the Gulf, you probably use English every day. That is a real help, because German and English are related. This page shows which words you can guess, which ones trick you, and where you can take an exam.
+
+## Words you can guess from English
+| English | German | Pattern |
+| water, better | {Wasser, besser} | t becomes {ss} |
+| ten, two | {zehn, zwei} | t becomes {z} |
+| make, book | {machen, Buch} | k becomes {ch} |
+| day, good | {Tag, gut} | d becomes {t} |
+
+## Introduce yourself
+- {Ich komme aus Saudi-Arabien und wohne in Dschidda.} I am from Saudi Arabia and live in Jeddah.
+- {Ich lebe in den Vereinigten Arabischen Emiraten.} I live in the United Arab Emirates.
+- {Ich komme aus Kuwait.} I am from Kuwait.
+
+## False friends
+- {bekommen} means to get, not to become: {Ich bekomme einen Brief.}
+- {wer} means who, and {wo} means where.
+- {also} means so, not also. “Also” is {auch}.
+- {das Gift} is poison. A present is {das Geschenk}.
+
+quiz: What does {Ich bekomme einen Kaffee} mean?
+- [ ] I am becoming a coffee.
+- [x] I am getting a coffee.
+- [ ] I am making a coffee.
+! {bekommen} means to get or receive. “To become” is {werden}: {Ich werde Arzt.}
+
+## Where English does not help
+The verb comes second in German, even after a time word: {Heute lerne ich Deutsch}, not “Today I learn German” word for word. Nouns have three genders and a capital letter. For the sounds, the Gulf dialects help: the first sound of Gulf “chāy” (tea) is also the sound at the end of {Deutsch}.
+
+## Goethe exams in the region
+- **Saudi Arabia:** the Goethe-Institut lists exams in Riyadh and Jeddah. Fees differ for course participants and external candidates. C2 cannot be taken there.
+- **Gulf region:** the institute names exams from A1 to C1 and the places Abu Dhabi, Dubai, Muscat and Bahrain.
+- **Kuwait and Qatar:** ask the Gulf institute which place and date are possible for you.
+
+Dates are not offered everywhere all year (as of December 2026). The [Goethe page](page:goethe) shows the exam parts.
+
+## If you live in the Gulf with another nationality
+> As a rule, the German mission where you legally live is responsible for a long-term visa, not the one in your home country. Ask there before you book an exam or a translation.
+
+Doctors and nurses find the language requirements on the page about [German for work](page:work).
+=== de
+titel: Deutsch lernen in Saudi-Arabien und am Golf
+seo: Deutsch lernen in Saudi-Arabien und am Golf: Tipps
+meta: Deutsch lernen in Saudi-Arabien, den Emiraten, Oman, Bahrain, Kuwait oder Katar: So hilft dir Englisch, und hier gibt es Goethe-Prüfungen.
+alt: Drei Freunde stehen an einem Hafen, hinter ihnen Globus und Flugzeug
+---
+Am Golf sprechen viele Menschen jeden Tag Englisch. Das hilft dir, denn Deutsch und Englisch sind verwandt.
+
+## Ähnliche Wörter
+| Englisch | Deutsch |
+| water, better | Wasser, besser |
+| ten, two | zehn, zwei |
+| make, book | machen, Buch |
+| day, good | Tag, gut |
+
+## Stell dich vor
+- Ich komme aus Saudi-Arabien und wohne in Dschidda.
+- Ich lebe in den Vereinigten Arabischen Emiraten.
+- Ich komme aus Kuwait, aber ich arbeite in Katar.
+- Ich komme aus Ägypten und lebe seit fünf Jahren in Riad.
+
+Die meisten Länder haben keinen Artikel. „Die Vereinigten Arabischen Emirate“ sind Plural. Deshalb sagt man: „in den Emiraten“ und „aus den Emiraten“. Mit „seit“ benutzt du das Präsens, denn du lebst jetzt noch dort. Auf Englisch ist das anders: „I have lived here for five years“.
+
+## Falsche Freunde
+- „Bekommen“ heißt nicht „become“: Ich bekomme einen Brief.
+- „Wer“ fragt nach einer Person, „wo“ fragt nach einem Ort.
+- „Das Gift“ ist gefährlich. Zum Geburtstag gibt es ein Geschenk.
+
+quiz: Was bedeutet „Ich bekomme einen Kaffee“?
+- [ ] Ich werde ein Kaffee.
+- [x] Jemand gibt mir einen Kaffee.
+- [ ] Ich koche einen Kaffee.
+! „Bekommen“ heißt auf Englisch „to get“. „To become“ heißt „werden“: Ich werde Arzt.
+
+## Das Verb auf Position 2
+Hier hilft Englisch nicht. Auf Deutsch sagt man: Heute lerne ich Deutsch. Das Verb kommt vor „ich“.
+
+## Prüfungen in der Region
+- **Saudi-Arabien:** Das Goethe-Institut nennt Riad und Dschidda.
+- **Golf-Region:** Genannt werden Abu Dhabi, Dubai, Maskat und Bahrain, Niveau A1 bis C1.
+- **Kuwait und Katar:** Frag das Goethe-Institut nach Ort und Termin.
+
+Stand: Dezember 2026. Den Aufbau der Prüfung zeigt die [Goethe-Seite](page:goethe). Für ein langes Visum ist normalerweise die deutsche Vertretung zuständig, wo du legal wohnst.
+=== ar
+titel: تعلم الألمانية في السعودية والخليج: الإنجليزية جسرك
+seo: تعلم الألمانية في السعودية والخليج: الامتحان والبداية
+meta: تعلم اللغة الألمانية في السعودية والإمارات والكويت وقطر والبحرين وعُمان: كيف تفيدك الإنجليزية، وأخطاء شائعة، وأين تُجرى امتحانات غوته.
+alt: ثلاثة أصدقاء في ميناء حاويات وخلفهم كرة أرضية وطائرة
+---
+إذا كنت تعيش في الخليج فأنت تستعمل الإنجليزية على الأرجح كل يوم، وهذا عون حقيقي لأن الألمانية والإنجليزية من عائلة واحدة. نبيّن لك هنا أي الكلمات تستطيع تخمينها، وأيها يخدعك، وأين تجتاز الامتحان في السعودية ودول الخليج.
+
+## كلمات تخمّنها من الإنجليزية
+| الإنجليزية | الألمانية | التغيّر |
+| water, better | {Wasser, besser} | t تصبح {ss} |
+| ten, two | {zehn, zwei} | t تصبح {z} |
+| make, book | {machen, Buch} | k تصبح {ch} |
+| day, good | {Tag, gut} | d تصبح {t} |
+
+هذه الأنماط لا تصح في كل كلمة، لكنها تساعدك على فهم نص جديد وعلى تذكّر المفردات.
+
+## عرّف بنفسك وبلدك
+- {Ich komme aus Saudi-Arabien und wohne in Dschidda.} أنا من السعودية وأسكن في جدة.
+- {Ich lebe in den Vereinigten Arabischen Emiraten.} أعيش في الإمارات العربية المتحدة.
+- {Ich komme aus Ägypten und lebe seit fünf Jahren in Riad.} أنا من مصر وأعيش في الرياض منذ خمس سنوات.
+
+كلمة {Emirate} جمع، لذلك تأخذ أداة: {in den Emiraten}. ومع {seit} «منذ» نستعمل المضارع كما في العربية، بخلاف الإنجليزية.
+
+## كلمات تخدعك
+- {bekommen} معناها «يحصل على» وليس become: {Ich bekomme einen Brief.} تصلني رسالة.
+- {wer} معناها «مَن»، و{wo} معناها «أين». وهما عكس ما توحي به who وwhere.
+- {also} معناها «إذن»، أما «أيضًا» فهي {auch}.
+- {das Gift} هو السم، والهدية {das Geschenk}.
+
+quiz: ما معنى {Ich bekomme einen Kaffee}؟
+- [ ] أصبح قهوة.
+- [x] أحصل على قهوة.
+- [ ] أحضّر قهوة.
+! {bekommen} تعني «يحصل على». أما «يصبح» فهي {werden}: {Ich werde Arzt.} سأصبح طبيبًا.
+
+## حيث لا تفيدك الإنجليزية
+**موضع الفعل:** يأتي الفعل ثانيًا حتى بعد ظرف الزمان. نقول {Heute lerne ich Deutsch} ولا نقول {Heute ich lerne Deutsch} على طريقة الإنجليزية.
+
+**الأجناس الثلاثة:** لا يوجد مثيل لـ {der, die, das} في الإنجليزية، لكنك تعرف المذكر والمؤنث من العربية. اقرأ المقارنة في صفحة [الألمانية للناطقين بالعربية](page:arabic).
+
+**النطق:** لهجتك قد تساعدك. فالصوت «تش» في «چاي» الخليجية هو آخر كلمة {Deutsch}، والقاف التي تُنطق گ في لهجات الخليج هي حرف {g} في {gut}.
+
+## أين امتحان الألمانية في السعودية والخليج؟
+- **السعودية:** يذكر معهد غوته امتحانات في الرياض وجدة. وتختلف الرسوم بين طلاب المعهد والمتقدمين من الخارج. ولا يُجرى امتحان C2 هناك.
+- **الإمارات وعُمان والبحرين:** يذكر معهد غوته لمنطقة الخليج أبوظبي ودبي ومسقط والبحرين، للمستويات من A1 إلى C1.
+- **الكويت وقطر:** اسأل معهد غوته لمنطقة الخليج عن المكان والموعد المتاحين لك.
+
+لا تتوفر المواعيد في كل مكان طوال السنة، فراجع موقع المعهد مبكرًا. هذه المعلومات حتى ديسمبر 2026. وتجد أجزاء الامتحان في [صفحة امتحان غوته](page:goethe).
+
+## للمقيمين في الخليج من جنسيات عربية أخرى
+> القاعدة العامة أن تأشيرة الإقامة الطويلة تُطلب من البعثة الألمانية في البلد الذي تقيم فيه إقامة قانونية، وليس في بلدك الأصلي. اسألها قبل أن تحجز امتحانًا أو تدفع ثمن ترجمة.
+
+وللأطباء والممرضين شروط لغة خاصة، تجدها في صفحة [الألمانية للعمل](page:work). أما التدريب المهني فمشروح في [دليل الأوسبيلدونغ للعرب](page:ausbildung).
+
+## كيف تتعلم مع دوام طويل؟
+ربع ساعة ثابتة كل يوم أنفع من ثلاث ساعات يوم الجمعة. استمع إلى حوار قصير في الطريق، واكتب ثلاث جمل في المساء. وتساعدك صفحة [دورات الألمانية](page:courses) على اختيار مستواك.

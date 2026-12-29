@@ -1,0 +1,134 @@
+tag: 08-02
+stufe: B1
+slug_de: redewendungen-mit-zahlen
+links: vocabulary, b1, speaking
+siehe: 01-08, 04-21, 07-20
+vokabeln:
+- die Redewendung, -en | idiom | تعبير اصطلاحي
+- unter vier Augen | in private | على انفراد
+- das Rad, ¨-er | wheel | عجلة
+- das Siegel, - | seal | ختم
+- die Siebensachen (Plural) | belongings, bits and pieces | الأغراض الشخصية
+- gerade | even (number); straight | زوجي (عدد)؛ مستقيم
+- ungeschickt | clumsy | غير ماهر بيديه
+=== en
+titel: German idioms with numbers from zero to twelve
+seo: German idioms with numbers: meanings and examples
+meta: Fifth wheel, seven seals, five to twelve: nine German idioms with numbers, what they mean, when they fit and how they sound in a sentence.
+alt: A woman counts on her fingers beside an abacus, coins, number blocks and a wall clock
+---
+{Können wir kurz unter vier Augen sprechen?} Nobody wants to discuss your eyes. Two people have four eyes between them, so your colleague is asking for a private talk. German is full of numbers that do not count anything, and nine of them are enough for a good start.
+
+## From two to five: people and patience
+- {zwei linke Hände haben}: to be clumsy with practical work. {Ich kann das Regal nicht aufbauen, ich habe zwei linke Hände.}
+- {Aller guten Dinge sind drei}: all good things come in threes. People say it before a third attempt.
+- {unter vier Augen}: in private, just the two of us.
+
+{Das fünfte Rad am Wagen} is the person who is not needed in a group. {Die beiden haben nur miteinander geredet. Ich war das fünfte Rad am Wagen.} English speakers know the picture as a third or fifth wheel.
+
+{Fünf gerade sein lassen} is a friendlier five. {Gerade} means "even", and five is an odd number. If you let it be even, you are not too strict: {Die Küche ist nicht perfekt sauber, aber heute lassen wir fünf gerade sein.}
+
+## Seven: secrets and suitcases
+{Ein Buch mit sieben Siegeln} is something you cannot understand at all. The picture comes from the Bible, from the Book of Revelation. {Die Steuererklärung ist für mich ein Buch mit sieben Siegeln.}
+
+{Seine Siebensachen packen} means to pack up your things, however many there are: {Pack deine Siebensachen, der Zug fährt gleich!} The possessive changes with the person: {meine, deine, ihre Siebensachen}.
+
+## Zero and twelve: about time
+{In null Komma nichts} means very quickly. {Komma} is there because German decimals use a comma: 0,5 is {null Komma fünf}. {Das Essen war in null Komma nichts fertig.}
+
+{Es ist fünf vor zwölf} can simply be the time. As an idiom it says that action is urgent: {Beim Klimaschutz ist es fünf vor zwölf.} You find it in newspapers and speeches.
+
+## Which ones can you use?
+
+| Situation | Good choice |
+| at work, a private matter | {unter vier Augen} |
+| friends, a small mistake | {fünf gerade sein lassen} |
+| a serious warning | {fünf vor zwölf} |
+
+None of these nine is rude. Still, saying that somebody else has {zwei linke Hände} can hurt, so use that one only about yourself.
+
+> Learn an idiom as a whole sentence about your own life. {Mathe ist für mich ein Buch mit sieben Siegeln} stays in your head better than a list.
+
+The numbers themselves are explained in [German numbers and prices](tag:01-08). If you enjoy pictures like these, continue with [German idioms with animals](tag:04-21).
+
+quiz: Your boss says: {Ich möchte mit Ihnen unter vier Augen sprechen.} What does she want?
+- [ ] a meeting with four people
+- [x] a talk with you alone
+- [ ] a talk at four o'clock
+! Two people have four eyes. {Unter vier Augen} means that nobody else is there. Four o'clock would be {um vier Uhr}.
+=== de
+titel: Redewendungen mit Zahlen: von null bis zwölf
+seo: Redewendungen mit Zahlen: Bedeutung und Beispiele
+meta: Unter vier Augen, das fünfte Rad am Wagen, fünf vor zwölf: neun Redewendungen mit Zahlen, einfach erklärt und mit Beispielsätzen.
+alt: Eine Frau zählt mit den Fingern, neben ihr Münzen, ein Rechenrahmen, Zahlenwürfel und eine Uhr
+---
+„Können wir kurz unter vier Augen sprechen?“ Zwei Personen haben zusammen vier Augen. Die Kollegin möchte also allein mit dir reden. In vielen Redewendungen stehen Zahlen, aber gezählt wird dort nichts.
+
+## Zwei, drei und vier
+- **zwei linke Hände haben:** ungeschickt sein. Ich kann das Regal nicht aufbauen, ich habe zwei linke Hände.
+- **Aller guten Dinge sind drei:** Das sagt man oft vor dem dritten Versuch.
+- **unter vier Augen:** zu zweit, ohne andere Personen.
+
+## Zweimal die Fünf
+Das fünfte Rad am Wagen ist eine Person, die in einer Gruppe stört oder nicht gebraucht wird: Die beiden haben nur miteinander geredet. Ich war das fünfte Rad am Wagen.
+
+Fünf ist eine ungerade Zahl. Wer fünf gerade sein lässt, ist nicht so streng: Die Küche ist nicht perfekt sauber, aber heute lassen wir fünf gerade sein.
+
+## Die Sieben
+Ein Buch mit sieben Siegeln versteht man nicht. Das Bild kommt aus der Bibel. Beispiel: Die Steuererklärung ist für mich ein Buch mit sieben Siegeln.
+
+Wer seine Siebensachen packt, packt alles ein, was er braucht: Pack deine Siebensachen, der Zug fährt gleich!
+
+## Null und zwölf
+„In null Komma nichts“ heißt: sehr schnell. Das Essen war in null Komma nichts fertig.
+
+„Es ist fünf vor zwölf“ kann einfach eine Uhrzeit sein. Als Redewendung bedeutet es: Wir müssen sofort etwas tun. Man liest es oft in der Zeitung.
+
+> Lerne eine Redewendung immer mit einem Satz aus deinem Leben: Mathe ist für mich ein Buch mit sieben Siegeln.
+
+Die Zahlen selbst kannst du im Text über [Zahlen und Preise](tag:01-08) üben. Weitere Bilder findest du bei den [Redewendungen mit Tieren](tag:04-21).
+
+quiz: Deine Chefin sagt: „Ich möchte mit Ihnen unter vier Augen sprechen.“ Was möchte sie?
+- [ ] eine Besprechung mit vier Personen
+- [x] ein Gespräch nur mit dir
+- [ ] ein Gespräch um vier Uhr
+! Zwei Personen haben vier Augen. Es ist also niemand sonst dabei. Die Uhrzeit heißt „um vier Uhr“.
+=== ar
+titel: تعابير ألمانية بالأرقام: من الصفر إلى الاثني عشر
+seo: تعابير ألمانية فيها أرقام مع المعنى والأمثلة
+meta: ماذا يعني «تحت أربع عيون» و«العجلة الخامسة» و«خمس دقائق قبل الثانية عشرة»؟ عشرة تعابير ألمانية بالأرقام مع شرح وجمل من الحياة اليومية.
+alt: امرأة تعدّ على أصابعها وبجانبها معداد وقطع نقدية ومكعبات أرقام وساعة حائط
+---
+يقول العربي عمّن غمرته السعادة إنه «في سابع سما»، ويقول الألماني الشيء نفسه: {Er ist im siebten Himmel.} لكن أغلب تعابير الأرقام لا تتطابق بهذه السهولة، ولا يفيدك فيها عدّ ولا حساب.
+
+## من اثنين إلى خمسة
+- {zwei linke Hände haben}: حرفيًا «له يدان يسريان»، أي لا يحسن العمل اليدوي. {Ich kann das Regal nicht aufbauen, ich habe zwei linke Hände.} لا أستطيع تركيب الرف.
+- {Aller guten Dinge sind drei}: كل الأشياء الجيدة ثلاثة. تُقال قبل المحاولة الثالثة، وتشبه قولنا «الثالثة ثابتة».
+- {unter vier Augen}: على انفراد، فلشخصين معًا أربع عيون. {Können wir kurz unter vier Augen sprechen?}
+
+{Das fünfte Rad am Wagen} هي العجلة الخامسة في العربة، أي الشخص الزائد في المجموعة: {Die beiden haben nur miteinander geredet. Ich war das fünfte Rad am Wagen.}
+
+أما {fünf gerade sein lassen} فمعناها أن تتساهل. الخمسة عدد فردي، ومن يقبل أن يعدّها زوجية لا يدقق كثيرًا: {Die Küche ist nicht perfekt sauber, aber heute lassen wir fünf gerade sein.}
+
+## السبعة: أسرار وحقائب
+{Ein Buch mit sieben Siegeln} كتاب عليه سبعة أختام، أي أمر لا تفهم منه شيئًا. والصورة مأخوذة من الكتاب المقدس. {Die Steuererklärung ist für mich ein Buch mit sieben Siegeln.} الإقرار الضريبي لغز بالنسبة إليّ.
+
+و{seine Siebensachen packen} أن تجمع أغراضك، مهما كان عددها: {Pack deine Siebensachen, der Zug fährt gleich!}
+
+## الصفر والاثنا عشر: عن الوقت
+{In null Komma nichts} أي بسرعة شديدة. وفيها كلمة {Komma} لأن الألمانية تكتب الكسور العشرية بفاصلة: 0,5 تُقرأ {null Komma fünf}. مثال: {Das Essen war in null Komma nichts fertig.}
+
+و{Es ist fünf vor zwölf} قد تكون مجرد وقت على الساعة، لكنها في الصحف والخطب تعني أن الأمر عاجل ولم يبقَ متسع للانتظار.
+
+## متى تستعملها؟
+لا شيء من هذه التعابير بذيء. استعمل {unter vier Augen} في العمل بلا تردد، و{fünf gerade sein lassen} مع الأصدقاء. أما {zwei linke Hände} فقلها عن نفسك لا عن غيرك، فقد تجرح.
+
+> احفظ التعبير في جملة من حياتك: {Mathe ist für mich ein Buch mit sieben Siegeln.}
+
+للتدرب على الأرقام نفسها اقرأ [الأرقام والأسعار بالألمانية](tag:01-08)، ولمزيد من الصور اللغوية اقرأ [تعابير الحيوانات](tag:04-21).
+
+quiz: تقول لك المديرة: {Ich möchte mit Ihnen unter vier Augen sprechen.} ماذا تريد؟
+- [ ] اجتماعًا يحضره أربعة أشخاص
+- [x] حديثًا معك وحدك
+- [ ] حديثًا في الساعة الرابعة
+! لشخصين أربع عيون، أي لا يحضر أحد غيركما. أما الساعة الرابعة فهي {um vier Uhr}.

@@ -1,0 +1,140 @@
+tag: 08-19
+stufe: B1
+slug_de: muendliche-pruefung-mit-partner
+links: speaking, exams, b1
+siehe: 05-18, 06-12, 04-25
+vokabeln:
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- vorschlagen, schlägt vor, hat vorgeschlagen | to suggest | يقترح
+- zustimmen, stimmt zu, hat zugestimmt | to agree | يوافق
+- sich einigen, einigt sich, hat sich geeinigt | to reach an agreement | يتفق
+- nachfragen, fragt nach, hat nachgefragt | to ask again, to enquire | يستفسر
+- unterbrechen, unterbricht, hat unterbrochen | to interrupt | يقاطع
+- der Prüfer, - / die Prüferin, -nen | examiner | ممتحِن / ممتحِنة
+=== en
+titel: Speaking exam: how to work with your partner
+seo: German speaking exam: phrases for the partner task
+meta: Suggest, react, ask back, agree: how to handle the partner task in a German speaking exam, with phrases, a practice plan and help for hard moments.
+alt: In an evening class a young man at a laptop helps an older woman who is taking notes
+---
+Your partner in the speaking exam is not your rival. In a planning task you need each other: without a suggestion there is no reaction, and without a question there is no answer. Two people who listen well make the task easier for both.
+
+## Where you meet this task
+Tasks in which you plan something together appear in several exams, for example Goethe-Zertifikat A2 and B1 and telc Deutsch B1. You might organise a party, a trip or a visit to a sick friend. The number of people, the preparation time and the points differ. Read the current rules of your own exam before you practise.
+
+## Four moves instead of a speech
+Many learners prepare a small monologue. A conversation works differently. Think in moves:
+
+1. **Suggest:** {Ich schlage vor, dass wir am Samstag feiern.}
+2. **React:** {Das ist eine gute Idee, aber am Samstag arbeite ich.}
+3. **Ask back:** {Wie wäre es mit Sonntag? Hast du da Zeit?}
+4. **Agree:** {Gut, dann treffen wir uns am Sonntag um drei.}
+
+After almost every sentence, give the turn back. A short question is enough: {Was meinst du? Und du?}
+
+Disagreeing is allowed. It even helps, because you need more language than for {Ja, okay}. Give a reason: {Lieber nicht im Park, weil es vielleicht regnet.}
+
+## When it gets difficult
+- **You did not understand:** {Entschuldigung, kannst du das bitte noch einmal sagen?}
+- **Your partner says very little:** offer a choice, {Möchtest du lieber kochen oder etwas bestellen?}
+- **Your partner does not stop:** wait for a breath, then {Darf ich kurz etwas dazu sagen?}
+- **A word is missing:** describe it, {das Ding, mit dem man Flaschen öffnet}
+
+Look at your partner, not at the examiners. They want to hear a conversation between the two of you.
+
+## Practise in pairs
+Set a timer for three minutes and choose an everyday plan: a birthday present, a picnic, a farewell for a colleague. Afterwards count two things. How many questions did you ask? How often did you react to what the other person really said? Then swap roles with a new topic.
+
+> Do not learn a complete dialogue by heart. Your partner does not know your script.
+
+No partner nearby? A [language tandem](tag:02-16) can help. You can also record both roles yourself and listen for missing questions. For the hours before the exam, read our [exam day tips](tag:05-18).
+
+quiz: Your partner says: {Wir könnten ihr ein Buch schenken.} Which answer keeps the conversation going best?
+- [ ] {Ja.}
+- [x] {Gute Idee! Welche Bücher liest sie denn gern?}
+- [ ] {Mein Name ist Omar, und ich komme aus Syrien.}
+! The second answer reacts to the suggestion and asks something new. {Ja} ends the topic, and the third sentence has nothing to do with it.
+=== de
+titel: Mündliche Prüfung: gut mit dem Partner sprechen
+seo: Mündliche Prüfung Deutsch: Sätze für die Partneraufgabe
+meta: Vorschlagen, reagieren, nachfragen, sich einigen: So klappt die gemeinsame Aufgabe in der mündlichen Prüfung. Mit Sätzen und Übungsplan.
+alt: Im Abendkurs hilft ein junger Mann am Laptop einer älteren Frau, die sich Notizen macht
+---
+In der Prüfung sollt ihr zusammen etwas planen, zum Beispiel ein Fest oder einen Ausflug. Dein Partner ist dabei kein Gegner. Wenn ihr gut zuhört, wird die Aufgabe für beide leichter.
+
+## Wo es solche Aufgaben gibt
+Gemeinsam planen muss man zum Beispiel im Goethe-Zertifikat A2 und B1 und bei telc Deutsch B1. Die Zahl der Personen, die Vorbereitungszeit und die Punkte sind unterschiedlich. Lies deshalb die aktuellen Regeln deiner Prüfung.
+
+## Vier Schritte im Gespräch
+1. **Vorschlagen:** Ich schlage vor, dass wir am Samstag feiern.
+2. **Reagieren:** Das ist eine gute Idee, aber am Samstag arbeite ich.
+3. **Nachfragen:** Wie wäre es mit Sonntag? Hast du da Zeit?
+4. **Sich einigen:** Gut, dann treffen wir uns am Sonntag um drei.
+
+Gib das Wort oft zurück: Was meinst du? Und du?
+
+Du darfst auch anderer Meinung sein. Nenn dann einen Grund: Lieber nicht im Park, weil es vielleicht regnet.
+
+## Wenn es schwierig wird
+- Du hast etwas nicht verstanden: Entschuldigung, kannst du das bitte noch einmal sagen?
+- Dein Partner sagt wenig: Möchtest du lieber kochen oder etwas bestellen?
+- Dein Partner redet sehr lange: Darf ich kurz etwas dazu sagen?
+- Dir fehlt ein Wort: das Ding, mit dem man Flaschen öffnet
+
+Schau deinen Partner an, nicht die Prüfer.
+
+## So könnt ihr üben
+Stellt eine Uhr auf drei Minuten und plant etwas aus dem Alltag, zum Beispiel ein Geschenk oder ein Picknick. Zählt danach: Wie viele Fragen habt ihr gestellt? Wie oft habt ihr wirklich auf den anderen reagiert?
+
+> Lern keinen ganzen Dialog auswendig. Dein Partner kennt deinen Text nicht.
+
+Du hast niemanden zum Üben? Vielleicht findest du eine Person für ein [Sprachtandem](tag:02-16). Was am Prüfungstag wichtig ist, liest du in den [Tipps für den Prüfungstag](tag:05-18).
+
+quiz: Dein Partner sagt: „Wir könnten ihr ein Buch schenken.“ Mit welcher Antwort geht das Gespräch am besten weiter?
+- [ ] Ja.
+- [x] Gute Idee! Welche Bücher liest sie denn gern?
+- [ ] Mein Name ist Omar, und ich komme aus Syrien.
+! Die zweite Antwort reagiert auf den Vorschlag und stellt eine neue Frage. Nach „Ja“ ist das Thema zu Ende, und der dritte Satz passt nicht zum Thema.
+=== ar
+titel: امتحان المحادثة: كيف تتحاور مع شريكك؟
+seo: امتحان المحادثة بالألمانية: جمل الحوار مع الشريك
+meta: اقترح وعلّق واسأل واتفق: خطوات وجمل جاهزة للمهمة المشتركة في امتحان المحادثة الألماني، وحلول للمواقف الصعبة، وتمرين من ثلاث دقائق.
+alt: في صف مسائي يساعد شاب أمام حاسوب محمول امرأة أكبر سنًا تدوّن ملاحظات
+---
+شريكك في امتحان المحادثة ليس خصمك. في مهمة التخطيط المشترك يحتاج كل منكما إلى الآخر: لا ردّ من دون اقتراح، ولا جواب من دون سؤال. ومن يصغي جيدًا يسهّل المهمة على نفسه وعلى شريكه.
+
+## أين تجد هذه المهمة؟
+تطلب امتحانات عدة أن تخططا لشيء معًا، منها {Goethe-Zertifikat A2} و{B1} و{telc Deutsch B1}. قد تنظمان حفلة أو رحلة أو زيارة لصديق مريض. لكن عدد المشاركين ووقت التحضير وتوزيع النقاط تختلف من امتحان إلى آخر، فاقرأ القواعد الحالية لامتحانك أنت.
+
+## أربع خطوات بدل الخطبة
+يحفظ كثيرون خطابًا قصيرًا، لكن الحوار شيء آخر. فكّر في خطوات:
+
+1. **اقترح:** {Ich schlage vor, dass wir am Samstag feiern.} أقترح أن نحتفل يوم السبت.
+2. **علّق:** {Das ist eine gute Idee, aber am Samstag arbeite ich.} فكرة جيدة، لكنني أعمل يوم السبت.
+3. **اسأل:** {Wie wäre es mit Sonntag? Hast du da Zeit?} ما رأيك في الأحد؟ هل لديك وقت؟
+4. **اتفق:** {Gut, dann treffen wir uns am Sonntag um drei.} حسنًا، نلتقي الأحد في الثالثة.
+
+وأعد الكلمة إلى شريكك كثيرًا بسؤال قصير: {Was meinst du?}
+
+ولا بأس بأن تخالفه الرأي، بل يفيدك ذلك لأنك تُظهر لغة أكثر. اذكر السبب فقط: {Lieber nicht im Park, weil es vielleicht regnet.} الأفضل ألا يكون في الحديقة، فقد تمطر.
+
+## في المواقف الصعبة
+- لم تفهم: {Entschuldigung, kannst du das bitte noch einmal sagen?}
+- شريكك قليل الكلام، فأعطه خيارين: {Möchtest du lieber kochen oder etwas bestellen?}
+- شريكك لا يتوقف، فانتظر لحظة ثم قل: {Darf ich kurz etwas dazu sagen?}
+- نسيت كلمة، فصِف الشيء: {das Ding, mit dem man Flaschen öffnet} أي الشيء الذي نفتح به الزجاجات.
+
+وانظر إلى شريكك لا إلى الممتحنين، فهم يريدون أن يسمعوا حوارًا بينكما.
+
+## تدرّبا معًا
+اضبطا المؤقت على ثلاث دقائق وخططا لشيء من الحياة اليومية: هدية أو نزهة أو وداع زميل. ثم عُدّا: كم سؤالًا طرحتما؟ وكم مرة كان الرد متصلًا بما قاله الآخر فعلًا؟
+
+> لا تحفظ حوارًا كاملًا، فشريكك لا يعرف نصّك.
+
+إن لم تجد من تتدرب معه، فقد يفيدك [شريك لتبادل اللغة](tag:02-16). ولساعات ما قبل الامتحان اقرأ [نصائح يوم الامتحان](tag:05-18).
+
+quiz: قال شريكك: {Wir könnten ihr ein Buch schenken.} أي جواب يُبقي الحوار مستمرًا بأفضل شكل؟
+- [ ] {Ja.}
+- [x] {Gute Idee! Welche Bücher liest sie denn gern?}
+- [ ] {Mein Name ist Omar, und ich komme aus Syrien.}
+! الجواب الثاني يعلّق على الاقتراح ويطرح سؤالًا جديدًا. أما {Ja} فتُنهي الموضوع، والجملة الثالثة لا علاقة لها به.

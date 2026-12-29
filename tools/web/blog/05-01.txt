@@ -1,0 +1,116 @@
+tag: 05-01
+stufe: A2
+slug_de: erster-mai-maibaum-tag-der-arbeit
+links: reading, a2, vocabulary
+siehe: 04-30, 03-08, 05-08
+vokabeln:
+- der Feiertag, -e | public holiday | عطلة رسمية
+- der Maibaum, ¨-e | maypole | شجرة أيار، عمود أيار المزيّن
+- die Gewerkschaft, -en | trade union | نقابة عمالية
+- die Kundgebung, -en | rally | تجمّع جماهيري
+- der Arbeiter, - / die Arbeiterin, -nen | worker | عامل / عاملة
+- streiken, streikt, hat gestreikt | to go on strike | يُضرب عن العمل
+- schmücken, schmückt, hat geschmückt | to decorate | يزيّن
+=== en
+titel: 1 May: maypoles and Labour Day
+seo: 1 May in Germany: Labour Day and maypole customs
+meta: Why 1 May is a public holiday in all of Germany, what trade unions and maypoles have to do with it, and what the Nazi regime did in 1933.
+alt: A busy market square decorated with strings of colourful pennants
+---
+Buy your bread on 30 April. On 1 May nearly all shops in Germany are closed, because {der Tag der Arbeit} is a public holiday in all 16 states. If it falls on a Saturday or Sunday, there is no extra day off instead.
+
+## Two very different sides
+In many city centres trade unions hold a {Kundgebung}, a rally with speeches about pay and working conditions. A few streets away, people may be sitting in the sun or setting off on a bike ride. Many villages have a festival with music. For some 1 May is political, for others it is simply a free day in spring, and plenty of people do both.
+
+## A tree without roots
+{Der Maibaum} is a tall, decorated trunk, and customs differ from region to region.
+
+- **Bavaria:** Villages put up a high pole, often painted and carrying signs of local trades. Before that it has to be guarded. If young people from the next village steal it, the owners usually pay to get it back, mostly in beer and food.
+- **Rhineland:** A small birch with coloured paper ribbons may stand outside somebody's home in the morning. It is a sign of love, traditionally from a young man. In leap years, women often do it.
+
+What happens on the evening before belongs to another story: [Tanz in den Mai](tag:04-30).
+
+## How the holiday began
+On 1 May 1886, hundreds of thousands of workers in the USA went on strike for an eight-hour day. In 1889 a workers' congress in Paris called for international demonstrations on 1 May 1890. In Germany about 100,000 people stopped work that day, and many employers punished them with dismissals or lockouts.
+
+In 1919 the day was a legal holiday in Germany, but only for that one year.
+
+## 1933: a holiday and an attack
+The Nazi regime made 1 May a permanent public holiday in 1933 and called it "Day of National Labour". It staged huge celebrations to win over the workers. The very next day, on 2 May, its men occupied trade union offices all over the country. Union leaders were arrested, and the free unions were destroyed.
+
+After the war, in 1946, the Allies confirmed the holiday. Free trade unions could organise the day again in the West, while in the East the state staged it with parades.
+
+> The date is spoken with an ordinal number: {der erste Mai}, but {am ersten Mai}. The full stop in {1. Mai} replaces the ending.
+
+If you want to read about another day with roots in the workers' movement, see [International Women's Day](tag:03-08).
+
+quiz: How do you read this sentence aloud? {Am 1. Mai haben die Geschäfte geschlossen.}
+- [ ] {Am eins Mai haben die Geschäfte geschlossen.}
+- [ ] {Am erste Mai haben die Geschäfte geschlossen.}
+- [x] {Am ersten Mai haben die Geschäfte geschlossen.}
+! After {am} the ordinal number takes the ending {-en}: {am ersten Mai}.
+=== de
+titel: Der 1. Mai: Maibaum und Tag der Arbeit
+seo: 1. Mai in Deutschland: Maibaum und Tag der Arbeit
+meta: Warum ist der 1. Mai ein Feiertag? Lies in einfachem Deutsch über Maibäume, Gewerkschaften und das, was im Jahr 1933 passiert ist.
+alt: Ein belebter Marktplatz ist mit bunten Wimpeln geschmückt
+---
+Am 1. Mai haben fast alle Geschäfte zu. Der „Tag der Arbeit“ ist in ganz Deutschland ein Feiertag. Kauf dein Brot also am Tag davor.
+
+## Was machen die Leute?
+In vielen Städten gibt es Kundgebungen. Die Gewerkschaften sprechen dort über Löhne und Arbeitszeiten. Andere Menschen machen einen Ausflug, fahren Rad oder gehen auf ein Dorffest. Viele machen beides.
+
+## Der Maibaum
+Ein Maibaum ist ein hoher, geschmückter Baumstamm. In Bayern steht er oft in der Mitte vom Dorf. Vorher müssen die Leute gut aufpassen. Manchmal stehlen junge Leute aus dem Nachbardorf den Baum. Dann bekommen sie meistens Bier und Essen, und der Baum kommt zurück.
+
+Im Rheinland ist der Maibaum oft kleiner. Dort stellen junge Männer eine Birke mit bunten Bändern vor das Haus ihrer Freundin. In einem Schaltjahr machen das oft die Frauen. Über den Abend davor liest du mehr im Text [Tanz in den Mai](tag:04-30).
+
+## Woher kommt der Feiertag?
+Am 1. Mai 1886 streikten in den USA sehr viele Arbeiter. Sie wollten nur acht Stunden am Tag arbeiten. Vier Jahre später, am 1. Mai 1890, machten auch in Deutschland etwa 100.000 Menschen mit.
+
+## Das Jahr 1933
+1933 machten die Nationalsozialisten den 1. Mai zum festen Feiertag. Sie feierten ihn sehr groß und wollten so die Arbeiter gewinnen. Schon am nächsten Tag, am 2. Mai, besetzten sie die Häuser der Gewerkschaften. Viele Gewerkschafter kamen ins Gefängnis oder in ein Konzentrationslager. Die freien Gewerkschaften gab es nicht mehr.
+
+Nach dem Krieg blieb der 1. Mai ein Feiertag, und im Westen konnten freie Gewerkschaften wieder Kundgebungen organisieren.
+
+> Der Punkt ist wichtig: „1. Mai“ liest man „erster Mai“. Man sagt: der erste Mai, aber am ersten Mai.
+
+quiz: Wie liest man diesen Satz? Am 1. Mai haben die Geschäfte geschlossen.
+- [ ] Am eins Mai haben die Geschäfte geschlossen.
+- [ ] Am erste Mai haben die Geschäfte geschlossen.
+- [x] Am ersten Mai haben die Geschäfte geschlossen.
+! Nach „am“ hat die Zahl die Endung -en: am ersten Mai.
+=== ar
+titel: الأول من مايو في ألمانيا: عيد العمال وشجرة أيار
+seo: الأول من مايو في ألمانيا: عيد العمال وتقاليده
+meta: لماذا تغلق المتاجر في ألمانيا في الأول من مايو؟ قصة عيد العمال والنقابات، وعادة شجرة أيار Maibaum، وما فعله النظام النازي عام 1933.
+alt: ساحة سوق مزدحمة تزيّنها حبال من الرايات الملونة الصغيرة
+---
+اشترِ خبزك في الثلاثين من أبريل، فمعظم المتاجر في ألمانيا تغلق أبوابها في الأول من مايو. يُسمى هذا اليوم {der Tag der Arbeit}، وهو عطلة رسمية في الولايات الست عشرة كلها. وإذا صادف يوم سبت أو أحد فلا يُعوَّض بيوم آخر.
+
+## يوم واحد بوجهين
+تنظم النقابات في مدن كثيرة تجمعًا يسمى {Kundgebung}، تُلقى فيه كلمات عن الأجور وظروف العمل. وفي الوقت نفسه يخرج آخرون في نزهة أو جولة بالدراجة، أو يذهبون إلى احتفال القرية. وكثيرون يجمعون بين الأمرين.
+
+## ما هو {der Maibaum}؟
+هو جذع شجرة طويل مزيّن، وتختلف عاداته من منطقة إلى أخرى:
+
+- **في بافاريا:** يُنصب عمود عالٍ وسط القرية، وكثيرًا ما يحمل لوحات تمثل الحرف المحلية. وقبل نصبه لا بد من حراسته، فقد يسرقه شباب القرية المجاورة، ثم يعيدونه عادةً مقابل البيرة والطعام.
+- **في منطقة الراين:** قد يجد المرء صباحًا أمام بيته شجرة بتولا صغيرة عليها شرائط ملونة. إنها علامة حب، يضعها الشاب عادةً لحبيبته، وفي السنة الكبيسة كثيرًا ما تفعل النساء ذلك.
+
+أما سهرة الليلة السابقة فلها مقال مستقل: [الرقص لاستقبال مايو](tag:04-30).
+
+## كيف بدأ عيد العمال؟
+في الأول من مايو 1886 أضرب مئات الآلاف من العمال في الولايات المتحدة مطالبين بيوم عمل من ثماني ساعات. وفي عام 1889 دعا مؤتمر عمالي في باريس إلى مظاهرات دولية في الأول من مايو 1890. وفي ذلك اليوم توقف نحو 100 ألف شخص في ألمانيا عن العمل، فعاقب كثير من أصحاب العمل المشاركين بالفصل أو بمنعهم من دخول المصانع.
+
+## عام 1933: عطلة ثم هجوم
+جعل النظام النازي الأول من مايو عطلة رسمية دائمة عام 1933، وأقام احتفالات ضخمة لكسب العمال. وفي اليوم التالي مباشرة، أي في الثاني من مايو، احتل رجاله مقار النقابات في أنحاء البلاد، واعتُقل قادتها، وقُضي على النقابات الحرة.
+
+وبعد الحرب، في عام 1946، أقرّ الحلفاء بقاء العطلة. فعادت النقابات الحرة إلى تنظيم هذا اليوم في الغرب، بينما أقامت الدولة في الشرق عروضًا رسمية.
+
+> النقطة في {1. Mai} تعني عددًا ترتيبيًا، فتُقرأ {der erste Mai}، وبعد {am} تصبح {am ersten Mai}.
+
+quiz: كيف تقرأ هذه الجملة بصوت عالٍ؟ {Am 1. Mai haben die Geschäfte geschlossen.}
+- [ ] {Am eins Mai haben die Geschäfte geschlossen.}
+- [ ] {Am erste Mai haben die Geschäfte geschlossen.}
+- [x] {Am ersten Mai haben die Geschäfte geschlossen.}
+! بعد {am} يأخذ العدد الترتيبي النهاية {-en}: {am ersten Mai}.

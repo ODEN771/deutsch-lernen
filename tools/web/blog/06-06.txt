@@ -1,0 +1,147 @@
+tag: 06-06
+stufe: B1
+slug_de: deutsch-lernen-mit-podcasts
+links: listening, b1, speaking
+siehe: 01-21, 02-10, 04-17
+vokabeln:
+- der Podcast, -s | podcast | بودكاست
+- die Folge, -n | episode; consequence | حلقة؛ نتيجة
+- abonnieren, abonniert, hat abonniert | to subscribe to | يشترك في
+- der Kopfhörer, - | headphones | سماعة رأس
+- die Geschwindigkeit, -en | speed | سرعة
+- zusammenfassen, fasst zusammen, hat zusammengefasst | to summarise | يلخّص
+- der Gast, ¨-e | guest | ضيف
+=== en
+titel: How to learn German with podcasts
+seo: German podcasts for learners: how to use them well
+meta: Three podcasts for German learners that were active in December 2026, how to choose by level, and a weekly plan that turns listening into speaking.
+alt: Headphones, an open notebook, a phone and a cup of herbal tea on a dark green desk
+---
+Most people do not fail at podcasts because of their German. They subscribe to eight shows, hear the first ten minutes of each, and stop. One show and one episode a week will take you further.
+
+## Three shows to start with
+All three published new episodes in December 2026.
+
+- **Slow German** by Annik Rubens: one speaker, calm pace, topics from life in Germany such as looking for a flat. The makers give the level as B1 and higher.
+- **Langsam Gesprochene Nachrichten** by Deutsche Welle: the news, read slowly and clearly. It is aimed at advanced learners, around B2, and there is a text to go with the audio.
+- **Easy German Podcast**: relaxed conversations, two new episodes a week. The speech is natural, so it may feel fast. The interactive transcripts are for paying members.
+
+At A1 and A2, a full podcast is often too much. Short dialogues with a text are the better choice, and you lose nothing by waiting.
+
+## Does this show fit you?
+Listen to three minutes without a transcript, then answer in one sentence: what is it about? If you can, keep it. If you only recognised single words, look for something slower. And if the subject bores you, change it.
+
+## One episode, four days
+1. **Monday: just listen.** While walking or cooking, no notes.
+2. **Tuesday: choose three minutes.** Work through them with the text, if there is one. The [three-round method](tag:01-21) shows you how.
+3. **Thursday: collect five expressions.** Write whole phrases, for example {Es kommt darauf an} (it depends), not single words.
+4. **Saturday: tell the story.** Record yourself on your phone: {In der Folge geht es um … Besonders interessant fand ich … Ich sehe das anders, weil …}
+
+The fourth day matters most, because passive knowledge becomes your own sentence.
+
+## What hosts always say
+Every podcast has its fixed phrases, and you will hear them again and again:
+
+- {Herzlich willkommen zu einer neuen Folge!} Welcome to a new episode!
+- {Heute sprechen wir über …} Today we are talking about …
+- {Zu Gast ist heute …} Today's guest is …
+- {Abonniert uns, wenn es euch gefällt.} Subscribe if you like it.
+- {Bis zum nächsten Mal!} Until next time!
+
+Most hosts address the audience with {ihr}, the informal plural.
+
+> Most podcast apps let you change the speed. Slow down for the difficult three minutes only, then listen once more at normal speed.
+
+Do you listen mostly on the bus or train? Then our tips for [learning on your commute](tag:04-17) fit well.
+
+quiz: The host says: {Die nächste Folge erscheint am Freitag.} What does this mean?
+- [x] {Am Freitag gibt es eine neue Episode.}
+- [ ] {Am Freitag hat der Podcast Pause.}
+- [ ] {Am Freitag kommt ein Gast.}
+! With podcasts and series, {die Folge} is an episode, and {erscheinen} means "to come out". In other contexts {die Folge} can also be a consequence.
+=== de
+titel: Deutsch lernen mit Podcasts: So geht es
+seo: Deutsch lernen mit Podcasts: Tipps und ein Plan
+meta: Welcher Podcast passt zu deinem Niveau, und wie lernst du wirklich etwas dabei? Drei Empfehlungen und ein Wochenplan mit nur einer Folge.
+alt: Kopfhörer, ein offenes Heft, ein Handy und eine Tasse Tee auf einem Schreibtisch
+---
+Viele Lernende abonnieren acht Podcasts und hören keinen zu Ende. Besser ist: ein Podcast und eine Folge pro Woche.
+
+## Drei Podcasts für den Anfang
+Von allen drei gab es im Dezember 2026 neue Folgen.
+
+- **Slow German** von Annik Rubens: Eine Person spricht ruhig über das Leben in Deutschland. Der Podcast ist für das Niveau B1 und höher.
+- **Langsam Gesprochene Nachrichten** von der Deutschen Welle: Hier hörst du langsam gelesene Nachrichten. Den Text kannst du mitlesen. Das Niveau ist etwa B2.
+- **Easy German Podcast**: Hier unterhalten sich Leute ganz natürlich, deshalb klingt es schneller. Es gibt zwei neue Folgen pro Woche.
+
+Lernst du noch auf A1 oder A2? Dann sind kurze Dialoge mit Text oft besser.
+
+## Passt der Podcast zu dir?
+Hör drei Minuten ohne Text. Kannst du danach in einem Satz sagen, worum es geht? Dann passt der Podcast. Hast du nur einzelne Wörter erkannt, such dir etwas Langsameres. Auch das Thema ist wichtig: Es soll dich wirklich interessieren.
+
+## Eine Folge, vier Tage
+1. **Montag:** Hör die ganze Folge, zum Beispiel beim Kochen. Mach keine Notizen.
+2. **Dienstag:** Wähle drei Minuten aus und arbeite genau damit. Wie das geht, liest du im Text über das [Hörverstehen](tag:01-21).
+3. **Donnerstag:** Schreib fünf Ausdrücke auf, zum Beispiel „Es kommt darauf an“.
+4. **Samstag:** Fass die Folge zusammen und nimm dich dabei auf: „In der Folge geht es um … Besonders interessant fand ich …“
+
+## Das hörst du in vielen Podcasts
+- Herzlich willkommen zu einer neuen Folge!
+- Heute sprechen wir über …
+- Zu Gast ist heute …
+- Abonniert uns, wenn es euch gefällt.
+- Bis zum nächsten Mal!
+
+> In den meisten Apps kannst du die Geschwindigkeit ändern. Hör eine schwierige Stelle erst langsam und dann noch einmal normal.
+
+quiz: In einem Podcast heißt es: „Die nächste Folge erscheint am Freitag.“ Was bedeutet das?
+- [x] Am Freitag gibt es eine neue Episode.
+- [ ] Am Freitag hat der Podcast Pause.
+- [ ] Am Freitag kommt ein Gast.
+! Bei Podcasts und Serien ist eine Folge eine Episode. „Erscheinen“ heißt hier: Man kann sie ab diesem Tag hören.
+=== ar
+titel: تعلّم الألمانية بالبودكاست: خطة لحلقة واحدة في الأسبوع
+seo: تعلم الألمانية بالبودكاست: ثلاثة برامج وخطة
+meta: ثلاثة برامج بودكاست لمتعلمي الألمانية كانت نشطة في ديسمبر 2026، وكيف تختار ما يناسب مستواك، وخطة أسبوعية تحوّل الاستماع إلى كلام.
+alt: سماعة رأس ودفتر مفتوح وهاتف وكوب شاي بالأعشاب على مكتب أخضر داكن
+---
+حلقة واحدة تسمعها أربع مرات أنفع لك من عشر حلقات تمرّ في الخلفية. كثيرون يشتركون في برامج عدة ثم لا يكملون أيًّا منها، فاختر برنامجًا واحدًا وابدأ به.
+
+## ثلاثة برامج للبداية
+نشرت البرامج الثلاثة حلقات جديدة في ديسمبر 2026.
+
+- **{Slow German}** لأنيك روبنس ({Annik Rubens}): متحدثة واحدة بإيقاع هادئ عن الحياة في ألمانيا، كالبحث عن سكن. وهو موجّه إلى مستوى B1 فما فوق.
+- **{Langsam Gesprochene Nachrichten}** من دويتشه فيله: أخبار تُقرأ ببطء ووضوح ومعها النص المكتوب. مستواه نحو B2.
+- **{Easy German Podcast}**: أحاديث عفوية، بحلقتين جديدتين في الأسبوع. الكلام فيه طبيعي، فسيبدو لك أسرع. والنصوص التفاعلية للمشتركين بمقابل.
+
+أما في A1 وA2 فالحوارات القصيرة المصحوبة بنص أنسب لك غالبًا، ولا يفوتك شيء إن انتظرت قليلًا.
+
+## هل يناسبك البرنامج؟
+استمع ثلاث دقائق بلا نص، ثم أجب بجملة واحدة: عمَّ يتحدثون؟ إن استطعت فالبرنامج مناسب. وإن لم تلتقط إلا كلمات متفرقة فابحث عن أبطأ منه. وإن كان الموضوع يُشعرك بالملل فغيّره، فلن تصبر عليه طويلًا.
+
+## حلقة واحدة في أربعة أيام
+1. **الاثنين: استمع فقط**، وأنت تمشي أو تطبخ، من دون كتابة.
+2. **الثلاثاء: اختر ثلاث دقائق** واعمل عليها بدقة، كما في مقال [تحسين الاستماع في ثلاث جولات](tag:01-21).
+3. **الخميس: اجمع خمسة تعابير كاملة**، مثل {Es kommt darauf an} أي «يتوقف الأمر على الظروف».
+4. **السبت: احكِ ما سمعت** وسجّل صوتك: {In der Folge geht es um … Besonders interessant fand ich …} أي: تدور الحلقة حول… وأكثر ما أعجبني…
+
+اليوم الرابع هو الأهم، ففيه يصبح ما فهمته جملة من جملك.
+
+## عبارات تسمعها في كل حلقة
+- {Herzlich willkommen zu einer neuen Folge!} أهلًا بكم في حلقة جديدة!
+- {Heute sprechen wir über …} نتحدث اليوم عن…
+- {Zu Gast ist heute …} ضيفنا اليوم…
+- {Abonniert uns, wenn es euch gefällt.} اشتركوا إن أعجبكم البرنامج.
+- {Bis zum nächsten Mal!} إلى اللقاء في المرة القادمة!
+
+لاحظ أن أغلب المقدمين يخاطبون المستمعين بصيغة {ihr}، وهي جمع {du}.
+
+> تتيح معظم التطبيقات تغيير السرعة. أبطئ المقطع الصعب وحده، ثم أعد سماعه بالسرعة العادية.
+
+وإن كنت تستمع في الحافلة أو القطار فاقرأ [كيف تتعلم الألمانية في الطريق](tag:04-17).
+
+quiz: يقول مقدم البرنامج: {Die nächste Folge erscheint am Freitag.} ماذا يعني؟
+- [x] {Am Freitag gibt es eine neue Episode.}
+- [ ] {Am Freitag hat der Podcast Pause.}
+- [ ] {Am Freitag kommt ein Gast.}
+! {Die Folge} في البرامج والمسلسلات هي الحلقة، و{erscheinen} تعني هنا «تصدر». وفي سياق آخر قد تعني {die Folge} «النتيجة».

@@ -1,0 +1,160 @@
+tag: 09-19
+stufe: B1
+slug_de: regionale-gerichte-in-deutschland
+links: b1, reading, vocabulary
+siehe: 05-14, 02-25, 01-19
+vokabeln:
+- das Gericht, -e | dish; court of law | طبق؛ محكمة
+- die Zutat, -en | ingredient | مكوّن
+- die Füllung, -en | filling | حشوة
+- das Kraut, ¨-er | herb | عشبة
+- das Schweinefleisch (Sg.) | pork | لحم الخنزير
+- das Rindfleisch (Sg.) | beef | لحم البقر
+- die Spezialität, -en | speciality | طبق خاص بالمنطقة
+- schmecken (+ Dat.), schmeckt, hat geschmeckt | to taste (good) | يطيب مذاقه
+=== en
+titel: Regional food from Labskaus to Maultaschen
+seo: German regional food: six dishes and what is in them
+meta: Labskaus, Grüne Soße, Maultaschen and more: where six German regional dishes come from, what is in them, which contain pork and how to ask about it.
+alt: A man weighs a piece of cheese for an older woman at a counter with cheese and sausages
+---
+In Hamburg the menu offers {Labskaus}, in Stuttgart it is {Maultaschen}. Much of what is called German food belongs to one region, so a menu can tell you where you are.
+
+## Six dishes, from north to south
+
+| Dish | Where | What is in it | Pork? |
+| {Labskaus} | Hamburg, Bremen, the coast | mashed potatoes, salted meat, onions; often beetroot, herring, fried egg | usually beef, sometimes pork |
+| {Himmel un Ääd} | Rhineland | mashed potatoes, apples, fried blood sausage | yes, normally |
+| {Rheinischer Sauerbraten} | Rhineland | meat marinated in vinegar, sweet and sour sauce with raisins | usually beef (in the past often horse) |
+| {Thüringer Rostbratwurst} | Thuringia | grilled sausage with marjoram, caraway or garlic | yes, normally |
+| {Grüne Soße} | Frankfurt | seven fresh herbs in a cold sauce, often with eggs and potatoes | no |
+| {Maultaschen} | Swabia | pasta pockets with meat, spinach, bread and onions | often; vegetarian ones exist |
+
+Recipes differ from family to family, so the last column is a guide and no guarantee.
+
+## The stories behind the names
+{Labskaus} was food for sailors. Salted meat and potatoes kept for a long time on board. Nobody knows for certain where the word comes from.
+
+{Himmel un Ääd} is dialect for {Himmel und Erde}, heaven and earth. The apples come from the tree, the potatoes, once called {Erdäpfel}, from the ground.
+
+{Maultaschen} come with a legend: monks are said to have hidden meat in the dough during Lent, when meat was forbidden. Nobody has proved it.
+
+Some names are protected by the European Union. {Schwäbische Maultaschen} must be made in Swabia, and the herbs for {Frankfurter Grüne Soße} must grow in or right next to Frankfurt.
+
+## If you don't eat certain things
+Many people in Germany avoid pork, meat or alcohol, for very different reasons, and asking is normal.
+
+- {Ist da Schweinefleisch drin?} Is there pork in it?
+- {Ist die Füllung mit Fleisch oder vegetarisch?} Is the filling meat or vegetarian?
+- {Ist in der Marinade Wein?} Is there wine in the marinade?
+
+The last question makes sense with {Sauerbraten}, and the bacon in many fried potatoes is easy to miss as well. More sentences, also for allergies, are in [our article on diets](tag:05-14).
+
+## Talking about food you know
+Now describe a dish from your own region with three patterns: {Das Gericht kommt aus … Es besteht aus … Man isst es mit …} {Bestehen aus} takes the dative: {Es besteht aus einem dünnen Teig und einer Füllung.}
+
+> {Das Gericht} is a dish, but also a court of law. The context tells you which: {vor Gericht} has nothing to do with lunch.
+
+Food names are often dialect words. Why the regions speak so differently is explained in [German dialects](tag:02-25).
+
+quiz: A friend eats no meat at all. Which dish normally suits them?
+- [ ] {Labskaus}
+- [x] {Grüne Soße mit Eiern und Kartoffeln}
+- [ ] {Rheinischer Sauerbraten}
+! {Grüne Soße} is made of herbs and a dairy base. {Labskaus} and {Sauerbraten} both contain meat.
+=== de
+titel: Von Labskaus bis Maultaschen: Essen aus den Regionen
+seo: Regionale Gerichte in Deutschland: sechs Beispiele
+meta: Woher kommen Labskaus, Grüne Soße und Maultaschen? Sechs regionale Gerichte mit ihren Zutaten, ihren Namen und dem Hinweis, was Schweinefleisch enthält.
+alt: Ein Mann wiegt an einer Theke mit Käse und Wurst ein Stück Käse für eine ältere Frau
+---
+Viele Gerichte gehören zu einer bestimmten Region. In Hamburg steht Labskaus auf der Speisekarte, in Stuttgart findest du Maultaschen. Hier lernst du sechs Beispiele kennen, vom Norden bis in den Süden.
+
+## Sechs Gerichte
+
+| Gericht | Region | Zutaten | Schweinefleisch? |
+| Labskaus | Hamburg, Bremen, Küste | Kartoffeln, gepökeltes Fleisch, Zwiebeln, oft Rote Bete, Hering und Ei | meistens Rind, manchmal Schwein |
+| Himmel un Ääd | Rheinland | Kartoffeln, Äpfel, gebratene Blutwurst | normalerweise ja |
+| Rheinischer Sauerbraten | Rheinland | in Essig eingelegtes Fleisch, süßsaure Soße mit Rosinen | meistens Rind (früher oft Pferd) |
+| Thüringer Rostbratwurst | Thüringen | gegrillte Wurst mit Gewürzen | normalerweise ja |
+| Grüne Soße | Frankfurt | sieben frische Kräuter, oft mit Eiern und Kartoffeln | nein |
+| Maultaschen | Schwaben | Teigtaschen mit Fleisch, Spinat, Brot und Zwiebeln | oft, es gibt auch vegetarische |
+
+Jede Küche hat ihr eigenes Rezept. Frag deshalb lieber nach.
+
+## Was die Namen erzählen
+Labskaus war ein Essen für Seeleute. Kartoffeln und gesalzenes Fleisch konnte man auf dem Schiff lange lagern.
+
+„Himmel un Ääd“ ist Dialekt und heißt „Himmel und Erde“. Die Äpfel hängen am Baum, die Kartoffeln wachsen in der Erde.
+
+Zu den Maultaschen gibt es eine Legende: Mönche sollen in der Fastenzeit Fleisch im Teig versteckt haben. Beweise dafür gibt es nicht.
+
+Einige Namen sind in der EU geschützt. „Schwäbische Maultaschen“ müssen aus Schwaben kommen. Die Kräuter für die „Frankfurter Grüne Soße“ wachsen in Frankfurt oder in den Orten direkt daneben.
+
+## Nachfragen ist normal
+Viele Menschen essen kein Schweinefleisch oder gar kein Fleisch. Andere möchten keinen Alkohol im Essen. Diese Fragen helfen:
+
+- Ist da Schweinefleisch drin?
+- Ist die Füllung mit Fleisch oder vegetarisch?
+- Ist in der Marinade Wein?
+
+Weitere Sätze findest du im Artikel über [Allergien und Ernährung](tag:05-14).
+
+## Beschreib ein Gericht
+Welches Essen ist typisch für deine Region? Benutze diese Satzanfänge: Das Gericht kommt aus … Es besteht aus … (+ Dativ) Man isst es mit … (+ Dativ)
+
+> Das Wort „Gericht“ hat zwei Bedeutungen: ein Essen und der Ort, an dem Richterinnen und Richter arbeiten.
+
+quiz: Eine Freundin isst gar kein Fleisch. Welches Gericht passt normalerweise?
+- [ ] Labskaus
+- [x] Grüne Soße mit Eiern und Kartoffeln
+- [ ] Rheinischer Sauerbraten
+! Grüne Soße macht man aus Kräutern und Milchprodukten. In Labskaus und in Sauerbraten ist Fleisch.
+=== ar
+titel: أطباق من مناطق ألمانيا: من Labskaus إلى Maultaschen
+seo: أطباق ألمانية تقليدية ومكوناتها حسب المنطقة
+meta: ستة أطباق ألمانية من الشمال إلى الجنوب: من أين جاءت، وممَّ تتكون، وأيها يحتوي عادة على لحم الخنزير، مع أسئلة بالألمانية تطرحها في المطعم.
+alt: بائع يزن قطعة جبن لامرأة مسنة عند منضدة فيها أجبان ونقانق
+---
+كما أن للموصل كبّتها ولنابلس كنافتها، لكل منطقة في ألمانيا طبق تُعرف به. لذلك لا يوجد «طبق ألماني» واحد يأكله الجميع، وقائمة الطعام تخبرك في أي جزء من البلاد أنت.
+
+## ستة أطباق من الشمال إلى الجنوب
+
+| الطبق | المنطقة | المكونات | لحم خنزير؟ |
+| {Labskaus} | هامبورغ وبريمن والساحل | بطاطا مهروسة ولحم مملّح وبصل، ومعها غالبًا شمندر وسمك رنجة وبيض | بقر في الغالب، وخنزير أحيانًا |
+| {Himmel un Ääd} | منطقة الراين | بطاطا مهروسة وتفاح ونقانق دم مقلية | نعم عادة |
+| {Rheinischer Sauerbraten} | منطقة الراين | لحم منقوع في الخل، وصلصة حلوة حامضة بالزبيب | بقر في الغالب (وكان قديمًا لحم خيل في كثير من الأحيان) |
+| {Thüringer Rostbratwurst} | تورينغن | نقانق مشوية بالتوابل | نعم عادة |
+| {Grüne Soße} | فرانكفورت | صلصة باردة من سبعة أعشاب طازجة، غالبًا مع البيض والبطاطا | لا |
+| {Maultaschen} | شفابن {Schwaben} | عجين محشو باللحم والسبانخ والخبز والبصل | في كثير من الأحيان، وهناك نوع نباتي |
+
+تختلف الوصفات من مطبخ إلى آخر، فاعتبر العمود الأخير دليلًا عامًا لا ضمانًا. ونقانق الدم مصنوعة من الدم كما يدل اسمها. وخلوّ الطبق من لحم الخنزير لا يعني أن اللحم حلال.
+
+## حكايات الأسماء
+كان {Labskaus} طعام البحّارة، لأن اللحم المملّح والبطاطا يُحفظان طويلًا على السفينة.
+
+و{Himmel un Ääd} لهجة محلية معناها «السماء والأرض»: التفاح من الشجر فوق، والبطاطا من الأرض تحت.
+
+أما {Maultaschen} فتروي أسطورة أن رهبانًا أخفوا اللحم في العجين أيام الصوم المسيحي، ولا دليل على صحتها. وشكلها قد يذكّرك بالشيش برك، لكنها أكبر حجمًا بكثير.
+
+وبعض هذه الأسماء محمي في الاتحاد الأوروبي: {Schwäbische Maultaschen} يجب أن تُصنع في منطقة شفابن، وأعشاب {Frankfurter Grüne Soße} يجب أن تُزرع في فرانكفورت أو البلدات الملاصقة لها.
+
+## اسأل بلا حرج
+يتجنب كثيرون في ألمانيا لحم الخنزير أو اللحوم كلها أو الكحول، فالسؤال أمر عادي:
+
+- {Ist da Schweinefleisch drin?} هل فيه لحم خنزير؟
+- {Ist die Füllung mit Fleisch oder vegetarisch?} هل الحشوة باللحم أم نباتية؟
+- {Ist in der Marinade Wein?} هل في النقيع نبيذ؟
+
+والسؤال الأخير مفيد مع {Sauerbraten}. وانتبه أيضًا إلى البطاطا المقلية {Bratkartoffeln}، فقد يكون فيها لحم خنزير مقدد. وتجد جملًا أخرى في مقال [الحساسية وأنظمة الطعام](tag:05-14).
+
+## صف طبقًا من بلدك
+استعمل ثلاثة تراكيب: {Das Gericht kommt aus … Es besteht aus … Man isst es mit …} وبعد {bestehen aus} يأتي {Dativ}: {Es besteht aus einem dünnen Teig und einer Füllung.}
+
+> كلمة {das Gericht} تعني الطبق، وتعني المحكمة أيضًا، والسياق يحدد المعنى.
+
+quiz: صديقتك لا تأكل اللحم أبدًا. أي طبق يناسبها عادة؟
+- [ ] {Labskaus}
+- [x] {Grüne Soße mit Eiern und Kartoffeln}
+- [ ] {Rheinischer Sauerbraten}
+! تُحضَّر {Grüne Soße} من الأعشاب ومنتجات الألبان، أما {Labskaus} و{Sauerbraten} ففيهما لحم.

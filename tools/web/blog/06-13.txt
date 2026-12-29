@@ -1,0 +1,160 @@
+tag: 06-13
+stufe: B1
+slug_de: sind-deutsche-wirklich-so-direkt
+links: speaking, b1, work
+siehe: 05-24, 05-26, 02-23
+vokabeln:
+- direkt | direct | مباشر
+- ehrlich | honest | صادق
+- die Rückmeldung, -en | feedback | ملاحظات، رد
+- die Kritik, -en | criticism | نقد
+- meinen, meint, hat gemeint | to mean, to think | يقصد، يرى
+- widersprechen, widerspricht, hat widersprochen | to contradict | يعارض، يخالف الرأي
+- höflich | polite | مهذب
+=== en
+titel: Are Germans really so direct?
+seo: German directness: what it means and how to reply
+meta: Is German directness real or a cliché? What research says, how short sentences may be meant, and phrases for disagreeing and answering calmly.
+alt: Three people sit at a table with papers and talk to each other
+---
+{Das funktioniert so nicht.} You have just presented your idea, and this is the first reaction. No "interesting", no "thank you, but". For many newcomers a moment like this is their first experience of German directness. Others live in Germany for years and wonder what people are talking about.
+
+## What can be said fairly
+Linguists have compared German and English conversations. Juliane House, for example, found that the German speakers in her studies tended to phrase requests and complaints more directly and to concentrate more on the content. That is a tendency in groups. It tells you nothing about the person opposite you.
+
+Age, region, job and mood all matter, and so does how well people know each other. Many people who grew up in Germany also dislike blunt remarks. And your own habits are part of the picture: what sounds direct to one listener sounds normal to another.
+
+## Short does not have to mean angry
+Some sentences sound harder to a learner than they may be meant.
+
+| You hear | It is often meant as |
+| {Das stimmt nicht.} | I have different information. |
+| {Das sehe ich anders.} | I disagree, let's talk. |
+| {Nein, danke.} | No. No reason needed. |
+| {Warum haben Sie das so gemacht?} | I'd like to understand it. |
+
+Tone and face tell you more than the words. If you are not sure, ask: {Wie meinen Sie das?}
+
+## Disagree without a crash
+You can be clear and friendly in the same sentence. Useful openings are:
+
+- {Ich verstehe den Punkt, aber …}
+- {Ehrlich gesagt bin ich nicht ganz überzeugt.}
+- {Der Anfang gefällt mir gut. Beim zweiten Teil habe ich eine Frage.}
+- {Könnten wir das vielleicht anders machen?}
+
+Small words such as {vielleicht}, {eher} and {leider} take the edge off. How {könnten} does this is explained in [polite German with Konjunktiv II](tag:05-24).
+
+## When a remark hurts
+Directness is no excuse for rudeness. An insult stays an insult, in every language. You may say so calmly:
+
+- {Das war mir zu hart.} That was too harsh for me.
+- {Bitte sprechen Sie nicht so mit mir.} Please don't speak to me like that.
+
+And if the criticism was fair but fast, this answer gives you time: {Danke für die Rückmeldung. Ich denke darüber nach.}
+
+> Before you judge a sentence, separate two questions. Is the content true? Was the tone all right? You can say yes to one and no to the other.
+
+If you are the one with bad news to deliver, the three steps in [how to complain politely](tag:05-26) work in meetings too.
+
+quiz: A colleague says {Das sehe ich anders.} What does it mean?
+- [ ] I can't see it well.
+- [ ] I'm angry with you.
+- [x] I have a different opinion.
+! {Etwas anders sehen} means to have another view. It is about the topic, and it is quite a normal thing to say in a discussion.
+=== de
+titel: Sind Deutsche wirklich so direkt?
+seo: Sind Deutsche direkt? Sätze verstehen und reagieren
+meta: Klischee oder Erfahrung? Was die Forschung über direkte Sprache sagt, wie kurze Sätze gemeint sein können und wie du ruhig antwortest.
+alt: Drei Personen sitzen mit Papieren an einem Tisch und sprechen miteinander
+---
+„Das funktioniert so nicht.“ Du hast gerade deine Idee vorgestellt, und das ist die erste Reaktion. Für viele Menschen, die neu in Deutschland sind, ist so ein Moment überraschend. Andere leben lange hier und erleben das kaum.
+
+## Was man sagen kann
+Forscherinnen und Forscher haben deutsche und englische Gespräche verglichen. Die Sprachwissenschaftlerin Juliane House hat festgestellt, dass die Deutschen in ihren Studien Bitten und Beschwerden oft direkter formulierten. Das ist aber nur eine Tendenz. Über einen einzelnen Menschen sagt sie nichts.
+
+Wichtig sind auch das Alter, die Region, der Beruf und die Situation. Viele Menschen in Deutschland mögen harte Sätze selbst nicht.
+
+## Kurz heißt nicht böse
+Manche Sätze klingen härter, als sie gemeint sind:
+
+| Satz | So ist er oft gemeint |
+| Das stimmt nicht. | Ich habe andere Informationen. |
+| Das sehe ich anders. | Ich habe eine andere Meinung. Sprechen wir darüber. |
+| Warum haben Sie das so gemacht? | Ich möchte es verstehen. |
+
+Achte auf die Stimme und das Gesicht. Wenn du unsicher bist, frag nach: „Wie meinen Sie das?“
+
+## Freundlich widersprechen
+- Ich verstehe den Punkt, aber …
+- Ehrlich gesagt bin ich nicht ganz überzeugt.
+- Der Anfang gefällt mir gut. Beim zweiten Teil habe ich eine Frage.
+- Könnten wir das vielleicht anders machen?
+
+Kleine Wörter wie „vielleicht“, „eher“ und „leider“ machen einen Satz weicher. Mehr dazu steht im Text über den [höflichen Konjunktiv II](tag:05-24).
+
+## Wenn ein Satz wehtut
+Direkt sein heißt nicht, dass man unhöflich sein darf. Eine Beleidigung bleibt eine Beleidigung. Du kannst ruhig antworten:
+
+- Das war mir zu hart.
+- Bitte sprechen Sie nicht so mit mir.
+
+Vielleicht war die Kritik richtig, aber sie kam zu schnell. Dann hilft dieser Satz: „Danke für die Rückmeldung. Ich denke darüber nach.“
+
+> Stell dir zwei Fragen: Stimmt der Inhalt? War der Ton in Ordnung?
+
+Du musst selbst etwas Unangenehmes sagen? Dann lies, wie du dich [höflich beschwerst](tag:05-26).
+
+quiz: Eine Kollegin sagt: „Das sehe ich anders.“ Was bedeutet das?
+- [ ] Ich kann das nicht gut sehen.
+- [ ] Ich bin böse auf dich.
+- [x] Ich habe eine andere Meinung.
+! „Etwas anders sehen“ heißt: eine andere Meinung haben. In einer Diskussion ist das ein ganz normaler Satz.
+=== ar
+titel: هل الألمان صريحون إلى هذا الحد حقًا؟
+seo: الصراحة في ألمانيا: كيف تفهمها وكيف ترد عليها
+meta: هل الصراحة الألمانية حقيقة أم صورة نمطية؟ ماذا تقول الأبحاث، وكيف تُفهم الجمل القصيرة، وعبارات ألمانية للاعتراض والرد بهدوء.
+alt: ثلاثة أشخاص يجلسون إلى طاولة عليها أوراق ويتحدثون
+---
+عرضت فكرتك للتو، فجاءك أول رد: {Das funktioniert so nicht.} أي: هذا لا ينجح بهذه الطريقة. لا مقدمة ولا مجاملة. يتذكر كثير من القادمين الجدد إلى ألمانيا موقفًا كهذا، وهناك من يعيش فيها سنوات ولا يلاحظ شيئًا مميزًا.
+
+## ما الذي يمكن قوله بإنصاف؟
+قارن لغويون بين محادثات ألمانية وإنجليزية. ووجدت الباحثة {Juliane House} أن المتحدثين بالألمانية في دراساتها يميلون إلى صياغة الطلب والشكوى بطريقة أكثر مباشرة، ويركزون أكثر على المضمون. هذا ميل عام داخل مجموعات، ولا يخبرك شيئًا عن الشخص الجالس أمامك.
+
+فالعمر والمنطقة والمهنة ودرجة المعرفة بين الناس كلها تؤثر. وكثيرون ممن نشؤوا في ألمانيا ينزعجون هم أيضًا من الكلام الجاف. ثم إن الحكم يتعلق بعاداتك أنت: فما يبدو لك جافًا قد يبدو لغيرك عاديًا.
+
+## القِصَر لا يعني الغضب
+
+| ما تسمعه | ما يُقصد به غالبًا |
+| {Das stimmt nicht.} | لديّ معلومات مختلفة. |
+| {Das sehe ich anders.} | لي رأي آخر، فلنتحدث. |
+| {Nein, danke.} | لا، من دون حاجة إلى سبب. |
+| {Warum haben Sie das so gemacht?} | أريد أن أفهم. |
+
+لا تترجم {Nein, danke} إلى قلة ذوق. ففي بيوت عربية كثيرة يُكرَّر العرض على الضيف، أما هنا فقد يُؤخذ جوابك الأول على أنه نهائي. وإن لم تفهم القصد فاسأل: {Wie meinen Sie das?}
+
+## كيف تعترض بلطف؟
+- {Ich verstehe den Punkt, aber …} أفهم النقطة، ولكن…
+- {Ehrlich gesagt bin ich nicht ganz überzeugt.} بصراحة، لست مقتنعًا تمامًا.
+- {Der Anfang gefällt mir gut. Beim zweiten Teil habe ich eine Frage.} تعجبني البداية، ولدي سؤال عن الجزء الثاني.
+- {Könnten wir das vielleicht anders machen?} هل يمكن أن نفعل ذلك بطريقة أخرى؟
+
+كلمات صغيرة مثل {vielleicht} و{eher} و{leider} تخفف حدة الجملة. ودور {könnten} مشروح في مقال [الطلب المهذب](tag:05-24).
+
+## حين يجرحك الكلام
+الصراحة ليست عذرًا للإهانة، والإهانة إهانة في كل لغة. ومن حقك أن تقول بهدوء:
+
+- {Das war mir zu hart.} كان هذا قاسيًا عليّ.
+- {Bitte sprechen Sie nicht so mit mir.} أرجو ألا تتحدث معي بهذه الطريقة.
+
+وإن كان النقد صحيحًا لكنه فاجأك، فهذه الجملة تمنحك وقتًا: {Danke für die Rückmeldung. Ich denke darüber nach.}
+
+> افصل بين سؤالين: هل المضمون صحيح؟ وهل كانت النبرة مقبولة؟ قد يكون الجواب نعم عن أحدهما ولا عن الآخر.
+
+وإذا كنت أنت صاحب الملاحظة غير السارة، فخطوات [الشكوى المهذبة](tag:05-26) تنفعك في الاجتماعات أيضًا.
+
+quiz: قالت لك زميلة: {Das sehe ich anders.} ماذا تقصد؟
+- [ ] لا أرى هذا جيدًا.
+- [ ] أنا غاضبة منك.
+- [x] لي رأي مختلف.
+! عبارة {etwas anders sehen} تعني أن للمتحدث رأيًا آخر. وهي جملة عادية في أي نقاش.

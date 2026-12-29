@@ -1,0 +1,220 @@
+links: a1, vocabulary, arabic, pricing
+=== en
+titel: Learn German from zero: ten free lessons for beginners
+seo: Learn German for beginners: 10 free lessons
+meta: Start German from zero with ten free lessons on letters, sounds, numbers and first words, plus a realistic plan for your first four weeks.
+alt: A man sits next to blocks with the letters A, B and C
+---
+You can start German today with letters, sounds, numbers and a handful of words. The first ten lessons of the basic course cover exactly that. They are free, and you can open them as a guest without an account.
+
+## The ten free lessons
+
+| Topic | Lessons | Why it comes first |
+| Alphabet | 3 | You can spell your name and read signs |
+| Numbers | 3 | Prices, phone numbers and times need them |
+| Pronunciation | 2 | You learn words with the right sound from the start |
+| First words | 2 | You can greet people and be polite |
+
+The menus are available in English, German, Arabic and French. The audio uses several German AI voices, and you can slow it down to 0.75 speed.
+
+## Four sounds that change everything
+
+German spelling is fairly regular. Learn a few rules and you can read most new words aloud.
+
+- {ei} sounds like English “eye”: {mein}, {drei}, {klein}.
+- {ie} is a long “ee”: {vier}, {sieben}, {Liebe}.
+- {z} is “ts”, as in “cats”: {zehn}, {zwei}, {Zug}.
+- {w} sounds like English “v”: {wie}, {Wasser}, {wohnen}.
+
+A simple trick: for {ei} and {ie}, say the English name of the second letter. {ei} ends in i, {ie} ends in e.
+
+quiz: Which word has the same vowel sound as {drei}?
+- [ ] {sieben}
+- [x] {mein}
+- [ ] {vier}
+! {drei} and {mein} are written with {ei}. {sieben} and {vier} have {ie}, a long “ee”.
+
+## Numbers go backwards after twenty
+
+From 21 to 99, German says the small number first: {einundzwanzig} is “one and twenty”. So 47 is {siebenundvierzig}. Write phone numbers down digit by digit at first, and practise two-digit numbers with prices: {Das kostet fünfunddreißig Euro.}
+
+quiz: Someone says {achtundsechzig}. Which number is it?
+- [ ] 86
+- [x] 68
+- [ ] 608
+! You hear {acht} (8) first and then {sechzig} (60). Together that is 68.
+
+## A realistic first month
+
+Fifteen to twenty minutes a day is enough for this plan. Short daily sessions work better than three hours on Sunday.
+
+1. **Week 1, letters:** Do the alphabet lessons. Spell your name, your street and your city aloud.
+2. **Week 2, sounds:** Do the pronunciation lessons. Repeat each word three times and record yourself on your phone.
+3. **Week 3, numbers:** Say prices, your age and the time. Read car number plates or receipts aloud in German.
+4. **Week 4, first words:** Learn greetings and polite phrases. Repeat everything that felt weak.
+
+After these four weeks you are not at A1 yet. You can read simple words aloud, understand numbers and say things like these:
+
+- {Guten Tag, ich heiße Amir.}
+- {Ich komme aus Ägypten.}
+- {Entschuldigung, wie bitte?}
+- {Noch einmal langsam, bitte.}
+
+> Learn nouns with their article from day one: {der Tisch}, {die Lampe}, {das Buch}. Adding it later means learning the word twice.
+
+## After the free lessons
+
+The other 15 lessons of the basic course treat basic vocabulary, essential expressions and basic grammar. They and the final test are premium. Next comes the [A1 course with eight lessons](page:a1), also premium. If Arabic is your first language, the page on [German for Arabic speakers](page:arabic) explains what will feel familiar and what will not.
+
+faq: Do I need to register for the free lessons?
+No. As a guest you can use all ten. Your progress is then stored only on that device.
+
+faq: Do I need good English first?
+No. You can switch the interface to Arabic, French or German, and word help is available in English and Arabic.
+
+faq: Should I learn grammar from the first day?
+Only a little. Sounds, numbers and fixed phrases come first. Verb forms and word order make more sense when you already know some words.
+=== de
+titel: Deutsch für Anfänger: zehn kostenlose Lektionen
+seo: Deutsch lernen für Anfänger: kostenlos starten
+meta: Du beginnst bei null? Lerne Buchstaben, Zahlen, Aussprache und erste Wörter in zehn kostenlosen Lektionen. Mit einem Plan für vier Wochen.
+alt: Ein Mann sitzt neben Würfeln mit den Buchstaben A, B und C
+---
+Du kannst heute mit Deutsch anfangen. Zuerst lernst du Buchstaben, Zahlen und erste Wörter. Die ersten zehn Lektionen sind kostenlos. Du brauchst kein Konto.
+
+## Die zehn kostenlosen Lektionen
+
+| Thema | Lektionen | Das lernst du |
+| Alphabet | 3 | Du buchstabierst deinen Namen. |
+| Zahlen | 3 | Du verstehst Preise und Telefonnummern. |
+| Aussprache | 2 | Du sprichst neue Wörter richtig. |
+| Erste Wörter | 2 | Du grüßt und bist höflich. |
+
+Du kannst alles hören. Ist es zu schnell? Dann stell die Stimme langsamer.
+
+## Vier wichtige Laute
+
+- **ei:** mein, drei, klein
+- **ie:** vier, sieben, Liebe. Das i ist lang.
+- **z:** zehn, zwei, Zug. Du sprichst „ts“.
+- **w:** wie, Wasser, wohnen
+
+Lies die Wörter laut. Lies sie dann noch einmal.
+
+quiz: Welches Wort klingt wie „drei“?
+- [ ] sieben
+- [x] mein
+- [ ] vier
+! „Drei“ und „mein“ haben ei. „Sieben“ und „vier“ haben ie.
+
+## Zahlen ab 21
+
+Die kleine Zahl kommt zuerst. 21 ist einundzwanzig. 47 ist siebenundvierzig. Übe mit Preisen: Das kostet fünfunddreißig Euro.
+
+quiz: Du hörst „achtundsechzig“. Welche Zahl ist das?
+- [ ] 86
+- [x] 68
+- [ ] 608
+! Zuerst hörst du acht (8), dann sechzig (60). Das ist 68.
+
+## Dein erster Monat
+
+Lerne jeden Tag 15 bis 20 Minuten. Das ist besser als drei Stunden am Sonntag.
+
+1. **Woche 1:** Lerne das Alphabet. Buchstabiere deinen Namen und deine Stadt.
+2. **Woche 2:** Übe die Aussprache. Sprich jedes Wort dreimal.
+3. **Woche 3:** Lerne die Zahlen. Lies Preise laut.
+4. **Woche 4:** Lerne erste Wörter. Wiederhole die schweren Lektionen.
+
+Nach vier Wochen hast du noch nicht A1. Aber du kannst schon das sagen:
+
+- Guten Tag, ich heiße Amir.
+- Ich komme aus Ägypten.
+- Entschuldigung, wie bitte?
+- Noch einmal langsam, bitte.
+
+> Lerne Nomen immer mit Artikel: der Tisch, die Lampe, das Buch.
+
+## Und danach?
+
+Der Grundkurs hat noch 15 Lektionen mit Wortschatz, wichtigen Sätzen und Grammatik. Sie gehören zu Premium. Danach kommt der [A1-Kurs mit acht Lektionen](page:a1). Sprichst du Arabisch? Dann lies die Seite [Deutsch für Arabischsprachige](page:arabic).
+
+faq: Brauche ich ein Konto?
+Nein. Du kannst die zehn Lektionen als Gast machen. Dein Fortschritt bleibt dann nur auf diesem Gerät.
+
+faq: Muss ich Englisch können?
+Nein. Die Menüs gibt es auf Deutsch, Englisch, Arabisch und Französisch.
+=== ar
+titel: تعلم الألمانية من الصفر: عشرة دروس مجانية للمبتدئين
+seo: تعلم الألمانية للمبتدئين مجانًا من الصفر
+meta: ابدأ الألمانية من الصفر بعشرة دروس مجانية في الحروف والنطق والأرقام والكلمات الأولى، مع خطة واقعية لأول أربعة أسابيع من التعلم.
+alt: رجل يجلس بجانب مكعبات عليها الحروف A وB وC
+---
+ابدأ اليوم بالحروف والأصوات والأرقام وبعض الكلمات، فهذا كل ما تحتاج إليه في البداية. أول عشرة دروس من الدورة الأساسية تغطي هذه الأمور، وهي مجانية ويمكنك فتحها كضيف من دون حساب.
+
+## الدروس العشرة المجانية
+
+| الموضوع | عدد الدروس | الفائدة |
+| الحروف | 3 | تتهجى اسمك وتقرأ اللافتات |
+| الأرقام | 3 | تفهم الأسعار وأرقام الهواتف |
+| النطق | 2 | تحفظ الكلمات بصوتها الصحيح من البداية |
+| الكلمات الأولى | 2 | تحيي الناس وتتحدث بلطف |
+
+القوائم متاحة بالعربية، والاستماع بأصوات ألمانية مولدة بالذكاء الاصطناعي، ويمكنك إبطاء السرعة إلى 0.75.
+
+## أصوات تهم المتحدث بالعربية
+
+تُكتب الألمانية من اليسار إلى اليمين، وحروف العلة القصيرة تُكتب أيضًا، ولذلك تستطيع قراءة معظم الكلمات الجديدة بعد معرفة بعض القواعد.
+
+- {ei} تُنطق «آي»: {mein} و{drei} و{klein}.
+- {ie} ياء مد طويلة: {vier} و{sieben} و{Liebe}.
+- {z} تُنطق «تس»: {zehn} و{zwei} و{Zug}.
+- {ch} بعد {a} و{o} و{u} قريبة من الخاء: {acht}. أما في {ich} فهي أخف وأقرب إلى مقدمة الفم.
+- {p} غير موجودة في العربية الفصحى. قارن بين {Bass} و{Pass}.
+
+quiz: أي كلمة فيها صوت العلة نفسه الموجود في {drei}؟
+- [ ] {sieben}
+- [x] {mein}
+- [ ] {vier}
+! في {drei} و{mein} نجد {ei} التي تُنطق «آي». أما {sieben} و{vier} ففيهما {ie}، وهي ياء مد.
+
+## الأرقام: ميزة لك
+
+تقول العربية «واحد وعشرون»، وتقول الألمانية {einundzwanzig}، أي «واحد وعشرون» بالترتيب نفسه تمامًا. هذا يربك متعلمين كثيرين، لكنه مألوف لك. فالعدد 47 هو {siebenundvierzig}. تدرب بالأسعار: {Das kostet fünfunddreißig Euro.}
+
+quiz: سمعت {achtundsechzig}. ما هذا العدد؟
+- [ ] 86
+- [x] 68
+- [ ] 608
+! تسمع أولًا {acht} أي 8، ثم {sechzig} أي 60. العدد هو 68.
+
+## خطة واقعية للشهر الأول
+
+يكفيك من 15 إلى 20 دقيقة كل يوم. القليل اليومي أنفع من ثلاث ساعات في يوم واحد.
+
+1. **الأسبوع الأول:** دروس الحروف. تهجَّ اسمك واسم شارعك ومدينتك بصوت عالٍ.
+2. **الأسبوع الثاني:** دروس النطق. كرر كل كلمة ثلاث مرات وسجل صوتك بهاتفك.
+3. **الأسبوع الثالث:** الأرقام. اقرأ الأسعار وقل عمرك والساعة.
+4. **الأسبوع الرابع:** الكلمات الأولى والتحيات، ثم مراجعة ما وجدته صعبًا.
+
+لن تصل إلى مستوى A1 خلال هذا الشهر، لكنك ستقرأ كلمات بسيطة وتفهم الأرقام وتقول جملًا مثل:
+
+- {Guten Tag, ich heiße Amir.}
+- {Ich komme aus Ägypten.}
+- {Entschuldigung, wie bitte?}
+- {Noch einmal langsam, bitte.}
+
+> احفظ كل اسم مع أداته من اليوم الأول: {der Tisch} و{die Lampe} و{das Buch}. الطاولة مؤنثة في العربية ومذكرة في الألمانية، فلا تعتمد على لغتك في تحديد الجنس.
+
+## ماذا بعد الدروس المجانية؟
+
+في الدورة الأساسية 15 درسًا أخرى عن المفردات والعبارات المهمة وأساسيات القواعد، وهي مع الاختبار النهائي ضمن الاشتراك المميز. بعدها تنتقل إلى [دورة A1 المكونة من ثمانية دروس](page:a1). وتجد في صفحة [الألمانية للناطقين بالعربية](page:arabic) ما يشبه لغتك وما يختلف عنها.
+
+faq: هل أحتاج إلى التسجيل؟
+لا. يمكنك استخدام الدروس العشرة كضيف، ويُحفظ تقدمك عندها على جهازك فقط.
+
+faq: هل يجب أن أعرف الإنجليزية أولًا؟
+لا. الواجهة متاحة بالعربية، وكذلك ترجمة الكلمات والمساعدة.
+
+faq: هل أبدأ بالقواعد من اليوم الأول؟
+قليلًا فقط. ابدأ بالأصوات والأرقام والعبارات الجاهزة، وستفهم القواعد أسرع حين تعرف بعض الكلمات.

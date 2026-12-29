@@ -1,0 +1,146 @@
+tag: 03-17
+stufe: A2
+slug_de: adjektivendungen-einfach-erklaert
+links: grammar, a2, exercises
+siehe: 01-05, 01-23, 01-28
+vokabeln:
+- die Endung, -en | ending | نهاية الكلمة، لاحقة
+- das Adjektiv, -e | adjective | صفة
+- das Bild, -er | picture, painting | لوحة، صورة
+- die Farbe, -n | colour | لون
+- der Kreis, -e | circle | دائرة
+- bunt | colourful | متعدد الألوان
+- malen, malt, hat gemalt | to paint | يرسم بالألوان
+=== en
+titel: German adjective endings: a calm introduction
+seo: German adjective endings: an easy introduction
+meta: Start German adjective endings with a few forms instead of the big tables: when there is no ending, -e or -en after der, and what ein changes.
+alt: Visitors look at a colourful abstract painting
+---
+{Das Bild ist bunt.} No ending. {Das bunte Bild.} One ending. The adjective is the same and so is the painting. What changed is the position, and that is the first of three ideas you need today.
+
+## Idea 1: no noun after it, no ending
+An adjective after {sein}, {werden} or {bleiben} stays bare:
+
+- {Der Kreis ist rot.}
+- {Die Linien sind dünn.}
+
+It only takes an ending when it stands before a noun: {der rote Kreis, die dünnen Linien}.
+
+## Idea 2: after der, die, das it is -e or -en
+Stand in front of the painting and describe what you see. The article already shows the gender, so the adjective can relax:
+
+- {der rote Kreis}
+- {die gelbe Linie}
+- {das blaue Quadrat}
+- {die grünen Punkte} (plural)
+
+Singular {-e}, plural {-en}. In the accusative only the masculine changes, just as the article does: {Ich sehe den roten Kreis.} Feminine, neuter and plural look exactly as before.
+
+## Idea 3: ein hides something
+{Ein Kreis, ein Quadrat}: the word {ein} is the same, although one noun is masculine and the other neuter. Somebody has to show the gender, so the adjective takes over the last letter of {der} or {das}.
+
+| | After {der, die, das} | After {ein, eine} |
+| masculine | {der rote Kreis} | {ein roter Kreis} |
+| feminine | {die gelbe Linie} | {eine gelbe Linie} |
+| neuter | {das blaue Quadrat} | {ein blaues Quadrat} |
+| plural | {die grünen Punkte} | {grüne Punkte} (no article) |
+
+In the accusative, again only the masculine is different: {Ich male einen roten Kreis.}
+
+> In the dative there is a gift for you. After any article the ending is always {-en}: {mit dem roten Kreis, mit einer gelben Linie, mit den grünen Punkten}.
+
+## How to practise without a big table
+Learn one complete example per gender and reuse it. Say {ein roter Kreis, eine gelbe Linie, ein blaues Quadrat} until it sounds normal, then swap the words: {ein alter Tisch, eine alte Lampe, ein altes Sofa}. Do this with five objects in your room.
+
+Some colours are easy. {Lila}, {rosa} and {orange} usually take no ending in everyday German: {ein rosa Punkt}.
+
+All of this only works if you know the gender. If you are unsure there, begin with [der, die, das](tag:01-05), and if the accusative and dative still blur, read [this comparison](tag:01-23). Endings after no article at all and the genitive can wait. More exercises are listed on the [grammar page](page:grammar).
+
+quiz: Complete the sentence: {An der Wand hängt ein ___ Bild.} ({das Bild})
+- [ ] {bunte}
+- [ ] {bunter}
+- [x] {buntes}
+! {Bild} is neuter, but {ein} does not show it. So the adjective takes the {-s} from {das}: {ein buntes Bild}.
+=== de
+titel: Adjektivendungen: ein ruhiger Anfang
+seo: Adjektivendungen einfach erklärt: der Einstieg
+meta: Der rote Kreis, ein roter Kreis: Lerne die ersten Adjektivendungen mit wenigen Formen, einer kleinen Tabelle und einfachen Beispielen.
+alt: Besucher sehen sich ein buntes abstraktes Bild an
+---
+Das Bild ist bunt. Es ist ein buntes Bild. Warum steht einmal „bunt“ und einmal „buntes“? Es kommt auf den Platz im Satz an.
+
+## 1. Nach „sein“ gibt es keine Endung
+- Der Kreis ist rot.
+- Die Linien sind dünn.
+
+Eine Endung brauchst du nur vor einem Nomen: der rote Kreis, die dünnen Linien.
+
+## 2. Nach der, die, das: -e oder -en
+Der Artikel zeigt schon: maskulin, feminin oder neutral. Deshalb ist die Endung einfach. Im Singular ist es -e, im Plural -en.
+
+Im Akkusativ ändert sich nur das Maskulinum: Ich sehe den roten Kreis.
+
+## 3. Nach ein, eine
+Bei „ein Kreis“ und „ein Quadrat“ siehst du nicht: Heißt es der oder das? Das Adjektiv zeigt es dir. „Der“ endet auf -r, also: ein roter Kreis. „Das“ endet auf -s, also: ein blaues Quadrat.
+
+| | nach der, die, das | nach ein, eine |
+| maskulin | der rote Kreis | ein roter Kreis |
+| feminin | die gelbe Linie | eine gelbe Linie |
+| neutral | das blaue Quadrat | ein blaues Quadrat |
+| Plural | die grünen Punkte | grüne Punkte (ohne Artikel) |
+
+Im Akkusativ heißt es: Ich male einen roten Kreis. Die anderen Formen bleiben gleich.
+
+> Im Dativ ist es leicht. Nach einem Artikel ist die Endung immer -en: mit dem roten Kreis, mit einer gelben Linie, mit den grünen Punkten.
+
+## So kannst du üben
+Such fünf Dinge in deinem Zimmer und beschreib sie: ein alter Tisch, eine alte Lampe, ein altes Sofa. Du kennst den Artikel nicht? Dann lies zuerst den Text über [der, die, das](tag:01-05). Beim Akkusativ und Dativ hilft dir [dieser Vergleich](tag:01-23).
+
+quiz: Ergänze: An der Wand hängt ein ___ Bild. (das Bild)
+- [ ] bunte
+- [ ] bunter
+- [x] buntes
+! „Bild“ ist neutral. Das Wort „ein“ zeigt das nicht. Deshalb bekommt das Adjektiv das -s von „das“: ein buntes Bild.
+=== ar
+titel: نهايات الصفات في الألمانية: بداية هادئة
+seo: نهايات الصفات في الألمانية: شرح مبسط للمبتدئين
+meta: ابدأ نهايات الصفات الألمانية بعدد قليل من الصيغ: متى لا تحتاج الصفة إلى نهاية، وماذا يحدث بعد der وein، مع جدول صغير وأمثلة من لوحة فنية.
+alt: زوار ينظرون إلى لوحة تجريدية متعددة الألوان
+---
+«اللوحة ملونة» جملة تامة، و«اللوحة الملونة» جزء من جملة. فرّقت العربية بينهما بأداة التعريف. والألمانية تفرّق بينهما أيضًا، لكن بالموقع والنهاية: {Das Bild ist bunt} ثم {das bunte Bild}.
+
+## الفكرة الأولى: الخبر بلا نهاية
+إذا جاءت الصفة بعد فعل مثل {sein} بقيت كما هي في القاموس، مهما كان جنس الاسم أو عدده:
+
+- {Der Kreis ist rot.} الدائرة حمراء.
+- {Die Linien sind dünn.} الخطوط رفيعة.
+
+وهذا أسهل من العربية التي تؤنّث الخبر. لا تحتاج الصفة الألمانية إلى نهاية إلا إذا سبقت الاسم: {der rote Kreis}. وتذكّر أن الصفة هنا تأتي قبل الموصوف لا بعده.
+
+## الفكرة الثانية: بعد der وdie وdas
+أداة التعريف كشفت الجنس، فتكتفي الصفة بنهاية بسيطة: {-e} في المفرد و{-en} في الجمع. وفي {Akkusativ} لا يتغير إلا المذكر: {Ich sehe den roten Kreis.}
+
+## الفكرة الثالثة: ein تُخفي الجنس
+نقول {ein Kreis} و{ein Quadrat}، مع أن الأول مذكر والثاني محايد. لا بد من علامة في مكان ما، فتأخذ الصفة الحرف الأخير من {der} أو {das}:
+
+| الجنس | بعد {der, die, das} | بعد {ein, eine} |
+| المذكر | {der rote Kreis} | {ein roter Kreis} |
+| المؤنث | {die gelbe Linie} | {eine gelbe Linie} |
+| المحايد | {das blaue Quadrat} | {ein blaues Quadrat} |
+| الجمع | {die grünen Punkte} | {grüne Punkte} (بلا أداة) |
+
+وفي {Akkusativ} يختلف المذكر وحده مرة أخرى: {Ich male einen roten Kreis.}
+
+> في {Dativ} قاعدة مريحة: بعد أي أداة تكون النهاية {-en} دائمًا، مثل {mit dem roten Kreis} و{mit einer gelben Linie} و{mit den grünen Punkten}.
+
+## تدرّب من دون جداول كبيرة
+احفظ مثالًا واحدًا لكل جنس ثم بدّل الكلمات: {ein alter Tisch, eine alte Lampe, ein altes Sofa}. صف بهذه الطريقة خمسة أشياء في غرفتك. وانتبه إلى أن جنس الكلمة في الألمانية قد يخالف العربية: الدائرة مؤنثة عندنا، و{der Kreis} مذكر.
+
+كل هذا يفترض أنك تعرف جنس الاسم. إن لم تكن واثقًا فابدأ بمقال [der وdie وdas](tag:01-05)، ثم راجع [الفرق بين Akkusativ وDativ](tag:01-23). أما الصفات من دون أداة وحالة {Genitiv} فيمكن أن تنتظر.
+
+quiz: أكمل الجملة: {An der Wand hängt ein ___ Bild.} ({das Bild})
+- [ ] {bunte}
+- [ ] {bunter}
+- [x] {buntes}
+! كلمة {Bild} محايدة، لكن {ein} لا تُظهر ذلك. لذلك تأخذ الصفة حرف {-s} من {das}: {ein buntes Bild}.

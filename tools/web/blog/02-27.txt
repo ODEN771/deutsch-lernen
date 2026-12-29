@@ -1,0 +1,183 @@
+tag: 02-27
+stufe: A2
+slug_de: imperativ-einfach-erklaert
+links: grammar, a2, exercises
+siehe: 01-17, 01-29, 02-23
+vokabeln:
+- die Küche, -n | kitchen | مطبخ
+- der Mitbewohner, - / die Mitbewohnerin, -nen | flatmate | شريك / شريكة السكن
+- der Müll (no plural) | rubbish | القمامة
+- aufräumen, räumt auf, hat aufgeräumt | to tidy up | يرتّب
+- abwaschen, wäscht ab, hat abgewaschen | to wash the dishes | يغسل الصحون
+- wischen, wischt, hat gewischt | to wipe, mop | يمسح
+- helfen, hilft, hat geholfen (+ Dativ) | to help | يساعد
+=== en
+titel: The German imperative: giving instructions politely
+seo: German imperative: forms, examples, polite requests
+meta: Mach, macht, machen Sie: build the German imperative in three steps, learn the vowel change in nimm and gib, and keep your requests friendly.
+alt: Flatmates clean the kitchen together
+---
+Four people share a flat, and the kitchen needs an hour of work. {Tim, wisch bitte den Tisch ab. Lea und Omar, bringt den Müll raus.} Nobody is being rude here. The imperative is the normal form for sharing out tasks, recipes, directions and invitations.
+
+## Three people, three forms
+German chooses the form by the way you address someone: {du}, {ihr} or {Sie}.
+
+| Address | How to build it | Example |
+| {du} | drop {du} and {-st} | {Mach das Fenster auf!} |
+| {ihr} | drop {ihr} | {Macht das Fenster auf!} |
+| {Sie} | verb first, keep {Sie} | {Machen Sie das Fenster auf!} |
+
+The verb always comes first. Separable verbs send their prefix to the end, as in any main clause: {Räum bitte dein Zimmer auf.} If you are not sure which address to use, read [du or Sie](tag:02-23) first.
+
+## Vowels in the {du} form
+Verbs that change from {e} to {i} or {ie} keep the change:
+
+- {du nimmst → Nimm!}
+- {du gibst → Gib!}
+- {du hilfst → Hilf!}
+- {du liest → Lies!} (here only {-t} goes, because the {s} belongs to the stem)
+
+Verbs with an umlaut in the present lose it: {du fährst → Fahr! du wäschst ab → Wasch ab!}
+
+After {-d} or {-t}, and after groups like {-fn} or {-chn}, the {du} form needs an {-e}: {Warte! Öffne! Rechne!}
+
+Learn {sein} by heart: {Sei leise! Seid leise! Seien Sie bitte leise!}
+
+## Small words that make it friendly
+A bare {Komm!} can sound sharp. German softens it with {bitte} and {mal}.
+
+- {Hilf mir mal bitte!} Give me a hand, please.
+- {Setzen Sie sich doch.} Do take a seat.
+- {Gib mir bitte den Schwamm.} Please pass me the sponge.
+
+With people you do not know well, a question is often the better choice: {Können Sie mir bitte helfen?}
+
+> Tone matters more than grammar. Say {Komm mal bitte} with a smile and a falling voice, and it is an ordinary request.
+
+## The same work, divided up
+Read the list aloud, then change every sentence from {du} to {ihr}.
+
+1. {Wasch die Gläser ab.}
+2. {Nimm einen sauberen Lappen.}
+3. {Wisch den Boden.}
+4. {Stell die Teller in den Schrank.}
+
+The answers start with {Wascht, Nehmt, Wischt} and {Stellt}. Notice that {nehmt} has its {e} again, because only the {du} form changes. If the vowels feel new, repeat the [present tense endings](tag:01-17), then practise on the [exercise page](page:exercises).
+
+quiz: You speak to one friend. Complete: {___ bitte den Müll mit!}
+- [ ] {Nehm}
+- [x] {Nimm}
+- [ ] {Nimmst}
+! {Du nimmst} loses the ending {-st} and keeps the {i}: {Nimm!} The form {Nehm} does not exist in standard German.
+=== de
+titel: Der Imperativ: freundlich um etwas bitten
+seo: Imperativ: Formen für du, ihr und Sie mit Übungen
+meta: Mach, macht, machen Sie: So bildest du den Imperativ. Mit Tabelle, Verben wie nimm und gib und kleinen Wörtern für einen freundlichen Ton.
+alt: Eine WG putzt zusammen die Küche
+---
+Vier Personen wohnen zusammen, und die Küche ist schmutzig. „Tim, wisch bitte den Tisch ab. Lea und Omar, bringt den Müll raus.“ Das ist der Imperativ. Man benutzt ihn für Bitten, Rezepte, Wege und Einladungen.
+
+## Drei Formen
+
+| Anrede | Regel | Beispiel |
+| du | ohne du, ohne -st | Mach das Fenster auf! |
+| ihr | ohne ihr | Macht das Fenster auf! |
+| Sie | zuerst das Verb, dann Sie | Machen Sie das Fenster auf! |
+
+Das Verb steht am Anfang. Bei trennbaren Verben steht die Vorsilbe am Ende: Räum bitte dein Zimmer auf.
+
+## Die Form mit du
+Aus e wird bei einigen Verben i oder ie. Das bleibt im Imperativ so:
+
+- du nimmst → Nimm!
+- du gibst → Gib!
+- du hilfst → Hilf!
+- du liest → Lies! (Hier fällt nur das -t weg.)
+
+Das ä aus dem Präsens bleibt nicht: du fährst → Fahr!
+
+Endet der Verbstamm auf -d oder -t, brauchst du ein e: Warte! Auch bei Verben wie öffnen ist es so: Öffne!
+
+Das Verb sein ist besonders: Sei leise! Seid leise! Seien Sie bitte leise!
+
+## So klingt es freundlich
+Die Wörter bitte und mal machen einen Satz freundlicher:
+
+- Hilf mir mal bitte!
+- Gib mir bitte den Schwamm.
+
+Du kennst die Person nicht gut? Dann ist eine Frage oft besser: Können Sie mir bitte helfen?
+
+> Auch deine Stimme ist wichtig. Sprich ruhig und freundlich.
+
+## Übung
+Lies die Sätze laut. Sag sie dann noch einmal mit ihr.
+
+1. Wasch die Gläser ab.
+2. Nimm einen sauberen Lappen.
+3. Wisch den Boden.
+
+Lösung: Wascht, Nehmt, Wischt. Wiederhole auch die [Endungen im Präsens](tag:01-17). Mehr Aufgaben findest du bei den [Übungen](page:exercises).
+
+quiz: Du sprichst mit einem Freund. Ergänze: ___ bitte den Müll mit!
+- [ ] Nehm
+- [x] Nimm
+- [ ] Nimmst
+! Es heißt „du nimmst“. Ohne -st bleibt: Nimm! Das i bleibt auch im Imperativ.
+=== ar
+titel: صيغة الأمر في الألمانية: كيف تطلب بلطف؟
+seo: صيغة الأمر Imperativ في الألمانية مع أمثلة وجدول
+meta: تعلّم صيغة الأمر في الألمانية مع du و ihr و Sie، ولماذا نقول Nimm وليس Nehm، وكيف تجعل كلمتا bitte و mal طلبك لطيفًا ومهذبًا.
+alt: شركاء سكن ينظفون المطبخ معًا
+---
+أربعة أشخاص يتقاسمون شقة، والمطبخ يحتاج إلى تنظيف: {Tim, wisch bitte den Tisch ab. Lea und Omar, bringt den Müll raus.} تيم، امسح الطاولة من فضلك. ليا وعمر، أخرجا القمامة. هكذا تُستخدم صيغة الأمر {Imperativ} يوميًا، في توزيع المهام ووصفات الطبخ ووصف الطريق والدعوات.
+
+## ثلاث صيغ فقط
+في العربية نقول: اكتبْ، اكتبي، اكتبا، اكتبوا، اكتبن. أما الألمانية فلا تفرق بين المذكر والمؤنث ولا تعرف المثنى، بل تنظر إلى طريقة المخاطبة: {du} أو {ihr} أو {Sie}.
+
+| المخاطبة | طريقة الصياغة | مثال |
+| {du} | احذف {du} والنهاية {-st} | {Mach das Fenster auf!} |
+| {ihr} | احذف {ihr} فقط | {Macht das Fenster auf!} |
+| {Sie} | الفعل أولًا ثم {Sie} | {Machen Sie das Fenster auf!} |
+
+يأتي الفعل في أول الجملة، وتذهب السابقة المنفصلة إلى آخرها: {Räum bitte dein Zimmer auf.} وإذا ترددت في اختيار الضمير فاقرأ مقال [du أم Sie](tag:02-23).
+
+## تغيّر الحرف مع {du}
+الأفعال التي يتحول فيها {e} إلى {i} أو {ie} في المضارع تحتفظ بهذا التغيير:
+
+- {du nimmst → Nimm!} خذ
+- {du gibst → Gib!} أعطِ
+- {du hilfst → Hilf!} ساعد
+- {du liest → Lies!} اقرأ (نحذف {-t} فقط، لأن {s} من أصل الفعل)
+
+أما {ä} فتعود إلى {a}: {du fährst → Fahr!}
+
+وإذا انتهى جذر الفعل بحرف {-d} أو {-t}، أو بحروف يصعب نطقها معًا مثل {-fn}، نضيف {-e}: {Warte! Öffne!}
+
+واحفظ فعل {sein} كما هو: {Sei leise! Seid leise! Seien Sie bitte leise!}
+
+## كيف يصبح الأمر طلبًا لطيفًا؟
+كلمة {Komm!} وحدها قد تبدو حادة، كما تبدو «تعال!» وحدها في العربية. أضف {bitte} (من فضلك) أو {mal}، وهي كلمة صغيرة تخفف الطلب:
+
+- {Hilf mir mal bitte!} ساعدني قليلًا من فضلك.
+- {Setzen Sie sich doch.} تفضل بالجلوس.
+- {Gib mir bitte den Schwamm.} ناولني الإسفنجة من فضلك.
+
+ومع من لا تعرفه جيدًا يكون السؤال أنسب غالبًا: {Können Sie mir bitte helfen?}
+
+> نبرة الصوت مهمة مثل الكلمات. قل الجملة بهدوء وابتسامة، فتصل طلبًا لا أمرًا.
+
+## تدريب سريع
+اقرأ الجمل ثم حوّلها من {du} إلى {ihr}:
+
+1. {Wasch die Gläser ab.}
+2. {Nimm einen sauberen Lappen.}
+3. {Wisch den Boden.}
+
+الحل: {Wascht, Nehmt, Wischt}. لاحظ أن {nehmt} استعادت حرف {e}، لأن التغيير يخص {du} وحدها. راجع [نهايات المضارع](tag:01-17)، ثم انتقل إلى صفحة [التمارين](page:exercises).
+
+quiz: تتحدث مع صديق واحد. أكمل: {___ bitte den Müll mit!}
+- [ ] {Nehm}
+- [x] {Nimm}
+- [ ] {Nimmst}
+! من {du nimmst} نحذف النهاية {-st} ونحتفظ بحرف {i}، فتصبح {Nimm!}

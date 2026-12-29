@@ -1,0 +1,131 @@
+tag: 08-13
+stufe: B2
+slug_de: 13-august-1961-berliner-mauer
+links: b2, reading, vocabulary
+siehe: 06-17, 07-23, 05-08
+vokabeln:
+- die Mauer, -n | (outside) wall | جدار، سور
+- die Grenze, -n | border | حدود
+- die Teilung, -en | division | تقسيم
+- die Flucht, -en | flight, escape | فرار، هروب
+- der Stacheldraht, ¨-e | barbed wire | أسلاك شائكة
+- das Todesopfer, - | fatality, person killed | قتيل، ضحية
+- abriegeln, riegelt ab, hat abgeriegelt | to seal off | يغلق، يطوّق
+- die Gedenkstätte, -n | memorial site | موقع تذكاري
+=== en
+titel: 13 August 1961: the Berlin Wall
+seo: 13 August 1961: how the Berlin Wall was built
+meta: Why East Germany sealed the border on 13 August 1961, how long the Berlin Wall was, how many people died there and how the victims are remembered.
+alt: People walk past a painted section of wall near the Brandenburg Gate in the evening light
+---
+In the night before Sunday, 13 August 1961, armed units of East Germany began to seal the border between East and West Berlin. They tore up streets and stretched barbed wire. The Wall that followed divided the city for 28 years.
+
+## Why the border was closed
+After 1945 Berlin was divided into four sectors. East Germany, the {DDR}, had already closed its long border with West Germany in 1952, but in Berlin people could still cross from one part to the other. Many did not go back.
+
+Between 1949 and the building of the Wall, about 2.7 million people left the {DDR} for the West, according to the Federal Agency for Civic Education (bpb). About half of them were younger than 25. The leadership under Walter Ulbricht wanted to stop this and had the agreement of the Soviet Union. Its propaganda called the Wall a protection against fascism. In fact, it kept the country's own people in.
+
+## From wire to concrete
+Families, friends and colleagues were separated overnight. In the following days and weeks, wire was replaced by blocks and concrete. Over the years the border became a system with a second wall, watchtowers and a strip in which guards could shoot at people who tried to escape.
+
+The Wall surrounded all of West Berlin. It was about 155 kilometres long, and around 43 of them ran between the two halves of the city.
+
+## The people who died
+Research by the Stiftung Berliner Mauer and the Centre for Contemporary History in Potsdam has documented at least 140 deaths at the Berlin Wall between 1961 and 1989:
+
+- 101 people who were trying to flee and were shot, had an accident or took their own lives
+- 30 people from East and West who were not trying to flee
+- 8 East German border soldiers and 1 Soviet soldier
+
+The number covers Berlin only, not the border between the two German states. It also does not include at least 251 travellers who died during or after checks at Berlin crossing points, many of them from heart attacks.
+
+## Remembering
+The Wall opened on 9 November 1989. On 13 August each year, wreaths are laid in Berlin. At the memorial in Bernauer Straße, photographs in the "Window of Remembrance" show the faces of those who died.
+
+> German has two words for "wall". {Die Wand} is usually part of a room. {Die Mauer} is built of stone or concrete and often stands outside.
+
+For the uprising eight years earlier, read about [17 June 1953](tag:06-17). The city as it is now is described in our [guide to Berlin](tag:07-23).
+
+quiz: What is the correct German name for the Berlin Wall?
+- [ ] {die Berliner Wand}
+- [x] {die Berliner Mauer}
+- [ ] {der Berliner Wall}
+! {Die Mauer} is the word for a wall of stone or concrete outside. {Die Wand} belongs to a room, and the German noun {der Wall} means a bank of earth.
+=== de
+titel: Der 13. August 1961: Bau der Berliner Mauer
+seo: 13. August 1961: der Bau der Berliner Mauer
+meta: Warum die DDR am 13. August 1961 die Grenze in Berlin schloss, wie lang die Mauer war, wie viele Menschen starben und wie an sie erinnert wird.
+alt: Menschen gehen im Abendlicht in der Nähe des Brandenburger Tors an einem bemalten Mauerstück vorbei
+---
+In der Nacht zum Sonntag, dem 13. August 1961, begannen bewaffnete Kräfte der DDR, die Grenze zwischen Ost- und West-Berlin abzuriegeln. Sie rissen Straßen auf und zogen Stacheldraht. Daraus wurde eine Mauer, die die Stadt 28 Jahre lang teilte.
+
+## Warum die Grenze geschlossen wurde
+Die Grenze zur Bundesrepublik war schon seit 1952 gesperrt. In Berlin konnte man jedoch noch von einem Teil der Stadt in den anderen gelangen. Nach Angaben der Bundeszentrale für politische Bildung (bpb) verließen zwischen 1949 und dem Mauerbau rund 2,7 Millionen Menschen die DDR in Richtung Westen. Etwa die Hälfte von ihnen war jünger als 25 Jahre.
+
+Die Führung unter Walter Ulbricht wollte das mit Zustimmung der Sowjetunion beenden. In ihrer Propaganda sollte die Mauer vor dem Faschismus schützen. Tatsächlich hinderte sie die eigene Bevölkerung daran, das Land zu verlassen.
+
+## Von Stacheldraht zu Beton
+Familien, Freunde und Kollegen wurden über Nacht getrennt. In den folgenden Tagen und Wochen ersetzten Steine und Beton den Draht. Später kamen eine zweite Mauer, Wachtürme und ein Grenzstreifen hinzu, in dem auf Flüchtende geschossen wurde.
+
+Die Mauer umschloss ganz West-Berlin. Sie war rund 155 Kilometer lang; etwa 43 Kilometer davon verliefen zwischen den beiden Teilen der Stadt.
+
+## Die Todesopfer
+Die Stiftung Berliner Mauer und das Zentrum für Zeithistorische Forschung Potsdam haben mindestens 140 Todesopfer an der Berliner Mauer zwischen 1961 und 1989 nachgewiesen:
+
+- 101 Menschen, die bei einem Fluchtversuch erschossen wurden, verunglückten oder sich das Leben nahmen
+- 30 Menschen aus Ost und West, die nicht fliehen wollten
+- 8 Grenzsoldaten der DDR und 1 sowjetischer Soldat
+
+Die Zahl gilt nur für Berlin, nicht für die innerdeutsche Grenze. Nicht enthalten sind auch mindestens 251 Reisende, die während oder nach Kontrollen an Berliner Grenzübergängen starben, viele von ihnen an einem Herzinfarkt.
+
+## Erinnerung
+Am 9. November 1989 wurde die Mauer geöffnet. Jedes Jahr am 13. August werden in Berlin Kränze niedergelegt. In der Gedenkstätte an der Bernauer Straße zeigt das „Fenster des Gedenkens“ Fotos der Toten.
+
+> Eine Wand gehört meistens zu einem Raum. Eine Mauer besteht aus Stein oder Beton und steht oft im Freien.
+
+Über den Aufstand acht Jahre vor dem Mauerbau informiert der Text zum [17. Juni 1953](tag:06-17). Das heutige Berlin beschreibt unser [Stadtporträt](tag:07-23).
+
+quiz: Wie heißt das Bauwerk, das Berlin bis 1989 teilte?
+- [ ] die Berliner Wand
+- [x] die Berliner Mauer
+- [ ] der Berliner Wall
+! Eine Mauer aus Stein oder Beton steht oft im Freien, eine Wand gehört zu einem Raum. „Der Wall“ bezeichnet eine Erhöhung aus Erde.
+=== ar
+titel: 13 أغسطس 1961: بناء جدار برلين
+seo: جدار برلين: ماذا حدث في 13 أغسطس 1961؟
+meta: لماذا أغلقت ألمانيا الشرقية الحدود في برلين يوم 13 أغسطس 1961، وكم بلغ طول الجدار، وكم إنسانًا فقد حياته عنده، وكيف تُحيا ذكراهم اليوم.
+alt: أناس يمرون في ضوء المساء بجزء من جدار عليه رسوم قرب بوابة براندنبورغ
+---
+في الليلة السابقة ليوم الأحد 13 أغسطس 1961 بدأت وحدات مسلحة من ألمانيا الشرقية إغلاق الحدود بين شطري برلين. اقتُلعت أحجار الشوارع ومُدّت الأسلاك الشائكة، ثم قام مكانها جدار قسّم المدينة 28 عامًا.
+
+## لماذا أُغلقت الحدود؟
+قُسّمت برلين بعد عام 1945 إلى أربعة قطاعات. وكانت ألمانيا الشرقية {DDR} قد أغلقت منذ عام 1952 حدودها الطويلة مع ألمانيا الغربية، لكن الانتقال داخل برلين من جزء إلى آخر ظل ممكنًا، وكثيرون عبروا ولم يعودوا.
+
+وبحسب المؤسسة الاتحادية للتثقيف السياسي {bpb} غادر البلاد نحو الغرب قرابة 2.7 مليون إنسان بين عام 1949 وبناء الجدار، وكان نحو نصفهم دون الخامسة والعشرين. أرادت القيادة برئاسة فالتر أولبريشت وقف ذلك، وحصلت على موافقة الاتحاد السوفييتي. وزعمت دعايتها أن الجدار يحمي من الفاشية، لكنه في الواقع منع سكان البلاد أنفسهم من المغادرة.
+
+## من الأسلاك إلى الخرسانة
+انفصلت بين ليلة وضحاها عائلات وأصدقاء وزملاء عمل. وفي الأيام والأسابيع التالية حلّت الحجارة والخرسانة محل الأسلاك. ومع السنين صارت الحدود منظومة كاملة: جدار ثانٍ وأبراج مراقبة وشريط حدودي يُطلق فيه الرصاص على من يحاول الفرار.
+
+أحاط الجدار ببرلين الغربية كلها. وبلغ طوله نحو 155 كيلومترًا، منها نحو 43 كيلومترًا بين شطري المدينة.
+
+## من فقدوا حياتهم
+وثّقت مؤسسة جدار برلين {Stiftung Berliner Mauer} ومركز أبحاث التاريخ المعاصر في بوتسدام مقتل أو وفاة 140 شخصًا على الأقل عند جدار برلين بين عامي 1961 و1989:
+
+- 101 حاولوا الفرار فقُتلوا بالرصاص أو ماتوا في حوادث أو أنهوا حياتهم
+- 30 من الشرق والغرب لم تكن لديهم نية الفرار
+- 8 من جنود حدود ألمانيا الشرقية وجندي سوفييتي واحد
+
+يخص هذا العدد برلين وحدها، لا الحدود بين الدولتين الألمانيتين. ولا يشمل كذلك ما لا يقل عن 251 مسافرًا ماتوا أثناء التفتيش عند معابر برلين أو بعده، وكثير منهم بنوبات قلبية.
+
+## إحياء الذكرى
+فُتح الجدار في 9 نوفمبر 1989. وفي 13 أغسطس من كل عام توضع أكاليل الزهور في برلين. وفي الموقع التذكاري بشارع {Bernauer Straße} تُعرض صور الضحايا في «نافذة الذكرى».
+
+> في الألمانية كلمتان لما نسمّيه «جدارًا»: {die Wand} جدار الغرفة في الغالب، و{die Mauer} جدار من حجر أو خرسانة يقوم غالبًا في الخارج.
+
+عن الانتفاضة التي سبقت الجدار بثمانية أعوام اقرأ مقال [17 يونيو 1953](tag:06-17)، وعن المدينة اليوم [مقال برلين](tag:07-23).
+
+quiz: ما الاسم الألماني الصحيح لجدار برلين؟
+- [ ] {die Berliner Wand}
+- [x] {die Berliner Mauer}
+- [ ] {der Berliner Wall}
+! {Die Mauer} جدار من حجر أو خرسانة في الخارج، و{die Wand} جدار داخل بناء. أما {der Wall} في الألمانية فهو ساتر من تراب.

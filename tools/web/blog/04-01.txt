@@ -1,0 +1,138 @@
+tag: 04-01
+stufe: A2
+slug_de: in-den-april-schicken-erster-april
+links: a2, speaking, vocabulary
+siehe: 03-10, 04-09, 03-19
+vokabeln:
+- der Aprilscherz, -e | April Fools' joke | كذبة أبريل، مقلب أول أبريل
+- jemanden in den April schicken | to play an April Fools' joke on someone | يخدع شخصًا بكذبة أبريل
+- hereinfallen auf (+ Akkusativ), fällt herein, ist hereingefallen | to fall for something | ينخدع بشيء
+- jemanden hereinlegen, legt herein, hat hereingelegt | to trick someone | يوقع شخصًا في مقلب
+- der Streich, -e | prank | مقلب، مزحة عملية
+- harmlos | harmless | غير مؤذٍ
+- glauben, glaubt, hat geglaubt | to believe | يصدّق
+=== en
+titel: In den April schicken: April Fools in Germany
+seo: April Fools in Germany: in den April schicken
+meta: How Germans play tricks on 1 April, what "in den April schicken" means, when to shout "April, April!" and which sentences help if you fall for a joke.
+alt: Three friends tiptoe through a dark room with a birthday cake
+---
+{Der Chef hat gesagt, wir dürfen ab morgen nur noch Schwäbisch sprechen.} If a colleague tells you this with a serious face, look at the calendar. On 1 April people in Germany play small tricks on each other, and the right answer to a strange piece of news is a suspicious look.
+
+## You are sent into April
+The fixed expression is {jemanden in den April schicken}, literally "to send someone into April". Nobody travels anywhere. It means that you made someone believe a false story.
+
+- {Mein Bruder hat mich in den April geschickt.} My brother played an April Fools' joke on me.
+- {Ich schicke heute meine Kollegin in den April.} Today I'm going to trick my colleague.
+
+The month stands in the accusative, because sending someone has a direction. You know this pattern from [two-way prepositions](tag:03-10): {Wohin? In den April.}
+
+When the victim believes the story, the joker calls {April, April!} That is the signal that it was all invented. The joke itself is {der Aprilscherz}.
+
+## If you fall for it
+Being fooled is part of the day, so have a sentence ready:
+
+- {Darauf bin ich wirklich hereingefallen!} I really fell for that!
+- {Du hast mich hereingelegt.} You tricked me.
+- {Das glaube ich dir nicht.} I don't believe you.
+- {Ist das ein Aprilscherz?} Is that an April Fools' joke?
+
+You can use the last question on any day of the year, for example when a bill is far too high.
+
+## Newspapers and companies join in
+Some newspapers, radio stations and companies publish an invented story on 1 April. Often they reveal it afterwards. For learners this is good reading practice: look for the detail that cannot be true.
+
+> Good jokes are short, harmless and end the same day. Illness, accidents, pregnancy and losing a job are not funny topics, and a false emergency call is never a joke.
+
+## Where does it come from?
+Nobody knows for sure. The German expression is said to appear first in Bavaria in 1618. A popular story links the custom to a change of the calendar in 16th-century France: people who still celebrated New Year around 1 April were laughed at. It sounds good, but it has not been proved. The word {Aprilscherz} itself only became common in the 19th century.
+
+The month has a reputation for tricks anyway, and the [changeable April weather](tag:04-09) does its best to support it. If your own joke goes wrong, here is [how to say sorry](tag:03-19).
+
+quiz: Your friend says: {Gestern hat mich Mia in den April geschickt.} What happened?
+- [ ] {Mia hat eine Reise gebucht.}
+- [x] {Mia hat einen Scherz gemacht.}
+- [ ] {Mia hat einen Brief geschickt.}
+! {Jemanden in den April schicken} means to trick someone on 1 April. No journey and no letter are involved.
+=== de
+titel: Jemanden in den April schicken: der 1. April
+seo: In den April schicken: Bedeutung und Beispiele
+meta: Was heißt „in den April schicken“? Lerne den Ausdruck, passende Sätze für den 1. April und gute Reaktionen, wenn du auf einen Aprilscherz hereinfällst.
+alt: Drei Freunde schleichen mit einer Geburtstagstorte durch einen dunklen Raum
+---
+„Ab morgen dürfen wir im Büro nur noch Schwäbisch sprechen.“ Sagt deine Kollegin das am 1. April? Dann glaub ihr lieber nicht. An diesem Tag machen viele Leute kleine Scherze.
+
+## Was bedeutet der Ausdruck?
+Jemanden in den April schicken heißt: Du erzählst eine falsche Geschichte, und die andere Person glaubt sie.
+
+- Mein Bruder hat mich in den April geschickt.
+- Ich schicke heute meine Kollegin in den April.
+
+Warum „in den April“? „Schicken“ hat eine Richtung. Deshalb steht hier der Akkusativ, wie bei anderen [Wechselpräpositionen](tag:03-10).
+
+Am Ende ruft man: „April, April!“ Dann wissen alle: Es war nur ein Aprilscherz.
+
+## Du hast es geglaubt?
+Das ist nicht schlimm. Diese Sätze passen:
+
+- Darauf bin ich wirklich hereingefallen!
+- Du hast mich hereingelegt.
+- Ist das ein Aprilscherz?
+- Das glaube ich dir nicht.
+
+Auch manche Zeitungen, Radiosender und Firmen erfinden am 1. April eine Geschichte. Lies genau: Welches Detail kann nicht stimmen?
+
+> Ein guter Scherz ist kurz und harmlos. Mit Krankheiten, Unfällen oder dem Notruf macht man keine Scherze.
+
+## Woher kommt der Brauch?
+Das weiß niemand genau. Der Ausdruck soll 1618 zum ersten Mal in Bayern vorkommen. Oft hört man auch eine Geschichte über einen neuen Kalender in Frankreich. Sie ist aber nicht bewiesen. Das Wort „Aprilscherz“ benutzt man erst seit dem 19. Jahrhundert häufig.
+
+Auch das Wetter macht im April gern Scherze. Dazu passen diese [Wetterwörter](tag:04-09).
+
+quiz: Dein Freund sagt: „Gestern hat mich Mia in den April geschickt.“ Was ist passiert?
+- [ ] Mia hat eine Reise gebucht.
+- [x] Mia hat einen Scherz gemacht.
+- [ ] Mia hat einen Brief geschickt.
+! „Jemanden in den April schicken“ bedeutet: am 1. April einen Scherz mit jemandem machen. Niemand reist, und es gibt auch keinen Brief.
+=== ar
+titel: كذبة أبريل في ألمانيا وعبارة in den April schicken
+seo: كذبة أبريل بالألمانية: معنى in den April schicken
+meta: كيف يمزح الناس في ألمانيا في الأول من أبريل، وما معنى in den April schicken، ومتى تقول April, April، وماذا ترد إذا صدّقت الكذبة.
+alt: ثلاثة أصدقاء يتسللون في غرفة مظلمة ومعهم كعكة عيد ميلاد
+---
+يقول لك زميلك بوجه جاد: {Ab morgen dürfen wir im Büro nur noch Schwäbisch sprechen.} أي إن اللهجة الشوابية وحدها مسموحة في المكتب ابتداءً من الغد. قبل أن تقلق، انظر إلى التاريخ. فكذبة أبريل معروفة في ألمانيا أيضًا، ولها عبارتها الخاصة.
+
+## «يرسله إلى أبريل»
+تقول العربية «كذبة أبريل»، أما الألمانية فتقول {jemanden in den April schicken}، وترجمتها الحرفية «أن ترسل أحدًا إلى أبريل». والمقصود أنك جعلته يصدّق قصة مختلقة:
+
+- {Mein Bruder hat mich in den April geschickt.} خدعني أخي بكذبة أبريل.
+- {Ich schicke heute meine Kollegin in den April.} سأوقع زميلتي اليوم في كذبة أبريل.
+
+جاء الشهر في حالة {Akkusativ} لأن فعل الإرسال فيه اتجاه: {Wohin? In den April.} وهذه هي قاعدة [حروف الجر ذات الحالتين](tag:03-10).
+
+وحين يصدّق الشخص القصة يهتف صاحب المزحة: {April, April!} فيفهم الجميع أن الأمر كله {ein Aprilscherz}.
+
+## إذا انطلت عليك الكذبة
+لا بأس، اضحك وقل واحدة من هذه الجمل:
+
+- {Darauf bin ich wirklich hereingefallen!} لقد صدّقتها فعلًا!
+- {Du hast mich hereingelegt.} أوقعتني في المقلب.
+- {Das glaube ich dir nicht.} لا أصدّقك.
+- {Ist das ein Aprilscherz?} أهذه كذبة أبريل؟
+
+والسؤال الأخير يصلح في أي يوم من السنة، كأن تصلك فاتورة مرتفعة جدًا.
+
+وتشارك في هذا اليوم بعض الصحف والإذاعات والشركات، فتنشر خبرًا مختلقًا ثم تكشفه لاحقًا في كثير من الأحيان. اقرأ الخبر على أنه تمرين: أي تفصيل فيه لا يمكن أن يكون صحيحًا؟
+
+> المزحة الجيدة قصيرة وغير مؤذية وتنتهي في اليوم نفسه. لا تمزح بالمرض أو الحوادث أو فقدان العمل، ولا تتصل برقم الطوارئ مازحًا أبدًا.
+
+## من أين جاءت هذه العادة؟
+لا أحد يعرف ذلك على وجه اليقين. يُقال إن العبارة الألمانية ظهرت أول مرة في بافاريا عام 1618. وهناك قصة شائعة تربط العادة بتغيير التقويم في فرنسا في القرن السادس عشر، حين سخر الناس ممن ظل يحتفل برأس السنة في الربيع، لكنها قصة غير مثبتة. أما كلمة {Aprilscherz} نفسها فلم تنتشر إلا في القرن التاسع عشر.
+
+وللشهر سمعة في المقالب على كل حال، كما ترى في [كلمات طقس أبريل المتقلب](tag:04-09). وإذا أزعجت مزحتك أحدًا فهذه [طرق الاعتذار بالألمانية](tag:03-19).
+
+quiz: يقول صديقك: {Gestern hat mich Mia in den April geschickt.} ماذا حدث؟
+- [ ] {Mia hat eine Reise gebucht.}
+- [x] {Mia hat einen Scherz gemacht.}
+- [ ] {Mia hat einen Brief geschickt.}
+! معنى {jemanden in den April schicken} أن تخدع شخصًا بمزحة في الأول من أبريل. لا سفر في الأمر ولا رسالة.

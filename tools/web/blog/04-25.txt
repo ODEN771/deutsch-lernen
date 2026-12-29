@@ -1,0 +1,159 @@
+tag: 04-25
+stufe: A2
+slug_de: goethe-a2-pruefung-tipps
+links: goethe, exams, a2, speaking
+siehe: 03-11, 05-18, 04-11
+vokabeln:
+- die Prüfung bestehen, besteht, hat bestanden | to pass the exam | ينجح في الامتحان
+- mündlich | oral, spoken | شفهي
+- schriftlich | written | كتابي
+- der Vorschlag, ¨-e | suggestion | اقتراح
+- vorschlagen, schlägt vor, hat vorgeschlagen | to suggest | يقترح
+- die Einladung, -en | invitation | دعوة
+- übertragen, überträgt, hat übertragen | to transfer, to copy | ينقل
+- der Prüfer, - / die Prüferin, -nen | examiner | ممتحن / ممتحنة
+=== en
+titel: How to prepare for the Goethe A2 exam
+seo: Goethe A2 exam tips: pass marks, speaking, writing
+meta: Goethe A2 has two pass marks, not one. See what is new after A1, how speaking works in pairs without preparation, and sentences for each speaking part.
+alt: Two exam candidates talk about picture cards while an examiner watches
+---
+Fourteen points in the speaking test are one too few. Even if your written exam is excellent, you will not pass the Goethe-Zertifikat A2 with them. So before you open another vocabulary list, look at how the points work.
+
+## Two hurdles instead of one
+You need 60 of 100 points, but they are split (rules as of September 2025, checked in December 2026):
+
+| Part | Maximum | You need |
+| written: reading, listening, writing | 75 | 45 |
+| spoken | 25 | 15 |
+
+Within the written part, a good reading result can make up for a weaker listening result. It cannot help your speaking. If speaking is your weak side, give it time every day.
+
+## What is new after A1
+- You write **two** messages: a personal one (20–30 words) and a semi-formal one (30–40 words). One needs {du}, the other {Sie}.
+- You speak in a **pair**, not in a group. Your partner is chosen at random.
+- There is still no preparation time. You see the cards for the first time in the room.
+
+Every task with its minutes is listed on our [Goethe-Zertifikat page](page:goethe). If you are at the level below, start with the [A1 exam plan](tag:03-11).
+
+## Fifteen minutes of speaking
+**Part 1: ask and answer.** You get four cards with one word each and ask four questions. The word {Wochenende} can become {Was machst du gern am Wochenende?} Practise with any noun: say it, then ask.
+
+**Part 2: talk about yourself.** One question with a few key words, about three minutes per person. Say two sentences for each key word: {Morgens fahre ich mit dem Bus zur Arbeit. Das dauert eine halbe Stunde.} The examiner asks one or two questions at the end.
+
+**Part 3: plan something together.** You compare your calendars or ideas and find a solution:
+
+- {Wollen wir am Samstag gehen?}
+- {Da kann ich leider nicht. Geht es am Sonntag?}
+- {Gute Idee! Dann treffen wir uns um drei.}
+
+> Look at your partner, not only at the card. A short reaction such as {Das finde ich gut} also shows that you can hold a conversation.
+
+## Three minutes that belong to the answer sheet
+In reading and in listening, about three minutes of the test time are for copying your answers. Only the answer sheet counts. The two texts in the writing part go straight onto it, so tick off the points of the task before you start.
+
+Your phone must be off and out of reach, and you may not wear a watch either. Bring a valid identity document.
+
+If something goes wrong, a centre may let you repeat only the spoken or only the written exam. This is an exception and not a right, so ask your centre.
+
+quiz: Your partner says: {Wollen wir am Freitag ins Kino gehen?} You have no time on Friday. Which answer fits best?
+- [ ] {Ja, gern. Bis Freitag!}
+- [x] {Am Freitag kann ich leider nicht. Geht es am Samstag?}
+- [ ] {Ich bin gestern ins Kino gegangen.}
+! You say politely that Friday is not possible and make a new suggestion. That is exactly what part 3 is about.
+=== de
+titel: Goethe-Prüfung A2: So bereitest du dich vor
+seo: Goethe-Prüfung A2: Punkte, Sprechen und Tipps
+meta: Für Goethe A2 brauchst du 45 Punkte schriftlich und 15 mündlich. Lies, was nach A1 neu ist, und lerne Sätze für alle drei Teile beim Sprechen.
+alt: Zwei Prüflinge sprechen über Bildkarten, eine Prüferin hört zu
+---
+Du hast beim Sprechen nur 14 Punkte? Dann hast du die Prüfung leider nicht bestanden, auch wenn der schriftliche Teil sehr gut war. Deshalb ist es wichtig, die Regeln zu kennen.
+
+## Die Punkte
+Du brauchst zusammen 60 von 100 Punkten (Regeln von September 2025, geprüft im Dezember 2026).
+
+| Teil | Maximum | Du brauchst |
+| schriftlich: Lesen, Hören, Schreiben | 75 | 45 |
+| mündlich: Sprechen | 25 | 15 |
+
+Ist Sprechen für dich schwer? Dann übe es jeden Tag ein paar Minuten.
+
+## Was ist nach A1 neu?
+- Du schreibst zwei Texte: eine persönliche Nachricht (20–30 Wörter) und eine halbformelle E-Mail (30–40 Wörter). Achte auf du und Sie.
+- Du sprichst mit einem Partner oder einer Partnerin, nicht in der Gruppe.
+- Eine Vorbereitungszeit gibt es auch hier nicht.
+
+Alle Teile und Zeiten stehen auf der Seite [Goethe-Zertifikat](page:goethe). Machst du zuerst A1? Dann lies [diesen Plan](tag:03-11).
+
+## 15 Minuten Sprechen
+**Teil 1:** Du bekommst vier Karten mit Wörtern und stellst vier Fragen. Aus „Wochenende“ wird zum Beispiel: Was machst du gern am Wochenende?
+
+**Teil 2:** Du erzählst etwa drei Minuten von dir. Sag zu jedem Stichwort zwei Sätze: Morgens fahre ich mit dem Bus zur Arbeit. Das dauert eine halbe Stunde.
+
+**Teil 3:** Ihr plant etwas zusammen.
+
+- Wollen wir am Samstag gehen?
+- Da kann ich leider nicht. Geht es am Sonntag?
+- Gute Idee! Dann treffen wir uns um drei.
+
+> Schau deinen Partner oder deine Partnerin an und reagiere: „Das finde ich gut.“
+
+## Der Antwortbogen
+Beim Lesen und beim Hören brauchst du etwa drei Minuten für den Antwortbogen. Nur diese Antworten zählen. Die Texte beim Schreiben schreibst du direkt auf den Bogen.
+
+Dein Handy muss aus sein. Auch eine Uhr darfst du nicht tragen. Bring einen gültigen Ausweis mit.
+
+In Ausnahmefällen darf man nur den mündlichen oder nur den schriftlichen Teil wiederholen. Frag dein Prüfungszentrum.
+
+quiz: Dein Partner sagt: „Wollen wir am Freitag ins Kino gehen?“ Du hast am Freitag keine Zeit. Was passt am besten?
+- [ ] Ja, gern. Bis Freitag!
+- [x] Am Freitag kann ich leider nicht. Geht es am Samstag?
+- [ ] Ich bin gestern ins Kino gegangen.
+! Du sagst höflich Nein und machst einen neuen Vorschlag. Genau das übst du für Teil 3.
+=== ar
+titel: كيف تستعد لامتحان Goethe A2؟
+seo: امتحان Goethe A2: شروط النجاح ونصائح التحدث
+meta: للنجاح في Goethe A2 شرطان: 45 نقطة في الكتابي و15 في الشفهي. تعرّف على الجديد بعد A1، وخذ جملًا جاهزة لأجزاء التحدث الثلاثة.
+alt: مرشحان في امتحان يتحدثان عن بطاقات مصوّرة وتراقبهما ممتحنة
+---
+لو حصلت على 14 نقطة في التحدث فلن تنجح في امتحان Goethe للمستوى A2، حتى لو كان أداؤك في الكتابي ممتازًا. فالمجموع وحده لا يكفي هنا، ومن الأفضل أن تعرف ذلك قبل أن تضع خطتك.
+
+## شرطان للنجاح
+تحتاج إلى 60 نقطة من 100، موزعة هكذا (لائحة سبتمبر 2025، مراجَعة في ديسمبر 2026):
+
+| القسم | الحد الأقصى | المطلوب |
+| الكتابي: قراءة واستماع وكتابة | 75 | 45 |
+| الشفهي: التحدث | 25 | 15 |
+
+داخل القسم الكتابي يمكن للقراءة الجيدة أن تعوّض ضعف الاستماع، لكنها لا تعوّض ضعف التحدث. كثير من المتعلمين يدرسون القواعد أشهرًا ولا يفتحون أفواههم إلا قليلًا. فإن كنت منهم، فخصّص للكلام بصوت عالٍ دقائق كل يوم.
+
+## ما الجديد بعد A1؟
+- تكتب نصّين لا نصًا واحدًا: رسالة شخصية (20–30 كلمة) وبريدًا شبه رسمي (30–40 كلمة). الأول بصيغة {du} والثاني بصيغة {Sie}.
+- تتحدث مع شريك واحد يُختار عشوائيًا، لا ضمن مجموعة.
+- ولا يوجد وقت للتحضير هنا أيضًا، فأنت ترى البطاقات لأول مرة داخل القاعة.
+
+تفاصيل الأجزاء والدقائق في صفحة [امتحانات Goethe](page:goethe). وإن كنت ما زلت في المستوى الأول فابدأ بـ[خطة امتحان A1](tag:03-11).
+
+## ربع ساعة من الكلام
+**الجزء الأول:** أربع بطاقات عليها كلمات، ومن كل كلمة تصوغ سؤالًا. من {Wochenende} مثلًا: {Was machst du gern am Wochenende?} ماذا تحب أن تفعل في عطلة نهاية الأسبوع؟
+
+**الجزء الثاني:** تتحدث عن نفسك نحو ثلاث دقائق بمساعدة كلمات مفتاحية. قل جملتين عن كل كلمة: {Morgens fahre ich mit dem Bus zur Arbeit. Das dauert eine halbe Stunde.} ثم يسألك الممتحن سؤالًا أو سؤالين.
+
+**الجزء الثالث:** تخطط لشيء مع شريكك:
+
+- {Wollen wir am Samstag gehen?} هل نذهب يوم السبت؟
+- {Da kann ich leider nicht. Geht es am Sonntag?} لا أستطيع للأسف. هل يناسبك الأحد؟
+- {Gute Idee! Dann treffen wir uns um drei.} فكرة جيدة! نلتقي إذن في الثالثة.
+
+> انظر إلى شريكك لا إلى البطاقة فقط، وعلّق على كلامه ولو بجملة قصيرة مثل {Das finde ich gut.}
+
+## ورقة الإجابات ويوم الامتحان
+احسب نحو ثلاث دقائق من وقت القراءة ومثلها من وقت الاستماع لنقل إجاباتك إلى {der Antwortbogen}، فهي وحدها التي تُصحَّح. أما نصوص الكتابة فتكتبها على الورقة مباشرة.
+
+يجب أن يكون هاتفك مغلقًا وبعيدًا عنك، ولا يُسمح بارتداء الساعة. وأحضر وثيقة هوية سارية. وفي حالات استثنائية قد يسمح المركز بإعادة الشفهي وحده أو الكتابي وحده، لكن هذا ليس حقًا مضمونًا، فاسأل مركزك.
+
+quiz: يقول شريكك: {Wollen wir am Freitag ins Kino gehen?} وأنت مشغول يوم الجمعة. ما أنسب رد؟
+- [ ] {Ja, gern. Bis Freitag!}
+- [x] {Am Freitag kann ich leider nicht. Geht es am Samstag?}
+- [ ] {Ich bin gestern ins Kino gegangen.}
+! تعتذر بلطف ثم تقترح موعدًا آخر. وهذا هو المطلوب في الجزء الثالث.

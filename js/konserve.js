@@ -21,6 +21,8 @@ export function lade() {
     }));
 }
 export const anzahl = async () => (await lade()).menge.size;
+// Gibt es diese Aufnahme laut Verzeichnis? (ohne sie zu laden)
+export const gibtEs = async (text, sid, marke) => (await lade()).menge.has(await schluessel(text, sid, marke));
 // Adresse (Blob-URL) der Aufnahme oder null, wenn es keine gibt
 export async function hole(text, sid, marke) {
   const v = await lade(); if (!v.menge.size) return null;

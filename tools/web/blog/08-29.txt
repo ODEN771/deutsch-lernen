@@ -1,0 +1,148 @@
+tag: 08-29
+stufe: A2
+slug_de: wandern-in-deutschland
+links: vocabulary, a2, speaking
+siehe: 04-22, 07-08, 07-10
+vokabeln:
+- wandern, wandert, ist gewandert | to hike | يتنزه سيرًا في الطبيعة
+- der Wanderweg, -e | hiking trail | درب للمشي
+- der Rundweg, -e | circular route | مسار دائري
+- der Rucksack, ¨-e | backpack | حقيبة ظهر
+- der Gipfel, - | summit | قمة
+- die Hütte, -n | mountain hut | كوخ جبلي
+- steil | steep | شديد الانحدار
+- umkehren, kehrt um, ist umgekehrt | to turn back | يعود أدراجه
+=== en
+titel: Wandern: why so many people in Germany hike
+seo: Hiking in Germany: trails, signs and safety basics
+meta: What Wandern means, who paints the signs on the trees, which German words you meet on the trail, and a few simple rules for a safe day out.
+alt: A hiker with a backpack and pole stands on a rocky path above wooded hills, a lake and a town
+---
+{Wandern} does not mean to wander. It means a walk with a plan: a route, proper shoes and something to eat in your bag. A stroll through the park after lunch is {spazieren gehen}.
+
+## A network kept up by volunteers
+There is no exact count of the trails. The German Hiking Association, {der Deutsche Wanderverband}, estimates 300,000 to 400,000 kilometres in Germany. About 20,000 volunteers from its clubs look after more than 200,000 kilometres (association figures, read in 2026). They paint the small signs on trees and clear fallen branches.
+
+Some routes are famous. The {Westweg} runs for about 285 kilometres through the Black Forest, from Pforzheim to Basel. It was laid out in 1900, and you follow a red diamond on a white background.
+
+## Why people like it
+Ask three hikers and you will hear three reasons: quiet, exercise, or time with friends. It also costs little, and there is a route for most levels. And of course many people in Germany never hike at all.
+
+For learners it has an advantage. Walking side by side makes talking easier than sitting face to face. On quiet paths, strangers often greet each other with a short {Hallo}, or {Grüß Gott} in the south.
+
+## Words on the signs
+
+| Sign | Meaning |
+| {Rundweg, 7 km} | you finish where you started |
+| {Aussichtspunkt} | a place with a good view |
+| {Nur für Geübte} | for experienced hikers only |
+| {Weg gesperrt} | the path is closed |
+
+A break at an inn along the way has its own verb: {einkehren}. {Wollen wir irgendwo einkehren?}
+
+## Safety basics
+The hills look gentle, but a few habits matter, above all in the Alps:
+
+1. Check the weather on the same day. In summer, thunderstorms often come in the afternoon, so start early.
+2. Choose the route for the slowest person in the group.
+3. Take water, food, a warm layer and a charged phone. Do not rely on one app alone.
+4. Tell somebody where you are going.
+5. Turn back in time. {Wir kehren lieber um} is a good sentence.
+
+> In an emergency call 112 and say where you are. What else to say is explained in [emergency calls in German](tag:07-10).
+
+This is general advice. For mountain tours, ask an alpine club or the local tourist office.
+
+{Wandern} takes {sein} in the Perfekt: {Wir sind zwölf Kilometer gewandert.} For what you see around you, there are [words for lakes and mountains](tag:07-08). The rules for walking in woods are in [our forest article](tag:04-22).
+
+quiz: A sign says {Rundweg, 7 km}. Where does the walk end?
+- [x] at the place where you started
+- [ ] at a mountain hut
+- [ ] in the next village
+! {Rund} means round. A {Rundweg} brings you back to the start, which is handy if you came by car.
+=== de
+titel: Wandern in Deutschland: Wege, Schilder, Sicherheit
+seo: Wandern in Deutschland: Wörter, Schilder und Tipps
+meta: Was ist der Unterschied zwischen Wandern und Spazierengehen? Lerne Wörter für unterwegs, verstehe die Schilder und lies einfache Tipps.
+alt: Eine Person mit Rucksack und Stock steht auf einem felsigen Weg über Hügeln, einem See und einer Stadt
+---
+Nach dem Essen gehst du eine halbe Stunde durch den Park. Das heißt „spazieren gehen“. Beim Wandern läufst du länger, meistens in der Natur und mit einem Plan. Du brauchst gute Schuhe und einen Rucksack.
+
+## Wer macht die Zeichen an die Bäume?
+Der Deutsche Wanderverband schätzt: In Deutschland gibt es 300.000 bis 400.000 Kilometer Wanderwege. Um mehr als 200.000 Kilometer kümmern sich etwa 20.000 freiwillige Helfer aus den Vereinen (Zahlen des Verbands, gelesen 2026). Sie malen zum Beispiel die Zeichen an die Bäume.
+
+Ein bekannter Weg ist der Westweg im Schwarzwald. Er ist ungefähr 285 Kilometer lang und führt von Pforzheim nach Basel. Sein Zeichen ist eine rote Raute auf weißem Grund.
+
+## Warum wandern?
+Manche suchen Ruhe. Andere möchten sich bewegen oder Freunde treffen. Natürlich wandern nicht alle Menschen in Deutschland. Auf ruhigen Wegen grüßen sich oft auch Fremde: „Hallo!“ oder im Süden „Grüß Gott!“
+
+## Was steht auf dem Schild?
+
+| Schild | Bedeutung |
+| Rundweg, 7 km | Du kommst wieder zum Start zurück. |
+| Aussichtspunkt | Von hier kannst du weit sehen. |
+| Nur für Geübte | Der Weg ist schwierig. Du brauchst Erfahrung. |
+| Weg gesperrt | Du darfst hier nicht weitergehen. |
+
+## Sicher unterwegs
+1. Lies am gleichen Tag den Wetterbericht. Starte im Sommer früh, denn Gewitter kommen oft am Nachmittag.
+2. Plane den Weg für die langsamste Person.
+3. Nimm Wasser, Essen, eine warme Jacke und ein geladenes Handy mit.
+4. Sag jemandem, wohin du gehst.
+5. Bist du unsicher? Dann kehr um.
+
+> Im Notfall rufst du die 112 an. Was du dann sagst, steht im Text über den [Notruf](tag:07-10).
+
+Im Perfekt steht „wandern“ mit „sein“: Wir sind zwölf Kilometer gewandert. Mehr Wörter findest du bei [Strand, See und Bergen](tag:07-08).
+
+quiz: Auf einem Schild steht „Rundweg, 7 km“. Wo endet der Weg?
+- [x] am Start
+- [ ] an einer Berghütte
+- [ ] im nächsten Dorf
+! „Rund“ ist wie ein Kreis. Ein Rundweg führt dich zurück zum Start.
+=== ar
+titel: Wandern: المشي في الطبيعة على الطريقة الألمانية
+seo: المشي في الطبيعة في ألمانيا: دروب وكلمات وسلامة
+meta: ما الفرق بين wandern وspazieren gehen؟ ومن يرسم العلامات على الأشجار؟ كلمات اللافتات على الدروب الألمانية وقواعد بسيطة ليوم آمن.
+alt: متنزه بحقيبة ظهر وعصا يقف على درب صخري يطل على تلال وبحيرة ومدينة
+---
+للمشي في الألمانية درجات. نزهة قصيرة في الحديقة بعد الغداء اسمها {spazieren gehen}. أما {wandern} فمشي أطول في الطبيعة، له مسار محدد وحذاء مناسب وطعام في حقيبة الظهر.
+
+## متطوعون يعتنون بالدروب
+يقدّر الاتحاد الألماني للمشي ({Deutscher Wanderverband}) طول الدروب في ألمانيا بما بين 300 ألف و400 ألف كيلومتر. ويعتني نحو 20 ألف متطوع من جمعياته بأكثر من 200 ألف كيلومتر منها (أرقام الاتحاد كما وردت عام 2026). فهم من يرسم العلامات الصغيرة التي تراها على الأشجار.
+
+ومن الدروب المشهورة {der Westweg} في الغابة السوداء، وطوله نحو 285 كيلومترًا من {Pforzheim} إلى بازل. أُنشئ عام 1900، وعلامته معيّن أحمر على خلفية بيضاء.
+
+## لماذا يحبه كثيرون؟
+منهم من يبحث عن الهدوء، ومنهم من يريد الحركة أو صحبة الأصدقاء. وهو لا يكلف كثيرًا. وبالطبع هناك من لا يمارسه أبدًا.
+
+ولك فيه فائدة لغوية: الحديث جنبًا إلى جنب أسهل من الجلوس وجهًا لوجه. وعلى الدروب الهادئة كثيرًا ما يتبادل الغرباء التحية: {Hallo}، أو {Grüß Gott} في الجنوب.
+
+## ماذا تقول اللافتات؟
+
+| اللافتة | المعنى |
+| {Rundweg, 7 km} | مسار دائري يعيدك إلى نقطة البداية |
+| {Aussichtspunkt} | نقطة مطلة |
+| {Nur für Geübte} | لأصحاب الخبرة فقط |
+| {Weg gesperrt} | الدرب مغلق |
+
+وللاستراحة في مطعم على الطريق فعل خاص: {einkehren}. مثال: {Wollen wir irgendwo einkehren?}
+
+## قواعد السلامة
+1. راجع حالة الطقس في اليوم نفسه. وفي الصيف انطلق مبكرًا، فالعواصف الرعدية تأتي غالبًا بعد الظهر.
+2. اختر المسار بحسب أبطأ شخص في المجموعة.
+3. خذ ماءً وطعامًا وسترة دافئة وهاتفًا مشحونًا، ولا تعتمد على تطبيق واحد.
+4. أخبر أحدًا بوجهتك.
+5. عُد في الوقت المناسب. قل لرفاقك: {Wir kehren lieber um.} الأفضل أن نعود.
+
+> في حالة الطوارئ اتصل بالرقم 112 واذكر مكانك. وستجد الجمل اللازمة في مقال [مكالمات الطوارئ](tag:07-10).
+
+هذه نصائح عامة. وقبل الرحلات الجبلية اسأل نادي جبال أو مكتب السياحة المحلي.
+
+لاحظ أن {wandern} يأخذ {sein} في الماضي: {Wir sind zwölf Kilometer gewandert.} مشينا اثني عشر كيلومترًا. ولوصف ما تراه حولك اقرأ [كلمات البحيرة والجبال](tag:07-08).
+
+quiz: لافتة تقول {Rundweg, 7 km}. أين ينتهي المسار؟
+- [x] عند نقطة البداية
+- [ ] عند كوخ جبلي
+- [ ] في القرية التالية
+! {rund} تعني مستدير، و{der Rundweg} يعيدك إلى حيث بدأت.

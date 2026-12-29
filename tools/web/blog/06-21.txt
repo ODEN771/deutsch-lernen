@@ -1,0 +1,141 @@
+tag: 06-21
+stufe: B1
+slug_de: schwer-uebersetzbare-deutsche-woerter
+links: vocabulary, b1, speaking
+siehe: 01-18, 02-26, 03-02
+vokabeln:
+- das Fernweh (kein Plural) | longing for faraway places | الحنين إلى السفر
+- das Heimweh (kein Plural) | homesickness | الحنين إلى الوطن
+- die Gemütlichkeit (kein Plural) | cosy, relaxed atmosphere | جو دافئ ومريح
+- die Vorfreude (kein Plural) | joy before something nice happens | فرحة الانتظار
+- die Schadenfreude (kein Plural) | pleasure at someone's bad luck | الشماتة
+- der Ohrwurm, ¨-er | catchy tune, earworm | لحن يعلق في الذهن
+- verschlimmbessern, verschlimmbessert, hat verschlimmbessert | to make worse by trying to improve | يفسد الشيء وهو يحاول إصلاحه
+- übersetzen, übersetzt, hat übersetzt | to translate | يترجم
+=== en
+titel: Fernweh, Gemütlichkeit: words that are hard to translate
+seo: German words hard to translate: Fernweh and more
+meta: Fernweh, Vorfreude, Gemütlichkeit: what these German words mean, how to say the same thing in English and how to use each one in a sentence.
+alt: Landscape pictures are pinned to a board above a shelf with a cup and glasses
+---
+Someone has pinned pictures of mountains, a forest and the sea above a shelf, next to a cup and a bunch of keys. A German speaker might look at that wall and say: {Da hat jemand Fernweh.} The closest English noun is "wanderlust", and that is a German word too.
+
+## Hard to translate, not impossible
+Lists on the internet like to call such words untranslatable. What they usually mean is that there is no single matching word. A short phrase does the job:
+
+| German | In other words |
+| {das Fernweh} | the wish to be somewhere far away |
+| {die Vorfreude} | being happy about something that is still to come |
+| {die Gemütlichkeit} | a warm, relaxed mood with no hurry |
+| {verschlimmbessern} | to make something worse while trying to improve it |
+
+A word like this does not prove that only Germans know the feeling. It only shows that German has a short name for it.
+
+## Look inside the word
+Many of these nouns are built from smaller ones. {Fern} means far and {das Weh} is an old word for pain, so {Fernweh} is the mirror image of {Heimweh}, homesickness. {Vor} means before and {die Freude} is joy. If you enjoy taking words apart, read [how German builds long words](tag:02-26).
+
+{Verschlimmbessern} mixes {verschlimmern} (make worse) and {verbessern} (improve). It is a joke that became a normal verb: {Ich wollte den Text korrigieren, aber ich habe ihn verschlimmbessert.}
+
+## Some have already travelled
+English borrowed {Schadenfreude}, the pleasure you feel when something goes wrong for somebody else. {Der Ohrwurm}, a tune that will not leave your head, became "earworm". So the gap in a language is sometimes filled by simply taking the word.
+
+## Use them in a sentence
+A list of pretty words is soon forgotten. Learn each one with its usual partners:
+
+- {Ich habe Fernweh.} The verb is {haben}, as with {Heimweh}.
+- {Die Vorfreude auf den Urlaub ist groß.} After {Vorfreude} comes {auf} with the accusative.
+- {Das Café ist richtig gemütlich.} In daily life the adjective is much more common than the noun.
+- {Ich habe seit gestern einen Ohrwurm.}
+
+{Gemütlich} can describe a sofa, a flat, an evening or a slow walk. For people who move slowly it can be friendly or a little ironic, so listen first.
+
+> Do not look for one perfect translation. Write a small situation on your card: rain outside, tea, a blanket, {gemütlich}.
+
+Another word of this kind has its own article: [Feierabend](tag:01-18). More emotions are waiting in [words for feelings](tag:03-02).
+
+quiz: {In drei Tagen fliegt Elif in den Urlaub. Sie freut sich schon jetzt sehr.} What does she feel?
+- [ ] {Heimweh}
+- [x] {Vorfreude}
+- [ ] {Schadenfreude}
+! The nice thing has not happened yet, and she is already happy: {Vorfreude}. {Heimweh} is missing home, and {Schadenfreude} needs someone else's bad luck.
+=== de
+titel: Fernweh und Vorfreude: Wörter, die schwer zu übersetzen sind
+seo: Schwer übersetzbare deutsche Wörter mit Beispielen
+meta: Was bedeuten Fernweh, Vorfreude, Gemütlichkeit und verschlimmbessern? Einfache Erklärungen und Beispielsätze für deinen Alltag auf Deutsch.
+alt: Landschaftsbilder hängen an einer Pinnwand über einem Regal mit Tasse und Brille
+---
+An der Wand hängen Bilder von Bergen, vom Wald und vom Meer. Wer hier wohnt, möchte vielleicht gern weit weg sein. Dafür gibt es ein deutsches Wort: das Fernweh.
+
+## Schwer, aber nicht unmöglich
+Im Internet liest man oft, dass solche Wörter „unübersetzbar“ sind. Das stimmt nicht ganz. In vielen Sprachen fehlt nur ein einzelnes passendes Wort. Mit ein paar Wörtern mehr kann man die Bedeutung gut erklären:
+
+| Wort | Bedeutung |
+| das Fernweh | Man möchte weit weg sein und reisen. |
+| die Vorfreude | Man freut sich auf etwas, das noch kommt. |
+| die Gemütlichkeit | Die Stimmung ist warm und ruhig, niemand hat Eile. |
+| verschlimmbessern | Man will etwas verbessern, macht es aber schlechter. |
+
+Das Gefühl kennen Menschen überall. Die deutsche Sprache hat dafür nur einen kurzen Namen.
+
+## Schau in das Wort hinein
+„Fern“ bedeutet weit weg, und „Weh“ ist ein altes Wort für Schmerz. Das Gegenteil von Fernweh ist Heimweh: Man ist weg und möchte nach Hause. „Verschlimmbessern“ ist eine lustige Mischung aus „verschlimmern“ und „verbessern“. Mehr darüber liest du im Text über [lange Wörter](tag:02-26).
+
+Manche Wörter sind schon gereist. Das Englische hat zum Beispiel das Wort „Schadenfreude“ übernommen. So nennt man die Freude, wenn ein anderer Pech hat.
+
+## So benutzt du die Wörter
+- Ich habe Fernweh.
+- Die Vorfreude auf den Urlaub ist groß.
+- Das Café ist richtig gemütlich.
+- Ich habe seit gestern einen Ohrwurm. (Ein Lied geht mir nicht aus dem Kopf.)
+
+Das Adjektiv „gemütlich“ hört man im Alltag viel öfter als das Nomen. Ein Sofa, eine Wohnung oder ein Abend kann gemütlich sein.
+
+> Schreib keine Übersetzung auf deine Karte, sondern eine kleine Situation: Regen, Tee, eine Decke. Das ist gemütlich.
+
+Auch [Feierabend](tag:01-18) ist so ein Wort. Dazu gibt es einen eigenen Text.
+
+quiz: In drei Tagen fliegt Elif in den Urlaub. Sie freut sich schon jetzt sehr. Was fühlt sie?
+- [ ] Heimweh
+- [x] Vorfreude
+- [ ] Schadenfreude
+! Der Urlaub kommt erst noch, aber Elif freut sich schon: Das ist Vorfreude. Heimweh hat man, wenn man sein Zuhause vermisst.
+=== ar
+titel: Fernweh وGemütlichkeit: كلمات ألمانية تصعب ترجمتها
+seo: كلمات ألمانية تصعب ترجمتها: معانيها وأمثلة عليها
+meta: ماذا تعني Fernweh وVorfreude وGemütlichkeit؟ شرح بسيط مع أمثلة، ومفاجأة: كلمة ألمانية شهيرة لها في العربية مقابل دقيق من كلمة واحدة.
+alt: صور لمناظر طبيعية معلّقة على لوحة فوق رف عليه كوب ونظارة
+---
+كيف تترجم «طرب» إلى لغة أخرى بكلمة واحدة؟ الأمر صعب، لكنك تستطيع أن تشرحها في جملة. وهذا بالضبط حال كلمات ألمانية مثل {Fernweh} و{Gemütlichkeit}.
+
+## صعبة وليست مستحيلة
+تصف مواقع كثيرة هذه الكلمات بأنها «غير قابلة للترجمة». والأدق أنه لا يقابلها دائمًا لفظ واحد، أما المعنى فتنقله عبارة قصيرة:
+
+| الكلمة | معناها |
+| {das Fernweh} | الشوق إلى السفر والأماكن البعيدة |
+| {die Vorfreude} | الفرح بشيء جميل لم يأتِ بعد |
+| {die Gemütlichkeit} | جو دافئ هادئ لا عجلة فيه |
+| {verschlimmbessern} | أن تحاول إصلاح الشيء فتزيده سوءًا |
+
+ولا تعني هذه الكلمات أن الألمان وحدهم يعرفون هذا الشعور. كل ما في الأمر أن لغتهم أعطته اسمًا قصيرًا. ولعل مثلنا «جاء يكحّلها فعماها» أجمل شرح لفعل {verschlimmbessern}.
+
+## كلمة لا تحتاج العربية إلى شرحها
+{die Schadenfreude} كلمة استعارتها الإنجليزية كما هي، لأنها لم تجد لها لفظًا مألوفًا. أما في العربية فالمقابل جاهز: الشماتة. فما يصعب نقله إلى لغة قد يسهل نقله إلى أخرى.
+
+## انظر داخل الكلمة
+{fern} تعني بعيد، و{das Weh} كلمة قديمة بمعنى الألم. إذن {Fernweh} ألم سببه البعيد الذي لم تصل إليه، وعكسها {Heimweh}، أي الحنين إلى الوطن. و{Vorfreude} مركبة من {vor} (قبل) و{Freude} (فرح). وتجد المزيد في مقال [الكلمات الألمانية الطويلة](tag:02-26).
+
+## استعملها في جملة
+- {Ich habe Fernweh.} أشتاق إلى السفر. لاحظ أن الفعل هو {haben}.
+- {Die Vorfreude auf den Urlaub ist groß.} الفرح بالإجازة القادمة كبير. بعد {Vorfreude} يأتي {auf} مع {Akkusativ}.
+- {Das Café ist richtig gemütlich.} المقهى مريح ودافئ الأجواء. والصفة أكثر شيوعًا في الكلام من الاسم.
+- {Ich habe seit gestern einen Ohrwurm.} حرفيًا «دودة أذن»، أي لحن لا يفارق ذهني منذ أمس.
+
+> لا تكتب على بطاقتك ترجمة واحدة، بل موقفًا صغيرًا: مطر في الخارج، وكوب شاي، وبطانية. هذا هو {gemütlich}.
+
+ومن هذه العائلة أيضًا كلمة [Feierabend](tag:01-18)، ولها مقال مستقل. وإن أردت التعبير عن مشاعرك بدقة أكبر فاقرأ [كلمات المشاعر](tag:03-02).
+
+quiz: {In drei Tagen fliegt Elif in den Urlaub. Sie freut sich schon jetzt sehr.} بماذا تشعر؟
+- [ ] {Heimweh}
+- [x] {Vorfreude}
+- [ ] {Schadenfreude}
+! الإجازة لم تبدأ بعد، لكنها سعيدة منذ الآن، وهذه هي {Vorfreude}. أما {Heimweh} فهو الحنين إلى الوطن، و{Schadenfreude} هي الشماتة.

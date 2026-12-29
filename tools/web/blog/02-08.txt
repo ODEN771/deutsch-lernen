@@ -1,0 +1,167 @@
+tag: 02-08
+stufe: A2
+slug_de: koerperteile-und-schmerzen-auf-deutsch
+links: vocabulary, a2, beginners
+siehe: 01-13, 02-24, 01-23
+vokabeln:
+- der Kopf, ¨-e | head | رأس
+- der Rücken, - | back | ظهر
+- der Bauch, ¨-e | belly, stomach | بطن
+- das Knie, - | knee | ركبة
+- der Schmerz, -en | pain | ألم
+- wehtun, tut weh, hat wehgetan (+ Dativ) | to hurt | يؤلم
+- geschwollen | swollen | متورّم
+=== en
+titel: German words for the body and pain
+seo: Body parts in German: words, plurals and pain
+meta: Learn the parts of the body in German with article and plural, say exactly where and how it hurts, and use mir and dir with body parts correctly.
+alt: A doctor listens to a patient in a surgery
+---
+{Wo genau tut es weh?} A doctor wants a place, a type of pain and a time. Pointing helps with the first, but on the phone you need the words.
+
+## From head to foot
+
+| Part | Singular | Plural |
+| eye | {das Auge} | {die Augen} |
+| ear | {das Ohr} | {die Ohren} |
+| tooth | {der Zahn} | {die Zähne} |
+| shoulder | {die Schulter} | {die Schultern} |
+| arm | {der Arm} | {die Arme} |
+| hand | {die Hand} | {die Hände} |
+| finger | {der Finger} | {die Finger} |
+| leg | {das Bein} | {die Beine} |
+| foot | {der Fuß} | {die Füße} |
+
+You need these mostly in the singular: {der Kopf} (head), {die Nase} (nose), {der Mund} (mouth), {der Hals} (neck or throat), {der Bauch} (belly) and {der Rücken} (back).
+
+{Der Hals} covers two English words. {Halsschmerzen} means a sore throat. For a stiff neck, the right word is {der Nacken}, the back of the neck.
+
+## Two ways to say it hurts
+**With {-schmerzen}.** Add it to one of the common places: {Kopfschmerzen, Bauchschmerzen, Rückenschmerzen, Zahnschmerzen}. {Ich habe Kopfschmerzen.} The word is plural and needs no article.
+
+**With {wehtun}.** This works for every part of the body: {Mein Knie tut weh.} If there are two, the verb changes: {Meine Füße tun weh.} You can add the person in the dative: {Mir tun die Füße weh.}
+
+## What kind of pain?
+- {stechend} stabbing
+- {dumpf} dull
+- {brennend} burning
+- {stark} strong, {leicht} slight
+
+{Ich habe seit gestern einen stechenden Schmerz im Knie.} Other useful words are {geschwollen} (swollen) and {gebrochen} (broken): {Der Finger ist geschwollen.}
+
+> With body parts German often uses the dative and a normal article where English says "my": {Ich wasche mir die Hände.} Literally: I wash to me the hands.
+
+## The body in sayings
+Two expressions you will hear soon:
+
+- {Ich drücke dir die Daumen!} I press my thumbs for you. English speakers cross their fingers.
+- {Ich habe die Nase voll.} My nose is full, which means "I've had enough", and has nothing to do with a cold.
+
+Say the words aloud while you touch the right part, from top to bottom and back up. For the call itself, use our [sample dialogue for a doctor's appointment](tag:01-13). If {mir} and {mich} still get mixed up, read about [Akkusativ and Dativ](tag:01-23).
+
+quiz: Complete the sentence: {Ich putze ___ die Zähne.}
+- [x] {mir}
+- [ ] {mich}
+- [ ] {meine}
+! The teeth are the direct object, so the person stands in the dative: {Ich putze mir die Zähne.}
+=== de
+titel: Körperteile und Schmerzen: Wörter für den Arztbesuch
+seo: Körperteile auf Deutsch: Wörter mit Artikel, Plural
+meta: Kopf, Rücken, Knie: Lerne die Körperteile mit Artikel und Plural. Sag genau, wo es wehtut und welche Schmerzen du hast. Mit vielen Beispielen.
+alt: Ein Arzt hört in seiner Praxis einer Patientin zu
+---
+„Wo genau tut es weh?“ Diese Frage hörst du oft beim Arzt. Mit den Wörtern auf dieser Seite kannst du gut antworten.
+
+## Vom Kopf bis zum Fuß
+
+| Singular | Plural |
+| das Auge | die Augen |
+| das Ohr | die Ohren |
+| der Zahn | die Zähne |
+| die Schulter | die Schultern |
+| der Arm | die Arme |
+| die Hand | die Hände |
+| der Finger | die Finger |
+| das Bein | die Beine |
+| das Knie | die Knie |
+| der Fuß | die Füße |
+
+Wichtig sind auch: der Kopf, die Nase, der Mund, der Hals, der Bauch und der Rücken.
+
+## Was tut weh?
+Du kannst das auf zwei Arten sagen:
+
+- **Mit -schmerzen:** Ich habe Kopfschmerzen. Ich habe Bauchschmerzen. Ich habe Rückenschmerzen.
+- **Mit wehtun:** Mein Knie tut weh. Meine Füße tun weh.
+
+Auch mit Dativ ist es richtig: Mir tut das Knie weh. Mir tun die Füße weh.
+
+## Welche Schmerzen hast du?
+Schmerzen können stark oder leicht sein. Sie können auch stechend, dumpf oder brennend sein: Ich habe seit gestern einen stechenden Schmerz im Knie.
+
+Vielleicht ist etwas geschwollen oder gebrochen: Der Finger ist geschwollen.
+
+> Bei Körperteilen benutzt man oft den Dativ und den normalen Artikel: Ich wasche mir die Hände. Er putzt sich die Zähne.
+
+## Der Körper in Redewendungen
+- Ich drücke dir die Daumen! Das heißt: Ich wünsche dir Glück.
+- Ich habe die Nase voll. Das heißt: Ich habe genug davon. Ich will das nicht mehr.
+
+Willst du beim Arzt anrufen? Hier findest du einen Dialog für den [Arzttermin](tag:01-13). Den Unterschied zwischen mir und mich erklärt der Artikel über [Akkusativ und Dativ](tag:01-23).
+
+quiz: Ergänze: Ich putze ___ die Zähne.
+- [x] mir
+- [ ] mich
+- [ ] meine
+! „Die Zähne“ ist der Akkusativ. Die Person steht deshalb im Dativ: Ich putze mir die Zähne.
+=== ar
+titel: أعضاء الجسم بالألمانية وكيف تصف الألم
+seo: أعضاء الجسم بالألمانية مع الجمع ووصف الألم
+meta: تعلّم أعضاء الجسم بالألمانية مع الأداة والجمع، وقل بدقة أين تشعر بالألم وما نوعه، وافهم لماذا يقول الألمان Mir tut der Kopf weh.
+alt: طبيب يستمع إلى مريضة في العيادة
+---
+يسألك الطبيب: {Wo genau tut es weh?} أين الألم بالضبط؟ يمكنك أن تشير بيدك، لكن على الهاتف لا ينفعك إلا الكلمات.
+
+## من الرأس إلى القدم
+
+| المعنى | المفرد | الجمع |
+| عين | {das Auge} | {die Augen} |
+| أذن | {das Ohr} | {die Ohren} |
+| سن | {der Zahn} | {die Zähne} |
+| كتف | {die Schulter} | {die Schultern} |
+| ذراع | {der Arm} | {die Arme} |
+| يد | {die Hand} | {die Hände} |
+| إصبع | {der Finger} | {die Finger} |
+| ساق | {das Bein} | {die Beine} |
+| قدم | {der Fuß} | {die Füße} |
+
+وأضف إليها {der Kopf} الرأس، و{die Nase} الأنف، و{der Mund} الفم، و{der Hals} الرقبة أو الحلق، و{der Bauch} البطن، و{der Rücken} الظهر.
+
+في العربية قاعدة معروفة: الأعضاء المزدوجة مؤنثة في الغالب، كاليد والعين والقدم. لا تنقلها إلى الألمانية، فهناك {der Fuß} مذكر و{das Auge} محايد و{die Hand} مؤنث. وليس في الألمانية مثنى، فالعينان ببساطة {die Augen}.
+
+## طريقتان للتعبير عن الألم
+**الأولى:** أضف {-schmerzen} إلى اسم العضو: {Ich habe Kopfschmerzen.} ومثلها {Bauchschmerzen} و{Rückenschmerzen} و{Zahnschmerzen}. الكلمة جمع ولا تحتاج إلى أداة.
+
+**الثانية:** الفعل {wehtun}: {Mir tut der Kopf weh.} تركيبها قريب من قولنا «رأسي يؤلمني»: العضو هو الفاعل، والشخص ضمير. لكن الضمير في الألمانية يأتي في {Dativ}: {mir}. وإذا كان الفاعل جمعًا تغير الفعل: {Mir tun die Füße weh.}
+
+## ما نوع الألم؟
+- {stechend} ألم كالطعن
+- {dumpf} ألم مكتوم غير حاد
+- {brennend} ألم حارق
+- {stark} شديد، و{leicht} خفيف
+
+مثال: {Ich habe seit gestern einen stechenden Schmerz im Knie.} أشعر منذ أمس بألم حاد في الركبة. وقد تحتاج أيضًا إلى {geschwollen} متورّم، و{gebrochen} مكسور.
+
+> نقول بالعربية «أغسل يديّ» بياء المتكلم. والألمانية تقول {Ich wasche mir die Hände}: ضمير في {Dativ} ثم أداة التعريف، من دون {meine}.
+
+## الجسم في التعابير
+- {Ich drücke dir die Daumen!} أضغط إبهاميّ من أجلك، أي أتمنى لك التوفيق.
+- {Ich habe die Nase voll.} أنفي ممتلئ، أي ضقت ذرعًا بالأمر، ولا علاقة لذلك بالزكام.
+
+المس كل عضو وقل اسمه بصوت عالٍ من الأعلى إلى الأسفل. وعندما تتصل بالعيادة، استعن بـ[حوار حجز موعد عند الطبيب](tag:01-13). ولتفهم الفرق بين {mir} و{mich}، اقرأ عن [Akkusativ و Dativ](tag:01-23).
+
+quiz: أكمل الجملة: {Ich putze ___ die Zähne.}
+- [x] {mir}
+- [ ] {mich}
+- [ ] {meine}
+! {die Zähne} هي المفعول المباشر في {Akkusativ}، فيأتي الشخص في {Dativ}: {mir}.

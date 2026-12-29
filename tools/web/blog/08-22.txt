@@ -1,0 +1,149 @@
+tag: 08-22
+stufe: B1
+slug_de: lassen-bedeutung-und-verwendung
+links: grammar, b1, exercises
+siehe: 04-13, 08-04, 09-22
+vokabeln:
+- lassen, lässt, hat gelassen | to let, to leave, to have something done | يدع، يترك، يجعل غيره يفعل
+- reparieren, repariert, hat repariert | to repair | يصلح
+- liefern, liefert, hat geliefert | to deliver | يوصل (بضاعة)
+- die Treppe, -n | stairs | درج
+- öffnen, öffnet, hat geöffnet | to open | يفتح
+- erlauben, erlaubt, hat erlaubt | to allow | يسمح
+- selbst | oneself, without help | بنفسه
+=== en
+titel: The many uses of lassen
+seo: German lassen explained: let, leave, have it done
+meta: Let, leave or have it done: four meanings of the German verb lassen with clear examples, the du form, and why the Perfekt has two versions.
+alt: Two people carry a red sofa up a staircase
+---
+{Tragen wir das Sofa selbst, oder lassen wir es liefern?} One small verb decides who has to sweat on the stairs. With {lassen}, somebody else does the work. That is only one of its four jobs, though.
+
+## The forms first
+{Ich lasse, du lässt, er lässt, wir lassen, ihr lasst, sie lassen.} The vowel changes in the {du} and {er} forms. A second verb often follows, and it goes to the end in the infinitive, without {zu}: {Ich lasse das Sofa liefern.}
+
+## Four meanings
+
+| Meaning | Example |
+| have something done | {Wir lassen das Sofa liefern.} |
+| allow | {Sie lässt ihren Sohn allein mit dem Bus fahren.} |
+| leave something somewhere | {Ich lasse den Schlüssel hier.} |
+| can be done | {Das Fenster lässt sich nicht öffnen.} |
+
+**Have it done.** {Ich repariere mein Fahrrad} means your own hands get dirty. {Ich lasse mein Fahrrad reparieren} means you pay a workshop. The classic example is a visit to [the hairdresser](tag:04-13). You will need the same pattern whenever you [ask a tradesperson for help](tag:08-04).
+
+**Allow.** The person who gets permission is in the accusative: {Lass mich mal sehen!} The negative is a way to say you do not allow it: {Meine Eltern lassen mich nicht fahren.}
+
+**Leave.** Here {lassen} stands alone, with no second verb. {Lass das!} means "Stop that!" and sounds quite sharp.
+
+**Can be done.** {Sich lassen} plus infinitive is a neat replacement for the passive with {können}. {Das Sofa lässt sich leicht tragen} says the same as {Das Sofa kann leicht getragen werden}, and it is much easier to say.
+
+> Is a sentence like {Sie lässt ihn kochen} permission or an order? The grammar does not tell you. Only the situation does.
+
+## Two versions in the Perfekt
+If {lassen} is alone, it has a normal participle:
+
+- {Ich habe den Schlüssel zu Hause gelassen.}
+
+If there is a second verb, both stand at the end in the infinitive, and {lassen} comes last:
+
+- {Ich habe das Sofa liefern lassen.}
+- {Wir haben die Heizung reparieren lassen.}
+
+So {Ich habe das Sofa liefern gelassen} is wrong. If this feels heavy, use the simple past, which is common with {lassen}: {Wir ließen das Sofa liefern.}
+
+There is one more everyday use, {Lass uns gehen!}, for suggestions. It has [an article of its own](tag:09-22).
+
+quiz: What does {Die Tür lässt sich nicht schließen} mean?
+- [ ] Nobody is allowed to close the door.
+- [x] It is not possible to close the door.
+- [ ] Somebody has forgotten to close the door.
+! {Sich lassen} plus infinitive describes what can or cannot be done with a thing. For "not allowed" you would say {Man darf die Tür nicht schließen}.
+=== de
+titel: Vier Bedeutungen von „lassen“
+seo: Das Verb „lassen“: Bedeutung, Formen und Perfekt
+meta: Ich lasse mein Rad reparieren, ich lasse den Schlüssel hier: vier Bedeutungen von „lassen“ mit Beispielen und den beiden Formen im Perfekt.
+alt: Zwei Personen tragen ein rotes Sofa eine Treppe hinauf
+---
+Tragen wir das Sofa selbst, oder lassen wir es liefern? Mit „lassen“ macht jemand anderes die Arbeit. Das Verb kann aber noch mehr.
+
+## Die Formen
+Ich lasse, du lässt, er lässt, wir lassen, ihr lasst, sie lassen. Oft steht am Ende ein zweites Verb im Infinitiv, und zwar ohne „zu“: Ich lasse das Sofa liefern.
+
+## Vier Bedeutungen
+
+| Bedeutung | Beispiel |
+| Jemand anderes macht es für mich. | Wir lassen das Sofa liefern. |
+| erlauben | Sie lässt ihren Sohn allein mit dem Bus fahren. |
+| nicht mitnehmen, nicht verändern | Ich lasse den Schlüssel hier. |
+| Es ist möglich. | Das Fenster lässt sich nicht öffnen. |
+
+Vergleiche: „Ich repariere mein Fahrrad“ heißt: Ich mache es selbst. „Ich lasse mein Fahrrad reparieren“ heißt: Eine Werkstatt macht es. Genauso ist es [beim Friseur](tag:04-13) oder wenn du [einen Handwerker brauchst](tag:08-04).
+
+„Das Sofa lässt sich leicht tragen“ bedeutet: Man kann es leicht tragen. Dieser Satz ist einfacher als das Passiv „Es kann leicht getragen werden“.
+
+> „Lass das!“ heißt: Hör auf damit! Der Satz klingt ziemlich streng.
+
+## Zwei Formen im Perfekt
+Steht „lassen“ allein, heißt das Partizip „gelassen“:
+
+- Ich habe den Schlüssel zu Hause gelassen.
+
+Gibt es ein zweites Verb, stehen am Ende zwei Infinitive. „Lassen“ kommt zuletzt:
+
+- Ich habe das Sofa liefern lassen.
+- Wir haben die Heizung reparieren lassen.
+
+Auch das Präteritum ist möglich: Wir ließen das Sofa liefern. Vorschläge mit „Lass uns …“ findest du in [einem eigenen Artikel](tag:09-22).
+
+quiz: Was bedeutet: „Die Tür lässt sich nicht schließen“?
+- [ ] Niemand darf die Tür schließen.
+- [x] Man kann die Tür nicht schließen.
+- [ ] Jemand hat vergessen, die Tür zu schließen.
+! „Sich lassen“ mit Infinitiv zeigt, was möglich oder nicht möglich ist. Für ein Verbot sagt man: Man darf die Tür nicht schließen.
+=== ar
+titel: الفعل lassen في الألمانية: أربعة معانٍ في كلمة واحدة
+seo: الفعل lassen بالألمانية: معانيه وتصريفه وأمثلة
+meta: يدع أو يترك أو يجعل غيره يعمل: أربعة معانٍ للفعل الألماني lassen مع أمثلة واضحة، وتصريفه، وسبب وجود صيغتين له في زمن Perfekt.
+alt: شخصان يحملان أريكة حمراء على الدرج
+---
+{Tragen wir das Sofa selbst, oder lassen wir es liefern?} هل نحمل الأريكة بأنفسنا أم نطلب توصيلها؟ فعل واحد صغير يحدد من سيتعب على الدرج. والعربية توزع معاني {lassen} على عدة أفعال: «ترك» و«دع» و«جعل».
+
+## التصريف أولًا
+{ich lasse, du lässt, er lässt, wir lassen, ihr lasst, sie lassen}. يتغير حرف العلة مع {du} و{er}. وكثيرًا ما يأتي فعل ثانٍ في آخر الجملة بصيغة المصدر ومن دون {zu}: {Ich lasse das Sofa liefern.}
+
+## المعاني الأربعة
+
+| المعنى | مثال |
+| غيري يقوم بالعمل لي | {Wir lassen das Sofa liefern.} |
+| السماح | {Sie lässt ihren Sohn allein mit dem Bus fahren.} |
+| ترك الشيء في مكانه | {Ich lasse den Schlüssel hier.} |
+| الإمكان | {Das Fenster lässt sich nicht öffnen.} |
+
+**غيري يعمل.** نقول بالعربية «أصلحت سيارتي» وقد يكون الميكانيكي هو من أصلحها. الألمانية أدق هنا: {Ich repariere mein Fahrrad} تعني أنني أصلحه بيدي، و{Ich lasse mein Fahrrad reparieren} تعني أن ورشة تصلحه. وستحتاج إلى هذا النمط [عند الحلاق](tag:04-13) وحين [تستعين بعامل صيانة](tag:08-04).
+
+**السماح.** من يُسمح له يكون في حالة {Akkusativ}: {Lass mich mal sehen!} دعني أرى.
+
+**الترك.** هنا يقف {lassen} وحده بلا فعل ثانٍ. وعبارة {Lass das!} تعني «كفّ عن هذا»، ونبرتها حادة.
+
+**الإمكان.** {Das Sofa lässt sich leicht tragen} أي يمكن حمل الأريكة بسهولة. وهي أسهل من صيغة المجهول: {Das Sofa kann leicht getragen werden}.
+
+> جملة مثل {Sie lässt ihn kochen} قد تعني أنها تسمح له بالطبخ أو أنها تجعله يطبخ. السياق وحده يحسم.
+
+## صيغتان في الماضي
+إذا كان {lassen} وحده فاسم المفعول هو {gelassen}:
+
+- {Ich habe den Schlüssel zu Hause gelassen.} تركت المفتاح في البيت.
+
+وإذا كان معه فعل آخر، جاء الاثنان في النهاية بصيغة المصدر، و{lassen} هو الأخير:
+
+- {Ich habe das Sofa liefern lassen.} طلبت توصيل الأريكة.
+- {Wir haben die Heizung reparieren lassen.} كلّفنا من يصلح التدفئة.
+
+لذلك فإن {liefern gelassen} خطأ. ويمكنك أيضًا استعمال الماضي البسيط: {Wir ließen das Sofa liefern.} أما {Lass uns gehen!} بمعنى «هيا نذهب» فلها [مقال خاص بالاقتراحات](tag:09-22).
+
+quiz: ما معنى {Die Tür lässt sich nicht schließen}؟
+- [ ] لا يُسمح لأحد بإغلاق الباب.
+- [x] لا يمكن إغلاق الباب.
+- [ ] نسي أحدهم إغلاق الباب.
+! {sich lassen} مع المصدر تعبّر عن الإمكان. أما المنع فنقول فيه: {Man darf die Tür nicht schließen}.

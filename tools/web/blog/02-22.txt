@@ -1,0 +1,139 @@
+tag: 02-22
+stufe: A2
+slug_de: deutsch-lernen-mit-musik
+links: listening, vocabulary, a2, speaking
+siehe: 01-21, 01-15, 02-04
+vokabeln:
+- das Lied, -er | song | أغنية
+- der Liedtext, -e | lyrics | كلمات الأغنية
+- der Refrain, -s | chorus | اللازمة (المقطع المتكرر)
+- die Strophe, -n | verse | مقطع
+- die Stimme, -n | voice | صوت
+- mitsingen, singt mit, hat mitgesungen | to sing along | يغني مع
+- leise | quiet, quietly | بصوت منخفض
+=== en
+titel: How to learn German with songs
+seo: Learn German with songs: a simple 4-day method
+meta: Pick one German song and get more from it than a playlist gives you: a method for four short sessions, tips for choosing, and the traps in lyrics.
+alt: A man plays the guitar for friends in a living room
+---
+A chorus comes back three or four times in one song. That is free repetition, and it is the reason a line can stay in your head for years. To turn it into German you can use, work with one song for several days instead of twenty songs once.
+
+## Choose a song you can follow
+Your favourite band may not be your best teacher. A useful song has a clear voice, a moderate speed and a chorus that repeats whole phrases. Fast rap is fun, but save it for later.
+
+- **Test it first.** Listen to one minute. If you recognise five words, the song suits you.
+- **Take something you like.** You will hear it at least ten times.
+- **Try different types.** {99 Luftballons} by the band Nena is a well-known pop song from 1983. {Der Mond ist aufgegangen} is a slow traditional evening song, and slow songs give you time to hear every syllable.
+
+## Four sessions of ten minutes
+1. **Listen without the text.** Write down every word you catch. What is the mood? Who is speaking to whom?
+2. **Read the lyrics.** Use the official lyrics if the artist or your music app provides them. Look up no more than eight words.
+3. **Listen and read together.** Mark where two words melt into one, and which syllables are long.
+4. **Sing or speak along.** Start with the chorus, quietly if you like. Then say the same lines at a normal speaking speed.
+
+> Keep a "song line" list: one useful phrase from each song, with a new sentence of your own next to it.
+
+## What lyrics do to grammar
+Songs bend the language a little, so do not copy everything.
+
+- **Endings disappear.** You hear {ich hab} for {ich habe} and {is} for {ist}. This is common in speech too, but in an email you write the full form.
+- **Word order moves.** A writer may shift the verb to make a rhyme. In a normal main clause the verb stays in [second position](tag:01-11).
+- **Vowels stretch.** A short vowel can become long on a long note. Check the pronunciation of a new word in a dictionary.
+
+## Talk about the music
+A song also gives you something to say. These sentences work with friends and in class:
+
+- {Das Lied gefällt mir, weil der Refrain so schön ist.} I like the song because the chorus is so beautiful.
+- {Den Text verstehe ich noch nicht ganz.} I don't fully understand the lyrics yet.
+- {Wovon handelt das Lied?} What is the song about?
+
+Songs train your ear for sounds and phrases, but conversations follow other patterns. Combine them with these [listening tips](tag:01-21) and the exercises on our [listening page](page:listening).
+
+quiz: You want to know the topic of a song. What do you ask?
+- [ ] {Wer singt das Lied?}
+- [x] {Wovon handelt das Lied?}
+- [ ] {Wie lange dauert das Lied?}
+! {Handeln von} means "to be about", so you ask {Wovon handelt …?} The other questions ask for the singer and the length.
+=== de
+titel: Deutsch lernen mit Liedern
+seo: Deutsch lernen mit Musik: so geht es mit einem Lied
+meta: Mit einem einzigen Lied kannst du vier Tage lang Deutsch üben. So wählst du es aus, so arbeitest du damit und das ist in Liedtexten anders.
+alt: Ein Mann spielt im Wohnzimmer Gitarre für seine Freunde
+---
+Nimm nicht zwanzig Lieder, nimm nur eins. Der Refrain kommt in einem Lied oft drei- oder viermal. So hörst du die gleichen Sätze immer wieder und lernst sie fast nebenbei.
+
+## Welches Lied passt?
+Ein gutes Lied zum Lernen ist nicht zu schnell. Die Stimme ist klar, und der Refrain hat einfache Sätze.
+
+- Hör eine Minute. Verstehst du fünf Wörter? Dann passt das Lied zu dir.
+- Das Lied soll dir gefallen, denn du hörst es oft.
+- Bekannt ist zum Beispiel „99 Luftballons“ von der Band Nena aus dem Jahr 1983. Langsam und ruhig ist das alte Abendlied „Der Mond ist aufgegangen“.
+
+## Vier Tage, jeden Tag zehn Minuten
+1. **Nur hören:** Schreib alle Wörter auf, die du verstehst.
+2. **Den Text lesen:** Such höchstens acht neue Wörter im Wörterbuch.
+3. **Hören und mitlesen:** Welche Silben sind lang?
+4. **Mitsingen:** Beginn mit dem Refrain. Du kannst auch leise singen oder sprechen.
+
+> Schreib aus jedem Lied einen nützlichen Ausdruck auf. Bilde dann einen eigenen Satz.
+
+## In Liedern ist manches anders
+Viele Sänger singen „ich hab“ und nicht „ich habe“. Das hörst du auch im Alltag. In einer E-Mail schreibst du aber die ganze Form.
+
+Manchmal steht das Verb an einem anderen Platz, weil es sich dann reimt. In einem normalen Hauptsatz steht das Verb [auf Position zwei](tag:01-11).
+
+## Über Musik sprechen
+- Das Lied gefällt mir, weil der Refrain so schön ist.
+- Den Text verstehe ich noch nicht ganz.
+- Wovon handelt das Lied?
+
+Übe auch mit Gesprächen, nicht nur mit Musik. Hier findest du [Tipps zum Hörverstehen](tag:01-21) und mehr zum Thema [Hören](page:listening).
+
+quiz: Du möchtest das Thema von einem Lied wissen. Was fragst du?
+- [ ] Wer singt das Lied?
+- [x] Wovon handelt das Lied?
+- [ ] Wie lange dauert das Lied?
+! „Handeln von“ nennt das Thema. Die anderen beiden Sätze fragen nach der Person und nach der Länge.
+=== ar
+titel: كيف تتعلم الألمانية بالأغاني؟
+seo: تعلم الألمانية بالأغاني: طريقة بسيطة في أربعة أيام
+meta: أغنية واحدة تكفيك أربعة أيام من التدريب على الألمانية. تعرّف على طريقة اختيارها وخطوات العمل عليها، وما يختلف في كلمات الأغاني عن اللغة اليومية.
+alt: رجل يعزف على الغيتار لأصدقائه في غرفة الجلوس
+---
+لعلك تحفظ أغاني عربية كاملة لم تجلس يومًا لتحفظها. السبب هو التكرار، فاللازمة وحدها تعود ثلاث مرات أو أربعًا في الأغنية الواحدة. استفد من ذلك في الألمانية، لكن بأغنية واحدة تسمعها أيامًا، لا بعشرين أغنية تسمعها مرة.
+
+## اختر أغنية تناسبك
+الأغنية المفيدة صوتها واضح وسرعتها معتدلة ولازمتها بسيطة. أما الراب السريع فاتركه لمرحلة لاحقة.
+
+- استمع دقيقة واحدة. إذا التقطت خمس كلمات فالأغنية مناسبة لمستواك.
+- اختر أغنية تعجبك، لأنك ستسمعها عشر مرات على الأقل.
+- من الأغاني المعروفة {99 Luftballons} لفرقة {Nena} من عام 1983. وإن أردت لحنًا هادئًا فجرّب أغنية المساء القديمة {Der Mond ist aufgegangen}، فبطؤها يتيح لك سماع كل مقطع.
+
+## أربع جلسات، عشر دقائق لكل جلسة
+1. **استمع من دون نص** واكتب كل كلمة تعرفها.
+2. **اقرأ الكلمات** من مصدر رسمي إن وُجد، وابحث عن ثماني كلمات على الأكثر.
+3. **استمع واقرأ معًا** وضع علامة على المقاطع الطويلة.
+4. **غنِّ مع المغني** بدءًا من اللازمة، ولو بصوت منخفض، ثم انطق الجمل نفسها بسرعة الكلام العادي.
+
+الخطوة الثالثة مهمة للمتحدثين بالعربية خاصة، لأن أصوات {ü} و{ö} غير موجودة في الفصحى، والنغمة الطويلة تمنحك وقتًا لسماعها جيدًا.
+
+> خذ من كل أغنية عبارة مفيدة واحدة، واكتب بجانبها جملة من تأليفك.
+
+## لا تنقل كل شيء إلى كلامك
+لغة الأغاني في كل اللغات فيها شيء من الحرية، وكما تغيّر الضرورة الشعرية ترتيب الكلمات في القصيدة العربية، يغيّره المؤلف الألماني أحيانًا من أجل القافية. في الجملة العادية يبقى الفعل [في الموقع الثاني](tag:01-11).
+
+وستسمع {ich hab} بدلًا من {ich habe}. هذا شائع في الكلام اليومي أيضًا، لكن اكتب الصيغة الكاملة في رسائلك.
+
+## تحدث عن الأغنية
+- {Das Lied gefällt mir, weil der Refrain so schön ist.} تعجبني الأغنية لأن لازمتها جميلة جدًا.
+- {Den Text verstehe ich noch nicht ganz.} لا أفهم الكلمات كلها بعد.
+- {Wovon handelt das Lied?} عمّ تتحدث الأغنية؟
+
+الأغاني تدرب أذنك على الأصوات والعبارات، لكن الحوار اليومي شيء آخر. أضف إليها [نصائح الاستماع](tag:01-21) وتمارين صفحة [الاستماع](page:listening).
+
+quiz: تريد أن تعرف موضوع الأغنية. ماذا تسأل؟
+- [ ] {Wer singt das Lied?}
+- [x] {Wovon handelt das Lied?}
+- [ ] {Wie lange dauert das Lied?}
+! عبارة {handeln von} تعني «يدور حول»، ولذلك نسأل {Wovon handelt …?} أما السؤالان الآخران فعن المغني وعن مدة الأغنية.
