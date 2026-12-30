@@ -6,6 +6,7 @@ import { checkExercise, punkte } from './check.js';
 import { stopSpeak, speak } from './audio.js';
 import { store } from './storage.js';
 import { hoerleiste } from './hoerleiste.js';
+import { teileAbschnitt, leistenHoehe } from './teilung.js';
 
 const offen = (ex) => ex.typ === 'freiesSchreiben' || ex.typ === 'sprechaufgabe';
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
@@ -40,13 +41,14 @@ export function runPruefung(root, P, opts = {}) {
     if (t.anweisung) s.append(h('p', { class: 'anweisung', lang: 'de' }, t.anweisung));
     let nr = 0;
     t.abschnitte.forEach((a, ai) => {
-      const box = h('div', { class: 'karte-box pr-abschnitt' }, h('h3', { lang: a.ui ? null : 'de' }, a.titel), a.anweisung ? h('p', { class: 'anweisung', lang: a.ui ? null : 'de' }, a.anweisung) : null, material(a.material));
+      const box = h('div', { class: 'karte-box pr-abschnitt' }, h('h3', { lang: a.ui ? null : 'de' }, a.titel), a.anweisung ? h('p', { class: 'anweisung', lang: a.ui ? null : 'de' }, a.anweisung) : null, material(a.material)), lokal = [];
       a.uebungen.forEach((ex, ei) => {
         ex.deutsch ??= true; const ui = renderExercise(ex);
         ui.el.prepend(h('span', { class: 'pr-nr' }, `${++nr}`));
         alle.push({ ex, ui, teil: ti, abschnitt: ai, nr });
-        box.append(ui.el);
+        lokal.push({ ex, ui }); box.append(ui.el);
       });
+      if (lokal.length) teileAbschnitt(box, a.material?.art, lokal);
       s.append(box);
     });
     return s;
@@ -83,7 +85,8 @@ export function runPruefung(root, P, opts = {}) {
       h('div', { class: 'knopfreihe' }, btn('▶ Prüfung starten', starten, 'gross'), opts.zurueck ? h('a', { class: 'btn sek', href: opts.zurueck }, 'Zurück') : null)));
   };
   const starten = () => {
-    clear(root).append(h('div', { class: 'pr-kopf' }, h('strong', {}, P.titel), h('span', { class: 'pr-zeit' }, '⏱ ', uhrAnzeige)), tabs, ...seiten, bestaetigung, fuss);
+    const kopf = h('div', { class: 'pr-kopf' }, h('strong', {}, P.titel), h('span', { class: 'pr-zeit' }, '⏱ ', uhrAnzeige));
+    clear(root).append(kopf, tabs, ...seiten, bestaetigung, fuss); leistenHoehe(root, [kopf]);
     zeigeTeil(0);
     window.addEventListener('beforeunload', warnen);
     uhr = setInterval(() => {

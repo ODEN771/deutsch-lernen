@@ -221,8 +221,8 @@ const BLOECKE = {
     l.lesen.forEach((t, i) => inhalt.append(h('article', { class: 'karte-box' }, h('h2', {}, t.titel, ' ', h('span', { class: 'badge' }, t.niveau || l.niveau), erledigt(l, 'lesen', t.id)), AR && t.titelAr ? arText(t.titelAr, 'ar-untertitel') : null,
       mitBild(i ? null : textBild(l.id, 'lesen'), [h('p', { class: 'klein' }, 'Tippe auf unterstrichene Wörter für eine Worthilfe.'), ...leseMitTon(t, l.niveau, { figuren: true })], i % 2 ? 'links' : 'rechts'),
       h('div', { class: 'knopfreihe' }, btn(`Aufgaben zum Text (${t.aufgaben.length})`, () => {
-        const lauf = h('div', {}); clear(inhalt).append(h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), leseMitTon(t, l.niveau)), lauf);
-        runExercises(lauf, { titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (e) => store.setTeil(l.id, 'lesen', t.id, e.quote, l.lesen.length) });
+        const lauf = h('div', {}); const text = h('details', { class: 'karte-box', open: true }, h('summary', {}, `Text: ${t.titel}`), leseMitTon(t, l.niveau)); clear(inhalt).append(text, lauf);
+        runExercises(lauf, { text, titel: t.titel, uebungen: t.aufgaben, zurueck, onFertig: (e) => store.setTeil(l.id, 'lesen', t.id, e.quote, l.lesen.length) });
       })))));
     inhalt.append(bildKarte(inhalt, l, 'lesen', zurueck, bx));
   },

@@ -1191,3 +1191,92 @@ html[dir=rtl] .hl-mitte{direction:ltr}
 [data-modus=dark] .auth-erfolg{background:var(--gut-bg);color:var(--text)}
 .dok-ticket,.dok-zettel,.dok-karte,.postkarte{color:#1b1f1d}
 .toast{pointer-events:none}
+
+/* ===== Prüfungen und Übungen in zwei Spalten: links lesen, rechts antworten (js/teilung.js) =====
+   .ist-breit setzt das Skript, sobald der Kasten breit genug ist. Ohne .ist-breit (Handy) steht alles untereinander. */
+.ex-titel{margin:0 0 10px;font-size:max(.76rem,12px);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-text,var(--leise))}
+html:is([lang=ar],[dir=rtl]) .ex-titel{letter-spacing:0;text-transform:none;font-size:.86rem}
+.geteilt:not(.ist-breit) .ex-titel,.teilung:not(.ist-breit) .ex-titel{display:none}
+.ex-innen>:first-child{margin-top:0}.ex-innen>:last-child{margin-bottom:0}
+.ist-breit{--ex-panel:color-mix(in srgb,var(--akzent-hell) 42%,var(--flaeche));--ex-oben:calc(var(--kopf) + var(--ex-leisten,0px) + 14px)}
+.uebung.geteilt.ist-breit,.teilung.ist-breit>.tl-kopf,.tl-zeilen.ist-breit>.uebung{display:grid;grid-template-columns:minmax(0,1fr) max(var(--re,30%),248px);direction:ltr}
+.uebung.geteilt.ist-breit,.teilung.ist-breit{padding:0;overflow:clip}
+.ist-breit .ex-l,.ist-breit .ex-r{min-width:0}
+html[dir=rtl] .ist-breit :is(.ex-l,.ex-r){direction:rtl}
+.uebung.lauf-schritt.geteilt.ist-breit{min-height:min(340px,56dvh)}
+.ist-breit .ex-l{padding:26px 30px}
+.ist-breit .ex-r{padding:26px 22px;background:var(--ex-panel);border-left:1px solid color-mix(in srgb,var(--akzent) 22%,var(--rand))}
+/* Die kürzere Seite läuft mit, damit Frage und Antwort zusammen sichtbar bleiben */
+.uebung.geteilt.ist-breit .ex-innen,.tl-lesen.ist-breit>.tl-kopf>*>.ex-innen{position:sticky;top:var(--ex-oben)}
+/* Lesen: angenehme Größe und Zeilenlänge */
+.ist-breit .ex-l :is(.frage,.anweisung,.lueckentext,.pr-text,.vorbild){max-width:72ch}
+.ist-breit .ex-l .frage{font-size:1.22rem;line-height:1.5;white-space:pre-line}
+.ist-breit :is(.typ-freiesSchreiben,.typ-sprechaufgabe,.tl-kopf>.ex-l) .frage{font-size:1.1rem;font-weight:600;line-height:1.6}
+.ist-breit .ex-l .pr-text{font-size:1.06rem;line-height:1.75;padding:18px 22px}
+.ist-breit .ex-l .lueckentext{font-size:1.2rem;line-height:2.1}
+/* Buchstaben zur Auswahl (auch auf dem Handy nebeneinander) */
+.optionen.kurz:not(#x){display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:7px}
+.optionen.kurz .option,.ist-breit .ex-r .optionen.kurz .option{min-height:46px;padding:6px;justify-content:center;text-align:center;font-weight:700}
+/* Antworten: übereinander, gut zu treffen */
+.ist-breit .ex-r .optionen:not(.kurz,#x){grid-template-columns:1fr;gap:9px;margin:0 0 12px}
+.ist-breit .ex-r .optionen.zwei:not(:has(.rolle-wahl),#x){grid-template-columns:1fr 1fr}
+.ist-breit .ex-r .option{min-height:48px;padding:11px 14px;font-size:1rem;line-height:1.35;overflow-wrap:anywhere}
+.ist-breit .ex-r .optionen.zwei .option{padding-inline:8px;text-align:center;overflow-wrap:normal}
+.ist-breit .ex-r :is(input.eingabe,select.eingabe,textarea.eingabe){width:100%;max-width:none;box-sizing:border-box;margin:0}
+.ist-breit .ex-r textarea.eingabe{min-height:230px;line-height:1.6;padding:12px 14px;resize:vertical}
+.ist-breit .ex-r .umlaute{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:9px 0 12px}
+.ist-breit .ex-r .umlaute .chip{min-width:0;padding-inline:0;justify-content:center;text-align:center}
+.ist-breit .ex-r .knopfreihe .btn{flex:1 1 auto}
+.ist-breit .ex-r .recorder{flex-wrap:wrap}
+.ist-breit .ex-r .bildgitter{margin:0 0 12px;max-width:none;gap:8px}
+.ist-breit .ex-r .bildreihe{grid-template-columns:1fr 1fr;margin:0 0 12px;gap:8px}.ist-breit .ex-r .bildreihe img{height:min(120px,16vh);object-fit:contain}
+.ist-breit .ex-r .frage{font-size:1.04rem;line-height:1.45;margin:0 0 .6em}
+.ist-breit .ex-r .reihenfolge{margin:0 0 12px}
+.ist-breit .ex-r .satz-ziel{margin-top:0;min-height:112px;align-content:flex-start;background:var(--flaeche)}
+.ist-breit .ex-r .leg-bank{display:flex;flex-wrap:wrap;gap:8px}
+.ist-breit .ex-r .postkarte{grid-template-columns:1fr;margin:0 0 10px}.ist-breit .ex-r .pk-rechts{display:none}
+.ist-breit .ex-r .form-zeile{grid-template-columns:36% minmax(0,1fr);gap:8px}
+.ist-breit .ex-r .sim-sprechen{margin:0;padding:0;background:none}
+/* Eingaben aus Lückentexten und Zuordnungen: rechts nummeriert, links zeigt die Stelle den Eintrag */
+.ex-felder{display:grid;gap:9px;margin:0 0 10px}
+.ex-feld{display:flex;align-items:center;gap:9px}.ex-feld .eingabe{flex:1;min-width:0}
+.ex-nr{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--akzent);color:var(--akzent-text);font-size:.82rem;font-weight:700}
+.ex-stelle{display:inline-block;min-width:3.2em;padding:1px 10px;margin:0 3px;border-bottom:2px solid var(--akzent);border-radius:7px 7px 0 0;background:var(--akzent-hell);color:var(--leise);font-size:.94em;font-weight:600;line-height:1.55;text-align:center;cursor:text}
+.ex-stelle.voll{color:var(--text)}.ex-stelle.aktiv{box-shadow:0 0 0 2px var(--akzent)}
+.ex-stelle.ist-richtig{border-color:var(--gut);background:var(--gut-bg)}.ex-stelle.ist-fast{border-color:var(--fast);background:var(--fast-bg)}.ex-stelle.ist-falsch{border-color:var(--schlecht);background:var(--schlecht-bg)}
+.ist-breit .zuordnen .zeile{grid-template-columns:minmax(0,1fr) auto minmax(5em,auto);padding:9px 0;margin:0;border-bottom:1px solid var(--rand)}
+/* „Prüfen“, „Weiter“ und Rückmeldung stehen in der Antwortspalte */
+.ist-breit .ex-r .lauf-tasten{position:static;margin:14px 0 0;padding:0;background:none}
+.ist-breit .ex-r .lauf-tasten .btn{width:100%}
+.ist-breit .ex-r .feedback{margin:14px 0 0;padding:14px;font-size:.97rem;overflow-wrap:break-word}
+.ist-breit .ex-l>.ex-innen>details.karte-box{margin:18px 0 0;padding:16px 20px;box-shadow:none}
+/* Prüfungsabschnitte */
+.teilung.ist-breit>:not(.tl-kopf,.uebung,.tl-textknopf):not(:empty){padding:6px 30px 22px}
+.tl-zeilen.ist-breit>.uebung{margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:none}
+.tl-zeilen.ist-breit>.uebung>*{border-top:1px solid var(--rand)}
+.tl-zeilen.ist-breit>.uebung>.ex-l{padding-block:18px}.tl-zeilen.ist-breit>.uebung>.ex-r{padding-block:16px}
+.tl-zeilen.ist-breit>.tl-kopf>.ex-r{display:flex;align-items:flex-end;padding-bottom:0}
+.tl-zeilen.ist-breit .ex-r :is(.optionen,.umlaute):last-child{margin-bottom:0}
+.tl-lesen.ist-breit>.tl-kopf>.ex-r .uebung{display:block;margin:0;padding:16px 0 4px;border:0;border-top:1px solid color-mix(in srgb,var(--akzent) 18%,var(--rand));border-radius:0;box-shadow:none;background:none}
+.tl-lesen.ist-breit>.tl-kopf>.ex-r .uebung:first-of-type{padding-top:0;border-top:0}
+.tl-lesen.ist-breit>.tl-kopf>.ex-r .ex-r{padding:0;border:0;background:none}
+.tl-lesen.ist-breit>.tl-kopf>.ex-l .ex-l{padding:20px 0 0;margin-top:20px;border-top:1px solid var(--rand)}
+.tl-lesen.ist-breit .ex-r .frage{font-size:1.04rem;line-height:1.45;margin:.35em 0 .6em}
+.teilung .uebung-typ{display:inline}
+.geteilt .ex-l .frage{white-space:pre-line}
+.teilung.ist-breit .sim-pruefen{margin-top:16px}
+/* Lange Texte bekommen ein eigenes Rollfeld: Der Text bleibt neben den Fragen stehen */
+.tl-lesen.ist-breit .tl-blatt>.ex-innen{max-height:calc(100dvh - var(--ex-oben) - var(--leiste) - 26px);overflow-y:auto;overscroll-behavior:auto;padding-inline-end:12px;scrollbar-width:thin;border-radius:10px}
+/* Antwortbogen: eine Zeile, damit oben mehr Platz zum Lesen bleibt */
+@media(min-width:700px){.sim-bogen{padding-block:5px 8px}.sim-bogen summary{min-height:26px}.sim-bogen-liste{flex-wrap:nowrap;gap:4px;margin-top:3px;overflow-x:auto;scrollbar-width:none}.sim-feld{flex:1 0 28px;max-width:64px;min-width:28px;min-height:38px;padding:1px 2px;line-height:1.25}}
+/* Handy: Aufgabe oben, darunter klar abgesetzt die Antwort. Der Lesetext lässt sich über den Fragen öffnen. */
+.tl-textknopf{display:none}
+.seite>:has(.teilung){animation:none}
+.teilung:not(.ist-breit)>.tl-textknopf{transition:opacity .15s}.teilung:not(.ist-breit)>.tl-textknopf.weg{opacity:0;pointer-events:none}
+.teilung:not(.ist-breit)>.tl-textknopf{display:flex;width:fit-content;margin:12px auto 0;position:sticky;bottom:calc(var(--leiste) + 12px);z-index:6;border-radius:999px;box-shadow:0 6px 20px rgb(0 0 0/.2)}
+.teilung.text-offen:not(.ist-breit)>.tl-kopf>.ex-l{position:fixed;inset-inline:0;bottom:0;z-index:5;max-height:62dvh;overflow-y:auto;overscroll-behavior:contain;padding:18px 18px calc(var(--leiste) + 72px);background:var(--flaeche);border-top:2px solid var(--akzent);border-radius:18px 18px 0 0;box-shadow:0 -10px 34px rgb(0 0 0/.25)}
+.geteilt:not(.ist-breit,.ist-breit *)>.ex-r{margin-top:12px}
+.geteilt:not(.ist-breit,.ist-breit *)>.ex-r:not(:has(>.ex-innen>:not(.ex-titel))){display:none}
+@media(max-width:1199.98px){.ist-breit .ex-l{padding:22px 22px}.ist-breit .ex-r{padding:22px 16px}.teilung.ist-breit>:not(.tl-kopf,.uebung,.tl-textknopf):not(:empty){padding-inline:22px}}
+@media(max-height:500px){.uebung.geteilt.ist-breit .ex-innen,.tl-lesen.ist-breit>.tl-kopf>*>.ex-innen{position:static}.tl-lesen.ist-breit .tl-blatt>.ex-innen{max-height:none;overflow:visible}}
+@media print{.ist-breit .ex-innen{position:static!important;max-height:none!important;overflow:visible!important}}

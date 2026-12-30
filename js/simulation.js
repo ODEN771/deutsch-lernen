@@ -10,6 +10,7 @@ import { material } from './pruefung.js';
 import { speak, stopSpeak, erkennungVerfuegbar, erkenne, aufnahmeVerfuegbar } from './audio.js';
 import { store } from './storage.js';
 import { konfetti } from './feier.js';
+import { teileAbschnitt, leistenHoehe } from './teilung.js';
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 const zahl = (x) => String(Math.round(x * 10) / 10).replace('.', ',');
@@ -132,6 +133,7 @@ export function runSimulation(root, K, S, opts = {}) {
           const aus = h('div', {}); box.append(h('div', { class: 'knopfreihe sim-pruefen' }, btn('Abschnitt prüfen', () => { clear(aus); lokal.forEach((e) => { if (frei(e.ex)) return; const g = e.ui.antwort(), r = checkExercise(e.ex, g); aus.append(h('div', { class: 'pr-korr-aufgabe' }, h('p', { class: 'frage' }, h('span', { class: 'pr-nr' }, String(e.nr)), h('span', { lang: 'de' }, e.ex.frage || '')), feedback(e.ex, r, typeof g === 'string' ? g : null))); });
             if (a.material?.art === 'hoeren') aus.append(h('details', {}, h('summary', {}, 'Transkript anzeigen'), h('div', { lang: 'de' }, a.material.skript.map((z) => h('p', {}, h('strong', {}, z.rolle + ': '), z.text))))); }, 'sek')), aus);
         }
+        if (lokal.length) teileAbschnitt(box, a.material?.art, lokal);
         seite.append(box);
       });
     }
@@ -152,9 +154,10 @@ export function runSimulation(root, K, S, opts = {}) {
       clear(bestaetigung).append(h('p', {}, h('strong', {}, offen ? `Noch ${offen} Aufgaben sind offen.` : 'Alle Aufgaben sind bearbeitet.'), ' Diesen Teil jetzt abgeben? Danach kannst du hier nichts mehr ändern.'), h('div', { class: 'knopfreihe' }, btn('Ja, abgeben', () => abgeben(false)), btn('Weiterarbeiten', () => { bestaetigung.hidden = true; }, 'sek')));
       bestaetigung.hidden = false; bestaetigung.querySelector('button').focus();
     }, 'gross'));
-    clear(root).append(h('div', { class: 'pr-kopf' }, h('strong', {}, h('span', { 'data-kein-i18n': '' }, K.kurz), ' · ', h('span', {}, m.titel)), h('span', { class: 'klein' }, `Teil ${mi + 1} von ${module.length}`), h('span', { class: 'pr-zeit' }, '⏱ ', uhrEl)), kopfzeile(),
+    const leiste = h('div', { class: 'pr-kopf' }, h('strong', {}, h('span', { 'data-kein-i18n': '' }, K.kurz), ' · ', h('span', {}, m.titel)), h('span', { class: 'klein' }, `Teil ${mi + 1} von ${module.length}`), h('span', { class: 'pr-zeit' }, '⏱ ', uhrEl));
+    clear(root).append(leiste, kopfzeile(),
       m.hinweis ? h('p', { class: 'anweisung' }, m.hinweis) : null, bogenBox, seite, bestaetigung, fuss);
-    zeichneBogen(); root.scrollIntoView({ block: 'start' });
+    zeichneBogen(); leistenHoehe(root, [leiste, bogenBox]); root.scrollIntoView({ block: 'start' });
     rest = m.minuten * 60; let lauf = 0; uhrEl.textContent = uebung ? '00:00' : mmss(rest);
     uhr = setInterval(() => { if (uebung) { uhrEl.textContent = mmss(++lauf); return; } rest--; uhrEl.textContent = mmss(Math.max(0, rest)); if (rest === 300) uhrEl.classList.add('knapp'); if (rest <= 0) abgeben(true); }, 1000);
   };

@@ -6,6 +6,7 @@ import { store } from './storage.js';
 import { themaBild } from './titelbilder.js';
 import { konfetti } from './feier.js';
 import { BILDNAMEN, istBildTyp, renderBild, dokument, sagMuster } from './bilduebung.js';
+import { teileLauf } from './teilung.js';
 import { speak, Recorder, playUrl, aufnahmeVerfuegbar, erkennungVerfuegbar, erkenne, aehnlichkeit, ton } from './audio.js';
 
 export const TYPNAMEN = { multipleChoice: 'Multiple Choice', richtigFalsch: 'Richtig oder falsch?', lueckentext: 'Lückentext', kurzantwort: 'Kurzantwort', zuordnen: 'Zuordnen', reihenfolge: 'Reihenfolge', satzbau: 'Satzbau', freiesSchreiben: 'Freies Schreiben', sprechaufgabe: 'Sprechaufgabe', ...BILDNAMEN };
@@ -188,7 +189,7 @@ export function feedback(ex, r, gegeben) {
   return box;
 }
 
-// Führt eine Liste von Übungen aus. opts: { titel, uebungen, boss, onFertig(erg), zurueck, fehlerheft, srs, zeigeBereiche }
+// Führt eine Liste von Übungen aus. opts: { text (Lesetext neben den Aufgaben), titel, uebungen, boss, onFertig(erg), zurueck, fehlerheft, srs, zeigeBereiche }
 export function runExercises(root, opts) {
   const liste = opts.uebungen; let i = 0; const erg = [];
   const start = Date.now();
@@ -228,11 +229,13 @@ export function runExercises(root, opts) {
       }
     }, 'gross');
     ui.el.classList.add('lauf-schritt');
-    clear(root).append(kopf, ui.el, h('div', { class: 'knopfreihe lauf-tasten' }, pruefen), fb);
+    const tasten = h('div', { class: 'knopfreihe lauf-tasten' }, pruefen);
+    clear(root).append(kopf, ui.el, tasten, fb);
+    teileLauf(ex, ui, { tasten, rueckmeldung: fb, text: opts.text });
     if (!liste[i].bild) root.querySelector('.eingabe, .option, .karte')?.focus({ preventScroll: true });
     root.scrollIntoView({ block: 'start', behavior: 'instant' in window ? 'instant' : 'auto' });
   };
-  root.onkeydown = (e) => { if (e.key === 'Enter' && e.target.matches('input.eingabe')) { e.preventDefault(); root.querySelector('.knopfreihe .btn')?.click(); } };
+  root.onkeydown = (e) => { if (e.key === 'Enter' && e.target.matches('input.eingabe')) { e.preventDefault(); [...root.querySelectorAll('.lauf-tasten .btn')].find((b) => !b.disabled)?.click(); } };
 
   const ende = () => {
     const sum = erg.reduce((a, e) => a + punkte(e.r.status, e.r.geschafft), 0), quote = sum / erg.length;
@@ -251,6 +254,7 @@ export function runExercises(root, opts) {
     if (falsche.length) box.append(h('h3', {}, 'Das solltest du wiederholen'), h('ul', { class: 'fehler-liste' }, falsche.map((e) => h('li', {}, h('div', {}, e.ex.frage || e.ex.text || e.ex.aufgabe || loesungText(e.ex)), h('div', { class: 'klein' }, '✔ ', loesungText(e.ex))))),
       h('p', { class: 'klein' }, 'Falsche Antworten stehen jetzt in deinem ', h('a', { href: '#/fehlerheft' }, 'Fehlerheft'), '.'));
     box.append(h('div', { class: 'knopfreihe' }, btn('Noch einmal', () => { i = 0; erg.length = 0; schritt(); }, 'sek'), opts.zurueck ? h('a', { class: 'btn', href: opts.zurueck }, 'Fertig') : null));
+    if (opts.text) root.before(opts.text);
     clear(root).append(box);
     opts.onFertig?.({ quote, proBereich: Object.fromEntries(Object.entries(proBereich).map(([k, v]) => [k, v.p / v.n])), erg });
   };
