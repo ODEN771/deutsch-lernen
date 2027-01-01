@@ -3,7 +3,7 @@ import { store } from './storage.js';
 import { lev, norm } from './check.js';
 import * as neuro from './neuro.js';
 import { saetze } from './sprechtext.js';
-import { geschlecht, besetze, stimmeFuer, stuecke } from './sprechplan.js';
+import { geschlecht, besetze, stimmeFuer, stuecke, VORAUSWAHL } from './sprechplan.js';
 export { stuecke };
 
 const synth = window.speechSynthesis;
@@ -56,11 +56,18 @@ if (synth && (istIOS || istAndroid)) {
 // Abspieler für die KI-Stimme. Beim ersten Tippen kurz stumm abspielen: danach darf er auf iPhone/Android jederzeit spielen.
 const player = typeof Audio !== 'undefined' ? new Audio() : null;
 export const __spieler = player; // nur für automatische Tests
-const STILLE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+const STILLE = 'data:audio/wav;base64,UklGRkYDAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YSIDAAAA' + 'A'.repeat(1068); // 0,05 s echte Stille (eine leere Datei lehnt Safari ab)
 if (player) {
   player.preload = 'auto';
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { /* egal */ } // iPhone: auch im Lautlos-Modus hörbar
-  addEventListener('pointerdown', () => { if (!neuAktiv && player.paused) { player.src = STILLE; player.play().catch(() => {}); } }, { once: true, capture: true });
+  // Beim Tippen zählt „pointerdown“ auf dem iPhone noch nicht als Erlaubnis, erst „touchend“/„click“: so lange versuchen, bis es geklappt hat.
+  const ARTEN = ['pointerdown', 'touchend', 'click'];
+  const entsperren = () => {
+    if (neuAktiv || !player.paused) return;
+    player.src = STILLE;
+    player.play().then(() => ARTEN.forEach((a) => removeEventListener(a, entsperren, true))).catch(() => {});
+  };
+  ARTEN.forEach((a) => addEventListener(a, entsperren, true));
   // KI-Stimme kurz nach dem Start vorbereiten (blockiert die Seite nicht)
   setTimeout(() => neuro.start(), 1500);
 }
@@ -157,8 +164,13 @@ export function sidFuer(rolle) {
 const warte = (ms, meinLauf) => new Promise((r) => { const t0 = Date.now(); const tick = () => (lauf !== meinLauf || (!pausiert && Date.now() - t0 >= ms) ? r() : setTimeout(tick, 40)); tick(); });
 // Ergebnis: true (fertig), false (abgebrochen) oder { rest, von } (ab Abschnitt „von“ mit der Gerätestimme weitersprechen)
 async function neuroSprich(text, opts, meinLauf) {
-  const teile = stuecke(text), wer = opts.sid ?? sidFuer(opts.rolle), rate = rateFuer(opts);
+  const teile = stuecke(text), rate = rateFuer(opts);
+  // Im Profil eine andere Stimme gewählt, für die es keine Aufnahme gibt? Dann die Aufnahme der Standardstimme (besser als eine Computerstimme).
+  const ersatz = opts.sid ? null : opts.rolle == null ? VORAUSWAHL.erzaehler : stimmeFuer(rolleInfo(opts.rolle), VORAUSWAHL);
+  const gewaehlt = opts.sid ?? sidFuer(opts.rolle);
   for (let i = 0; i < teile.length; i++) {
+    const wer = await neuro.mitFrist(neuro.mitAufnahme(teile[i], gewaehlt, ersatz), 8000).catch(() => gewaehlt);
+    if (lauf !== meinLauf) return false;
     const p = neuro.clip(teile[i], wer, rate);
     if (teile[i + 1]) neuro.clip(teile[i + 1], wer, rate).catch(() => {});
     else if (opts.vorladen?.text) {

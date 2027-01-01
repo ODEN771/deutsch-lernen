@@ -3,6 +3,7 @@
 import { h, clear, btn, bar, pct } from '../ui.js';
 import { store } from '../storage.js';
 import { ladeJson } from '../tresor.js';
+import { lade as ladeAufnahmen } from '../konserve.js';
 import { sprache } from '../i18n.js';
 import { speak, speakDialog, stopSpeak, resetRollen, speakZeile } from '../audio.js';
 import { runExercises } from '../exercise.js';
@@ -41,6 +42,7 @@ let kurs = null, voll = false;
 // Frei: content/grundlagen.json (Premium-Module dort nur mit Titel). Mit Premium kommen die vollständigen Module
 // und der Abschlusstest vom Bezahldienst dazu (content/grundlagen-premium.json).
 async function laden() {
+  ladeAufnahmen(); // Verzeichnis der Aufnahmen schon jetzt holen, damit der erste Buchstabe sofort klingt (iPhone erlaubt Ton nur kurz nach dem Tippen)
   if (KS === 'fr' && !FR) { try { FR = await ladeJson('content/grundlagen-fr.json'); } catch (e) { console.warn(e); } }
   if (!kurs) kurs = w(await ladeJson('content/grundlagen.json'));
   if (!voll && premium()) {
@@ -157,7 +159,7 @@ function kacheln(box, s) {
         h('div', { class: 'knopfreihe' }, k.farbe || k.bild ? btn('🔊 Wort', () => sag(k.wort), 'sek') : [btn('🔊 Buchstabe', () => sag(k.laut), 'sek'), btn('🔊 Wort', () => sag(k.wort), 'sek')])));
   };
   const raster = h('div', { class: 'gl-raster', dir: 'ltr' }, s.items.map((k) => h('button', { type: 'button', class: 'gl-kachel-b' + (k.hinweis ? ' wichtig' : ''), lang: 'de',
-    onclick: async () => { zeige(k); await sag(k.laut); if (!k.farbe && !k.bild) sag(k.wort); } },
+    onclick: async () => { zeige(k); const zuEnde = await sag(k.laut); if (zuEnde && !k.farbe && !k.bild) sag(k.wort); /* inzwischen woanders getippt? Dann nicht dazwischenreden */ } },
     k.farbe ? h('span', { class: 'gl-farbe', style: { background: k.farbe } }) : dingZu(k.wort) && k.bild ? h('img', { class: 'gl-kachel-bild', src: `bilder/dinge/${dingZu(k.wort)}.webp`, width: 224, height: 224, loading: 'lazy', alt: '' }) : h('span', { class: 'gl-gross' }, k.gross),
     h('span', { class: 'gl-klein' }, k.farbe ? k.wort : k.klein))));
   zeige(s.items[0]);

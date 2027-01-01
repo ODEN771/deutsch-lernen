@@ -176,14 +176,13 @@ export function clip(text, sid, rate = 1) {
   const t = sauber(text), tp = tempo(rate), m = marke(tp), k = `${sid}|${m}|${t}`;
   if (speicher.has(k)) { const p = speicher.get(k); speicher.delete(k); speicher.set(k, p); return p; }
   return merke(k, (async () => {
-    let fertig = await konserve.hole(t, sid, m).catch(() => null);
-    const grund = grundStimme(sid);
-    if (!fertig && grund !== sid) {
-      // Nur in normalem Tempo aufgenommen? Dann spielt audio.js diese Aufnahme langsamer/schneller – die Person behält ihre Stimme.
-      if (m !== marke(tempo(1)) && await konserve.gibtEs(t, sid, marke(tempo(1))).catch(() => false)) { speicher.delete(k); return null; }
-      fertig = await konserve.hole(t, grund, m).catch(() => null);
+    const grund = grundStimme(sid), normal = marke(tempo(1));
+    for (const s of new Set([sid, grund])) {
+      const fertig = await konserve.hole(t, s, m).catch(() => null);
+      if (fertig) return fertig;
+      // Nur in normalem Tempo aufgenommen? Dann spielt audio.js diese Aufnahme langsamer/schneller – nie das KI-Modell statt der Aufnahme.
+      if (m !== normal && await konserve.gibtEs(t, s, normal).catch(() => false)) { speicher.delete(k); return null; }
     }
-    if (fertig) return fertig;
     if (!bereit()) { speicher.delete(k); return null; }
     const hk = await konserve.schluessel(t, grund, m);
     const alt = await ausClips(hk); if (alt) return alt;
@@ -198,6 +197,9 @@ export const hatAufnahme = async (text, sid) => {
   const t = sauber(text), m = marke(tempo(1));
   try { return await konserve.gibtEs(t, sid, m) || await konserve.gibtEs(t, grundStimme(sid), m); } catch { return false; }
 };
+// Stimme, für die es eine Aufnahme gibt: die gewünschte, sonst die Ersatzstimme. Gibt es beides nicht, bleibt es bei der gewünschten.
+export const mitAufnahme = async (text, sid, ersatz) =>
+  (!ersatz || ersatz === sid || await hatAufnahme(text, sid) || !(await hatAufnahme(text, ersatz)) ? sid : ersatz);
 // Rohe Samples für das Audio-Studio (nur mit geladenem Modell)
 export async function rohTon(text, sid, rate = 1) { const d = await rufe('sprich', { text: sauber(text), stimme: sid, ...tempo(rate), roh: true }); return { pcm: d.pcm, sr: d.sr }; }
 export const konservenMarke = (rate) => marke(tempo(rate));
